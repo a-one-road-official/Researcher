@@ -1,0 +1,1527 @@
+{
+ "name": "Blaxtair (Arcure)",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T08:27:05.405566+00:00",
+ "official_url": "https://blaxtair.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Spécialistes de l'IA et de la vision embarquée qui protège, valorise et fait évoluer",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Des technologies de perception par IA et d’intelligence décisionnelle pour des opérations industrielles plus sûres, plus productives et plus autonomes.",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Que vous conceviez des machines industrielles, développiez votre activité en tant que partenaire ou cherchiez à améliorer vos opérations sur le terrain, Blaxtair propose des technologies d’IA qui vous permettent d’aller plus loin.",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair associe une expertise internationale à un accompagnement local pour aider les OEM, les partenaires et les entreprises industrielles à déployer et à développer leurs technologies d’IA en toute confiance dans plus de 50 pays.",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "PRÊT À PASSER À L’ÉTAPE SUIVANTE ?",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Que vous développiez la prochaine génération de machines industrielles, enrichissiez votre portefeuille de technologies ou cherchiez à optimiser vos opérations sur le terrain, Blaxtair est à vos côtés pour atteindre vos objectifs grâce à des solutions optimisées par l’IA et conçues pour les réalités du terrain.",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Une IA qui protège, autonomise et élève",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prévention des collisions",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Notre présence dans le monde",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Développez votre activité avec une technologie de perception par IA éprouvée",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Enrichissez votre offre d’une technologie de perception par IA qui va au-delà des solutions de détection généralistes. Blaxtair associe des algorithmes spécialisés, entraînés sur une vaste base de données issue de situations industrielles réelles, à une localisation précise pour offrir une détection plus pertinente et contribuer à réduire les alertes inutiles.",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Les distributeurs disposent ainsi d’une proposition de valeur claire et différenciante, fondée sur une expertise industrielle éprouvée et axée sur la sécurité, la productivité et la confiance des opérateurs.",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair propose une solution de détection de piétons par IA conçue pour aider à prévenir les collisions entre les machines industrielles et les piétons qui travaillent dans des zones d'exploitation partagées",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair associe une IA entraînée spécifiquement pour la reconnaissance des piétons en milieu industriel à une localisation précise afin d’identifier les personnes en temps réel",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "PRÊT À GRANDIR ENSEMBLE ?",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Devenez partenaire Blaxtair. Développez votre activité avec une technologie de perception par IA éprouvée.",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Que vous souhaitiez enrichir votre portefeuille, vous démarquer sur votre marché ou apporter davantage de valeur à vos clients, notre équipe est prête à vous accompagner dans votre réussite.",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Une IA qui protège, autonomise et élève",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Prévention des collisions",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Notre présence dans le monde",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Des solutions d’IA pour la sécurité, la productivité et l’autonomie industrielles.",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Une IA qui protège, autonomise et élève",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Prévention des collisions",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Notre présence dans le monde",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Une technologie de perception par IA conçue pour reconnaître les personnes avec précision et n’alerter que lorsque c’est nécessaire",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Cette combinaison permet de déclencher des alertes plus pertinentes et de limiter les fausses alertes ainsi que les avertissements inutiles ou intempestifs, afin de protéger les personnes tout en préservant la confiance des opérateurs et la productivité.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Les performances de détection de Blaxtair reposent sur deux capacités complémentaires : une reconnaissance des piétons hautement spécialisée et une localisation précise.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Une fois une personne reconnue, Blaxtair détermine précisément sa position autour de la machine. Le système est conçu pour maintenir cette précision dans des conditions tout-terrain exigeantes, notamment sur terrain irrégulier ou en pente, ainsi que lors de variations d’assiette du véhicule. Il peut alors évaluer le niveau de risque lié à la position du piéton avant de déclencher une alerte.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "S’appuie sur une vaste base de données propriétaire issue de situations industrielles réelles impliquant des piétons",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Détecte les piétons dans différentes postures, notamment debout ou accroupis, y compris lorsqu’ils sont partiellement visibles",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Localise précisément les piétons autour de la machine",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Les performances d’une IA dépendent de la qualité, de la diversité et de la pertinence des données utilisées pour l’entraîner. L’algorithme de détection de piétons de Blaxtair repose sur une vaste base de données propriétaire constituée grâce à environ 20 ans d’expertise en IA industrielle et à l’expérience acquise lors des déploiements sur le terrain.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Détermine précisément où se trouvent les piétons autour de la machine",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Réduisez les fausses alertes grâce à une localisation précise",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Détecter une personne ne suffit pas. Un système efficace de détection de piétons doit aussi déterminer où elle se trouve et si sa position présente un risque réel.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair associe une reconnaissance spécialisée des piétons à une localisation précise. Une fois une personne identifiée, le système détermine sa position par rapport à la machine et aux zones de risque configurables, afin de déterminer si une alerte est nécessaire.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Préserve la fluidité des opérations",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Améliore la productivité opérationnelle",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Des performances fondées sur une base de données industrielles propriétaire",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "La performance d’une IA dépend de la qualité, de la diversité et de la pertinence de ses données d’entraînement. Blaxtair a constitué une vaste base de données propriétaire à partir de plus de 15 ans de déploiements et d’expérience industrielle réelle.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "L’algorithme dispose ainsi de nombreux exemples de personnes, de postures, d’environnements, de machines et de situations opérationnelles que les jeux de données génériques ne peuvent pas reproduire avec la même profondeur industrielle.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Vaste base de données propriétaire issue de situations réelles",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Lorsqu’ils sont connectés à Blaxtair Connect®, les événements de détection deviennent des informations opérationnelles exploitables. Les entreprises gagnent en visibilité sur les risques de collision, identifient les zones à risque récurrentes et mesurent l’impact de leurs actions préventives afin d’améliorer en continu leurs performances opérationnelles.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Hiérarchise les actions préventives",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Mesure l’efficacité des actions de prévention",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Aide à prendre des décisions opérationnelles fondées sur les données",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Un algorithme d’IA spécialisé identifie les piétons grâce à son entraînement sur une vaste base de données propriétaire issue de situations industrielles réelles.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair détermine précisément la position du piéton autour de la machine, y compris sur des terrains difficiles et lors de variations d’assiette du véhicule.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "L’opérateur est averti lorsque la situation exige son attention, ce qui permet de filtrer les alertes inutiles tout en maintenant une protection efficace des piétons.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Système de prévention des collisions avec les obstacles spécifiques - Blaxtair",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair® le système de prévention des collisions avec des obstacles spécifiques",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "La prévention des collisions par IA pour des opérations industrielles plus sûres et plus intelligentes",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Le système Blaxtair de prévention des collisions avec les obstacles s’appuie sur la technologie embarquée de perception par IA pour aider les véhicules industriels à détecter les obstacles fixes et les infrastructures critiques avant qu’une collision ne se produise, réduisant ainsi les dommages matériels et améliorant la sécurité des opérations.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Conçu pour les environnements industriels exigeants, il aide les opérateurs à manœuvrer en toute confiance dans les espaces confinés, tout en protégeant les véhicules, les installations et les actifs critiques.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "PRINCIPALES FONCTIONNALITÉS",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Détectez les obstacles. Prévenez les collisions. Protégez vos opérations.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair utilise une perception par IA propre à chaque application pour reconnaître les infrastructures et les obstacles désignés tout en déterminant précisément leur position par rapport au véhicule. Cela permet d'émettre des avertissements de collision plus pertinents et d'aider les conducteurs à manœuvrer autour des actifs critiques sans interruptions inutiles.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Principales fonctionnalités",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Aider à prévenir les collisions lors des déplacements du véhicule en marche avant comme en marche arrière",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Protéger les infrastructures, les équipements et les actifs industriels",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pour les fabricants (OEM)",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair associe une expertise internationale à un accompagnement local pour aider les OEM, les partenaires et les entreprises industrielles à déployer et à développer leurs technologies d’IA en toute confiance dans plus de 50 pays.",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-checklist",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-checklist",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-chocs",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-chocs",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-zoning",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-zoning",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM) - Blaxtair",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "De l’ingénierie et de l’intégration à l’industrialisation et au déploiement, Blaxtair travaille aux côtés des équipes OEM pour transformer une technologie de perception avancée en solutions fiables et évolutives, prêtes pour les environnements industriels réels.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "La technologie de perception de Blaxtair associe des algorithmes d’IA spécialisés, une vaste base de données industrielles propriétaire, un traitement embarqué et une localisation précise pour offrir aux constructeurs de machines (OEM) une base technologique solide pour concevoir la prochaine génération de machines intelligentes et de plus en plus autonomes.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Plus qu'une technologie. Un partenaire en IA industrielle pour les OEM.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Forte d’environ 20 ans d’expertise en IA industrielle et de collaborations avec des constructeurs de machines (OEM) internationaux tels que Jungheinrich et BOMAG, Blaxtair propose une technologie de perception aboutie, conçue spécifiquement pour les machines industrielles.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Chaque plateforme de machine est différente. Blaxtair travaille directement avec les équipes d’ingénierie des OEM afin d’adapter la technologie de perception à la machine, à son environnement d’exploitation et aux interactions requises avec les systèmes du véhicule.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Nos équipes d’ingénierie et produit travaillent avec les OEM tout au long du cycle de vie de la technologie, du développement initial à l’industrialisation, au déploiement et à l’évolution continue.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair travaille en étroite collaboration avec les équipes d’ingénierie des OEM tout au long du processus d’intégration, en adaptant la technologie à l’architecture de la machine, à l’application et aux exigences de performance.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Nos équipes continuent de travailler avec les partenaires OEM à mesure que les machines, les applications, les réglementations et les capacités de perception évoluent.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Aujourd’hui, Blaxtair travaille déjà avec de grands OEM internationaux tels que Jungheinrich et BOMAG, en intégrant la perception par IA industrielle à de véritables plateformes de machines et en aidant les fabricants à développer des équipements plus sûrs, plus intelligents et de plus en plus autonomes.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Ce que cela apporte aux OEM",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Collaboration éprouvée avec des OEM internationaux",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "La technologie de perception Blaxtair peut accompagner les développements des OEM sur une large gamme de machines mobiles et de véhicules industriels.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Forte d’environ 20 ans d’expertise en IA industrielle et d’une expérience de collaboration avec des OEM internationaux tels que Jungheinrich et BOMAG, Blaxtair propose une base de perception mature, conçue spécifiquement pour les machines industrielles.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Pourquoi les OEM travaillent avec Blaxtair",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborations établies avec de grands OEM internationaux",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie conçue pour une intégration OEM évolutive",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception pour les OEM : questions fréquentes",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "La technologie de perception Blaxtair peut-elle être intégrée directement aux machines des OEM ?",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Oui. Blaxtair travaille avec les équipes d’ingénierie des OEM pour intégrer sa technologie de perception à l’architecture des machines et adapter les interfaces, les stratégies de détection et le comportement du système aux exigences de l’application.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Blaxtair accompagne-t-il les OEM au-delà de l’intégration initiale ?",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Oui. Blaxtair accompagne ses partenaires OEM tout au long du développement, de l’intégration, de la validation, de l’industrialisation, du déploiement et de l’évolution continue de la technologie.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Parler à un expert OEM",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/categories-engins/chargeurs",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/categories-engins/chargeurs",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/categories-engins/pelles",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/categories-engins/pelles",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricants d’équipements d’origine (OEM)",
+    "url": "https://blaxtair.com/categories-engins/autres-engins",
+    "pass": 1
+   },
+   {
+    "quote": "Technologie de perception (OEM)",
+    "url": "https://blaxtair.com/categories-engins/autres-engins",
+    "pass": 1
+   },
+   {
+    "quote": "新しい機能は、OEMと既存設備ユーザーの両方に統合可能なソフトウェアモジュールとして近日中に提供されます",
+    "url": "https://www.actuia.com/jp/news/arcureai-1/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "– Contribue à sécuriser les déplacements du véhicule, en marche avant comme en marche arrière",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Aider à prévenir les collisions lors des déplacements du véhicule en marche avant comme en marche arrière",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Réduisez les temps d'arrêt et les coûts de maintenance",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "– Minimiser les temps d’arrêt imprévus",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-checklist",
+    "pass": 1
+   },
+   {
+    "quote": "Réduisez les temps d’arrêt grâce à une maintenance proactive",
+    "url": "https://blaxtair.com/solutions/blaxtair-checklist",
+    "pass": 1
+   },
+   {
+    "quote": "– Réduire les temps d’arrêt imprévus",
+    "url": "https://blaxtair.com/solutions/blaxtair-checklist",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "pass": 1
+   },
+   {
+    "quote": "Améliorer la vigilance lors des manœuvres en marche avant et arrière",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "pass": 1
+   },
+   {
+    "quote": "Les collisions entre véhicules peuvent entraîner des réparations coûteuses, des arrêts imprévus et des pertes de productivité. Blaxtair Vehicle Detection aide les organisations à réduire ces incidents grâce à une prévention proactive des collisions entre véhicules.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "pass": 1
+   },
+   {
+    "quote": "– Minimiser les arrêts imprévus",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-connect",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-chocs",
+    "pass": 1
+   },
+   {
+    "quote": "– Réduire les temps d’arrêt imprévus",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-chocs",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-zoning",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Engins miniers et de carrière",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Aware Pedestrian Detection",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/categories-engins/chargeurs",
+    "pass": 1
+   },
+   {
+    "quote": "Les changements répétés de direction, notamment lors des phases de chargement et de marche arrière, augmentent le risque de collision.",
+    "url": "https://blaxtair.com/categories-engins/chargeurs",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/categories-engins/pelles",
+    "pass": 1
+   },
+   {
+    "quote": "Travaux publics, tunnels, mines et carrières",
+    "url": "https://blaxtair.com/categories-engins/autres-engins",
+    "pass": 1
+   },
+   {
+    "quote": "Take for example Japan and move forward. Install the smart camera for the security of your employees.",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Take for example Japan and move forward. Install the smart camera for the security of your employees.",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Be part of the distribution network!",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "narrowed down to three, then two, then one: DigDash.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "How was your deployment carried out? How long did it take?",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "solutions owned by large U.S. groups, for example.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-checklist",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-connect",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-chocs",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-zoning",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/categories-engins/chargeurs",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/categories-engins/pelles",
+    "pass": 1
+   },
+   {
+    "quote": "En soumettant ce formulaire, j'accepte que les informations fournies soient utilisées pour répondre à ma demande par e-mail ou par téléphone.",
+    "url": "https://blaxtair.com/categories-engins/autres-engins",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "De l’ingénierie et de l’intégration à l’industrialisation et au déploiement, Blaxtair travaille aux côtés des équipes OEM pour transformer une technologie de perception avancée en solutions fiables et évolutives, prêtes pour les environnements industriels réels.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Développer des machines intelligentes et de plus en plus autonomes exige une technologie de perception capable de fonctionner en dehors d’environnements contrôlés, ainsi qu’un partenaire technologique qui maîtrise la reconnaissance, la localisation, le traitement embarqué, l’intégration dans les machines et l’industrialisation.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Nos équipes d’ingénierie et produit travaillent avec les OEM tout au long du cycle de vie de la technologie, du développement initial à l’industrialisation, au déploiement et à l’évolution continue.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Développer des machines intelligentes et de plus en plus autonomes exige une technologie de perception capable de fonctionner au-delà des environnements contrôlés, ainsi qu’un partenaire technologique qui maîtrise la reconnaissance, la localisation, le traitement embarqué, l’intégration machine et l’industrialisation.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Oui. Blaxtair accompagne ses partenaires OEM tout au long du développement, de l’intégration, de la validation, de l’industrialisation, du déploiement et de l’évolution continue de la technologie.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Que vous développiez une nouvelle plateforme de machine ou que vous ajoutiez une perception avancée à une machine existante, nos équipes peuvent vous aider à définir, intégrer et industrialiser la technologie adaptée à votre application.",
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Conveyor",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "\"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national manufacturer.\"",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Blaxtair® is the only device able to recognize pedestrians! Thanks to a stereoscopic sensor head, specifically developed in order to achieve the highest performances in industrial environment, Blaxtair® detects and locates the obstacles using triangulation. A shape analysis of the obstacles determines whether they are pedestrians or not.",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial & Conveyor",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "for heavy machinery, on-road/off-road, and industrial",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "\"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national manufacturer.\"",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Blaxtair® is the only device able to recognize pedestrians! Thanks to a stereoscopic sensor head, specifically developed in order to achieve the highest performances in industrial environment, Blaxtair® detects and locates the obstacles using triangulation. A shape analysis of the obstacles determines whether they are pedestrians or not.",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "OKO Puncture Free eliminates puncture by sealing them the moment they happen. OKO is specially formulated to provide long-term puncture protection for industrial, agricultural, commercial and military vehicles.",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "about hardware and network operators, etc.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "more detailed information on the safety of their industrial sites​",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "BLAXTAIR is taking Japan by storm and setting news standards",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "\"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national manufacturer.\"",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "source: http://arcure.net/blog/en/blaxtair-is-taking-japan-by-storm-and-setting-new-standards/",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Take for example Japan and move forward. Install the smart camera for the security of your employees.",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "BLAXTAIR is taking Japan by storm and setting news standards",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "\"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national manufacturer.\"",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "source: http://arcure.net/blog/en/blaxtair-is-taking-japan-by-storm-and-setting-new-standards/",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Take for example Japan and move forward. Install the smart camera for the security of your employees.",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ARCURE® Pioneers in AI & smart 3D vision - Blaxtair — Explore Blaxtair-Arcure’s vision for AI-powered perception and how it is shaping safer, smarter, and more productive industrial operations.",
+    "url": "https://blaxtair.com/en/about-arcure",
+    "pass": 3
+   },
+   {
+    "quote": "Pioneers of AI-based solutions to improve safety - Blaxtair — Thanks to cutting-edge AI, Blaxtair has revolutionized the protection of people and overall safety in industry using smart AI detection.",
+    "url": "https://blaxtair.com/en",
+    "pass": 3
+   },
+   {
+    "quote": "BLAXTAIR is taking Japan by storm and setting news standards — Blaxtair® is the only device able to recognize pedestrians! Thanks to a stereoscopic sensor head, specifically developed in order to achieve the highest performances in industrial environment, Blaxtair® detects and locates the obstacles using triangulation.",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Arcureは産業安全性を向上させるためにコンテキストAIに注力 — ActuIA — Jun 12, 2025 · 企業導入 Arcureは産業安全性を向上させるためにコンテキストAIに注力 Arcureは、Embedded Vision Summit 2025でBlaxtairシステムにおける拡張知覚機能を発表しました。",
+    "url": "https://www.actuia.com/jp/news/arcureai-1/",
+    "pass": 3
+   },
+   {
+    "quote": "3. Installation manual | Blaxtair University — 3. Installation manual For Blaxtair University members, please access the document with this link:",
+    "url": "https://doc.blaxtair.com/en/bxt-3/Working-version/3-installation-manual",
+    "pass": 3
+   },
+   {
+    "quote": "ARCURE BLAXTAIR - LinkedIn — ARCURE BLAXTAIR Appliances, Electrical, and Electronics Manufacturing Your AI perception partner for safer, more productive and increasingly autonomous industrial machines.",
+    "url": "https://www.linkedin.com/company/arcure",
+    "pass": 3
+   },
+   {
+    "quote": "ARCURE BLAXTAIR - YouTube — YOUR AI PERCEPTION PARTNER Blaxtair helps industrial machines understand their surroundings to protect people, improve productivity and support greater autonomy. We work with OEMs, partners and ...",
+    "url": "https://www.youtube.com/channel/UCbVJ7bnV6QTbfbKwxKPhbAg",
+    "pass": 3
+   },
+   {
+    "quote": "Blaxtair University — Blaxtair University ... HOME_PAGE",
+    "url": "https://doc.blaxtair.com/",
+    "pass": 3
+   },
+   {
+    "quote": "BLAXTAIR is taking Japan by storm and setting news standards — A distribution network across Canada and United States \"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national manufacturer.",
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "BLAXTAIR is taking Japan by storm and setting news standards — News BLAXTAIR is taking Japan by storm and setting news standards \"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national ma",
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Customer testimonials for our products - Blaxtair — Customer testimonials from Blaxtair clients after using our artificial intelligence products to enhance safety in industrial environments.",
+    "url": "https://blaxtair.com/en/solutions/customer-testimonials",
+    "pass": 3
+   },
+   {
+    "quote": "Arcure : Strengthen industrial security thanks to dataviz — The company Arcure , specialized in industrial safety , has been developing the Blaxtair perimeter protection system for over ten years. This technology, which can be fitted to all types of works machinery and industrial vehicles, is designed to prevent accidents. It detects nearby obstacles and pedestrians, and warns the driver (or even ",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Arcure - CEA-List — Arcure: a small company with international ambitions Following on from the success of Blaxtair, Arcure developed a robust, high-resolution 3D sensor for industrial applications. Omega, released in 2018, is designed to be used in difficult working environments, and is ideal for robotic vision, object detection, and piloting applications, among ...",
+    "url": "https://list.cea.fr/en/success/arcure-a-3d-pedestrian-proximity-detection-camera-for-industrial-vehicles/",
+    "pass": 3
+   },
+   {
+    "quote": "Arcure Blaxtair Review 2026: The AI Camera That Watches the ... — Oct 13, 2026 · Arcure Blaxtair review 2026: the embedded AI camera that detects and locates pedestrians in real time around heavy equipment, in any posture, with no tags.",
+    "url": "https://testedintelligence.com/blaxtair-review/",
+    "pass": 3
+   },
+   {
+    "quote": "ARCURE Blaxtair - Overview, News & Similar companies ... — View ARCURE Blaxtair (www.blaxtair.com) location in Ile-de-France, France , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/arcure-blaxtair/449669386",
+    "pass": 3
+   },
+   {
+    "quote": "ARCURE - 2026 Company Profile, Team & Funding - TracxnBlaxtair - 2026 Company Profile, Team, Funding & Competitors ...Arcure - Overview, News & Similar companies | ZoomInfo.comARCURE BLAXTAIR Information - RocketReachARCURE BLAXTAIR - Crunchbase Company Profile & FundingArcure 2026 Company Profile: Stock Performance & Earnings ... — Mar 2, 2026 · ARCURE is a developer of smart sensors for industri",
+    "url": "https://tracxn.com/d/companies/arcure/__B8CaPLShdp7x9V3IXCUwG8ajzKybHgNhdysM4EPHGqQ",
+    "pass": 3
+   },
+   {
+    "quote": "Blaxtair - 2026 Company Profile, Team, Funding & Competitors ... — Aug 25, 2026 · Blaxtair - About the company Blaxtair is a public company based in Pantin (France), founded in 2009 by Patrick Mansuy. It operates as a Blaxtair is a specialist in 3D vision and embedded artificial intelligence for industrial applications. The company has 20 active competitors, including 2 funded and 5 that have exit",
+    "url": "https://tracxn.com/d/companies/blaxtair/__vt-bFfNoUVb96svkfQhpjFjgUFYGB-XKBOhqJYU-bgY",
+    "pass": 3
+   },
+   {
+    "quote": "Arcure - Overview, News & Similar companies | ZoomInfo.com — View Arcure (www.arcure.net) location in Ile-de-France, France , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/arcure-sa/346640369",
+    "pass": 3
+   },
+   {
+    "quote": "ARCURE BLAXTAIR Information - RocketReachARCURE BLAXTAIR - Crunchbase Company Profile & FundingArcure 2026 Company Profile: Stock Performance & Earnings ... — ARCURE BLAXTAIR is an Appliances, Electrical, and Electronics Manufacturing, Office Products, and Industrial company located in Pantin, Wallis and Futuna with $16.3 million in revenue and 72 employees. Find top employees, contact details and",
+    "url": "https://rocketreach.co/arcure-blaxtair-profile_b5c8fe74f42e3646",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Arcure Blaxtair (@Blaxtair) / Posts / X Jun 7, 2015 · Arcure - Résultats 2025 et Perspectives Stratégiques - Conférence... Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+    "url": "https://x.com/blaxtair",
+    "pass": 3
+   },
+   {
+    "quote": "Arcure Blaxtair Jun 1, 2021 · Arcure Blaxtair (@Blaxtair). Notre partenaire @Veolia nous a invité sur son stand à @VivaTech Paris du 16 au 19 Juin. Rejoignez nous Hall1 stand J10 pour découvrir notre démo #Blaxtair. #VivaTech #Innovation #ArtificialIntelligence",
+    "url": "https://x.com/Blaxtair/status/1399763750765346820",
+    "pass": 3
+   },
+   {
+    "quote": "Uni Material Handling (@HandlingUni) / X Fitting Blaxtair ARCURE to your machinery will drastically reduce the base of your Bird's pyramid with the result being a lowered pyramid and the chances of a fatality reduced.",
+    "url": "https://x.com/handlinguni",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ARCURE BLAXTAIR - LinkedIn ARCURE BLAXTAIR Appliances, Electrical, and Electronics Manufacturing Your AI perception partner for safer, more productive and increasingly autonomous industrial machines.",
+    "url": "https://www.linkedin.com/company/arcure",
+    "pass": 3
+   },
+   {
+    "quote": "Franck GAYRAUD - CEO & Co-Founder at ARCURE BLAXTAIR ...Fabrice Aubertin - ARCURE BLAXTAIR | LinkedInSabri Bayoudh - ARCURE BLAXTAIR | LinkedInJorge De Juan Baguda - ARCURE BLAXTAIR | LinkedInvianney jeanselme - ARCURE BLAXTAIR | LinkedInDid you know that you could access your Blaxtair ARCURE ... For more than fifteen years, as Co-Founder and CEO of ARCURE BLAXTAIR, I’ve devoted myself to transfor",
+    "url": "https://www.linkedin.com/in/franck-gayraud-54516312",
+    "pass": 3
+   },
+   {
+    "quote": "Fabrice Aubertin - ARCURE BLAXTAIR | LinkedInSabri Bayoudh - ARCURE BLAXTAIR | LinkedInJorge De Juan Baguda - ARCURE BLAXTAIR | LinkedInvianney jeanselme - ARCURE BLAXTAIR | LinkedInDid you know that you could access your Blaxtair ARCURE ... I lead Blaxtair’s global OEM business, helping machine manufacturers integrate… · Expérience : ARCURE BLAXTAIR · Formation : RWTH Aachen University · Lieu : F",
+    "url": "https://fr.linkedin.com/in/fabrice-aubertin-95172850",
+    "pass": 3
+   },
+   {
+    "quote": "Sabri Bayoudh - ARCURE BLAXTAIR | LinkedIn I connect technology, strategy and execution to turn AI innovation into practical… · Experiencia: ARCURE BLAXTAIR · Educación: HEC Paris · Ubicación: Barcelona · Más de 500 contactos en LinkedIn. Ver el perfil de Sabri Bayoudh en LinkedIn, una red profesional de más de 1.000 millones de miembros.",
+    "url": "https://es.linkedin.com/in/sabribayoudh",
+    "pass": 3
+   },
+   {
+    "quote": "Franck GAYRAUD - CEO & Co-Founder at ARCURE BLAXTAIR ...Franck Gayraud - CEO and Founder @ ARCURE BLAXTAIR ...Arcure Certifications | Blaxtair UniversityARCURE BLAXTAIR - LinkedInARCURE BLAXTAIR Management Team | Org Chart - RocketReach For more than fifteen years, as Co-Founder and CEO of ARCURE BLAXTAIR, I’ve devoted myself to transforming artificial intelligence into something profoundly human ",
+    "url": "https://www.linkedin.com/in/franck-gayraud-54516312",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ARCURE | Pantin - FacebookLinde Partner: ARCURE BLAXTAIR | Linde MH & Arcure ... - FacebookFacebook - log in or sign upARCURE - Blaxtair : Robust and Accurate by design. | FacebookHowever, the ARCURE BLAXTAIR pedestrian proximity detection ...ARCURE - FacebookARCURE - BLAXTAIR est désormais distribué au Japon par ... Apr 30, 2021 · Blaxtair ARCURE provides sweeper operators with usefull safety sup",
+    "url": "https://www.facebook.com/profile.php/?id=100063029599298",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Partner: ARCURE BLAXTAIR | Linde MH & Arcure ... - Facebook Linde MH & Arcure Blaxtair: stronger through collaboration. Artificial intelligence (AI) is going to play an ever bigger part in the world of...",
+    "url": "https://www.facebook.com/LindeMH/videos/linde-partner-arcure-blaxtair/1820618414690040/",
+    "pass": 3
+   },
+   {
+    "quote": "ARCURE - Blaxtair : Robust and Accurate by design. | Facebook Nov 8, 2018 · Blaxtair : Robust and Accurate by design. Blaxtair Arcure a eu l’honneur d’intervenir dans l'émission Ecosystème par la voix de son Président Patrick Mansuy en compagnie de Sébastien Magenties de Renault Trucks Merci à l’équipe de B Smart TV et Thomas Hugues pour leur accueil !",
+    "url": "https://www.facebook.com/100063029599298/posts/blaxtair-robust-and-accurate-by-design/2173113946046680/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://blaxtair.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-pietons",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-obstacles-specifiques",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-checklist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-vehicules",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-connect",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-detection-chocs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-zoning",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/solutions/blaxtair-perception-intelligente-embarquee-pour-votre-application",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/categories-engins/chargeurs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/categories-engins/pelles",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blaxtair.com/categories-engins/autres-engins",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.actuia.com/jp/news/arcureai-1/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/arcure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCbVJ7bnV6QTbfbKwxKPhbAg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://list.cea.fr/en/success/arcure-a-3d-pedestrian-proximity-detection-camera-for-industrial-vehicles/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.wiz.io/Japanese/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/arcure-blaxtair/449669386",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/arcure/__B8CaPLShdp7x9V3IXCUwG8ajzKybHgNhdysM4EPHGqQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tracxn.com/d/companies/blaxtair/__vt-bFfNoUVb96svkfQhpjFjgUFYGB-XKBOhqJYU-bgY",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.zoominfo.com/c/arcure-sa/346640369",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/blaxtair",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Blaxtair/status/1399763750765346820",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/handlinguni",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/arcure",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/franck-gayraud-54516312",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/in/fabrice-aubertin-95172850",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/sabribayoudh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100063029599298",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LindeMH/videos/linde-partner-arcure-blaxtair/1820618414690040/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100063029599298/posts/blaxtair-robust-and-accurate-by-design/2173113946046680/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/franck-gayraud-54516312",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/blaxtair",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Blaxtair (Arcure) 日本 導入",
+   "results": [
+    "https://blaxtair.com/en/about-arcure",
+    "https://blaxtair.com/en",
+    "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "https://www.actuia.com/jp/news/arcureai-1/",
+    "https://doc.blaxtair.com/en/bxt-3/Working-version/3-installation-manual",
+    "https://www.eureka-sol.com/products/blaxtair",
+    "https://drone-journal.impress.co.jp/docs/news/1188644.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blaxtair (Arcure) 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://blaxtair.com/en",
+    "https://blaxtair.com/en/about-arcure",
+    "https://www.linkedin.com/company/arcure",
+    "https://www.youtube.com/channel/UCbVJ7bnV6QTbfbKwxKPhbAg",
+    "https://doc.blaxtair.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blaxtair (Arcure) Japan",
+   "results": [
+    "https://blaxtair.com/en",
+    "https://blaxtair.com/en/about-arcure",
+    "https://www.groupealltech.com/EN/31-news/452-blaxtair-japan",
+    "https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan",
+    "https://www.linkedin.com/company/arcure",
+    "https://www.youtube.com/channel/UCbVJ7bnV6QTbfbKwxKPhbAg",
+    "https://arcure.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blaxtair (Arcure) manufacturing customer case study",
+   "results": [
+    "https://blaxtair.com/en/solutions/customer-testimonials",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/digdash_arcure_798816.pdf",
+    "https://blaxtair.com/en",
+    "https://list.cea.fr/en/success/arcure-a-3d-pedestrian-proximity-detection-camera-for-industrial-vehicles/",
+    "https://testedintelligence.com/blaxtair-review/",
+    "https://www.linkedin.com/posts/arcure_westconnex-m4-m5-link-tunnels-case-study-activity-6931867144615841792-gdOB",
+    "https://doc.blaxtair.com/en/bxto/Working-version/5-1-1-customer-support"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blaxtair (Arcure) white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.wiz.io/",
+    "https://partners.spectrum.com/",
+    "https://partner.vw.com/partner",
+    "https://www.teachable.com/partners",
+    "https://upcloud.com/partner-program/",
+    "https://portal.americavoice.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blaxtair (Arcure) founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/arcure-blaxtair/449669386",
+    "https://tracxn.com/d/companies/arcure/__B8CaPLShdp7x9V3IXCUwG8ajzKybHgNhdysM4EPHGqQ",
+    "https://tracxn.com/d/companies/blaxtair/__vt-bFfNoUVb96svkfQhpjFjgUFYGB-XKBOhqJYU-bgY",
+    "https://www.zoominfo.com/c/arcure-sa/346640369",
+    "https://rocketreach.co/arcure-blaxtair-profile_b5c8fe74f42e3646",
+    "https://www.crunchbase.com/organization/arcure-blaxtair",
+    "https://pitchbook.com/profiles/company/106840-09"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Blaxtair (Arcure)",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/hirokimiyano",
+    "https://note.com/winracingclub",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Blaxtair (Arcure)",
+   "results": [
+    "https://x.com/blaxtair",
+    "https://x.com/Blaxtair/status/1399763750765346820",
+    "https://x.com/",
+    "https://x.com/handlinguni",
+    "https://x.com/franckgayraud",
+    "https://x.com/CarelBrendel/status/2116194262874312870",
+    "https://x.com/leskiewiczrafa/status/2116339195237290425",
+    "https://x.com/SanderSassen/status/2118368959086883175"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com Blaxtair (Arcure)",
+   "results": [
+    "https://www.linkedin.com/company/arcure",
+    "https://www.linkedin.com/in/franck-gayraud-54516312",
+    "https://fr.linkedin.com/in/fabrice-aubertin-95172850",
+    "https://es.linkedin.com/in/sabribayoudh",
+    "https://es.linkedin.com/in/jorgedejuanbaguda",
+    "https://fr.linkedin.com/in/vianneyjeanselme/fr",
+    "https://uk.linkedin.com/posts/arcure_did-you-know-that-you-could-access-your-blaxtair-activity-7026567016002052096-noGu"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Blaxtair (Arcure)",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=100063029599298",
+    "https://www.facebook.com/LindeMH/videos/linde-partner-arcure-blaxtair/1820618414690040/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/100063029599298/posts/blaxtair-robust-and-accurate-by-design/2173113946046680/",
+    "https://www.facebook.com/ExpertTrainersAcademy/videos/however-the-arcure-blaxtair-pedestrian-proximity-detection-solution-for-industri/327532599593612/",
+    "https://www.facebook.com/pages/ARCURE/290392410985519/",
+    "https://www.facebook.com/290392410985519/posts/blaxtair-est-désormais-distribué-au-japon-par-notre-partenaire-exclusif-komatsu-/969168589774561/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blaxtair (Arcure) note 社長",
+   "results": [
+    "https://blaxtair.com/en",
+    "https://blaxtair.com/en/about-arcure",
+    "https://www.linkedin.com/in/franck-gayraud-54516312",
+    "https://www.crunchbase.com/person/franck-gayraud",
+    "https://doc.blaxtair.com/en/blaxtair-university/Working-version",
+    "https://www.linkedin.com/company/arcure",
+    "https://rocketreach.co/arcure-blaxtair-management_b5c8fe74f42e3646"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Blaxtair (Arcure) X 投稿",
+   "results": [
+    "https://x.com/blaxtair",
+    "https://blaxtair.com/en",
+    "https://www.instagram.com/blaxtair/",
+    "https://blaxtair.com/en/contact",
+    "https://doc.blaxtair.com/en/bxt-3/Working-version/2-user-manual",
+    "https://doc.blaxtair.com/en/bxto/Working-version/setting-up-an-mr120a-configuration",
+    "https://arcure.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

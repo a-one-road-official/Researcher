@@ -1,0 +1,2094 @@
+{
+ "name": "SBI",
+ "aliases": [],
+ "context": "旧営業リスト｜steel・Ni基・Ti・Al等の溶融接合可能材。個別認定範囲は照会 × プラズマDED、ワイヤ／粉末供給｜未接触",
+ "researched_at": "2026-12-03T08:09:53.719573+00:00",
+ "official_url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The M3DP stands for Metal 3D Printer and is designed to process parts",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "To protect the M3DP from harsh workshop conditions the frame and the shell of the system are made of stainless steel and are visually enhanced by a design cover.",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "For working with oxygen & moisture sensible materials – i.e. titanium - the M3DP can be upgraded by an airtight roof construction. With that option the air inside the complete work-volume can be purged and replaced by an inert gas like argon which excludes oxidation processes.",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "The system is flooded with inert gas through the floor and is designed in such a way that only a small amount of turbulence occurs in order to make the filling process as efficient as possible.",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "The printing process is continuously monitored, for example, the arc and the melting bath are detected by a camera and linked to the most important process parameters such as arc current and voltage. At a later time, the process can be analyzed and optimized based on it.",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to steels, the M3DP's range of materials to be processed is also nickel base alloys, copper, aluminium & titanium.",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "3D manufacturing by additive processes. CAPRICORN is our software solution for CAD file optimization, slizing and path planning.",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "Read more on Additive Manufacturing Products",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "PR：Carbon EXは、カーボンニュートラルに貢献する排出権/排出量取引所です",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "PR：新規のお客さま限定！SBI新生銀行のスタートアップ円定期預金",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "[Audio Streaming (Briefing of SBI Holdings Financial Results) and English presentation material] SBI Holdings, Inc. Financial Results For the Six-month Period Ended September 30, 2026 (Fiscal Year Ending March 31, 2027)",
+    "url": "https://www.sbigroup.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "[Audio Streaming (Briefing of SBI Holdings Financial Results) and English presentation material] SBI Holdings, Inc. Financial Results for the Three-month Period Ended June 30, 2026 (Fiscal Year Ending March 31, 2027)",
+    "url": "https://www.sbigroup.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Holdings, Inc. (8473.T) Stock Price, News, Quote & History - Yahoo Finance",
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Value/Revenue",
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Value/EBITDA",
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Profitability and Income Statement",
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "pass": 3
+   },
+   {
+    "quote": "How strategic territory redesign and sales optimization unlocked $50M+ in incremental revenue and improved productivity by 35%.",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "\"SBI brought analytical rigor that transformed our market coverage approach.\"",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "As a rollup of three companies, Enlyte was facing challenges in driving growth through its varied GTM approach. Signific...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context The analytics and data science software market faces intense competitive pressure as organizations acce...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Cloud Solutions Provider — 9% Churn Reduction Through Strategic Organizational Realignment",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context Cloud solution SaaS providers face mounting pressure to demonstrate sustainable growth while managing i...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context Supply chain management software providers face mounting pressure to optimize sales performance while s...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context Software companies serving nonprofits and educational institutions face unique challenges in scaling re...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context The property and casualty insurance industry operates through complex ecosystems requiring specialized ...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context The healthcare IT sector faces mounting pressure from regulatory changes, digital transformation demand...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Restaurant Technologies — Predictable, Profitable Growth Through Commercial Operations",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context The restaurant services industry operates on route-based distribution models where profitability depend...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context The telecommunications industry faces mounting pressure to modernize legacy infrastructure while accele...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "TIBCO — Getting Back to Growth in Enterprise Software",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context Enterprise software firms racing to subscription models often stumble on execution. Rapid acquisitions ...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Learn About our Approach",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing customer case study videos",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "A collection of case study videos showcasing how our customers use their additive manufacturing systems and the applications in which they are applied:",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Case study video featuring INEOS TEAM UK T5 Mast Ball.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw is INEOS TEAM UK’s official precision measurement and additive manufacturing partner and has helped the team to optimise the design and manufacture of parts, such as the mast step, a structural component for the team's test boat.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering company Renishaw is working with new mountain bike brand Atherton Bikes to produce additively manufactured titanium lugs for the company's bike frames. The new brand was launched in January by the Atherton siblings, Gee, Rachel and Dan and co-founded by Piers Linney of Dragons' Den fame.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "The introductory bike range will be manufactured from carbon fibre tubing and lugs produced on a Renishaw multi-laser high productivity RenAM 500Q metal additive manufacturing (AM) system.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, worked with engine manufacturing company Cobra Aero to optimise its design processes for aircraft and motorcycle engines. After working with Renishaw to develop new manufacturing processes, Cobra Aero invested in the AM 400 system to increase its additive manufacturing (AM) capabilities.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "To optimise the design of its engine cylinders for motorcycles and aircrafts, Cobra Aero worked with Renishaw to gain expertise in AM. The company visited a Renishaw Additive Manufacturing Solutions Centre and collaborated with Renishaw engineers to use AM to improve the design of a cylinder for an unmanned aerial vehicle (UAV).",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Using AM technology allowed Cobra Aero to design a lattice structure to increase airflow easily and also allowed them to produce one solid, lightweight part.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering technologies company, Renishaw, recently collaborated with Domin Fluid Power to help the company maximise productivity when designing and manufacturing direct drive valves. Using metal additive manufacturing (AM) techniques, the company can now manufacture smaller, more efficient drives and reduce cycle times from five and a half hours to just one.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Domin collaborated with Renishaw to develop a new, stable, state-of-the-art technology suite for the fluid power sector. The company visited Renishaw's AM Solutions Centre in Stone, Staffordshire, UK, to develop their understanding of AM and understand how the technology could help them to produce highly efficient drives for customers.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering company, Renishaw, collaborated with two innovative technology companies to demonstrate the capability of metal additive manufacturing (AM) technology to produce lightweight titanium spinal implants that mimic the mechanical properties of bone.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Knust-Godwin is a precision machining company located in Katy, Texas. It specializes in large, complex parts for oil field instrumentation.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Watch the case study video to find out more about Knust-Godwins expanding AM capacity to handle not only research and development, but serial production as well.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "To strengthen the metal additive manufacturing (AM) industry, global engineering company Renishaw has collaborated with Sandvik Additive Manufacturing to supply the company with high productivity multi-laser RenAM 500Q systems, which will substantially increase Sandvik's printing capacity.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Working with ongoing support from Renishaw, the investment will complement Sandvik's existing printing technologies and strengthen its position in the growing additive manufacturing market. The two companies also intend to collaborate in areas like materials development, AM process technologies and post-processing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge uses Renishaw's additive manufacturing systems and software to help select a future-proof additive manufacturing system for flexible, high-quality end-use part production.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "TransFIORmers Moto2™ team benefit from metal a 3D printing technology",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Race winning Moto2 team TransFIORmers is using cutting edge additive manufacturing (metal 3D printing) technology in an unconventional front suspension system to gain a significant competitive advantage.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "See how pre-planned processes created a perfectly fitting implant with excellent surgical results.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Technical Leader Dr. Finlay Evans and his team raced to innovate special digital position sensors (encoders) for the Land Rover BAR race yacht. The solution enables the helmsman and crew to race the yacht with precise wing and rudder feedback whilst enabling the capture of high-quality performance data during development and training.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "White-Label Reseller Programs: 2026 Comparison for Agencies | Trillet Blog",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Every white-label reseller program sells the same promise: your brand on the software, strong margins, recurring revenue, live by the weekend. I believed that promise too, back when I ran my own agency, before I joined Trillet. The promise is easy to make. The real difference sits underneath it, in the part you only meet once a client is live under your name.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "What is a white-label reseller program?",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "A white-label reseller program lets you sell a vendor's product under your own brand. You buy access at a wholesale rate, put your name and domain on it, set the retail price, and own the client relationship. The vendor stays invisible and runs the platform. You keep the margin for as long as the client stays.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "It is worth separating from the deals vendors often lump in with it. A reseller sells the vendor's product for a cut, often with that brand still visible. A referral partner passes leads for a fee and does not deliver the service. An OEM embeds the vendor's technology inside its own product. White-label sits closest to owning the offer the client sees.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand, domain, and retail price on the vendor's product",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "A margin on the vendor's product, often with its brand still visible",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "M3DP industrial line 🔴 SBI GmbH",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "The additive manufacturing system of SBI - the M3DP",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "3D manufacturing by additive processes. CAPRICORN is our software solution for CAD file optimization, slizing and path planning.",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "Read more on Additive Manufacturing Products",
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial & Manufacturing",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Enlyte Case Study Migration",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Consulting Services Case Study Migration",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Incentivizing Competitve Growth Case Study",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "BlueYonder Case Study",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context The manufacturing ERP market demands sophisticated partner ecosystems to reach diverse global customers...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing customer case study videos",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "A collection of case study videos showcasing how our customers use their additive manufacturing systems and the applications in which they are applied:",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "INEOS TEAM UK innovates structural components with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Case study video featuring INEOS TEAM UK T5 Mast Ball.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw is INEOS TEAM UK’s official precision measurement and additive manufacturing partner and has helped the team to optimise the design and manufacture of parts, such as the mast step, a structural component for the team's test boat.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Brunel University race ahead with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Atherton Bikes accelerates with additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "The introductory bike range will be manufactured from carbon fibre tubing and lugs produced on a Renishaw multi-laser high productivity RenAM 500Q metal additive manufacturing (AM) system.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Metal additive manufacturing for UAV engine design optimisation",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, worked with engine manufacturing company Cobra Aero to optimise its design processes for aircraft and motorcycle engines. After working with Renishaw to develop new manufacturing processes, Cobra Aero invested in the AM 400 system to increase its additive manufacturing (AM) capabilities.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "To optimise the design of its engine cylinders for motorcycles and aircrafts, Cobra Aero worked with Renishaw to gain expertise in AM. The company visited a Renishaw Additive Manufacturing Solutions Centre and collaborated with Renishaw engineers to use AM to improve the design of a cylinder for an unmanned aerial vehicle (UAV).",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering technologies company, Renishaw, recently collaborated with Domin Fluid Power to help the company maximise productivity when designing and manufacturing direct drive valves. Using metal additive manufacturing (AM) techniques, the company can now manufacture smaller, more efficient drives and reduce cycle times from five and a half hours to just one.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlining additive manufacturing for spinal implants",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Global engineering company, Renishaw, collaborated with two innovative technology companies to demonstrate the capability of metal additive manufacturing (AM) technology to produce lightweight titanium spinal implants that mimic the mechanical properties of bone.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing in the oil and gas industry - A case study",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Watch the case study video to find out more about Knust-Godwins expanding AM capacity to handle not only research and development, but serial production as well.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Powering the future of metal additive manufacturing at Sandvik",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "To strengthen the metal additive manufacturing (AM) industry, global engineering company Renishaw has collaborated with Sandvik Additive Manufacturing to supply the company with high productivity multi-laser RenAM 500Q systems, which will substantially increase Sandvik's printing capacity.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Working with ongoing support from Renishaw, the investment will complement Sandvik's existing printing technologies and strengthen its position in the growing additive manufacturing market. The two companies also intend to collaborate in areas like materials development, AM process technologies and post-processing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge ventures out into metal additive manufacturing",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "3D Metalforge uses Renishaw's additive manufacturing systems and software to help select a future-proof additive manufacturing system for flexible, high-quality end-use part production.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Additively manufacturing titanium watch straps",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Additively manufacturing the world's fastest velocipede",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Find out how a group of Engineering students at the University of Liverpool have been using metal additive manufacturing to help build a hand cycle in an attempt to break the land speed record at Battle Mountain in Nevada, USA.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": "Frazer Nash demonstrate a revolutionary way of speeding up the assembly of aircraft using metal additive manufacturing.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "pass": 3
+   },
+   {
+    "quote": ", B1/I-1 Mohan Cooperative Industrial Area, Mathura Road New Delhi 110 044: SAGE Publications Pvt Ltd, pp.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "Artificial Limbs Manufacturing Corporation of India",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "Central Railside Warehouse Company",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "United Industrial Bank",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Policy Resolution of 1956",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "• Why Bihar is STILL POOR? Economic Case Study",
+    "url": "https://www.youtube.com/watch?v=QbW_wLDgdlY",
+    "pass": 3
+   },
+   {
+    "quote": "Odisha Economic Case Study -",
+    "url": "https://www.youtube.com/watch?v=QbW_wLDgdlY",
+    "pass": 3
+   },
+   {
+    "quote": "India Tourism Case Study -",
+    "url": "https://www.youtube.com/watch?v=QbW_wLDgdlY",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "SBIグループ、日本の金融グループとして初めて、Anthropicと共同でAIトランスフォーメーションを全面推進(SBIホールディングス)｜ニュースリリース｜SBIホールディングス",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "SBIグループ、日本の金融グループとして初めて、",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "SBIホールディングス株式会社（本社：東京都港区、代表取締役会長兼社長：北尾 吉孝、以下「当社」）は、米Anthropic PBC（以下「Anthropic」）との間で、日本の金融グループとして初めて、生成AIプラットフォーム「Claude」を活用した全社的なAIトランスフォーメーション（AX）を推進することに合意いたしましたので、お知らせいたします",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、日本の金融規制に準拠することを前提に、堅牢なサイバーセキュリティおよび業務要件に適合したAIエージェントの共同開発を推進してまいります",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "なおその実装にあたっては、当社の持分法適用会社である株式会社Ridge-i（本社：東京都千代田区、代表取締役社長：柳原 尚史、以下「Ridge-i」）を中核に、SBIグループ横断でのエンジニアリング体制を構築して、開発・運用を進めます",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "そのために、まずはRidge-iとSBI証券が開発中の生成AIチャットサービスを対象に、Anthropicの最新セキュリティ技術「Claude Security」の導入に向けて、日本の金融機関として初めて共同検証を実施します",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "(3) 日本金融市場へのAIアクセス基盤およびAIエージェントの共同実験",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "SBIグループがすでに保有している、日本の金融市場への網羅的なアクセスと知見、データアセットと、Anthropicが開発中の金融知識に関するAIエージェントサービスを組み合わせることで、Claudeから日本の金融市場・金融商品の情報および決済基盤にアクセスするための共同実験を実施します",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "この実験により、SBIグループはClaudeを通じた日本の金融市場へのアクセス基盤を構築し、SBIグループが目指すグローバル金融コンシェルジュサービスをいち早く実現します",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社グループとAnthropicからの強力な支援、Ridge-iによる実装・推進が加わることで、日本の金融グループとしては類例のないスピードと品質で、生成AIおよびAIエージェントの社会実装を進めてまいります",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "【Anthropic Japan 代表執行役 社長 東條 英俊】",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "長年にわたり日本の金融サービスを牽引してこられたSBIグループの皆様と、安全で責任あるAIの社会実装に向けて協働できることを大変嬉しく思います",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の金融業界、さらには社会全体に貢献できるよう、引き続き取り組んでまいります",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "「SBIグループとAnthropicという、規模・技術力ともに強力なパートナーと共に、日本の金融へのAI実装を牽引できることを光栄に思います",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "生成AIとAIエージェントが金融サービスの根幹を変えようとしている今、この三者の連携が、日本の金融AXにおけるひとつのモデルとなることを目指します",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "【群馬】東和銀行､SBIの勘定系システム導入 29年の稼働目指す - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOCC3025V0Q5A031C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://www.nikkei.com/article/DGXZQOCC3025V0Q5A031C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "世界が恋した日本の広告 「SATO 2531」（2025年）",
+    "url": "https://www.nikkei.com/article/DGXZQOCC3025V0Q5A031C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "※代理店内にて複数台の利用設定を希望する場合",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "代理店代表者が証明書ファイルを共有ファルダ―へ保存し、各自のPCへ保存・インストールする",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "代理店代表者とは、当社案内メールを受信した者",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "①代理店代表者が『SBI日本少額短期保険_新デジタル証明書』のフォルダーを作成する",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "③代理店代表者はご自身のパソコンにデジタル証明書をマニュアルに沿ってインストールする",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "⑥⑤で作成した『SBI日本少額短期保険_新デジタル証明書』を共有フォルダー（クラウドサービス）",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "下記、SBI日本少額短期保険株式会社へお問い合わせ",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、「タイムゾーン」で「(UTC+09:00 大阪、札幌、東京」が選択されている",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "②「名前」の入力欄に「Nico - SBI日本少額短期保険株式会社」と入力する",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Chilizとの日本国内でのファントークン導入に向けた共同検討に関する基本合意のお知らせ | 東京ヴェルディ / Tokyo Verdy",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Chilizとの日本国内でのファントークン導入に向けた共同検討に関する基本合意のお知らせ",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "このたび、東京ヴェルディは、SBIホールディングスの連結子会社であるSBIデジタルアセットホールディングスとChiliz Groupとの合弁会社であるSBI Chiliz株式会社（本社：東京都港区、代表取締役社長：小田玄紀、以下『SBI Chiliz』）と、日本でのファントークン導入に向けた共同検討に関する基本合意書（MOU）を締結しましたので、お知らせします",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "なお、SBI Chilizが日本のＪリーグ所属クラブと共同検討に関する基本合意書を締結するのは今回が初めてとなります",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "東京ヴェルディとSBI Chilizは本基本合意に基づき、日本国内におけるファントークンの活用に向けて、ファン投票・デジタル特典・参加報酬といった、ファントークンならではのメリットをファンに体験してもらうためのイベントや、学習コンテンツの企画などを共同検討していきます",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "同時に、日本の法律を遵守した形でのファントークン導入に向けた、運用体制や技術、コンプライアンスに関する枠組み整備の研究も進めていきます",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "その日本第一弾として東京ヴェルディとのパートナーシップ構築を発表できることを嬉しく思います",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "Chilizの持つグローバルでのノウハウ、そしてSBIグループのWeb3領域の知見を活かして日本のスポーツ市場をより活性化させていきます！」",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "「イノベーションとファン文化の分野において、日本は世界でも最も重要な市場の一つです",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "教育、明確なユースケース、そしてコンプライアンスへの強い意識を基盤として、ファンが中心となるWeb3体験のための責任ある枠組みを構築する上で、SBI Chilizを通じて東京ヴェルディのようなクラブとの連携は意義深い一歩となります",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "■東京ヴェルディ株式会社 代表取締役社長 中村考昭 コメント",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Chiliz株式会社は、日本におけるSBIグループの広範な金融ネットワークと信頼されるブランド力、そしてスポーツ向けブロックチェーンインフラ分野におけるChilizの世界的なリーダーシップを融合させ、ファントークンおよびブロックチェーンを活用したファンエンゲージメントソリューションの日本市場導入を目的としてSBIデジタルアセットホールディングス株式会社とChilizによって設立された合弁会社です",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "東京ヴェルディクラブカレッジ 7期生募集のお知らせ",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "2026シーズン東京ヴェルディボランティア募集のお知らせ",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "代理店加入をご検討中の皆さま｜SBI日本少額短期保険 株式会社 ～ 賃貸住宅・マンション向け住宅総合保険なら安心・快適のNSSIへ",
+    "url": "https://www.n-ssi.co.jp/form/agency/",
+    "pass": 3
+   },
+   {
+    "quote": "代理店をご検討のみなさまへ - SBI損保",
+    "url": "https://www.sbisonpo.co.jp/company/agency.html",
+    "pass": 3
+   },
+   {
+    "quote": "※火災保険は現在新規の代理店さまのお取扱いを停止しています",
+    "url": "https://www.sbisonpo.co.jp/company/agency.html",
+    "pass": 3
+   },
+   {
+    "quote": "代理店さまの所在地によっては、営業サポートが電話やオンライン面談が中心となります",
+    "url": "https://www.sbisonpo.co.jp/company/agency.html",
+    "pass": 3
+   },
+   {
+    "quote": "生命保険会社 13 社、損害保険 8 社の代理店として、お客様の最適なプランを選定いたします",
+    "url": "https://www.sbi-moneyplaza.co.jp/service/insurance/",
+    "pass": 3
+   },
+   {
+    "quote": "SBIインシュアランスラボ株式会社は、これまで対面を前提として発展してきた保険募集のDXを推進するデジタル保険代理店です",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "乗合代理店として生命保険・損害保険・少額短期保険などの保険種別や会社を問わず幅広い商品をラインナップし、よりよい選択肢をよりシームレスに顧客に提供できる体制を、デジタルで実現いたします",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "ライフスタイルの変化に伴うユーザーの行動変容により、対面型の保険代理店でオンライン相談サービスが開始されたり、保険会社においてもネット申込が可能な商品を拡充したりと、業界全体で急速なデジタルシフトが求められています",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "今後もデジタル保険代理店として、保険種類・商品の拡充やテクノロジーを活用した新機能の提供等を通じて、顧客の保険ポートフォリオの最適化を推進してまいります",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "テクノロジーを活用した生命保険・損害保険代理店事業",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区六本木1-6-1 泉ガーデンタワー",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "bitbank Ranks No. 1 in Japan and 30th Globally in CoinDesk's Exchange Benchmark 2026",
+    "url": "https://www.sbigroup.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo - Delayed Quote",
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "pass": 3
+   },
+   {
+    "quote": "2023 年 2 月、インテリジェントなエンタープライズ検索サービスである Amazon Kendra がアジアパシフィック (東京) リージョンで一般利用できるようになりました",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/sbi-life-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "このプロジェクトを参考にしたいという問い合わせが、日本全国から寄せられています",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/sbi-life-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "コールセンターのデジタルトランスフォーメーションは、日本の社会課題の解決において重要な役割を果たすだろうと予測しています",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/sbi-life-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "「日本の労働人口は今後も減少し続けるため、労働力の確保が大きな課題になりつつあります",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/sbi-life-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "代理店のオフィスに伺い、応接室でお話をさせていただくことになりました",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "日本有数の大企業の社長でありながらも、取引先の相手に粘り強く誠意を伝え続ける姿が圧巻です",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "上場企業等のお客さまに関する情報のSBIグループにおける相互提供について",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "このたび、東京ヴェルディは、SBIホールディングスの連結子会社であるSBIデジタルアセットホールディングスとChiliz Groupとの合弁会社であるSBI Chiliz株式会社（本社：東京都港区、代表取締役社長：小田玄紀、以下『SBI Chiliz』）と、日本でのファントークン導入に向けた共同検討に関する基本合意書（MOU）を締結しましたので、お知らせします",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "なおSBIグループの比率は、当社及び国際会計基準で子会社となる会社・ファンドの議決権所有割合の合計",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "上場企業等のお客さまに関する情報のSBIグループにおける相互提供について",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Value/Revenue",
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how leading companies have transformed their revenue operations and achieved breakthrough growth with SBI's strategic guidance.",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "How strategic territory redesign and sales optimization unlocked $50M+ in incremental revenue and improved productivity by 35%.",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "- Chief Revenue Officer, Zayo Group",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Incremental annual revenue",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "This company’s declining growth stemmed from many factors: forecasting accuracy, poor visibility into revenue data, lack...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Enverus — Identifying $21 Million in Revenue Through Strategic Whitespace Analysis",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Alteryx — 57% Increase in ACV Growth Through Revenue Engine Alignment",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Industry Context Enterprise software firms racing to subscription models often stumble on execution. Rapid acquisitions ...",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Every white-label reseller program sells the same promise: your brand on the software, strong margins, recurring revenue, live by the weekend. I believed that promise too, back when I ran my own agency, before I joined Trillet. The promise is easy to make. The real difference sits underneath it, in the part you only meet once a client is live under your name.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Full white-label on Agency Pro, listed at $497/mo",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "White-label client portal on the Professional commitment, listed at $499/mo",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": ". It is India's largest bank by assets and deposits. It has over 2.45 lakh (245,000) employees as of March 2026. As of September 2026, the",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "mergers and acquisitions of more than twenty banks",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "—acquired a controlling interest in the",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": ", which became the State Bank of India on 1 July 1955. In 2008, the Indian government acquired the Reserve Bank of India's stake in SBI to remove any",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "SBI has acquired local banks in rescues. The first was the Bank of Bihar (est. 1911), which SBI acquired in 1969, together with its 28 branches. The next year, SBI acquired the National Bank of Lahore (est. 1942), which had 24 branches. Five years later, in 1975, SBI acquired Krishnaram Baldeo Bank, which had been established in 1916 in",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": ", a small moneylender, owned by the Maharaja. In 1985, SBI acquired the Bank of Cochin in",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "The acquisition of State Bank of Indore added 470 branches to SBI's existing network of branches. The process of merging of State Bank of Indore was completed in 2010.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "In March 2020, as part of an RBI-directed rescue deal, the State Bank of India acquired a 48.2% stake in",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "was incorporated in 1982 as a subsidiary of the State Bank of India. SBI Canada Bank is a Schedule II Canadian Bank listed under the Bank Act and is a member of the Canada Deposit Insurance Corporation.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": ": SBI acquired a 76% stake in PT Bank Indo Monex for $6 million in 2006.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": ": SBI owns 55% stake, while the state-owned Employees Provident Fund of Nepal owns 15% and the general public owns the remaining 30%. Nepal SBI Bank Limited has branches throughout the country.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": ". In 2022, SBI acquired Canara Bank's 40% stake for $14.67 million.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "SBI acquired the control of seven banks in 1960. They were the seven regional banks of former Indian princely states. They were renamed, prefixing them with 'State Bank of'. These seven banks were",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "In Kenya, State Bank of India acquired 76% of",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "In 2015, Giro Commercial Bank was acquired by",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "SBICap Trustee Company Ltd., a wholly owned subsidiary of SBI Capital Markets",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "The equity shares of SBI are listed on the",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "(GDRs) are listed on the",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "SBI is one of the largest employers in India with 2,45,131 employees as of 31 March 2026.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "As of March 2026, the percentage of women employees in State Bank of India was 28.5%.",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "\"SBI eyeing bank acquisition in Indonesia\"",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "\"State Bank of India Acquired 76% Shareholding in Giro Commercial Bank in 2005\"",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "Employees' State Insurance",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "Employees State Insurance (ESI)",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "The Banking Companies (Acquisition And Transfer Of Undertakings) Act, 1970",
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "pass": 3
+   },
+   {
+    "quote": "choosing between an unlisted internet bank under Sony FH with the Sony brand, or a listed joint venture internet bank between Sumitomo Mitsui Trust and SBI HD with industry-leading low-interest residential mortgages",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Comparison of disclosure information: Sony Bank is unlisted and limited, while SBI Sumishin is listed and discloses ordinary revenue and employees",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Sumishin with comprehensive disclosure as a listed company and Sony Bank with limited disclosure as an unlisted SFH consolidated subsidiary",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2023年、SBIは新生銀行を完全子会社化し、いったん上場廃止としています",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "非上場化によって意思決定のスピードを上げ、経営再建と、長年の懸案だった公的資金の返済に集中する狙いがあったとされています",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "そして2025年、再上場の申請を経て、東証プライム市場への再上場を果たし、公的資金約2,300億円の完済にもこぎ着けました",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": ":2021年の敵対的TOBを経てSBIグループ入りし、2023年9月にいったん完全子会社化に伴う上場廃止となりました",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "その後、2025年7月に再上場を申請し、東証プライム市場への再上場を果たしています",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "この再上場によって、長年の懸案だった公的資金(約2,300億円)も完済しています",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "地銀連合構想の中核として位置づけられており、非上場を経て再び個人投資家が売買できる銘柄に戻った、という経緯自体が、新生銀行TOBという取り組みの1つの区切りを示しているといえます",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本 の金融グループとして初めて、 Anthropicと共同でAI ... — 日本 の金融グループとして初めて、 Anthropicと共同でAI ... SBIホールディングス https://www.sbigroup.co.jp > news",
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "pass": 3
+   },
+   {
+    "quote": "【群馬】東和銀行､ SBI の勘定系システム 導入 29年の稼働目指す — 【群馬】東和銀行､ SBI の勘定系システム 導入 29年の稼働目指す 日本経済新聞 https://www.nikkei.com > article",
+    "url": "https://www.nikkei.com/article/DGXZQOCC3025V0Q5A031C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "少額短期保険システム 導入 マニュアル — 少額短期保険システム 導入 マニュアル SBI日本少額短期保険 株式会社 PDF https://www.n-ssi.co.jp > pdf > agent > system",
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Chilizとの 日本 国内でのファントークン 導入 に向けた共同 ... — SBI Chilizとの 日本 国内でのファントークン 導入 に向けた共同 ... 東京ヴェルディ / Tokyo Verdy https://www.verdy.co.jp > news",
+    "url": "https://www.verdy.co.jp/news/14843",
+    "pass": 3
+   },
+   {
+    "quote": "導入 事例｜金融機関での実績・活用事例 — 導入 事例｜金融機関での実績・活用事例 SBIネオバンキングシステム株式会社 https://www.sbineobanking.co.jp > case",
+    "url": "https://www.sbineobanking.co.jp/case",
+    "pass": 3
+   },
+   {
+    "quote": "代理店 加入をご検討中の皆さま - SBI日本少額短期保険 株式会社 — 代理店 加入をご検討中の皆さま - SBI日本少額短期保険 株式会社 SBI日本少額短期保険 株式会社 https://www.n-ssi.co.jp > form > agency",
+    "url": "https://www.n-ssi.co.jp/form/agency/",
+    "pass": 3
+   },
+   {
+    "quote": "代理店 をご検討のみなさまへ - SBI 損保 — 代理店 をご検討のみなさまへ - SBI 損保 SBI損保 https://www.sbisonpo.co.jp > 企業情報",
+    "url": "https://www.sbisonpo.co.jp/company/agency.html",
+    "pass": 3
+   },
+   {
+    "quote": "生命保険・損害保険 - SBIマネープラザ — 生命保険・損害保険 - SBIマネープラザ SBIマネープラザ https://www.sbi-moneyplaza.co.jp > service > insurance",
+    "url": "https://www.sbi-moneyplaza.co.jp/service/insurance",
+    "pass": 3
+   },
+   {
+    "quote": "SBI インシュアランスラボ株式会社は — SBI インシュアランスラボ株式会社は SBIホールディングス https://www.sbigroup.co.jp > company > group > sbiilabo",
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "pass": 3
+   },
+   {
+    "quote": "保険募集 代理店 様へ - SBI の保険比較 インズウェブ — 保険募集 代理店 様へ - SBI の保険比較 インズウェブ SBIの保険比較インズウェブ https://www.insweb.co.jp > agency",
+    "url": "https://www.insweb.co.jp/agency",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Holdings — SBI Holdings SBIホールディングス https://www.sbigroup.co.jp > english",
+    "url": "https://www.sbigroup.co.jp/english/",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Group - Wikipedia — SBI Group - Wikipedia Wikipedia https://en.wikipedia.org > SBI_Group",
+    "url": "https://en.wikipedia.org/wiki/SBI_Group",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.sbimotor.com/ — https://www.sbimotor.com/ sbimotor.com https://www.sbimotor.com",
+    "url": "https://www.sbimotor.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Holdings, Inc. (8473.T) Stock Price, News, Quote & History — SBI Holdings, Inc. (8473.T) Stock Price, News, Quote & History Yahoo Finance https://finance.yahoo.com > quote",
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "pass": 3
+   },
+   {
+    "quote": "Success Stories - SBI Growth Advisory — Success Stories - SBI Growth Advisory SBI Growth Advisory https://sbigrowth.com > success-stories",
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Life Insurance develops a document search solution with ... — SBI Life Insurance develops a document search solution with ... Amazon Web Services https://aws.amazon.com > case-studies",
+    "url": "https://aws.amazon.com/solutions/case-studies/sbi-life-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Why SBI Is DOMINATING the Financial Industry Right Now? — Why SBI Is DOMINATING the Financial Industry Right Now? YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=QbW_wLDgdlY",
+    "pass": 3
+   },
+   {
+    "quote": "SBI's journey to profitability through digital innovation and ... — SBI's journey to profitability through digital innovation and ... LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/surender-rana-4b087bba_state-bank-of-india-the-countrys-largest-activity-7310885182406823938-4Cst",
+    "pass": 3
+   },
+   {
+    "quote": "SBI's Competitors, Revenue , Number of Employees ... - Owler — SBI's Competitors, Revenue , Number of Employees ... - Owler Owler https://www.owler.com > sbi",
+    "url": "https://www.owler.com/company/sbi",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "White-Label Reseller Programs: 2026 Comparison for Agencies | Trillet Blog",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Every white-label reseller program sells the same promise: your brand on the software, strong margins, recurring revenue, live by the weekend. I believed that promise too, back when I ran my own agency, before I joined Trillet. The promise is easy to make. The real difference sits underneath it, in the part you only meet once a client is live under your name.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "What is a white-label reseller program?",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "A white-label reseller program lets you sell a vendor's product under your own brand. You buy access at a wholesale rate, put your name and domain on it, set the retail price, and own the client relationship. The vendor stays invisible and runs the platform. You keep the margin for as long as the client stays.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "It is worth separating from the deals vendors often lump in with it. A reseller sells the vendor's product for a cut, often with that brand still visible. A referral partner passes leads for a fee and does not deliver the service. An OEM embeds the vendor's technology inside its own product. White-label sits closest to owning the offer the client sees.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Your brand, domain, and retail price on the vendor's product",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "The label gets stretched. Some programs sold as white-label only swap a logo, while the vendor's name still shows in the dashboard, the billing, or the support emails. A real one means the client logs in on your domain, is billed by you, and does not need to know who built the software.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "white-label partnerships guide",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "White Label AI Profit Margins: What Agencies Actually Earn in 2026",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Put your brand on an AI that talks to customers and you inherit the question when a call is disputed. You need a recording, a transcript, and an access history. If your clients are clinics or law firms, compliance has to be in the platform, not an extra fee you discover later.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Full white-label on Agency Pro, listed at $497/mo",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Agencies that want CRM, sites, and automation in one login",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "White-label client portal on the Professional commitment, listed at $499/mo",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "White-label under an Enterprise contract",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Native no-code voice. White-label starts around $30,000 a year, with usage terms quoted rather than published. In-product Stripe client billing was removed on 15 September 2026, so client billing runs outside Synthflow. Confirm HIPAA scope and the service level in the contract.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Agencies building voice flows, with budget for an enterprise contract",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "White-label portals on your domain; Pay as You Go $0 (1 client account, then $20 each) or Scale $499/mo",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "White-label dashboard, Pro White Label at $99/mo",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Agencies whose offer starts in chat",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "White-label on agency tiers, from $299/mo",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Full voice AI platform, native white-label",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "white-label voice AI platform",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "is self-serve for agencies reselling under their own brand on Studio or Agency. The",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "is for Enterprise and OEM partners, under formal terms. They are not the same contract.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Whatever the shortlist, run the same five checks, sign two or three clients before you rebuild your pricing page, and price for a margin that survives a jump in usage. Most of these programs can put your brand on a workspace within days. The limit is your own onboarding and support, not the signup form.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "The label gets stretched. Some programs sold as white-label only swap a logo, while the vendor's name still shows in the dashboard, the billing, or the support emails. A real one means the client logs in on your domain, is billed by you, and does not need to know who built the software.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "Your own domain, branded email, and minute markup on Agency. Not a wrapper.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   },
+   {
+    "quote": "In a real one, the client logs in on your domain, is billed by you, and does not need to see the vendor. If the vendor's name still shows in the dashboard, the emails, or the invoice, it is a badge.",
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "SBI 新生銀行グループサステナビリティサイト SBI 新生銀行グループサステナビリティサイト note.com https://note.com > shinseibank",
+    "url": "https://note.com/shinseibank",
+    "pass": 3
+   },
+   {
+    "quote": "Sony Bank vs. SBI Sumishin Net Bank—How Do Annual ... - note Sony Bank vs. SBI Sumishin Net Bank—How Do Annual ... - note note https://note.com > キャリア > 企業分析",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "住信 SBI ネット銀行アプリの歴史をざっくり振り返る - note 住信 SBI ネット銀行アプリの歴史をざっくり振り返る - note note https://note.com > デザイン > UI・UXデザイン",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "総力特集！五十嵐正明氏（ SBI 損保前 社長 ）の note ベスト5 総力特集！五十嵐正明氏（ SBI 損保前 社長 ）の note ベスト5 note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "北尾吉孝という経営者。 SBI を大きくした実行力と - note 北尾吉孝という経営者。 SBI を大きくした実行力と - note note https://note.com > ビジネス > 経営・マネジメント",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "SBI新生銀行グループサステナビリティサイト",
+    "url": "https://note-sustainability.shinseibank.com/?gs=50b3610be7cc0011e392e70b6a6ad4e7",
+    "pass": 3
+   },
+   {
+    "quote": "SBI新生銀行グループサステナビリティ情報",
+    "url": "https://note-sustainability.shinseibank.com/?gs=50b3610be7cc0011e392e70b6a6ad4e7",
+    "pass": 3
+   },
+   {
+    "quote": "SBI新生銀行グループサステナビリティサイト URL変更のお知らせ",
+    "url": "https://note-sustainability.shinseibank.com/?gs=50b3610be7cc0011e392e70b6a6ad4e7",
+    "pass": 3
+   },
+   {
+    "quote": "国際女性デーに合わせてWomen’s Week 2026を開催しました！",
+    "url": "https://note-sustainability.shinseibank.com/?gs=50b3610be7cc0011e392e70b6a6ad4e7",
+    "pass": 3
+   },
+   {
+    "quote": "Comparison of Two Pure-Play Internet Banks: Sony Bank vs. SBI Sumishin Net Bank—How Do Annual Income and Earning Models Differ? [2026 Latest]｜企業スコープ_ハイクラス向け企業分析",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Comparison of Two Pure-Play Internet Banks: Sony Bank vs. SBI Sumishin Net Bank—How Do Annual Income and Earning Models Differ? [2026 Latest]",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese internet banking industry features two representative types: a \"brand bank under the Sony Financial Group\" and a \"joint venture listed bank between Sumitomo Mitsui Trust and SBI HD.\" Sony Bank, established in 2001, is a pure-play internet bank under the Sony Financial Group (SFH). Its core business focuses on residential mortgages, deposits, and investment products (investment trusts,",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First, comparing their average standalone annual incomes, Sony Bank is at 8.59 million yen and SBI Sumishin Net Bank is at 7.67 million yen, a difference of 920,000 yen, with Sony Bank being higher. The average standalone age is 38.2 years for Sony Bank and 39.0 years for SBI Sumishin, indicating that both have mid-career organizational structures at roughly the same level. Regarding business scal",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This parallel movement indicates that their salary tables as pure-play internet banks have converged to industry standards. Both companies have highly cost-efficient business models without physical branches, giving them a structural advantage that keeps operating expense ratios lower than those of major banks (Mitsubishi UFJ, Sumitomo Mitsui, Mizuho). Because their core businesses—residential mor",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The reason lies in the differences between their parent companies and business models. Sony Bank, as an unlisted internet bank under the Sony Financial Group (SFH, a financial holding company covering life insurance, non-life insurance, and banking), develops its online financial business for individuals by leveraging the Sony brand's recognition. SBI Sumishin Net Bank, as a 50/50 joint venture be",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In this article, we will compare securities reports, limited disclosure information, actual OpenMoney by_age data, and both companies' business models to decode the differences in business models and organizational structures—between the unlisted Sony Bank under SFH and the listed joint venture SBI Sumishin Net Bank between Sumitomo Mitsui Trust and SBI HD—and the resulting differences in income c",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The coexistence of an asymmetry in standalone annual income of 920,000 yen and parallel OM age-based curves (a difference of 20,000 to 100,000 yen)",
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "住信SBIネット銀行アプリの歴史をざっくり振り返る｜ドコモSMTBネット銀行【公式】",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "住信SBIネット銀行アプリの歴史をざっくり振り返る",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "住信SBIネット銀行 UXデザイン部プロデューサーの関です。",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "今回の記事では、私が10年以上携わってきた「住信SBIネット銀行アプリ」の進化の歩みについて、ざっくりと振り返ってみたいと思います。",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "当社アプリがスマートフォンアプリ黎明期の頃から、今日のようなアプリへと進化してきた裏側には、さまざまなチャレンジと工夫がありました。",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "この記事では、技術やデザインの話だけでなく、企画や開発の現場で実際に起こった意思決定や苦労話もすこしお話できればと思います。",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "2011年7月。まだ、私が入社する前の話になりますが、最初のスマートフォンアプリは、2011年7月にリリースされました。 当時はまだスマホが一般に広まり始めたばかりでしたが、",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "といった機能をすでに備えており、機能面ではかなり先進的なものだったと思います。",
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "pass": 3
+   },
+   {
+    "quote": "総力特集！五十嵐正明氏（SBI損保前社長 ）のnoteベスト５｜仲川光🌸Hikari",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "総力特集！五十嵐正明氏（SBI損保前社長 ）のnoteベスト５",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "SBI損保前社長・現オフィスエム／Office M共同代表の五十嵐正明氏のnoteが今、静かなる炎のごとく展開されていることをご存知でしょうか？",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "2025年4月にnoteを開始されてから、精力的に記事投稿を続けられている五十嵐氏。",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "他では学ぶことが出来ない超有料級のビジネス論から、身近な仕事の知恵まで、記事の内容も多岐にわたっています。",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "正直ベースで申し上げると、ビジネスの知見を広げたい方は一記事たりとも見逃すことが出来ないと感じております。",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "noteというクローズドな環境で、五十嵐氏の成功学・経営学を学べる大チャンス。",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "お見逃しのないよう、僭越ながら仲川光のnoteでも、おすすめのnoteを５選ご紹介したいと思います。",
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "pass": 3
+   },
+   {
+    "quote": "北尾吉孝という経営者。SBIを大きくした実行力と、摩擦を生む手法｜家も会社も中間管理職｜投資・仕事・家計",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "北尾吉孝という経営者。SBIを大きくした実行力と、摩擦を生む手法",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "SBIホールディングス(8473)は、2026年3月期の連結最終利益が前期比2.6倍の4,275億円と、4期ぶりに過去最高益を更新しました。13期連続増収という実績も持っています。",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "この会社を現在の金融グループへ育て上げた中心人物が、会長兼社長の北尾吉孝氏です。今回は、北尾氏がどのような手法でSBIグループを成長させてきたのか、その手法にはどんな評価と懸念があるのか、そして関連する銘柄をどう見ればいいのかを整理します。",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "北尾氏は、野村證券、ソフトバンクを経て1999年にSBIの前身を設立し、証券、銀行、保険、暗号資産まで手がける一大金融グループへと育て上げました。M&Aや事業提携を積極的に仕掛け、時には敵対的な手法もいとわないスタイルが特徴です。",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "このスタイルは、業績という結果には確かに表れています。2026年3月期は、住信SBIネット銀行株式の譲渡益なども寄与し、親会社所有者帰属利益が4,275億円と大きく伸びました。一方で、対立や強い言葉を使う交渉スタイルは、必ずしも一貫して市場や株主から支持されているわけではありません。実際、2025年にフジ・メディア・ホールディングスの経営改革案を発表した際には、その後の株主総会で、北尾氏を取締役に選ぶ株主提案が、賛成3割にも届かず否決されています。",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、北尾氏の経営手法は「業績を伸ばす実行力」と「摩擦を恐れない強引さ」が表裏一体になっているといえます。どちらか一方だけを見て評価するのではなく、両方を踏まえたうえで、SBIグループを見ていく必要があります。",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   },
+   {
+    "quote": "北尾氏は1951年生まれ、慶應義塾大学卒業後に野村證券に入社し、その後英国ケンブリッジ大学に留学しています。野村證券では、企業のM&Aや株式公開を手がける部署で経験を積みました。",
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "State Bank of India (@TheOfficialSBI) / X State Bank of India (@TheOfficialSBI) / X X https://x.com > TheOfficialSBI",
+    "url": "https://x.com/TheOfficialSBI",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Foundation (@SBI_FOUNDATION) / X SBI Foundation (@SBI_FOUNDATION) / X X https://x.com > SBI_FOUNDATION",
+    "url": "https://x.com/SBI_FOUNDATION",
+    "pass": 3
+   },
+   {
+    "quote": "SBI Securities (@_sbisecurities) / X SBI Securities (@_sbisecurities) / X X https://x.com > _sbisecurities",
+    "url": "https://x.com/_sbisecurities",
+    "pass": 3
+   },
+   {
+    "quote": "NC SBI (@SBI1937) / X NC SBI (@SBI1937) / X X https://x.com > SBI1937",
+    "url": "https://x.com/SBI1937",
+    "pass": 3
+   },
+   {
+    "quote": "SBI 証券 (@SBISEC) / X SBI 証券 (@SBISEC) / X X https://x.com > SBISEC",
+    "url": "https://x.com/SBISEC",
+    "pass": 3
+   },
+   {
+    "quote": "SBI 証券 株式 (@sbi_stock_team) / X SBI 証券 株式 (@sbi_stock_team) / X X https://x.com > sbi_stock_team",
+    "url": "https://x.com/sbi_stock_team",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SBI Holdings USA, Inc. - LinkedIn SBI Holdings USA, Inc. - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/sbi-holdings-usa",
+    "pass": 3
+   },
+   {
+    "quote": "SBI US Gateway Fund - LinkedIn SBI US Gateway Fund - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/sbi-us-gateway-fund",
+    "pass": 3
+   },
+   {
+    "quote": "Bank SBI Indonesia - LinkedIn Bank SBI Indonesia - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/bank-sbi-indonesia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "North Carolina State Bureau of Investigation | Raleigh NC North Carolina State Bureau of Investigation | Raleigh NC Facebook https://www.facebook.com > ncsbi",
+    "url": "https://www.facebook.com/ncsbi/",
+    "pass": 3
+   },
+   {
+    "quote": "State Bank of India expands its US footprint! SBI's ... - Facebook State Bank of India expands its US footprint! SBI's ... - Facebook Facebook https://www.facebook.com > DDIndiaLive > posts > state-...",
+    "url": "https://www.facebook.com/DDIndiaLive/posts/state-bank-of-india-expands-its-us-footprint-sbis-us-subsidiary-has-inaugurated/1803582921771909/",
+    "pass": 3
+   },
+   {
+    "quote": "SBI YONO Business: Digital Banking for Seamless ... - Facebook SBI YONO Business: Digital Banking for Seamless ... - Facebook Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/StateBankOfIndia/videos/from-managing-your-current-account-to-banking-on-the-move-make-every-business-ta/1656314289456668/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.sbi.at/en/products/plasma-additive-manufacturing/m3dp-industrial-line",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.sbi.at/media/pages/products/plasma-additive-manufacturing/m3dp-industrial-line/cd3f623a25-1676660073/aam3dpa-64x.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sbi.at/media/pages/solutions/additive-manufacturing/9cd6ef8398-1676660330/0-m3dp-delivered-420x280-crop-50-50.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sbi.at/media/pages/services/additive-manufacturing-application-center/fffb253edc-1676660093/06-sbi-titanteile-366-420x280-crop-43-42.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.sbi.at/media/pages/products/plasma-additive-manufacturing/m3dp-industrial-line/ad01121500-1676976946/m3dp-compact-delivery-1280x320-crop-50-50.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOCC3025V0Q5A031C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.verdy.co.jp/news/14843",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.n-ssi.co.jp/form/agency/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbisonpo.co.jp/company/agency.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbi-moneyplaza.co.jp/service/insurance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sbigroup.co.jp/english/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SBI_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sbimotor.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/8473.T/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sbigrowth.com/insights/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/sbi-life-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=QbW_wLDgdlY",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/state-bank-of-india/__d-K2RVPGbOvoMk61e9ZFwKDMGT0AsW1fd8tRnaFkUHE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/surender-rana-4b087bba_state-bank-of-india-the-countrys-largest-activity-7310885182406823938-4Cst",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note-sustainability.shinseibank.com/?gs=50b3610be7cc0011e392e70b6a6ad4e7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/netbk/n/nd3f61e3f0160",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/TheOfficialSBI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SBI_FOUNDATION",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_sbisecurities",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SBI1937",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sbi-holdings-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sbi-us-gateway-fund",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/bank-sbi-indonesia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ncsbi/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DDIndiaLive/posts/state-bank-of-india-expands-its-us-footprint-sbis-us-subsidiary-has-inaugurated/1803582921771909/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/StateBankOfIndia/videos/from-managing-your-current-account-to-banking-on-the-move-make-every-business-ta/1656314289456668/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/nakagawa1510/n/n73561c34b096",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SBISEC",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sbi_stock_team",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SBI 日本 導入",
+   "results": [
+    "https://www.sbigroup.co.jp/news/2026/0602_16373.html",
+    "https://www.nikkei.com/article/DGXZQOCC3025V0Q5A031C2000000/",
+    "https://www.n-ssi.co.jp/pdf/agent/system.pdf",
+    "https://www.verdy.co.jp/news/14843",
+    "https://www.sbineobanking.co.jp/case",
+    "https://aws.amazon.com/jp/solutions/case-studies/sbi-securities/",
+    "https://aismiley.co.jp/ai_news/sbi-anthropic-ax-claude/",
+    "https://www.equinix.com/jp/ja/resources/success-stories/sbi-sumishin",
+    "https://ja.wikipedia.org/wiki/SBI日本少額短期保険",
+    "https://ja.wikipedia.org/wiki/SBIホールディングス"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SBI 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.n-ssi.co.jp/form/agency/",
+    "https://www.sbisonpo.co.jp/company/agency.html",
+    "https://www.sbi-moneyplaza.co.jp/service/insurance",
+    "https://www.sbigroup.co.jp/company/group/sbiilabo.html",
+    "https://www.insweb.co.jp/agency",
+    "https://www.sbilife.co.jp/agency/",
+    "https://company.hoken-all.co.jp/news/1001-2-2",
+    "https://www.sbiilabo.co.jp/boshuhoshin",
+    "https://www.nikkei.com/article/DGXZRSP638206_V10C22A8000000/",
+    "https://en.wikipedia.org/wiki/SBI_Group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SBI Japan",
+   "results": [
+    "https://www.sbigroup.co.jp/english/",
+    "https://en.wikipedia.org/wiki/SBI_Group",
+    "https://www.sbimotor.com/",
+    "https://finance.yahoo.com/quote/8473.T/",
+    "https://jp.statebank/",
+    "https://www.sbinvestment.co.jp/en/",
+    "https://www.weforum.org/organizations/sbi-holdings-inc",
+    "https://sbiferi.co.jp/en/about/",
+    "https://www.sbisec.co.jp/",
+    "https://ja.wikipedia.org/wiki/SIN_JAPAN"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SBI manufacturing customer case study",
+   "results": [
+    "https://sbigrowth.com/insights/success-stories",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962gwZc03IzNiBmo2LO-ahnaA68g608YVyyHH-oBLiCK6-0GIT3S",
+    "https://www.metalfabgroup.com/workedwith/customer-success-case-studies",
+    "https://aws.amazon.com/solutions/case-studies/sbi-life-case-study/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.factbird.com/resources/case-studies",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/SBI-case-study.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SBI white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://wayfront.com/features/resellers",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.youtube.com/watch?v=0j22JYl44z4",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SBI founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/State_Bank_of_India",
+    "https://www.youtube.com/watch?v=QbW_wLDgdlY",
+    "https://tracxn.com/d/companies/state-bank-of-india/__d-K2RVPGbOvoMk61e9ZFwKDMGT0AsW1fd8tRnaFkUHE",
+    "https://www.linkedin.com/posts/surender-rana-4b087bba_state-bank-of-india-the-countrys-largest-activity-7310885182406823938-4Cst",
+    "https://www.owler.com/company/sbi",
+    "https://www.instagram.com/p/DdyEg_1h8QB/",
+    "https://www.sbigroup.co.jp/english/investors/disclosure/presentation/pdf/260501presentations.pdf",
+    "https://sbi.bank.in/web/investor-relations/sbi-financial-highlights-past-5",
+    "https://www.facebook.com/5paisa/posts/established-in-june-1955-sbis-business-focus-has-been-customer-centricity-it-has/1837127633094578/",
+    "https://en.wikipedia.org/wiki/SBI_Group"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com SBI",
+   "results": [
+    "https://note.com/shinseibank",
+    "https://note.com/company_scope/n/n41a9f7407887?hl=en",
+    "https://note.com/tatsuya_sabato/n/n77c53587df16?hl=en",
+    "https://note.com/netbk/n/nd3f61e3f0160",
+    "https://note.com/tag/SBI%E8%A8%BC%E5%88%B8",
+    "https://note.com/maiko_shino/n/n3f5187b65b82?hl=en",
+    "https://note.com/netbk",
+    "https://note.com/deinko/n/n0515fe929e0f?hl=en",
+    "https://note.com/mamou7629/n/nb105368dcdd5",
+    "https://note.com/awaodori/n/n9ba817c62956?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com SBI",
+   "results": [
+    "https://x.com/TheOfficialSBI",
+    "https://x.com/SBI_FOUNDATION",
+    "https://x.com/_sbisecurities",
+    "https://x.com/SBI1937",
+    "https://x.com/TheOfficialSBI/highlights",
+    "https://x.com/TheOfficialSBI/with_replies",
+    "https://x.com/OfficialSBICare/with_replies",
+    "https://x.com/sbigroup",
+    "https://x.com/SBILife",
+    "https://x.com/i/broadcasts/1mnxezqbLoqKX"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com SBI",
+   "results": [
+    "https://www.linkedin.com/company/sbi-holdings-usa",
+    "https://in.linkedin.com/company/state-bank-of-india",
+    "https://www.linkedin.com/company/sbi-us-gateway-fund",
+    "https://www.linkedin.com/company/bank-sbi-indonesia",
+    "https://www.linkedin.com/company/sbi-partners-llc",
+    "https://www.linkedin.com/company/sbi-growth-advisory",
+    "https://www.linkedin.com/pulse/reasoning-reception-giving-feedback-using-sbi-model-quin-buckley",
+    "https://www.linkedin.com/news/story/sbi-to-hire-16000-people-6813388/",
+    "https://www.linkedin.com/pulse/rebranding-state-bank-india-nations-largest-priyanka-bhasin",
+    "https://www.linkedin.com/company/solution-based-innovation"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com SBI",
+   "results": [
+    "https://www.facebook.com/ncsbi/",
+    "https://www.facebook.com/StateBankOfIndia/",
+    "https://www.facebook.com/DDIndiaLive/posts/state-bank-of-india-expands-its-us-footprint-sbis-us-subsidiary-has-inaugurated/1803582921771909/",
+    "https://www.facebook.com/StateBankOfIndia/videos/from-managing-your-current-account-to-banking-on-the-move-make-every-business-ta/1656314289456668/",
+    "https://www.facebook.com/DDIndiaLive/posts/state-bank-of-india-has-inaugurated-its-new-branch-in-frisco-texas-the-new-branc/1801437325319802/",
+    "https://www.facebook.com/StateBankOfIndia/videos/every-dream-begins-with-a-step-every-step-shapes-a-journey-for-71-years-weve-bee/895389902922938/",
+    "https://www.facebook.com/StateBankOfIndia/videos/watch-the-full-video-here-catch-our-chairman-shri-challa-sreenivasulu-setty-shar/1541695641155208/",
+    "https://www.facebook.com/StateBankOfIndia/videos/from-the-hands-that-feed-our-nation-to-the-minds-that-reach-for-the-stars-from-t/1763088111357863/",
+    "https://www.facebook.com/EconomicTimes/posts/sbi-is-taking-its-american-expansion-further-with-a-new-texas-branch-state-bank/1647147874107781/",
+    "https://www.facebook.com/StateBankOfIndia/videos/hear-sbi-chairman-shri-challa-sreenivasulu-setty-share-his-insights-on-the-chang/1593676025526104/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SBI note 社長",
+   "results": [
+    "https://note.com/nakagawa1510/n/n73561c34b096",
+    "https://note.com/nihonkabu_note/n/n7e1e893300fa",
+    "https://www.sbisec.co.jp/company/recruit/message/",
+    "https://www.sbigroup.co.jp/company/information/topmessage.html",
+    "https://www.sbisec.co.jp/company/about/profile/",
+    "https://x.com/sadaaki",
+    "https://note-sustainability.shinseibank.com/followers",
+    "https://note.com/iggy555/n/nf15ccbcec654",
+    "https://corp.sbishinseibank.co.jp/ja/about/message.html",
+    "https://ja.wikipedia.org/wiki/北尾吉孝"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SBI X 投稿",
+   "results": [
+    "https://x.com/SBISEC",
+    "https://x.com/sbi_stock_team",
+    "https://www.sbisec.co.jp/",
+    "https://www.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=corporate&dir=corporate&file=irpress/prestory131107.html",
+    "https://www.sbisec.co.jp/ETGate/?_ControlID=WPLETmgR001Control&_PageID=WPLETmgR001Mdtl30&_ActionID=DefaultAID&_DataStoreID=DSWPLETmgR001Control&OutSide=on&getFlg=on&burl=search_home&cat1=home&cat2=corporate&dir=corporate&file=irpress/home_prestory260605_011200.html",
+    "https://www.instagram.com/sbisec_official/",
+    "https://x.com/SBISEC/status/2076909498615378185",
+    "https://www.youtube.com/@sbisec_official",
+    "https://x.com/SBISEC/status/2105462729654042853",
+    "https://www.msn.com/ja-jp/news/other/sbiホールディングス-朝青龍の北尾吉孝会長めぐるx投稿に言及-土下座-要求を否定-そのような発言を行った事実はございません/ar-AA2ipD8e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部41頁・検索12回）"
+ }
+}

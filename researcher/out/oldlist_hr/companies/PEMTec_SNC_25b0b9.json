@@ -1,0 +1,725 @@
+{
+ "name": "PEMTec SNC",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T08:57:46.073594+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "PECM | PEMTec SNC | High Precision Technology",
+    "url": "https://pemtec.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision manufacturing in series.",
+    "url": "https://pemtec.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec is engaged around the world as an engineering company that specializes in precise electrochemical metalworking. With PEM Tec, precision becomes faster, more flexible and more economical. If PECM, then with PEMTec.",
+    "url": "https://pemtec.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "With a precise pulse current and an oscillating electrode tool, PEMTec makes for new possibilities in production engineering.",
+    "url": "https://pemtec.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec. Precise electrochemical metal processing",
+    "url": "https://pemtec.de/en/about-us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec is high precision technology.",
+    "url": "https://pemtec.de/en/about-us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec is engaged around the world as an engineering company that specializes in precise electrochemical machining. The technology has been developed by us to an industrial standard that is ready for mass production and forms the basis of today’s precision machines.",
+    "url": "https://pemtec.de/en/about-us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "We are innovative, moving in the µm-range, our entire production technology is naturally monitored by a QA system and TÜV-tested, and PEMTec SNC is certified as per DIN EN ISO 9001.",
+    "url": "https://pemtec.de/en/about-us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how \"Pemming\" works exactly and which technologies form the basis for the highest precision.",
+    "url": "https://pemtec.de/en/about-us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision, serial production and hence cost-effectiveness are the driving forces of entrepreneurial action, and especially so in the automotive industry. PEMTec keeps a firm eye on these variables. And the results are something to be proud of. The PECM technology and our machines are a recognized and established manufacturing technology for premium products in the automotive industry nowadays.",
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "With the precise electrochemical metal machining of PEMTec, serial production and the economical production of high-end products are already possible today and have been established at various premium manufacturers.",
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn how \"Pemming\" works exactly and which technologies form the basis for the highest precision.",
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "Experience fast, precise and economical series production with our PEMTec machines.",
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec develops and manufactures machinery for precise electrochemical machining.",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in Dillingen (Saarland) in 1995, PEMTec operates internationally. PEMTec's headquarters and Sales & Marketing are in Trier-Konz, Germany; Development and Production relocated to Forbach, France, in 2003.",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "<img src=\"https://revenuebase.ai/companies/profiles/pemtec/recognition-companies-electrical-discharge-machining-companies-france-20260916-38a8159995d20e43e492a6626c70192ecc55cf23c1396e8c0a1bf2838b50340f.svg\" alt=\"Pemtec Snc listed #2 on Electrical discharge machining companies, September 15, 2026\" width=\"220\" height=\"319\" style=\"max-width:100%;height:auto;\" />",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "RevenueBase prepared this profile from",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "Help keep this profile accurate",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "Explore company profiles →",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Precision manufacturing in series.",
+    "url": "https://pemtec.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec is engaged around the world as an engineering company that specializes in precise electrochemical machining. The technology has been developed by us to an industrial standard that is ready for mass production and forms the basis of today’s precision machines.",
+    "url": "https://pemtec.de/en/about-us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision, serial production and hence cost-effectiveness are the driving forces of entrepreneurial action, and especially so in the automotive industry. PEMTec keeps a firm eye on these variables. And the results are something to be proud of. The PECM technology and our machines are a recognized and established manufacturing technology for premium products in the automotive industry nowadays.",
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "With the precise electrochemical metal machining of PEMTec, serial production and the economical production of high-end products are already possible today and have been established at various premium manufacturers.",
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PECM | PEMTec SNC | High Precision Technology — PEMTec is engaged around the world as an engineering company that specializes in precise electrochemical metalworking. With PEM Tec, precision becomes faster, more flexible and more economical.",
+    "url": "https://pemtec.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC | 高精度技术| 精密电解加工 — 精密批量制造。 PEMTec是专业从事精密电化学金属加工（PECM）的机械工程公司。 我们的机器设备能帮助您更快，更精确地进行批量生产。 PECM，首选PEMTec。",
+    "url": "https://pemtec.de/zh/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTEC SNC :製造・材料・計測 - AeroExpo — PEMTEC SNCの全製品と販売店をご覧ください。見積もりをご希望の際は、製造元に直接お問い合わせ下さい。",
+    "url": "https://www.aeroexpo.online/ja/prod/pemtec-snc-170291.html",
+    "pass": 3
+   },
+   {
+    "quote": "形彫放電加工機 - PEM 800 - PEMTEC SNC - CNC - AeroExpo — PEMTEC SNC社の製品: 形彫放電加工機 PEM 800に関するすべての情報をご覧ください。 価格、見積もり、お近くの販売店を知るにはメーカーまたは本社に直接お問い合わせください。",
+    "url": "https://www.aeroexpo.online/ja/prod/pemtec-snc/product-170291-19859.html",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC｜出展展示会・製品情報（JIMTOF2026 第33回日本国際工作機... — PEMTec SNCの出展展示会・製品・サービス情報。 同社は精密電解加工（PECM）の機械を開発・製造するエンジニアリング企業 PEMTec の開発・生産拠点で、ドイツ国境に近いフランス・フォルバックに設けられた。",
+    "url": "https://bizexpo.jp/companies/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "PECM | PEMTec SNC | High Precision Technology — The precise PECM machines by PEMTec make serial production fast, flexible and economic. If PECM, then with PEMTec.",
+    "url": "https://pemtec.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC - LinkedIn — PEMTec SNC | 2,218 followers on LinkedIn. PECM. PEMTec is the first choice. | PEMTec is the leading engineering company specialized in the development and manufacturing of machinery for precise ...",
+    "url": "https://www.linkedin.com/company/pemtec-snc",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC | The company and the technology — The PEMTEC engineering company specializes in electrochemical metal processing and sells its PECM machines around the world.",
+    "url": "https://pemtec.de/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC | LinkedIn — PEMTec is the leading engineering company specialized in the development and manufacturing of machinery for precise electrochemical machining. This technology is also known as PECM.",
+    "url": "https://jp.linkedin.com/company/pemtec-snc",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC | PECM machines for the car industry — Precision, serial production and hence cost-effectiveness are the driving forces of entrepreneurial action, and especially so in the automotive industry. PEMTec keeps a firm eye on these variables. And the results are something to be proud of.",
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC Information - RocketReachPemtec 2026 Company Profile: Valuation, Investors ... - PitchBookPemtec Snc: Company Overview, Services & Contacts | RevenueBasePEMTec - Crunchbase Company Profile & FundingPEM Tec - Overview, News & Similar companies | ZoomInfo.comPemtec Stock Price, Funding, Valuation, Revenue & Financial ...Société PEMTEC (450696752) : Chiffre d'affaires, statuts ... — PEMTec",
+    "url": "https://rocketreach.co/pemtec-snc-profile_b403957bfc0eb099",
+    "pass": 3
+   },
+   {
+    "quote": "Pemtec 2026 Company Profile: Valuation, Investors ... - PitchBookPemtec Snc: Company Overview, Services & Contacts | RevenueBasePEMTec - Crunchbase Company Profile & FundingPEM Tec - Overview, News & Similar companies | ZoomInfo.comPemtec Stock Price, Funding, Valuation, Revenue & Financial ...Société PEMTEC (450696752) : Chiffre d'affaires, statuts ... — Information on acquisition, funding, inves",
+    "url": "https://pitchbook.com/profiles/company/62173-99",
+    "pass": 3
+   },
+   {
+    "quote": "Pemtec Snc: Company Overview, Services & Contacts | RevenueBase — What does Pemtec Snc do? Founded in Dillingen (Saarland) in 1995, PEMTec operates internationally. PEMTec's headquarters and Sales & Marketing are in Trier-Konz, Germany; Development and Production relocated to Forbach, France, in 2003. Based on the company’s public LinkedIn information, supplied through RevenueBase.",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Join a highly innovative company and become part of our interdisciplinary team.",
+    "url": "https://pemtec.de/en/about-us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Pemtec Snc: Company Overview, Services & Contacts | RevenueBase",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": ", supplied through RevenueBase.",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "Supported appearances on published RevenueBase lists, including available memberships beyond displayed rankings.",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "<a href=\"https://revenuebase.ai/companies/electrical-discharge-machining-companies/france\" target=\"_blank\" rel=\"nofollow noopener\">",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "<img src=\"https://revenuebase.ai/companies/profiles/pemtec/recognition-companies-electrical-discharge-machining-companies-france-20260916-38a8159995d20e43e492a6626c70192ecc55cf23c1396e8c0a1bf2838b50340f.svg\" alt=\"Pemtec Snc listed #2 on Electrical discharge machining companies, September 15, 2026\" width=\"220\" height=\"319\" style=\"max-width:100%;height:auto;\" />",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "RevenueBase prepared this profile from",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   },
+   {
+    "quote": "and RevenueBase company data. These source records were retrieved on October 13, 2026. AI helped summarize these sources, with a separate automated check against the source text completed on November 3, 2026. Directory positions use company-contact counts from separate saved list snapshots dated September 15, 2026.",
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "PEMTec SNC - LinkedIn PEMTec is the leading engineering company specialized in the development and manufacturing of machinery for precise electrochemical machining. This technology is also known as PECM.",
+    "url": "https://www.linkedin.com/company/pemtec-snc",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC | LinkedIn PEMTec is the leading engineering company specialized in the development and manufacturing of machinery for precise electrochemical machining. This technology is also known as PECM.",
+    "url": "https://de.linkedin.com/company/pemtec-snc",
+    "pass": 3
+   },
+   {
+    "quote": "CEO -Nasser Dayeh - Owner at PEMTEC LLC | LinkedInPEMTec SNC | LinkedInnote 社長｜加藤貞顕氏と歴代社長の一覧Imprint - PEMTec SNCPEMTec SNC Information - RocketReach Owner at PEMTEC LLC · Experience: Pemtec LLC · Location: New York City Metropolitan Area · 39 connections on LinkedIn. View CEO -Nasser Dayeh’s profile on LinkedIn, a professional community ... PEMTec is the leading engineering company specialized in ",
+    "url": "https://www.linkedin.com/in/ceo-nasser-dayeh-6353131a2",
+    "pass": 3
+   },
+   {
+    "quote": "PEMTec SNC | LinkedIn PEMTec is the leading engineering company specialized in the development and manufacturing of machinery for precise electrochemical machining. This technology is also known as PECM.",
+    "url": "https://jp.linkedin.com/company/pemtec-snc",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pemtec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pemtec.de/zh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aeroexpo.online/ja/prod/pemtec-snc-170291.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aeroexpo.online/ja/prod/pemtec-snc/product-170291-19859.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pemtec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pemtec.de/en/about-us/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pemtec-snc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pemtec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pemtec.de/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pemnet.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pemnet.com/jp/industrial-machines/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pemtec.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rainfordprecision.com/news/scerox-pecm-precision-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pemtec.de/en/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sncmfg.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://rocketreach.co/pemtec-snc-profile_b403957bfc0eb099",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/62173-99",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://revenuebase.ai/companies/profiles/pemtec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/pemtec",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pemtec-snc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/pemtec-snc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/ceo-nasser-dayeh-6353131a2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/pemtec-snc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PEMTec SNC",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/en/about-us/",
+    "https://en.industryarena.com/pemtec",
+    "https://www.linkedin.com/company/pemtec-snc",
+    "https://www.youtube.com/channel/UCwmLA_tD0cLtQiHDYRMVSnQ",
+    "https://www.industry-plaza.com/pemtec-snc-36738/",
+    "https://www.usinenouvelle.com/expo/pemtec-snc-36738/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社PEMTec SNC",
+   "results": [
+    "https://contactout.com/company/PEMTec-SNC-25917/headquarters",
+    "https://pemtec.de/en/",
+    "https://pemtec.de/en/about-us/",
+    "https://en.industryarena.com/pemtec",
+    "https://www.youtube.com/@PEMTec/videos",
+    "https://jp.linkedin.com/company/pemtec-snc",
+    "https://www.industry-plaza.com/pemtec-snc-36738/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC 株式会社",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/en/about-us/",
+    "https://en.industryarena.com/pemtec",
+    "https://jp.linkedin.com/company/pemtec-snc",
+    "https://www.industry-plaza.com/pemtec-snc-36738/",
+    "https://rocketreach.co/pemtec-snc-profile_b403957bfc0eb099",
+    "https://www.machinesproduction.fr/entreprise/pemtec-snc?f=p"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＰＥＭＴｅｃ　ＳＮＣ",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/",
+    "https://en.industryarena.com/pemtec",
+    "https://www.youtube.com/channel/UCwmLA_tD0cLtQiHDYRMVSnQ",
+    "https://www.youtube.com/watch?v=YwRxrdWJKEM",
+    "https://www.linkedin.com/company/pemtec-snc",
+    "https://www.facebook.com/PEMTecSNC/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTecSNC",
+   "results": [
+    "https://www.facebook.com/COPIowaDistrict/",
+    "https://www.youtube.com/@COPIOWADistrict",
+    "https://www.facebook.com/gospelassemblychurch/",
+    "https://www.findglocal.com/US/Des-Moines/522159567932559/The-Church-of-Pentecost---Iowa-District",
+    "https://www.copusa.org/",
+    "https://www.youtube.com/watch?v=OLR2tVI0F-k",
+    "https://www.whereorg.com/church-of-pentecost-23111225"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC Japan",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/en/about-us/",
+    "https://www.pemnet.com/jp/",
+    "https://www.pemnet.com/jp/industrial-machines/",
+    "https://jp.linkedin.com/company/pemtec-snc",
+    "https://en.industryarena.com/pemtec",
+    "https://www.aeroexpo.online/ja/prod/pemtec-snc-170291.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC 日本",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/en/about-us/",
+    "https://www.aeroexpo.online/ja/prod/pemtec-snc-170291.html",
+    "https://bizexpo.jp/companies/pemtec",
+    "https://jp.linkedin.com/company/pemtec-snc",
+    "https://www.pemnet.com/jp/",
+    "https://www.pemnet.com/jp/industrial-machines/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PEMTec SNC 日本 導入",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/zh/",
+    "https://www.aeroexpo.online/ja/prod/pemtec-snc-170291.html",
+    "https://www.aeroexpo.online/ja/prod/pemtec-snc/product-170291-19859.html",
+    "https://bizexpo.jp/companies/pemtec",
+    "http://www.ykt.co.jp/kawaraban_old/pdf/pemtec.pdf",
+    "https://www.pemnet.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://pemtec.de/en/",
+    "https://pemtec.de/en/about-us/company/",
+    "https://www.linkedin.com/company/pemtec-snc",
+    "https://www.n-denkei.co.jp/search/results/",
+    "https://jpmktg.winbond.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC Japan",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/en/about-us/",
+    "https://www.pemnet.com/jp/",
+    "https://www.pemnet.com/jp/industrial-machines/",
+    "https://jp.linkedin.com/company/pemtec-snc",
+    "https://en.industryarena.com/pemtec",
+    "https://www.aeroexpo.online/ja/prod/pemtec-snc-170291.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC manufacturing customer case study",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://www.rainfordprecision.com/news/scerox-pecm-precision-case-study",
+    "https://pemtec.de/en/industries/automotive/",
+    "https://sncmfg.com/",
+    "https://www.linkedin.com/posts/pemtec-snc_pemtec-innovation-precisionengineering-activity-7118483003101589504-uPij",
+    "https://www.rainfordprecision.com/pecm-machining",
+    "https://encoma.nl/news/pemtec-snc-and-encoma-bv-at-the-manufacturing-technology-conference-2025/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partner.vw.com/partner",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/pemtec-snc-profile_b403957bfc0eb099",
+    "https://pitchbook.com/profiles/company/62173-99",
+    "https://revenuebase.ai/companies/profiles/pemtec",
+    "https://www.crunchbase.com/organization/pemtec",
+    "https://www.cbinsights.com/company/pemtec/financials",
+    "https://www.pappers.fr/entreprise/pemtec-450696752",
+    "https://www.zoominfo.com/c/pem-tec/430109138"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PEMTec SNC",
+   "results": [
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PEMTec SNC",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com PEMTec SNC",
+   "results": [
+    "https://www.linkedin.com/company/pemtec-snc",
+    "https://de.linkedin.com/company/pemtec-snc",
+    "https://www.linkedin.com/posts/pemtec-snc_pemtec-innovation-precisionengineering-activity-7118483003101589504-uPij",
+    "https://www.linkedin.com/posts/pemtec-snc_pemtec-innovation-precisionengineering-activity-7176472660090990594-NfeY",
+    "https://www.linkedin.com/posts/pemtec-snc_pemtec-innovation-precisionengineering-activity-7155461677923069952-NY8X",
+    "https://www.linkedin.com/posts/pemtec-snc_pemtec-innovation-precisionengineering-activity-7163796645560700928-M71e",
+    "https://www.linkedin.com/posts/pemtec-snc_pemtec-automotiveinnovation-precisionengineering-activity-7136255164021096448-0Srj"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PEMTec SNC",
+   "results": [
+    "https://www.facebook.com/PEMTecSNC/",
+    "https://www.facebook.com/PEMTecSNC/posts/what-if-you-could-machine-the-most-complex-geometries-in-a-single-step-with-no-c/1570857851502938/",
+    "https://www.facebook.com/PEMTecSNC/posts/exploring-the-impact-of-pecm-technology-precision-is-at-the-core-of-every-succes/852571993331531/",
+    "https://www.facebook.com/PEMTecSNC/posts/-revolutionizing-manufacturing-with-pemtec-technologyever-wondered-how-complex-p/933567528565310/",
+    "https://www.facebook.com/PEMTecSNC/videos/pemtec-machines-precision-for-every-application-️/614571494715630/",
+    "https://www.facebook.com/pages/Pemtec/167041536691078/",
+    "https://www.facebook.com/PEMTecSNC/posts/pecm-insights-pemtecs-vision-for-precision-our-in-house-machines-redefine-manufa/880103327245064/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC note 社長",
+   "results": [
+    "https://pemtec.de/en/",
+    "https://pemtec.de/zh/",
+    "https://www.linkedin.com/in/ceo-nasser-dayeh-6353131a2",
+    "https://jp.linkedin.com/company/pemtec-snc",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://en.industryarena.com/pemtec/imprint",
+    "https://rocketreach.co/pemtec-snc-profile_b403957bfc0eb099"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMTec SNC X 投稿",
+   "results": [
+    "https://x.com/pemtec",
+    "https://pemtec.de/en/",
+    "https://pemtec.de/zh/",
+    "https://x.com/Pemtec_Ltd",
+    "https://pemtec.de/",
+    "https://pemtec.de/zh/ueber-uns/",
+    "https://pemtec.de/fr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

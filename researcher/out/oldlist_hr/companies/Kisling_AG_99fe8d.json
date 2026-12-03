@@ -1,0 +1,555 @@
+{
+ "name": "Kisling AG",
+ "aliases": [],
+ "context": "旧営業リスト｜JOINING_ADHESIVES｜送付済み",
+ "researched_at": "2026-12-03T08:12:40.276527+00:00",
+ "official_url": "https://www.kisling.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Produkte im Überblick",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kundenspezifische Produktentwicklung",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecken Sie hochspezialisierte Kleb-, Dicht- und Vergusslösungen für die Elektromotorenproduktion auf",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Strukturklebstoffe mit visueller Prozesskontrolle",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie möchten sicherstellen, dass Ihr Klebevorgang korrekt und effizient durchgeführt wird? Unsere Strukturklebstoffe ändern ihre Farbe während des Klebeprozesses und ermöglichen Ihnen eine visuelle Prozesskontrolle.",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ob vielfach erprobt oder individuell auf Ihre Bedürfnisse abgestimmt – wir stellen sicher, dass Sie die idealen Kleb- und Dichtstoffe für Ihre Anwendung erhalten.",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte im Überblick >",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "In unserem Downloadbereich finden Sie alle wichtigen Dokumente zu unseren Produkten.",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kennzeichnungsfreie Produkte",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner: Kisling",
+    "url": "https://www.kisling.com/kontakt/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte im Überblick",
+    "url": "https://www.kisling.com/kontakt/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Kundenspezifische Produktentwicklung",
+    "url": "https://www.kisling.com/kontakt/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte im Überblick",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "Kundenspezifische Produktentwicklung",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "Glue Source Private Limited",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "Dol pri Ljubljani 28",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "1262 Dol pri Ljubljani",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "Unit 10 Enterprise City, Meadowfield Avenue, Spennymoor, County Durham,",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "Rico Products, Inc.",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "InterSpiN-Projekt Japan",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "MAI Preform 2.0",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "I have read the following notice and accept its content",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will only be used by us after processing to process your request. Your data will not be used for other purposes. Please read our notes on",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transferred encrypted instead. However, for technical reasons, there can be no guarantee that your data will be secure across the entire transmission path. If you want to rule out such a residual risk, cancel the process and let us know about your concern on another channel.",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Our free information newsletter provides monthly updates on news from the CU, events, job vacancies for our members and much more.",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Composites United e.V. is a network of companies and research institutions that covers the entire value chain for fiber-based high-performance applicationsn in Germany, Austria and Switzerland. There are also international representations in Japan and China.",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Kisling ist Ihr kompetenter Sparringpartner in einer Vielzahl von Märkten. Sei es im Bereich der Elektrotechnik und Elektronik, beim Maschinen- und Anlagebau, Fahrzeugbau oder ganz klassisch bei Unterhalt und Reparaturen. Mit Kisling an Ihrer Seite werden Ihre Herausforderungen zu Lösungen. Lösungen, die halten.",
+    "url": "https://www.kisling.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Camì del Mig, 5 / Pol. Ind. Els Garrofers",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Poligono Industrial Trascueto Parcela 1",
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "pass": 1
+   },
+   {
+    "quote": "Your data will only be used by us after processing to process your request. Your data will not be used for other purposes. Please read our notes on",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "InterSpiN-Projekt Japan",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Composites United e.V. is a network of companies and research institutions that covers the entire value chain for fiber-based high-performance applicationsn in Germany, Austria and Switzerland. There are also international representations in Japan and China.",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Kisling AG - Company directory | Würth Group — Kisling AG - Company directory | Würth Group Würth Group https://www.wuerth.com > Kisling-AG",
+    "url": "https://www.wuerth.com/wuerth-group/Company/W%C3%BCrth-worldwide/Company-directory/Kisling-AG.php",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome Kisling AG | Composites United e.V. — Welcome Kisling AG | Composites United e.V. Composites United e.V. https://www.composites-united.com > ...",
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "Kisling AG - Wevolver — Kisling AG - Wevolver Wevolver https://www.wevolver.com > kisling",
+    "url": "https://www.wevolver.com/profile/kisling.ag",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Scott Kisling (@LeanTips) / X Scott Kisling @LeanTips Nov 17, 2017 If, per chance, Trump leaves office during his term and Pence is found guilty of something that makes his ascension to the Presidency unlikely, could the Agnew series of events be replayed? #samrich2017",
+    "url": "https://x.com/LeanTips",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kisling Ag Services (@KislingAg) - Facebook Kisling Ag Services (@KislingAg) - Facebook Facebook https://www.facebook.com > ... > Agricultural Service",
+    "url": "https://www.facebook.com/KislingAg/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kisling.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisling.com/kontakt/ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kisling.com/kontakt/vertriebspartner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.proemion.com/jp/success-stories/case-studies/kaiser-ag.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://answers.and-pro.jp/pharmanews/30818/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/pulse/%E5%AB%8C%E6%B0%97%E6%80%A7%E6%8E%A5%E7%9D%80%E5%89%A4%E3%81%AE%E7%A1%AC%E5%8C%96%E3%81%AE%E5%9B%BD%E5%86%85%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%BE%E3%81%A8%E3%82%81-sfluid-flow-cpmpe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.koshuha.co.jp/%E3%88%B1%E3%82%AB%E3%83%A0%E3%82%B9%E3%80%80%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E4%BA%8B%E6%A5%AD%E6%B5%B7%E5%A4%96%E5%B1%95%E9%96%8B%E9%96%8B%E5%A7%8B/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baslerweb.com/ja-jp/contact/distributors/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth.com/wuerth-group/Company/W%C3%BCrth-worldwide/Company-directory/Kisling-AG.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://relycm.com/white-papers-case-studies/case-study-on-site-kitting-packaging/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaishanusa.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wevolver.com/profile/kisling.ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wuerth.com/wuerth-group/Company/W%C3%BCrth-worldwide/Company-directory/Kisling-AG.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.wuerth.com/wuerth-group/Company/W%C3%BCrth-worldwide/Company-directory/Kisling-AG.php",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kissgear.com/en/company/jobs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/LeanTips",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KislingAg/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kisling AG 日本 導入",
+   "results": [
+    "https://www.proemion.com/jp/success-stories/case-studies/kaiser-ag.html",
+    "https://answers.and-pro.jp/pharmanews/30818/",
+    "https://jp.linkedin.com/pulse/%E5%AB%8C%E6%B0%97%E6%80%A7%E6%8E%A5%E7%9D%80%E5%89%A4%E3%81%AE%E7%A1%AC%E5%8C%96%E3%81%AE%E5%9B%BD%E5%86%85%E3%83%A1%E3%83%BC%E3%82%AB%E3%83%BC%E3%81%BE%E3%81%A8%E3%82%81-sfluid-flow-cpmpe",
+    "https://www.koshuha.co.jp/%E3%88%B1%E3%82%AB%E3%83%A0%E3%82%B9%E3%80%80%E8%A1%A8%E9%9D%A2%E5%87%A6%E7%90%86%E4%BA%8B%E6%A5%AD%E6%B5%B7%E5%A4%96%E5%B1%95%E9%96%8B%E9%96%8B%E5%A7%8B/",
+    "https://www.jbic.go.jp/ja/information/press/press-2016/0701-49306.html",
+    "https://www.kistler.com/JP/ja/%E5%A4%89%E5%8C%96%E3%82%92%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E3%81%A8%E5%85%B1%E3%81%AB%EF%BC%9A%E6%96%B0%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E8%BB%8A%E5%90%91%E3%81%91%E3%81%AE%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80%E3%83%BC%E3%81%8C%E6%8F%90%E4%BE%9B%E3%81%99%E3%82%8B%E9%9B%BB%E5%8B%95%E3%82%B5%E3%83%BC%E3%83%9C%E3%83%97%E3%83%AC%E3%82%B9%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%81%AE%E4%B8%80%E4%BE%8B/C00000215",
+    "https://www.kistler.idxp.jp/techinfo/ppsmovie/",
+    "https://fundinno.com/projects/225",
+    "https://asahi-kasei-mobility.com/",
+    "https://www.kisling.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kisling AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.kisling.com/en/",
+    "https://www.kisling.com/en/terms-and-conditions",
+    "https://www.baslerweb.com/ja-jp/contact/distributors/",
+    "https://www.kisling.com/en/imprint-1",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3901",
+    "https://aglobalgk.com/3600922770242152690832034.html",
+    "https://metoree.com/companies/30310/distributors/",
+    "https://kslaw.jp/keyword/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Kisling AG Japan",
+   "results": [
+    "https://www.kisling.com/en/",
+    "https://www.wuerth.com/wuerth-group/Company/W%C3%BCrth-worldwide/Company-directory/Kisling-AG.php",
+    "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "https://www.kisling.com/en/kisling/careers-at-kisling",
+    "https://www.kissgear.com/en/company/contacts/",
+    "https://gluesource.in/wp-content/uploads/2024/03/Automotive.pdf",
+    "https://substratec.com/en/i/bonding-technologies-adhesive-sealant/instant-adhesive-kisling-5925-kisling-ag",
+    "https://www.perfecdos.com/en/materials/adhesives/kisling-ag/",
+    "https://www.kisling.com/en/contact/general-contact",
+    "https://www.kisling.com/en/kisling/the-company"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Kisling AG manufacturing customer case study",
+   "results": [
+    "https://www.kisling.com/en/markets-applications/success-stories",
+    "https://relycm.com/white-papers-case-studies/case-study-on-site-kitting-packaging/",
+    "https://kaishanusa.com/case-studies/",
+    "https://www.wevolver.com/profile/kisling.ag",
+    "https://thinkpodagency.com/case-studies/manufacturing-web-design/",
+    "https://www.composites-united.com/en/welcom-kisling-ag/",
+    "https://www.vistable.com/case-studies/elringklinger-ag-case-study-software-vistable/",
+    "https://www.adhesivesmag.com/articles/94347-case-study-enhancing-efficiency-in-adhesives-and-coatings-manufacturing",
+    "https://www.aesseal.com/en/resources/case-studies/",
+    "https://www.kisling.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kisling AG white label OR reseller OR partner program",
+   "results": [
+    "https://www.kisling.com/en/expertise/private-label",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.wuerth.com/wuerth-group/Company/W%C3%BCrth-worldwide/Company-directory/Kisling-AG.php",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.kisling.com/en/terms-and-conditions",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://www.nuwebgroup.com/partners/software-reseller-opportunities",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kisling AG founded funding employees revenue",
+   "results": [
+    "https://www.kisling.com/en/kisling/the-company",
+    "https://www.wuerth.com/wuerth-group/Company/W%C3%BCrth-worldwide/Company-directory/Kisling-AG.php",
+    "https://www.kissgear.com/en/company/jobs/",
+    "https://www.kisling.com/en/kisling/careers-at-kisling",
+    "https://www.whu.edu/en/news-insights/whu-magazine/article/start-ups-investment-report-18/",
+    "https://growjo.com/company/GF_Piping_Systems",
+    "https://de.linkedin.com/in/conrad-kissling",
+    "https://nondoc.com/2023/05/09/pondering-245-million-dollar-request-lawmakers-learn-of-panasonic-fines/",
+    "https://www.kiongroup.com/en/Press/Press-Releases/Press-Releases-Detail.html?id=1968913&type=corporate&title=KION%20Group%20has%20additional%20liquidity%20at%20its%20disposal",
+    "https://en.wikipedia.org/wiki/Cargill"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Kisling AG",
+   "results": [
+    "https://note.com/artoday/n/nb42cd9a15c1d?hl=en",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/light_coot554",
+    "https://note.com/worldpeace2024",
+    "https://note.com/brave_raven4464",
+    "https://note.com/re_drive/n/n6f74d5761f99"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kisling AG",
+   "results": [
+    "https://x.com/LeanTips",
+    "https://x.com/wikisling",
+    "https://x.com/hashtag/kisling",
+    "https://x.com:8443/Tyler_Kisling",
+    "https://x.com/edtechinquiry",
+    "https://x.com/alyssafrye22",
+    "https://x.com/ChisholmFFA/status/1118704790232543235"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Kisling AG",
+   "results": [
+    "https://ch.linkedin.com/company/kisling",
+    "https://www.linkedin.com/company/kisling/",
+    "https://www.linkedin.com/in/lukas-kisling-0433b4227",
+    "https://www.linkedin.com/in/andrew-kisling-73a15767",
+    "https://ch.linkedin.com/in/tom-kissling-7777b7100",
+    "https://ch.linkedin.com/in/lothar-kammer-6897ba52",
+    "https://www.linkedin.com/in/ashley-kisling-a22b73182",
+    "https://ch.linkedin.com/company/kissling-ag",
+    "https://www.linkedin.com/in/michael-s-kisling-49a0ab91",
+    "https://www.linkedin.com/in/allen-kisling-4a82a037"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Kisling AG",
+   "results": [
+    "https://www.facebook.com/KislingAg/",
+    "https://www.facebook.com/p/Kissling-AG-100057331634984/",
+    "https://www.facebook.com/moebelkissling/",
+    "https://www.facebook.com/nate.parks.12/",
+    "https://www.facebook.com/p/Gebr-Kissling-AG-100065410392534/",
+    "https://www.facebook.com/OklahomaAg/posts/throughout-2026-we-will-be-highlighting-oklahomans-who-help-make-oklahoma-the-ag/1443007411194200/",
+    "https://www.facebook.com/OklahomaAg/posts/meet-the-faces-of-oklahoma-agriculture-throughout-2026-we-will-be-highlighting-o/1377244631103812/",
+    "https://www.facebook.com/OklahomaAg/posts/back-to-back-american-star-farmers-we-are-so-proud-of-cooper-kline-for-being-rec/1528251852669755/",
+    "https://www.facebook.com/p/Artec-Machine-Systems-100080087441285/",
+    "https://www.facebook.com/KislingAg/posts/started-in-1978-kisling-ag-is-now-a-3rd-generation-operation-offering-️ponds️ter/824471119684627/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Kisling AG note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.kisling.com/en/",
+    "https://www.kisling.com/en/imprint-1",
+    "https://shachojp.com/p/note/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/studie_morii"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kisling AG X 投稿",
+   "results": [
+    "https://x.com/akikokanazawa/media",
+    "http://twitter.com/kippis_sg/status/14196292390",
+    "https://note.com/artoday/n/nc91f34130684",
+    "https://www.youtube.com/watch?v=g9T2jGCqmcA",
+    "https://artmuseum.pref.hokkaido.lg.jp/database/artist/3229",
+    "https://www.instagram.com/xkiing_agustx/",
+    "https://note.com/artoday/n/nb42cd9a15c1d",
+    "https://csakuras.livejournal.com/1423720.html",
+    "https://kisarxgi.tumblr.com/",
+    "https://www.kisling.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

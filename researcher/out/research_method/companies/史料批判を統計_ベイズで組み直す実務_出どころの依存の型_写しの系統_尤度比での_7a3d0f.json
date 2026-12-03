@@ -8,9 +8,69 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-01T15:53:40.498777+00:00",
+ "researched_at": "2026-12-03T07:44:48.250248+00:00",
  "evidence": {
-  "手順・やり方": [
+  "実例": [
+   {
+    "quote": "). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "), accounts for all possibilities, including the blue ball being drawn from a green urn. This normalization ensures that the posterior probabilities sum to 1 and correctly reflect the updated belief. In the example above, by substitution,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ") often occurs with single pieces of evidence in real-world scenarios, where individuals tend to overlook prior probabilities in favor of salient, case-specific details. These paradigms underscore the critical role that the content and amount of evidence play in shaping probabilistic reasoning, and unfortunately, these two factors are deeply confounded in the literature.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Third, the task framing was adjusted to present the problem as either a single-case problem, focusing on the probability of a particular event, or a long-term problem, emphasizing relative frequencies over repeated events. Previous work highlights the influence of this type of framing on reasoning, particularly the distinction between probabilities and frequencies (Sedlmeier and Gigerenzer,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For example, if the prior probability was 0.20, responses ranging from 0.17 to 0.23 would be classified as prior probability responses. “Other” refers to responses outside these ranges. Statistical mode values highlighted in bold.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is just a case of the generalized two-parameter ABC model where λ is fixed at 1. In this model, γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The rational Bayesian norm is another special case of the generalized ABC model where λ is fixed at 2 and γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "highlights the importance of this principle of indifference, which favors equal weights for priors and evidence, when cognitive attention is extended such that λ≫1. Using λ = 2 as an example, it is clear that equal weights for priors and evidence lead to normative Bayesian posteriors (being achieved when",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). Limited cognitive resources induce biased competition between priors and evidence, which is determined by contextual salience. Thus, what appear as heuristics are simply cases where attention is preferentially directed toward certain cues, yielding adaptive yet bounded Bayesian inference (Lieder and Griffiths,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
@@ -18,225 +78,13 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "この方法論は19世紀ドイツで体系化された",
+    "quote": "9. 実例：塩尻峠の合戦",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "その方法論はベルンハイムの『歴史的方法教本』とその入門書（日本では『歴史とは何ぞや』として読まれた）や、ラングロワ＝セニョボスの『歴史研究入門』によって教科書化され[3]、日本では今井登志喜『歴史学研究法』（初出1935年）が古典的方法論の代表的な入門書となった[1]",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「偽書だから全部捨てる」「一次史料だから信じる」という二値処理は、どちらも古典的方法論の水準にすら達していない",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "さらに、「史料が独立でない」と言っても、少なくとも三つの型を区別する必要がある",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "今井登志喜『歴史学研究法』の第六章「方法的作業の一例」は、天文17年（1548年）7月、武田晴信（信玄）が小笠原長時を破った塩尻峠の合戦を題材に、史料の提示から真純性・来歴・本原性・可信性の批判を経て史実を決定するまでの全過程を実演している[1]",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "しかし第5節で区別した第三の依存型、共通の制度的・社会的バイアスがここで効いてくる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "目次構成は「序説」「歴史学を補助する学科」「史料学」「史料批判（外的批判：真純性の批判・来歴批判・本原性の批判／内的批判：可信性の批判）」「綜合」「方法的作業の一例――天文年間塩尻峠の合戦」",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "[3] Ernst Bernheim, Lehrbuch der historischen Methode und der Geschichtsphilosophie, 1889ほか",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The Bias‐and‐Expertise model is a model of how people update beliefs in response to source testimony, which integrates perceptions of the source's bias direction, bias intensity, and their expertise. Within Marr's framework (see, e.g., Peebles & Cooper,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "), which explores inferences about source characteristics, returning corroborating results; while we think this study's results are trustworthy, some methodological issues led us to relegate it to the supplement.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2.1. Method",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3.2. Method",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "[Preprint]. Open Science Framework. 10.31219/osf.io/jrw26",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "(2016). The politically motivated reasoning paradigm, part 1: What politically motivated reasoning is and how to measure it. In Scott R. A. & Kosslyn S. M. (Eds.), Emerging trends in the social and behavioral sciences (1st ed., pp. 1–16). Wiley. 10.1002/9781118900772.etrds0417",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "potential outcomes framework. We review the",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "causal inference is about building a framework that (i)",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A mainstream statistical framework for causal inference is the potential outcomes framework",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "[1–3]. Under this framework, following the dictum ‘ no causation without manipulation ’[ 3], a",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "causal inference has increasingly relied on observational data. The potential outcomes framework",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "observational data. This framework is applicable to a wide range of problems in many disciplines",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "and has been increasingly adopted in the area of machine learning. Other frameworks for causal",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "There are three primary inferential approaches within the potential outcomes framework [ 6]:",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "topic, but rather discuss the big picture of why and how to conduct Bayesian causal inference",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Section 2 introduces the preliminaries of the potential outcomes framework, and brieﬂy",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "discusses several Frequentist methods to causal inference. Section 3 outlines the general structure",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "balance and estimate causal effects. Speciﬁcally, matching methods use a certain algorithm to",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "methods assign a weight to each unit, so that the weighted distribution of the covariates in",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "We will discuss how to specify the outcome model in §4(a).",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "outcomes framework is inherently a missing data problem [ 6,15]. The Bayesian paradigm offers",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そのうえで実際の戦果を推定するには、少なくとも三つを分けて考える必要がある",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「この史料は信用できるか」という問いは、ベイズ的には「この史料の記述は、仮説の真偽によってどれだけ生じやすさが変わるか」という尤度比の問いに置き換わる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「史料間の依存グラフを推定する」という問題は、実は歴史学・文献学が19世紀から取り組んできた古典的問題である",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "保存されなかった史料は観測できない以上、保存機構を現存史料だけから完全に推定することはできず、目録・引用記録・失われた文書への言及・考古学的状況といった外部情報が必要になる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "正確を期せば、これはベイジアンネットワーク全体の同時事後分布を推定したものではなく、依存グラフの概念設計と、手作業で置いたベイズ因子による感度分析、すなわち将来のネットワーク化に向けた最小モデルである",
+    "quote": "以上の枠組みを、具体的な史料批判の古典的な実例に当ててみよう",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -248,225 +96,247 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "ただし断っておくと、これらの事後確率は、仮説を「19日」と「15日」の二つに限定し、事前オッズを1対1とした条件付きの値である",
+    "quote": "前節の独立性の原理が、この事例では結論の反転として現れる",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない",
+    "quote": "後者を扱うには、内応がなければ戦闘結果が変わったか、内応が敗北確率をどれだけ上げたかという反実仮想の評価、たとえば",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "なお、ここで推定しているのはあくまで「内応があったか」という発生の有無であって、「内応が敗因だったか」という因果命題ではない",
+    "quote": "[7] Adrian C. Barbrook, Christopher J. Howe, Norman Blake and Peter Robinson, \"The phylogeny of The Canterbury Tales\", Nature, vol. 394, 1998, p. 839. 進化生物学の系統解析手法を『カンタベリー物語』中「バースの女房の序」の15世紀写本58点に適用し、分岐ネットワーク（split decomposition）による解析結果を示した",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "発生の推定と因果効果の推定は、混同されやすいが別の問題である",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そこでモデルEでは、『甲陽軍鑑』の系統的位置について複数の構造仮説、すなわち独立した早い伝承、家伝群と共通する失われた伝承、家伝群からの派生・編集などを並べ、家伝群を見た後の追加ベイズ因子を、追加情報を与えないと置けば1、完全な独立史料と置けば4、中間的な位置づけなら1.9、という複数シナリオで動かした",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "なお、構造仮説に重みを置いて統合するなら、本来はモデル平均",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "), we use a third‐person paradigm where participants see dialogues between two characters, and it is the participant's task to estimate the priors and posteriors that",
+    "quote": "). For example, a meta‐analysis shows that political partisans perceive claims made about politics to be more credible when they come from in‐group sources (Ditto et al.,",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Participants were shown six fictional dialogues between two characters—James and Anne—concerning the effectiveness of new policies their Government had implemented. In each dialogue, James told Anne what a source had said about the effectiveness of the policy, and then participants were asked to estimate what Anne's degree of belief that the policy had benefited the country should be.",
+    "quote": "contains numerous examples of biases alleged to systematically influence what people believe and say about politics.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": ", and asked to estimate their Leaning, Bias Intensity, and Expertise, in that order. These judgments were blocked by source, giving six blocks, and the blocks were presented in a random order, each on a separate page,",
+    "quote": "Examples of biases and allegations of biases in people's information, reasoning, and intentions when communicating about politics",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Then came the final “Conditionals” section, where participants provided conditional probability estimates for the quantities in Table",
+    "quote": "To obtain predictions from the model we must input priors, which are beliefs about the states of the variables expressed as probabilities. For example, if I think the hypothesis is likely to be true but I am not totally certain, I might have a prior of 0.8, whereas if I think it is probably wrong, I might have a prior of 0.2. Whichever state of the variable corresponds to “1” in Table",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "We used the Bias‐and‐Expertise Model to predict the posterior degrees of belief each participant would assign to Anne in response to each piece of source testimony. We assumed their priors for the effectiveness of the policy would be 0.5, as Anne had said she had “no idea” about them. We then compared these predicted posteriors to the observed posteriors that participants estimated. Fig.",
+    "quote": "shows the Observed and Predicted trends, as well as the significance of the interaction term. In all cases, all individual contrasts are significant (",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "For this reason, we model the nodes in our network as binary variables, that is, variables which have two possible states which they occupy probabilistically, and model the beliefs as point estimates, rather than modeling the nodes as continuous variables with (e.g.) beta distributions for beliefs.",
+    "quote": "[1960], p. 133). Indeed, Republicans and Democrats display many “partisan gaps,” holding opposing beliefs on a range of issues which are congenial to their party's agenda—for example, 50% more Republicans than Democrats say that illegal immigrants have a higher crime rate than nonimmigrants (Peterson & Iyengar,",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": ") had analyzed. Analyses using these estimated probabilities for Study 1 are discussed in Supplementary Material",
+    "quote": "But while the Bias‐and‐Expertise Model has been developed and tested with political contexts primarily in mind, it can be applied to testimony provided by any kind of potentially biased source, and so could be used for research in other domains where biased sources may be present, like financial negotiations, legal cases, advertising, and science communication.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "(2017). Adults with autism overestimate the volatility of the sensory environment. Nature Neuroscience, 20(9), 1293–1299. 10.1038/nn.4615",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "a model for the outcome function μz(x), and estimate the CATE by ˆτ(x) = ˆμ1(x) − ˆμ0(x), and the",
+    "quote": "concepts via examples.",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "PATE byˆτreg = N−1 ∑Ni=1{ˆμ1(Xi) − ˆμ0(Xi)},w h e r eˆμz(x) is the estimated outcome model from the",
+    "quote": "outcome. For example, patients with worse health conditions may be more likely to obtain a",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "more balanced, the causal estimates become less sensitive to the estimate strategy and model",
+    "quote": "To convey the main ideas, we focus on the case with a binary treatment at one time period, which",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "even a misspeciﬁed linear outcome model leads to a consistent estimate ofτ S [17]. On the contrary,",
+    "quote": "speciﬁcation. In the ideal case of a randomized experiment, all—measured and unmeasured—",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "give biased estimates of the causal effects. Moreover, the ﬁt of an outcome model would rely",
+    "quote": "such cases, directly comparing the difference in the outcomes between the two groups would",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "estimates causal effects given the design stage [ 18]. A causal analysis of an observational study",
+    "quote": "The distinction between these estimands is illustrated in the following example.",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "observational studies, e(Xi) is usually unknown and needs to be estimated, e.g. via a logistic",
+    "quote": "Example 3.1. [Covariate adjustment in a randomized experiment] Consider a completely",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "balance and estimate causal effects. Speciﬁcally, matching methods use a certain algorithm to",
+    "quote": "z = 0, 1. In this example, the CATE isτ(x) = (β1 − β0)′x; the PATE, SATE and MATE are",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "ˆe(Xi) denotes the estimated propensity score for unit i. One can further augment the IPW",
+    "quote": "no consensus. For example, Lindley [ 29] argued that all parameters are identiﬁable in Bayesian",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "type of nonlinear models often lead to markedly different causal estimates.",
+    "quote": "prior distribution even with large samples, such as ρ. Another example of a partially identiﬁable",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Figure1. Example4.1:estimatesofmeansofthepotentialoutcomes( a)andtheCATE( b)andcorrespondinguncertaintyband",
+    "quote": "Example 1 revisited We now illustrate the posterior inference of the causal estimands in",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "estimates should increase as the degree of overlap decreases. Below, we reproduce a simple",
+    "quote": "example 3.1. Here, the parameters β’s and σ ’s are identiﬁable, but ρ is not in the Frequentist",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "To estimate the CATE, we ﬁt an outcome model separately in each group: μ(z, x) = fz(x) + ϵi",
+    "quote": "the likelihood of ( β1, σ 21 )a n d( β0, σ 20 ), respectively. For example, imposing the conventional",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "interval estimates of the CATE, but a marked difference emerges in the region of poor overlap.",
+    "quote": "causal estimand is case-dependent and generally adds complexity to the analysis compared to the",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "non-parametric estimates often have slow convergence rates in this regime, which translates into",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "統計学で同じ標本を複製してサンプルサイズを水増ししてはいけないのと同じである",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "史料が保存される確率は、権力者にとって都合がよいか、公的機関が作成したか、大量に複製されたか、後世に正統とされたか、寺社や役所に保管されたか、といった条件に依存する",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "本格的に構築するなら、統計学・機械学習の既存の道具立てがそのまま使える",
-    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "PDF (2.7 MB)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "papers/07-harmeling-tr.pdf.",
-    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "WassermanExmpl/WassermanR4a.pdf.",
+    "quote": "Frequentist procedures into Bayesian inference. For example, Taddy et al. [40]u s e di tt oq u a n t i f y",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
   "失敗・落とし穴": [
+   {
+    "quote": "Cognitive biases as Bayesian probability weighting in context - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Cognitive biases as Bayesian probability weighting in context",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Bayesian inference, decision making, cognitive biases, learning from context, computational models, decision support",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The experimental demonstration of cognitive biases, particularly narrower probabilistic biases such as conservatism bias and base-rate neglect, has been taken as evidence that human probabilistic reasoning deviates in significant ways from normative Bayesian theory (Kahneman et al.,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The current study focuses on understanding the context sensitivity of these probabilistic biases. First, I examine how task content influences the weighting of prior information and evidence in belief updating. Traditionally, conservatism bias has been studied in so-called small-world (Savage,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "fre), were strongly biased toward the likelihood of the evidence (0.775). This indicates poor calibration to the Bayesian posterior and is commonly referred to as base-rate neglect.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "tasks, indicating a strong conservatism bias. Thus, these average subjective posteriors were poorly calibrated to the Bayesian posterior of 0.878. In contrast, average subjective probability judgments in the cab scenarios exhibited limited sensitivity to evidence. Subjective posteriors in cab",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). Notably, few participants provided responses close to the Bayesian posterior in the cab tasks, confirming that group-level biases reflect consistent individual patterns. Additionally, a considerable number of responses in all conditions fell into the “other” category, indicating variability beyond the main trends.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A process model of probabilistic biases is presented in the remainder of this discussion. It formalizes the current results in the Adaptive Bayesian Cognition (ABC) model, which builds on the literature on probability weighting. This literature is further elaborated in",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ")], including the manipulation of its strength, receives proportionally less cognitive attention. This results in the conservatism bias, which increases with the amount of evidence. In contrast, large-world scenarios, have an impression of potentially causal variables and present seemingly convincing evidence. They seem to favor low γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "values anchor posteriors to priors even in the presence of strong evidence, reflecting probabilistic biases such as conservatism and possibly related behavioral tendencies such as perseveration or rumination (Kopp,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Taken together, these observations suggest that the highly competitive interaction between priors and evidence considered in the ABC model may account for a number of probabilistic biases observed in a variety of empirical studies. The ABC model balances the competitive interaction between priors and evidence through the weighting parameter γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
@@ -732,7 +602,73 @@
     "first_seen": "2026-11-09"
    }
   ],
-  "実例": [
+  "手順・やり方": [
+   {
+    "quote": "Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). Here they operate in a “non-causal” framework, as in an “empire of chance.” In contrast, large-world problems involve ill-defined probabilities and often contain information that invites causal interpretations. Kahneman and Tversky (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In a second step, the effectiveness of manipulating the task content from the small-world (urn) problem to the large-world scenario was tested after collapsing the data from the two content versions of the cab problem. In",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", provides an adaptive framework for Bayesian inference. Distinctive features of the ABC model include its use of log odds transformations to simplify the integration of probabilistic information and its parameter flexibility, where γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and λ are dynamic and adapt to the task context. This integrated framework highlights the importance of further empirical investigation to disentangle the distinct contributions of γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In conclusion, within the ABC framework, heuristic reasoning (e.g., representativeness) is not qualitatively different from Bayesian reasoning (Gigerenzer and Brighton,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "parameters and appropriate hierarchical modeling is a crucial step for future research on probabilistic belief-updating behavior.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). In this way, the ABC model could become a valuable framework for linking Bayesian cognition to its neural substrates (Kopp,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "BK: Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing – original draft, Writing – review & editing.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Koehler J. (1996). The base rate fallacy reconsidered: descriptive, normative, and methodological challenges. Behav. Brain Sci.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Tversky A., Kahneman D. (1977). “Causal thinking in judgment under uncertainty,” in Basic Problems in Methodology and Linguistics, eds. R. Butts and J. Hintikka (Dordrecht, NL: Reidel), 167–190. 10.21236/ADA056667",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
@@ -740,13 +676,243 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "9. 実例：塩尻峠の合戦",
+    "quote": "この方法論は19世紀ドイツで体系化された",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "以上の枠組みを、具体的な史料批判の古典的な実例に当ててみよう",
+    "quote": "その方法論はベルンハイムの『歴史的方法教本』とその入門書（日本では『歴史とは何ぞや』として読まれた）や、ラングロワ＝セニョボスの『歴史研究入門』によって教科書化され[3]、日本では今井登志喜『歴史学研究法』（初出1935年）が古典的方法論の代表的な入門書となった[1]",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「偽書だから全部捨てる」「一次史料だから信じる」という二値処理は、どちらも古典的方法論の水準にすら達していない",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "さらに、「史料が独立でない」と言っても、少なくとも三つの型を区別する必要がある",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "今井登志喜『歴史学研究法』の第六章「方法的作業の一例」は、天文17年（1548年）7月、武田晴信（信玄）が小笠原長時を破った塩尻峠の合戦を題材に、史料の提示から真純性・来歴・本原性・可信性の批判を経て史実を決定するまでの全過程を実演している[1]",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "しかし第5節で区別した第三の依存型、共通の制度的・社会的バイアスがここで効いてくる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "目次構成は「序説」「歴史学を補助する学科」「史料学」「史料批判（外的批判：真純性の批判・来歴批判・本原性の批判／内的批判：可信性の批判）」「綜合」「方法的作業の一例――天文年間塩尻峠の合戦」",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "[3] Ernst Bernheim, Lehrbuch der historischen Methode und der Geschichtsphilosophie, 1889ほか",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The Bias‐and‐Expertise model is a model of how people update beliefs in response to source testimony, which integrates perceptions of the source's bias direction, bias intensity, and their expertise. Within Marr's framework (see, e.g., Peebles & Cooper,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "), which explores inferences about source characteristics, returning corroborating results; while we think this study's results are trustworthy, some methodological issues led us to relegate it to the supplement.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2.1. Method",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3.2. Method",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "[Preprint]. Open Science Framework. 10.31219/osf.io/jrw26",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "(2016). The politically motivated reasoning paradigm, part 1: What politically motivated reasoning is and how to measure it. In Scott R. A. & Kosslyn S. M. (Eds.), Emerging trends in the social and behavioral sciences (1st ed., pp. 1–16). Wiley. 10.1002/9781118900772.etrds0417",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "potential outcomes framework. We review the",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "causal inference is about building a framework that (i)",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A mainstream statistical framework for causal inference is the potential outcomes framework",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "[1–3]. Under this framework, following the dictum ‘ no causation without manipulation ’[ 3], a",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "causal inference has increasingly relied on observational data. The potential outcomes framework",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "observational data. This framework is applicable to a wide range of problems in many disciplines",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "and has been increasingly adopted in the area of machine learning. Other frameworks for causal",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "There are three primary inferential approaches within the potential outcomes framework [ 6]:",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "topic, but rather discuss the big picture of why and how to conduct Bayesian causal inference",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Section 2 introduces the preliminaries of the potential outcomes framework, and brieﬂy",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "discusses several Frequentist methods to causal inference. Section 3 outlines the general structure",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "balance and estimate causal effects. Speciﬁcally, matching methods use a certain algorithm to",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "methods assign a weight to each unit, so that the weighted distribution of the covariates in",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "We will discuss how to specify the outcome model in §4(a).",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "outcomes framework is inherently a missing data problem [ 6,15]. The Bayesian paradigm offers",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": ", which is a free parameter estimated from the data (see",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", can be seamlessly integrated with recent meta-analytic results. These provide empirical estimates of the weights assigned to priors and evidence in sequential urn tasks (Zhu et al.,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ") applied hierarchical Bayesian modeling to estimate γ separately for each participant and task, assuming these individual γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "\\text{史料批判} = \\text{データ来歴の確認} + \\text{誤差モデルの推定} + \\text{バイアスの評価} + \\text{独立データによる検証}",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そのうえで実際の戦果を推定するには、少なくとも三つを分けて考える必要がある",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「この史料は信用できるか」という問いは、ベイズ的には「この史料の記述は、仮説の真偽によってどれだけ生じやすさが変わるか」という尤度比の問いに置き換わる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「史料間の依存グラフを推定する」という問題は、実は歴史学・文献学が19世紀から取り組んできた古典的問題である",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "保存されなかった史料は観測できない以上、保存機構を現存史料だけから完全に推定することはできず、目録・引用記録・失われた文書への言及・考古学的状況といった外部情報が必要になる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "正確を期せば、これはベイジアンネットワーク全体の同時事後分布を推定したものではなく、依存グラフの概念設計と、手作業で置いたベイズ因子による感度分析、すなわち将来のネットワーク化に向けた最小モデルである",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -758,151 +924,225 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "前節の独立性の原理が、この事例では結論の反転として現れる",
+    "quote": "ただし断っておくと、これらの事後確率は、仮説を「19日」と「15日」の二つに限定し、事前オッズを1対1とした条件付きの値である",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "後者を扱うには、内応がなければ戦闘結果が変わったか、内応が敗北確率をどれだけ上げたかという反実仮想の評価、たとえば",
+    "quote": "別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "[7] Adrian C. Barbrook, Christopher J. Howe, Norman Blake and Peter Robinson, \"The phylogeny of The Canterbury Tales\", Nature, vol. 394, 1998, p. 839. 進化生物学の系統解析手法を『カンタベリー物語』中「バースの女房の序」の15世紀写本58点に適用し、分岐ネットワーク（split decomposition）による解析結果を示した",
+    "quote": "なお、ここで推定しているのはあくまで「内応があったか」という発生の有無であって、「内応が敗因だったか」という因果命題ではない",
     "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "). For example, a meta‐analysis shows that political partisans perceive claims made about politics to be more credible when they come from in‐group sources (Ditto et al.,",
+    "quote": "発生の推定と因果効果の推定は、混同されやすいが別の問題である",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そこでモデルEでは、『甲陽軍鑑』の系統的位置について複数の構造仮説、すなわち独立した早い伝承、家伝群と共通する失われた伝承、家伝群からの派生・編集などを並べ、家伝群を見た後の追加ベイズ因子を、追加情報を与えないと置けば1、完全な独立史料と置けば4、中間的な位置づけなら1.9、という複数シナリオで動かした",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "なお、構造仮説に重みを置いて統合するなら、本来はモデル平均",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "), we use a third‐person paradigm where participants see dialogues between two characters, and it is the participant's task to estimate the priors and posteriors that",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "contains numerous examples of biases alleged to systematically influence what people believe and say about politics.",
+    "quote": "Participants were shown six fictional dialogues between two characters—James and Anne—concerning the effectiveness of new policies their Government had implemented. In each dialogue, James told Anne what a source had said about the effectiveness of the policy, and then participants were asked to estimate what Anne's degree of belief that the policy had benefited the country should be.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Examples of biases and allegations of biases in people's information, reasoning, and intentions when communicating about politics",
+    "quote": ", and asked to estimate their Leaning, Bias Intensity, and Expertise, in that order. These judgments were blocked by source, giving six blocks, and the blocks were presented in a random order, each on a separate page,",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "To obtain predictions from the model we must input priors, which are beliefs about the states of the variables expressed as probabilities. For example, if I think the hypothesis is likely to be true but I am not totally certain, I might have a prior of 0.8, whereas if I think it is probably wrong, I might have a prior of 0.2. Whichever state of the variable corresponds to “1” in Table",
+    "quote": "Then came the final “Conditionals” section, where participants provided conditional probability estimates for the quantities in Table",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "shows the Observed and Predicted trends, as well as the significance of the interaction term. In all cases, all individual contrasts are significant (",
+    "quote": "We used the Bias‐and‐Expertise Model to predict the posterior degrees of belief each participant would assign to Anne in response to each piece of source testimony. We assumed their priors for the effectiveness of the policy would be 0.5, as Anne had said she had “no idea” about them. We then compared these predicted posteriors to the observed posteriors that participants estimated. Fig.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "[1960], p. 133). Indeed, Republicans and Democrats display many “partisan gaps,” holding opposing beliefs on a range of issues which are congenial to their party's agenda—for example, 50% more Republicans than Democrats say that illegal immigrants have a higher crime rate than nonimmigrants (Peterson & Iyengar,",
+    "quote": "For this reason, we model the nodes in our network as binary variables, that is, variables which have two possible states which they occupy probabilistically, and model the beliefs as point estimates, rather than modeling the nodes as continuous variables with (e.g.) beta distributions for beliefs.",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "But while the Bias‐and‐Expertise Model has been developed and tested with political contexts primarily in mind, it can be applied to testimony provided by any kind of potentially biased source, and so could be used for research in other domains where biased sources may be present, like financial negotiations, legal cases, advertising, and science communication.",
+    "quote": ") had analyzed. Analyses using these estimated probabilities for Study 1 are discussed in Supplementary Material",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "concepts via examples.",
+    "quote": "(2017). Adults with autism overestimate the volatility of the sensory environment. Nature Neuroscience, 20(9), 1293–1299. 10.1038/nn.4615",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "a model for the outcome function μz(x), and estimate the CATE by ˆτ(x) = ˆμ1(x) − ˆμ0(x), and the",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "outcome. For example, patients with worse health conditions may be more likely to obtain a",
+    "quote": "PATE byˆτreg = N−1 ∑Ni=1{ˆμ1(Xi) − ˆμ0(Xi)},w h e r eˆμz(x) is the estimated outcome model from the",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "To convey the main ideas, we focus on the case with a binary treatment at one time period, which",
+    "quote": "more balanced, the causal estimates become less sensitive to the estimate strategy and model",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "speciﬁcation. In the ideal case of a randomized experiment, all—measured and unmeasured—",
+    "quote": "even a misspeciﬁed linear outcome model leads to a consistent estimate ofτ S [17]. On the contrary,",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "such cases, directly comparing the difference in the outcomes between the two groups would",
+    "quote": "give biased estimates of the causal effects. Moreover, the ﬁt of an outcome model would rely",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "The distinction between these estimands is illustrated in the following example.",
+    "quote": "estimates causal effects given the design stage [ 18]. A causal analysis of an observational study",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Example 3.1. [Covariate adjustment in a randomized experiment] Consider a completely",
+    "quote": "observational studies, e(Xi) is usually unknown and needs to be estimated, e.g. via a logistic",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "z = 0, 1. In this example, the CATE isτ(x) = (β1 − β0)′x; the PATE, SATE and MATE are",
+    "quote": "balance and estimate causal effects. Speciﬁcally, matching methods use a certain algorithm to",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "no consensus. For example, Lindley [ 29] argued that all parameters are identiﬁable in Bayesian",
+    "quote": "ˆe(Xi) denotes the estimated propensity score for unit i. One can further augment the IPW",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "prior distribution even with large samples, such as ρ. Another example of a partially identiﬁable",
+    "quote": "type of nonlinear models often lead to markedly different causal estimates.",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Example 1 revisited We now illustrate the posterior inference of the causal estimands in",
+    "quote": "Figure1. Example4.1:estimatesofmeansofthepotentialoutcomes( a)andtheCATE( b)andcorrespondinguncertaintyband",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "example 3.1. Here, the parameters β’s and σ ’s are identiﬁable, but ρ is not in the Frequentist",
+    "quote": "estimates should increase as the degree of overlap decreases. Below, we reproduce a simple",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "the likelihood of ( β1, σ 21 )a n d( β0, σ 20 ), respectively. For example, imposing the conventional",
+    "quote": "To estimate the CATE, we ﬁt an outcome model separately in each group: μ(z, x) = fz(x) + ϵi",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "causal estimand is case-dependent and generally adds complexity to the analysis compared to the",
+    "quote": "interval estimates of the CATE, but a marked difference emerges in the region of poor overlap.",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Frequentist procedures into Bayesian inference. For example, Taddy et al. [40]u s e di tt oq u a n t i f y",
+    "quote": "non-parametric estimates often have slow convergence rates in this regime, which translates into",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF (3.1 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "統計学で同じ標本を複製してサンプルサイズを水増ししてはいけないのと同じである",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "史料が保存される確率は、権力者にとって都合がよいか、公的機関が作成したか、大量に複製されたか、後世に正統とされたか、寺社や役所に保管されたか、といった条件に依存する",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "本格的に構築するなら、統計学・機械学習の既存の道具立てがそのまま使える",
+    "url": "https://note.com/reading_monkey/n/nb4523f84f3df",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "PDF (2.7 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "papers/07-harmeling-tr.pdf.",
+    "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "WassermanExmpl/WassermanR4a.pdf.",
     "url": "http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -933,107 +1173,42 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/fine_lotus381/n/nb8ed0c6e2d68",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/tasuto11/n/n42eb4fb307e6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/nakashimay/misc/55432858",
+    "url": "https://note.com/regal_emu9690/n/n91b229e91323",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
-    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "url": "https://link.springer.com/article/10.1007/s11229-020-02595-2",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.2014.39.e45",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://scidbase.nipr.ac.jp/modules/metadata/index.php?content_id=205",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://researchmap.jp/nonomiyaa/published_papers/30170512/attachment_file.pdf",
+    "url": "https://journals.sagepub.com/doi/pdf/10.1177/15586898211037412",
     "status": "http_403",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1913913/p141.pdf",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/cogs.70141",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://link.springer.com/article/10.1007/s11229-021-03244-y",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://chuo-u.repo.nii.ac.jp/records/17835",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://researchmap.jp/nakashimay/misc/55432848",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://chuo-u.repo.nii.ac.jp/records/2000651",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://repository.kulib.kyoto-u.ac.jp/handle/2433/174067",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401875/1378403.url",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://imis.igaku-shoin.co.jp/journal/contents/_internal/32b3bb30-5fd4-4a5d-9a72-23ecfa7de2a2/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://research-er.jp/articles/search?category_id=7484",
-    "status": "network_error:ConnectTimeout",
-    "method": "http"
-   },
-   {
-    "url": "https://escholarship.org/content/qt19x670dt/qt19x670dt_noSplash_69a7927d68743c53ce02458fed128ce3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0123511",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://schoeppl.me/MA-thesis.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://libguides.lub.lu.se/c.php?g=731097&p=5331363",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Source_criticism",
+    "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1861515/full",
     "status": "ok",
     "method": "http"
    }
@@ -1047,81 +1222,48 @@
     "https://note.com/reading_monkey/n/nb4523f84f3df",
     "https://note.com/platypus2000jp/n/n7b306ee8cfb6",
     "https://note.com/paguinu/n/n5bc5398bedab",
-    "https://note.com/fine_lotus381/n/nb8ed0c6e2d68",
     "https://note.com/tasuto11/n/n42eb4fb307e6",
-    "https://note.com/yasu_maru/n/nf4ecf6f089b7"
+    "https://note.com/regal_emu9690/n/n91b229e91323",
+    "https://note.com/e_dao/n/n813546184aba"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） note",
-   "results": [
-    "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://researchmap.jp/nakashimay/misc/55432858"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 2
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） やり方",
-   "results": [
-    "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "http://www.rde.ac/DOIx.php?id=10.5395/rde.2014.39.e45",
-    "https://scidbase.nipr.ac.jp/modules/metadata/index.php?content_id=205",
-    "https://researchmap.jp/nonomiyaa/published_papers/30170512/attachment_file.pdf",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1913913/p141.pdf",
-    "https://chuo-u.repo.nii.ac.jp/records/17835",
-    "https://webview.isho.jp/journal/detail/pdf/10.15105/CE.0000002623",
-    "https://dc.hj.sanno.ac.jp/oc/text_sample/B9L0/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） 事例",
-   "results": [
-    "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://researchmap.jp/nakashimay/misc/55432848",
-    "https://chuo-u.repo.nii.ac.jp/records/2000651",
-    "https://repository.kulib.kyoto-u.ac.jp/dspace/handle/2433/174067",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401875/1378403.url",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/32b3bb30-5fd4-4a5d-9a72-23ecfa7de2a2/",
-    "https://research-er.jp/articles/search?category_id=7484",
-    "https://kansai-u.repo.nii.ac.jp/records/10132",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401944/1378472.url"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "source criticism Bayesian dependence between sources stemmatics reliability weighting",
    "results": [
-    "https://escholarship.org/content/qt19x670dt/qt19x670dt_noSplash_69a7927d68743c53ce02458fed128ce3.pdf",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/",
-    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0123511",
-    "https://schoeppl.me/MA-thesis.pdf",
-    "https://libguides.lub.lu.se/c.php?g=731097&p=5331363",
-    "https://en.wikipedia.org/wiki/Source_criticism",
-    "https://psycnet.apa.org/record/1984-12186-001",
-    "https://rs.ieee.org/images/files/techact/LiR/comparative%20analysis%20of%20bayesian%20and%20classical%20approaches%20for%20software%20reliability%20measurement.pdf",
-    "https://journalofdigitalhumanities.org/3-2/provenance-meets-source-criticism/",
-    "https://journals.sagepub.com/doi/pdf/10.1177/15586898211037412"
+    "https://link.springer.com/article/10.1007/s11229-020-02595-2",
+    "https://journals.sagepub.com/doi/pdf/10.1177/15586898211037412",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "https://onlinelibrary.wiley.com/doi/10.1111/cogs.70141",
+    "https://link.springer.com/article/10.1007/s11229-021-03244-y",
+    "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1861515/full",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5317204/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）",
@@ -1129,10 +1271,10 @@
     "https://note.com/hip_duck2716/n/n43bccc8e0e5d",
     "https://note.com/reading_monkey/n/nb4523f84f3df",
     "https://note.com/platypus2000jp/n/n7b306ee8cfb6",
-    "https://note.com/yasu_maru/n/nf4ecf6f089b7",
     "https://note.com/e_dao/n/n813546184aba",
-    "https://note.com/fine_lotus381/n/nb8ed0c6e2d68",
-    "https://note.com/paguinu/n/n5bc5398bedab"
+    "https://note.com/yasu_maru/n/nf4ecf6f089b7",
+    "https://note.com/paguinu/n/n5bc5398bedab",
+    "https://note.com/regal_emu9690/n/n91b229e91323"
    ],
    "engines": [
     "ddgs:google"
@@ -1142,16 +1284,16 @@
   {
    "query": "site:x.com 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）",
    "results": [
-    "https://x.com/genkuroki/status/2108455028642210077",
     "https://x.com/urakkun26/status/2100125874540720214",
     "https://x.com/kurubushi_rm/status/2111670402095477031",
     "https://x.com/ykamit/status/2108195666883436988",
-    "https://x.com/ykamit/status/2108186365603234081",
     "https://x.com/LEBS_official/status/2075063895707066877",
-    "https://x.com/oshiho_dreaming/status/2110051394216669259"
+    "https://x.com/ykamit/status/2108186365603234081",
+    "https://x.com/oshiho_dreaming/status/2110051394216669259",
+    "https://x.com/itoeiji110704/status/2109480646074884203"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -1161,13 +1303,13 @@
     "https://www.linkedin.com/in/diogomda",
     "https://uk.linkedin.com/in/fadi-chadli-5437221b",
     "https://sn.linkedin.com/in/ndarinfo-pointcom-46289a265",
-    "https://jp.linkedin.com/pulse/case-bayesian-reasoning-matt-gunter-wj3me?tl=ja",
     "https://uk.linkedin.com/in/simon-hipkiss-66aa8894",
     "https://jp.linkedin.com/pulse/frequentist-bayesian-statistics-what-where-heading-chandramouli-r-vynsc?tl=ja",
+    "https://jp.linkedin.com/pulse/applications-bayes-theorem-statistical-inference-modern-mohanty-hokic?tl=ja",
     "https://www.linkedin.com/posts/junya-masuda-a720a1149_東京理科大学-創域理工学部の大学院向け授業でベイズ統計の実務応用として講義を4回-activity-7151067328548368384-p_fq"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1176,11 +1318,11 @@
    "results": [
     "https://www.facebook.com/RisshoShigaku/posts/学部大学院の古文書学実習で博物館史料を調査8月21日金本学科教員石山秀和先生日本近世史ご指導のもと古文書学実習の一環として横須賀市自然人文博物館を訪問し館蔵史料/1570558531533560/",
     "https://www.facebook.com/yukusu42/posts/ケインズ-x-生産性-統計データ-経済指標-yusukekusuyama-48-楠山祐輔-ｈｐ-official-newspicks/2701249710027153/",
-    "https://www.facebook.com/RandDsc/posts/4909892322390624/",
     "https://www.facebook.com/physicaltherapydiagnosis/posts/第3回ベイズ推定の考え方を用いた仮説検定-ベイズファクターとは第1回第2回の記事はお読みになられましたでしょうかいよいよ今回は実践的なベイズ統計を用いた仮説検定/929881922260287/",
+    "https://www.facebook.com/RandDsc/posts/4909892322390624/",
     "https://www.facebook.com/sou.nobukawa/videos/ベイズ推定データで不確実性を減らす方法未知の値を推定するベイズ推定正解を一つに決めず知識の不確かさそのものを確率分布として扱うのが特徴です例えば表が出る確率が全/1058052177369083/",
     "https://www.facebook.com/tpsearlychina/posts/孫正軍-什麼是史料批判研究近年來歷史學研究中文本text是一個極為醒目的名詞出現頻率之高絕對可以躋身熱門詞彙之列文本一詞最初是由結構主義和後結構主義語言學者提出/1244598124372872/",
-    "https://www.facebook.com/UTokyo.foundation/photos/東京大学史料編纂所基金部局基金️2025年活動報告史料編纂所では国宝島津家文書をはじめ20万点以上の貴重な史料を所蔵皆様のご支援により修復保全が進み次世代への継/1480894767376824/"
+    "https://www.facebook.com/techdesignpage/posts/技術者のための実務で役立つ統計解析入門シリーズhttpstech-djpcolumnds_begginer5統計ビギナーでも大丈夫オンデマンドなので何度でも繰り/266251228629431/"
    ],
    "engines": [
     "ddgs:google"
@@ -1189,58 +1331,276 @@
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） note 社長",
-   "results": [
-    "https://note.com/reading_monkey/n/nb4523f84f3df",
-    "https://note.com/hokkaido_up/n/nde4f5e03ff00",
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://note.com/reading_monkey/m/m081c08fc12be",
-    "https://researchmap.jp/researchmap01010905/misc/40208248",
-    "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/95447/1/Sango_Nishio_abstract.pdf",
-    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
-    "https://chuo-u.repo.nii.ac.jp/records/17835"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け） X 投稿",
-   "results": [
-    "https://zendy.io/title/10.5005/jp-journals-10082-02248",
-    "https://doi.org/10.18884/00000609",
-    "https://dbsj.org/journal/dbsj_journal/dbsj_journal_vol8_no1/",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401261/1377789.url",
-    "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.038523770850080644",
-    "https://chuo-u.repo.nii.ac.jp/records/17835",
-    "https://srad.jp/~akiraani/journal/609736",
-    "https://tsukuba.repo.nii.ac.jp/records/47829",
-    "https://kio.repo.nii.ac.jp/records/84"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "source criticism Bayesian dependence between sources stemmatics reliability weighting site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/dmendes01_decisionintelligence-ai-dataintelligence-activity-7475506511801204736-O7Ee",
-    "https://www.linkedin.com/pulse/bayesian-inference-reliability-engineers-from-failure-chen-ph-d--mxs5e",
-    "https://pe.linkedin.com/posts/joey-mccollum-a79569155_using-bayesian-phylogenetics-to-infer-manuscript-activity-7143600466252247040-0e7w",
-    "https://pe.linkedin.com/advice/1/how-can-you-assess-information-sources-reliability",
-    "https://business.linkedin.com/hire/hiring-integrations/ats-integrations",
-    "https://pt.linkedin.com/advice/3/how-do-you-choose-between-swing-weighting-direct?lang=pt",
-    "https://my.linkedin.com/posts/interacoustics-as_the-solution-to-noise-in-your-abr-measurements-activity-6990932850896207872-A_Xm"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 3,
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "), accounts for all possibilities, including the blue ball being drawn from a green urn. This normalization ensures that the posterior probabilities sum to 1 and correctly reflect the updated belief. In the example above, by substitution,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ") often occurs with single pieces of evidence in real-world scenarios, where individuals tend to overlook prior probabilities in favor of salient, case-specific details. These paradigms underscore the critical role that the content and amount of evidence play in shaping probabilistic reasoning, and unfortunately, these two factors are deeply confounded in the literature.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Third, the task framing was adjusted to present the problem as either a single-case problem, focusing on the probability of a particular event, or a long-term problem, emphasizing relative frequencies over repeated events. Previous work highlights the influence of this type of framing on reasoning, particularly the distinction between probabilities and frequencies (Sedlmeier and Gigerenzer,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For example, if the prior probability was 0.20, responses ranging from 0.17 to 0.23 would be classified as prior probability responses. “Other” refers to responses outside these ranges. Statistical mode values highlighted in bold.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "is just a case of the generalized two-parameter ABC model where λ is fixed at 1. In this model, γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The rational Bayesian norm is another special case of the generalized ABC model where λ is fixed at 2 and γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "highlights the importance of this principle of indifference, which favors equal weights for priors and evidence, when cognitive attention is extended such that λ≫1. Using λ = 2 as an example, it is clear that equal weights for priors and evidence lead to normative Bayesian posteriors (being achieved when",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). Limited cognitive resources induce biased competition between priors and evidence, which is determined by contextual salience. Thus, what appear as heuristics are simply cases where attention is preferentially directed toward certain cues, yielding adaptive yet bounded Bayesian inference (Lieder and Griffiths,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Cognitive biases as Bayesian probability weighting in context - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Cognitive biases as Bayesian probability weighting in context",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Bayesian inference, decision making, cognitive biases, learning from context, computational models, decision support",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The experimental demonstration of cognitive biases, particularly narrower probabilistic biases such as conservatism bias and base-rate neglect, has been taken as evidence that human probabilistic reasoning deviates in significant ways from normative Bayesian theory (Kahneman et al.,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The current study focuses on understanding the context sensitivity of these probabilistic biases. First, I examine how task content influences the weighting of prior information and evidence in belief updating. Traditionally, conservatism bias has been studied in so-called small-world (Savage,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "fre), were strongly biased toward the likelihood of the evidence (0.775). This indicates poor calibration to the Bayesian posterior and is commonly referred to as base-rate neglect.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "tasks, indicating a strong conservatism bias. Thus, these average subjective posteriors were poorly calibrated to the Bayesian posterior of 0.878. In contrast, average subjective probability judgments in the cab scenarios exhibited limited sensitivity to evidence. Subjective posteriors in cab",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). Notably, few participants provided responses close to the Bayesian posterior in the cab tasks, confirming that group-level biases reflect consistent individual patterns. Additionally, a considerable number of responses in all conditions fell into the “other” category, indicating variability beyond the main trends.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A process model of probabilistic biases is presented in the remainder of this discussion. It formalizes the current results in the Adaptive Bayesian Cognition (ABC) model, which builds on the literature on probability weighting. This literature is further elaborated in",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ")], including the manipulation of its strength, receives proportionally less cognitive attention. This results in the conservatism bias, which increases with the amount of evidence. In contrast, large-world scenarios, have an impression of potentially causal variables and present seemingly convincing evidence. They seem to favor low γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "values anchor posteriors to priors even in the presence of strong evidence, reflecting probabilistic biases such as conservatism and possibly related behavioral tendencies such as perseveration or rumination (Kopp,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Taken together, these observations suggest that the highly competitive interaction between priors and evidence considered in the ABC model may account for a number of probabilistic biases observed in a variety of empirical studies. The ABC model balances the competitive interaction between priors and evidence through the weighting parameter γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). Here they operate in a “non-causal” framework, as in an “empire of chance.” In contrast, large-world problems involve ill-defined probabilities and often contain information that invites causal interpretations. Kahneman and Tversky (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In a second step, the effectiveness of manipulating the task content from the small-world (urn) problem to the large-world scenario was tested after collapsing the data from the two content versions of the cab problem. In",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", provides an adaptive framework for Bayesian inference. Distinctive features of the ABC model include its use of log odds transformations to simplify the integration of probabilistic information and its parameter flexibility, where γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and λ are dynamic and adapt to the task context. This integrated framework highlights the importance of further empirical investigation to disentangle the distinct contributions of γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In conclusion, within the ABC framework, heuristic reasoning (e.g., representativeness) is not qualitatively different from Bayesian reasoning (Gigerenzer and Brighton,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "parameters and appropriate hierarchical modeling is a crucial step for future research on probabilistic belief-updating behavior.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "). In this way, the ABC model could become a valuable framework for linking Bayesian cognition to its neural substrates (Kopp,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "BK: Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing – original draft, Writing – review & editing.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Koehler J. (1996). The base rate fallacy reconsidered: descriptive, normative, and methodological challenges. Behav. Brain Sci.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Tversky A., Kahneman D. (1977). “Causal thinking in judgment under uncertainty,” in Basic Problems in Methodology and Linguistics, eds. R. Butts and J. Hintikka (Dordrecht, NL: Reidel), 167–190. 10.21236/ADA056667",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": ", which is a free parameter estimated from the data (see",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", can be seamlessly integrated with recent meta-analytic results. These provide empirical estimates of the weights assigned to priors and evidence in sequential urn tasks (Zhu et al.,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ") applied hierarchical Bayesian modeling to estimate γ separately for each participant and task, assuming these individual γ",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF (3.1 MB)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 4,
  "first_researched_at": "2026-11-09T07:55:40.584811+00:00"
 }

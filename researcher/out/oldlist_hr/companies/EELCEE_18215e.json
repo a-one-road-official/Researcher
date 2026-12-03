@@ -1,0 +1,884 @@
+{
+ "name": "EELCEE",
+ "aliases": [],
+ "context": "旧営業リスト｜THERMOPLASTIC_COMPOSITE_EQUIPMENT｜未接触",
+ "researched_at": "2026-12-03T08:24:19.446576+00:00",
+ "official_url": "https://eelcee.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Process, structural parts and validation",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Prepreg-Tow, QEE-TECH & M-TOW",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous thermoplastic composite tow engineered for precision placement and high-performance integration.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From fiber to repeatable preform production.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated equipment for Prepreg-Tow, QEE-TECH and M-TOW preforming, UD tape production, automated tape laying and manufacturing execution.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A robotic cell that brings creel, preforming, robot handling and molding into one controlled sequence — continuous fibre in, finished structural part out.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Creel and material handling, the preforming cell, robot transfer and the molding station, arranged as a single continuous line.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Creel → preforming cell → robot transfer → molding",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "cell is the fifth generation of a robotic preforming architecture developed since 1995.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Major investment in EELCEE AB: application and process engineering build-up, and the QEE-TECH",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tailored property distribution through virtual development using CAE",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Three machine formats for tailored Prepreg-Tow, QEE-TECH",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "and M-TOW preform production.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "M-TOW 3D preforming cell",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bending machine of 3D preform",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tape production & placement",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The UD tape line feeds the weaving machine; the tape laying machine places tape ahead of press forming.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production flow, cost and quality data connected across the line, from fiber to finished part.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Digital production monitoring",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From fiber to preform",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From structural intent to production intelligence",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From engineering to a repeatable process",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discuss your equipment project",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Process, structural parts and validation",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Prepreg-Tow, QEE-TECH & M-TOW",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Continuous thermoplastic composite tow engineered for precision placement and high-performance integration.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From fiber to repeatable preform production.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated equipment for Prepreg-Tow, QEE-TECH and M-TOW preforming, UD tape production, automated tape laying and manufacturing execution.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "A robotic cell that brings creel, preforming, robot handling and molding into one controlled sequence — continuous fibre in, finished structural part out.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Creel and material handling, the preforming cell, robot transfer and the molding station, arranged as a single continuous line.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Creel → preforming cell → robot transfer → molding",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "cell is the fifth generation of a robotic preforming architecture developed since 1995.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Major investment in EELCEE AB: application and process engineering build-up, and the QEE-TECH",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tailored property distribution through virtual development using CAE",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Three machine formats for tailored Prepreg-Tow, QEE-TECH",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "and M-TOW preform production.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "M-TOW 3D preforming cell",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Bending machine of 3D preform",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tape production & placement",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The UD tape line feeds the weaving machine; the tape laying machine places tape ahead of press forming.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Production flow, cost and quality data connected across the line, from fiber to finished part.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital production monitoring",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From fiber to preform",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From structural intent to production intelligence",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From engineering to a repeatable process",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Discuss your equipment project",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to 100 years of experience, we are proud to have an abundance of knowledge and expertise",
+    "url": "https://elcee.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Over 150 qualified production locations around the globe",
+    "url": "https://elcee.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "Organising the supply chain from production up to your production line",
+    "url": "https://elcee.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "ELCEE is your preferred supplier for",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": ". Transforming welded constructions into cost-efficient castings and forgings is one of our strengths. We specialise in making components with the best-cost quality in production locations around the world.",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "are standard services for all our products.",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Using our wealth of specialist knowledge and the expertise we built up over many years, the ELCEE team works closely with you. We are dedicated to understanding your needs to find the best and most efficient solution for your specific design. The result: the most efficient and affordable components for your production process. The ELCEE Group has",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "300 employees worldwide across 20 locations, of which one third in Asia for process control, production control and quality assurance",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical centres with state-of-the-art measuring instruments in the warehouse and production locations",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Close to production machining and assembly workshops in amongst others China, Turkey, Vietnam, and Poland",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "ELCEE is your production partner for ferrous and non-ferrous casting components.",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Sintering technology for products with very tight tolerances and tight surface finishes in high volumes.",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Welded productions made in accordance with the international standards for NDT welding productions.",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Standard and engineered stainless steel fasteners, produced in accordance with european standards.",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Advanced manufacturing systems",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated equipment for Prepreg-Tow, QEE-TECH and M-TOW preforming, UD tape production, automated tape laying and manufacturing execution.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Extensive industrial collaborations with EPFL, and a full-scale pilot plant at KB Sweden.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Adapted to conventional manufacturing equipment",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing execution",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "08 Industrialization",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Equipment & manufacturing",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced manufacturing systems",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated equipment for Prepreg-Tow, QEE-TECH and M-TOW preforming, UD tape production, automated tape laying and manufacturing execution.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Extensive industrial collaborations with EPFL, and a full-scale pilot plant at KB Sweden.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Adapted to conventional manufacturing equipment",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing execution",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "08 Industrialization",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Equipment & manufacturing",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Organising the supply chain from production up to your production line",
+    "url": "https://elcee.com/contact/",
+    "pass": 3
+   },
+   {
+    "quote": "About ELCEE | Industrial components and assemblies",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial components & assemblies (castings, forgings, plain bearings and welded constructions)",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Technical centres with state-of-the-art measuring instruments in the warehouse and production locations",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Strategically located warehouses in Europe and Asia",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Organising the supply chain from production up to your production line",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Equipment manufacturing",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "CMP Composites manufactures technical composites for the aerospace, space, and defense industries. The company provides composite solutions from design to series production. CMP Composites serves sectors that require precision in technical applications, such as aerospace and defense. It was founded in 2016 and is based in Eysines, France.",
+    "url": "https://www.cbinsights.com/company/eelcee/financials",
+    "pass": 3
+   },
+   {
+    "quote": "COTESA GmbH manufactures fiber composite components for the aviation and automotive sectors. The company offers solutions for components and assemblies, focusing on CFRP parts, GFRP sandwich structures, and hybrid components such as drive shafts. It was founded in 2002 and is based in Mittweida, Germany.",
+    "url": "https://www.cbinsights.com/company/eelcee/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Creel and material handling, the preforming cell, robot transfer and the molding station, arranged as a single continuous line.",
+    "url": "https://eelcee.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Creel and material handling, the preforming cell, robot transfer and the molding station, arranged as a single continuous line.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "300 employees worldwide across 20 locations, of which one third in Asia for process control, production control and quality assurance",
+    "url": "https://elcee.com/about-elcee/",
+    "pass": 3
+   },
+   {
+    "quote": "EELCEE Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/eelcee/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/eelcee/financials",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "EELCEE — Making composites affordable — EELCEE engineers continuous-fibre thermoplastic composite structures and builds the preforming cells, tape lines and manufacturing execution systems that produce them at volume.",
+    "url": "https://www.eelcee.com/",
+    "pass": 3
+   },
+   {
+    "quote": "behind history — EELCEE — EELCEE has decades of experience with research and development focusing on innovative processes, automation, and ongoing optimization of existing production processes.",
+    "url": "https://www.eelcee.com/intro-history",
+    "pass": 3
+   },
+   {
+    "quote": "EELCEE AB - LinkedIn — EELCEE develops and produces structural composites for high volume applications.",
+    "url": "https://www.linkedin.com/company/eelcee-ab",
+    "pass": 3
+   },
+   {
+    "quote": "EELCEE LTD. Company Profile | Gunpo, Gyeonggi | Competitors ... — Find company research, competitor information, contact details & financial data for EELCEE LTD. of Gunpo, Gyeonggi. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.eelcee_ltd.ed4962e6384bb252d81247a42b929b7c.html",
+    "pass": 3
+   },
+   {
+    "quote": "EELCEE AB - LinkedIn — Over 20 years of research has resulted in a unique and patented thermoplastic composite technology , QEE-Tech, utilizing continuous fiber reinforcement enabling unlimited 3D-design ability at cycle...",
+    "url": "https://www.linkedin.com/company/eelcee-ab",
+    "pass": 3
+   },
+   {
+    "quote": "EELCEE Stock Price, Funding, Valuation, Revenue & Financial ... — See EELCEE funding rounds, investors, investments, exits and more. Evaluate their financials based on EELCEE's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/eelcee/financials",
+    "pass": 3
+   },
+   {
+    "quote": "EELCEE - Crunchbase Company Profile & FundingEELCEE AB Information - RocketReachEliseAI Revenue 2026: $200M ARR, $4B Valuation - getlatka.comEELCEE - Products, Competitors, Financials, Employees ...Funding Circle - WikipediaAnnual Revenue, Growth & Competitor Analysis Report for Buc ... — EELCEE develops and produces composite preforms for structural parts. Over 20 years of research has resulted i",
+    "url": "https://www.crunchbase.com/organization/eelcee",
+    "pass": 3
+   },
+   {
+    "quote": "EELCEE AB Information - RocketReach — EELCEE AB is a Motor Vehicle Manufacturing, Motor Vehicles, and Automotive company located in Stockholm, Stockholm with $6 million in revenue and 3 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/eelcee-ab-profile_b45094d3fc7881ca",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Time for a magic trick. Like how I make this huge dildo ... Ceelcee_ (Celia Dragon Size Queen AVN Vegas 2027). 65 likes 4 replies. Time for a magic trick. Like how I make this huge dildo disappear? That knot circumference is ...",
+    "url": "https://x.com/Ceelcee_/status/1415296932055068673",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "EELCEE AB - LinkedIn EELCEE AB | 64 followers on LinkedIn. EELCEE develops and produces structural composites for high volume applications.",
+    "url": "https://www.linkedin.com/company/eelcee-ab",
+    "pass": 3
+   },
+   {
+    "quote": "lp eelcee - Student at Mizoram University | LinkedIn Student at Mizoram University · Education: Mizoram University · Location: Aizawl. View lp eelcee’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://in.linkedin.com/in/lp-eelcee-9ab9ab41a",
+    "pass": 3
+   },
+   {
+    "quote": "Queein Mansson – CEO @ EELCEE Ltd | Multiple Credentials ... CEO @ EELCEE Ltd | Multiple Credentials · Berufserfahrung: EELCEE AB · Standort: 1005 · 1 Kontakt auf LinkedIn. Sehen Sie sich das Profil von Queein Mansson auf LinkedIn, einer...",
+    "url": "https://ch.linkedin.com/in/queein-mansson-91715a319",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Eelcee Eelcee - Facebook Eelcee Eelcee is on Facebook. Join Facebook to connect with Eelcee Eelcee and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/eelcee.eelcee/",
+    "pass": 3
+   },
+   {
+    "quote": "Eelcee Muit Fernandez - Facebook Eelcee Muit Fernandez was live. Eelcee Muit Fernandez was live. Eelcee Muit Fernandez was live.",
+    "url": "https://www.facebook.com/elsiemaylon.muit/",
+    "pass": 3
+   },
+   {
+    "quote": "Eel Cee - Facebook Eel Cee is on Facebook. Join Facebook to connect with Eel Cee and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/eelcee.chhangte/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://eelcee.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.eelcee.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://response.jp/article/2026/11/19/419235.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.webcg.net/articles/-/54551",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elcee.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://elcee.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elcee.com/about-elcee/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eelcee.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eelcee.com/intro-history",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eelcee-ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.eelcee_ltd.ed4962e6384bb252d81247a42b929b7c.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eelcee.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eelcee.com/intro-history",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.g2.com/articles/case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Funding_Circle",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/eelcee/financials",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/eelcee",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/eelcee-ab-profile_b45094d3fc7881ca",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Ceelcee_/status/1415296932055068673",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eelcee-ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/lp-eelcee-9ab9ab41a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/queein-mansson-91715a319",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eelcee.eelcee/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/elsiemaylon.muit/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eelcee.chhangte/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EELCEE 日本 導入",
+   "results": [
+    "https://www.eelcee.com/",
+    "https://response.jp/article/2026/11/19/419235.html",
+    "https://www.webcg.net/articles/-/54551",
+    "https://elcee.com/",
+    "https://elcee.com/se/",
+    "https://www.automesseweb.jp/2026/09/29/1989950",
+    "https://www.mofa.go.jp/mofaj/toko/pagew_000001_01637.html",
+    "https://allied-thai.co.jp/columns/thailand-eec-2026"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "EELCEE 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://elcee.com/contact/",
+    "https://elcee.com/about-elcee/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.nokia.com/ja_jp/about-us/data/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EELCEE Japan",
+   "results": [
+    "https://www.eelcee.com/",
+    "https://www.eelcee.com/intro-history",
+    "https://www.linkedin.com/company/eelcee-ab",
+    "https://www.dnb.com/business-directory/company-profiles.eelcee_ltd.ed4962e6384bb252d81247a42b929b7c.html",
+    "https://elcee.com/",
+    "https://www.elsee.jp/",
+    "https://elcee.com/contact/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EELCEE manufacturing customer case study",
+   "results": [
+    "https://www.eelcee.com/",
+    "https://www.eelcee.com/intro-history",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.g2.com/articles/case-study",
+    "https://www.linkedin.com/company/eelcee-ab",
+    "https://elcee.com/",
+    "https://elcee.com/our-qualities/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EELCEE white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "EELCEE founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Funding_Circle",
+    "https://www.cbinsights.com/company/eelcee/financials",
+    "https://www.crunchbase.com/organization/eelcee",
+    "https://rocketreach.co/eelcee-ab-profile_b45094d3fc7881ca",
+    "https://getlatka.com/companies/eliseai.com",
+    "https://www.cbinsights.com/company/eelcee",
+    "https://incfact.com/company/bucees-lakejackson-tx/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EELCEE",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/python",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/shuttendou/n/nf2ebadd850a8",
+    "https://note.com/nekonote_ai_lab/n/n52607456e848",
+    "https://note.com/cccvvv1/n/nd3d08f13d90e",
+    "https://note.com/aya_2020/n/n1c83aeaf04d5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EELCEE",
+   "results": [
+    "https://x.com/Ceelcee_/status/1958223291203641554",
+    "https://x.com/Ceelcee_/status/1415296932055068673",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/Ceelcee_/status/2116666729367810055",
+    "https://x.com/Ceelcee_/status/2127907295480721510",
+    "https://x.com/Ceelcee_/status/1534514659574927361"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EELCEE",
+   "results": [
+    "https://www.linkedin.com/company/eelcee-ab",
+    "https://in.linkedin.com/in/lp-eelcee-9ab9ab41a",
+    "https://ch.linkedin.com/in/queein-mansson-91715a319",
+    "https://no.linkedin.com/company/elcee",
+    "https://ph.linkedin.com/in/sandra-eelcee-2aa6271b9",
+    "https://www.linkedin.com/in/queeinmansson/en",
+    "https://www.linkedin.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com EELCEE",
+   "results": [
+    "https://www.facebook.com/eelcee.eelcee/",
+    "https://www.facebook.com/elsiemaylon.muit/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/eelcee.chhangte/",
+    "https://www.facebook.com/lal.chhana.756/",
+    "https://www.facebook.com/p/Eelcee-Somar-100094637441887/",
+    "https://www.facebook.com/eelcee.lilcee/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EELCEE note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://lp.startup-db.com/media/articles/piece-of-cake"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EELCEE X 投稿",
+   "results": [
+    "https://www.youtube.com/@EELCEEmc",
+    "https://www.eelcee.com/",
+    "https://x.com/PeanutsKk/status/2125563964495167705",
+    "https://x.com/nrxhm75sxpl/status/2128101473456370004",
+    "https://www.youtube.com/@eelcee9006",
+    "https://www.yomiuri.co.jp/national/incident/20261110-GYT1T00360/",
+    "https://x.com/Eevee1536/status/2119316226346451084"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

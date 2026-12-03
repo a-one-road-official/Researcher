@@ -1,0 +1,410 @@
+{
+ "name": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T08:38:00.299281+00:00",
+ "official_url": "https://digitalsolutions.io",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "1Ci is an international enterprise software company accelerating digital transformation with ERP, CPM, low-code and AI-powered solutions.",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "At MAKTEK Eurasia, 1Ci will showcase **1C:ERP Machinery x100**, a comprehensive ERP solution designed for machinery and manufacturing companies. It brings production planning, engineering change management, inventory, procurement, costing, finance, and order-based profitability together in one system.",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "**Take Your Machinery Manufacturing to the Next Level with 1Ci ERP Solutions**",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "At MAKTEK Eurasia, 1Ci will showcase **1C:ERP Machinery x100**, a comprehensive ERP solution designed for machinery and manufacturing companies. It brings production planning, engineering change management, inventory, procurement, costing, finance, and order-based profitability together in one system.",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "**Visit 1Ci at MAKTEK Eurasia** to discover how ERP and AI can drive greater efficiency and control in machinery manufacturing, trusted by around **1.5 million companies worldwide**.",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. - maktekfuari.com — MAKTEK AVRASYA 2026 9. Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı",
+    "url": "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. - maktekfuari.com — **Take Your Machinery Manufacturing to the Next Level with 1Ci ERP Solutions** 1Ci is an international enterprise software company accelerating digital transformation with ERP, CPM, low-code and AI-powered solutions.",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. - maktekfuari.com — **1Ci ERP Çözümleriyle Makine Üretiminizi Bir Üst Seviyeye Taşıyın** 1Ci, işletmelerin dijital dönüşümünü hızlandıran uluslararası kurumsal yazılım şirketidir. ERP, CPM, low-code platform ve yapay zekâ destekli çözümleriyle iş operasyonlarının uçtan uca yönetimini sağlar.",
+    "url": "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. - maktekfuari.com — MAKTEK Avrasya’da 1Ci, makine ve üretim şirketleri için tasarlanan **1C:ERP Makine x100** çözümünü tanıtacak. Çözüm; üretim planlama, mühendislik değişiklikleri, stok ve depo yönetimi, satın alma, maliyet, finans ve sipariş bazlı kârlılığı tek entegre sistemde birleştirir.",
+    "url": "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. - maktekfuari.com — **Visit 1Ci at MAKTEK Eurasia** to discover how ERP and AI can drive greater efficiency and control in machinery manufacturing, trusted by around **1.5 million companies worldwide**.",
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://digitalsolutions.io/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dijitalbilisim.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oliverwyman.com/jp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.firmabulucu.com/isletme/digital-solutions-yazilim-ticaret-limited-sirketi/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0278612523000833",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://oroinc.com/b2b-ecommerce/blog/digital-transformation-in-manufacturing-case-studies/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/x-yazilim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Dijital_Tercume_Internet_Yazilim_Hizmetleri_Turizm_Dis_Ticaret_Ltd_Sti_en_22972405.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/woxo-yazilim-ve-dijital",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "https://dijitalbilisim.com/en/about-us/",
+    "https://ydyazilim.com/tr/contactus",
+    "https://www.solviads.com/tr/",
+    "https://www.iletisimyazilim.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.oliverwyman.com/jp.html",
+    "https://www.jetro.go.jp/world/reports/2026/03/5e0fc55fa6dcbc00.html",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://www.workday.com/ja-jp/pages/company-information-jp.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.firmabulucu.com/isletme/digital-solutions-yazilim-ticaret-limited-sirketi/",
+    "https://dijitalbilisim.com/en/about-us/",
+    "https://ydyazilim.com/tr/contactus",
+    "https://www.solviads.com/tr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.sciencedirect.com/science/article/pii/S0278612523000833",
+    "https://oroinc.com/b2b-ecommerce/blog/digital-transformation-in-manufacturing-case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.mckinsey.com/capabilities/operations/how-we-help-clients/solving-the-digital-manufacturing-disconnect",
+    "https://digitaldefynd.com/IQ/digital-transformation-in-manufacturing/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "https://www.cbinsights.com/company/x-yazilim",
+    "https://www.emis.com/php/company-profile/TR/Dijital_Tercume_Internet_Yazilim_Hizmetleri_Turizm_Dis_Ticaret_Ltd_Sti_en_22972405.html",
+    "https://www.cbinsights.com/company/woxo-yazilim-ve-dijital",
+    "https://www.dnb.com/business-directory/company-profiles.digitalage_yazilim_hizmetleri_ticaret_limited_sirketi.c26381c86f7789d4bcf2855cf7e557f4.html",
+    "https://pitchbook.com/profiles/company/590027-41",
+    "https://www.annualreports.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/tag/モチタン",
+    "https://tales.note.com/",
+    "https://note.com/uq0820",
+    "https://note.com/diparururun",
+    "https://note.com/muratamika2021",
+    "https://note.com/assuredjp/n/n6ec5f6544e0c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/yildizcosoft",
+    "https://x.com/PSP_YAZILIM",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2124751049135399268",
+    "https://x.com/alacamakerarge",
+    "https://x.com/emsyazilim",
+    "https://x.com/h1_yazilim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/digitalartplatform/",
+    "https://tr.linkedin.com/in/alirezamalekalaei",
+    "https://www.linkedin.com/jobs/view/android-developer-at-digital-art-platform-yazilim-danişmanlik-san-ve-ti̇c-ltd-şti̇-3238081888",
+    "https://tr.linkedin.com/company/yazilim-teknoloji̇-ltd-şti̇",
+    "https://in.linkedin.com/company/font-bilgisayar-ve-yazilim-san-tic-ltd-ti-",
+    "https://tn.linkedin.com/company/ds-tn",
+    "https://de.linkedin.com/company/tdyazilim"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/solviads/",
+    "https://www.facebook.com/softwaremka/",
+    "https://www.facebook.com/ArkheYazilim/",
+    "https://www.facebook.com/psltknlj/",
+    "https://www.facebook.com/DigitalSolutionsJa/",
+    "https://www.facebook.com/BTSoftYazilim/",
+    "https://www.facebook.com/oycyazilim/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "https://www.emis.com/php/company-profile/TR/Z_Yazilim_Ltd_Sti_en_9451390.html",
+    "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.firmabulucu.com/isletme/digital-solutions-yazilim-ticaret-limited-sirketi/",
+    "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://ydyazilim.com/tr/contactus",
+    "https://www.solviads.com/tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DİGİTAL SOLUTİONS YAZILIM TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://b2bhint.com/en/company/tr/digital-solutions-yazilim-ticaret-limited-sirketi--430571-5",
+    "http://ikieyazilim.com/",
+    "https://www.maktekfuari.com/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/digital-solutions-yazilim-tic-ltd-sti",
+    "https://dijitalbilisim.com/en/about-us/",
+    "https://www.firmabulucu.com/isletme/digital-solutions-yazilim-ticaret-limited-sirketi/",
+    "https://ydyazilim.com/tr/contactus"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

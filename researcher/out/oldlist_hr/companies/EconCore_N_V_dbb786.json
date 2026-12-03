@@ -1,0 +1,870 @@
+{
+ "name": "EconCore N.V.",
+ "aliases": [],
+ "context": "旧営業リスト｜CONTINUOUS_HONEYCOMB_PROCESS｜未接触",
+ "researched_at": "2026-12-03T08:45:09.991332+00:00",
+ "official_url": "https://econcore.com/en/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Philipssite 5/1 3001 Leuven Belgium",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "label": "HQ",
+    "value": "Leuven, Belgium",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Econcore - New technologies and honeycomb cores for economic sandwich material production",
+    "url": "https://econcore.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Once again this year, the largest international event for composite materials took place in Paris: JEC World. EconCore and ThermHex Waben presented its JEC Innovation Award-winning innovations at JEC World.",
+    "url": "https://econcore.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Econcore is the world leader in technologies for economic honeycomb sandwich material production",
+    "url": "https://econcore.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated production technologies",
+    "url": "https://econcore.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous production process",
+    "url": "https://econcore.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The patented ThermHex honeycomb technology allows production from a single continuous thermoplastic sheet by successive in-line operations.",
+    "url": "https://econcore.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "panneaux sandwich en nid d’abeilles. EconCore propo se une",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "technologie de pointe destinée à la production cont inue de",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "de produire des âmes en nid d’abeilles et des panne aux sandwich",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "dans le cadre d’un processus à la chaîne rapide et continu. Ces",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "La technologie de nid d’abeilles ThermHex d’EconCore est un processus de production de panneaux sandwich rentable",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Lors de la première étape du processus,",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "extrudés pour produire un film qui est",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Différents thermoplastiques peuvent être utilisés p our alimenter le processus. Le plus populaire est l e",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "polypropylène (PP), mais le polyéthylène téréphtala te (PET), les bioplastiques, le polychlorure de vin yle (PVC),",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Au cours de la deuxième étape du processus, les pea ux sont laminées sur la structure en nid d’abeilles , directement",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "après la fabrication de l’âme. Les peaux peuvent êt re fabriquées à partir des matériaux thermoplastiqu es mentionnés",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Comparée aux technologies traditionnelles de produc tion de panneaux sandwich, la technologie ThermHex garantit",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "des performances de produit optimales tout en minimisant les coûts de fabrication.",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "thermoformage) dans le processus de production cont inue de panneaux sandwich en nid d’abeilles offre d es",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "EconCore propose des services techniques permettant de sélectionner et d’optimiser des combinaisons de matériaux",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "pour l’âme et les peaux, afin d’assurer un équilibr e optimal entre coûts de production, réductions de poids et",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "10 Technology Zones, from fibers and yarns to woven and nonwoven fabrics, coated textiles and composites. Each zone brings together the latest news, product videos and the manufacturers active in it.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology and Processes",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Exel and FLYING WHALES Celebrate New Aerospace Production Capability for LCA60T Airship Program",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "13 markets for technical textiles, from protective and medical textiles to automotive, construction and geo textiles. Per market: the latest news and the manufacturers that serve it.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Ecological Protection Textiles",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Gurit Expands Strategic Partnership with Leading Western Wind OEM Through New Supply Contract for Specialized Formulated Products",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "FESPA Textile 2027: Powering the Future of Printed Textiles, Apparel & Decor",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Product demonstrations, manufacturer profile videos and trade show videos for the technical textiles industry, organised by Technology Zone.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Inline Pressure Balanced Pipe Expansion Joint",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Bentofix® Green – Biodegradable Geosynthetic Clay Liner for Flood Protection Project in Brixen",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Product demonstrations",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer profile videos",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Trade show impressions and interviews",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Showcase your products on video",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Subscribe to receive the latest videos",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore provides technology for the continuous production of honeycomb sandwich materials. The fast, versatile, continuous ThermHex process allows users to produce sandwich materials for various applications including automotive, transportation, building and construction, industrial packaging/graphical displays, furniture and many others at minimal cost, weight and environmental impact.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Products by EconCore N.V.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Syensqo SA, based in Brussels, Belgium, supplies composites, fibre-reinforced materials and prepregs for automotive…",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Add your full profile, articles, videos, documentation and a request form for buyer enquiries.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "What products does EconCore N.V. offer?",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Freudenberg Performance Materials is a German producer of nonwovens and technical textiles for automotive, building, filtration and medical markets.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Industries is a Japanese materials group and one of the world’s largest producers of synthetic fibres, textiles and carbon fibre.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Syensqo is a Belgian advanced materials company supplying aerospace-grade carbon fibre prepregs, structural adhesives and thermoplastic composites.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "W. L. Gore & Associates develops ePTFE membranes and functional fabrics, including GORE-TEX laminates, for outdoor, protective and industrial use.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2020, we have been providing professionals with the latest innovations, case studies, and a comprehensive material Guide for industrial textile applications.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore provides core technologies for most economic honeycomb sandwich panels and parts.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore aims to provide technologies enabling our clients to produce honeycomb core material, panels and parts at lower cost than any competitor.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore offers technologies for continuous production of most economic honeycomb cores thermoplastic materials (ThermHex) which allow an in-line further processing to lightweight, cost efficient and high quality sandwich panels and parts.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore supports customers and licensees in their application development and integration of the EconCore technologies in existing production lines.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Recycled PET Honeycomb Composites for Lightweight Car Production",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Ekansh Sharma discusses how HAXPES reveals buried interface chemistry and how Scienta Omicron’s grant program expands advanced materials.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Particle shape can be just as important as particle size in understanding material behavior, improving quality control, and supporting process optimization.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Improved Viscosity Testing with erafill s and erafill s22",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "The Rapid Differential Viscometer automates polymer analysis and sample preparation, dissolution, and viscosity measurement.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "ZEISS Expands Software Portfolio for Automated Inspections and Connected Quality Processes",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Biocatalysis Without the Plastic - Naturbeads and ChiralVision Join Forces to Offer Biodegradable Cellulose Microspheres",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Novel Approaches for Stabilizing Lithium Cobalt Oxide Cathodes in Modern Batteries",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Flare system design, informed by API 521, is crucial for safety and emissions control in oil and gas, addressing pressure relief and operational efficiency.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Transportation & Automotive",
+    "url": "https://econcore.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "10 Technology Zones, from fibers and yarns to woven and nonwoven fabrics, coated textiles and composites. Each zone brings together the latest news, product videos and the manufacturers active in it.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Exel and FLYING WHALES Celebrate New Aerospace Production Capability for LCA60T Airship Program",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "13 markets for technical textiles, from protective and medical textiles to automotive, construction and geo textiles. Per market: the latest news and the manufacturers that serve it.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Trelleborg Celebrates Grand Opening of Advanced Manufacturing Facility in North Carolina",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Find manufacturers by material category or by name, with an independent editorial selection next to partner listings.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Find a manufacturer and request information",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Product demonstrations, manufacturer profile videos and trade show videos for the technical textiles industry, organised by Technology Zone.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer profile videos",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers Directory",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore N.V., based in Leuven, Belgium, supplies composites and fibre-reinforced materials for automotive, construction and packaging textiles.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore provides technology for the continuous production of honeycomb sandwich materials. The fast, versatile, continuous ThermHex process allows users to produce sandwich materials for various applications including automotive, transportation, building and construction, industrial packaging/graphical displays, furniture and many others at minimal cost, weight and environmental impact.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Syensqo SA, based in Brussels, Belgium, supplies composites, fibre-reinforced materials and prepregs for automotive…",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers on TextilesInside",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Browse all 951 manufacturers",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Freudenberg Performance Materials is a German producer of nonwovens and technical textiles for automotive, building, filtration and medical markets.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Syensqo is a Belgian advanced materials company supplying aerospace-grade carbon fibre prepregs, structural adhesives and thermoplastic composites.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "W. L. Gore & Associates develops ePTFE membranes and functional fabrics, including GORE-TEX laminates, for outdoor, protective and industrial use.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2020, we have been providing professionals with the latest innovations, case studies, and a comprehensive material Guide for industrial textile applications.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers directory",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Unlimited Access For Industrial Professionals",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore supports customers and licensees in their application development and integration of the EconCore technologies in existing production lines.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "EconCore は弊社製造コンセプトでも最も関心のあるOEMですぐ",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-japanese_1460536392827356.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Gurit Expands Strategic Partnership with Leading Western Wind OEM Through New Supply Contract for Specialized Formulated Products",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "tel. 0032-16-381060 | info@econcore.com",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-japanese_1460536392827356.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "tel. 0032-16-381060 | info@econcore.com",
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "I understand, and agree to receive occasional emails about Azthena such as usage tips and new feature announcements.",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "Your questions, but not your email details will be shared with",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/EconCore+N%C2%B7V%C2%B7,+Leuven/KBO+0878.425.664",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "ベルギー王国EconCore N.V.と資本業務提携｜プレスリリース｜伊藤忠商事株式会社",
+    "url": "https://www.itochu.co.jp/ja/news/press/2009/090604.html",
+    "pass": 3
+   },
+   {
+    "quote": "伊藤忠商事株式会社は、アジア太平洋及び中東におけるハニカム構造体連続成形技術の独占ライセンス契約の用途分野を従来の物流・梱包資材分野から自動車、航空宇宙、建築を含む全ての分野に拡大する契約をベルギー王国EconCore N.V.（以下、EconCore社）と締結致しました",
+    "url": "https://www.itochu.co.jp/ja/news/press/2009/090604.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Industries, Inc., based in Tokyo, Japan, supplies fibre-reinforced materials for industries including medical,…",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "Toray Industries is a Japanese materials group and one of the world’s largest producers of synthetic fibres, textiles and carbon fibre.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ベルギー王国EconCore N.V.と資本業務提携｜プレスリリース｜伊藤忠商... — Jun 4, 2009 · 伊藤忠商事株式会社の「ベルギー王国EconCore N.V.と資本業務提携」についてご紹介いたします。 伊藤忠商事は繊維、機械、金属、エネルギー、化学品、食料、住生活、情報、金融の各分野において幅広いビジネスをグローバルに展開する大手総合商社です。",
+    "url": "https://www.itochu.co.jp/ja/news/press/2009/090604.html",
+    "pass": 3
+   },
+   {
+    "quote": "Econcore - ContactEconCore N.V. – Composites • TextilesInsideEconCore N.V. : Quotes, Address, Contact - AZoM.com代理店とは？仕組み・販売店との違いと始め方を比較表で解説販売代理店契約書の書き方・記載例｜総代理・独占販売と代理店証明書代理店とは？簡単にわかりやすく！仕組み・種類・メリット・デメリッ... — EconCore N.V. Philipssite 5/1, 3001 Leuven, Belgium Tel:+32 (0)16 38 10 60 Fax: +32 (0)16 38 10 69 info@EconCore.com ThermHex Waben GmbH Merseburger Str. 235, 06130 Halle (Saale), Germany Te",
+    "url": "https://econcore.com/en/about-us/contact",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore N.V. – Composites • TextilesInside — EconCore provides technology for the continuous production of honeycomb sandwich materials. The fast, versatile, continuous ThermHex process allows users to produce sandwich materials for various applications including automotive, transportation, building and construction, industrial packaging/graphical displays, furniture and many others at minimal co",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore N.V. : Quotes, Address, Contact - AZoM.com代理店とは？仕組み・販売店との違いと始め方を比較表で解説販売代理店契約書の書き方・記載例｜総代理・独占販売と代理店証明書代理店とは？簡単にわかりやすく！仕組み・種類・メリット・デメリッ... — EconCore provides core technologies for most economic honeycomb sandwich panels and parts. EconCore aims to provide technologies enabling our clients to produce honeycomb core material, panels and parts at lower cost than any competitor. EconCore offe",
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "pass": 3
+   },
+   {
+    "quote": "EconCore N.V., Leuven, Belgium, Crossroads Bank for ... — Sep 14, 2026 · For this company, Revenue numbers are only available to our premium service subscribers. Annual report for the year ending 31/03/2025 · Balance sheet for 31/03/2025 · Earnings statement for 31/03/2025 · Director: J. B., B. P., W. W. · MD: J. P. · Auditor: S. V. · No longer Director: F …",
+    "url": "https://www.northdata.com/EconCore+N·V·,+Leuven/KBO+0878.425.664",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Trade shows, conferences and webinars for the technical textiles industry, listed by date with venue and organiser. Organisers list their event for free.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Revenue numbers are only available to",
+    "url": "https://www.northdata.com/EconCore+N%C2%B7V%C2%B7,+Leuven/KBO+0878.425.664",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Thank you EconCore ,... - Thomas More Eco Drive Team | Facebook Apr 7, 2017 · The carbonfiber sandwichpanels are coming along nicely. We have laminated one layer of fiberglass and one layer of carbonfiber on each side of the ThermHex panels making the structure extremely rigid yet light. The panels are currently being cut with the waterjet at Lasertek N.V.",
+    "url": "https://www.facebook.com/ThomasMoreEcoDriveTeam/posts/thank-you-econcore-hp-textiles-and-lasertek-nv-for-supporting-our-project-the-ca/1300597996691543/",
+    "pass": 3
+   },
+   {
+    "quote": "OKCHEM - #Covestro and #EconCore N.V. have announced a... Covestro (Leverkusen, Germany) and EconCore N.V. (Leuven, Belgium) have announced a joint venture to produce strong and lightweight honeycomb panels that comply with Fire, Smoke, Toxicity (FST) requirements for public transportation applications, including railway and aerospace.",
+    "url": "https://www.facebook.com/okchemcom/posts/covestro-and-econcore-nv-have-announced-a-joint-venture-to-produce-strong-and-li/1568578433277666/",
+    "pass": 3
+   },
+   {
+    "quote": "The EconCore honeycomb... - Thomas More Eco Drive Team - Facebook The EconCore honeycomb structure makes it easy work to cut accurate miters on our carbonfiber sandwichpanels. This leads to an amazing fit of all out parts. As of yesterday our frame has been glued into a super stiff structure. A big thanks again to our sponspors EconCore,HP-Textiles and Lasertek N.V..",
+    "url": "https://www.facebook.com/ThomasMoreEcoDriveTeam/posts/the-econcore-honeycomb-structure-makes-it-easy-work-to-cut-accurate-miters-on-ou/1328252743926068/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://econcore.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-japanese_1460536392827356.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://econcore.com/images/brochures/econcore-company-brochure-french_1460536342611996.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.itochu.co.jp/ja/news/press/2009/090604.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.mfgrobots.com/material/resin/1007018010.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fineeng.eu/interview-with-econcore/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.extrusion-info.com/en/articles/econcore-collaborates-with-ultrapolymers-and-dufor-for-recycled-pet-honeycomb-development/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eccouncil.org/partner-with-us/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://whop.com/blog/reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/EconCore+N%C2%B7V%C2%B7,+Leuven/KBO+0878.425.664",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/57206-62",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/econcore-profile_b5c059b7f42e0834",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/econcore-nv/354062888",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ThomasMoreEcoDriveTeam/posts/thank-you-econcore-hp-textiles-and-lasertek-nv-for-supporting-our-project-the-ca/1300597996691543/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/okchemcom/posts/covestro-and-econcore-nv-have-announced-a-joint-venture-to-produce-strong-and-li/1568578433277666/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ThomasMoreEcoDriveTeam/posts/the-econcore-honeycomb-structure-makes-it-easy-work-to-cut-accurate-miters-on-ou/1328252743926068/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "EconCore N.V. 日本 導入",
+   "results": [
+    "https://econcore.com/images/brochures/econcore-company-brochure-japanese_1460536392827356.pdf",
+    "https://econcore.com/en/",
+    "https://www.itochu.co.jp/ja/news/press/2009/090604.html",
+    "https://ja.mfgrobots.com/material/resin/1007018010.html",
+    "https://ja.mfgrobots.com/material/resin/1007018114.html",
+    "https://www.fibre2fashion.com/news/technical-textiles/econcore-enters-into-license-deal-with-japanese-company-254135-newsdetails.htm",
+    "https://ja.woodandpanel.com/ウッドニュース/記事/エコンコア-NV-がデュポン-パフォーマンス-マテリアルズと提携/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EconCore N.V. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://econcore.com/en/",
+    "https://econcore.com/en/about-us/contact",
+    "https://textilesinside.com/manufacturers/econcore-n-v/",
+    "https://www.azom.com/suppliers.aspx?SupplierID=14159",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://office-tree.jp/blog/legal-documents/sales-agency-agreement-writing/",
+    "https://next-business.co.jp/contents/14603/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.trade.gov/buyusa-japan-find-us-products-and-services",
+    "https://vialtopartners.com/ja/home-page"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "EconCore N.V. Japan",
+   "results": [
+    "https://econcore.com/en/home",
+    "https://econcore.com/en/about-us",
+    "https://econcore.com/images/brochures/econcore-company-brochure-japanese_1460536392827356.pdf",
+    "https://econcore.com/en/about-us/contact",
+    "https://econcore.com/en/products-applications",
+    "https://econcore.com/en/?view=article&id=8:background&catid=2",
+    "https://econcore.com/en/technology"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EconCore N.V. manufacturing customer case study",
+   "results": [
+    "https://econcore.com/en/",
+    "https://econcore.com/en/sustainability",
+    "https://fineeng.eu/interview-with-econcore/",
+    "https://www.extrusion-info.com/articles/1891",
+    "https://www.linkedin.com/posts/towards-packaging_case-study-econcores-breakthrough-in-sustainable-activity-7356563860172029953-hDYi",
+    "https://www.researchgate.net/publication/296921039_Continuous_honeycomb_production_technology",
+    "https://www.researchgate.net/profile/Jochen-Pflug-2/publication/296921039_Continuous_honeycomb_production_technology/links/5780070208ae69ab88241680/Continuous-honeycomb-production-technology.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EconCore N.V. white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.eccouncil.org/partner-with-us/",
+    "https://whop.com/blog/reseller-programs/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.se.com/us/en/partners/ecoxpert/",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.godaddy.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EconCore N.V. founded funding employees revenue",
+   "results": [
+    "https://www.northdata.com/EconCore+N·V·,+Leuven/KBO+0878.425.664",
+    "https://pitchbook.com/profiles/company/57206-62",
+    "https://rocketreach.co/econcore-profile_b5c059b7f42e0834",
+    "https://www.zoominfo.com/c/econcore-nv/354062888",
+    "https://www.thecompanycheck.com/company/b/econcore/hvon2s5pxcnwghhwj",
+    "https://craft.co/econcore",
+    "https://stockanalysis.com/stocks/ecor/financials/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com EconCore N.V.",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/tag/オデュッセイア",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/kentabright",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/suzukan01/n/n03dd42e7794c",
+    "https://note.com/narumi/n/n5fa598e40140"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com EconCore N.V.",
+   "results": [
+    "https://x.com/econcore",
+    "https://x.com/ThermHexWaben/status/1797201842788573230",
+    "https://x.com/EconCore/status/1400009872310247425",
+    "https://x.com/EconCore/status/1788183758786417073",
+    "https://help.x.com/en/using-x",
+    "https://x.com/hashtag/udoncarbonara",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com EconCore N.V.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com EconCore N.V.",
+   "results": [
+    "https://www.facebook.com/EconCore-185749841553543/",
+    "https://www.facebook.com/ThomasMoreEcoDriveTeam/posts/thank-you-econcore-hp-textiles-and-lasertek-nv-for-supporting-our-project-the-ca/1300597996691543/",
+    "https://www.facebook.com/okchemcom/posts/covestro-and-econcore-nv-have-announced-a-joint-venture-to-produce-strong-and-li/1568578433277666/",
+    "https://www.facebook.com/ThomasMoreEcoDriveTeam/posts/the-econcore-honeycomb-structure-makes-it-easy-work-to-cut-accurate-miters-on-ou/1328252743926068/",
+    "https://www.facebook.com/jeccomposites/posts/econcore-was-recently-awarded-the-solar-impulse-label-in-recognition-of-the-sust/4289905431092797/",
+    "https://www.facebook.com/EasyEngineeringMagazine/posts/4701675886525899/",
+    "https://www.facebook.com/PlasTechMag/posts/econcore-technology-is-being-advanced-through-long-term-collaboration-with-econc/4502694099750364/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EconCore N.V. note 社長",
+   "results": [
+    "https://econcore.com/en/",
+    "https://econcore.com/en/about-us/contact",
+    "https://www.cbinsights.com/company/econcore/people",
+    "https://theorg.com/org/econcore/org-chart/jochen-pflug",
+    "https://www.linkedin.com/company/econcore",
+    "https://www.thecompanycheck.com/company/b/econcore/hvon2s5pxcnwghhwj",
+    "https://discovery.patsnap.com/company/econcore/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "EconCore N.V. X 投稿",
+   "results": [
+    "https://x.com/econcore",
+    "https://econcore.com/en/",
+    "https://econcore.com/en/about-us/contact",
+    "https://www.linkedin.com/company/econcore",
+    "https://rocketreach.co/econcore-profile_b5c059b7f42e0834",
+    "https://craft.co/econcore/locations",
+    "https://www.econhp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部17頁・検索12回）"
+ }
+}

@@ -2477,6 +2477,8 @@
 ## OSINTの出どころ評価と検証の型（intelligencenotes・osint-software）（OSINT source verification framework reliability grading provenance）
 - 文脈：探し先
 - 手順・やり方：
+  - 「Mastering the OSINT Framework for Modern Digital Investigations | McAfee Institute」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962a2JCgaMb_fORPkppRrb3k_GLn7D5vPbnA2YuaeOg5uIA4Np3n）
+  - 「open source intelligence framework」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962a2JCgaMb_fORPkppRrb3k_GLn7D5vPbnA2YuaeOg5uIA4Np3n）
   - 「Mastering the OSINT Framework for Modern Digital Investigations | McAfee Institute」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962QyAkH6rgUPfIdhrlVbhY5DNRVoI_ir5pJ7n_PbNIUeUc5I5aa）
   - 「open source intelligence framework」（https://www.mcafeeinstitute.edu/blog/open-source-intelligence-guide-2026?srsltid=AY6E962QyAkH6rgUPfIdhrlVbhY5DNRVoI_ir5pJ7n_PbNIUeUc5I5aa）
   - 「Explored the significance of grading frameworks, like the 3x5x2 model, and how these practices enhance the credibility, operational security, and effectiveness of sharing OSINT.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
@@ -2490,8 +2492,6 @@
   - 「Standardised grading frameworks like 3x5x2 streamline this process, making it easier for private and public organisations to collaborate. However, intelligence sharing must remain segmented, and where appropriate, "」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「, due diligence, or law enforcement fails to draw a line between reliable data and less credible data. Such a gap highlights the need for a robust methodology combined with advanced analytics for accurate」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
   - 「Grading between private and public sector investigators is also valuable. It standardises methods and builds confidence. It enhances the audibility of intelligence, a critical element of compliance and operational oversight. For example, assigning confidence levels and grades can further refine assessments, helping investigators prioritise and corroborate their intelligence more effectively.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
-  - 「Embedding intelligence grading into OSINT so it aligns with other intelligence disciplines can help investigators achieve better operational outcomes, protect sources, and engender confidence in their findings. Adopting such methodologies forms a best practice and is increasingly necessary in today's high-speed, high-stakes investigative environment.」（https://www.osint.uk/content/embracing-grading-handling-and-dissemination-practices-in-osint）
-  - 「Altss Private Markets OSINT Verification Standard | Altss Frameworks」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
 - 突き合わせ・推定：
   - 「observed, derived and estimated data」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
   - 「DERIVED and ESTIMATED values have no origin of their own. Their origin is the set of origins of their inputs.」（https://altss.com/knowledge-center/frameworks/osint-framework-for-private-markets-intelligence）
@@ -5799,7 +5799,7 @@
   - 「Case Study: Recruiting YouTubers For Market Research – Veridata Insights」（https://veridatainsights.com/expert-interviews-research/）
   - 「). However, members of the elite are not necessarily knowledgeable about the political process or event of interest. In this case, they do not qualify as experts and the researcher should desist from selecting them as interview partners. For most research objectives, the selection of expert interview partners should therefore be problem- and expertise-centered rather than status-oriented.」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
   - 「). Inside experts are decision makers who actually shaped the political or social process of interest. In this case, expert interviews are a proxy for participant observation (Pouliot」（https://www.cambridge.org/core/journals/perspectives-on-politics/article/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method/45E710F27CEC6E739B015E10A161E140）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ13頁・検索12回）
 
 ## 統計の改訂の片寄りの検定（平均改訂のt検定・改訂の起きやすさ・推計方法の変更による改訂）（revision bias significance test mean revision t-test methodological revisions）
 - 文脈：統計の版
@@ -8710,6 +8710,11 @@
 ## ポイントインタイム（当時公表済みの資料だけで過去を評価する）と生き残りの偏りの防ぎ方（アナリスト・バックテスト・調査）（point in time data survivorship bias research analyst method）
 - 文脈：検証
 - 手順・やり方：
+  - 「本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「新しい失敗の型：あなたの LLM はすでに答えを読んでいた」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「AI トレーディングエージェントのバックテスト方法」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「本番投入の前に AI トレーディングエージェントをバックテストする方法」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「バックテストソフトウェア:選び方、使い方、信頼の置き方」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「Frameworks for lasting change」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Another method to prevent survivorship bias, specifically in your work and research, is to be selective of the data sources used. By ensuring data sources are crafted to promote accuracy and do not omit critical observations that would change analysis results or decision-making, individuals can reduce the risk of survivorship bias.」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Incorporating rich data sets and employing rigorous evaluation methods may mitigate the effects of survivorship bias on AI software. However, artificial intelligence is an ever-growing field and widespread use can cause multiple companies to pitch the next big advancement. While technological progress is exciting, pumping out software too quickly could lead to oversight.」（https://thedecisionlab.com/biases/survivorship-bias）
@@ -8720,12 +8725,11 @@
   - 「Research Methods & Statistics」（https://casrai.org/guides/survivorship-bias）
   - 「A comparative analysis of survivorship bias against other critical data and methodological flaws that distort backtesting performance metrics.」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
   - 「and tests them on a subsequent out-of-sample period to simulate live deployment. This method helps detect survivorship bias by forcing the strategy to adapt to changing market compositions. The process creates multiple」（https://inferensys.com/glossary/quantitative-finance-and-algorithmic-trading/backtesting-engine-architecture/survivorship-bias）
-  - 「The fix in credit is the static pool or cohort method: fix the population at a start date, follow every member forward, and record every exit with its reason. A withdrawn rating is a censored observation, not a deleted one.」（https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis）
-  - 「In credit and fund studies, a stopped series carries information. Treat it with survival analysis methods, which use the partial history rather than discarding it.」（https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis）
-  - 「Static pool (cohort) method:」（https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis）
-  - 「and survival methods handle censoring properly. For experiments, analyse everyone assigned rather than everyone remaining, which is intent-to-treat and is the same discipline applied to a different exit.」（https://www.bellstatistics.com/glossary/survivorship-bias）
-  - 「Understanding why the uplift seen in A/B tests often differs from real-world outcomes is essential. Explore key reasons behind this discrepancy and insights on how to manage expectations effectively.」（https://www.bellstatistics.com/glossary/survivorship-bias）
 - 突き合わせ・推定：
+  - 「だからペーパーのランは、手で写した近似ではなく、あなたが検証した戦略そのものをテストします」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「バックテストと韻を踏む 3〜4 週間のペーパーの結果は、個人の検証が生み出せるもっとも強い証拠です」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「パラメーターのひとつひとつが探索空間を掛け算し、オプティマイザーにノイズを掴むための取っ手をもうひとつ与えます」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「AIエージェントのペーパートレード：信頼する前に検証する」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「The researchers estimated the size of survivorship bias across the United States mutual fund industry as 0.9% annum. Additionally, they defined and measured survivorship bias as the following:」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「A fiscal period-end is not the date investors learned the result. The release or filing timestamp is the important boundary. Prices, analyst estimates, ownership filings and sector classifications also need their own availability treatment.」（https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead）
   - 「US GDP preliminary estimates land roughly 30 days after quarter-end, and final figures can be revised for up to three years.」（https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions）
@@ -8738,6 +8742,12 @@
   - 「A fiscal period-end is not the date investors learned the result. The release or filing timestamp is the important boundary. Prices, analyst estimates, ownership filings and sector classifications also need their own availability treatment.」（https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead）
   - 「Only roughly, and not reliably. Applying a fixed two or three month lag to period-end dates is the common quant workaround, but S&P Capital IQ found static lags cannot replicate true point-in-time results because filing timelines vary by region, company size, and period. The lag trades one set of errors for another.」（https://www.scoopanalytics.com/blog/point-in-time-analysis-why-data-snapshotting-matters-in-business-decisions）
 - 失敗・落とし穴：
+  - 「バックテストの過剰適合：代償を払う前に罠を見抜く | Obside」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「古典的なバイアス：生存者バイアスとルックアヘッド」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「最初に発表された値ではなく後に改定された経済データ、全サンプルの窓で計算された指標、あるいは、後に公表された日付ではなく会計期間の日付を刻まれたファンダメンタルズ」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「新しい失敗の型：あなたの LLM はすでに答えを読んでいた」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「いくつの設定を探索したか、データは生存者バイアスがなくポイントインタイムか、ループのなかのどの LLM も窓を記憶できたか、結果は台地の上に載っているか頂の上か、そして取り置いたデータを生き延びたか」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「Survivorship bias - The Decision Lab」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Where this bias occurs」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「In a similar vein, survivorship bias is why scientists recommend against taking health advice from the world’s oldest people.」（https://thedecisionlab.com/biases/survivorship-bias）
@@ -8747,13 +8757,15 @@
   - 「Being aware of survivorship bias and understanding how it can impact your judgment and decision-making is critical to ensure you're practicing critical thinking and making the best possible decisions for yourself.」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「As we’ve explored, survivorship bias can impact individuals across several domains; thus, awareness can ensure better product decisions, financial investments, or scientific conclusions. Developing biases is an unavoidable human trait, but taking our time to challenge them is necessary to ensure that we make the best decision we possibly can.」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Once they are aware of survivorship bias, individuals can practice avoiding it in several ways.」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Another method to prevent survivorship bias, specifically in your work and research, is to be selective of the data sources used. By ensuring data sources are crafted to promote accuracy and do not omit critical observations that would change analysis results or decision-making, individuals can reduce the risk of survivorship bias.」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Had this research group been unable to identify this critical fact, the aircraft reinforcements they would have suggested would have ignored entirely a subset of planes that arguably had the most valuable data points regarding the project. The research study results provided an example of how Abraham Wald and his research group at Columbia overcame survivorship bias, saving hundreds of lives.」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「The survivorship bias and AI」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Incorporating rich data sets and employing rigorous evaluation methods may mitigate the effects of survivorship bias on AI software. However, artificial intelligence is an ever-growing field and widespread use can cause multiple companies to pitch the next big advancement. While technological progress is exciting, pumping out software too quickly could lead to oversight.」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Survivorship bias can be examined more specifically in the case of mutual funds. A mutual fund is a financial vehicle that pools money collected from investors and is managed by a professional fund manager. Fund managers take that money and invest in things like stocks, bonds, and other assets.」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「In 1996, researchers Elton, Gruber, and Blake analyzed the relationship between fund sizes and survivorship bias. They found that survivorship bias was more significant in the small-fund sector than in more significant mutual funds. Smaller funds have a higher probability of folding than larger, more established funds, which is why they attributed this to be true for the small-fund sector.」（https://thedecisionlab.com/biases/survivorship-bias）
 - 実例：
+  - 「本記事は、古典的な仕組み、いまも人を捕まえる古いバイアス、新しい LLM 記憶の失敗の型、そして信頼できる結果とおべっかの結果を分ける防御を扱います」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「その力は、結果に恋をする前に適用することにあります」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「そして、いかなる結果も見る前に、その好みを抱いておいてください」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「バックテストと韻を踏む 3〜4 週間のペーパーの結果は、個人の検証が生み出せるもっとも強い証拠です」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「いくつの設定を探索したか、データは生存者バイアスがなくポイントインタイムか、ループのなかのどの LLM も窓を記憶できたか、結果は台地の上に載っているか頂の上か、そして取り置いたデータを生き延びたか」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「もし結果が数千の試した設定のなかの最良なら、大幅に割り引いてください」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「だから複雑さは、インサンプルの曲線ではなく、アウトオブサンプルの結果を改善することによって、その居場所を勝ち取らねばなりません」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
+  - 「妥当なパイプラインは、強いバックテストをペーパートレードの許可として、強いペーパーの結果を小さく本番投入する許可として、そして本番のスケールアップを、証拠が少しずつ勝ち取るものとして扱います」（https://obside.com/ja/trading-ai-agents/backtest-overfitting）
   - 「Survivorship bias occurs because we have a tendency to focus on successful outcomes while overlooking examples of failure, but why do we do this? Why don’t we weigh a group’s successes and failures equally when judging their behavior? Here are a few behavioral science insights that might explain this tendency:」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「See real world examples」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Had this research group been unable to identify this critical fact, the aircraft reinforcements they would have suggested would have ignored entirely a subset of planes that arguably had the most valuable data points regarding the project. The research study results provided an example of how Abraham Wald and his research group at Columbia overcame survivorship bias, saving hundreds of lives.」（https://thedecisionlab.com/biases/survivorship-bias）
@@ -8761,14 +8773,6 @@
   - 「Survivorship bias can be examined more specifically in the case of mutual funds. A mutual fund is a financial vehicle that pools money collected from investors and is managed by a professional fund manager. Fund managers take that money and invest in things like stocks, bonds, and other assets.」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Example 2 – Medical Research」（https://thedecisionlab.com/biases/survivorship-bias）
   - 「Example 1 - Financial systems」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Example 2 - Medical research」（https://thedecisionlab.com/biases/survivorship-bias）
-  - 「Look-ahead bias uses information before it was available. Common examples include trading on an earnings report before release, applying a later restatement to an earlier decision, or generating a signal from a close and assuming an earlier fill.」（https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead）
-  - 「Learn the difference between price return and total return, see a simple dividend example, and understand how cash dividends affect portfolio comparisons.」（https://tesseraalpha.com/methodology/backtesting-survivorship-lookahead）
-  - 「Survivorship Bias: Definition & Examples — CASRAI」（https://casrai.org/guides/survivorship-bias）
-  - 「Survivorship bias is the error of drawing conclusions from only the surviving, successful, or completed cases while the eliminated cases go unrecorded. Covers the WWII bomber example, business and financial-data versions, and how it differs from attrition bias and the healthy worker effect.」（https://casrai.org/guides/survivorship-bias）
-  - 「The example endures because it isolates the mechanism so cleanly: the selection process (which planes return to be inspected) is correlated with the very outcome being studied (which parts of a plane can absorb damage), and the missing cases are not a random, ignorable subset — they are the most informative cases in the whole population, and they are the ones nobody gets to examine.」（https://casrai.org/guides/survivorship-bias）
-  - 「Ask what the full set of cases looked like before whatever filter (survival, success, continued participation, still being in business) was applied, rather than starting the analysis from the filtered set already in hand.」（https://casrai.org/guides/survivorship-bias）
-  - 「For historical or archival data, check whether the source excludes discontinued, delisted, or defunct cases (a fund database that has been “survivorship-bias corrected” will say so explicitly) and use a corrected source when one exists.」（https://casrai.org/guides/survivorship-bias）
 
 ## AIとの対話・生成物を調べ物に使ったときの監査（疑問文が断定に変わる・存在しない統計・出典の実在の確かめ）（auditing AI chat output fabricated statistics verification）
 - 文脈：検証
@@ -9719,6 +9723,7 @@
   - 「登記独特の用語で、日本語的に美しくないように感じるかもしれませんが、法務局に確認したところ、“公告する方法”なので、“○○に掲載する”という表現になるそうです」（http://www.aceconsulting.co.jp/article/15109782.html）
   - 「かつて、「官報に公告する」という書き方だと登記が通らず、補正になった事があります」（http://www.aceconsulting.co.jp/article/15109782.html）
 - 失敗・落とし穴：
+  - 「会社が株主から自己株式を取得する方法と注意点」（https://www.fioluna-office.jp/2022/02/22/densikoukoku/）
   - 「官報に掲載する方法を選択する場合、定款の記載に注意が必要です」（http://www.aceconsulting.co.jp/article/15109782.html）
   - 「最後になりますが、公告に限らずインターネットに情報を掲載する際は、セキュリティーに細心の注意を払いましょう」（http://www.aceconsulting.co.jp/article/15109782.html）
   - 「名変は省略できたりできなかったりして注意が必要」（https://www.fukuoka-shihousyoshi.jp/column/9093）
@@ -9733,8 +9738,9 @@
   - 「有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説」（https://media.denshi-kessan-koukoku.com/columns/denshi-koukoku-touki/）
   - 「官報公告を利用する際の注意点は、後述する電子公告に比べて費用がかかることです」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
   - 「新聞公告を利用する際の注意点は、他の公告方法に比べて費用が高額になることです」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
-  - 「なお、決算公告以外の法定公告は電子公告調査を受ける必要がありますが、この調査にかかる費用は10万～20万円かかり、それも含めると官報に掲載する費用の3万～20万円より多くなる場合もあるため、注意が必要です」（https://www.yayoi-kk.co.jp/kigyo/oyakudachi/kokoku/）
 - 実例：
+  - 「例えば株式会社であれば、事業年度終了後に決められた期間内に決算報告書を公告しなければいけません」（https://www.fioluna-office.jp/2022/02/22/densikoukoku/）
+  - 「公告をする方法として以下の３つの方法があります（株式会社のケース）」（https://www.fioluna-office.jp/2022/02/22/densikoukoku/）
   - 「しかし、決算公告などは、公告をしなくても実際に罰則が科せられたことはないと言われているので、実務上弊害がなければ、公告をしないケースが圧倒的に多いのが現実です」（http://www.aceconsulting.co.jp/article/15109782.html）
   - 「会社が公告をする場面はいくつかあり、例えば」（https://www.fukuoka-shihousyoshi.jp/column/9093）
   - 「例えば、会社の合併や分割をしたい場合に、債権者保の護を目的として公告をします」（https://www.fukuoka-shihousyoshi.jp/column/9093）
@@ -9748,8 +9754,6 @@
   - 「In case where any of the methods above is not used, all the directors at incorporation is to be the representative directors at incorporation (Article 349, paragraph (1) of Companies Act).」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
   - 「The Directors at Incorporation (referring to the Directors at Incorporation and Company Auditor at Incorporation in cases where the Stock Company to be incorporated is a Company with Company Auditor(s)) must investigate the following matters without delay after their election (Article 46, paragraph (1) of Companies Act):」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
   - 「(i) that, with respect to the Property Contributed in Kind, etc. in the cases listed in Article 33, paragraph (10), item (i) or item (ii) (if listed in item (ii), limited to the securities under such item), the value specified in the articles of incorporation is reasonable;」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「In case of application in writing, the representative person or the agent of the applicant must prepare an application form for registration, attach the prescribed documents to it and submit them to the registry office with jurisdiction over the location of the head office of the stock company (*).」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
-  - 「For an example of description as to the application for the registration of establishment of a stock company in the case of the application in writing, please see here.」（https://www.moj.go.jp/EN/MINJI/m_minji06_00001.html）
 
 ## 統計の改訂方針（周期の直し・方法の変更・誤りの訂正）と訂正の大きさの判定（Eurostat・ESS の改訂方針の手引き・各国統計局の改訂方針）（statistical revision policy guidelines error correction magnitude routine methodological revisions ESS handbook）
 - 文脈：推定
@@ -13458,11 +13462,11 @@
 
 ## 仮説を立てたあとの「追い」の段（新しい証拠だけを表に足して評価し直す・欺瞞と味方の報告の誤りを疑う・旧日本海軍の情報判断と競合仮説分析の比較）（follow-up stage competing hypotheses add new evidence re-evaluate deception own reporting errors）
 - 文脈：手順・やり方
-- 手順・やり方：記載なし（読んだ29頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ29頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ29頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ29頁・検索12回）
-- 実例：記載なし（読んだ29頁・検索12回）
+- 手順・やり方：記載なし（読んだ28頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
+- 実例：記載なし（読んだ28頁・検索12回）
 
 ## データ報道の表計算の点検と検証の手引き（GIJN・DataJournalism.com・ethosrisk の OSINT の実務。前回 WebFetch 不達の本文を取る）（data journalism spreadsheet checks verification handbook OSINT best practices）
 - 文脈：突き合わせ
@@ -15033,11 +15037,11 @@
 
 ## データ報道の記者団体・財団の検証の手引き（ICFJ・Reynolds Center・GIJN：原典を示せない統計・自社の客だけの調査・メタデータの点検）（journalism foundation guide verifying statistics sources ICFJ Reynolds Center GIJN data quality）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ23頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ23頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ23頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ23頁・検索12回）
-- 実例：記載なし（読んだ23頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 中小製造業の生産性を統計から読む実務家の連載（小川真由 MONOist「ファクトから考える中小製造業の生きる道」：資本金区分・時間あたり・為替）（SME manufacturing productivity statistics practitioner column Japan per hour capital size）
 - 文脈：統計の読み方
@@ -16735,6 +16739,7 @@
   - 「). “It’s also possible to make really basic conceptual mistakes if you don’t think about the origin of the numbers.”」（https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/）
   - 「“The number one thing I do to avoid mistakes as an editor is to list what the data doesn’t tell you,” he says. “What we call the ‘limitations section’ on your dataset is your strongest ally, because if you know what it doesn’t tell you, you know to not say what you should not say, and what further questions to ask.”」（https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/）
 - 検索結果の抜粋：
+  - 「Lessons Learned: 10 Common Mistakes in Data Journalism — Apr 24, 2024 · 3. Failure to Double-Check Outliers in Official Data “One of the aspects that worries me the most is when the data leads us to wrong conclusions,” said Argentina-based data journalism trainer Sandra Crucianelli, ICIJ member and founder of Sololocal.info, in a separate interview with GIJN. “The data may be incomplete, outdated,」（https://gijn.org/stories/10-common-mistakes-data-journalism/）
   - 「Lessons Learned: 10 Common Mistakes in Data Journalism — Lessons Learned: 10 Common Mistakes in Data Journalism Global Investigative Journalism Network (GIJN) https://gijn.org > stories > 10-commo...」（https://gijn.org/stories/10-common-mistakes-data-journalism/）
 - 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
 - 一次情報の探し方：記載なし（読んだ30頁・検索12回）
@@ -16806,85 +16811,85 @@
 ## 仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗）（forecast calibration Brier score analyst likelihood ratio base rate intelligence analysis）
 - 文脈：推定
 - 手順・やり方：
-  - 「「AIが自分の調査手順を書き換える」層は、最も魅力的で、最も危うい」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「これらを、手順（プロトコル）として実行可能にしようと試みたのが、先ほど触れた」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「Signal Map（シグナル地図）→ Convergence Analysis（収束分析）→ Contrarian View（逆張りの視点）→ Timing Grid（時機の判断）と進む手順は、実務にも使いやすい」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「ここがポイント：インテリジェンスとは「情報の量」ではなく「問いの質」と「疑う手順」で決まる」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「疑い続ける手順を、止まらずに回し続けること」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「AIは、こうした人間の方法論を置き換えるのではなく、」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「EU：毎年の報告書と、方法の透明性への注文」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「日本：NISTEPが書いた、率直な反省」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「科学技術・学術政策研究所（NISTEP）は、1971年からおよそ5年ごとに」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「Firecracker型のmicroVMは」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「手続き記憶：改善され続ける調査手順（Skill）」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「（Nous Research、2026年2月公開）は、セッションをまたぐ永続メモリ、SQLiteの全文検索による過去会話の検索、そして経験からSKILL.mdというファイルに手順を保存する仕組みを持つ」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「たとえば、仮説H「企業の推論基盤は、クラウド依存から自社管理型へ移行している」の確信度が、最初は10%だったとする（オッズは1対9）」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「構想の最上層には、システムが自分の調査手順（Skill）や判定プロンプトを、結果を見て書き換える層がある」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「1つのオープンウェイトモデル（Qwen3.6-27B）が、タスクを解く役、チームの手順を最適化する役、成果を評価する役を兼ね、」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
+  - 「パラメータのオープンウェイトMoEモデルErgo、IBMやPrior Labsの特化型モデルなど、オープンかつ用途特化のモデル公開が相次いだ」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「エージェント型コーディング向けで、DeepSWEで」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「Amazon、エージェント型コーディング向け1.1TオープンウェイトMoEモデル「Ergo」を公開」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「AlibabaのQwen-Audio-3.1-Liveは、全二重で聞きながら話し、バックエンドのモデルへ作業を引き渡せるホスト型の音声サービスである」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「超でもリアルタイム生成でき、ローカルで動かせる小型モデルで複雑なSVG変換を現実的にするという」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「電池劣化ダイナミクスにおける欠落機構発見のための認識対応型物理」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「道路IDが転移しないとき: 都市間での道路集合適応型軌跡復元」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「ループ型モデルの自己投機的デコーディング「Floodgates」は最大」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「ループ型言語モデルでは、浅いループでも複数の将来トークンを予測できることが示された」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「ループ型モデルは高速なマルチトークン予測器である」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「高速化の鍵は、ループ型モデルの全深度学習にある」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「LoopTitanは、ループ型MoEにおけるパラメータ再訪の効果を検証した」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「ただし、LoopTitanが指摘する交絡要因を整理しないと、ループ型の利点の主張は過大評価になりうる」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「AWXは、異種LLMを群知能に着想を得たスティグマジー的シグナルで協調させるフレームワークである」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「AWXによるパレートフロンティアの再定義: コスト意識型マルチティア知能を備えたスウォームネイティブなエージェント・オーケストレーション」（https://ai-news.iru-yo.com/topic/ai-research/）
 - 突き合わせ・推定：
-  - 「しかし五つを一本の線でつなぐと、「AIの競争軸が、モデルの大きさ競争から、管理下で安全にエージェントを動かす基盤の確保へ移りつつあるのではないか」という仮説が立ち上がる」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「インテリジェンスには、「だから何なのか」「違っていたらどうなるのか」という、仮説と検証が入る」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「自分の気に入った仮説を支持する証拠を集めるのではなく、複数の仮説を並べ、「どの仮説と矛盾する証拠か」を表にして、矛盾の多い仮説から消していく」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「であって、検証済みの事実ではない」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「では、冒頭の仮説――「管理下でエージェントを安全に動かす基盤への移行」――に戻ろう」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「つまり、この仮説は「全体として見える」が、五つの柱のうち、少なくとも一つは」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「そこから派生した仮説を連鎖的に無効化（カスケード）できる」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「6. 仮説を「更新」する――ベイズ更新は、LLMに任せていいのか」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「この構想の心臓部は、仮説の確信度を、新しい証拠が来るたびに更新する仕組みである」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「たとえば、仮説H「企業の推論基盤は、クラウド依存から自社管理型へ移行している」の確信度が、最初は10%だったとする（オッズは1対9）」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「そこへ、「この仮説が本当なら、起きやすさが本当でない場合の4倍になる」証拠（尤度比4）が一つ届いた」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「証拠が増えるたび、この掛け算を丁寧に繰り返す」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「この掛け算は、証拠が」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「マーケティング主導の記事を、仮説に引っ張られて集め、自分で自分を補強する」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「検索クエリが仮説に染まっている限り、反証は見つからない」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
+  - 「）は、標準化された部品群と関係グラフから再利用可能な医療AIエージェントを組み立てて検証する」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「学術パートナーとの共同研究では、耐性を持っていた腫瘍細胞をCAR T免疫療法に感受性化する候補薬を特定し、実験室で検証された」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「浅い下書き役が、検証時に評価される深い接頭辞キャッシュを条件として、フル深度の計算を活用できるという」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「LoopTitanは、ループ型MoEにおけるパラメータ再訪の効果を検証した」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「AWSのProject Code Confidence(Project C2)は、LLMと自動推論(数学的な論理検証)を組み合わせ、「100万回に1回」クラスのバグを見つける」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「のスラッシュコマンド、スコープを強制するエンジン、公開済みHackerOneレポートから作った「7つの質問」による検証ゲートを備える」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「目的は、予測の正しさとその誤差の推定を同時に行うことである」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「マルチカメラの文脈と長期ダイナミクスを車載の計算予算内で処理し、軌道仮説の変化に応じて必要な証拠を取り出せるようにする」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「一方、医療分野では規制対応や安全性検証が別途必要になる点には注意がいる」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「Stanfordの研究チームは、Platonic Representation Hypothesisを事実想起タスクで検証した」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「動画生成モデルは最初のフレームと指示文からタスクを実行する動画を作る形で評価されるようになっているが、論文は、この映像内で推論する方式が記号的な代替手段より信頼できるかを検証した」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「共通するのは、エージェント時代の運用上のボトルネック(文脈の受け渡しコスト、安全性の測定、制作ワークフローの検証)に研究が移っていることだ」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「減らせると報告され、自動モードの検証・調整にも使われた」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「そこで描画結果の映像と音声を検証側へ戻し、知覚的なループを閉じるアプローチを取る」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「量子機械学習を使った署名偽造検出では、ZZ特徴マップの量子カーネルと古典的な手法を組み合わせたパイプライン群を、Kaggleの公開データで検証している」（https://ai-news.iru-yo.com/topic/ai-research/）
 - 一次情報の探し方：
+  - 「ニューラルネットワークの不確実性定量化を、統計学と機械学習の交差点として解説する入門的な論文も公開された」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「抜粋にはPDFの詳細がなく、査読や外部検証の状況は記事データからは確認できない」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「Z.aiのGLM-5.4は28層を2回走らせるLoop Transformerを採用し、TencentのHy4は770B級の骨格から1トークンあたり49Bだけを活性化する」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「HireWatch は、採用面接で聞いてよい質問に関する米国の雇用法を LLM が守るかを、状況的な圧力の下で測る」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「の適法・違法な質問バンクを用いており、LLM の採用現場への導入が進む中でコンプライアンス評価の空白を埋める試みである」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「Nutrient Data Extraction APIは、PDF・スキャン・Office文書をスキーマ通りのJSONに変換し、各フィールドにページ・領域・一致ラベルの出典を付ける」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「TIBECGは、ECG波形の公開時に年齢や性別などの人口統計情報が漏れる問題に取り組む」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「TIBECG: ECG波形公開における誘導別の人口統計プライバシーのための時間的情報ボトルネック」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「「リーク」と一括りにされるものの統計的影響は一様ではない」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「Profiling Hallucinations in Frontier LLMs for Entity Linking to Medical Ontologies」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「Atlassian、Alation、Bloomberg、ByteDance が既に採用しており、Gemini や Claude のような MCP アプリをホストするサードパーティ AI アシスタント経由でも、同等のネイティブ品質を保てるとされる」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「GoogleのGemini Decisions APIは、Gemini Decision 1を搭載し、テキスト・画像・音声・動画・PDFに対する最大」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「数学の証明は Lean による形式検証を伴い、ERNIE Evolve は「検証済みの改善のみ採用」という方針を取っている」（https://ai-news.iru-yo.com/topic/ai-research/）
   - 「：今回の調査では、一次情報で確認できなかった」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
   - 「評価用には、決算説明会（アーニングコール）の書き起こしから作ったデータセットECT-QAを新設した」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「モデルに実績の統計を与えるだけで相対15.3%改善した点から、」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「LLMが得意なのは、文章の統計的なつながりだ」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「一次情報で確認できた範囲で、位置づけを整理する」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「Heuer『Psychology of Intelligence Analysis』（CIA、PDF）」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「CSET：Opinions on “AI+”（英訳PDF）」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「2本は、手法の分類と実在モデルでの採用状況を、それぞれ理論側と実装側から補っている」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「4つとも「発見、反証、修正」という同じループを採用しており、差別化は実装面に移りつつある」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「Microsoftは社内全体で採用するマルチモデル対応のCopilot harnessをFoundry経由で提供し、GitHubはモデルを自動で選択・協調させるCopilot Fusionを一般提供しました」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「Microsoftは、GitHubのエンジニアリングチームが構築したマルチモデル対応のCopilot harnessを社内全体で採用し、Microsoft Foundry経由で提供開始した」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「Schema Coherence Inventoryは、ペルソナ付与されたLLMで、割り当てた信念が振る舞いを実際に組織化しているのか、単に気分を採用しただけなのかを測る」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「CERTAは、量子化モデルがBF16の基準モデルの代わりになれるかを判断する、判断単位の統計的証明書です」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「価値観調査のシミュレーションでは、人口統計プロンプトがプロンプト設計に敏感で推論コストも増える点が課題とされる」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「パラメータ側で人口統計情報を合成可能に注入する手法が提案され、未見の属性組み合わせへの汎化を狙う」（https://ai-news.iru-yo.com/topic/ai-research/）
 - 失敗・落とし穴：
-  - 「この"つなぐ"作業を、人間の代わりに、二十四時間、疲れずに、しかも間違いを自分で疑いながら続けるAI」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「』（1999年）は、分析の失敗は情報不足より、人間の思考の癖から起きることが多いと指摘した」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「のちほど述べるが、この「消去法の思想」は、AIの確証バイアス対策にそのまま使える」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「原資料が挙げる「量子ブロックチェーン革命」の失敗シナリオは、まさにこれである」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「更新の誤りではなく、事前確率の較正（キャリブレーション）の悪さ」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「事前確率の甘さは、更新の誤りより効く」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「は、AI Scientistの文献調査が新規性の判定を誤り、実験の42%がコードの誤りで失敗したと報告した」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「自動化には、自動で見抜けない失敗が混ざる」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「そして、自己確認ループ、モデルの崩壊、多様性の崩壊といった失敗は、階層の下のほうで信号を使った時に起きやすい」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「：第7章の階層で見たとおり、自己評価だけのループは、失敗が強化されやすい」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「エージェント側では、デプロイ後の継続評価、実行時の権限制御、コスト会計、ベンチマーク自体の誤りの監査など、実運用を見据えた研究が目立つ」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「ポリシーに基づく意思決定ベンチマーク9件を監査したところ、根拠のない正解ラベルや、再実行しても残る参照誤り、評価器の問題が見つかった」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「KVキャッシュ圧縮のLowRAMは、注意ヘッド内でvalueが対応するkeyからほぼ予測可能であるという、トークン・層・次元・精度とは別の冗長性に着目した」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「「模擬協働」という手法で、AIが表層の構文と深い意味のどちらに注意を払うかなどを調べている」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「一方、医療分野では規制対応や安全性検証が別途必要になる点には注意がいる」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「線形アテンションの側では、Gated DeltaNet-2(GDN-2)が長文脈の学習で失敗する問題が分析された」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「論文は失敗の原因を、消去時の読み取り方向と変更方向の非対称性が生む非正規な消去に求めている」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「ゼロショット予測モデルの順位表を鵜呑みにしない根拠になる」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「一方で、失敗原因の切り分けや文脈設計といった「評価と設計の方法論」を問う論文も増えている」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「arXivの「Context Scaling」は、実運用AIの失敗の多くが推論力不足ではなく、タスクが依存する状態と行動時に利用できる文脈とのずれから生じると論じる」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「エージェントの安全性評価と失敗原因の切り分け」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「「MultiNet v2.0-Gridworld」は、エージェントのベンチマークが成功率という単一指標で複数の失敗原因を混ぜてしまう問題を扱う」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「環境の誤読、仕組みの未理解、操作順序の誤り、ミスからの回復失敗を切り分ける、ランキングではなく原因帰属のための迷路環境で、原因ごとに必要な改善策が異なるという立場を取る」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「「DocSEAM」は、事前学習済みの視覚エンコーダーと言語モデルの間に置く軽量モジュールで、中心固定のマスク付き自己注意により隣接ページの文脈をページのトークンへ加える」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「DAGGERは、多段のワークフローで誤りが後段に伝播するため、エンドツーエンドの品質を、全構成を実際にデプロイして測らずに推定する手法である」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「がん治療に関する質問で、LLMは根拠と食い違うユーザーの信念を訂正せず肯定する「検証バイアス」を示すかを、会話形式（単発か複数ターンか）や治療の種類（根拠ある治療か代替療法か）などを組み合わせた2×2×2の要因計画で調べた」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「がん治療の質問に対するLLM応答の検証バイアス：要因配置横断研究」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「既存の自己回帰型拡散法は、注意キャッシュの範囲が限られるため遠い履歴に届かず、反復的なノイズ除去で推論負荷も大きい」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「オープンモデルが翻訳の誤りを見つけて修復する保守的な改善ループを使い、病院がローカルで動かせる小型オープンモデルの適応を狙う」（https://ai-news.iru-yo.com/topic/ai-research/）
 - 実例：
-  - 「確率予測の採点にはBrier Score（予測確率と結果の差の二乗の平均」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「観測システムが予測を出すなら、この文化――確率で言い切り、結果で採点する――を、最初から組み込むべきだと私は考える」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「構想の最上層には、システムが自分の調査手順（Skill）や判定プロンプトを、結果を見て書き換える層がある」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「予測を記録し、結果が出たらBrier Scoreで採点し、その成績が悪化した手順だけを書き換える」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「：結果を、人間が「議論できる形」で見せる」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「観測システムを実際に作る人は、地味な層から先に固めるほうが、結果として遠くまで行ける、というのが私の見立てである」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「：仮説ごとに、確率、期限、判定基準、結果を書き、期限が来たらBrier Scoreで採点する」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「わずか2サイクルの結果から、長期の安定性は言えない」（https://note.com/betaitohuman/n/nd6bfb5c808e7）
-  - 「評価を、評価者の偏りと打ち切られた結果の下での性能推定として定式化し、各レベルの結論が自己検証される設計を求めている」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「と同等性検定つきで比べた結果、「同等だが優れてはいない」という結論になった」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「のコーパスで、テキストの作成条件が検出結果を左右することを示した」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「Google Researchの「Agile Deliberation」は、境界事例の画像を使って主観的な視覚概念をユーザーが定義するための、人間参加型フレームワークだ」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「コーディングエージェントが大量にコミットする時代のインフラ課題を示す事例といえる」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「Taurusは、CT画像の大動脈ラベリングで、LLMが自由にセグメンテーションコードを書く「コーディングエージェント」方式と、自動処理の結果をLLMがレビューする「ハーネス」方式を比較し、後者が」（https://ai-news.iru-yo.com/topic/ai-research/）
-  - 「大型モデルほど危険という逆説的な結果で、クリーンな後処理だけでは防げない点が重い」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「画像はモデルの視覚エンコーダにのみ届き、結果マップはエージェント自身が書いたプログラムで描かなければならない」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「Tank Troubleのケーススタディでは、短期シミュレーションによる先読みを方策に取り込む3経路を比較した」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「学習済みゲーム方策における行動条件付き先読みの利用: Tank Troubleのケーススタディ」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「順序入れ替え同変の選択肢スコアリングと強化学習ベースの事後学習を用い、身体性エージェントで高い結果を示した（」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「大型の視覚言語モデルに頼らず、軽量な専用モデルで文書のパースを実用的な速度で行う方向性を示す事例であり、RAGやエージェント向けの文書前処理のコストを下げる可能性がある」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「ただし、実際の長文処理性能を示す評価結果は、手元の情報には含まれていない」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「この結果は公開元の主張に基づくもので、クローズドモデルとの比較や評価設定、再現性は、手元の情報では確認できない」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「ドラフトの各層がターゲットモデルのKVキャッシュとtop-kインデクサの選択結果を再利用するため、ドラフト用のKVメモリが増えない」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「結果は題名のとおり、コーディングエージェント側が優位だった」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「そこで描画結果の映像と音声を検証側へ戻し、知覚的なループを閉じるアプローチを取る」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「動画データなしで新しい編集タスクを可能にし、OpenVE-BenchとOpenVE++で最高水準の結果を報告している(」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「探索で成功した試行をプログラムへ蒸留して洗練し、シミュレーションと実世界の双方で強い結果を示した(」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「既存の評価が、Mathlibに支える理論がほぼ揃った孤立した定理文を与えるのに対し、結果を形式ライブラリへ結ぶ定義や補題の構築まで求める」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「研究面ではコンピュータ操作エージェントやロボット制御の非同期化が目立つ一方、システムプロンプトの日付が評価結果を変えるという指摘や、がん治療の質問に対するLLMの迎合傾向など、評価と安全性の信頼性を問う論文も複数出ている」（https://ai-news.iru-yo.com/topic/ai-research/）
+  - 「システムプロンプトに自動挿入される日付が、評価結果を左右する隠れ変数になると報告された」（https://ai-news.iru-yo.com/topic/ai-research/）
 
 ## 生き残りの偏りの見つけ方と直し方（退出・倒産・上場廃止した先を含める・時点の名簿・偏りの大きさの測り方）（survivorship bias detection correction point-in-time universe delisted firms）
 - 文脈：突き合わせ
@@ -16983,22 +16988,25 @@
 ## 史料批判を統計・ベイズで組み直す実務（出どころの依存の型・写しの系統・尤度比での重み付け）（source criticism Bayesian dependence between sources stemmatics reliability weighting）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「). Here they operate in a “non-causal” framework, as in an “empire of chance.” In contrast, large-world problems involve ill-defined probabilities and often contain information that invites causal interpretations. Kahneman and Tversky (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「In a second step, the effectiveness of manipulating the task content from the small-world (urn) problem to the large-world scenario was tested after collapsing the data from the two content versions of the cab problem. In」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「, provides an adaptive framework for Bayesian inference. Distinctive features of the ABC model include its use of log odds transformations to simplify the integration of probabilistic information and its parameter flexibility, where γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「and λ are dynamic and adapt to the task context. This integrated framework highlights the importance of further empirical investigation to disentangle the distinct contributions of γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「In conclusion, within the ABC framework, heuristic reasoning (e.g., representativeness) is not qualitatively different from Bayesian reasoning (Gigerenzer and Brighton,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「parameters and appropriate hierarchical modeling is a crucial step for future research on probabilistic belief-updating behavior.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「). In this way, the ABC model could become a valuable framework for linking Bayesian cognition to its neural substrates (Kopp,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「BK: Conceptualization, Data curation, Formal analysis, Funding acquisition, Investigation, Methodology, Project administration, Resources, Software, Supervision, Validation, Visualization, Writing – original draft, Writing – review & editing.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「Koehler J. (1996). The base rate fallacy reconsidered: descriptive, normative, and methodological challenges. Behav. Brain Sci.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「Tversky A., Kahneman D. (1977). “Causal thinking in judgment under uncertainty,” in Basic Problems in Methodology and Linguistics, eds. R. Butts and J. Hintikka (Dordrecht, NL: Reidel), 167–190. 10.21236/ADA056667」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
   - 「後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「この方法論は19世紀ドイツで体系化された」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「その方法論はベルンハイムの『歴史的方法教本』とその入門書（日本では『歴史とは何ぞや』として読まれた）や、ラングロワ＝セニョボスの『歴史研究入門』によって教科書化され[3]、日本では今井登志喜『歴史学研究法』（初出1935年）が古典的方法論の代表的な入門書となった[1]」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「「偽書だから全部捨てる」「一次史料だから信じる」という二値処理は、どちらも古典的方法論の水準にすら達していない」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「さらに、「史料が独立でない」と言っても、少なくとも三つの型を区別する必要がある」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「今井登志喜『歴史学研究法』の第六章「方法的作業の一例」は、天文17年（1548年）7月、武田晴信（信玄）が小笠原長時を破った塩尻峠の合戦を題材に、史料の提示から真純性・来歴・本原性・可信性の批判を経て史実を決定するまでの全過程を実演している[1]」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「しかし第5節で区別した第三の依存型、共通の制度的・社会的バイアスがここで効いてくる」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「目次構成は「序説」「歴史学を補助する学科」「史料学」「史料批判（外的批判：真純性の批判・来歴批判・本原性の批判／内的批判：可信性の批判）」「綜合」「方法的作業の一例――天文年間塩尻峠の合戦」」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「[3] Ernst Bernheim, Lehrbuch der historischen Methode und der Geschichtsphilosophie, 1889ほか」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「The Bias‐and‐Expertise model is a model of how people update beliefs in response to source testimony, which integrates perceptions of the source's bias direction, bias intensity, and their expertise. Within Marr's framework (see, e.g., Peebles & Cooper,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「), which explores inferences about source characteristics, returning corroborating results; while we think this study's results are trustworthy, some methodological issues led us to relegate it to the supplement.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「2.1. Method」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「3.2. Method」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「[Preprint]. Open Science Framework. 10.31219/osf.io/jrw26」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「(2016). The politically motivated reasoning paradigm, part 1: What politically motivated reasoning is and how to measure it. In Scott R. A. & Kosslyn S. M. (Eds.), Emerging trends in the social and behavioral sciences (1st ed., pp. 1–16). Wiley. 10.1002/9781118900772.etrds0417」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
 - 突き合わせ・推定：
+  - 「, which is a free parameter estimated from the data (see」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「, can be seamlessly integrated with recent meta-analytic results. These provide empirical estimates of the weights assigned to priors and evidence in sequential urn tasks (Zhu et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「) applied hierarchical Bayesian modeling to estimate γ separately for each participant and task, assuming these individual γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
   - 「\text{史料批判} = \text{データ来歴の確認} + \text{誤差モデルの推定} + \text{バイアスの評価} + \text{独立データによる検証}」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「そのうえで実際の戦果を推定するには、少なくとも三つを分けて考える必要がある」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「「この史料は信用できるか」という問いは、ベイズ的には「この史料の記述は、仮説の真偽によってどれだけ生じやすさが変わるか」という尤度比の問いに置き換わる」（https://note.com/reading_monkey/n/nb4523f84f3df）
@@ -17011,10 +17019,8 @@
   - 「ただし断っておくと、これらの事後確率は、仮説を「19日」と「15日」の二つに限定し、事前オッズを1対1とした条件付きの値である」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「なお、ここで推定しているのはあくまで「内応があったか」という発生の有無であって、「内応が敗因だったか」という因果命題ではない」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「発生の推定と因果効果の推定は、混同されやすいが別の問題である」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「そこでモデルEでは、『甲陽軍鑑』の系統的位置について複数の構造仮説、すなわち独立した早い伝承、家伝群と共通する失われた伝承、家伝群からの派生・編集などを並べ、家伝群を見た後の追加ベイズ因子を、追加情報を与えないと置けば1、完全な独立史料と置けば4、中間的な位置づけなら1.9、という複数シナリオで動かした」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「なお、構造仮説に重みを置いて統合するなら、本来はモデル平均」（https://note.com/reading_monkey/n/nb4523f84f3df）
 - 一次情報の探し方：
+  - 「PDF (3.1 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
   - 「本稿では、19世紀以来の古典的史料批判の骨格を確認したうえで、それがベイズ推論・グラフィカルモデル・欠損データ理論といった現代の統計的道具立てでどこまで形式化できるか、そして形式化の限界はどこにあるかを論じる」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「統計学で同じ標本を複製してサンプルサイズを水増ししてはいけないのと同じである」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「史料が保存される確率は、権力者にとって都合がよいか、公的機関が作成したか、大量に複製されたか、後世に正統とされたか、寺社や役所に保管されたか、といった条件に依存する」（https://note.com/reading_monkey/n/nb4523f84f3df）
@@ -17023,37 +17029,37 @@
   - 「papers/07-harmeling-tr.pdf.」（http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
   - 「WassermanExmpl/WassermanR4a.pdf.」（http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
 - 失敗・落とし穴：
-  - 「\text{史料批判} = \text{データ来歴の確認} + \text{誤差モデルの推定} + \text{バイアスの評価} + \text{独立データによる検証}」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「これは測定精度・バイアス・モデルの妥当性の評価に対応する」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「さらに、書き手のバイアスは除去すべきノイズであると同時に、史料を生み出した社会についての信号でもある」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「第三に共通の制度的バイアス（別々に観察したが、同じ宣伝方針・検閲・報告様式に従った）」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「写本の系統関係を、共有される誤り（共通の書き間違い）を手がかりに樹形図（ステンマ）として復元するラハマン法は、系統推定のアルゴリズムそのものだった」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「そしてこの問題は、生物の系統推定と、誤りを伴う複製から系統を推定するという点でよく似ている」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「遺伝子は誤りを伴う複製によって伝わり、その変異から系統樹を復元できる」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「写本も筆写者による誤りを伴う複製によって伝わる」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「これは、撃墜されずに帰還した機体の被弾箇所だけを見て装甲を決めてはいけない、という生存者バイアスの問題と同じ形をしている」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「われわれは原理的に「生き残った史料」に条件づけて推論しており、保存機構が史料内容にも依存するなら、この条件付けは見かけ上の相関やバイアスを生む」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「別の日付、複数の戦闘、文書同定の誤りといった可能性を含む仮説空間全体についての確率ではない」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「今井の言う感状の「絶対的」証拠力は、ベイズ的には強すぎる表現で、年月日の書き誤りや文書同定の誤りの確率を論理的にゼロにはできない以上、「大きいが有限なベイズ因子」に置き換えるのが適切である」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「ここで「実効」ベイズ因子には、文書の真正性、「不起合体」の語義解釈、その陣が小笠原方のどの範囲を指すか、作成者の情報アクセス、写本上の誤りの可能性がすべて畳み込まれている」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「しかし第5節で区別した第三の依存型、共通の制度的・社会的バイアスがここで効いてくる」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「両家記が互いを写していなくても、名門主家の敗北を指揮の失敗ではなく家臣の裏切りで説明する、という」（https://note.com/reading_monkey/n/nb4523f84f3df）
+  - 「Cognitive biases as Bayesian probability weighting in context - PMC」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「Cognitive biases as Bayesian probability weighting in context」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「Humans often exhibit systematic biases in judgments under uncertainty, such as conservatism bias and base-rate neglect. This study investigates the context dependence of these biases within a Bayesian framework.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「Bayesian inference, decision making, cognitive biases, learning from context, computational models, decision support」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「The experimental demonstration of cognitive biases, particularly narrower probabilistic biases such as conservatism bias and base-rate neglect, has been taken as evidence that human probabilistic reasoning deviates in significant ways from normative Bayesian theory (Kahneman et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「The current study focuses on understanding the context sensitivity of these probabilistic biases. First, I examine how task content influences the weighting of prior information and evidence in belief updating. Traditionally, conservatism bias has been studied in so-called small-world (Savage,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「fre), were strongly biased toward the likelihood of the evidence (0.775). This indicates poor calibration to the Bayesian posterior and is commonly referred to as base-rate neglect.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「tasks, indicating a strong conservatism bias. Thus, these average subjective posteriors were poorly calibrated to the Bayesian posterior of 0.878. In contrast, average subjective probability judgments in the cab scenarios exhibited limited sensitivity to evidence. Subjective posteriors in cab」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「). Notably, few participants provided responses close to the Bayesian posterior in the cab tasks, confirming that group-level biases reflect consistent individual patterns. Additionally, a considerable number of responses in all conditions fell into the “other” category, indicating variability beyond the main trends.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「A process model of probabilistic biases is presented in the remainder of this discussion. It formalizes the current results in the Adaptive Bayesian Cognition (ABC) model, which builds on the literature on probability weighting. This literature is further elaborated in」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「)], including the manipulation of its strength, receives proportionally less cognitive attention. This results in the conservatism bias, which increases with the amount of evidence. In contrast, large-world scenarios, have an impression of potentially causal variables and present seemingly convincing evidence. They seem to favor low γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「values anchor posteriors to priors even in the presence of strong evidence, reflecting probabilistic biases such as conservatism and possibly related behavioral tendencies such as perseveration or rumination (Kopp,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「Taken together, these observations suggest that the highly competitive interaction between priors and evidence considered in the ABC model may account for a number of probabilistic biases observed in a variety of empirical studies. The ABC model balances the competitive interaction between priors and evidence through the weighting parameter γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
 - 実例：
+  - 「). These two probabilistic biases have led to two different prevailing interpretations: In the case of conservatism bias, where individuals inadequately update their prior beliefs in response to additional evidence, it is often argued that these inherently Bayesian cognitive processes are systematically biased in some way, perhaps due to certain cognitive limitations (Phillips and Edwards,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「), accounts for all possibilities, including the blue ball being drawn from a green urn. This normalization ensures that the posterior probabilities sum to 1 and correctly reflect the updated belief. In the example above, by substitution,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「) often occurs with single pieces of evidence in real-world scenarios, where individuals tend to overlook prior probabilities in favor of salient, case-specific details. These paradigms underscore the critical role that the content and amount of evidence play in shaping probabilistic reasoning, and unfortunately, these two factors are deeply confounded in the literature.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「Third, the task framing was adjusted to present the problem as either a single-case problem, focusing on the probability of a particular event, or a long-term problem, emphasizing relative frequencies over repeated events. Previous work highlights the influence of this type of framing on reasoning, particularly the distinction between probabilities and frequencies (Sedlmeier and Gigerenzer,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「For example, if the prior probability was 0.20, responses ranging from 0.17 to 0.23 would be classified as prior probability responses. “Other” refers to responses outside these ranges. Statistical mode values highlighted in bold.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「is just a case of the generalized two-parameter ABC model where λ is fixed at 1. In this model, γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「The rational Bayesian norm is another special case of the generalized ABC model where λ is fixed at 2 and γ」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「highlights the importance of this principle of indifference, which favors equal weights for priors and evidence, when cognitive attention is extended such that λ≫1. Using λ = 2 as an example, it is clear that equal weights for priors and evidence lead to normative Bayesian posteriors (being achieved when」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「approaches 0). Both cases lead to strongly biased posteriors, as shown in the bottom row of」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
+  - 「). Limited cognitive resources induce biased competition between priors and evidence, which is determined by contextual salience. Thus, what appear as heuristics are simply cases where attention is preferentially directed toward certain cues, yielding adaptive yet bounded Bayesian inference (Lieder and Griffiths,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12366471/）
   - 「後半では、今井登志喜『歴史学研究法』が方法的作業の実例として取り上げた天文17年（1548年）の塩尻峠の合戦を素材に、実際に数値を動かした感度分析の試行を紹介する[1]」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「9. 実例：塩尻峠の合戦」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「以上の枠組みを、具体的な史料批判の古典的な実例に当ててみよう」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「本稿では、この事例の条件付き確率を経験的に推定できる校正データを用意していない」（https://note.com/reading_monkey/n/nb4523f84f3df）
   - 「前節の独立性の原理が、この事例では結論の反転として現れる」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「後者を扱うには、内応がなければ戦闘結果が変わったか、内応が敗北確率をどれだけ上げたかという反実仮想の評価、たとえば」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「[7] Adrian C. Barbrook, Christopher J. Howe, Norman Blake and Peter Robinson, "The phylogeny of The Canterbury Tales", Nature, vol. 394, 1998, p. 839. 進化生物学の系統解析手法を『カンタベリー物語』中「バースの女房の序」の15世紀写本58点に適用し、分岐ネットワーク（split decomposition）による解析結果を示した」（https://note.com/reading_monkey/n/nb4523f84f3df）
-  - 「). For example, a meta‐analysis shows that political partisans perceive claims made about politics to be more credible when they come from in‐group sources (Ditto et al.,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「contains numerous examples of biases alleged to systematically influence what people believe and say about politics.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「Examples of biases and allegations of biases in people's information, reasoning, and intentions when communicating about politics」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「To obtain predictions from the model we must input priors, which are beliefs about the states of the variables expressed as probabilities. For example, if I think the hypothesis is likely to be true but I am not totally certain, I might have a prior of 0.8, whereas if I think it is probably wrong, I might have a prior of 0.2. Whichever state of the variable corresponds to “1” in Table」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「shows the Observed and Predicted trends, as well as the significance of the interaction term. In all cases, all individual contrasts are significant (」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「[1960], p. 133). Indeed, Republicans and Democrats display many “partisan gaps,” holding opposing beliefs on a range of issues which are congenial to their party's agenda—for example, 50% more Republicans than Democrats say that illegal immigrants have a higher crime rate than nonimmigrants (Peterson & Iyengar,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「But while the Bias‐and‐Expertise Model has been developed and tested with political contexts primarily in mind, it can be applied to testimony provided by any kind of potentially biased source, and so could be used for research in other domains where biased sources may be present, like financial negotiations, legal cases, advertising, and science communication.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12631054/）
-  - 「concepts via examples.」（http://www2.stat.duke.edu/~fl35/teaching/790-26F/Li-BayesianCI-2023.pdf）
 
 ## 統計の不適切事案・訂正の検証報告から学ぶ点検（影響の期間・遡及の有無・公表されなかった方法の変更）（official statistics error investigation report revision affected period lessons）
 - 文脈：統計の読み方
@@ -17141,22 +17147,26 @@
 ## 掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り）（how to verify reported CAGR annual growth rate calculation method endpoints）
 - 文脈：数字の点検
 - 手順・やり方：
-  - 「【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説｜グロービス経営大学院 ナノ単科」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「単純に期間全体の増加率を年数で割る方法や、各年の成長率を足して平均する方法とは異なります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「期末から期末までの実日数を基準に年数を算出する方法もありますが、社内資料や外部資料で計算ルールを統一することが先決です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「Excel・スプレッドシートでCAGRを求める方法」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「年度のセルを使わず、経過年数を別セルに入力する方法もあります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「ただし、年度から期間を自動計算する式と、年数を手入力する方法を同じ表の中で混在させると、更新漏れが起こりやすくなります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「管理方法を決め、表に注記しておくことが大切です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「複数年の年次成長率が手元にある場合は、各年の成長率を成長倍率に直して幾何平均を計算する方法もあります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「また、期間全体の増加率を年数で割る方法も、CAGRとは異なります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「事業計画では、過去のCAGRを将来の売上予測の参考にする方法があります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「目標値から必要な年率を逆算する使い方もあります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「最初に売上が立った年度を起点にする方法はありますが、その場合は分析期間が短くなり、事業開始時からの成長をそのまま示すものではありません」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「社内で定期的に使う計算表なら、計算式とデータの更新手順を共有し、担当者が変わっても同じ基準で再計算できる状態にしておくことが大切です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説｜グロービス経営大学院 ナノ単科」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「単純に期間全体の増加率を年数で割る方法や、各年の成長率を足して平均する方法とは異なります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「期末から期末までの実日数を基準に年数を算出する方法もありますが、社内資料や外部資料で計算ルールを統一することが先決です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「Excel・スプレッドシートでCAGRを求める方法」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「年度のセルを使わず、経過年数を別セルに入力する方法もあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「ただし、年度から期間を自動計算する式と、年数を手入力する方法を同じ表の中で混在させると、更新漏れが起こりやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「管理方法を決め、表に注記しておくことが大切です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「複数年の年次成長率が手元にある場合は、各年の成長率を成長倍率に直して幾何平均を計算する方法もあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「また、期間全体の増加率を年数で割る方法も、CAGRとは異なります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「事業計画では、過去のCAGRを将来の売上予測の参考にする方法があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「目標値から必要な年率を逆算する使い方もあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「最初に売上が立った年度を起点にする方法はありますが、その場合は分析期間が短くなり、事業開始時からの成長をそのまま示すものではありません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「社内で定期的に使う計算表なら、計算式とデータの更新手順を共有し、担当者が変わっても同じ基準で再計算できる状態にしておくことが大切です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「会話型AI演習では、「何を、何のために学びたいのか」という目的をしっかりと整理できた点が良かったです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
 - 突き合わせ・推定：
+  - 「社内の概況説明であれば小数点以下1桁、数値を照合する計算表なら2桁以上を残すなど、用途によって適切な精度は異なります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「仮説を立て、データで検証する思考を身に付ける」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「目標値から必要な年率を逆算する使い方もあります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「社内の概況説明であれば小数点以下1桁、数値を照合する計算表なら2桁以上を残すなど、用途によって適切な精度は異なります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「仮説を立て、データで検証する思考を身に付ける」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「目標値から必要な年率を逆算する使い方もあります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
@@ -17168,11 +17178,11 @@
   - 「設定やデータ移行は、検証用の環境や少数のデータを使って段階的に進めます」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「従業員番号や所属コードなどの基本情報を照合し、移行後に検索や帳票出力が正しくできるかを確認します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「将来の出来事を考える際は、担当者一人の見込みだけに頼らず、過去の実績、専門家の意見、顧客調査、技術検証など、利用できる根拠を確認します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「実際の判断では、自社のデータや検証結果に基づく値を使います」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「学習に使わない検証用データで予測を確かめ、分類なら正解率や適合率・再現率など、目的に合った指標を使います」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「機械学習では、学習データへの当てはまりだけで評価せず、未知のデータで性能を検証し、複雑になりすぎた木を調整します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「この値は階級値を代表値として扱った推定値です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
 - 一次情報の探し方：
+  - 「決算期の変更や年度途中のデータがある場合は、比較条件も先に確認してください」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「年度の途中で事業を開始した場合や、決算期を変更した場合は、年度数だけで単純に数えないようにします」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「分析期間の端に特殊要因がないか、元データと決算情報を確かめることが欠かせません」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「企業ごとに決算期や会計基準、事業構成が異なると、同じ「売上高」でも比較条件が完全には一致しない場合があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「決算期の変更や年度途中のデータがある場合は、比較条件も先に確認してください」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「年度の途中で事業を開始した場合や、決算期を変更した場合は、年度数だけで単純に数えないようにします」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「分析期間の端に特殊要因がないか、元データと決算情報を確かめることが欠かせません」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
@@ -17184,11 +17194,15 @@
   - 「ただし、統計上のばらつきは上昇と下落の両方を含みます」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「標準偏差とは、データが平均値の周辺にどの程度散らばっているかを測る統計量です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「決算や金融政策の発表などを控え、市場参加者が大きな値動きを警戒すると、オプションへの需要が高まり、IVが上昇することがあります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「株式では、個別企業の業績や決算、製品発表、業界の見通しなどが価格変動に影響します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「氏名や所属、雇用契約、勤怠、給与、評価、保有資格、研修履歴などを扱い、採用から入社、配置、育成、退職まで、従業員に関わるさまざまな場面で利用されます」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「従業員情報の管理を基礎として、労務手続きや勤怠、給与、人事評価、採用、分析などが組み合わされています」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「特化型は、労務手続き、人事評価、採用、勤怠など、特定の業務に重点を置くシステムです」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
 - 失敗・落とし穴：
+  - 「対象期間をあいまいにしたまま式へ進むと、年数を誤りやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「年数の数え方は、CAGRで間違いが生じやすいポイントです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「その場合、数式の末尾にさらに「×100」を加えると、表示が100倍になるため注意してください」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「複数の事業や指標で計算する場合は、式の参照先を列見出しと照らし合わせると誤りを減らせます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「反対に0.1067と表示されたままでも計算自体が間違いとは限らず、単に表示形式が一般形式になっている可能性があります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「ただし、年ごとの比率の扱いには注意が必要です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「初期値または最終値がマイナスの場合も、一般的なCAGRの解釈には注意が必要です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「値が想定と合わないときは、数字の入力だけでなく、期間の端点や年度の定義に誤りがないか見直してください」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「対象期間をあいまいにしたまま式へ進むと、年数を誤りやすくなります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「年数の数え方は、CAGRで間違いが生じやすいポイントです」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「その場合、数式の末尾にさらに「×100」を加えると、表示が100倍になるため注意してください」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
@@ -17196,30 +17210,22 @@
   - 「反対に0.1067と表示されたままでも計算自体が間違いとは限らず、単に表示形式が一般形式になっている可能性があります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「ただし、年ごとの比率の扱いには注意が必要です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
   - 「初期値または最終値がマイナスの場合も、一般的なCAGRの解釈には注意が必要です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「値が想定と合わないときは、数字の入力だけでなく、期間の端点や年度の定義に誤りがないか見直してください」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「【基礎から解説】ボラティリティの意味とは？リスクとの関係や活用方法、注意点」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「ここでは、基本的な意味から計測方法、株式・FXでの見方、投資判断への活用、見落としやすい注意点まで順に解説します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「利益の大きさを保証する指標として扱うのは誤りです」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「「ボラティリティが低い資産なら安心」と考えるのも注意が必要です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「また、ボラティリティの数値だけを見て、投資対象を選ぶことにも注意が必要です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「「変動率」は、使われる場面によって意味が異なるため注意が必要です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「標準偏差を読む際には、リターンが平均的な形で分布するという前提にも注意が必要です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
 - 実例：
-  - 「基本式だけでなく、年数の数え方、具体的な計算例、Excelやスプレッドシートに入力する式、結果の読み方まで順に確認しましょう」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「使える場面と限界を知っておけば、計算結果を誤解せず、事業計画や業績比較に生かせます」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「計算結果が妥当かを確かめるには、求めたCAGRを使って初期値を複利で増やし、最終値に戻るかを確認します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「ただし、報告書や比較表で期間の定義が異なると結果の解釈も変わるため、開始日と終了日を明記しておくと安心です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「計算式が正しくても、期間設定が不適切なら比較結果は誤解を招きます」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「たとえば初期値が100、最終値が80、期間が2年なら、計算結果は約マイナス10.56％です」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「式の計算結果をパーセンテージ表示にすれば、CAGRが割合で表示されます」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「べき乗の記号を使って書くなら「=(B6/B2)^(1/(A6-A2))-1」でも同じ結果になります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「データ形式を整えてから式を入力し、計算結果がエラーになったときは、初期値・最終値・期間の各セルが数値として認識されているか確認しましょう」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「式に直接数値を埋め込むより、セル参照を使うほうが、数値を更新したときに結果も自動で変わり、他の期間にも使い回しやすくなります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「結果のセルを選び、表示形式をパーセンテージに変更します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「表示が10.67％となれば、前述の条件での計算結果と整合します」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「POWER関数、べき乗記号、RRI関数のどれを使っても、正の初期値・最終値と同じ期間を指定すれば、基本的に同じ結果になります」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「売上高のCAGRと利益のCAGRを混同せず、どの数値を使った結果なのか明記しましょう」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
-  - 「しかし、その結果は条件を固定した単純なシミュレーションです」（https://nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「基本式だけでなく、年数の数え方、具体的な計算例、Excelやスプレッドシートに入力する式、結果の読み方まで順に確認しましょう」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「使える場面と限界を知っておけば、計算結果を誤解せず、事業計画や業績比較に生かせます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「計算結果が妥当かを確かめるには、求めたCAGRを使って初期値を複利で増やし、最終値に戻るかを確認します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「ただし、報告書や比較表で期間の定義が異なると結果の解釈も変わるため、開始日と終了日を明記しておくと安心です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「計算式が正しくても、期間設定が不適切なら比較結果は誤解を招きます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「たとえば初期値が100、最終値が80、期間が2年なら、計算結果は約マイナス10.56％です」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「式の計算結果をパーセンテージ表示にすれば、CAGRが割合で表示されます」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「べき乗の記号を使って書くなら「=(B6/B2)^(1/(A6-A2))-1」でも同じ結果になります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「データ形式を整えてから式を入力し、計算結果がエラーになったときは、初期値・最終値・期間の各セルが数値として認識されているか確認しましょう」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「式に直接数値を埋め込むより、セル参照を使うほうが、数値を更新したときに結果も自動で変わり、他の期間にも使い回しやすくなります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「結果のセルを選び、表示形式をパーセンテージに変更します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「表示が10.67％となれば、前述の条件での計算結果と整合します」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「POWER関数、べき乗記号、RRI関数のどれを使っても、正の初期値・最終値と同じ期間を指定すれば、基本的に同じ結果になります」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「売上高のCAGRと利益のCAGRを混同せず、どの数値を使った結果なのか明記しましょう」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
+  - 「しかし、その結果は条件を固定した単純なシミュレーションです」（https://info.nano.globis.ac.jp/r/digital-glossary/article/688）
 
 ## GIJN・IRE のデータ報道の誤りの手引き（10 Common Mistakes in Data Journalism・10 Simple Data Errors That Can Ruin an Investigation・Numbers in the Newsroom・4-125）（GIJN tipsheet common mistakes data journalism simple data errors investigation IRE Numbers in the Newsroom）
 - 文脈：数字の点検

@@ -1,0 +1,1163 @@
+{
+ "name": "Haas",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T08:44:29.265629+00:00",
+ "official_url": "https://www.haascnc.com/",
+ "identified_by": "search:ddgs:bing:Haas",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "日本グランプリ（Japanese Grand Prix）2026 について",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "「People（人材）」「Pipeline（データ解析・活用）」「Product（車両開発）」においてさらに連携を強化、エンジニア、メカニック、ドライバーの育成を含めた持続可能なモータースポーツ文化の構築を目指しています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle Products subsection",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "HAAS Certification Program",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "CNC rotary products and indexers",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ". Most of its products are manufactured at the company's main facility in Oxnard.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "The company entered the machine tool industry with the first fully automatic, programmable collet indexer.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "Over the next four years, the company expanded its product line to include fully programmable rotary tables, rotary indexers, and other machine tool accessories.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "In 1987, Haas Automation began developing its first vertical machining center (VMC), the VF-1, a machine designed to perform operations such as milling, drilling, tapping, and boring. The first VF-1 prototypes were completed in 1988,",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ", in 1991, but Haas was dissatisfied with the local government and the building permit process.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "The company denied the allegations and asserted it had departed Russia prior to the invasion, while remaining Haas equipment were taken over by an independent distributor.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "In August, a follow-up investigation by the ESCU suggested Haas was still indirectly providing resources to the Russian military through Suzhou Sup Bestech Machine Tools Co, a Chinese liaison that was founded two weeks after Haas formally ended operations in Russia.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "The VF in the name stands for \"Very First\" as the first machine Haas produced was the VF-1 (\"Very First One\"). One of these machines was restored by an employee, gifted to Gene Haas, and now resides in Haas's demo room in Oxnard, CA.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "The mini mill was introduced as a small footprint alternative to the VF series mills, featuring a smaller casting while still maintaining a 40 taper spindle.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "The TM series was first introduced as essentially a \"CNC-capable toolroom mill”. Originally, these mills did not feature an enclosure, but have since been outfitted with an enclosure that encompasses the bottom and sides of the machine. These machines are characterized by a smaller casting and slower rapids, as they are targeted towards customers who do not require production capabilities.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "The Haas DT series was originally introduced as a 30 taper high-speed machine, ideal for operations where high speed and small footprint are required, but the ability to handle large axial cutting loads is not needed. Eventually, the DM series was introduced as a 40 taper variant of the DT machine, but does not offer the 20,000 RPM spindle option.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "Gantry Series mills feature a static bed, a bridge that moves along the Y axis, and a head that moves along the X axis. The two primary use cases for GM series machines are large molds. GM series machines feature a more substantial casting with improved chip management as opposed to the GR series. The GM-2-5AX is also available, which is simply a GM-2 featuring two extra axes affixed to the head.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "Products are distributed worldwide through a network of independently owned",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "local \"factory outlet\" businesses that provide sales, service, and applications support for Haas machine tools. Introduced in 1999, with the first outlet established in",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Haas's 2006 production makes it world leader\"",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ". Nelson Publishing. April 1, 2008.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ". Nelson Publishing. April 1, 2000.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Gene Haas keeps entrepreneurial spirit alive\"",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ": Relocation: Fed up with crime and government bureaucracy, the president says the Chatsworth firm will move within two years\"",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Ground broken in Oxnard for $20 million Haas headquarters; private-public teamwork cited\"",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ". NewsHour Productions LLC",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Grand Prix: Race Recap",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Practice 1",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Practice 2",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Practice 3",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Qatar Grand Prix: Race Recap",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Get closer to the team and join our Haas club for inside information, offers and exclusive access to content throughout the season.",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Provide a password for the new account in both fields.",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "I would like to receive marketing communications from Haas F1 Team via email",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Have a WordPress.com account?",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Create your own website, free on WordPress.com.",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Spring euphoria, then the summer slump",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Behind the slump were two problems of different natures.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "What is noteworthy is that Komatsu does not let this failure end in mere regret. 'If we made the same mistake, how could we have moved it forward?' and 'Why did we make the mistake in the first place?' He says they are conducting that verification now, precisely because they are doing well. A team that can dig into the reasons for losing while they are winning is strong.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Yet, they are 7th in the Constructors' Championship, holding off many of their wealthier rivals. From the perspective of cost-effectiveness, it is a result that undoubtedly deserves praise.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Komatsu is also showing a positive response to the budget expansion through the acquisition of additional partners. If things proceed according to his words that 'a clear and significant step up' will enable the team's own infrastructure investment, Haas's 'smallness' will gradually cease to be a weakness.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Regarding Ocon, Team Principal Komatsu assessed that there is 'no doubt about his ultimate speed.' Reading between the lines, this suggests that Haas felt Ocon had issues with consistency, which became particularly evident when compared to Bearman. The gears between the two never fully meshed until the end.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Meanwhile, Bearman is in a position influenced by Ferrari's intentions. Haas wants to keep this talented driver, seen as Hamilton's successor, at all costs. Building their 2027 lineup around him—a driver with the potential to blossom into an ace—alongside a rookie is a gamble for a team that has struggled with hiring newcomers.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A first podium, or a first victory? These are the big dreams that Team Principal Komatsu is selling.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Announces Bearman Retention, Finalizing All 22 Drivers for 2027 F1 Season｜株式会社C.C 代表取締役_石井嵩大",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Announces Bearman Retention, Finalizing All 22 Drivers for 2027 F1 Season",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 26, Haas officially announced that Oliver Bearman will remain with the team for the 2027 season. With the other seat already secured by Rafael Câmara, all 22 drivers across all 11 teams for next season's F1 grid are now locked in. When Cadillac announced Bottas's retention the previous week, Haas was the only team left unconfirmed, but Haas has finally provided its answer.",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Team Principal Ayao Komatsu explained that continuing with Bearman was a natural decision, praising the pairing with Câmara as one of the most exciting combinations on the grid. Bearman himself also released a comment expressing his delight at being able to drive for the team again next season. At this point, there is no indication that the contract extends beyond 2028.",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「DX New Business Promotion Office」",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "「Digital Marketing Office」",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "F1 2026で小松礼雄率いる TGR Haas F1 Team が躍進中！タイトルパートナーに TOYOTA GAZOO Racing を迎えて初の日本グランプリがいよいよ開幕！ | Haas Formula LLCのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "F1 2026で小松礼雄率いる TGR Haas F1 Team が躍進中！タイトルパートナーに TOYOTA GAZOO Racing を迎えて初の日本グランプリがいよいよ開幕！",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "世界最高峰のモータースポーツ、Formula 1 （F1） に参戦中の米国チーム『TGR Haas F1 Team（ハースF1チーム）』は、2026年3月27日(金)〜29日(日)の期間に三重県・鈴鹿サーキットにて開催されるF1第3戦目・ F1日本グランプリ2026に参戦します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "世界中が注目するこの舞台で繰り広げられる本戦は、F1の世界において数少ない日本人トップリーダーであり代表の小松礼雄（こまつ あやお）と、タイトルパートナーであるTOYOTA GAZOO Racing（略称：TGR、読み：トヨタ ガズーレーシング）にとって母国凱旋レースとなり、新生Haas F1チームの重要なマイルストーンとなります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "ドライバーズランキングでは、オリー・ベアマンが5位、エステバン・オコンが14位でフィニッシュ、日本グランプリではさらなる飛躍が期待されています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本人初の外国資本 F1 チーム代表を務める小松は、エンジニア出身のHaas創業メンバーであり、組織の効率化と従業員のエンパワーメントで結果を出すリーダーシップは、世界中から注目されています",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "タイトルパートナーとして提携強化したTGRと、日本人チーム代表として指揮をとる小松にとって、記念すべき日本での戦いやいかに",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本グランプリ2026で、ぜひご声援をお寄せいただけますよう、お願い申しあげます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本グランプリ（Japanese Grand Prix）2026 について",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "1976年1月28日生まれ、東京都出身",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "また本日2026年3月18日には、日本を代表するエンターテインメント・スタジオであり、怪獣王「ゴジラ」を生み出した東宝株式会社との、シーズンを通した画期的なコラボレーションを発表いたしました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "本コラボレーションは、2026年3月27日〜29日に開催される日本グランプリにて世界初披露されます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "最初の主要施策として、3月24日に東京ミッドタウン日比谷にて、日本グランプリを記念し特別なデザインを施したコラボレーションリバリーを公開する予定です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京でのローンチに続き、このコラボレーションは10月23日から25日に開催されるアメリカGP（グランプリ）でも注目を集めるとともに、ゴジラのプレゼンスをアメリカのファンに届け、Formula 1と東宝それぞれの歴史的かつ世界的な繋がりを祝うものとなるでしょう",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japan | Haas F1 Team",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "R3. Japan",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Grand Prix: Race Recap",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "UC Berkeley Haas MBA 日本人Website | Go Bears!",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "カリフォルニア大学バークレー校ハース・スクール・オブ・ビジネスの日本人向けウェブサイトへようこそ！このサイトは、Haas MBAの日本人在校生有志によって運営されております",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本人在校生プロフィール(Class of 2027)",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2025年7月30日(水) 日本時間18:30-21:00",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本人在校生プロフィール(Class of 2026)",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2024年3月12日(火) 日本時間18:00-20:00 “",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本人とのOnlineでのコーヒーチャットをご希望の方は",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "その他在校生に質問をしたい場合、haas.japan@gmail.comまでお気軽にご連絡下さい",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本人在校生がいれば可能な範囲でつなぎますので、haas.japan@gmail.com までご連絡下さい",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Announces Bearman Retention, Finalizing All 22 Drivers for 2027 F1 Season｜株式会社C.C 代表取締役_石井嵩大",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With all seats now filled, Yuki Tsunoda, who competed in three races this season, has ultimately missed out on a race seat for next year. While this is a disappointing outcome for Japanese fans, there is nothing to do but wait for future announcements regarding other roles, such as reserve duties.",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "References: autosport web, motorsport.com Japan Edition, F1-Gate.com, RaceFans, Formula1.com",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、経済産業省と東京証券取引所が選定する「DX注目企業」に3年連続で選定されるなど、その取り組みは業界内外から高い評価を受けています",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "そして、その傘下には、日本企業ではまだ珍しい「データサイエンス部」を設置",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "この課題に対し、塩野義製薬のデータサイエンス部は、SAS Institute Japanとの協業により、画期的なソリューションを開発しました",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "また、デジタルセラピューティクス（DTx）の分野では、米国のAkili社と提携し、小児ADHD（注意欠如・多動症）患者向けのゲーム型治療用アプリの日本での承認申請を行うなど、スタートアップとの連携も積極的です",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CNC Machine Automation Systems | Haas Automation — 当初は、パーツを手作業で加工していましたが、Haas TM-2Pに投資し、ビレットからのパーツの加工に着手しました。 生産量が増加するにつれて、フライス加工した筒状のパーツをさらに加工して仕上げるために、Haasバー送り機付きのHaas ST-20Yを増設しました。",
+    "url": "https://www.haascnc.com/ja/machines/automation-systems.html",
+    "pass": 3
+   },
+   {
+    "quote": "Haasならロボット導入が簡単 — 完全に組み上がった、プラグアンドプレイのロボットパッケージ 機械 + ロボット + 統合 + 単一制御 + HAASファクトリーアウトレット（HFO）サービス 一度の連絡で全て完了",
+    "url": "https://www.haascnc.com/ja/Community/Events/Easy/Haas_makes_robots_easy.html",
+    "pass": 3
+   },
+   {
+    "quote": "F1 2026で小松礼雄率いる TGR Haas F1 Team が躍進中！タイトルパート... — Mar 18, 2026 · F1 2026で小松礼雄率いる TGR Haas F1 Team が躍進中！タイトルパートナーに TOYOTA GAZOO Racing を迎えて初の日本グランプリがいよいよ開幕！",
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "pass": 3
+   },
+   {
+    "quote": "Haas-ja-v1.0をWindowsで動かす｜日本語の文字起こしはWhisperから乗... — Haas-ja-v1.0 を Windows の speech.cpp で動かし、FLEURS の日本語650発話で Whisper large-v3 などと誤り率と速さを比べた。 CPU だけで動かした速さと、30分の音声で音量の極端に小さい発話が抜けた原因も調べた。",
+    "url": "https://ai-hardware-zukan.com/haas-ja-asr-speechcpp-whisper-benchmark/",
+    "pass": 3
+   },
+   {
+    "quote": "ハース・オートメーション - Wikipedia — ハース・オートメーション (Haas Automation, Inc) は、 カリフォルニア州オックスナード に本社を置くアメリカの 工作機械 メーカー。 CNC 旋盤 や立型 マシニングセンタ 、横型マシニングセンタ、ロータリーテーブル、インデクサーの設計・製造を行う。製造および製造工程の大部分はオックス ...",
+    "url": "https://ja.wikipedia.org/wiki/ハース・オートメーション",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Automation - Wikipedia — Haas Automation, Inc is an American machine tool builder headquartered in Oxnard, California. The company designs and manufactures lower cost machine tools and specialized accessory tooling, mostly computer numerically controlled (CNC) equipment, such as vertical machining centers and horizontal machining centers, lathes/turning centers, and rotary tables and indexers",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Factory Outlet Japan - HFO Japan - A Division of NK ... — Aug 24, 2026 · 米国最大の工作機械メーカー：Haas Automation Inc.の日本総代理店「Haas Factory Outlet Japan(NKワークス株式会社)」の公式Facebookページです。お気軽にお問い合わせ下さい！【よく頂くご質問】 Q1. サービスの体制は？ A. Q3.NC装置はFANUC製ですか？",
+    "url": "https://www.findglocal.com/JP/Tsukuba-shi/747003838815720/Haas-Factory-Outlet-Japan---HFO-Japan---A-Division-of-NK-WORKS-CO.,LTD.",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Parts | Genuine OEM Haas Automation® Parts Factory ... — 请直接与您当地的 Haas 专卖店联系，以购买 Haas 更换零件。 要为您的 Haas 数控设备订购更换件，请使用下面的经销商定位工具 ...",
+    "url": "https://www.haascnc.com/zh/owners/Haas-Parts-Find-Your-Haas-Factory-Outlet.html",
+    "pass": 3
+   },
+   {
+    "quote": "鈦匯 - Haas台灣代理商 — 切削液用量比較表-空白範本 常用公式",
+    "url": "https://www.titfusion.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan | Haas F1 Team — Mar 29, 2026 · Get closer to the team and join our Haas club for inside information, offers and exclusive access to content throughout the season.",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "UC Berkeley Haas MBA 日本人Website | Go Bears! — Oct 2, 2024 · このサイトはUC Berkeley Haas日本人在校生により運営されており、UC Berkeley Haas School of Business が運営しているものではありません。",
+    "url": "https://haasjapan.wordpress.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Factory Outlet Japan - HFO Japan - A Division of NK ... — Aug 24, 2026 · 日本においては、NKワークス株式会社が「Haas Factory Outlet Japan (ハースファクトリーアウトレットジャパン)」として、Haas製品の販売及び保守・サービスを一貫して行っております。",
+    "url": "https://www.findglocal.com/JP/Tsukuba-shi/747003838815720/Haas-Factory-Outlet-Japan---HFO-Japan---A-Division-of-NK-WORKS-CO.,LTD.",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Service & Support | Haas Automation — Oct 4, 2026 · Everything you need to service your Haas machines, from troubleshooting guides, how-to procedures, G and M codes, and support options.",
+    "url": "https://www.haascnc.com/ja/service.html",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Automation Case Study: Chapman Manufacturing Ltd ... — Chapman Manufacturing Ltd partnered with Haas Automation (Machinery Manufacturing) to solve key challenges. \"Chapman Manufacturing Ltd - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/haas-automation/case-study/chapman-manufacturing-ltd-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories - Haas Automation Inc. — Haas machine tool technology and innovation help companies around the world stay competitive. See how other shops are using Haas machines to stay on the cutting edge, and at the forefront of their industries.",
+    "url": "https://www.haascnc.com/mx/Community/customers/Testimonials/Customer_Success_Stories.html",
+    "pass": 3
+   },
+   {
+    "quote": "Design Vibe Case Study: Haas – Haas - Customer Case Study ... — Haas (Machinery) partnered with Design Vibe (Internet) to solve key challenges. \"Haas - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/design-vibe/case-study/haas-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Stories – Haas Automation, Inc. – Best in ... — Service & Support Shopping Tools About Haas Haas Community 2800 Sturgis Rd., Oxnard, CA 93030 Toll Free: (888) 817-4446 / Fax: 805-278-8554",
+    "url": "https://www.haascnc.com/Community/customers/REDIRECT-Customer-Testimonials.html",
+    "pass": 3
+   },
+   {
+    "quote": "Client Case: Haas Automation | TransPerfect — Haas Automation, a leading machine tool builder with operations in over 60 countries, faced major barriers during its digital transformation. As the largest machine tool builder in North and South America, Haas needed to maintain a consistent customer experience across its global markets.",
+    "url": "https://www.transperfect.com/insights/case-studies/haas-automation/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "This article is about the machine tool manufacturer. For other uses, see",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ": Corporate headquarters and manufacturing facility",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "International Manufacturing Technology Show",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ", for $27.4 million to expand its business, planning to build 4.3 million square feet of commercial space with 2.3 million square feet intended for a $327 million manufacturing facility",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": ", Haas Automation was accused by the Economic Security Council of Ukraine in March 2023 of violating",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "certified company. All machine tools carry the ETL Listed mark, certifying that they conform to the NFPA 79 electrical standard for industrial machinery and the Canadian equivalent, CAN/CSA C22.2 No. 73.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "local \"factory outlet\" businesses that provide sales, service, and applications support for Haas machine tools. Introduced in 1999, with the first outlet established in",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Behind the Haas phenomenon: the philosophy of California company has redefined what's successful in a new manufacturing century\"",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Haas Expands 'Factory Outlet' Concept\"",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "バリューチェーンを横断的にITシステムで繋ぎ、Data HubとData Warehouseによってデータを集約・管理し、高品質化を実現",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "certified company. All machine tools carry the ETL Listed mark, certifying that they conform to the NFPA 79 electrical standard for industrial machinery and the Canadian equivalent, CAN/CSA C22.2 No. 73.",
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "pass": 3
+   },
+   {
+    "quote": "Komatsu is also showing a positive response to the budget expansion through the acquisition of additional partners. If things proceed according to his words that 'a clear and significant step up' will enable the team's own infrastructure investment, Haas's 'smallness' will gradually cease to be a weakness.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Even so, these past few months of learning from failure, turning back, rebuilding, and delivering results show that Haas is transforming from 'just a midfield team' into an organization one step higher. The bond with Toyota, an expanding budget, and the acquisition of talented young drivers—the pieces are starting to fall into place.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "The email address is not made public. It will only be used if you need to be contacted about your account or for opted-in notifications.",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   },
+   {
+    "quote": "I would like to receive marketing communications from Haas F1 Team via email",
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "How far can the little giant go? Haas: The 'lost half-year ... Oct 31, 2026 · After reaching what seemed like the pinnacle with a 5th place finish at the second race of the season, the Chinese GP, Haas tumbled into a deep valley, missing out on points for eight consecutive races. However, the tide turned after Monza, and they have regained their shine in Baku and Madrid.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Announces Bearman Retention, Finalizing All 22 Drivers ... The Final Seat Settled with Bearman On November 26, Haas officially announced that Oliver Bearman will remain with the team for the 2027 season. With the other seat already secured by Rafael Câmara, all 22 drivers across all 11 teams for next season's F1 grid are now locked in. When Cadillac announced Bottas's retention the previous w",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "「#HAAS」の人気タグ記事一覧｜note 「#HAAS」の人気タグ記事一覧です Whisperより約3〜8倍速かった：日本語文字起こしAI「Haas-ja」をMacで実測｜精度・メモリ・稼ぎ方まで ¥0〜 割引あり G2（じーにー） AIと共に暮らす未来を創る人4週間前 G2（じーにー） AIと共に暮らす未来を創る人4週間前",
+    "url": "https://note.com/hashtag/HAAS",
+    "pass": 3
+   },
+   {
+    "quote": "塩野義製薬のDX推進を徹底解剖！HaaS企業への変革を支える戦略と実行... Jul 20, 2025 · 塩野義製薬のDX戦略を理解する上で欠かせないキーワードが、 **「HaaS（Healthcare as a Service）企業への変革」**です。 これは、同社が2020年に発表した中期経営計画「Shionogi Transformation Strategy 2030 (STS2030)」で掲げた、グループの未来像です。",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "How far can the little giant go? Haas: The 'lost half-year' and what was gained｜仙太郎",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How far can the little giant go? Haas: The 'lost half-year' and what was gained",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "After reaching what seemed like the pinnacle with a 5th place finish at the second race of the season, the Chinese GP, Haas tumbled into a deep valley, missing out on points for eight consecutive races. However, the tide turned after Monza, and they have regained their shine in Baku and Madrid. Why did this 'smallest F1 team' of about 400 people lose its way, and how did it recover? Through the wo",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Spring euphoria, then the summer slump",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "March 15, Shanghai. In just the second race under the new era of regulations, Haas created a small miracle. Both McLarens failed to even start due to battery issues, and Red Bull was struggling with the maturity of the RB22. Haas seized the 'midfield opportunity' that arose from that chaos with certainty. Bearman's drive, which secured a fierce battle for 5th place against Gasly (Alpine), was proo",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "But at the time, no one could have imagined that this would be the highlight of the season. As other teams reorganized, Haas gradually fell back. They dropped out of the fight for 5th in the Constructors' Championship, trailing behind Alpine and Racing Bulls. Then came eight consecutive races without points. The fact that they were even being caught by Audi must have been a humiliating time for th",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Two misfortunes combined",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Behind the slump were two problems of different natures.",
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Announces Bearman Retention, Finalizing All 22 Drivers for 2027 F1 Season｜株式会社C.C 代表取締役_石井嵩大",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Announces Bearman Retention, Finalizing All 22 Drivers for 2027 F1 Season",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Final Seat Settled with Bearman",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 26, Haas officially announced that Oliver Bearman will remain with the team for the 2027 season. With the other seat already secured by Rafael Câmara, all 22 drivers across all 11 teams for next season's F1 grid are now locked in. When Cadillac announced Bottas's retention the previous week, Haas was the only team left unconfirmed, but Haas has finally provided its answer.",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Team Principal Ayao Komatsu explained that continuing with Bearman was a natural decision, praising the pairing with Câmara as one of the most exciting combinations on the grid. Bearman himself also released a comment expressing his delight at being able to drive for the team again next season. At this point, there is no indication that the contract extends beyond 2028.",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why Was the Announcement Delayed This Long?",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While Bearman's retention had long been considered the most likely outcome, the official announcement dragged on until the very end of the season. Some outlets reported that his management sought a guarantee making him the top-priority candidate for a promotion to Ferrari in 2028. Bearman himself, however, has not acknowledged these reports, maintaining the stance that he left negotiations to his ",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Personally, I feel the reality of the situation is reflected in what appears to be a one-year contract. He will keep delivering results at Haas while waiting for Ferrari's decision. For Bearman, 2027 looks set to be a year to prove his worth. While pairing a 21-year-old youngster with rookie Câmara may leave something to be desired in terms of experience, it is also a lineup brimming with growth p",
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "塩野義製薬のDX推進を徹底解剖！HaaS企業への変革を支える戦略と実行力｜みーしー@製薬DX",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "塩野義製薬のDX推進を徹底解剖！HaaS企業への変革を支える戦略と実行力",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "DX推進を担当されている皆さん、こんにちは。",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "製薬企業の中でもひときときわ輝きを放っているのが塩野義製薬です。",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "同社は、経済産業省と東京証券取引所が選定する「DX注目企業」に3年連続で選定されるなど、その取り組みは業界内外から高い評価を受けています。",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ、塩野義製薬はDXでこれほどまでに注目されるのでしょうか？本記事では、同じDX推進担当者の視点から、同社の取り組みを徹底的に深掘りし、私たちが明日から活かせるヒントを探っていきたいと思います。",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ塩野義製薬はDXに本気なのか？すべては「HAAS企業への変革」のために",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   },
+   {
+    "quote": "塩野義製薬のDX戦略を理解する上で欠かせないキーワードが、",
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "TGR Haas F1 Team (@HaasF1Team) / X ALT 2 1.3K TGR Haas F1 Team @HaasF1Team 3h \"I feel the team has grown stronger together through the season, and we’re determined to finish the year on a high, in a fitting manner for all the incredible effort that has gone on behind the scenes.” 🗣️ AK Ready for the final round of the season 🇦🇪 #HaasF1 #F1 #AbuDhabiGP",
+    "url": "https://x.com/HaasF1Team",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Factory Team (@HaasFactoryTeam) / X From the classroom to the racetrack.🏁 Through the partnership between Texas A&M University and Haas Factory Team, students are gaining invaluable hands-on experience in the fast-paced world of NASCAR.",
+    "url": "https://x.com/haasfactoryteam",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Automation, Inc (@Haas_Automation) / X The official X account of Haas Automation – America’s leading CNC machine tool manufacturer. Founded by Gene Haas in 1983.",
+    "url": "https://x.com/haas_automation",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Automation (@HaasUK) / X Haas Automation manufactures CNC Machine Tools, including Vertical Machining Centres, Horizontal Machining Centres, CNC Lathes and Rotary Tables.",
+    "url": "https://x.com/HaasUK",
+    "pass": 3
+   },
+   {
+    "quote": "TGR Haas F1 Team on X: \"Super debut drive Ryō #HaasF1 #F1 # ... Nov 1, 2026 · Post TGR Haas F1 Team @HaasF1Team Super debut drive Ryō 👏 #HaasF1 #F1 #MexicoGP | @ryohirakawa 00:00",
+    "url": "https://x.com/HaasF1Team/status/2117024945486070263",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Haas Automation, Inc. - FacebookTGR Haas F1 Team - FacebookHAAS, INC. | Thorp WI - FacebookHaas Factory Team | Kannapolis NC - FacebookHaas Speedway | Jim Falls WI - FacebookThe Haas do-it-yourself website, DIY.HaasCNC.com, is the best ...Haas | Bangkok - Facebook Nov 4, 2026 · Haas Automation, Inc. 154,724 followers · 1,903 talking about this. The official page of Haas Automation – America’s lead",
+    "url": "https://www.facebook.com/HaasAutomationInc/",
+    "pass": 3
+   },
+   {
+    "quote": "TGR Haas F1 Team - FacebookHAAS, INC. | Thorp WI - FacebookHaas Factory Team | Kannapolis NC - FacebookHaas Speedway | Jim Falls WI - FacebookThe Haas do-it-yourself website, DIY.HaasCNC.com, is the best ...Haas | Bangkok - Facebook Nov 17, 2026 · TGR Haas F1 Team. 669,482 followers · 12,540 talking about this. Official Facebook page for America’s F1 Team 🇺🇸 Get closer to the team and join our... ",
+    "url": "https://www.facebook.com/haasf1team/",
+    "pass": 3
+   },
+   {
+    "quote": "HAAS, INC. | Thorp WI - Facebook Jul 30, 2026 · “Old Junk Yard Been Good to Haas, Inc.” — this article gives us a glimpse into the early years of Haas, Inc., back when things were a little simpler, the equipment looked a little different, and a lot of hard work went into building the foundation of what we have today.",
+    "url": "https://www.facebook.com/people/HAAS-INC/100057082344721/",
+    "pass": 3
+   },
+   {
+    "quote": "Haas Factory Team | Kannapolis NC - Facebook Nov 3, 2026 · Haas Factory Team #NASCAR Cup and O'Reilly Auto Parts Series program owned by Gene Haas, founder of Haas Automation.",
+    "url": "https://www.facebook.com/haasfactoryteam/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://haascnc.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%82%B9%E3%83%BB%E3%82%AA%E3%83%BC%E3%83%88%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Haas_Automation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findglocal.com/JP/Tsukuba-shi/747003838815720/Haas-Factory-Outlet-Japan---HFO-Japan---A-Division-of-NK-WORKS-CO.,LTD.",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Half_Japanese",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.haasf1team.com/season/races/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://haasjapan.wordpress.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findglocal.com/JP/Tsukuba-shi/747003838815720/Haas-Factory-Outlet-Japan---HFO-Japan---A-Division-of-NK-WORKS-CO.,LTD.",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/haas-automation/case-study/chapman-manufacturing-ltd-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/design-vibe/case-study/haas-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/HAAS",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/mece222/n/n712a82dc9add",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/HaasF1Team",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/haasfactoryteam",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/haas_automation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HaasUK",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HaasAutomationInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/haasf1team/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/HAAS-INC/100057082344721/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/haasfactoryteam/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HaasF1Team",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HaasF1Team/status/2117024945486070263",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Haas",
+   "results": [
+    "https://ja.wikipedia.org/wiki/HaaS",
+    "https://grokipedia.com/page/Walter_H_Haas",
+    "https://en.wikipedia.org/wiki/Haas_F1_Team",
+    "https://www.haascnc.com/",
+    "https://www.haastooling.com/",
+    "https://www.haascnc.com/machines/vertical-mills.html",
+    "https://www.haastooling.com/sp/machine-search",
+    "https://haasf1team.com/",
+    "https://www.haas.co.uk/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Haas 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ハース・オートメーション",
+    "https://www.haascnc.com/ja/machines/automation-systems.html",
+    "https://www.haascnc.com/ja/Community/Events/Easy/Haas_makes_robots_easy.html",
+    "https://prtimes.jp/main/html/rd/p/000000001.000179716.html",
+    "https://ai-hardware-zukan.com/haas-ja-asr-speechcpp-whisper-benchmark/",
+    "https://ai-writing-encyclopedia.com/2026/11/01/haas-ja-v1-japanese-asr/",
+    "https://nk-works.co.jp/cont0132.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haas 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ハース・オートメーション",
+    "https://en.wikipedia.org/wiki/Haas_Automation",
+    "https://www.findglocal.com/JP/Tsukuba-shi/747003838815720/Haas-Factory-Outlet-Japan---HFO-Japan---A-Division-of-NK-WORKS-CO.,LTD.",
+    "https://www.haascnc.com/zh/owners/Haas-Parts-Find-Your-Haas-Factory-Outlet.html",
+    "https://www.titfusion.com/",
+    "https://jp.havas.com/",
+    "https://www.haastooling.com/why-haas-tooling/find-distributor"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haas Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Half_Japanese",
+    "https://www.haasf1team.com/season/races/japan",
+    "https://haasjapan.wordpress.com/",
+    "https://www.findglocal.com/JP/Tsukuba-shi/747003838815720/Haas-Factory-Outlet-Japan---HFO-Japan---A-Division-of-NK-WORKS-CO.,LTD.",
+    "https://www.haascnc.com/ja/service.html",
+    "https://www.facebook.com/HFOJapan/",
+    "https://www.haascnc.com/ja/machines/automation-systems.html",
+    "http://haasjapan.com/tl.html",
+    "https://www.haascnc.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Haas manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/haas-automation/case-study/chapman-manufacturing-ltd-customer-case-study",
+    "https://www.haascnc.com/mx/Community/customers/Testimonials/Customer_Success_Stories.html",
+    "https://www.casestudies.com/company/design-vibe/case-study/haas-customer-case-study",
+    "https://www.haascnc.com/Community/customers/REDIRECT-Customer-Testimonials.html",
+    "https://www.transperfect.com/insights/case-studies/haas-automation/",
+    "https://onix-systems.com/haas-automation-case-study",
+    "https://industrial.sherwin-williams.com/na/us/en/industrial-wood/media-center/case-studies/haas-cabinet.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haas white label OR reseller OR partner program",
+   "results": [
+    "https://www.sap.com/partners/partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haas founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Haas",
+   "results": [
+    "https://note.com/sentaroh_f1/n/n9de28a716e6a?hl=en",
+    "https://note.com/cc_official/n/nebac6152d581?hl=en",
+    "https://note.com/hashtag/HAAS",
+    "https://note.com/mece222/n/n712a82dc9add",
+    "https://note.com/posi7293/n/n9981ee15e91c",
+    "https://note.com/kimi_hayase/n/ncfac3ce40966?hl=en",
+    "https://note.com/sige_groove/n/nffe906e33b49?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Haas",
+   "results": [
+    "https://x.com/HaasF1Team",
+    "https://x.com/haasfactoryteam",
+    "https://x.com/haas_automation",
+    "https://x.com/HaasUK",
+    "https://x.com/HaasF1Team/status/2110733695946551432",
+    "https://x.com/HaasF1Team/status/2112170687443923229",
+    "https://x.com/HaasF1Team/status/2112193344130404357"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Haas",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Haas",
+   "results": [
+    "https://www.facebook.com/HaasAutomationInc/",
+    "https://www.facebook.com/haasf1team/",
+    "https://www.facebook.com/people/HAAS-INC/100057082344721/",
+    "https://www.facebook.com/haasfactoryteam/",
+    "https://www.facebook.com/p/Haas-Speedway-61593268341243/",
+    "https://www.facebook.com/HaasAutomationInc/videos/most-helpful-diy-website-in-the-industry-diyhaascnccom/10156415580726585/",
+    "https://www.facebook.com/haas.thailandofficial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haas note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://shachojp.com/p/note/",
+    "https://note.com/sadaaki",
+    "https://net.keizaikai.co.jp/archives/2379"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Haas X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ハースF1チーム",
+    "https://x.com/HaasF1Team",
+    "https://x.com/HaasF1Team/status/2117024945486070263",
+    "https://wakust.com/user/Haas/",
+    "https://search.yahoo.co.jp/realtime/search/投稿/",
+    "https://www.san-x.co.jp/ja/blog/2026-11-post-0706190/",
+    "https://note.com/anyverselab/n/n04e092a52465"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）"
+ }
+}

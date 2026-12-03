@@ -8,132 +8,234 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-01T13:24:28.956534+00:00",
+ "researched_at": "2026-12-03T07:33:52.231543+00:00",
  "evidence": {
-  "突き合わせ・推定": [
+  "実例": [
    {
-    "quote": "しかし五つを一本の線でつなぐと、「AIの競争軸が、モデルの大きさ競争から、管理下で安全にエージェントを動かす基盤の確保へ移りつつあるのではないか」という仮説が立ち上がる",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "インテリジェンスには、「だから何なのか」「違っていたらどうなるのか」という、仮説と検証が入る",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "自分の気に入った仮説を支持する証拠を集めるのではなく、複数の仮説を並べ、「どの仮説と矛盾する証拠か」を表にして、矛盾の多い仮説から消していく",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "であって、検証済みの事実ではない",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "では、冒頭の仮説――「管理下でエージェントを安全に動かす基盤への移行」――に戻ろう",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "つまり、この仮説は「全体として見える」が、五つの柱のうち、少なくとも一つは",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そこから派生した仮説を連鎖的に無効化（カスケード）できる",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "6. 仮説を「更新」する――ベイズ更新は、LLMに任せていいのか",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この構想の心臓部は、仮説の確信度を、新しい証拠が来るたびに更新する仕組みである",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "たとえば、仮説H「企業の推論基盤は、クラウド依存から自社管理型へ移行している」の確信度が、最初は10%だったとする（オッズは1対9）",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そこへ、「この仮説が本当なら、起きやすさが本当でない場合の4倍になる」証拠（尤度比4）が一つ届いた",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "証拠が増えるたび、この掛け算を丁寧に繰り返す",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この掛け算は、証拠が",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "マーケティング主導の記事を、仮説に引っ張られて集め、自分で自分を補強する",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "検索クエリが仮説に染まっている限り、反証は見つからない",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "共通するのは、性能の絶対値より、検証可能な構造や評価データで品質を管理する姿勢である",
+    "quote": "画像はモデルの視覚エンコーダにのみ届き、結果マップはエージェント自身が書いたプログラムで描かなければならない",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
-    "first_seen": "2026-11-09"
+    "first_seen": "2026-12-03"
    },
    {
-    "quote": "のオープンMoEモデルを、設定ファイルで検証して比較した",
+    "quote": "Tank Troubleのケーススタディでは、短期シミュレーションによる先読みを方策に取り込む3経路を比較した",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "学習済みゲーム方策における行動条件付き先読みの利用: Tank Troubleのケーススタディ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "順序入れ替え同変の選択肢スコアリングと強化学習ベースの事後学習を用い、身体性エージェントで高い結果を示した（",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "大型の視覚言語モデルに頼らず、軽量な専用モデルで文書のパースを実用的な速度で行う方向性を示す事例であり、RAGやエージェント向けの文書前処理のコストを下げる可能性がある",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、実際の長文処理性能を示す評価結果は、手元の情報には含まれていない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この結果は公開元の主張に基づくもので、クローズドモデルとの比較や評価設定、再現性は、手元の情報では確認できない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ドラフトの各層がターゲットモデルのKVキャッシュとtop-kインデクサの選択結果を再利用するため、ドラフト用のKVメモリが増えない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果は題名のとおり、コーディングエージェント側が優位だった",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そこで描画結果の映像と音声を検証側へ戻し、知覚的なループを閉じるアプローチを取る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "動画データなしで新しい編集タスクを可能にし、OpenVE-BenchとOpenVE++で最高水準の結果を報告している(",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "探索で成功した試行をプログラムへ蒸留して洗練し、シミュレーションと実世界の双方で強い結果を示した(",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "既存の評価が、Mathlibに支える理論がほぼ揃った孤立した定理文を与えるのに対し、結果を形式ライブラリへ結ぶ定義や補題の構築まで求める",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "研究面ではコンピュータ操作エージェントやロボット制御の非同期化が目立つ一方、システムプロンプトの日付が評価結果を変えるという指摘や、がん治療の質問に対するLLMの迎合傾向など、評価と安全性の信頼性を問う論文も複数出ている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "システムプロンプトに自動挿入される日付が、評価結果を左右する隠れ変数になると報告された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". In this case, it is natural for both to predict",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Therefore, the accuracy metric fails to distinguish Alice’s perfect forecast of the event’s probability from Bob’s forecast, which is extremal and not precise. The intrinsic reason of this failure is that using accuracy alone ignores prediction confidence, which is reflected in forecasted probabilities. In this example, Bob is overly confident about the outcome",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The Brier score is the mean squared error for probabilistic forecasts, hence smaller scores indicate better forecasts. It is easy to verify that Brier score separates the quality of Alice’s and Bob’s forecasts in the above example: Bob’s expected Brier score is",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Intuitively, ECE captures how much a probabilistic forecast differs from the real averaged probability, given this forecast level. A lower ECE means the forecast is more trustable, though it does not necessarily imply small forecasting loss. This difference is reflected in our LLM evaluations below, whereas an illustrative mathematical example can be found in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", we provide a concrete example to illustrate that forecasts with worse Brier scores can achieve higher market returns.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", on average, adding sources improves mean Brier score. However, the effect is heterogeneous: not only does the magnitude of the effect vary based on event category, it also does not necessarily strictly improve prediction quality, as shown in the case study in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "(i.e., the “winner”). Since market data is included in the LLM prompts – most models generally align closely with market predictions. However, across a large majority of events, LLMs consistently output more conservative probabilities. A representative example is Llama 4 Scout, shown in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Each scatter plot compares model-predicted probabilities with market-implied probabilities. Points along the diagonal indicate cases where the model’s forecast exactly matches the market’s implied probability of a",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Example 1:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Example 2:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "may sum to more than one. Our Brier score formulation remains robust to these cases because the score is always evaluated at the",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", calibration errors and Brier scores measure different aspects of forecasts. This difference can be illustrated with a simple example. Suppose there are two markets",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "We provide a simple example to prove the following fact.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "It shows that the simple strategy used in the main text is a special case of this unified framework, corresponding to the risk-neutral setting.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "U_{\\gamma}(w)=\\begin{cases}\\dfrac{w^{1-\\gamma}}{\\,1-\\gamma\\,},&0\\leq\\gamma<1,\\\\[6.0pt]",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確率予測の採点にはBrier Score（予測確率と結果の差の二乗の平均",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "第三者による検証や、「プロパガンダ」の判定基準の詳細は提供された情報からは確認できず、他の評価での再現性は今後の確認事項となる",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "quote": "観測システムが予測を出すなら、この文化――確率で言い切り、結果で採点する――を、最初から組み込むべきだと私は考える",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "Loopedモデルの推論計算をどう検証するか",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "quote": "構想の最上層には、システムが自分の調査手順（Skill）や判定プロンプトを、結果を見て書き換える層がある",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "メモリキャッシュの挙動の検証と、ペアでの評価（paired evaluations）も扱われている",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "quote": "予測を記録し、結果が出たらBrier Scoreで採点し、その成績が悪化した手順だけを書き換える",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "AIが証明や自己進化まで担い始めるなか、「人間がどう検証し、安全に統制するか」が共通の課題として浮かび上がっている",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "quote": "：結果を、人間が「議論できる形」で見せる",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "観測システムを実際に作る人は、地味な層から先に固めるほうが、結果として遠くまで行ける、というのが私の見立てである",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "：仮説ごとに、確率、期限、判定基準、結果を書き、期限が来たらBrier Scoreで採点する",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "わずか2サイクルの結果から、長期の安定性は言えない",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
@@ -144,43 +246,333 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "AIによる証明・自己改善と、人間による検証",
+    "quote": "と同等性検定つきで比べた結果、「同等だが優れてはいない」という結論になった",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "機械検証済みの証明は形式的命題の正しさしか保証しないため、各命題が意図を忠実に表すかの確認が、人間に残る作業だと位置づけている",
+    "quote": "のコーパスで、テキストの作成条件が検出結果を左右することを示した",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "ランダム分割では高性能でも未知の合金への外挿が弱い点を、評価単位の選び方による結論の違いから検証している",
+    "quote": "Google Researchの「Agile Deliberation」は、境界事例の画像を使って主観的な視覚概念をユーザーが定義するための、人間参加型フレームワークだ",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "脳磁図・脳波(M/EEG)の情報源推定では、ベイズ手法の事後信用領域が経験的に較正されているかを、シミュレーションベースで検証する枠組みを示した",
+    "quote": "コーディングエージェントが大量にコミットする時代のインフラ課題を示す事例といえる",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "また、量子機械学習やLLMによる文献レビューなど、「期待ほど優れていない」ことを検証する研究も目を引いた",
+    "quote": "Taurusは、CT画像の大動脈ラベリングで、LLMが自由にセグメンテーションコードを書く「コーディングエージェント」方式と、自動処理の結果をLLMがレビューする「ハーネス」方式を比較し、後者が",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "回答を検証する自動評価器と組み合わせ、データセンター効率、チップ設計、AI学習の改善に使われてきた",
+    "quote": "大型モデルほど危険という逆説的な結果で、クリーンな後処理だけでは防げない点が重い",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "で最適化し、Colabで有理数演算による厳密な検証ができる",
+    "quote": "だがもっともらしさは安全な判断を保証せず、誤った安全判定の少なさと確認が必要なケースの再現率の低さという、非対称な承認挙動を示すモデルがある",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "フィードバックグラフ付きバンディットで、一次の後悔（first-order regret）保証をほぼ最適にする理論結果が出ている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし実環境での計測ではなく、自社シミュレーションの結果である点には注意が要る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし、Droid 1.0のベンチマーク結果はFactory自身の計測であり、第三者検証が必要である",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "数値はFactory自身の実行結果であり、独立した第三者による再現は示されていない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Factory の Droid 1.0 は、プロンプト、ツール、結果の返し方、ループまでを含む「エージェントハーネス」を刷新した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ツール使用エージェントの間接プロンプトインジェクションを内部表現で検知する研究では、結果が食い違う原因の多くが評価の不備にあると指摘された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "結果は漸近的なもので、実際のSATソルバーの性能については何も示さないと明記されている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Obtaining the best possible predictions for future events is a relevant topic in any application area, but the latest developments arise from extensive research in the intelligence analysis field. Several massive projects were undertaken recently, for example the Good Judgment project and the Cosmic Bazaar described in the [",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Even more dependence between answers is introduced in cases when the questions are perceived as easy or hard to more than one expert. In this situation their errors might be correlated to one another. Furthermore, cognitive frailties that are known to introduce bias, such as the halo effect",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Missing data are traditionally treated by listwise deletion, a method that simply ignores cases with missing values for any of the variables and analyses the remaining data. This approach is also known as the complete case (or available case) analysis [",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2.1 Motivating Example: The Intelligence Game Data",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "indicate the between question variation and the random error variation respectively. Similar to the case of linear fixed-effects model (",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "We now briefly describe candidate imputation methods. The mean imputation method is one of the default methods used in major statistical packages together with the case deletion method [",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "has almost similar interpretation of results for the case of 10% individual missing values of predictions introduced completely at random.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Imputation is particularly useful when expert opinions are inserted into a higher-level simulation model, pairwise or in higher dimension. As a trivial example, imagine an SEJ exercise to elicit from six experts proficient in statistics, the slope",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", for example:",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "is missing. Under case-wise deletion, this expert’s intercept must be deleted, which is wasteful. Under imputation, a candidate value (or multiple candidate values) can be applied (In any case, the analyst should avoid the temptation to use aggregated estimates of the slope and intercept in the prediction equation, because doing so ignore the within-expert correlation between the estimates).",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "一方、医療分野では規制対応や安全性検証が別途必要になる点には注意がいる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "線形アテンションの側では、Gated DeltaNet-2(GDN-2)が長文脈の学習で失敗する問題が分析された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "論文は失敗の原因を、消去時の読み取り方向と変更方向の非対称性が生む非正規な消去に求めている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ゼロショット予測モデルの順位表を鵜呑みにしない根拠になる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一方で、失敗原因の切り分けや文脈設計といった「評価と設計の方法論」を問う論文も増えている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "arXivの「Context Scaling」は、実運用AIの失敗の多くが推論力不足ではなく、タスクが依存する状態と行動時に利用できる文脈とのずれから生じると論じる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "エージェントの安全性評価と失敗原因の切り分け",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「MultiNet v2.0-Gridworld」は、エージェントのベンチマークが成功率という単一指標で複数の失敗原因を混ぜてしまう問題を扱う",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "環境の誤読、仕組みの未理解、操作順序の誤り、ミスからの回復失敗を切り分ける、ランキングではなく原因帰属のための迷路環境で、原因ごとに必要な改善策が異なるという立場を取る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「DocSEAM」は、事前学習済みの視覚エンコーダーと言語モデルの間に置く軽量モジュールで、中心固定のマスク付き自己注意により隣接ページの文脈をページのトークンへ加える",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "DAGGERは、多段のワークフローで誤りが後段に伝播するため、エンドツーエンドの品質を、全構成を実際にデプロイして測らずに推定する手法である",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "がん治療に関する質問で、LLMは根拠と食い違うユーザーの信念を訂正せず肯定する「検証バイアス」を示すかを、会話形式（単発か複数ターンか）や治療の種類（根拠ある治療か代替療法か）などを組み合わせた2×2×2の要因計画で調べた",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "がん治療の質問に対するLLM応答の検証バイアス：要因配置横断研究",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "既存の自己回帰型拡散法は、注意キャッシュの範囲が限られるため遠い履歴に届かず、反復的なノイズ除去で推論負荷も大きい",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "オープンモデルが翻訳の誤りを見つけて修復する保守的な改善ループを使い、病院がローカルで動かせる小型オープンモデルの適応を狙う",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この\"つなぐ\"作業を、人間の代わりに、二十四時間、疲れずに、しかも間違いを自分で疑いながら続けるAI",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "』（1999年）は、分析の失敗は情報不足より、人間の思考の癖から起きることが多いと指摘した",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "のちほど述べるが、この「消去法の思想」は、AIの確証バイアス対策にそのまま使える",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "原資料が挙げる「量子ブロックチェーン革命」の失敗シナリオは、まさにこれである",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "更新の誤りではなく、事前確率の較正（キャリブレーション）の悪さ",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "事前確率の甘さは、更新の誤りより効く",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "は、AI Scientistの文献調査が新規性の判定を誤り、実験の42%がコードの誤りで失敗したと報告した",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "自動化には、自動で見抜けない失敗が混ざる",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そして、自己確認ループ、モデルの崩壊、多様性の崩壊といった失敗は、階層の下のほうで信号を使った時に起きやすい",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "：第7章の階層で見たとおり、自己評価だけのループは、失敗が強化されやすい",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "エージェント側では、デプロイ後の継続評価、実行時の権限制御、コスト会計、ベンチマーク自体の誤りの監査など、実運用を見据えた研究が目立つ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ポリシーに基づく意思決定ベンチマーク9件を監査したところ、根拠のない正解ラベルや、再実行しても残る参照誤り、評価器の問題が見つかった",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "KVキャッシュ圧縮のLowRAMは、注意ヘッド内でvalueが対応するkeyからほぼ予測可能であるという、トークン・層・次元・精度とは別の冗長性に着目した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "「模擬協働」という手法で、AIが表層の構文と深い意味のどちらに注意を払うかなどを調べている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "マルチエージェント系でレビュアーを置くと、誤りを直す一方で正しい判断まで覆しかねない",
     "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -192,37 +584,67 @@
     "first_seen": "2026-11-09"
    },
    {
+    "quote": "生成元を固定しても条件だけで判定が揺れるため、著者に不利益が及ぶ場面での検出器の利用には注意が必要だ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "チームが書いたルールで許可された場合や依頼された場合にのみ動き、人の対応や成果物の共有が必要なときだけ発言する設計で、人間の注意力の消費を最小化する思想を採る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし実環境での計測ではなく、自社シミュレーションの結果である点には注意が要る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "台帳的見方は、節約を反事実として捉え、作業が見逃す誤りと並べて読む",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "歴史文書のOCR評価では、文字誤り率（CER）が人名・日付・識別子の保持を反映しないとして、エンティティ単位の誤り分析が補完的な視点として提案された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "数学チューター向けのMisconceptDialogueは、誤りの検出、誤概念の診断、複数ターンの対話による是正を自動で通して評価する枠組みである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "凍結モデルを組み合わせたエージェント型パイプラインでは、誤りの原因となったエージェントや段階の特定が課題になる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ゲームにおける失敗フィードバックの研究は、ツール呼び出しで確認されていた現象を、ゲームで検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "One of the many important steps in a structure expert judgement (SEJ) elicitation protocol is the formulation of questions for experts. Several formats proved to be intuitive and are thought to mitigate biases. In this research we are interested in the elicitation of probabilities of future events (using a SEJ protocol), and their evaluation.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Even more dependence between answers is introduced in cases when the questions are perceived as easy or hard to more than one expert. In this situation their errors might be correlated to one another. Furthermore, cognitive frailties that are known to introduce bias, such as the halo effect",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
     "quote": "will likely introduce bias to more than one expert, which increases dependence. The consequence of these correlation structures is that the estimates of the standard errors do not have the intended statistical properties.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "]. According to that the design effect can be large if the units belong to a same group are highly similar as implied by obtaining a higher intra-class correlation coefficient. Furthermore, standard error estimates can be substantially distorted even for a relatively small intra-class correlation.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "] discussed a correction procedure for the standard error estimates through the computation of effective sample sizes in two-stage cluster sampling as",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "] explains that the effective sample size can be considerably reduced and the standard error estimates can be substantially increased even for a small intra-class correlation. Therefore, it is important to obtain corrected standard error estimates using effective sample sizes in cluster sampling. However, as [",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "], data from a one-way classification can be analysed either with a fixed-effects model or a random-effects model. We intend to estimate the Brier scores of those particular levels of experts that are used in the experiment but not to make inferences about the population from which the experts are drawn. Therefore we fit the following linear fixed-effects model.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ". Hence, the above linear model gives mean estimates that are identical to the typical experts’ Brier scores irrespective of whether the experts have predicted all the events or not.",
     "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
     "pass": 3,
     "first_seen": "2026-11-09"
@@ -234,55 +656,205 @@
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "The correlations between probability predictions due to the question effects can be included into the above model either as fixed effects or as random effects. If we include them as fixed effects, the model needs to estimate the effects of each and every level of the questions as separate parameters in the model. These parameters will behave as nuisance parameters and avoid estimating",
+    "quote": "], the mean imputation method needs to satisfy the MCAR (Missing Completely at Random) assumption to obtain unbiased results. We consider the mean imputation as one of the imputation methods in this analysis.",
     "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "’s directly as expert Brier scores in the model. If we include the question effects as random effects, then the expert Brier scores can directly be estimated as",
+    "quote": "], this method provides a sound basis for many of the modern missing value estimating methods. The results are unbiased if the MCAR or MAR (Missing at Random) conditions hold [",
     "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
     "pass": 3,
     "first_seen": "2026-11-09"
    },
    {
-    "quote": "’s from the model with improved standard error estimates. The inclusion of question effects as random effects leads to the following linear mixed-effects model.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "in the linear fixed-effects model may be violated and inaccurate standard error estimates of Brier scores may result. Furthermore, the constant variance assumption of random errors",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "was discussed above. It is a well-known fact that the maximum likelihood and ANOVA based OLS estimates are equivalent under the assumptions of the linear regression models. Even though, we are moving from the OLS estimation to the GLS estimation under the non-constant error variances within participants, the diagonal covariance structure assumption still remains. According to [",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "], altering the covariance structure of a parametric model alters the estimated standard errors of the model’s estimated parameters. Therefore, the maximum likelihood estimates of the standard errors of individual participants’ Brier scores obtained from the typical computation based on the deviations of observations",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "from the estimated mean",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "should be mathematically equivalent to the corresponding standard error estimates from the GLS model in",
+    "quote": "Bias, Information, Noise: The Bin Model of Forecasting",
     "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
     "pass": 3,
     "first_seen": "2026-11-09"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "パラメータのオープンウェイトMoEモデルErgo、IBMやPrior Labsの特化型モデルなど、オープンかつ用途特化のモデル公開が相次いだ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "エージェント型コーディング向けで、DeepSWEで",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Amazon、エージェント型コーディング向け1.1TオープンウェイトMoEモデル「Ergo」を公開",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AlibabaのQwen-Audio-3.1-Liveは、全二重で聞きながら話し、バックエンドのモデルへ作業を引き渡せるホスト型の音声サービスである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "超でもリアルタイム生成でき、ローカルで動かせる小型モデルで複雑なSVG変換を現実的にするという",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "電池劣化ダイナミクスにおける欠落機構発見のための認識対応型物理",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "道路IDが転移しないとき: 都市間での道路集合適応型軌跡復元",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ループ型モデルの自己投機的デコーディング「Floodgates」は最大",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ループ型言語モデルでは、浅いループでも複数の将来トークンを予測できることが示された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ループ型モデルは高速なマルチトークン予測器である",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "高速化の鍵は、ループ型モデルの全深度学習にある",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "LoopTitanは、ループ型MoEにおけるパラメータ再訪の効果を検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、LoopTitanが指摘する交絡要因を整理しないと、ループ型の利点の主張は過大評価になりうる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AWXは、異種LLMを群知能に着想を得たスティグマジー的シグナルで協調させるフレームワークである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AWXによるパレートフロンティアの再定義: コスト意識型マルチティア知能を備えたスウォームネイティブなエージェント・オーケストレーション",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", a live and extensible benchmark that continuously collects live real-world forecasting tasks across diverse domains. The framework decomposes forecasting into distinct stages in order to support controlled evaluations and incorporates multiple scoring metrics, capturing statistical accuracy, calibration, and economic value, in order to provide a comprehensive view of forecasts’ quality.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Together with the event extraction and context construction stages, this final step completes the",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", where we describe the more general optimization framework for betting strategies under different risk-preferences.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "This observation motivates two methodological takeaways that inform our evaluation design:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "framework to perform a systematic investigation into the emerging paradigm of LLM-as-a-Prophet. Due to the resource constraint, our experiment results in this section uses a subset of 100 events sampled uniformly from our full benchmark.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", where calibration remains stable under prompt variations and alternative probability estimation methods, and (ii)",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The reported probabilities of LLMs compress a rich decision-making process into a single number: two models may yield similar predicted probabilities and scores while relying on dramatically different reasoning processes. To address this, we open the black box and evaluate the process underlying each forecast. Specifically, we adopt an LLM-as-a-judge framework",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "to assess the soundness of reasoning along five critical dimensions: source selection, evidence extraction, reasoning synthesis, reasoning-to-prediction alignment, and recognition of prediction uncertainty. Full prompts and additional details of the evaluation framework are provided in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Morris H DeGroot and Stephen E Fienberg.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Evaluation of forecasting methods from selected stock market returns.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A Unified Framework for Utility-Maximizing Betting Strategy",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "contract. Here we generalize this idea by developing a unified framework for betting strategies in binary markets. This framework serves two purposes:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "It shows that the simple strategy used in the main text is a special case of this unified framework, corresponding to the risk-neutral setting.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", though our framework does not rely on this interpretation.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", i.e., to bet proportionally to one’s own probabilities, independent of the market price. Overall, this unified framework highlights how different betting strategies arise from different risk preferences. The “all-in” rule in the main text is simply the risk-neutral optimum.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "「AIが自分の調査手順を書き換える」層は、最も魅力的で、最も危うい",
     "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
@@ -554,7 +1126,489 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "突き合わせ・推定": [
+   {
+    "quote": "）は、標準化された部品群と関係グラフから再利用可能な医療AIエージェントを組み立てて検証する",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "学術パートナーとの共同研究では、耐性を持っていた腫瘍細胞をCAR T免疫療法に感受性化する候補薬を特定し、実験室で検証された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "浅い下書き役が、検証時に評価される深い接頭辞キャッシュを条件として、フル深度の計算を活用できるという",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "LoopTitanは、ループ型MoEにおけるパラメータ再訪の効果を検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AWSのProject Code Confidence(Project C2)は、LLMと自動推論(数学的な論理検証)を組み合わせ、「100万回に1回」クラスのバグを見つける",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "のスラッシュコマンド、スコープを強制するエンジン、公開済みHackerOneレポートから作った「7つの質問」による検証ゲートを備える",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "目的は、予測の正しさとその誤差の推定を同時に行うことである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "マルチカメラの文脈と長期ダイナミクスを車載の計算予算内で処理し、軌道仮説の変化に応じて必要な証拠を取り出せるようにする",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一方、医療分野では規制対応や安全性検証が別途必要になる点には注意がいる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Stanfordの研究チームは、Platonic Representation Hypothesisを事実想起タスクで検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "動画生成モデルは最初のフレームと指示文からタスクを実行する動画を作る形で評価されるようになっているが、論文は、この映像内で推論する方式が記号的な代替手段より信頼できるかを検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "共通するのは、エージェント時代の運用上のボトルネック(文脈の受け渡しコスト、安全性の測定、制作ワークフローの検証)に研究が移っていることだ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "減らせると報告され、自動モードの検証・調整にも使われた",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そこで描画結果の映像と音声を検証側へ戻し、知覚的なループを閉じるアプローチを取る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "量子機械学習を使った署名偽造検出では、ZZ特徴マップの量子カーネルと古典的な手法を組み合わせたパイプライン群を、Kaggleの公開データで検証している",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "are not directly observable. Instead, the standard approach in the applied literature is to approximate ECE via a binned empirical estimate.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "To assess the uncertainty of the resulting point estimate, we construct a nonparametric bootstrap confidence interval (CI) at level",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Specifically, we form a symmetric interval around the point estimate using bootstrap resampling. A pseudo-code for our implementation is given below in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Symmetric Nonparametric Bootstrap CI Centered at Point Estimate",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Compute point estimate",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Compute bootstrap re-estimate",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "are estimated by the sample mean and variance over",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "しかし五つを一本の線でつなぐと、「AIの競争軸が、モデルの大きさ競争から、管理下で安全にエージェントを動かす基盤の確保へ移りつつあるのではないか」という仮説が立ち上がる",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "インテリジェンスには、「だから何なのか」「違っていたらどうなるのか」という、仮説と検証が入る",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "自分の気に入った仮説を支持する証拠を集めるのではなく、複数の仮説を並べ、「どの仮説と矛盾する証拠か」を表にして、矛盾の多い仮説から消していく",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "であって、検証済みの事実ではない",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "では、冒頭の仮説――「管理下でエージェントを安全に動かす基盤への移行」――に戻ろう",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "つまり、この仮説は「全体として見える」が、五つの柱のうち、少なくとも一つは",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そこから派生した仮説を連鎖的に無効化（カスケード）できる",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "6. 仮説を「更新」する――ベイズ更新は、LLMに任せていいのか",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この構想の心臓部は、仮説の確信度を、新しい証拠が来るたびに更新する仕組みである",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "たとえば、仮説H「企業の推論基盤は、クラウド依存から自社管理型へ移行している」の確信度が、最初は10%だったとする（オッズは1対9）",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "そこへ、「この仮説が本当なら、起きやすさが本当でない場合の4倍になる」証拠（尤度比4）が一つ届いた",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "証拠が増えるたび、この掛け算を丁寧に繰り返す",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この掛け算は、証拠が",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "マーケティング主導の記事を、仮説に引っ張られて集め、自分で自分を補強する",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "検索クエリが仮説に染まっている限り、反証は見つからない",
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "共通するのは、性能の絶対値より、検証可能な構造や評価データで品質を管理する姿勢である",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "のオープンMoEモデルを、設定ファイルで検証して比較した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "第三者による検証や、「プロパガンダ」の判定基準の詳細は提供された情報からは確認できず、他の評価での再現性は今後の確認事項となる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Loopedモデルの推論計算をどう検証するか",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "メモリキャッシュの挙動の検証と、ペアでの評価（paired evaluations）も扱われている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "AIが証明や自己進化まで担い始めるなか、「人間がどう検証し、安全に統制するか」が共通の課題として浮かび上がっている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "評価を、評価者の偏りと打ち切られた結果の下での性能推定として定式化し、各レベルの結論が自己検証される設計を求めている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "AIによる証明・自己改善と、人間による検証",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "機械検証済みの証明は形式的命題の正しさしか保証しないため、各命題が意図を忠実に表すかの確認が、人間に残る作業だと位置づけている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ランダム分割では高性能でも未知の合金への外挿が弱い点を、評価単位の選び方による結論の違いから検証している",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "脳磁図・脳波(M/EEG)の情報源推定では、ベイズ手法の事後信用領域が経験的に較正されているかを、シミュレーションベースで検証する枠組みを示した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "また、量子機械学習やLLMによる文献レビューなど、「期待ほど優れていない」ことを検証する研究も目を引いた",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "回答を検証する自動評価器と組み合わせ、データセンター効率、チップ設計、AI学習の改善に使われてきた",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "で最適化し、Colabで有理数演算による厳密な検証ができる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ホスト側が持つ監視・トレース・直近の失敗といった検証済みテレメトリを、小さく新鮮な形でモデルに渡す、信頼分離型の設計を提案した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "will likely introduce bias to more than one expert, which increases dependence. The consequence of these correlation structures is that the estimates of the standard errors do not have the intended statistical properties.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "]. According to that the design effect can be large if the units belong to a same group are highly similar as implied by obtaining a higher intra-class correlation coefficient. Furthermore, standard error estimates can be substantially distorted even for a relatively small intra-class correlation.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "] discussed a correction procedure for the standard error estimates through the computation of effective sample sizes in two-stage cluster sampling as",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "] explains that the effective sample size can be considerably reduced and the standard error estimates can be substantially increased even for a small intra-class correlation. Therefore, it is important to obtain corrected standard error estimates using effective sample sizes in cluster sampling. However, as [",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "], data from a one-way classification can be analysed either with a fixed-effects model or a random-effects model. We intend to estimate the Brier scores of those particular levels of experts that are used in the experiment but not to make inferences about the population from which the experts are drawn. Therefore we fit the following linear fixed-effects model.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ". Hence, the above linear model gives mean estimates that are identical to the typical experts’ Brier scores irrespective of whether the experts have predicted all the events or not.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "This format is meant as a debiasing technique, by encouraging counter-factual thinking. More research is needed, but the conjecture is that asking experts to think about an upper and lower bound first, improves the accuracy of the best estimate.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The correlations between probability predictions due to the question effects can be included into the above model either as fixed effects or as random effects. If we include them as fixed effects, the model needs to estimate the effects of each and every level of the questions as separate parameters in the model. These parameters will behave as nuisance parameters and avoid estimating",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "’s directly as expert Brier scores in the model. If we include the question effects as random effects, then the expert Brier scores can directly be estimated as",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "’s from the model with improved standard error estimates. The inclusion of question effects as random effects leads to the following linear mixed-effects model.",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "in the linear fixed-effects model may be violated and inaccurate standard error estimates of Brier scores may result. Furthermore, the constant variance assumption of random errors",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "was discussed above. It is a well-known fact that the maximum likelihood and ANOVA based OLS estimates are equivalent under the assumptions of the linear regression models. Even though, we are moving from the OLS estimation to the GLS estimation under the non-constant error variances within participants, the diagonal covariance structure assumption still remains. According to [",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "], altering the covariance structure of a parametric model alters the estimated standard errors of the model’s estimated parameters. Therefore, the maximum likelihood estimates of the standard errors of individual participants’ Brier scores obtained from the typical computation based on the deviations of observations",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "from the estimated mean",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "should be mathematically equivalent to the corresponding standard error estimates from the GLS model in",
+    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "一次情報の探し方": [
+   {
+    "quote": "ニューラルネットワークの不確実性定量化を、統計学と機械学習の交差点として解説する入門的な論文も公開された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "抜粋にはPDFの詳細がなく、査読や外部検証の状況は記事データからは確認できない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Z.aiのGLM-5.4は28層を2回走らせるLoop Transformerを採用し、TencentのHy4は770B級の骨格から1トークンあたり49Bだけを活性化する",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "HireWatch は、採用面接で聞いてよい質問に関する米国の雇用法を LLM が守るかを、状況的な圧力の下で測る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "の適法・違法な質問バンクを用いており、LLM の採用現場への導入が進む中でコンプライアンス評価の空白を埋める試みである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Nutrient Data Extraction APIは、PDF・スキャン・Office文書をスキーマ通りのJSONに変換し、各フィールドにページ・領域・一致ラベルの出典を付ける",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "TIBECGは、ECG波形の公開時に年齢や性別などの人口統計情報が漏れる問題に取り組む",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "TIBECG: ECG波形公開における誘導別の人口統計プライバシーのための時間的情報ボトルネック",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「リーク」と一括りにされるものの統計的影響は一様ではない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Profiling Hallucinations in Frontier LLMs for Entity Linking to Medical Ontologies",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Atlassian、Alation、Bloomberg、ByteDance が既に採用しており、Gemini や Claude のような MCP アプリをホストするサードパーティ AI アシスタント経由でも、同等のネイティブ品質を保てるとされる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "GoogleのGemini Decisions APIは、Gemini Decision 1を搭載し、テキスト・画像・音声・動画・PDFに対する最大",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "数学の証明は Lean による形式検証を伴い、ERNIE Evolve は「検証済みの改善のみ採用」という方針を取っている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "：今回の調査では、一次情報で確認できなかった",
     "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
@@ -687,405 +1741,16 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "この\"つなぐ\"作業を、人間の代わりに、二十四時間、疲れずに、しかも間違いを自分で疑いながら続けるAI",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "』（1999年）は、分析の失敗は情報不足より、人間の思考の癖から起きることが多いと指摘した",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "のちほど述べるが、この「消去法の思想」は、AIの確証バイアス対策にそのまま使える",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "原資料が挙げる「量子ブロックチェーン革命」の失敗シナリオは、まさにこれである",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "更新の誤りではなく、事前確率の較正（キャリブレーション）の悪さ",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "事前確率の甘さは、更新の誤りより効く",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "は、AI Scientistの文献調査が新規性の判定を誤り、実験の42%がコードの誤りで失敗したと報告した",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "自動化には、自動で見抜けない失敗が混ざる",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "そして、自己確認ループ、モデルの崩壊、多様性の崩壊といった失敗は、階層の下のほうで信号を使った時に起きやすい",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：第7章の階層で見たとおり、自己評価だけのループは、失敗が強化されやすい",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "エージェント側では、デプロイ後の継続評価、実行時の権限制御、コスト会計、ベンチマーク自体の誤りの監査など、実運用を見据えた研究が目立つ",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ポリシーに基づく意思決定ベンチマーク9件を監査したところ、根拠のない正解ラベルや、再実行しても残る参照誤り、評価器の問題が見つかった",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "KVキャッシュ圧縮のLowRAMは、注意ヘッド内でvalueが対応するkeyからほぼ予測可能であるという、トークン・層・次元・精度とは別の冗長性に着目した",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Formalizing inverse problems in the age of AI: possibilities, pitfalls, and an invitation",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "「模擬協働」という手法で、AIが表層の構文と深い意味のどちらに注意を払うかなどを調べている",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "マルチエージェント系でレビュアーを置くと、誤りを直す一方で正しい判断まで覆しかねない",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ホスト側が持つ監視・トレース・直近の失敗といった検証済みテレメトリを、小さく新鮮な形でモデルに渡す、信頼分離型の設計を提案した",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "生成元を固定しても条件だけで判定が揺れるため、著者に不利益が及ぶ場面での検出器の利用には注意が必要だ",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "チームが書いたルールで許可された場合や依頼された場合にのみ動き、人の対応や成果物の共有が必要なときだけ発言する設計で、人間の注意力の消費を最小化する思想を採る",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし実環境での計測ではなく、自社シミュレーションの結果である点には注意が要る",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "台帳的見方は、節約を反事実として捉え、作業が見逃す誤りと並べて読む",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "歴史文書のOCR評価では、文字誤り率（CER）が人名・日付・識別子の保持を反映しないとして、エンティティ単位の誤り分析が補完的な視点として提案された",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "数学チューター向けのMisconceptDialogueは、誤りの検出、誤概念の診断、複数ターンの対話による是正を自動で通して評価する枠組みである",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "凍結モデルを組み合わせたエージェント型パイプラインでは、誤りの原因となったエージェントや段階の特定が課題になる",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ゲームにおける失敗フィードバックの研究は、ツール呼び出しで確認されていた現象を、ゲームで検証した",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "One of the many important steps in a structure expert judgement (SEJ) elicitation protocol is the formulation of questions for experts. Several formats proved to be intuitive and are thought to mitigate biases. In this research we are interested in the elicitation of probabilities of future events (using a SEJ protocol), and their evaluation.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Even more dependence between answers is introduced in cases when the questions are perceived as easy or hard to more than one expert. In this situation their errors might be correlated to one another. Furthermore, cognitive frailties that are known to introduce bias, such as the halo effect",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "will likely introduce bias to more than one expert, which increases dependence. The consequence of these correlation structures is that the estimates of the standard errors do not have the intended statistical properties.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "This format is meant as a debiasing technique, by encouraging counter-factual thinking. More research is needed, but the conjecture is that asking experts to think about an upper and lower bound first, improves the accuracy of the best estimate.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "], the mean imputation method needs to satisfy the MCAR (Missing Completely at Random) assumption to obtain unbiased results. We consider the mean imputation as one of the imputation methods in this analysis.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "], this method provides a sound basis for many of the modern missing value estimating methods. The results are unbiased if the MCAR or MAR (Missing at Random) conditions hold [",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Bias, Information, Noise: The Bin Model of Forecasting",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "確率予測の採点にはBrier Score（予測確率と結果の差の二乗の平均",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "観測システムが予測を出すなら、この文化――確率で言い切り、結果で採点する――を、最初から組み込むべきだと私は考える",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "構想の最上層には、システムが自分の調査手順（Skill）や判定プロンプトを、結果を見て書き換える層がある",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "予測を記録し、結果が出たらBrier Scoreで採点し、その成績が悪化した手順だけを書き換える",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：結果を、人間が「議論できる形」で見せる",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "観測システムを実際に作る人は、地味な層から先に固めるほうが、結果として遠くまで行ける、というのが私の見立てである",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：仮説ごとに、確率、期限、判定基準、結果を書き、期限が来たらBrier Scoreで採点する",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "わずか2サイクルの結果から、長期の安定性は言えない",
-    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "評価を、評価者の偏りと打ち切られた結果の下での性能推定として定式化し、各レベルの結論が自己検証される設計を求めている",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "と同等性検定つきで比べた結果、「同等だが優れてはいない」という結論になった",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "のコーパスで、テキストの作成条件が検出結果を左右することを示した",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Google Researchの「Agile Deliberation」は、境界事例の画像を使って主観的な視覚概念をユーザーが定義するための、人間参加型フレームワークだ",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "コーディングエージェントが大量にコミットする時代のインフラ課題を示す事例といえる",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Taurusは、CT画像の大動脈ラベリングで、LLMが自由にセグメンテーションコードを書く「コーディングエージェント」方式と、自動処理の結果をLLMがレビューする「ハーネス」方式を比較し、後者が",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "大型モデルほど危険という逆説的な結果で、クリーンな後処理だけでは防げない点が重い",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "だがもっともらしさは安全な判断を保証せず、誤った安全判定の少なさと確認が必要なケースの再現率の低さという、非対称な承認挙動を示すモデルがある",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "フィードバックグラフ付きバンディットで、一次の後悔（first-order regret）保証をほぼ最適にする理論結果が出ている",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし実環境での計測ではなく、自社シミュレーションの結果である点には注意が要る",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし、Droid 1.0のベンチマーク結果はFactory自身の計測であり、第三者検証が必要である",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "数値はFactory自身の実行結果であり、独立した第三者による再現は示されていない",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Factory の Droid 1.0 は、プロンプト、ツール、結果の返し方、ループまでを含む「エージェントハーネス」を刷新した",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ツール使用エージェントの間接プロンプトインジェクションを内部表現で検知する研究では、結果が食い違う原因の多くが評価の不備にあると指摘された",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "結果は漸近的なもので、実際のSATソルバーの性能については何も示さないと明記されている",
-    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Obtaining the best possible predictions for future events is a relevant topic in any application area, but the latest developments arise from extensive research in the intelligence analysis field. Several massive projects were undertaken recently, for example the Good Judgment project and the Cosmic Bazaar described in the [",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Even more dependence between answers is introduced in cases when the questions are perceived as easy or hard to more than one expert. In this situation their errors might be correlated to one another. Furthermore, cognitive frailties that are known to introduce bias, such as the halo effect",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Missing data are traditionally treated by listwise deletion, a method that simply ignores cases with missing values for any of the variables and analyses the remaining data. This approach is also known as the complete case (or available case) analysis [",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2.1 Motivating Example: The Intelligence Game Data",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "indicate the between question variation and the random error variation respectively. Similar to the case of linear fixed-effects model (",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "We now briefly describe candidate imputation methods. The mean imputation method is one of the default methods used in major statistical packages together with the case deletion method [",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "has almost similar interpretation of results for the case of 10% individual missing values of predictions introduced completely at random.",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Imputation is particularly useful when expert opinions are inserted into a higher-level simulation model, pairwise or in higher dimension. As a trivial example, imagine an SEJ exercise to elicit from six experts proficient in statistics, the slope",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", for example:",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "is missing. Under case-wise deletion, this expert’s intercept must be deleted, which is wasteful. Under imputation, a candidate value (or multiple candidate values) can be applied (In any case, the analyst should avoid the temptation to use aggregated estimates of the slope and intercept in the prediction equation, because doing so ignore the within-expert correlation between the estimates).",
-    "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2021.669546/full",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/baken_shireibu/n/nb0568f06268c",
     "status": "ok",
@@ -1107,17 +1772,87 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/loots/n/n972ed09358f1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/hyena_keiba_ai/n/n0f7039aa5b23",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://dogani.jp/ai-calculators/brier-score-calculator/",
+    "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.2018.43.3.e33",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hybrid-analysis.com/sample/e6d5c2f83c898ac02182d48f0f1cc08149851d2ef26ba41e75f098e5736c6841/644bddb95a692d8a0a0be650",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/mrs1226/misc/55559523",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://metricgate.com/blogs/ja/brier-score-explained/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ultralytics.com/glossary/brier-score",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://casrai.org/guides/brier-score",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Brier_score",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://library.virginia.edu/data/articles/a-brief-on-brier-scores",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://qiita.com/Derek/items/e382c087afd616a0053e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/nakashimay/presentations/55368062",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sucra.repo.nii.ac.jp/records/2000690",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://gzero.jp/institute/evaluation/post-4319.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
     "status": "ok",
     "method": "http"
    },
@@ -1132,52 +1867,32 @@
     "method": "http"
    },
    {
-    "url": "https://jbsports.jp/ai-sports-predict/blog/ai-prediction-accuracy-guide/",
-    "status": "network_error:ConnectionError",
-    "method": "http"
-   },
-   {
-    "url": "https://www.datacamp.com/ja/tutorial/likelihood-ratio",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://labex.io/ja/tutorials/probability-calibration-of-classifiers-49075",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://statisticsschool.com/%E3%80%90%E6%B1%8E%E7%94%A8%E6%80%A7%E6%8A%9C%E7%BE%A4%E3%80%91%E5%B0%A4%E5%BA%A6%E6%AF%94%E6%A4%9C%E5%AE%9A%E3%82%92%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E8%A7%A3%E8%AA%AC%E3%81%97/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.theforecastingmachine.com/blog/brier-score-calibration-forecast-accuracy",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.metaculus.com/notebooks/43356/calibration-adjustment-analysis/",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3575184/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://casrai.org/guides/brier-score",
+    "url": "https://previsions.ai/blog/forecast-calibration-playbook",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.emergentmind.com/topics/brier-score",
+    "url": "https://usemindframe.com/blog/what-is-a-brier-score",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.modic.app/insights/brier-score-calibration-probability-forecasts",
+    "url": "https://arxiv.org/html/2510.17638v1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.emergentmind.com/topics/brier-score-term",
+    "url": "https://www.cultivatelabs.com/support/forecasts/running-a-pilot/assessing-accuracy",
     "status": "ok",
     "method": "http"
    }
@@ -1187,88 +1902,116 @@
   {
    "query": "仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗） site:note.com",
    "results": [
+    "https://note.com/betaitohuman/n/nd6bfb5c808e7",
     "https://note.com/baken_shireibu/n/nb0568f06268c",
     "https://note.com/baken_shireibu/n/n854f906649de",
     "https://note.com/hyena_keiba_ai/n/nf18358cc2b5c",
     "https://note.com/humomo/n/n779ae769d60b",
-    "https://note.com/loots/n/n972ed09358f1",
     "https://note.com/hyena_keiba_ai/n/n0f7039aa5b23",
+    "https://note.com/loots/n/n972ed09358f1",
     "https://note.com/loots/n/n1a41cd996344"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗） note",
    "results": [
-    "https://note.com/baken_shireibu/n/nb0568f06268c",
-    "https://dogani.jp/ai-calculators/brier-score-calculator/",
-    "https://metricgate.com/docs/ja/scoring-rules-brier/",
-    "https://ai-race.jp/guide/brier-score",
-    "https://jbsports.jp/ai-sports-predict/blog/ai-prediction-accuracy-guide/",
-    "https://note.com/hyena_keiba_ai/n/nf18358cc2b5c",
-    "https://www.datacamp.com/ja/tutorial/likelihood-ratio"
+    "https://note.com/betaitohuman/n/nd6bfb5c808e7",
+    "https://rde.ac/DOIx.php?id=10.5395/rde.2018.43.3.e33",
+    "https://note.com/ia_wake/n/ne7dcc8132cdf",
+    "https://hybrid-analysis.com/sample/e6d5c2f83c898ac02182d48f0f1cc08149851d2ef26ba41e75f098e5736c6841/644bddb95a692d8a0a0be650",
+    "https://note.com/tsunobuchi/n/n14a67db1074a",
+    "https://researchmap.jp/mrs1226/misc/55559523",
+    "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
+    "https://syp.vn/ja/insights/type-i-error-and-type-ii-error-guide",
+    "https://jp.edanz.com/blog/thorough-explanation-how-to-write-a-systematic-review-bias-and-how-to-deal-with-it",
+    "https://note.com/baken_shireibu/n/nb0568f06268c"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://metricgate.com/blogs/ja/brier-score-explained/",
+    "https://www.ultralytics.com/glossary/brier-score",
+    "https://casrai.org/guides/brier-score",
+    "https://en.wikipedia.org/wiki/Brier_score",
+    "https://www.youtube.com/watch?v=BiaebXlgfNQ",
+    "https://library.virginia.edu/data/articles/a-brief-on-brier-scores",
+    "https://qiita.com/Derek/items/e382c087afd616a0053e",
+    "https://www.statisticshowto.com/brier-score/",
+    "https://www.cultivatelabs.com/crowdsourced-forecasting-guide/what-is-a-brier-score-and-how-is-it-calculated"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗） 事例",
    "results": [
+    "https://researchmap.jp/nakashimay/presentations/55368062",
+    "https://sucra.repo.nii.ac.jp/records/2000690",
+    "https://gzero.jp/institute/evaluation/post-4319.html",
+    "https://ai-news.iru-yo.com/topic/ai-research/",
+    "https://metricgate.com/docs/ja/scoring-rules-brier/",
     "https://note.com/baken_shireibu/n/nb0568f06268c",
     "https://ai-race.jp/guide/brier-score",
-    "https://metricgate.com/docs/ja/scoring-rules-brier/",
     "https://note.com/hyena_keiba_ai/n/nf18358cc2b5c",
     "https://www.datacamp.com/ja/tutorial/likelihood-ratio",
-    "https://labex.io/ja/tutorials/probability-calibration-of-classifiers-49075",
     "https://statisticsschool.com/【汎用性抜群】尤度比検定をわかりやすく解説し/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 11
   },
   {
    "query": "forecast calibration Brier score analyst likelihood ratio base rate intelligence analysis",
    "results": [
     "https://www.theforecastingmachine.com/blog/brier-score-calibration-forecast-accuracy",
-    "https://www.metaculus.com/notebooks/43356/calibration-adjustment-analysis/",
-    "https://casrai.org/guides/brier-score",
-    "https://www.emergentmind.com/topics/brier-score",
-    "https://www.modic.app/insights/brier-score-calibration-probability-forecasts",
-    "https://www.emergentmind.com/topics/brier-score-term",
-    "https://www.mispricehq.com/articles/calibration-brier-score-prediction-markets/"
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3575184/",
+    "https://en.wikipedia.org/wiki/Brier_score",
+    "https://previsions.ai/blog/forecast-calibration-playbook",
+    "https://www.youtube.com/watch?v=BiaebXlgfNQ",
+    "https://usemindframe.com/blog/what-is-a-brier-score",
+    "https://arxiv.org/html/2510.17638v1",
+    "https://www.ultralytics.com/glossary/brier-score",
+    "https://www.cultivatelabs.com/support/forecasts/running-a-pilot/assessing-accuracy",
+    "https://www.metaculus.com/notebooks/43356/calibration-adjustment-analysis/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗）",
    "results": [
+    "https://note.com/betaitohuman/n/nd6bfb5c808e7",
     "https://note.com/baken_shireibu/n/nb0568f06268c",
-    "https://note.com/hyena_keiba_ai/n/nf18358cc2b5c",
     "https://note.com/baken_shireibu/n/n854f906649de",
+    "https://note.com/hyena_keiba_ai/n/nf18358cc2b5c",
     "https://note.com/humomo/n/n779ae769d60b",
     "https://note.com/loots/n/n972ed09358f1",
     "https://note.com/hyena_keiba_ai/n/n0f7039aa5b23",
     "https://note.com/loots/n/n1a41cd996344"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:x.com 仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗）",
@@ -1276,13 +2019,13 @@
     "https://x.com/sug100foroba/status/2035554112511848586",
     "https://x.com/BBiostatistics/status/2104361731472732579",
     "https://x.com/sug100foroba/status/2035663968426156228",
-    "https://x.com/genkuroki/status/1824982711980949585",
     "https://x.com/sug100foroba/status/2035689499783782624",
-    "https://x.com/BBiostatistics/status/2104361834837082461",
-    "https://x.com/genkuroki/status/1705947132669444461"
+    "https://x.com/genkuroki/status/1824982711980949585",
+    "https://x.com/stattan/status/2103163858143842573",
+    "https://x.com/BBiostatistics/status/2104361834837082461"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1291,74 +2034,765 @@
    "results": [
     "https://www.linkedin.com/posts/rithin-shetty_machinelearning-brierscore-probabilisticprediction-activity-7344423103332012032-7hCd",
     "https://jp.linkedin.com/pulse/case-probabilistic-forecasting-sunil-bharadwaj-cscp-cltd-dxwvf?tl=ja",
-    "https://jp.linkedin.com/pulse/understanding-probability-science-predictive-zgyhc?tl=ja",
-    "https://jp.linkedin.com/pulse/likelihood-function-probability-density-applications-mixed-alireza-zyqqe?tl=ja",
+    "https://jp.linkedin.com/posts/均-上野-a60318267_前頭前野予測更新固定仮説⑧統合理論編-accvmpfcdlpfcはどのように-activity-7480500950164611072-V0E2",
     "https://jp.linkedin.com/posts/均-上野-a60318267_頭蓋予測更新固定仮説最終統合編-頭蓋は予測更新障害を記録しているのか-activity-7485936750239072258-GGg6",
     "https://www.linkedin.com/feed/update/urn:li:activity:7477964228079833088/",
-    "https://jp.linkedin.com/posts/均-上野-a60318267_前頭前野予測更新固定仮説⑧統合理論編-accvmpfcdlpfcはどのように-activity-7480500950164611072-V0E2"
+    "https://jp.linkedin.com/pulse/likelihood-function-probability-density-applications-mixed-alireza-zyqqe?tl=ja",
+    "https://jp.linkedin.com/posts/均-上野-a60318267_前頭前野予測更新固定仮説予測更新ユニット編-c1篩骨l5尾骨は何を-activity-7481225727040847873-Ntrm"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗）",
    "results": [
-    "https://www.facebook.com/nagasaki.intermed2/photos/研究紹介mac-prognostic-score-先日紹介した武田先生の論文を深掘りしてみます-九州18病院肺mac症1165例のデータを用いて予後予測モデル/1639124184883079/",
     "https://www.facebook.com/groups/effective.altruists/posts/3421448114578188/",
+    "https://www.facebook.com/nagasaki.intermed2/photos/研究紹介mac-prognostic-score-先日紹介した武田先生の論文を深掘りしてみます-九州18病院肺mac症1165例のデータを用いて予後予測モデル/1639124184883079/",
     "https://www.facebook.com/WilliamBrier/posts/約2年に一回の定例の書き込みオリンピック開会式の中継まじアナウンサーうるさすぎだまれ/25847850231530505/",
     "https://www.facebook.com/antaa/posts/新着antaa-slide感度特異度尤度比宮崎県立宮崎病院の石井-義洋先生にantaa-slideにて感度と特異度とは-尤度比って何のスライドをシェアいただきま/2497473273889350/",
     "https://www.facebook.com/physicaltherapydiagnosis/photos/検査特性-今回は検査特性を表す用語を紹介します検査をうまく使いこなすために必要な知識として感度特異度陽性尤度比陰性尤度比陽性適中率陰性適中率があります感度sen/1136312606550498/",
     "https://www.facebook.com/ShigaResp/posts/もうちょっと賢そうに尤度比がとか検査前確率がとか言えるといいのですがまさにこれまで避けて通ってきたところなので言えませんそのため今日はうまくまとまりませんでした/515982205131541/",
-    "https://www.facebook.com/story.php/?story_fbid=761055569411082&id=100065199362205"
+    "https://www.facebook.com/taranomekaikon/videos/実験結果からの仮説です幹を切った株が先に芽吹いた理由-アデニウムは一番上の芽を優先して伸ばしす頂芽優勢ちょうがゆうせいの力を持っていますその力を幹ごと切ったこと/2030568074300351/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://metricgate.com/blogs/ja/brier-score-explained/",
+    "https://library.virginia.edu/data/articles/a-brief-on-brier-scores",
+    "https://note.com/genial_robin6007/n/nf72844ddcc06",
+    "https://science-tokyo.app.box.com/notes/2552035273217",
+    "https://note.com/united_code/n/n8d8501417255",
+    "https://doi.org/10.15017/7183617",
+    "https://saycon.co.jp/archives/neta/%E7%A2%BA%E7%8E%87%E3%83%BB%E7%B5%B1%E8%A8%88%E3%81%AE%E6%AD%B4%E5%8F%B2%E3%82%92%E7%89%A9%E8%AA%9E%E3%81%A7%E5%AD%A6%E3%81%B6%EF%BD%9C%E8%B3%AD%E3%81%91%E3%81%AE%E5%95%8F%E9%A1%8C%E3%81%8B%E3%82%89",
+    "https://k-dm.work/eval/classification/brier-score/brier-score/",
+    "https://www.ai.lab.uec.ac.jp/wp-content/uploads/2020/07/9b2c807ac1ebafefb9edbe79ba83122c.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "仮説の確率予測と採点（Brier Score・尤度比での更新・基準率から置く最初の確率・競合仮説分析・インテリジェンス分析の失敗） X 投稿",
    "results": [
-    "https://note.com/baken_shireibu/n/nb0568f06268c",
-    "https://metricgate.com/docs/ja/scoring-rules-brier/",
-    "https://ai-race.jp/guide/brier-score",
-    "https://note.com/hyena_keiba_ai/n/nf18358cc2b5c",
-    "https://www.datacamp.com/ja/tutorial/likelihood-ratio",
-    "https://labex.io/ja/tutorials/probability-calibration-of-classifiers-49075",
-    "https://statisticsschool.com/【汎用性抜群】尤度比検定をわかりやすく解説し/"
+    "https://metricgate.com/blogs/ja/brier-score-explained/",
+    "https://rde.ac/DOIx.php?id=10.5395/rde.2021.46.2.e29",
+    "https://portal.brexa-tech.jp/node/2916",
+    "https://hybrid-analysis.com/sample/796cd308d3134d021356c0db1831c089db73d03aac07d28cbe77958163c79d57/5a4ff9777ca3e1202016fbf3",
+    "https://www.note.kanekoshobo.co.jp/n/nf836d37b7f10",
+    "https://k5.net-research.jp/e/1346034/index.php",
+    "https://researchmap.jp/blogs/blog_entries/view/81030/15be77e4ecc721f14106ea4466a8222c?page_id=180291",
+    "https://www.ixcoach.com/ja/practices/base-rate-neglect/calibration-practice",
+    "https://chuo-u.repo.nii.ac.jp/records/2003344",
+    "https://note.com/baken_shireibu/n/nb0568f06268c"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "forecast calibration Brier score analyst likelihood ratio base rate intelligence analysis site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/cultivatelabs_brier-score-what-it-is-and-how-it-is-calculated-activity-7501278278868037632-isw3",
-    "https://www.linkedin.com/posts/elijahintelligence_forecasting-ai-calibration-activity-7500122909273759744-w7b8",
-    "https://in.linkedin.com/posts/pa-mohammed-arshad_datascience-dataanalytics-machinelearning-activity-6976783494072979456-wE1q",
-    "https://www.linkedin.com/posts/anthony-tung-41788657_httpslnkdinge4faysf-think-of-the-brier-activity-7331515783031808001-DiKC",
-    "https://www.linkedin.com/posts/swarnendu-bhattacharya_machinelearning-ai-forecasting-activity-7437821345729515520-s1vk",
-    "https://www.linkedin.com/posts/jayjajoo_transformers-modelcalibration-mlops-activity-7461839938955919360-tQqg",
-    "https://www.linkedin.com/posts/elijahintelligence_forecasting-brierscore-ai-activity-7491063227263430656-crG6"
+    "https://www.linkedin.com/posts/navnoorbawa_the-math-of-prediction-markets-binary-options-activity-7409600666853273600-bHHE",
+    "https://in.linkedin.com/in/rohan-ranjan-952422177",
+    "https://www.linkedin.com/posts/metaculus_announcing-market-pulse-26q2-activity-7445109422948802560-qw2z",
+    "https://www.linkedin.com/posts/applied-ai_neolab-typesafe-ai-just-came-out-of-stealth-activity-7505758123765432320-gOpP",
+    "https://www.linkedin.com/in/joy-kapadia",
+    "https://www.linkedin.com/in/sunny-luo-cmumscf",
+    "https://www.linkedin.com/in/shuaiqi-sean-huang",
+    "https://www.linkedin.com/in/ethanrkho",
+    "https://in.linkedin.com/in/sai39",
+    "https://www.linkedin.com/in/cathy-jiayinluo"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 3,
+ "new_this_run": {
+  "実例": [
+   {
+    "quote": "画像はモデルの視覚エンコーダにのみ届き、結果マップはエージェント自身が書いたプログラムで描かなければならない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Tank Troubleのケーススタディでは、短期シミュレーションによる先読みを方策に取り込む3経路を比較した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "学習済みゲーム方策における行動条件付き先読みの利用: Tank Troubleのケーススタディ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "順序入れ替え同変の選択肢スコアリングと強化学習ベースの事後学習を用い、身体性エージェントで高い結果を示した（",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "大型の視覚言語モデルに頼らず、軽量な専用モデルで文書のパースを実用的な速度で行う方向性を示す事例であり、RAGやエージェント向けの文書前処理のコストを下げる可能性がある",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、実際の長文処理性能を示す評価結果は、手元の情報には含まれていない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この結果は公開元の主張に基づくもので、クローズドモデルとの比較や評価設定、再現性は、手元の情報では確認できない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ドラフトの各層がターゲットモデルのKVキャッシュとtop-kインデクサの選択結果を再利用するため、ドラフト用のKVメモリが増えない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果は題名のとおり、コーディングエージェント側が優位だった",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そこで描画結果の映像と音声を検証側へ戻し、知覚的なループを閉じるアプローチを取る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "動画データなしで新しい編集タスクを可能にし、OpenVE-BenchとOpenVE++で最高水準の結果を報告している(",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "探索で成功した試行をプログラムへ蒸留して洗練し、シミュレーションと実世界の双方で強い結果を示した(",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "既存の評価が、Mathlibに支える理論がほぼ揃った孤立した定理文を与えるのに対し、結果を形式ライブラリへ結ぶ定義や補題の構築まで求める",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "研究面ではコンピュータ操作エージェントやロボット制御の非同期化が目立つ一方、システムプロンプトの日付が評価結果を変えるという指摘や、がん治療の質問に対するLLMの迎合傾向など、評価と安全性の信頼性を問う論文も複数出ている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "システムプロンプトに自動挿入される日付が、評価結果を左右する隠れ変数になると報告された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". In this case, it is natural for both to predict",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Therefore, the accuracy metric fails to distinguish Alice’s perfect forecast of the event’s probability from Bob’s forecast, which is extremal and not precise. The intrinsic reason of this failure is that using accuracy alone ignores prediction confidence, which is reflected in forecasted probabilities. In this example, Bob is overly confident about the outcome",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The Brier score is the mean squared error for probabilistic forecasts, hence smaller scores indicate better forecasts. It is easy to verify that Brier score separates the quality of Alice’s and Bob’s forecasts in the above example: Bob’s expected Brier score is",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Intuitively, ECE captures how much a probabilistic forecast differs from the real averaged probability, given this forecast level. A lower ECE means the forecast is more trustable, though it does not necessarily imply small forecasting loss. This difference is reflected in our LLM evaluations below, whereas an illustrative mathematical example can be found in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", we provide a concrete example to illustrate that forecasts with worse Brier scores can achieve higher market returns.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", on average, adding sources improves mean Brier score. However, the effect is heterogeneous: not only does the magnitude of the effect vary based on event category, it also does not necessarily strictly improve prediction quality, as shown in the case study in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "(i.e., the “winner”). Since market data is included in the LLM prompts – most models generally align closely with market predictions. However, across a large majority of events, LLMs consistently output more conservative probabilities. A representative example is Llama 4 Scout, shown in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Each scatter plot compares model-predicted probabilities with market-implied probabilities. Points along the diagonal indicate cases where the model’s forecast exactly matches the market’s implied probability of a",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Example 1:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Example 2:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "may sum to more than one. Our Brier score formulation remains robust to these cases because the score is always evaluated at the",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", calibration errors and Brier scores measure different aspects of forecasts. This difference can be illustrated with a simple example. Suppose there are two markets",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "We provide a simple example to prove the following fact.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "It shows that the simple strategy used in the main text is a special case of this unified framework, corresponding to the risk-neutral setting.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "U_{\\gamma}(w)=\\begin{cases}\\dfrac{w^{1-\\gamma}}{\\,1-\\gamma\\,},&0\\leq\\gamma<1,\\\\[6.0pt]",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "一方、医療分野では規制対応や安全性検証が別途必要になる点には注意がいる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "線形アテンションの側では、Gated DeltaNet-2(GDN-2)が長文脈の学習で失敗する問題が分析された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "論文は失敗の原因を、消去時の読み取り方向と変更方向の非対称性が生む非正規な消去に求めている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ゼロショット予測モデルの順位表を鵜呑みにしない根拠になる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一方で、失敗原因の切り分けや文脈設計といった「評価と設計の方法論」を問う論文も増えている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "arXivの「Context Scaling」は、実運用AIの失敗の多くが推論力不足ではなく、タスクが依存する状態と行動時に利用できる文脈とのずれから生じると論じる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "エージェントの安全性評価と失敗原因の切り分け",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「MultiNet v2.0-Gridworld」は、エージェントのベンチマークが成功率という単一指標で複数の失敗原因を混ぜてしまう問題を扱う",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "環境の誤読、仕組みの未理解、操作順序の誤り、ミスからの回復失敗を切り分ける、ランキングではなく原因帰属のための迷路環境で、原因ごとに必要な改善策が異なるという立場を取る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「DocSEAM」は、事前学習済みの視覚エンコーダーと言語モデルの間に置く軽量モジュールで、中心固定のマスク付き自己注意により隣接ページの文脈をページのトークンへ加える",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "DAGGERは、多段のワークフローで誤りが後段に伝播するため、エンドツーエンドの品質を、全構成を実際にデプロイして測らずに推定する手法である",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "がん治療に関する質問で、LLMは根拠と食い違うユーザーの信念を訂正せず肯定する「検証バイアス」を示すかを、会話形式（単発か複数ターンか）や治療の種類（根拠ある治療か代替療法か）などを組み合わせた2×2×2の要因計画で調べた",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "がん治療の質問に対するLLM応答の検証バイアス：要因配置横断研究",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "既存の自己回帰型拡散法は、注意キャッシュの範囲が限られるため遠い履歴に届かず、反復的なノイズ除去で推論負荷も大きい",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "オープンモデルが翻訳の誤りを見つけて修復する保守的な改善ループを使い、病院がローカルで動かせる小型オープンモデルの適応を狙う",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "パラメータのオープンウェイトMoEモデルErgo、IBMやPrior Labsの特化型モデルなど、オープンかつ用途特化のモデル公開が相次いだ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "エージェント型コーディング向けで、DeepSWEで",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Amazon、エージェント型コーディング向け1.1TオープンウェイトMoEモデル「Ergo」を公開",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AlibabaのQwen-Audio-3.1-Liveは、全二重で聞きながら話し、バックエンドのモデルへ作業を引き渡せるホスト型の音声サービスである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "超でもリアルタイム生成でき、ローカルで動かせる小型モデルで複雑なSVG変換を現実的にするという",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "電池劣化ダイナミクスにおける欠落機構発見のための認識対応型物理",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "道路IDが転移しないとき: 都市間での道路集合適応型軌跡復元",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ループ型モデルの自己投機的デコーディング「Floodgates」は最大",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ループ型言語モデルでは、浅いループでも複数の将来トークンを予測できることが示された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ループ型モデルは高速なマルチトークン予測器である",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "高速化の鍵は、ループ型モデルの全深度学習にある",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "LoopTitanは、ループ型MoEにおけるパラメータ再訪の効果を検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、LoopTitanが指摘する交絡要因を整理しないと、ループ型の利点の主張は過大評価になりうる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AWXは、異種LLMを群知能に着想を得たスティグマジー的シグナルで協調させるフレームワークである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AWXによるパレートフロンティアの再定義: コスト意識型マルチティア知能を備えたスウォームネイティブなエージェント・オーケストレーション",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", a live and extensible benchmark that continuously collects live real-world forecasting tasks across diverse domains. The framework decomposes forecasting into distinct stages in order to support controlled evaluations and incorporates multiple scoring metrics, capturing statistical accuracy, calibration, and economic value, in order to provide a comprehensive view of forecasts’ quality.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Together with the event extraction and context construction stages, this final step completes the",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", where we describe the more general optimization framework for betting strategies under different risk-preferences.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "This observation motivates two methodological takeaways that inform our evaluation design:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "framework to perform a systematic investigation into the emerging paradigm of LLM-as-a-Prophet. Due to the resource constraint, our experiment results in this section uses a subset of 100 events sampled uniformly from our full benchmark.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", where calibration remains stable under prompt variations and alternative probability estimation methods, and (ii)",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The reported probabilities of LLMs compress a rich decision-making process into a single number: two models may yield similar predicted probabilities and scores while relying on dramatically different reasoning processes. To address this, we open the black box and evaluate the process underlying each forecast. Specifically, we adopt an LLM-as-a-judge framework",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "to assess the soundness of reasoning along five critical dimensions: source selection, evidence extraction, reasoning synthesis, reasoning-to-prediction alignment, and recognition of prediction uncertainty. Full prompts and additional details of the evaluation framework are provided in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Morris H DeGroot and Stephen E Fienberg.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Evaluation of forecasting methods from selected stock market returns.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A Unified Framework for Utility-Maximizing Betting Strategy",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "contract. Here we generalize this idea by developing a unified framework for betting strategies in binary markets. This framework serves two purposes:",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "It shows that the simple strategy used in the main text is a special case of this unified framework, corresponding to the risk-neutral setting.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", though our framework does not rely on this interpretation.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ", i.e., to bet proportionally to one’s own probabilities, independent of the market price. Overall, this unified framework highlights how different betting strategies arise from different risk preferences. The “all-in” rule in the main text is simply the risk-neutral optimum.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "）は、標準化された部品群と関係グラフから再利用可能な医療AIエージェントを組み立てて検証する",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "学術パートナーとの共同研究では、耐性を持っていた腫瘍細胞をCAR T免疫療法に感受性化する候補薬を特定し、実験室で検証された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "浅い下書き役が、検証時に評価される深い接頭辞キャッシュを条件として、フル深度の計算を活用できるという",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "LoopTitanは、ループ型MoEにおけるパラメータ再訪の効果を検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "AWSのProject Code Confidence(Project C2)は、LLMと自動推論(数学的な論理検証)を組み合わせ、「100万回に1回」クラスのバグを見つける",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "のスラッシュコマンド、スコープを強制するエンジン、公開済みHackerOneレポートから作った「7つの質問」による検証ゲートを備える",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "目的は、予測の正しさとその誤差の推定を同時に行うことである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "マルチカメラの文脈と長期ダイナミクスを車載の計算予算内で処理し、軌道仮説の変化に応じて必要な証拠を取り出せるようにする",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一方、医療分野では規制対応や安全性検証が別途必要になる点には注意がいる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Stanfordの研究チームは、Platonic Representation Hypothesisを事実想起タスクで検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "動画生成モデルは最初のフレームと指示文からタスクを実行する動画を作る形で評価されるようになっているが、論文は、この映像内で推論する方式が記号的な代替手段より信頼できるかを検証した",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "共通するのは、エージェント時代の運用上のボトルネック(文脈の受け渡しコスト、安全性の測定、制作ワークフローの検証)に研究が移っていることだ",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "減らせると報告され、自動モードの検証・調整にも使われた",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "そこで描画結果の映像と音声を検証側へ戻し、知覚的なループを閉じるアプローチを取る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "量子機械学習を使った署名偽造検出では、ZZ特徴マップの量子カーネルと古典的な手法を組み合わせたパイプライン群を、Kaggleの公開データで検証している",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "are not directly observable. Instead, the standard approach in the applied literature is to approximate ECE via a binned empirical estimate.",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "To assess the uncertainty of the resulting point estimate, we construct a nonparametric bootstrap confidence interval (CI) at level",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ". Specifically, we form a symmetric interval around the point estimate using bootstrap resampling. A pseudo-code for our implementation is given below in",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Symmetric Nonparametric Bootstrap CI Centered at Point Estimate",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Compute point estimate",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Compute bootstrap re-estimate",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "are estimated by the sample mean and variance over",
+    "url": "https://arxiv.org/html/2510.17638v1",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "ニューラルネットワークの不確実性定量化を、統計学と機械学習の交差点として解説する入門的な論文も公開された",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "抜粋にはPDFの詳細がなく、査読や外部検証の状況は記事データからは確認できない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Z.aiのGLM-5.4は28層を2回走らせるLoop Transformerを採用し、TencentのHy4は770B級の骨格から1トークンあたり49Bだけを活性化する",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "HireWatch は、採用面接で聞いてよい質問に関する米国の雇用法を LLM が守るかを、状況的な圧力の下で測る",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "の適法・違法な質問バンクを用いており、LLM の採用現場への導入が進む中でコンプライアンス評価の空白を埋める試みである",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Nutrient Data Extraction APIは、PDF・スキャン・Office文書をスキーマ通りのJSONに変換し、各フィールドにページ・領域・一致ラベルの出典を付ける",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "TIBECGは、ECG波形の公開時に年齢や性別などの人口統計情報が漏れる問題に取り組む",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "TIBECG: ECG波形公開における誘導別の人口統計プライバシーのための時間的情報ボトルネック",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「リーク」と一括りにされるものの統計的影響は一様ではない",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Profiling Hallucinations in Frontier LLMs for Entity Linking to Medical Ontologies",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Atlassian、Alation、Bloomberg、ByteDance が既に採用しており、Gemini や Claude のような MCP アプリをホストするサードパーティ AI アシスタント経由でも、同等のネイティブ品質を保てるとされる",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "GoogleのGemini Decisions APIは、Gemini Decision 1を搭載し、テキスト・画像・音声・動画・PDFに対する最大",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "数学の証明は Lean による形式検証を伴い、ERNIE Evolve は「検証済みの改善のみ採用」という方針を取っている",
+    "url": "https://ai-news.iru-yo.com/topic/ai-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 4,
  "first_researched_at": "2026-11-09T07:05:04.425346+00:00"
 }

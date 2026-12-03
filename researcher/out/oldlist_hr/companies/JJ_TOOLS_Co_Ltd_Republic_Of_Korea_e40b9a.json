@@ -1,0 +1,554 @@
+{
+ "name": "JJ TOOLS Co.,Ltd. Republic Of Korea",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T08:08:52.381836+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lmtmag.com/jjtools",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/JJtools.global/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jjtools.co.kr/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/81144/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.koba.or.jp/_pdf/2026%E9%A7%90%E6%97%A5%E9%9F%93%E5%9B%BD%E4%BC%81%E6%A5%AD%E5%90%8D%E7%B0%BF.pdf?v=20260511",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jjtools.co.kr/jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jjtools.co.kr/en/company/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/JJtools.global/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lmtmag.com/jjtools",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lmtmag.com/jjtools",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.grinding.com/en/news-media/media-library/case-studies/je-precision-tool-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.paperlessparts.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lmtmag.com/jjtools",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ontargettooling.com/jj-tool/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kedglobal.com/private-equity/newsView/ked202411270007",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "JJ TOOLS Republic Of Korea",
+   "results": [
+    "https://www.jjtools.co.kr/en",
+    "https://www.jjtools.co.kr/en/products",
+    "https://www.facebook.com/JJtools.global/",
+    "https://lmtmag.com/jjtools",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/",
+    "https://ktnstools.com/2026/10/12/jj-tools-overview/",
+    "https://www.komachine.com/en/companies/jjtools"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社JJ TOOLS Republic Of Korea",
+   "results": [
+    "https://www.jjtools.co.kr/en/products",
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://lmtmag.com/jjtools",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://www.facebook.com/JJtools.global/",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/en/pr/corporate-video?tpf=board/view&board_code=9&code=844",
+    "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "https://www.jjtools.co.kr/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea 株式会社",
+   "results": [
+    "https://www.youtube.com/channel/UCsACbzdCMjdHStgc4_1MdCQ",
+    "https://lmtmag.com/jjtools",
+    "https://www.jjtools.co.kr/en/products",
+    "https://www.facebook.com/JJtools.global/",
+    "https://ontargettooling.com/jj-tool/",
+    "https://tri-gemini.com/cuttingtools/",
+    "https://hemanttools.co.in/jjtools.html",
+    "https://www.jjtools.co.kr/en",
+    "https://www.jjtools.co.kr/en/company/company-overview",
+    "https://www.komachine.com/en/companies/jjtools"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＪＪ　ＴＯＯＬＳ　Ｒｅｐｕｂｌｉｃ　Ｏｆ　Ｋｏｒｅａ",
+   "results": [
+    "https://www.jjtools.co.kr/en/products",
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://lmtmag.com/jjtools",
+    "https://www.facebook.com/JJtools.global/",
+    "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/en/company/company-history",
+    "https://www.jjtools.co.kr/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "JJTOOLSRepublicOfKorea",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.jjtools.co.kr/en",
+    "https://lmtmag.com/jjtools",
+    "https://www.facebook.com/JJtools.global/",
+    "https://tri-gemini.com/cuttingtools/",
+    "https://ontargettooling.com/jj-tool/",
+    "https://jjinternationalkorea.github.io/",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.youtube.com/@JJTOOLS"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea Japan",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.jjtools.co.kr/en/company/company-overview",
+    "https://www.facebook.com/JJtools.global/",
+    "https://lmtmag.com/jjtools",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/en/pr/corporate-video?tpf=board/view&board_code=9&code=844",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://ktnstools.com/brands/",
+    "https://www.jjtools.co.kr/en/products"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea 日本",
+   "results": [
+    "https://lmtmag.com/jjtools",
+    "https://www.facebook.com/JJtools.global/",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/en",
+    "https://tri-gemini.com/cuttingtools/",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://hemanttools.co.in/jjtools.html",
+    "https://karyaterusbersama.com/katalog/JJ/JJ_Catalogue.pdf",
+    "https://www.jjtools.co.kr/jp/products",
+    "https://mono.ipros.com/product/detail/2001505530/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea K.K.",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://lmtmag.com/jjtools",
+    "https://www.facebook.com/JJtools.global/",
+    "https://www.jjtools.co.kr/en/company/company-history",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/en/pr/corporate-video?tpf=board/view&board_code=9&code=844",
+    "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "https://www.jjtools.co.kr/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea 日本 導入",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://lmtmag.com/jjtools",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.facebook.com/JJtools.global/",
+    "https://www.jjtools.co.kr/en/company/company-history",
+    "https://www.jjtools.co.kr/en/pr/corporate-video?tpf=board/view&board_code=9&code=844",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://www.edmsalesinc.com/wp-content/uploads/2024/05/2024-JJTOOLS-Catalog.pdf",
+    "https://www.jjtools.co.kr/jp/pr/corporate-video?tpf=board/view&board_code=57&code=859",
+    "https://www.jjtools.co.kr/jp/cs/catalogue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jjtools.co.kr/jp",
+    "https://metoree.com/companies/81144/distributors/",
+    "https://www.koba.or.jp/_pdf/2026%E9%A7%90%E6%97%A5%E9%9F%93%E5%9B%BD%E4%BC%81%E6%A5%AD%E5%90%8D%E7%B0%BF.pdf?v=20260511",
+    "https://www.jjtools.co.kr/jp/products",
+    "https://www.facebook.com/JJtools.global/",
+    "https://www.jjtools.co.kr/en",
+    "https://www.koba.or.jp/_pdf/2025%E9%A7%90%E6%97%A5%E9%9F%93%E5%9B%BD%E4%BC%81%E6%A5%AD%E5%90%8D%E7%B0%BF.pdf",
+    "https://www.meti.go.jp/meti_lib/report/2023FY/000224.pdf",
+    "https://jp.linkedin.com/in/odani-hideyuki-7513243",
+    "https://ja.wikipedia.org/wiki/秦英之"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea Japan",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.jjtools.co.kr/en/company/company-overview",
+    "https://www.facebook.com/JJtools.global/",
+    "https://lmtmag.com/jjtools",
+    "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://tri-gemini.com/cuttingtools/",
+    "https://www.jjtools.co.kr/en/products",
+    "http://www.jjtools.com/products_list/68/149/1.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea manufacturing customer case study",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://lmtmag.com/jjtools",
+    "https://www.grinding.com/en/news-media/media-library/case-studies/je-precision-tool-case-study/",
+    "https://www.paperlessparts.com/case-studies/",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://markforged.com/resources/case-studies",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.jrautomation.com/resources/casestudy",
+    "https://www.jjtools.co.kr/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea white label OR reseller OR partner program",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "https://lmtmag.com/jjtools",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/en/company/company-history",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://www.facebook.com/JJtools.global/",
+    "https://tri-gemini.com/cuttingtools/",
+    "https://online-prnews.com/news/featured-news/company-in-sale"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea founded funding employees revenue",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote",
+    "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "https://www.kedglobal.com/private-equity/newsView/ked202411270007",
+    "https://lmtmag.com/jjtools",
+    "https://ontargettooling.com/jj-tool/",
+    "https://www.jjtools.co.kr/en/company/company-history",
+    "https://pitchbook.com/profiles/company/514975-24",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.emis.com/php/company-profile/KR/Jj_Tools_Co_Ltd_en_13833211.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:note.com JJ TOOLS Republic Of Korea",
+   "results": [
+    "https://note.com/curon154/n/n165b3b9c3468?hl=en",
+    "https://note.com/kc_tmn/n/n5975dbaee433?hl=en",
+    "https://note.com/kc_tmn/n/na2b097e58cee?hl=en",
+    "https://note.com/nn1112/n/na49726888073",
+    "https://note.com/cute_godwit615/n/neb26af6f0b44?hl=ko",
+    "https://note.com/tnnmyc1556/n/n630d10503d8c",
+    "https://note.com/tag/渡部海",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/mikannohako/n/ne6030a72ee12?hl=en",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:x.com JJ TOOLS Republic Of Korea",
+   "results": [
+    "https://x.com/SMEDANGov/reposts",
+    "https://x.com/hilaryhanahoe",
+    "https://x.com/WTODGAZEVEDO",
+    "https://x.com/TheAPONews",
+    "https://x.com/EAFCconcepts/status/2059758451967058408",
+    "https://x.com/EUdelChina",
+    "https://x.com/FORUM8_World",
+    "https://x.com/KasimKashgar",
+    "https://x.com/shaaka777",
+    "https://x.com/Kiki__image/status/2121868349198221650"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "site:linkedin.com JJ TOOLS Republic Of Korea",
+   "results": [
+    "https://www.linkedin.com/in/jj-kang",
+    "https://www.linkedin.com/in/jung-joo-jj-hwang-ph-d-4330a48",
+    "https://www.linkedin.com/in/jaejunpark",
+    "https://www.linkedin.com/in/jjoh",
+    "https://www.linkedin.com/posts/gijsvanwulfen_globalinnovationindex-gii2026-innovationeffectiveness-activity-7510675180315258882-v6Xa",
+    "https://kr.linkedin.com/in/syang21/en",
+    "https://www.linkedin.com/company/johnson-&-johnson",
+    "https://www.linkedin.com/in/john-jj-thompson-99789862",
+    "https://www.linkedin.com/in/hyunchul-ko-b1096b9",
+    "https://www.linkedin.com/in/jungyeon-j-j-jang-phd-pe-5b439689"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:facebook.com JJ TOOLS Republic Of Korea",
+   "results": [
+    "https://www.facebook.com/KoreaDefenseBlog/posts/dx-korea-2022-part-1-firepower-demonstrationrepublic-of-korea-army-held-a-public/5344928908938786/",
+    "https://www.facebook.com/Eighth.Army.Korea/posts/help-is-on-the-way-soldiers-assigned-to-the-168th-multifunctional-medical-battal/1537565281733216/",
+    "https://www.facebook.com/HackensackFire/posts/hfd-updatechief-rosazza-and-the-4th-platoon-welcomed-a-delegation-from-the-gyeon/1528188716009178/",
+    "https://www.facebook.com/TheNationThailand/posts/thailand-and-south-korea-are-deepening-their-historical-alliance-as-prime-minist/1536850841801578/",
+    "https://www.facebook.com/fox26houston/posts/about-300-community-members-gathered-at-georgia-national-cemetery-in-cherokee-co/1651792753655182/",
+    "https://www.facebook.com/techtimespage/posts/north-korea-has-issued-a-conditional-warning-over-south-koreas-role-in-a-us-led/1077769288392142/",
+    "https://www.facebook.com/philippineskoica/posts/koica-joins-the-korean-embassy-in-davao-city-visit-the-korea-international-coope/731616469156438/",
+    "https://www.facebook.com/ccdcoe/posts/%EF%B8%8Fapex-2024-allied-power-exercise-has-successfully-concluded-in-seoul-republic-of/533029559223014/",
+    "https://www.facebook.com/2IDKorea/videos/2017-air-assault-school-mtt-in-korea/1884455384921947/",
+    "https://www.facebook.com/boitelo.rabele/posts/government-of-lesotho-recieved-a-donation-of-6-tractors-from-korean-republic-and/7486842024739198/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea note 社長",
+   "results": [
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://lmtmag.com/jjtools",
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.facebook.com/JJtools.global/",
+    "https://www.jjtools.co.kr/en/company/company-history",
+    "https://tri-gemini.com/cuttingtools/",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://www.koreatimes.co.kr/business/banking-finance/20241127/blackstone-acquires-korean-industrial-cutting-tools-maker-jj-tools",
+    "https://www.jjtools.co.kr/en/company/company-overview",
+    "https://www.jjtools.co.kr/en/company/ceo-greetings"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "JJ TOOLS Republic Of Korea X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=ng4CzLOPjbQ",
+    "https://www.blackstone.com/news/press/blackstone-announces-majority-investment-in-jj-tools-a-leading-korean-manufacturer-of-industrial-cutting-tools/",
+    "https://www.youtube.com/@JJTOOLS",
+    "https://www.facebook.com/JJtools.global/",
+    "https://www.jjtools.co.kr/en/pr/corporate-video?tpf=board/view&board_code=9&code=844",
+    "https://www.jjtools.co.kr/en",
+    "https://lmtmag.com/jjtools",
+    "https://www.stblaw.com/blackstone-makes-a-majority-investment-in-jj-tools/",
+    "https://tri-gemini.com/cuttingtools/",
+    "https://www.jjtools.co.kr/en/products"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

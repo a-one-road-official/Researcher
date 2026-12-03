@@ -466,7 +466,7 @@
 - 延べ・二重計上・重複に触れた引用のある品目：0件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：7件／数字のある品目 17件（41%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - www.tctmagazine.com と s23.q4cdn.com：品目の重なり 1/1（100%）
-  - investor.3dsystems.com と www.tctmagazine.com：品目の重なり 1/1（100%）
+  - www.tctmagazine.com と investor.3dsystems.com：品目の重なり 1/1（100%）
   - investor.3dsystems.com と s23.q4cdn.com：品目の重なり 1/1（100%）
   - www.cleantechlithuania.lt と www.tctmagazine.com：品目の重なり 0/2（0%）
   - www.cleantechlithuania.lt と s23.q4cdn.com：品目の重なり 0/2（0%）

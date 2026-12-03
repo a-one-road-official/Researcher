@@ -8,9 +8,33 @@
  ],
  "context": "数字の点検",
  "kind": "market",
- "researched_at": "2026-12-01T14:46:37.490578+00:00",
+ "researched_at": "2026-12-03T07:41:11.257621+00:00",
  "evidence": {
   "突き合わせ・推定": [
+   {
+    "quote": "社内の概況説明であれば小数点以下1桁、数値を照合する計算表なら2桁以上を残すなど、用途によって適切な精度は異なります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "仮説を立て、データで検証する思考を身に付ける",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "目標値から必要な年率を逆算する使い方もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "社内の概況説明であれば小数点以下1桁、数値を照合する計算表なら2桁以上を残すなど、用途によって適切な精度は異なります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
@@ -103,6 +127,30 @@
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "決算期の変更や年度途中のデータがある場合は、比較条件も先に確認してください",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "年度の途中で事業を開始した場合や、決算期を変更した場合は、年度数だけで単純に数えないようにします",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "分析期間の端に特殊要因がないか、元データと決算情報を確かめることが欠かせません",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業ごとに決算期や会計基準、事業構成が異なると、同じ「売上高」でも比較条件が完全には一致しない場合があります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "決算期の変更や年度途中のデータがある場合は、比較条件も先に確認してください",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
@@ -224,7 +272,267 @@
     "first_seen": "2026-11-09"
    }
   ],
+  "手順・やり方": [
+   {
+    "quote": "【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説｜グロービス経営大学院 ナノ単科",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "単純に期間全体の増加率を年数で割る方法や、各年の成長率を足して平均する方法とは異なります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "期末から期末までの実日数を基準に年数を算出する方法もありますが、社内資料や外部資料で計算ルールを統一することが先決です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Excel・スプレッドシートでCAGRを求める方法",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "年度のセルを使わず、経過年数を別セルに入力する方法もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、年度から期間を自動計算する式と、年数を手入力する方法を同じ表の中で混在させると、更新漏れが起こりやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "管理方法を決め、表に注記しておくことが大切です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "複数年の年次成長率が手元にある場合は、各年の成長率を成長倍率に直して幾何平均を計算する方法もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "また、期間全体の増加率を年数で割る方法も、CAGRとは異なります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "事業計画では、過去のCAGRを将来の売上予測の参考にする方法があります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "目標値から必要な年率を逆算する使い方もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "最初に売上が立った年度を起点にする方法はありますが、その場合は分析期間が短くなり、事業開始時からの成長をそのまま示すものではありません",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "社内で定期的に使う計算表なら、計算式とデータの更新手順を共有し、担当者が変わっても同じ基準で再計算できる状態にしておくことが大切です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会話型AI演習では、「何を、何のために学びたいのか」という目的をしっかりと整理できた点が良かったです",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説｜グロービス経営大学院 ナノ単科",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "単純に期間全体の増加率を年数で割る方法や、各年の成長率を足して平均する方法とは異なります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "期末から期末までの実日数を基準に年数を算出する方法もありますが、社内資料や外部資料で計算ルールを統一することが先決です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Excel・スプレッドシートでCAGRを求める方法",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "年度のセルを使わず、経過年数を別セルに入力する方法もあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし、年度から期間を自動計算する式と、年数を手入力する方法を同じ表の中で混在させると、更新漏れが起こりやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "管理方法を決め、表に注記しておくことが大切です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "複数年の年次成長率が手元にある場合は、各年の成長率を成長倍率に直して幾何平均を計算する方法もあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "また、期間全体の増加率を年数で割る方法も、CAGRとは異なります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "事業計画では、過去のCAGRを将来の売上予測の参考にする方法があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "目標値から必要な年率を逆算する使い方もあります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "最初に売上が立った年度を起点にする方法はありますが、その場合は分析期間が短くなり、事業開始時からの成長をそのまま示すものではありません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "社内で定期的に使う計算表なら、計算式とデータの更新手順を共有し、担当者が変わっても同じ基準で再計算できる状態にしておくことが大切です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2. CAGR（年平均成長率）の計算方法、エクセル計算式、自動計算シート",
+    "url": "https://finance.logmi.jp/articles/380543",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "この場合、CAGRを計算するには、次のステップを踏みます",
+    "url": "https://finance.logmi.jp/articles/380543",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ここまでCAGRの算出方法について紹介しましたが、順を追って上の計算をするのは面倒です",
+    "url": "https://finance.logmi.jp/articles/380543",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "3-1. 経営戦略における活用方法",
+    "url": "https://finance.logmi.jp/articles/380543",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "【QAあり】コロンビア・ワークス、27年12月期にファンド型開発比率40％を見据える 豊富な不動産タイプで付加価値を最適化｜2025年9月14日開催 ログミー IR Meet 2025秋 第2部・コロンビア・ワークス株式会社より",
+    "url": "https://finance.logmi.jp/articles/380543",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "失敗・落とし穴": [
+   {
+    "quote": "対象期間をあいまいにしたまま式へ進むと、年数を誤りやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "年数の数え方は、CAGRで間違いが生じやすいポイントです",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "その場合、数式の末尾にさらに「×100」を加えると、表示が100倍になるため注意してください",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "複数の事業や指標で計算する場合は、式の参照先を列見出しと照らし合わせると誤りを減らせます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "反対に0.1067と表示されたままでも計算自体が間違いとは限らず、単に表示形式が一般形式になっている可能性があります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、年ごとの比率の扱いには注意が必要です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "初期値または最終値がマイナスの場合も、一般的なCAGRの解釈には注意が必要です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "値が想定と合わないときは、数字の入力だけでなく、期間の端点や年度の定義に誤りがないか見直してください",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "対象期間をあいまいにしたまま式へ進むと、年数を誤りやすくなります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
@@ -329,6 +637,96 @@
    }
   ],
   "実例": [
+   {
+    "quote": "基本式だけでなく、年数の数え方、具体的な計算例、Excelやスプレッドシートに入力する式、結果の読み方まで順に確認しましょう",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "使える場面と限界を知っておけば、計算結果を誤解せず、事業計画や業績比較に生かせます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "計算結果が妥当かを確かめるには、求めたCAGRを使って初期値を複利で増やし、最終値に戻るかを確認します",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、報告書や比較表で期間の定義が異なると結果の解釈も変わるため、開始日と終了日を明記しておくと安心です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "計算式が正しくても、期間設定が不適切なら比較結果は誤解を招きます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "たとえば初期値が100、最終値が80、期間が2年なら、計算結果は約マイナス10.56％です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "式の計算結果をパーセンテージ表示にすれば、CAGRが割合で表示されます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "べき乗の記号を使って書くなら「=(B6/B2)^(1/(A6-A2))-1」でも同じ結果になります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "データ形式を整えてから式を入力し、計算結果がエラーになったときは、初期値・最終値・期間の各セルが数値として認識されているか確認しましょう",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "式に直接数値を埋め込むより、セル参照を使うほうが、数値を更新したときに結果も自動で変わり、他の期間にも使い回しやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果のセルを選び、表示形式をパーセンテージに変更します",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表示が10.67％となれば、前述の条件での計算結果と整合します",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "POWER関数、べき乗記号、RRI関数のどれを使っても、正の初期値・最終値と同じ期間を指定すれば、基本的に同じ結果になります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "売上高のCAGRと利益のCAGRを混同せず、どの数値を使った結果なのか明記しましょう",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "しかし、その結果は条件を固定した単純なシミュレーションです",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "基本式だけでなく、年数の数え方、具体的な計算例、Excelやスプレッドシートに入力する式、結果の読み方まで順に確認しましょう",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
@@ -491,128 +889,6 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説｜グロービス経営大学院 ナノ単科",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "単純に期間全体の増加率を年数で割る方法や、各年の成長率を足して平均する方法とは異なります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "期末から期末までの実日数を基準に年数を算出する方法もありますが、社内資料や外部資料で計算ルールを統一することが先決です",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Excel・スプレッドシートでCAGRを求める方法",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "年度のセルを使わず、経過年数を別セルに入力する方法もあります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし、年度から期間を自動計算する式と、年数を手入力する方法を同じ表の中で混在させると、更新漏れが起こりやすくなります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "管理方法を決め、表に注記しておくことが大切です",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "複数年の年次成長率が手元にある場合は、各年の成長率を成長倍率に直して幾何平均を計算する方法もあります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "また、期間全体の増加率を年数で割る方法も、CAGRとは異なります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "事業計画では、過去のCAGRを将来の売上予測の参考にする方法があります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "目標値から必要な年率を逆算する使い方もあります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "最初に売上が立った年度を起点にする方法はありますが、その場合は分析期間が短くなり、事業開始時からの成長をそのまま示すものではありません",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "社内で定期的に使う計算表なら、計算式とデータの更新手順を共有し、担当者が変わっても同じ基準で再計算できる状態にしておくことが大切です",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/688",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2. CAGR（年平均成長率）の計算方法、エクセル計算式、自動計算シート",
-    "url": "https://finance.logmi.jp/articles/380543",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "この場合、CAGRを計算するには、次のステップを踏みます",
-    "url": "https://finance.logmi.jp/articles/380543",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ここまでCAGRの算出方法について紹介しましたが、順を追って上の計算をするのは面倒です",
-    "url": "https://finance.logmi.jp/articles/380543",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "3-1. 経営戦略における活用方法",
-    "url": "https://finance.logmi.jp/articles/380543",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "【QAあり】コロンビア・ワークス、27年12月期にファンド型開発比率40％を見据える 豊富な不動産タイプで付加価値を最適化｜2025年9月14日開催 ログミー IR Meet 2025秋 第2部・コロンビア・ワークス株式会社より",
-    "url": "https://finance.logmi.jp/articles/380543",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
@@ -624,12 +900,17 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/susuki051424/n/n63371b5b1677",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/legal_macaw9792/n/n72a2469b8ead",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/susuki051424/n/n63371b5b1677",
+    "url": "https://note.com/susuki051424/n/n13a8ed4edbc3",
     "status": "ok",
     "method": "http"
    },
@@ -644,32 +925,27 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/golden_inago/n/n6652111d49c8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://biz.moneyforward.com/erp/basic/3250/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/311",
+    "url": "https://support.microsoft.com/ja-jp/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.issoh.co.jp/column/details/9789/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://finikit.com/ja/articles/guides/cagr-calculator.html",
+    "url": "https://expact.jp/cagr_cmgr/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://otemachiprep.com/glossary/cagr/",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/478",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kokonoe_cluture/n/n1ecf54b9a58d",
     "status": "ok",
     "method": "http"
    },
@@ -679,7 +955,52 @@
     "method": "http"
    },
    {
-    "url": "https://media.finchjapan.co.jp/technology/8068/",
+    "url": "https://www.mjs.co.jp/topics/keieisense/20240913/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.logmi.jp/articles/380543",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kaonavi.jp/dictionary/cagr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/311",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finikit.com/ja/articles/guides/cagr-calculator.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kuroco.team/blog-data-cagr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.issoh.co.jp/column/details/9789/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://otemachiprep.com/glossary/cagr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kabugraph.com/articles/cagr",
     "status": "ok",
     "method": "http"
    },
@@ -689,28 +1010,28 @@
     "method": "http"
    },
    {
-    "url": "https://ryanoconnellfinance.com/annualized-return/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.wallstreetprep.com/knowledge/cagr-compound-annual-growth-rate/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://calculatecagr.com/guides/how-to-calculate-cagr/",
+    "url": "https://vantainsights.com/insights/what-is-cagr",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://clfi.co.uk/resources/compound-annual-growth-rate-cagr-formula-and-how-to-calculate-clfi/",
+    "url": "https://www.icicidirect.com/calculators/cagr-calculator",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.numberanalytics.com/blog/ultimate-cagr-guide-business-growth",
-    "status": "http_403",
+    "url": "https://www.sharesight.com/blog/compound-annual-growth-rate-cagr/",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -720,15 +1041,15 @@
    "query": "掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り） site:note.com",
    "results": [
     "https://note.com/investor_kaeru/n/n2beba6ad11a0",
-    "https://note.com/legal_macaw9792/n/n72a2469b8ead",
     "https://note.com/susuki051424/n/n63371b5b1677",
+    "https://note.com/legal_macaw9792/n/n72a2469b8ead",
+    "https://note.com/susuki051424/n/n13a8ed4edbc3",
     "https://note.com/nimu_money/n/nbc4d3c653a87",
     "https://note.com/akanekofuku/n/n3992804389d6",
-    "https://note.com/golden_inago/n/n6652111d49c8",
-    "https://note.com/susuki051424/n/n13a8ed4edbc3"
+    "https://note.com/ainakota/n/n88bb1b23d355"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -736,66 +1057,92 @@
    "query": "掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り） note",
    "results": [
     "https://biz.moneyforward.com/erp/basic/3250/",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/311",
-    "https://www.issoh.co.jp/column/details/9789/",
-    "https://finikit.com/ja/articles/guides/cagr-calculator.html",
-    "https://otemachiprep.com/glossary/cagr/",
+    "https://support.microsoft.com/ja-jp/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
+    "https://expact.jp/cagr_cmgr/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/478",
+    "https://note.com/kokonoe_cluture/n/n1ecf54b9a58d",
     "https://smbiz.asahi.com/article/14718629",
-    "https://kabugraph.com/articles/cagr"
+    "https://www.kaonavi.jp/dictionary/cagr/",
+    "https://numtr.jp/20221001/",
+    "https://finance.logmi.jp/articles/380543",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/311"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://biz.moneyforward.com/erp/basic/3250/",
+    "https://smbiz.asahi.com/article/14718629",
+    "https://www.mjs.co.jp/topics/keieisense/20240913/",
+    "https://support.microsoft.com/ja-jp/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
+    "https://finance.logmi.jp/articles/380543",
+    "https://www.kaonavi.jp/dictionary/cagr/",
+    "https://www.youtube.com/watch?v=hMHSCVlquMw",
+    "https://expact.jp/cagr_cmgr/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/311"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
   },
   {
    "query": "掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り） 事例",
    "results": [
-    "https://nano.globis.ac.jp/r/digital-glossary/article/311",
     "https://biz.moneyforward.com/erp/basic/3250/",
-    "https://finikit.com/ja/articles/guides/cagr-calculator.html",
-    "https://www.issoh.co.jp/column/details/9789/",
+    "https://www.mjs.co.jp/topics/keieisense/20240913/",
     "https://smbiz.asahi.com/article/14718629",
-    "https://otemachiprep.com/glossary/cagr/",
-    "https://www.finchjapan.co.jp/technology/8068/"
+    "https://support.microsoft.com/ja-jp/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
+    "https://finance.logmi.jp/articles/380543",
+    "https://www.kaonavi.jp/dictionary/cagr/",
+    "https://www.youtube.com/watch?v=hMHSCVlquMw",
+    "https://kuroco.team/blog-data-cagr/",
+    "https://expact.jp/cagr_cmgr/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/311"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "how to verify reported CAGR annual growth rate calculation method endpoints",
    "results": [
     "https://www.investopedia.com/terms/c/cagr.asp",
-    "https://ryanoconnellfinance.com/annualized-return/",
     "https://www.wallstreetprep.com/knowledge/cagr-compound-annual-growth-rate/",
-    "https://calculatecagr.com/guides/how-to-calculate-cagr/",
-    "https://clfi.co.uk/resources/compound-annual-growth-rate-cagr-formula-and-how-to-calculate-clfi/",
-    "https://www.numberanalytics.com/blog/ultimate-cagr-guide-business-growth",
-    "https://www.gigacalculator.com/articles/cagr-compound-annual-growth-rate/"
+    "https://vantainsights.com/insights/what-is-cagr",
+    "https://www.icicidirect.com/calculators/cagr-calculator",
+    "https://support.microsoft.com/en-us/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
+    "https://www.sharesight.com/blog/compound-annual-growth-rate-cagr/",
+    "https://en.wikipedia.org/wiki/Compound_annual_growth_rate",
+    "https://www.linuxunplugged.com/cagr-calculation",
+    "https://ryanoconnellfinance.com/annualized-return/",
+    "https://clfi.co.uk/resources/compound-annual-growth-rate-cagr-formula-and-how-to-calculate-clfi/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "site:note.com 掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り）",
    "results": [
     "https://note.com/investor_kaeru/n/n2beba6ad11a0",
-    "https://note.com/sayosuke_note/n/n3e8a4425f586",
-    "https://note.com/ai_datamimi/n/ndb66cfb9d566",
     "https://note.com/ainakota/n/n88bb1b23d355",
+    "https://note.com/ai_datamimi/n/ndb66cfb9d566",
     "https://note.com/legal_macaw9792/n/n72a2469b8ead",
-    "https://note.com/time_mach_effect/n/ne6b0f178b122",
-    "https://note.com/akanekofuku/n/n3992804389d6"
+    "https://note.com/akanekofuku/n/n3992804389d6",
+    "https://note.com/yumekanarie_fp/n/n9efcc25334d4",
+    "https://note.com/umaki11/n/n4cb117f975d1"
    ],
    "engines": [
     "ddgs:google"
@@ -808,10 +1155,10 @@
     "https://x.com/motohake/status/2091660216421229043",
     "https://x.com/edinetdb/status/2028311894671729045",
     "https://x.com/Sakimono_Taro/status/2108106940081463557",
-    "https://x.com/shinano_suzuki/status/2049119478433358055",
-    "https://x.com/mom_toshi/status/2086727450432782537",
     "https://x.com/grok/status/2074288214286733524",
-    "https://x.com/atsumaro1/status/2116512683570688335"
+    "https://x.com/b7xcxAQxOaCOAxl/status/2033184021224784277",
+    "https://x.com/mom_toshi/status/2086727450432782537",
+    "https://x.com/atsumaro1/status/2127396829130313981"
    ],
    "engines": [
     "ddgs:google"
@@ -824,8 +1171,8 @@
     "https://jp.linkedin.com/pulse/decoding-cagr-compound-annual-growth-rate-vital-tool-pharma-chatha?tl=ja",
     "https://jp.linkedin.com/pulse/what-cagr-your-business-nishchit-shetty?tl=ja",
     "https://jp.linkedin.com/learning/next-level-excel-for-finance-modeling-dashboards-copilot/28264024",
-    "https://jp.linkedin.com/pulse/understanding-growth-rates-cagr-vs-aagr-which-right-magdy-cpa-0upmf?tl=ja",
     "https://www.linkedin.com/pulse/2026-2033年の車載チューナー市場における正確な収益予測成長要因制約トレンド機会に-6aw0e/",
+    "https://jp.linkedin.com/pulse/understanding-growth-rates-cagr-vs-aagr-which-right-magdy-cpa-0upmf?tl=ja",
     "https://jp.linkedin.com/pulse/自動車中央制御モジュール業界の成長予測2026年から2033年までの年平均成長率cagrは59と予測されています-auranovac-klm8e",
     "https://jp.linkedin.com/pulse/収益性の評価2026年から2033年にかけての年平均成長率cagr5の見込みを踏まえた接着剤アクセラレ-7502999727815249920-9cnke"
    ],
@@ -838,15 +1185,15 @@
    "query": "site:facebook.com 掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り）",
    "results": [
     "https://www.facebook.com/excelhk/posts/cagr年平均成長率を求めるエクセルを使った計算式httpsoffice-hackcomexcelcagrexcel-でのcagr年平均成長率の計算式やcagr/4374205746023373/",
-    "https://www.facebook.com/folio.sec/photos/実績公開-2025年10月のroboproおまかせ投資の実績を公開しましたリリース来および期間別パフォーマンス掲載表参照各パフォーマンスデータはexcel形式で/1338151668107913/",
     "https://www.facebook.com/folio.sec/photos/実績公開2025年5月のroboproおまかせ投資の実績を公開しましたリリース来および期間別パフォーマンス掲載図参照各パフォーマンスデータはexcel形式でダウ/1209666687623079/",
+    "https://www.facebook.com/folio.sec/photos/実績公開-2025年10月のroboproおまかせ投資の実績を公開しましたリリース来および期間別パフォーマンス掲載表参照各パフォーマンスデータはexcel形式で/1338151668107913/",
     "https://www.facebook.com/ypfinance/photos/cagrirr和xirr是什麼-你一定得會的年化報酬率三大計算方式要比較投資效益的方法有很多種許多人通常以最終資產投入的本金為計算方式然而這種直覺方法存在盲點想/666651285466082/",
     "https://www.facebook.com/lenzandcompany/videos/掲示されていて良いですねは本当に称賛/1404060661851141/",
-    "https://www.facebook.com/GreenHornFans/posts/早上在如何用excel計算年化報酬率一文的留言中很多朋友都提到irr與xirr的確早上那篇文章中的算法講的是說假如你知道一支基金一支etf或是某個投資組合的多個/954033196530081/",
+    "https://www.facebook.com/FinancePhDHavingChien/photos/understandatonce-秒懂股息成長-秒懂系列-cagr-compound-annual-growth-rate我記得我在和學生討論投資方法時曾有提到/122164983272182708/",
     "https://www.facebook.com/kashikoiunyo/photos/複利効果の威力と資産形成のコツ一般的に世界の株式に分散投資した場合長期的には年率5前後のリターンが期待できると言われています年率5というと短期ではあまりリターン/980430985830086/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -854,53 +1201,352 @@
    "query": "掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り） note 社長",
    "results": [
     "https://biz.moneyforward.com/erp/basic/3250/",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/311",
-    "https://www.issoh.co.jp/column/details/9789/",
-    "https://finikit.com/ja/articles/guides/cagr-calculator.html",
-    "https://otemachiprep.com/glossary/cagr/",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/478",
-    "https://expact.jp/cagr_cmgr/"
+    "https://support.microsoft.com/ja-jp/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
+    "https://expact.jp/cagr_cmgr/",
+    "https://smbiz.asahi.com/article/14718629",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "https://finance.logmi.jp/articles/380543",
+    "https://www.kaonavi.jp/dictionary/cagr/",
+    "https://zaimani.com/financial-indicators/compound-average-growth-ratio/",
+    "https://numtr.jp/20221001/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/311"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "掲載された年率・CAGRの算出方法の確かめ方（端点の複利・平均・回帰・期間の区切り） X 投稿",
    "results": [
-    "https://www.issoh.co.jp/column/details/9789/",
     "https://biz.moneyforward.com/erp/basic/3250/",
-    "https://nano.globis.ac.jp/r/digital-glossary/article/311",
-    "https://finikit.com/ja/articles/guides/cagr-calculator.html",
+    "https://support.microsoft.com/ja-jp/excel/calculate-a-compound-annual-growth-rate-cagr-in-excel",
+    "https://www.kaonavi.jp/dictionary/cagr/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/688",
+    "https://zaimani.com/financial-indicators/compound-average-growth-ratio/",
+    "https://www.12manage.com/methods_cagr_ja.html",
     "https://smbiz.asahi.com/article/14718629",
-    "https://otemachiprep.com/glossary/cagr/",
-    "https://www.finchjapan.co.jp/technology/8068/"
+    "https://expact.jp/cagr_cmgr/",
+    "https://will-links.jp/cagr/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/311"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "how to verify reported CAGR annual growth rate calculation method endpoints site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/learning/creating-growth-projections-for-your-business/calculating-cagr-compound-annual-growth-rate",
-    "https://www.linkedin.com/pulse/how-calculate-compound-annual-growth-rate-cagr-guide-sheikhani-ftnif",
-    "https://pe.linkedin.com/posts/rakesh-chetani-51b227127_how-to-calculate-cagr-to-calculate-the-activity-7263016915361554433-vMR2",
-    "https://pe.linkedin.com/posts/greg-pierce-48a6a8_critical-critical-calculation-derived-from-activity-7167979239479169024-AGD-",
-    "https://www.linkedin.com/pulse/understanding-cagr-key-metric-growth-abhijeet-kulkarni-eybaf",
-    "https://www.linkedin.com/learning/excel-data-analysis-for-supply-chain-forecasting/calculating-compound-annual-growth-rate-cagr",
-    "https://www.linkedin.com/learning/excel-financial-functions-in-depth-27987886/using-rate-or-rri-for-compound-annual-growth-rate-cagr"
+    "https://www.linkedin.com/pulse/cagr-vs-xirr-explained-sip-investors-varsity-by-zerodha--tycbc",
+    "https://www.linkedin.com/posts/sharanhegde95_im-at-wall-street-this-week-the-actual-activity-7497589291213012993-PAfl",
+    "https://www.linkedin.com/posts/sirojboboev_citi-digital-collateral-a-practical-reality-activity-7521588662254374913-5Uy7",
+    "https://www.linkedin.com/posts/r-senthil-kumar-9488a9b0_investing-wealthmanagement-cagr-activity-7450391727435120640-0GlE",
+    "https://www.linkedin.com/pulse/gartners-15-fastest-growing-security-categories-through-columbus-krtuc",
+    "https://www.linkedin.com/in/steve123",
+    "https://economicgraph.linkedin.com/content/dam/me/economicgraph/en-us/PDF/Work-Change-Report.pdf",
+    "https://www.linkedin.com/company/levelbluecyber",
+    "https://www.linkedin.com/pulse/forecasting-future-in-depth-analysis-online-99dye",
+    "https://www.linkedin.com/in/natarajanarvind"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 3,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "社内の概況説明であれば小数点以下1桁、数値を照合する計算表なら2桁以上を残すなど、用途によって適切な精度は異なります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "仮説を立て、データで検証する思考を身に付ける",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "目標値から必要な年率を逆算する使い方もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "決算期の変更や年度途中のデータがある場合は、比較条件も先に確認してください",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "年度の途中で事業を開始した場合や、決算期を変更した場合は、年度数だけで単純に数えないようにします",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "分析期間の端に特殊要因がないか、元データと決算情報を確かめることが欠かせません",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "企業ごとに決算期や会計基準、事業構成が異なると、同じ「売上高」でも比較条件が完全には一致しない場合があります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "【CAGRの計算式】年平均成長率の求め方とExcelでの使い方を解説｜グロービス経営大学院 ナノ単科",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "単純に期間全体の増加率を年数で割る方法や、各年の成長率を足して平均する方法とは異なります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "期末から期末までの実日数を基準に年数を算出する方法もありますが、社内資料や外部資料で計算ルールを統一することが先決です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Excel・スプレッドシートでCAGRを求める方法",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "年度のセルを使わず、経過年数を別セルに入力する方法もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、年度から期間を自動計算する式と、年数を手入力する方法を同じ表の中で混在させると、更新漏れが起こりやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "管理方法を決め、表に注記しておくことが大切です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "複数年の年次成長率が手元にある場合は、各年の成長率を成長倍率に直して幾何平均を計算する方法もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "また、期間全体の増加率を年数で割る方法も、CAGRとは異なります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "事業計画では、過去のCAGRを将来の売上予測の参考にする方法があります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "目標値から必要な年率を逆算する使い方もあります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "最初に売上が立った年度を起点にする方法はありますが、その場合は分析期間が短くなり、事業開始時からの成長をそのまま示すものではありません",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "欠損値や集計方法の変更がある場合は、計算結果にどのような制約があるかを記録しておくと、後の検証がしやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "社内で定期的に使う計算表なら、計算式とデータの更新手順を共有し、担当者が変わっても同じ基準で再計算できる状態にしておくことが大切です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会話型AI演習では、「何を、何のために学びたいのか」という目的をしっかりと整理できた点が良かったです",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "対象期間をあいまいにしたまま式へ進むと、年数を誤りやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "年数の数え方は、CAGRで間違いが生じやすいポイントです",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "その場合、数式の末尾にさらに「×100」を加えると、表示が100倍になるため注意してください",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "複数の事業や指標で計算する場合は、式の参照先を列見出しと照らし合わせると誤りを減らせます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "反対に0.1067と表示されたままでも計算自体が間違いとは限らず、単に表示形式が一般形式になっている可能性があります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、年ごとの比率の扱いには注意が必要です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "初期値または最終値がマイナスの場合も、一般的なCAGRの解釈には注意が必要です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "値が想定と合わないときは、数字の入力だけでなく、期間の端点や年度の定義に誤りがないか見直してください",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "基本式だけでなく、年数の数え方、具体的な計算例、Excelやスプレッドシートに入力する式、結果の読み方まで順に確認しましょう",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "使える場面と限界を知っておけば、計算結果を誤解せず、事業計画や業績比較に生かせます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "計算結果が妥当かを確かめるには、求めたCAGRを使って初期値を複利で増やし、最終値に戻るかを確認します",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし、報告書や比較表で期間の定義が異なると結果の解釈も変わるため、開始日と終了日を明記しておくと安心です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "計算式が正しくても、期間設定が不適切なら比較結果は誤解を招きます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "たとえば初期値が100、最終値が80、期間が2年なら、計算結果は約マイナス10.56％です",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "式の計算結果をパーセンテージ表示にすれば、CAGRが割合で表示されます",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "べき乗の記号を使って書くなら「=(B6/B2)^(1/(A6-A2))-1」でも同じ結果になります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "データ形式を整えてから式を入力し、計算結果がエラーになったときは、初期値・最終値・期間の各セルが数値として認識されているか確認しましょう",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "式に直接数値を埋め込むより、セル参照を使うほうが、数値を更新したときに結果も自動で変わり、他の期間にも使い回しやすくなります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果のセルを選び、表示形式をパーセンテージに変更します",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "表示が10.67％となれば、前述の条件での計算結果と整合します",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "POWER関数、べき乗記号、RRI関数のどれを使っても、正の初期値・最終値と同じ期間を指定すれば、基本的に同じ結果になります",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "売上高のCAGRと利益のCAGRを混同せず、どの数値を使った結果なのか明記しましょう",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "しかし、その結果は条件を固定した単純なシミュレーションです",
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/688",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 4,
  "first_researched_at": "2026-11-09T07:55:39.360479+00:00"
 }

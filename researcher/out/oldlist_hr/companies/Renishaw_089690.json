@@ -1,0 +1,881 @@
+{
+ "name": "Renishaw",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-03T08:36:49.854428+00:00",
+ "official_url": "https://www.renishaw.com/",
+ "identified_by": "search:ddgs:google:Renishaw",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Olomoucká 85, Brno, 627 00, CZ",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1973",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precision engineering solutions | Renishaw",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Global leaders in precision metrology, additive manufacturing and position measurement",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering intelligent measurement and manufacturing solutions that power world‑class efficiency and scientific discovery. Our technologies help customers solve complex challenges and achieve reliable results in high-precision environments.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1973 by Sir David McMurtry and John Deer, Renishaw has spent over 50 years engineering change. The touch-trigger probe — invented by Sir David while working on Concorde engines — revolutionised precision engineering and set the direction for decades of innovation.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Renishaw’s precision manufacturing and motion control solutions, including industry-leading probing systems, high‑performance encoders and additive manufacturing technologies.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our products",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Renishaw technology drives precision and performance across global industries, from aerospace and automotive manufacturing to electronics, machine building, healthcare and scientific research.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how our precision technologies help customers improve performance and solve complex challenges across diverse industries and applications worldwide.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our latest news and insights, from product and technical updates, to industry perspectives from our global experts.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet our experts at events worldwide to see our latest technologies in action, gain practical insight, and learn how we work with customers on complex engineering challenges.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximise your factory’s potential with Renishaw Central, a smart manufacturing data platform designed to collect and action real-time metrology data. Discover how to optimise your processes, reduce downtime, and drive end-to-end efficiency through actionable manufacturing insights.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get expert advice, connect with local support, explore our training courses or visit our online store.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Buy Renishaw products",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing, Measurement, Medical Technology, Additive Manufacturing, Metrology, Neurosurgery, Machine Tools, Cad/Cam Dentistry, Medical Implants, 0, Absolute Encoders, Position Feedback, Touch Probes, Rotary Encoders, Raman Spectroscopy, Angle Encoders, Linear Encoders, Metal 3D Printing, Callibration, Industry 4, Magnectic Encoders, Surgical Planning Software",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Skupina Renishaw má v současnosti přes 80 poboček ve 36 zemích, s více než 5 000 zaměstnanci. Zhruba 3 000 zaměstnanců pracuje ve Velké Británii, kde se soustřeďuje většina výzkumu, vývoje a výroby společnosti.",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw has approximately",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Global leaders in precision metrology, additive manufacturing and position measurement",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering intelligent measurement and manufacturing solutions that power world‑class efficiency and scientific discovery. Our technologies help customers solve complex challenges and achieve reliable results in high-precision environments.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Renishaw’s precision manufacturing and motion control solutions, including industry-leading probing systems, high‑performance encoders and additive manufacturing technologies.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Renishaw technology drives precision and performance across global industries, from aerospace and automotive manufacturing to electronics, machine building, healthcare and scientific research.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart manufacturing data platform",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximise your factory’s potential with Renishaw Central, a smart manufacturing data platform designed to collect and action real-time metrology data. Discover how to optimise your processes, reduce downtime, and drive end-to-end efficiency through actionable manufacturing insights.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing, Measurement, Medical Technology, Additive Manufacturing, Metrology, Neurosurgery, Machine Tools, Cad/Cam Dentistry, Medical Implants, 0, Absolute Encoders, Position Feedback, Touch Probes, Rotary Encoders, Raman Spectroscopy, Angle Encoders, Linear Encoders, Metal 3D Printing, Callibration, Industry 4, Magnectic Encoders, Surgical Planning Software",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本 における Renishaw の公式販売代理店または販売者は誰ですか？",
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/Renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは Renishaw の公式販売代理店または販売者ではありませんが、信頼できるルートから製品を調達し、競争力のある価格でオリジナルの Renishaw 製品を提供しています",
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/Renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "日本 で Renishaw の製品を購入するにはどうすればよいですか？",
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/Renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "大阪府富田林市若松町東2丁目2番16号, 584-0023, OSAKA, 日本",
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/Renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "RENISHAW – 日本国内の交換部品 | YUSAKI",
+    "url": "https://www.yusaki.jp/Renishaw-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-5427",
+    "pass": 3
+   },
+   {
+    "quote": "日本 における Renishaw の公式販売代理店または販売者は誰ですか？",
+    "url": "https://www.yusaki.jp/Renishaw-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-5427",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは Renishaw の公式販売代理店または販売者ではありませんが、信頼できるルートから製品を調達し、競争力のある価格でオリジナルの Renishaw 製品を提供しています",
+    "url": "https://www.yusaki.jp/Renishaw-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-5427",
+    "pass": 3
+   },
+   {
+    "quote": "日本 で Renishaw の製品を購入するにはどうすればよいですか？",
+    "url": "https://www.yusaki.jp/Renishaw-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-5427",
+    "pass": 3
+   },
+   {
+    "quote": "大阪府富田林市若松町東2丁目2番16号, 584-0023, OSAKA, 日本",
+    "url": "https://www.yusaki.jp/Renishaw-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-5427",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Renishaw: スマートなものづくりを実現するデータプラットフォーム — これまで、最終検査の計測データはローカルで保存していました。 ですが Renishaw Central を導入することで、すべての機械がつながり、データを一括管理することができるようになるため、工場全体を見渡せるようになります。",
+    "url": "https://www.renishaw.com/jp/smart-manufacturing-data-platform-for-industrial-process-control--47853",
+    "pass": 3
+   },
+   {
+    "quote": "レニショーオフィス - 日本 - renishaw.com — Google で行き方を調べる。 〒160-0004東京都新宿区四谷4丁目29-8レニショービル Renishaw Building29-8 Yotsuya 4-chome,Shinjuku-ku,Tokyo,Japan 〒160-0004 月-金 09:00-17:00 (JST) クローズ",
+    "url": "https://www.renishaw.com/contacts/jp/世界各国のレニショー?/JP/Precision-measurement/Sales-and-support/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw | 日本 - yusaki.ne.jp — Nov 26, 2026 · Renishaw製品は日本にてユサキ・オートメーション合同会社が販売中。 正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。",
+    "url": "https://www.yusaki.ne.jp/ブランド/Renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw | ユサキオートメーション / 日本 | ユサキ・オートメーショ... — 日本 で Renishaw の製品を購入するにはどうすればよいですか？ Renishaw の製品は ユサキ・オートメーション合同会社 で購入できます。 幅広い種類のオリジナル Renishaw 製品を取り揃え、お客様の産業ニーズにお応えします。",
+    "url": "https://www.yusaki-japan.com/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "精密製造ソリューション | レニショー - Renishaw — イノベーションを世に送り出し続けて 50 年以上 レニショーは 1973 年に Sir David McMurtry と John Deer によって設立され、50 年以上にわたり技術革新を牽引してきました。 コンコルド用エンジンに携わっていた Sir David が発明したタッチトリガープローブは、精密エンジニアリングに革命をもたらし ...",
+    "url": "https://www.renishaw.com/ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw | 日本 — Renishaw製品は日本にてユサキ・オートメーション合同会社が販売中。正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。",
+    "url": "https://www.yusaki.jp/Renishaw-製品販売_日本-5427",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw: 会社情報 — レニショーは 1973 年の創業以来、精密工学分野において 50 年以上の経験を培ってきました。三次元座標測定に革新をもたらしたタッチトリガープローブの開発に端を発しています。継続的な研究開発への投資を基盤として、高精度かつ信頼性の高いソリューションを提供しつつ、人材 ...",
+    "url": "https://www.renishaw.com/jp/corporate-information--6410",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw | ユサキオートメーション / 日本 | ユサキ・オートメーショ... — Renishaw の製品は ユサキ・オートメーション合同会社 で購入できます。 幅広い種類のオリジナル Renishaw 製品を取り揃え、お客様の産業ニーズにお応えします。 Renishaw の製品カタログ、取扱説明書、技術資料、PDF を入手するにはどうすればよいですか？",
+    "url": "https://www.yusaki-japan.com/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw offices - Japan — Open Visits by appointment only. You can also contact us online.",
+    "url": "https://www.renishaw.com/contacts/en/worldwide-offices?/JP/Position-and-motion-control/Sales-and-support/Tokyo",
+    "pass": 3
+   },
+   {
+    "quote": "精密製造ソリューション | レニショー - Renishaw — 世界最高水準の効率性と科学的発見を支える、インテリジェントな測定および製造ソリューションを提供しています。 当社の技術は、高精度が求められる環境において、お客様が複雑な課題を解決し、信頼性の高い結果を実現できるよう支援します。 レニショーは 1973 年に Sir David McMurtry と John Deer によって設立され、50 年以上にわたり技術革新を牽引してきました。 コンコルド用エンジンに携わっていた Sir David が発明したタッチトリガープローブは、精密エンジニアリングに革命をもたらし、その後の数十年に及ぶ革新的な製品開発の礎となりました。",
+    "url": "https://www.renishaw.com/ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "工作機械用製品 | Renishaw Online Store — オンラインストアで 工作機械用製品 を買う",
+    "url": "https://store.renishaw.com/ja-JP/category/machine-tool",
+    "pass": 3
+   },
+   {
+    "quote": "Visit the Renishaw store | Precision Engineering Solutions ... — Buy or request a quote from our store today for innovative measurement tools and automation products.",
+    "url": "https://store.renishaw.com/ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies - Renishaw — Discover how our innovative products significantly advance our customers' operational performance - from improving manufacturing efficiencies and raising product quality, to maximising research capabilities and improving the efficacy of medical procedures.",
+    "url": "https://www.renishaw.com/en/case-studies--44560",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing customer case study videos - renishaw.com — A collection of case study videos showcasing how our customers use their AM systems and the applications in which they are applied.",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw B2B Case Studies & Customer Successes — See how Renishaw solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw customer case studies - YouTube — A playlist showcasing Renishaw manufacturing solutions and the capabilities we bring to our customers.",
+    "url": "https://www.youtube.com/playlist?list=PLhdh_20l2PtojzVn8CWyX3kR_SHXAlMoL",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Renishaw - ukas.com — Mar 28, 2024 · To demonstrate both its commitment to excellence in manufacturing as well as the performance of its measurement system solutions, Renishaw sought the services of UKAS.",
+    "url": "https://www.ukas.com/resources/resources/case-study-renishaw/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw plc - Wikipedia — On 2 March 2021, David McMurtry and John Deer indicated that they wished to dispose of their entire holdings in Renishaw, comprising some 53% of the shares, as 'we recognise that neither of us is getting any younger'.",
+    "url": "https://en.wikipedia.org/wiki/Renishaw_plc",
+    "pass": 3
+   },
+   {
+    "quote": "Financial reports - Renishaw — Annual report: 2011 Renishaw plc and Subsidiary undertakings. Statutory financial statements for the year ended 30 June 2011 [3.4MB]",
+    "url": "https://www.renishaw.com/en/financial-reports--22583",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw - 2026 Company Profile, Team, Funding, Competitors ...Renishaw Revenue, Funding & Valuation - prospeo.ioRenishaw plc – Revenue Estimate & Market Landscape – 2026Renishaw plc - WikipediaRenishaw (LON:RSW) Revenue - Stock Analysis — Mar 8, 2026 · Renishaw is a public company based in Wotton under Edge (United Kingdom), founded in 1973 by David R McMurtry and John Deer. It operates as a Manu",
+    "url": "https://tracxn.com/d/companies/renishaw/__VVajNR-FMpLvHX0bV3CLnAIv2yFD_vpyCpEE8NSEHbk",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Revenue, Funding & Valuation - prospeo.io — What are the revenues of Renishaw? Renishaw generates an estimated annual revenue of $1,112,215. This revenue figure reflects the company's market position and business performance in its industry. What is the valuation of Renishaw? Renishaw has an estimated valuation of $3,600,000.",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw plc – Revenue Estimate & Market Landscape – 2026 — Renishaw plc, known for estimated revenue of $2.2B, team of around 4300+ employees, is based in West Dundee, and continues to gain visibility.",
+    "url": "https://compworth.com/company/renishaw-plc",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Renishaw Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Renishaw",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Renishaw?",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Renishaw have?",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "英Renishaw社、ヒューマノイドロボット向け非接触磁気式エンコーダに... Oct 14, 2023 · 2023年10月、英Renishaw社は、スペインPAL Robotics社が開発を手掛ける「REEM-C」をはじめとするさまざまな用途のヒューマノイドロボットを例にとり、安定した歩行動作とバランス制御を実現するRenishaw社の非接触磁気式エンコーダについて紹介した。",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "英Renishaw社、ヒューマノイドロボット向け非接触磁気式エンコーダについて紹介｜NPO法人ロボットビジネス支援機構",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   },
+   {
+    "quote": "英Renishaw社、ヒューマノイドロボット向け非接触磁気式エンコーダについて紹介",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   },
+   {
+    "quote": "2023年10月、英Renishaw社は、スペインPAL Robotics社が開発を手掛ける「REEM-C」をはじめとするさまざまな用途のヒューマノイドロボットを例にとり、安定した歩行動作とバランス制御を実現するRenishaw社の非接触磁気式エンコーダについて紹介した。",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   },
+   {
+    "quote": "ヒューマノイドロボットの設計における大きな課題のひとつは、人間が当たり前のように行っている歩行時のバランス維持である。そのためには、環境と相互作用しながら、複数の自由度の軌道を同時に生成し、実行する必要がある。",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw社の関連会社RLS社が開発した非接触磁気式エンコーダは、膝関節、手首関節、肘関節に組み込まれた「AksIM」や 「Orbis」などのロータリーエンコーダや、コンポーネントレベルのインクリメンタルエンコーダ 「RoLin」が含まれる。このエンコーダは、各関節のサーボ制御に高品質なフィードバックを提供し、位置、速度、加速度における関節角度の正確な制御を実現。PAL Robotics社のロボットの多くは人間サイズで、最大40自由度を発揮する。",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   },
+   {
+    "quote": "2023年10月付 Renishaw Case Studies（英語）",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.renishaw.com/en/pal-robotics-integrates-magnetic-encoder-technology-into-robots-to-achieve-balance--43036",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   },
+   {
+    "quote": "2023年10月1日付 The Robot Report（英語）",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Renishaw Smart Manufacturing (@RenishawMFG) / X You do not want to miss this! 💥 Find Renishaw gauging and 5-axis CMM measurement in a fully automated Fanuc production cell at EMO Hannover. 📍 Visit either Fanuc (Hall 9, Stand C54) or Renishaw (Hall 6, Stand B32) #Automation #SmartManufacturing #EmoHanonver",
+    "url": "https://x.com/RenishawMFG",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Additive (@RenishawAM) / X Learn more about our recently launched TEMPUS™ technology 👇 Unveiled November 7th at @formnext_expo TEMPUS introduces a fresh scanning algorithm for Renishaw's RenAM 500 series of metal AM systems.",
+    "url": "https://x.com/RenishawAM",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Medical (@RenishawMedical) / Posts / X Renishaw: neuromate® stereotactic robot for neurosurgery The neuromate® is a stereotactic robot which can be used for SEEG, biopsy, neuro-endoscopy and DBS procedures.",
+    "url": "https://x.com/RenishawMedical",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Renishaw - LinkedIn Renishaw | 112,869 followers on LinkedIn. Renishaw is one of the world's leading engineering and scientific technology companies, with expertise in precision measurement and healthcare.",
+    "url": "https://www.linkedin.com/company/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw USA - LinkedIn About us Renishaw is one of the world's leading engineering and scientific technology companies, with expertise in precision measurement and healthcare.",
+    "url": "https://www.linkedin.com/company/renishaw-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw India | LinkedIn Automation for everyone #applyinnovation | Renishaw is one of the world's leading engineering and scientific technology companies, with expertise in precision measurement and healthcare.",
+    "url": "https://in.linkedin.com/company/renishaw-in",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Canada Ltd - LinkedIn The Renishaw Group is a world leading engineering company, with specific expertise in the design and manufacture of medical, metrology and metal 3D printing products.",
+    "url": "https://ca.linkedin.com/company/renishawcanada",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Renishaw Engineering | Wotton-under-Edge - FacebookRenishaw USA | Oak Brook IL - FacebookRenishaw Canada | Mississauga ON - FacebookRenishaw, Village, Derbyshire - FacebookRenishaw Miners Welfare Social ClubRenishaw México | Apodaca - FacebookThe Restaurant at The Renishaw | Barlborough - Facebook Oct 12, 2026 · Renishaw Engineering, Wotton-under-Edge. 8,844 followers · 36 talking about this · 962",
+    "url": "https://www.facebook.com/RenishawEngineering/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw USA | Oak Brook IL - FacebookRenishaw Canada | Mississauga ON - FacebookRenishaw, Village, Derbyshire - FacebookRenishaw Miners Welfare Social ClubRenishaw México | Apodaca - FacebookThe Restaurant at The Renishaw | Barlborough - Facebook Dec 9, 2024 · Renishaw’s Reporter is an easy-to-use, real-time process monitoring app for customers who wish to view component measurement data. Data ca",
+    "url": "https://www.facebook.com/renishawusa/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Canada | Mississauga ON - FacebookRenishaw, Village, Derbyshire - FacebookRenishaw Miners Welfare Social ClubRenishaw México | Apodaca - FacebookThe Restaurant at The Renishaw | Barlborough - Facebook 6 days ago · Renishaw Canada, Mississauga. 16,337 followers · 21 talking about this · 9 were here. The Renishaw Group is a world leading engineering company, with... Nov 17, 2026 · Renishaw ",
+    "url": "https://www.facebook.com/renishawcanada/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, Village, Derbyshire - Facebook Nov 17, 2026 · Renishaw is a village in the district of North East Derbyshire in England. Renishaw lies on the A6135 between the villages of Eckington and...",
+    "url": "https://www.facebook.com/groups/381259925320496/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.renishaw.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.yusaki.ne.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89/Renishaw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/renishaw",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2427",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yusaki.jp/Renishaw-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-5427",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/renishaw",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://store.renishaw.com/ja-JP/category/machine-tool",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/renishaw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/playlist?list=PLhdh_20l2PtojzVn8CWyX3kR_SHXAlMoL",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Renishaw_plc",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/renishaw/__VVajNR-FMpLvHX0bV3CLnAIv2yFD_vpyCpEE8NSEHbk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/renishaw-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RenishawMFG",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RenishawAM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RenishawMedical",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/renishaw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/renishaw-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/renishaw-in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/renishawcanada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RenishawEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/renishawusa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/renishawcanada/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/381259925320496/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Renishaw",
+   "results": [
+    "https://en.wikipedia.org/wiki/Renishaw_plc",
+    "https://grokipedia.com/page/Renishaw_plc",
+    "https://www.renishaw.com/en-US",
+    "https://www.renishaw.com/en/About-renishaw--6432",
+    "https://store.renishaw.com/en-US",
+    "https://store.renishaw.com/en-US/category/styli-renishaw",
+    "https://renishawprobe.com/",
+    "https://softwarelicensing.renishaw.com/en/software-downloads",
+    "https://ja.wikipedia.org/wiki/RINGS_(Hawaiian6のアルバム)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Renishaw 日本 導入",
+   "results": [
+    "https://www.renishaw.com/jp/smart-manufacturing-data-platform-for-industrial-process-control--47853",
+    "https://www.renishaw.com/contacts/jp/世界各国のレニショー?/JP/Precision-measurement/Sales-and-support/Tokyo",
+    "https://www.yusaki.ne.jp/ブランド/Renishaw",
+    "https://www.yusaki-japan.com/renishaw",
+    "https://www.renishaw.com/ja-JP",
+    "https://www.renishaw.com/jp/47401--47401",
+    "https://www.renishaw.com/jp/corporate-information--6410"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2427",
+    "https://www.yusaki.jp/Renishaw-製品販売_日本-5427",
+    "https://www.renishaw.com/jp/corporate-information--6410",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://asahi-kohsan.com/products/manufacturers/renishaw/",
+    "https://www.rls.si/jp",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw Japan",
+   "results": [
+    "https://www.yusaki-japan.com/renishaw",
+    "https://www.renishaw.com/contacts/en/worldwide-offices?/JP/Position-and-motion-control/Sales-and-support/Tokyo",
+    "https://www.renishaw.com/ja-JP",
+    "https://store.renishaw.com/ja-JP/category/machine-tool",
+    "https://store.renishaw.com/ja-JP",
+    "https://www.renishaw.com.cn/contacts/zh/全球分支机构?/JP/Position-and-motion-control/Sales-and-support/Tokyo",
+    "https://www.renishaw.com.cn/contacts/zh/全球分支机构?/JP/Precision-measurement/Sales-and-support/Tokyo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/case-studies--44560",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548",
+    "https://www.casestudies.com/company/renishaw",
+    "https://www.youtube.com/playlist?list=PLhdh_20l2PtojzVn8CWyX3kR_SHXAlMoL",
+    "https://www.ukas.com/resources/resources/case-study-renishaw/",
+    "https://www.casestudies.com/company/renishaw/case-study/high-tech-engineering-reduces-part-production-costs-by-27-with-renishaw",
+    "https://pg.info.renishaw.net/AM-Nurture-Industry-Autodesk.html?trk=test"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Renishaw_plc",
+    "https://www.renishaw.com/en/financial-reports--22583",
+    "https://tracxn.com/d/companies/renishaw/__VVajNR-FMpLvHX0bV3CLnAIv2yFD_vpyCpEE8NSEHbk",
+    "https://prospeo.io/c/renishaw-revenue",
+    "https://compworth.com/company/renishaw-plc",
+    "https://stockanalysis.com/quote/lon/RSW/revenue/",
+    "https://www.renishaw.com/en/financial-information--21974"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Renishaw",
+   "results": [
+    "https://note.com/robizy/n/n60a8fd9f0ac1",
+    "https://note.com/moto_solo_works/n/n8a03776abb1d",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/saiko6459/n/nc86e78308183"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Renishaw",
+   "results": [
+    "https://x.com/RenishawMFG",
+    "https://x.com/RenishawAM",
+    "https://x.com:8443/RenishawUSA",
+    "https://x.com/RenishawMedical",
+    "https://x.com/RenishawCanada",
+    "https://x.com/RenishawFC",
+    "https://x.com/poll_checker/status/2098324926784504298"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Renishaw",
+   "results": [
+    "https://www.linkedin.com/company/renishaw",
+    "https://www.linkedin.com/company/renishaw-usa",
+    "https://in.linkedin.com/company/renishaw-in",
+    "https://ca.linkedin.com/company/renishawcanada",
+    "https://uk.linkedin.com/company/renishaw-gmbh",
+    "https://mx.linkedin.com/company/renishaw-méxico",
+    "https://pl.linkedin.com/company/renishaw-sp-z-o-o"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Renishaw",
+   "results": [
+    "https://www.facebook.com/RenishawEngineering/",
+    "https://www.facebook.com/renishawusa/",
+    "https://www.facebook.com/renishawcanada/",
+    "https://www.facebook.com/groups/381259925320496/",
+    "https://www.facebook.com/RenishawMW/",
+    "https://www.facebook.com/RenishawMexico/",
+    "https://www.facebook.com/Therestaurantattherenishaw/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.renishaw.com/jp/47241--47241",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.renishaw.com/jp/corporate-information--6410"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Renishaw X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索13回）"
+ }
+}

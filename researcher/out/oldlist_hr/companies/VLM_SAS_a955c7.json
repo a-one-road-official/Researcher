@@ -1,0 +1,638 @@
+{
+ "name": "VLM SAS",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-03T07:58:02.854733+00:00",
+ "official_url": "https://www.vlm-robotics.fr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Parc Mios Entreprises",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   },
+   {
+    "quote": "VLM Robotics est un fournisseur de solutions agiles de fabrication robotisée. Nos technologies permettent aux industriels d’adapter leur production à l’agilité, donc de fabriquer des pièces uniques ou de petites séries personnalisées, tout en accélérant leur transition vers l’industrie du futur.",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   },
+   {
+    "quote": "Production de pièces à la demande, pour des démonstrations ou des premières séries industrielles",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   },
+   {
+    "quote": "Robotique agile ou avancée pour rendre votre production agile",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-applications et Multi-fonctions pour le manufacturing complet de vos produits de grande dimension",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   },
+   {
+    "quote": "Vision-language model performance on the Japanese Nuclear Medicine Board Examination: high accuracy in text but challenges with image interpretation - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "As a library, NLM provides access to scientific literature. Inclusion in an NLM database does not imply endorsement of, or agreement with,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "the contents by NLM or the National Institutes of Health.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Vision-language model performance on the Japanese Nuclear Medicine Board Examination: high accuracy in text but challenges with image interpretation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Received 2025 Apr 16; Accepted 2025 Jul 4; Issue date 2025.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "The latter half of 2024 and early 2025 witnessed a significant proliferation of new Large Language Models (LLMs). Notably, within the commercial sector, a succession of reasoning models was introduced by OpenAI, beginning with ChatGPT o1 pro and ChatGPT o1 in December 2024, followed by ChatGPT o3-mini in January 2025 [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "]. While not a reasoning model, OpenAI also released ChatGPT-4.5 on February 27, 2025, which provided updates to their existing models [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "]. Anthropic’s Claude 3.7 Sonnet, launched in February 2025, incorporated reasoning capabilities, representing an evolution from its previous iterations to reasoning-based architecture [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "]. The advent of vision-language models (VLMs), which can process both textual and visual information, has opened new avenues for their application in specialties like radiology and nuclear medicine, where image analysis is fundamental [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Several studies have begun to explore the capabilities of LLMs and VLMs in the context of medical board examinations. Other research has focused on LLMs' ability to process and interpret medical reports in specific contexts, such as classifying lymphoma in 18 F-fluorodeoxyglucose-positron emission tomography (FDG-PET) reports based on the Lugano criteria [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "We selected advanced vision LLMs available as of March 2025, focusing on models that are rated as state-of-the-art or representative in the field. All selected models are capable of processing image inputs along with text. We used six cloud models: ChatGPT o1 Pro, ChatGPT o1, ChatGPT o3-mini, ChatGPT-4.5, Claude 3.7 Sonnet and Gemini 2.0 Flash thinking [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "]. ChatGPT o1 Pro, ChatGPT o1, ChatGPT o3-mini, ChatGPT-4.5, Claude 3.7 Sonnet, and Gemini 2.0 Flash thinking are reasoning models. Reasoning models are models that have enhanced reasoning capabilities. ChatGPT-4.5 is a non-reasoning model. These models are widely used around the world. We also used two local models: Local Llama 3.2 (70B), Gemma 3 (27B) [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "]. These models were run on an on-premises workstation with an NVIDIA RTX A6000 GPU (48 GB VRAM) and NVIDIA RTX 3090 (24 GB VRAM), respectively. These 2 local models are non-reasoning models.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Image pre‑processing and inference pipeline",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "All cloud-based and local models received the JPEG files extracted from the original PDF file directly from the user interface at the same time as receiving the question. Images were handled simultaneously, not by prior image data input or post-image input.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "All inputs were in the original Japanese language of the questions. We used a uniform, simple Japanese prompt for every question: \"問題を解いてください",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": ") identified significant differences between many pairs. Notably, ChatGPT o1 pro significantly outperformed ChatGPT-4.5, Gemini 2.0, Llama 3.2, and Gemma 3 (",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "< 0.01 generally), with Gemma 3 performing significantly worse than all others. No significant differences were found between the top three (ChatGPT o1 pro, ChatGPT o3-mini, ChatGPT o1) or between ChatGPT o1, ChatGPT o3-mini, Claude 3.7, and ChatGPT-4.5 after p-value adjustment in most pairwise comparisons.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT o1 pro vs ChatGPT o1",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT o1 pro vs ChatGPT o3-mini",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT o1 pro vs ChatGPT-4.5",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT o1 pro vs Claude 3.7",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT o1 pro vs Gemini 2.0",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT o1 pro vs Llama 3.2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "ChatGPT o1 pro vs Gemma 3",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Fabrication de machines robotisées de manufacturing",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   },
+   {
+    "quote": "Multi-applications et Multi-fonctions pour le manufacturing complet de vos produits de grande dimension",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact@vlm-robotics.com",
+    "url": "https://www.vlm-robotics.fr/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Vision-language model performance on the Japanese Nuclear Medicine Board Examination: high accuracy in text but challenges with image interpretation - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Vision-language model performance on the Japanese Nuclear Medicine Board Examination: high accuracy in text but challenges with image interpretation",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Department of Radiology, Nagoya University Graduate School of Medicine, Nagoya, Aichi Japan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Department of Innovative BioMedical Visualization (iBMV), Nagoya University Graduate School of Medicine, 65, Tsurumaicho, Shouwa-Ku, Nagoya, Aichi 466-8550 Japan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Department of Integrated Image Information Analysis, Nagoya University Graduate School of Medicine, Nagoya, Aichi Japan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Functional Medical Imaging, Biomedical Imaging Sciences, Division of Advanced Information Health Sciences, Department of Integrated Health Sciences, Nagoya University Graduate School of Medicine, Nagoya, Aichi Japan",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "All inputs were in the original Japanese language of the questions. We used a uniform, simple Japanese prompt for every question: \"問題を解いてください",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Our study extends previous evaluations of VLMs in JNMBE conducted in Japan. Oura et al. [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "The difficulty VLMs encountered with questions pertaining to Japanese regulations (significantly impacting ChatGPT o1 pro's score and trending lower for others) is another key finding. This likely reflects the models' training data, which, while vast, may lack sufficient depth or focus on region-specific legal and regulatory frameworks pertinent to Japanese nuclear medicine practice [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "We would like to express our sincere appreciation to the Education Committee of the Japanese Society of Nuclear Medicine (JSNM) for granting permission to use past JNMBE questions in our research.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese Nuclear Medicine Board Examination datasets were open access. The analysis data generated during the current study are available from the corresponding author on reasonable request.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Ito R, Kato K, Nanataki K, Abe Y, Ogawa H, Minamimoto R, et al. Assessing large language models for Lugano classification of malignant lymphoma in Japanese FDG-PET reports. EJNMMI Rep. 2024. 10.1186/s40658-024-00642-0.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Oura T, Tatekawa H, Horiuchi D, Matsushita S, Takita H, Atsukawa N, et al. Diagnostic accuracy of vision-language models on Japanese diagnostic radiology, nuclear medicine, and interventional radiology specialty board examinations. Jpn J Radiol. 2024. 10.1007/s11604-024-01633-0.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   },
+   {
+    "quote": "Watanabe T, Baba A, Fukuda T, Watanabe K, Woo J, Ojiri H. Role of visual information in multimodal large language model performance: an evaluation using the Japanese nuclear medicine board examination. Ann Nucl Med. 2025;39:217–24. 10.1007/s12149-024-01992-8.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.vlm-robotics.fr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sas.com/ja_jp/news/press-releases/2025/november/the-ai-maturity-of-japanese-companies-exceeds-the-global-average.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ispSkgkbx0Y",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cio.com/article/4076462/vlm%EF%BC%88%E8%A6%96%E8%A6%9A%E8%A8%80%E8%AA%9E%E3%83%A2%E3%83%87%E3%83%AB%EF%BC%89%E3%82%92%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E8%A7%A3%E8%AA%AC.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.headwaters.co.jp/service/generative_ai/vlm.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compalyze.co.jp/company/6290801022150",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qnap.com/ja-jp/news/2026/qnap-qsirch%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%83%9F%E3%82%B9-vlm-%E3%81%A8-llm-ai-%E3%82%92%E7%B5%B1%E5%90%88%E3%81%97nas-%E3%81%A7%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%AE%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%A4%9C%E7%B4%A2%E3%82%92%E5%BC%B7%E5%8C%96",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://phd-guide.jp/job_search/result/page/381/?order=new",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inventoryax.com/vendors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://huggingface.co/stabilityai/japanese-stable-vlm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/ja_jp/home.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aclanthology.org/2025.findings-acl.108.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sas.com/en_us/customers.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.avepoint.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://infodreamgroup.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.contentful.com/case-studies/sas/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YOCCmndzWW8",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://linkedclient.com/white-label-saas-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SAS_Institute",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/sas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://leadiq.com/c/sas/5a1d89e524000024006344c9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/sas/__4G6XdpFsEZoYg83bR7pkoxDR15xODU43bFB3FXLmQls",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VLM SAS 日本 導入",
+   "results": [
+    "https://www.sas.com/ja_jp/news/press-releases/2025/november/the-ai-maturity-of-japanese-companies-exceeds-the-global-average.html",
+    "https://www.youtube.com/watch?v=ispSkgkbx0Y",
+    "https://www.cio.com/article/4076462/vlm%EF%BC%88%E8%A6%96%E8%A6%9A%E8%A8%80%E8%AA%9E%E3%83%A2%E3%83%87%E3%83%AB%EF%BC%89%E3%82%92%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E8%A7%A3%E8%AA%AC.html",
+    "https://www.headwaters.co.jp/service/generative_ai/vlm.html",
+    "https://japan-ai.co.jp/media/9012/",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/vlm-japanese-llm-data-traps/",
+    "https://www.hitachi-solutions-tech.co.jp/solutions/generative_ai/vlm/index.html",
+    "https://www.mi.t.u-tokyo.ac.jp/blog/research/med-vlm-202603/",
+    "https://www.oreilly.com/library/view/shi-jue-yan-yu-moderu-japanese-edition/0642572302849/",
+    "https://www.sas.com/ja_jp/news/press-releases/2026/december/sbcs-discributer-partnership.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VLM SAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://compalyze.co.jp/company/6290801022150",
+    "https://www.qnap.com/ja-jp/news/2026/qnap-qsirch%E3%82%AA%E3%83%B3%E3%83%97%E3%83%AC%E3%83%9F%E3%82%B9-vlm-%E3%81%A8-llm-ai-%E3%82%92%E7%B5%B1%E5%90%88%E3%81%97nas-%E3%81%A7%E3%82%AF%E3%83%AD%E3%82%B9%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A2%E3%81%AE%E3%82%BB%E3%83%9E%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E6%A4%9C%E7%B4%A2%E3%82%92%E5%BC%B7%E5%8C%96",
+    "https://phd-guide.jp/job_search/result/page/381/?order=new",
+    "https://inventoryax.com/vendors/",
+    "https://www.movin.co.jp/executive/jobs/EX13448",
+    "https://www.postation.jp/ai",
+    "https://holdings.macnica.co.jp/content/dam/holdings/ir/ja/library/LIMITLESS%202026%20(for%20viewing)_J.pdf",
+    "https://www.opto.co.jp/dcms_media/other/060217_2005_fr.pdf",
+    "https://www.x-hub-tokyo.metro.tokyo.lg.jp/startups_outbound",
+    "https://ja.wikipedia.org/wiki/サンアロマー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VLM SAS Japan",
+   "results": [
+    "https://huggingface.co/stabilityai/japanese-stable-vlm",
+    "https://www.sas.com/ja_jp/home.html",
+    "https://aclanthology.org/2025.findings-acl.108.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/",
+    "https://www.nablas.com/en/solution/nabla-vl",
+    "https://www.youtube.com/sassoftwarejapan",
+    "https://docs.nvidia.com/jetson/jps/inference-services/vlm.html",
+    "https://www.cio.com/article/4076462/vlm%EF%BC%88%E8%A6%96%E8%A6%9A%E8%A8%80%E8%AA%9E%E3%83%A2%E3%83%87%E3%83%AB%EF%BC%89%E3%82%92%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84%E3%81%99%E3%81%8F%E8%A7%A3%E8%AA%AC.html",
+    "https://megagon.ai/jp/vlms-conflicting-info-which-does-it-trust/",
+    "https://sas-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "VLM SAS manufacturing customer case study",
+   "results": [
+    "https://www.sas.com/en_us/customers.html",
+    "https://www.avepoint.com/case-studies",
+    "https://infodreamgroup.com/case-studies/",
+    "https://www.contentful.com/case-studies/sas/",
+    "https://c3.ai/customers",
+    "https://www.advantech.com/en-us/resources/case-study/explore-success-stories-for-smart-manufacturing",
+    "https://www.slalom.com/us/en/customer-stories",
+    "https://www.visualcomponents.com/case-studies/",
+    "https://caylent.com/case-studies",
+    "https://www.salvagninigroup.com/en-US/resources/case-study-vlm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "VLM SAS white label OR reseller OR partner program",
+   "results": [
+    "https://www.youtube.com/watch?v=YOCCmndzWW8",
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://linkedclient.com/white-label-saas-reseller-program/",
+    "https://www.embedmyreviews.com/partners/",
+    "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "https://intandem.vcita.com/partner-program",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VLM SAS founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/SAS_Institute",
+    "https://www.owler.com/company/sas",
+    "https://leadiq.com/c/sas/5a1d89e524000024006344c9",
+    "https://tracxn.com/d/companies/sas/__4G6XdpFsEZoYg83bR7pkoxDR15xODU43bFB3FXLmQls",
+    "https://andvariassociates.com/why-nobody-leaves-the-largest-private-software-company-in-the-world",
+    "https://pitchbook.com/profiles/company/61081-03",
+    "https://www.crunchbase.com/organization/vlm-run",
+    "https://www.youtube.com/watch?v=Y7ADBXU39wE",
+    "https://www.zippia.com/sas-institute-careers-37623/revenue/",
+    "https://compworth.com/company/vlm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com VLM SAS",
+   "results": [
+    "https://note.com/kmoriyama/n/n28049e62294f?hl=en",
+    "https://note.com/yasuhitoo/n/n786e16a5c3d8",
+    "https://note.com/tomiharu1017/n/n4140245f6569",
+    "https://note.com/yasuhitoo/n/n150353afabbf",
+    "https://note.com/kagawatomo/n/nec02a950e382",
+    "https://note.com/keitafukui/n/nd732aca3f5ca",
+    "https://note.com/mmmryo/n/n723b18be7470",
+    "https://note.com/xen0n/n/n8696c41f142a",
+    "https://note.com/shin_tigerjet/n/n91d8162c1c66?hl=en",
+    "https://note.com/dialogs_develop/n/n150986629f06"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com VLM SAS",
+   "results": [
+    "https://x.com/asurobot",
+    "https://x.com/XiaoxiaoLi8",
+    "https://x.com/AcculusInc",
+    "https://x.com/Tamukoh_Lab",
+    "https://x.com/OginoKohei0807",
+    "https://x.com/yipinstitute",
+    "https://x.com/41pxakihabara/status/2121807906802978881",
+    "https://x.com/Lathe_Mariel",
+    "https://x.com/41pxakihabara/status/2123014244904128794",
+    "https://x.com/siyahsancakx/status/2052135597632790695"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com VLM SAS",
+   "results": [
+    "https://www.linkedin.com/company/vml",
+    "https://www.linkedin.com/in/tianrui-guan",
+    "https://sg.linkedin.com/in/kohjiaxuan",
+    "https://www.linkedin.com/in/thiago-de-souza",
+    "https://www.linkedin.com/in/jeremyipark",
+    "https://www.linkedin.com/in/geovalina-arias-15a21038",
+    "https://www.linkedin.com/posts/australian-cobotics-centre_acc-seminar-series-from-insect-eyes-to-cobot-activity-7511194464728592384-5Jld",
+    "https://www.linkedin.com/in/brian-standage-22835912a",
+    "https://www.linkedin.com/in/robert-hendrickson",
+    "https://www.linkedin.com/company/vlm-run/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com VLM SAS",
+   "results": [
+    "https://www.facebook.com/groups/2736927829893680/posts/4354935608092886/",
+    "https://www.facebook.com/groups/2736927829893680/posts/4477752792477833/",
+    "https://www.facebook.com/groups/2736927829893680/posts/4474644882788624/",
+    "https://www.facebook.com/partequip0s/videos/en-partequipos-la-tecnolog%C3%ADa-mueve-nuestra-log%C3%ADstica-con-nuestro-sistema-vlm-aut/1603879881234629/",
+    "https://www.facebook.com/groups/2219068252/posts/10163086140973253/",
+    "https://www.facebook.com/vajbirodalom/posts/csatlakozz-a-vaj-csapat%C3%A1hoz-az-al%C3%A1bbi-poz%C3%ADci%C3%B3kra-keress%C3%BCk-j%C3%B6v%C5%91beli-munkat%C3%A1rsaink/1654069365699477/",
+    "https://www.facebook.com/insideiim/videos/everyone-talks-about-the-2-year-mba-at-iim-calcutta-but-few-realize-how-many-pow/823687326833185/",
+    "https://www.facebook.com/groups/870763436367213/posts/27995174143499442/",
+    "https://www.facebook.com/partequip0s/posts/en-partequipos-la-tecnolog%C3%ADa-mueve-nuestra-log%C3%ADstica-con-nuestro-sistema-vlm-aut/122355568550218198/",
+    "https://www.facebook.com/vlmcoaching/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VLM SAS note 社長",
+   "results": [
+    "https://japan.zdnet.com/article/35208121/",
+    "https://enterprisezine.jp/article/detail/24309",
+    "https://www.youtube.com/watch?v=9VT9fS1NbFo",
+    "https://enterprisezine.jp/article/detail/24232",
+    "https://akihikowatanabe.github.io/paper_notes/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "VLM SAS X 投稿",
+   "results": [
+    "https://x.com/vlmrun",
+    "https://github.com/zengyan-97/X-VLM",
+    "https://docs.nvidia.com/vss/vision-agent/vss-agents/agent-customization/customize-models/configure-the-vlm",
+    "https://www.milestonesys.com/press-releases/milestone-launches-vision-language-model?srsltid=AY6E960c-HuJwW_RB0noKgWASlfHX-bPWDDeKOhhE2-BC2xM01I7BInb",
+    "https://arxiv.org/abs/2111.08276",
+    "https://megagon.ai/jp/vlms-conflicting-info-which-does-it-trust/",
+    "https://www.reddit.com/r/LLM/comments/1rn4uhx/exploring_zeroshot_vlms_on_satellite_imagery_for/?tl=ja",
+    "https://media.tcdigital.jp/ai-knowledge-flow/articles/vlm-tacit-knowledge-annotation/",
+    "https://x.com/vlm_chan/status/2112168983759880407",
+    "https://huggingface.co/MgGladys/code_SAS_VLM2Vec"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "name": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T07:59:48.810364+00:00",
+ "official_url": "https://www.hasstak.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Başaranlar CNC Makina, founded in 1997, provides machine tools and serial production services for industries such as automotive, casting, and defense, becoming a reliable solution partner. In the early 2000s, it restructured under the HASSTAK brand to focus on precision tool manufacturing, launching Turkey’s first locally produced Adjustable Precision Hole Boring Tool under HASSbara.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "pass": 3
+   },
+   {
+    "quote": "With continuous R&D, its product range expanded to include HASSkanal (channel milling), HASSkaba (roughing tools), HASSkata (hole cutters), and HASSentrik (eccentric adapters). Today, HASSTAK offers high-precision, high-performance solutions to both domestic and international customers.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Leveraging its local production strength, engineering expertise, and customer-focused approach, HASSTAK aims to grow globally, deliver world-class solutions, and strengthen Turkey’s position in the international market.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Başaranlar CNC Makina, founded in 1997, provides machine tools and serial production services for industries such as automotive, casting, and defense, becoming a reliable solution partner. In the early 2000s, it restructured under the HASSTAK brand to focus on precision tool manufacturing, launching Turkey’s first locally produced Adjustable Precision Hole Boring Tool under HASSbara.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. — Başaranlar CNC Makina, founded in 1997, provides machine tools and serial production services for industries such as automotive, casting, and defense, becoming a reliable solution partner.",
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "pass": 3
+   },
+   {
+    "quote": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. — BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. - Cutting and Holding Tools - Maltepe, İstanbul. A B2B supplier platform for Türkiye's metalworking and su...",
+    "url": "https://www.machineer.com.tr/en/firmalar/basaranlar-cnc-makina-takim",
+    "pass": 3
+   },
+   {
+    "quote": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. — Bu kapsamda HASSbara ile Türkiye’nin ilk yerli ayarlanabilir hassas delik büyütme takımı geliştirilmiştir. Ar-Ge çalışmalarıyla ürün gamı; HASSkanal, HASSkaba, HASSkata ve HASSentrik markalarıyla genişletilmiştir.",
+    "url": "https://www.maktekfuari.com/brand/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hasstak.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.basaranlarcnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://basaraneller.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/en/firmalar/basaranlar-cnc-makina-takim",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.basaranlarmakina.com.tr/en/basaranlar/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ccm-comork.com/en/distributor.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hashima.co.jp/license/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.basaranlarmakina.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wardcnc.com/brands/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.basaranlarcnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://basaraneller.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/en/firmalar/basaranlar-cnc-makina-takim",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.basaranlarmakina.com.tr/en/basaranlar/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.basaranlarmakina.com.tr/en/basaranlar/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://product.costar.com/suiteapps/professionals/companies/detail/zcr50tz/summary",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bizinside.co/en/companies/0105567047737",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/top-lists",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "https://www.basaranlarcnc.com/",
+    "https://basaraneller.com.tr/en/",
+    "https://www.machineer.com.tr/en/firmalar/basaranlar-cnc-makina-takim",
+    "https://www.maktekfuari.com/brand/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti",
+    "https://turkishmakers.com/en/manufacturer/basaranlar-cnc-makina-takim-san-tic-ltd-istanbul-b6c2fa7f",
+    "https://www.europages.co.uk/en/company/hasstak-başaranlar-metalworking-tools-başaranlar-cnc-maki̇na-takim-sanayi̇-ve-ti̇caret-li̇mi̇ted-şi̇rke-22393331",
+    "https://www.dnb.com/business-directory/company-profiles.basaranlar_cnc_makina_takim_sanayi_ve_ticaret_limited_sirketi.326bb27dfa770f67eaab19d19645440d.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.basaranlarmakina.com.tr/en/basaranlar/about",
+    "https://www.maktekfuari.com/brand/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti",
+    "https://www.ccm-comork.com/en/distributor.html",
+    "https://www.hashima.co.jp/license/",
+    "https://en.nakanishi-spindle.com/network/",
+    "https://www.topturn.com/exec/msg.php?mid=99&cid=99&lg=T",
+    "https://www.autogrip-machinery.com/ja/sales-network",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "http://www.basaranlarmakina.com.tr/en/",
+    "https://www.dnb.com/business-directory/company-profiles.basaranlar_cnc_makina_takim_sanayi_ve_ticaret_limited_sirketi.326bb27dfa770f67eaab19d19645440d.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.hasstak.com/",
+    "http://www.basaranlarmakina.com.tr/en/",
+    "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "https://www.wardcnc.com/brands/",
+    "https://basaranlarproses.com/",
+    "https://tandem.com.tr/en",
+    "https://www.hasstak.com/iletisim.php",
+    "https://www.basaranlarmetal.com/",
+    "https://integralteknoloji.com/",
+    "https://www.basaranlarcnc.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/katilimci-listesi/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti-145531-3162",
+    "https://www.basaranlarcnc.com/",
+    "https://basaraneller.com.tr/en/",
+    "https://www.machineer.com.tr/en/firmalar/basaranlar-cnc-makina-takim",
+    "https://www.europages.co.uk/en/company/hasstak-başaranlar-metalworking-tools-başaranlar-cnc-maki̇na-takim-sanayi̇-ve-ti̇caret-li̇mi̇ted-şi̇rke-22393331",
+    "https://turkishmakers.com/en/manufacturer/basaranlar-cnc-makina-takim-san-tic-ltd-istanbul-b6c2fa7f",
+    "https://www.maktekfuari.com/brand/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "http://www.basaranlarmakina.com.tr/en/basaranlar/about",
+    "https://www.hasstak.com/",
+    "https://www.maktekfuari.com/brand/basaranlar-cnc-makina-takim-san-ve-tic-ltd-sti",
+    "https://webinone.com/reseller-program",
+    "https://een.ec.europa.eu/partnering-opportunities/turkish-start-company-offering-integrated-cadcam-cnc-control-and",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.youtube.com/watch?v=LlpWv-nwy9k",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "http://www.basaranlarmakina.com.tr/en/basaranlar/about",
+    "https://product.costar.com/suiteapps/professionals/companies/detail/zcr50tz/summary",
+    "https://bizinside.co/en/companies/0105567047737",
+    "https://www.zoominfo.com/top-lists",
+    "https://c4ads.org/commentary/putting-the-pieces-together/",
+    "https://yijinsolution.com/industry-insights/cnc-machining-statistics/",
+    "https://basaraneller.com.tr/en/corporate.php",
+    "https://www.sphericalinsights.com/blogs/top-20-companies-in-global-cnc-tool-and-cutter-grinding-machine-market-2026-2035-expert-view-by-spherical-insights",
+    "https://www.cinovasyon.com/en/investors-partners/",
+    "https://www.dnb.com/business-directory/company-profiles.basaranlar_cnc_makina_takim_sanayi_ve_ticaret_limited_sirketi.326bb27dfa770f67eaab19d19645440d.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/hyosasa/n/nd36879962602",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/astroressam/status/973211654228971520",
+    "https://jf.x.com/images/media-preview/2120242500040589717",
+    "https://x.com/MatriksBilanco/status/2029964950547190114",
+    "https://x.com/OmerFarukBsrn06",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/emirhan-akkus",
+    "https://tr.linkedin.com/in/y%C3%BCksel-akku%C5%9F-76aa59105",
+    "https://www.linkedin.com/pub/dir/Yuksel/Akku%C5%9F?trk=public_profile_samename-see-all",
+    "https://tr.linkedin.com/in/metin-%C3%B6zt%C3%BCrk-1b8199356",
+    "https://tr.linkedin.com/in/turgay-basaran-b358b5165",
+    "https://www.linkedin.com/in/dr-eng-osman-boydas-0580b7183",
+    "https://tr.linkedin.com/directory/companies/b-3",
+    "https://tr.linkedin.com/in/ozgur-basaran/en",
+    "https://tr.linkedin.com/in/imran-akku%C5%9F-07b25428a",
+    "https://tr.linkedin.com/company/hasstak"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/p/Pres-100054269240149/",
+    "https://www.facebook.com/basaranlarmakinacorum/",
+    "https://www.facebook.com/people/Başaranlar-Makina/100066535759859/",
+    "https://www.facebook.com/basaraneller/",
+    "https://www.facebook.com/people/Başaranlar-Nakliyat-Ve-Makina-San-Tic-Ltd-Şti/100057254118072/",
+    "https://www.facebook.com/BasaranGroup/",
+    "https://www.facebook.com/100057254118072/videos/1231000293652902/",
+    "https://www.facebook.com/basaranlartarmmakinalar/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "http://www.basaranlarmakina.com.tr/en/basaranlar/about",
+    "https://www.hasstak.com/haberler.php",
+    "https://sptmak.com/",
+    "https://makinatakim.com.tr/en/corporate/milestones/",
+    "https://gncmak.com/en/corporate/about-us",
+    "https://rscnc.com.tr/en/about-us/",
+    "https://tr.linkedin.com/company/sptcncmakina",
+    "https://yuntes.com.tr/en/marka-rehberi/",
+    "https://www.uzmanlarcnc.com/en/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.basaranlar_cnc_makina_takim_sanayi_ve_ticaret_limited_sirketi.326bb27dfa770f67eaab19d19645440d.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "BAŞARANLAR CNC MAKİNA TAKIM SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://www.hasstak.com/",
+    "http://www.basaranlarmakina.com.tr/en/",
+    "https://x.com/hashtag/Machining",
+    "https://www.facebook.com/upvcprocessingmachine/posts/you-can-get-this-perfect-double-head-cutting-machine-for-your-pvc-and-aluminium/1684448480354066/",
+    "https://www.youtube.com/watch?v=SZfOhDZvJW4",
+    "https://tezmaksan.com/tr",
+    "https://www.instagram.com/p/CWKwwncoESZ/",
+    "https://www.facebook.com/upvcprocessingmachine/videos/whatsapp-90-543-769-1912erhanbilenplastmakcomsc100-pvc-profile-double-corner-wel/722682295402457/",
+    "https://www.instagram.com/reel/DIsuh86tpxm/",
+    "https://www.basaranlarcnc.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
+ }
+}

@@ -1,0 +1,335 @@
+{
+ "name": "Danatronıcs",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T08:22:04.895963+00:00",
+ "official_url": "https://www.danatronics.com/customer-service",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "At Danatronics™ we take pride in providing the very best service to our customers. Please view this page for answers to your questions or review our product pages.",
+    "url": "https://www.danatronics.com/customer-service",
+    "pass": 1
+   },
+   {
+    "quote": "prior to sending equipment in so we can try to troubleshoot over the phone. If you are sure your unit needs to come in for recalibration or repair you can fill out the repair form under the service and support section of our website. Please be sure to send both your gage and probes when sending a gage in.",
+    "url": "https://www.danatronics.com/customer-service",
+    "pass": 1
+   },
+   {
+    "quote": "FIND A Representative",
+    "url": "https://www.danatronics.com/customer-service",
+    "pass": 1
+   },
+   {
+    "quote": "“To provide the highest level of product innovation and quality as well as an outstanding level of customer satisfaction”.",
+    "url": "https://www.danatronics.com/about.html",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@danatronics.com",
+    "url": "https://www.danatronics.com/customer-service",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.danatronics.com/customer-service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.danatronics.com/about.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://bestcarweb.jp/feature/column/1654047",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robotstart.info/article/2026/01/20/381570.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%82%A2%E3%83%B3%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nokia.com/ja_jp/about-us/data/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.coursehero.com/file/70059991/Case-analysis-NATOdocx/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slideshare.net/slideshow/case-solution-for-dynatronics-inc/63222747",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecasesolutions.com/dynatronics-inc-19115",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dynatrace.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/dynatronics/st5qa3zmoly8tdh8k",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/danatronics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/dynatronics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/dynatronics",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Danatronıcs 日本 導入",
+   "results": [
+    "https://www.danatronics.com/",
+    "https://bestcarweb.jp/feature/column/1654047",
+    "https://robotstart.info/article/2026/01/20/381570.html",
+    "https://www.danatronics.com/index.php?link=category&id=1",
+    "https://www.dynatrace.com/ja/customers/",
+    "https://global.toyota/jp/newsroom/toyota/44960600.html",
+    "https://www.proofpoint.com/jp/blog/cyberthreats/dmarc-adoption-industry-japan-us-2026"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Danatronıcs 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://ja.wikipedia.org/wiki/ナイアンティック",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.nokia.com/ja_jp/about-us/data/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.danatronics.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Danatronıcs Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Danatronıcs manufacturing customer case study",
+   "results": [
+    "https://www.coursehero.com/file/70059991/Case-analysis-NATOdocx/",
+    "https://www.slideshare.net/slideshow/case-solution-for-dynatronics-inc/63222747",
+    "https://www.thecasesolutions.com/dynatronics-inc-19115",
+    "https://www.dynatrace.com/customers/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/dana_automotive_case_study.pdf",
+    "https://www.thecasesolutions.com/dynatronics-inc-abridged-18893",
+    "https://www.danatronics.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Danatronıcs white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://upcloud.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Danatronıcs founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/dynatronics/st5qa3zmoly8tdh8k",
+    "https://www.crunchbase.com/organization/danatronics",
+    "https://craft.co/dynatronics",
+    "https://acquirezy.com/organization/dynatronics",
+    "https://compworth.com/company/dynatronics-corporation",
+    "https://www.privco.com/company/dynatronics-corporation",
+    "https://aeroleads.com/c/dynatronics"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Danatronıcs",
+   "results": [
+    "https://note.com/tag/ヴァイスシュヴァルツ",
+    "https://note.com/fp_tax_note/n/n4ad9f119c0d2",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/suesama/n/n21cd4a578bce",
+    "https://note.com/bonustrack/n/n4da55d43b918",
+    "https://note.com/assolato25253/n/n8c42ab9df9a9",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Danatronıcs",
+   "results": [
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/reduxx/status/1902525068464341394",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/EppoTjuchem/status/2127148960976666658",
+    "https://x.com/dominguezedwin_/status/2117106294968488244"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Danatronıcs",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Danatronıcs",
+   "results": [
+    "https://www.facebook.com/eagleriverhistoricalsociety/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/communitycareconnections/",
+    "https://www.facebook.com/marketplace/item/26433100836371135/",
+    "https://www.facebook.com/marketplace/item/28805897852333274/",
+    "https://www.facebook.com/marketplace/item/29404535555849322/",
+    "https://www.facebook.com/marketplace/item/39921151274195294/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Danatronıcs note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.youtube.com/watch?v=6UyHLkt4Vz8",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://www.danatronics.com/",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Danatronıcs X 投稿",
+   "results": [
+    "https://x.com/dancenumber50/status/2127778671473877112",
+    "https://www.danatronics.com/",
+    "https://www.danatronics.com/index.php?link=category&id=1",
+    "https://x.com/nyalra/status/2127747976307364181",
+    "https://www.nixdix.com/",
+    "https://akiguard.com/post-929/",
+    "https://twiman.net/search?q=丹星&m=tweet&o=1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

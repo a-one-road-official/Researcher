@@ -1,0 +1,1986 @@
+{
+ "name": "ANYbotics",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T08:39:26.243195+00:00",
+ "official_url": "https://www.anybotics.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$18,000",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$135,800,000",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "label": "8. Seed Round",
+    "value": "01-Apr-2019    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   },
+   {
+    "label": "5. Seed Round",
+    "value": "01-Jul-2017    Completed Generating Revenue",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Hagenholzstrasse 83a, Zurich, 8050, CH",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2016",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "They provide operator insights that increase plant uptime, reduce costs, and improve safety by removing workers from hazardous areas.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYmal X is here: Read the press release",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unlike manual inspections or stationary sensors, ANYmal provides complete facility coverage in a scalable, safe, and cost-efficient manner.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your team with inspection robots to improve their daily work:",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "streamline operations for greater productivity and ensure your people stay safe.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Boost uptime, cut maintenance costs, and improve safety with autonomous inspections.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "I consent to the processing of my data in accordance with your",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Candidate Privacy Policy",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media (LinkedIn, Facebook, etc.)",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding, deployment, and integration of ANYmal",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The ANYbotics reseller partner network provides worldwide access to ANYmal while ensuring optimal robot uptime through dedicated service at your facility.",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision reality capture with BLK ARC, built for efficient use with autonomous ground robots.",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AWS is our preferred cloud partner and provides reliable and secure IT infrastructure for Robot-as-a-Service (RaaS)",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens Xcelerator is an integrated portfolio of software, services, and application development designed to support digital enterprises.",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "I consent to the processing of my data in accordance with your",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Candidate Privacy Policy",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media (LinkedIn, Facebook, etc.)",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding, deployment, and integration of ANYmal",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The ANYbotics reseller partner network provides worldwide access to ANYmal while ensuring optimal robot uptime through dedicated service at your facility.",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "High-precision reality capture with BLK ARC, built for efficient use with autonomous ground robots.",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "AWS is our preferred cloud partner and provides reliable and secure IT infrastructure for Robot-as-a-Service (RaaS)",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens Xcelerator is an integrated portfolio of software, services, and application development designed to support digital enterprises.",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "I consent to the processing of my data in accordance with your",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Candidate Privacy Policy",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media (LinkedIn, Facebook, etc.)",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Build on a powerful, rugged and waterproof platform",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Ruggedized field-proven platform",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYbotics advances academic robotics with launch of manipulation payload at ICRA 2025. Read more in the press release!",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to the well-curated access to the different levels of software, our students can explore new control ideas, work on novel navigation approaches, or test new application ranging from construction to space exploration.",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "How can your operations profit from ANYmal?",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "I consent to the processing of my data in accordance with your",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Candidate Privacy Policy",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Social Media (LinkedIn, Facebook, etc.)",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Creating a Workforce of",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYbotics is the leading provider of autonomous robotic solutions to improve the safety, efficiency, and sustainability of industrial work",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "and Promoting Better Societies",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are driven by a passion for technological advancement and a desire to create a positive impact on society. Since 2009, our team pioneers robotics technology with the focus to deliver customer value through increased productivity, plant sustainability, and improved lives of workers.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are driven by a passion for technological advancement and a desire to create a positive impact on society. Since 2009, our team pioneers robotics technology with the focus to deliver customer value through increased productivity, plant sustainably, and improved lives of workers.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Promoting better societies",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We develop autonomous robots with the uncompromising purpose of industrial deployment. We support the",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "From the first prototype built at the ETH Zurich in 2009, the team has been passionate about pushing the limits of what robots can do, and how they transform the way industrial facilities are operated. ANYbotics was founded in 2016 to industrialize this technology.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Péter is co-founder and CEO of ANYbotics. During the first years, he led the company’s business development and marketing activities. In his doctorate at ETH Zurich, Péter developed perception and motion planning algorithms for legged robots in challenging environments.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Fredrik is the CFO of ANYbotics and leads the finance, administration and HR activities. Fredrik holds a Double Master’s Degree from the University of St. Gallen and prior to joining ANYbotics spent five years doing M&A in one of Switzerland’s leading advisories.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Thierry is the CRO of ANYbotics and leads all commercial operations, including sales, marketing, customer success, and go-to-market strategy. Before joining ANYbotics, he held senior leadership roles at Hexagon, Siemens Digital Industries Software, and GE Digital, driving global growth across industrial technology sectors.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "As CTO at ANYbotics, Andrea leads the development of next-generation AI-driven robot architecture. He holds Master’s Degrees from Politecnico di Milano and the Bologna Business School in Electronic Engineering and Technology Management, respectively. Before joining ANYbotics, Andrea spent 20+ years in complex mechatronic systems and scaling in competitive markets.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Christian is a Partner at NGP Capital and has been on the board of many leading transportation companies and led investments in startups that are disrupting how consumers experience transportation products and services. Christian’s passion is to work closely with exceptional entrepreneurs and support dedicated teams to build global sustainable businesses.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Young is a Silicon Valley entrepreneur and Founding Managing partner of Walden Catalyst Ventures whose passion is building businesses and fostering emerging technologies that have the potential to transform the world for the better. Young serves as Chairman of the Board of HARMAN and Senior Advisor to Samsung Electronics.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Marco Hutter",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Marco is Associate Professor at ETH Zurich, Branco Weiss Fellow, co-founder and Vice-Chairman of ANYbotics. His research interests are in the development of novel machines and actuation concepts together with the underlying control, planning, and learning algorithms for locomotion and manipulation.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Prof. Dr. Roland Siegwart",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Roland is Professor for Autonomous Systems and Director of the Wyss Zurich at ETH Zurich. He is a recipient of the IEEE RAS Pioneer Award and one of the most cited researchers in robotics. His research interests are in ground and flying robots that can autonomously operate in challenging environments.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our values are behind every technological advancement, every robot we develop, every solution we roll out, every new talent we hire, and every moment we share as a team.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Improve work for humankind.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Act entrepreneurially as a",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver on what we promise.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "From the World Economic Forum to the Davos Tech Summit, and on to Switzerland Global Enterprise's Export Award. There is always another milestone around the corner, and we celebrate every one of them together.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Our ANYmal robotic solutions automate industrial inspections.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "They provide operator insights that increase plant uptime, reduce costs, and improve safety by removing workers from hazardous areas.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial assets monitored",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by industrial teams worldwide.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYmal automates industrial inspections end to end, collecting consistent, actionable data across complex facilities while keeping people out of harm’s way.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We serve industrial operators with automated robotic inspections to support their efforts in monitoring and maintaining their plants.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The operations platform for autonomous industrial inspection that helps maintenance and reliability teams plan robot missions, spot failing equipment, and turn findings into work orders.",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See the impact of automated industrial and routine inspection",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate ANYmal in Cognite’s industrial DataOps platform for optimal asset performance management.",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate ANYmal in Cognite’s industrial DataOps platform for optimal asset performance management.",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "perception, manipulation, and cutting-edge industrial use cases",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Build on top of ANYmal industrial-grade autonomous software",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYbotics is the leading provider of autonomous robotic solutions to improve the safety, efficiency, and sustainability of industrial work",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are driven by a passion for technological advancement and a desire to create a positive impact on society. Since 2009, our team pioneers robotics technology with the focus to deliver customer value through increased productivity, plant sustainability, and improved lives of workers.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are driven by a passion for technological advancement and a desire to create a positive impact on society. Since 2009, our team pioneers robotics technology with the focus to deliver customer value through increased productivity, plant sustainably, and improved lives of workers.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "We develop autonomous robots with the uncompromising purpose of industrial deployment. We support the",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "From the first prototype built at the ETH Zurich in 2009, the team has been passionate about pushing the limits of what robots can do, and how they transform the way industrial facilities are operated. ANYbotics was founded in 2016 to industrialize this technology.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Thierry is the CRO of ANYbotics and leads all commercial operations, including sales, marketing, customer success, and go-to-market strategy. Before joining ANYbotics, he held senior leadership roles at Hexagon, Siemens Digital Industries Software, and GE Digital, driving global growth across industrial technology sectors.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Hanspeter is a co-founder of ANYbotics and acts as chairman of the board. He completed the first Robotics PhD at ETH Zurich in 1989 and since then had an intense industrial career.",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Join us and you’ll be at the centre of that work, shaping the robotic systems our customers run their operations on, and helping change how industrial work gets done, so the routine and hazardous rounds fall to robots instead of people.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our North American base. The San Francisco team works close to customers and partners across the region, driving commercial growth and supporting deployments in some of the most demanding industrial environments.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "(Senior) Field Engineer, Industrial Robotics",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Field Deployment Technician, Industrial Robotics (Remote)",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrialization / Electronics Test Engineer",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Engineer",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Senior Industrialization Engineer",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Inspection & Data Insights | Solutions - ANYbotics",
+    "url": "https://www.anybotics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Inspection",
+    "url": "https://www.anybotics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate industrial inspection - ANYbotics",
+    "url": "https://www.anybotics.com/solutions/automate-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Automating industrial and routine inspections is the key to improving operational efficiency, reducing downtime, and enhancing worker safety.",
+    "url": "https://www.anybotics.com/solutions/automate-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Monitor gas concentration levels in real-time and enable operators to take early precautionary measures.",
+    "url": "https://www.anybotics.com/solutions/automate-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Extend inspection coverage across large industrial sites with mobile sensing",
+    "url": "https://www.anybotics.com/solutions/automate-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "The operations platform for autonomous industrial inspection that helps maintenance and reliability teams plan robot missions, spot failing equipment, and turn findings into work orders.",
+    "url": "https://www.anybotics.com/solutions/automate-inspection/",
+    "pass": 1
+   },
+   {
+    "quote": "Vigier Ciment and ANYbotics detect hidden problems before they cause costly plant shutdowns",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-mining-metals-minerals/",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous industrial inspection at scale:",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-oil-gas/",
+    "pass": 1
+   },
+   {
+    "quote": "industrial assets monitored",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-oil-gas/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYmal X takes over routine rounds, so operators spend less time near dangerous equipment and atmospheres.",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-oil-gas/",
+    "pass": 1
+   },
+   {
+    "quote": "On each round, ANYmal X checks the assets your operators inspect today, using visual, thermal, acoustic and optional gas sensing. Every finding lands in ANYbotics Shift™ as structured asset-condition data.",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-oil-gas/",
+    "pass": 1
+   },
+   {
+    "quote": "Can it work across stairs and multiple plant levels?",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-oil-gas/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYbotics Shift organizes readings, images and recordings by asset, so teams can review condition history and investigate anomalies. REST API integrations connect confirmed findings to existing maintenance, asset-performance and plant systems. The workflow and connections are configured with your IT, OT and reliability teams.",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-oil-gas/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase worker safety and efficiency while maximizing plant uptime",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Large areas of chemical plants are classified as Zone 1 and require certified equipment to avoid potential ignition or hot permits. ANYmal X brings automated robotic inspection to these areas.",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "Non-ATEX zones require regular inspection to ensure safety, compliance, and operational efficiency. ANYmal brings scalable automated robotic inspection to complex chemical plants.",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "The extrapolation of the savings over a year, for one plant, shows about a 1.5% increase in production uptime. This is a significant contribution directly attributable to ANYmal.",
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-chemicals/",
+    "pass": 1
+   },
+   {
+    "quote": "From the first prototype until today, the team of robotic experts behind ANYbotics is guided by what creates value at the site of deployment: our solutions aim to support large asset operators around the world to reach their ambitious goals in safety, sustainability, efficiency, and profitability.",
+    "url": "https://www.anybotics.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYmal is an autonomous, robotic end-to-end inspection solution that continuously monitors plant health and equipment. As a ‘ready-to-go’ solution, ANYmal enables customers to automate inspections and add value immediately.",
+    "url": "https://www.anybotics.com/outokumpu-anybotics-partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "品質安定化システム Digital Plant Operation Intelligence (DPI)",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "プラント画像アナライザ (OpreX Plant Image Analyzer)",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "OpreX Intelligent Manufacturing Hub",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial AI 次世代自律操業の実現に向けて",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "さらにAI技術を使用した当社の『OpreX Plant Image Analyzer（プラント画像アナライザ）』を組み合わせることで点検作業のデジタル化推進に貢献します」",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics – Case Study | PHILIPPS & BYRNE",
+    "url": "https://www.philipps-byrne.com/case-studies/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics builds autonomous four-legged robots that inspect industrial plants where humans shouldn’t have to go. In early 2025, the Zurich scale-up asked us to point our due-diligence lens at their own stack — before anyone else does.",
+    "url": "https://www.philipps-byrne.com/case-studies/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "For ANYbotics, an ETH Zurich spin-off whose ANYmal robots combine legged locomotion, on-board AI and a fleet management cloud, that question spans an unusually deep stack — from perception models running on the robot to the software platform operating fleets across customers’ industrial sites.",
+    "url": "https://www.philipps-byrne.com/case-studies/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "Zurich-based ANYbotics, a spin-off of ETH Zurich, develops ANYmal — autonomous legged robots for industrial inspection in energy, process and infrastructure facilities, combining robotics, AI-based perception and a fleet management platform. In September 2025, the company announced a funding round of over €127 million.",
+    "url": "https://www.philipps-byrne.com/case-studies/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Robotics, Industrial Inspection, Autonomous Robots, Robotic Inspection",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "We are interested in becoming a reseller or a partner",
+    "url": "https://www.anybotics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The ANYbotics reseller partner network provides worldwide access to ANYmal while ensuring optimal robot uptime through dedicated service at your facility.",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Want to become a partner?",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We are interested in becoming a reseller or a partner",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "The ANYbotics reseller partner network provides worldwide access to ANYmal while ensuring optimal robot uptime through dedicated service at your facility.",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Want to become a partner?",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We are interested in becoming a reseller or a partner",
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "We are interested in becoming a reseller or a partner",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency Policy: We are not currently partnering with external search firms or recruitment agencies. Any profiles or resumes submitted to ANYbotics employees without a prior written agreement will be considered public disclosure and the property of ANYbotics, involving no liability or fee for subsequent hiring.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "We are interested in becoming a reseller or a partner",
+    "url": "https://www.anybotics.com/solutions/",
+    "pass": 1
+   },
+   {
+    "quote": "We are interested in becoming a reseller or a partner",
+    "url": "https://www.anybotics.com/news/category/case-studies/",
+    "pass": 1
+   },
+   {
+    "quote": "We are interested in becoming a reseller or a partner",
+    "url": "https://www.anybotics.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "First ANYmal Research Meet-Up Hosted by ANYbotics in Japan",
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "pass": 1
+   },
+   {
+    "quote": "循環型社会を通じ中東と日本をつなぐ（１）",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "循環型社会を通じ中東と日本をつなぐ（２）",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "横河電機株式会社（本社：東京都武蔵野市 取締役 代表執行役社長：重野 邦正 以下「横河電機」）とスイスの産業点検ロボットのリーディングカンパニーであるANYbotics AG（エニボティクス 本社：チューリッヒ、スイス CEO：Dr. Péter Fankhauser 以下「ANYbotics」) は、横河電機の「OpreX™ Robot Management Core（ロボット管理コア）」ソフトウェアをANYboticsの最新の防爆ロボット「ANYmal X」を含むロボットラインアップのソフトウェアスタックと統合するパートナーシップ契約を締結しましたのでお知らせします",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "本文中で使用されている会社名、団体名、商品名、サービス名およびロゴ等は、横河電機株式会社、ANYbotics AG、各社および各団体の登録商標または商標です",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "横河電機株式会社 コミュニケーション統括センター 広報部",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "4足歩行ロボット ANYmal X｜日本バイナリー",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ANYmalX.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本で使うには、国内の型式検定が要る",
+    "url": "https://media.huroc.org/articles/anybotics-anymal-x-explosion-proof-inspection-delivery/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYmal Xが日本のプラントの危険箇所を歩くには、欧州の認証とは別に、国内の型式検定に通ることが要る",
+    "url": "https://media.huroc.org/articles/anybotics-anymal-x-explosion-proof-inspection-delivery/",
+    "pass": 3
+   },
+   {
+    "quote": "第9章 導入事例――Valhall、Northern Lights、Tornio",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本の読者にとって最も重要な出来事が、2026年2月10日に起きている",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "横河電機は、産業制御と自動化を専門とする日本の多国籍企業（東証6841）である",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第三に、日本の産業にとっての角度",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "これは、日本の産業ソフトウェア企業がフィジカルAIの時代にどう関わりうるかを示す、具体的な事例である",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第18回のIntrinsicの回、第19回のNEURAの回で、筆者は「日本には産業ソフトウェアの垂直統合が乏しい」と書いた",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "実際、ANYboticsの投資家にはサウジアラビアのAramco Ventures、日本のTDK Venturesが並んでいる",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "本連載TOP20の最終回として、日本の読者に向けた論点を三つ挙げる",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2026年2月の提携は、日本企業がフィジカルAIの時代にどう関わりうるかを示す具体例である",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第16回のSiemens、第18回のIntrinsicで見た「工場のOSを誰が握るか」という争いに対して、日本企業が実際に打った手として記録しておきたい",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業がフィジカルAIをどこから入れるかを考えるとき、この基準は使える",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "日本の産業は、この種の壁を作ることが得意なはずである",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAIの競争を「安く作れるかどうか」だけで見ると、日本に勝ち目は薄い",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "| 市場構造の分析、日本への含意 | 筆者の見解 |",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "第9章 導入事例――Valhall、Northern Lights、Tornio",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "日本の読者にとって最も重要な出来事が、2026年2月10日に起きている",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "横河電機は、産業制御と自動化を専門とする日本の多国籍企業（東証6841）である",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "第三に、日本の産業にとっての角度",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "これは、日本の産業ソフトウェア企業がフィジカルAIの時代にどう関わりうるかを示す、具体的な事例である",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "第18回のIntrinsicの回、第19回のNEURAの回で、筆者は「日本には産業ソフトウェアの垂直統合が乏しい」と書いた",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "実際、ANYboticsの投資家にはサウジアラビアのAramco Ventures、日本のTDK Venturesが並んでいる",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "本連載TOP20の最終回として、日本の読者に向けた論点を三つ挙げる",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "2026年2月の提携は、日本企業がフィジカルAIの時代にどう関わりうるかを示す具体例である",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "第16回のSiemens、第18回のIntrinsicで見た「工場のOSを誰が握るか」という争いに対して、日本企業が実際に打った手として記録しておきたい",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業がフィジカルAIをどこから入れるかを考えるとき、この基準は使える",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "日本の産業は、この種の壁を作ることが得意なはずである",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAIの競争を「安く作れるかどうか」だけで見ると、日本に勝ち目は薄い",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "| 市場構造の分析、日本への含意 | 筆者の見解 |",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://www.anybotics.com/about-us/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you want to join a pioneering company that creates real impact through robotics? This is the place. Learn more about being part of the ANYbotics family.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Head of Revenue & Commercial Operations",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Agency Policy: We are not currently partnering with external search firms or recruitment agencies. Any profiles or resumes submitted to ANYbotics employees without a prior written agreement will be considered public disclosure and the property of ANYbotics, involving no liability or fee for subsequent hiring.",
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "ANYbotics Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ANYbotics",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ANYbotics?",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ANYbotics have?",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "See how our proprietary methodology utilizes historical data sets to synthesize the likelihood of an acquisition, IPO, or no exit event. Get a detailed look at the calculations behind our predictions.",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics has 200 total employees.",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   },
+   {
+    "quote": "What is ANYbotics’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for ANYbotics is",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   },
+   {
+    "quote": "Technical barrier to entry: Explosion-proof certification",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Process: Autonomous navigation and data acquisition",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Through reinforcement learning-based gait control, it supports autonomous movement in complex environments such as industrial stairs, narrow passages between machines, uneven ground, and wet floors.",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "6. Revenue and Revenue Growth",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics is in a period of expanding adoption among major industrial customers, and official figures for revenue and ARR (Annual Recurring Revenue) have not been disclosed (as of July 2026). On the other hand, the scale of the business can be inferred from the number of employees and the number of operational robots.",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Official revenue is undisclosed",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics does not disclose revenue or ARR. While the third-party site Latka lists \"$176.5M in revenue as of September 2025,\" the page itself states that these are estimates and have not been confirmed by management, so we treat this as data with low reliability based on the scale of operational robots.",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Although revenue is undisclosed, the momentum of growth is reflected in customers' additional adoption plans and the order status of the ANYmal X.",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The risk of commoditization of the entry barrier known as explosion-proof certification",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "*For comparison, the company itself (ANYbotics) is also listed at the top.",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYboticsは大手産業顧客への導入拡大期にあり、売上・ARR（Annual Recurring Revenue: 年間経常収益）の公式数値は公表されていません（2026年7月時点）",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "ANYboticsは売上・ARRを開示していません",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "Boston Dynamicsは2021年にHyundai Motor Groupが80%株式を評価額$1.1Bで取得しており、2027年にもNasdaq上場を目指す準備を進めていると報じられています",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "中国のUnitree Roboticsも2026年7月に上海証券取引所STAR Marketへの上場承認を取得し、2026年8月の公募価格決定時点の評価額は約$9Bと報じられています",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "2026年のIPO準備では評価額$1.5B超とする報道もあります（第三者報道ベース）",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "売上高、損益（非上場のため未開示）",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "売上高、損益（非上場のため未開示）",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【横河電機/ANYbotics AG】横河電機とANYbotics、OpreX Robot Managem... — Feb 10, 2026 · 「今後、『OpreX Robot Management Core』ソフトウェアとANYboticsの危険な作業環境対応ロボット技術を統合したソリューションとして、YOKOGAWAのグローバルネットワークを活用して提供し、お客様のロボットの導入計画から運用・保守までをトータルでサポートして ...",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "4足歩行ロボット ANYmal X｜日本バイナリー世界初の防爆四足歩行ロボットでプラント点検を効率化、横河電機がス...12個の脚アクチュエータを耐圧防爆ケースに収めた四足ロボ。ANYbotics...Nihon Binary & ANYbotics Announce Partnership for Japan — ANYmal X は、石油・ガス施設や化学工業での爆発性雰囲気を持つ環境に於ける定期的な巡回点検作業を自動化するために 設計された 防爆仕様4足歩行ロボット です。 点検用センサとソフトウェアが標準で実装された 自動点検専用ロボット で、製造元ANYbotics社が自社研究開発スタッフと 母体で ... Feb 10, 2026 · ANYboticsは、屋内外の作業環境において高度な機動性と自律性を備えた「ANYmal D」と、ATEXおよびIECExゾーン1環境での使用が認",
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ANYmalX.html",
+    "pass": 3
+   },
+   {
+    "quote": "12個の脚アクチュエータを耐圧防爆ケースに収めた四足ロボ。ANYbotics... — Oct 28, 2026 · スイスのANYboticsが2026年10月27日、石油・ガス・化学プラントの爆発性雰囲気の中を歩いて点検する四足ロボット「ANYmal X」の顧客への出荷を始めたと発表した。EquinorとDSM-Firmenichが納入先に名を連ねる。窒素を封入した密閉チャンバーや導電性の足で着火源を部品ごとに断つ設計で、11月のADIPEC ...",
+    "url": "https://media.huroc.org/articles/anybotics-anymal-x-explosion-proof-inspection-delivery/",
+    "pass": 3
+   },
+   {
+    "quote": "Nihon Binary & ANYbotics Announce Partnership for Japan — ANYbotics and Nihon Binary Announce Partnership in Japan Scaling autonomous inspection for large facility operations in Japan within the Oil & Gas, Chemicals, and Power sectors ANYbotics strengthens its presence in Japan, appointing Nihon Binary as a reseller partner.",
+    "url": "https://www.anybotics.com/news/nihon-binary-partnership-announcement/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYboticsとは｜ロボットの価格・最新動向・日本での導入｜Physical A... — 世界37社・95機種の人型ロボット・四足歩行ロボット・協働ロボットを価格・スペック・導入事例で比較。デジライズが国内外のロボットを取り扱い、現場訪問・3Dマッピング・選定・納品・導入FDE・保守まで一貫して受け持ちます。",
+    "url": "https://robot.digirise.ai/ja/companies/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - Wikipedia — ANYbotics was founded in 2016 as a spin-off from ETH Zurich 's research in quadrupedal robotics. [7][8] It was co-founded by Péter Fankhauser and Hanspeter Fässler. [9][10] In May 2023, ANYbotics received an investment of $50 million in Series B funding round. [7][11] ANYbotics is known for developing a quadruped robot named ANYmal. [12][13] The robot has been used in multi",
+    "url": "https://en.wikipedia.org/wiki/ANYbotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYmal at your doorstep through our global partners - ANYbotics — Discover ANYbotics global partners: onboarding, deployment, and integrateion of ANYmal according to your needs through regional services.",
+    "url": "https://www.anybotics.com/partners/",
+    "pass": 3
+   },
+   {
+    "quote": "Autonomous robotic inspection solutions - ANYbotics — ANYbotics provides autonomous legged robots for industrial applications to provide high availability and reliability in automated routine inspections.",
+    "url": "https://www.anybotics.com/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - Siemens — AI主導のロボット検査ソリューションの世界的リーダーであるANYbotics は、安全性、効率、持続可能性における重要な業界の課題に取り組んでいます。設計されました...",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "pass": 3
+   },
+   {
+    "quote": "【横河電機/ANYbotics AG】横河電機とANYbotics、OpreX Robot Managem... — Feb 10, 2026 · 横河電機の執行役デジタルソリューション統括本部ソリューション事業本部長である前田雅治は、次のように述べています。「今後、『OpreX Robot Management Core』ソフトウェアとANYboticsの危険な作業環境対応ロボット技術を統合したソリューションとして、YOKOGAWAのグローバルネットワークを活用し ...",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Nihon Binary & ANYbotics Announce Partnership for Japan — ANYbotics strengthens its presence in Japan, appointing Nihon Binary as a reseller partner. Tokyo-based Nihon Binary will increase inspection robot deployment in the country’’s oil & gas, chemical, power & energy, metals and transportation sectors. ANYbotics’ advanced mobile robots perform autonomous inspections, asset monitoring, and anoma",
+    "url": "https://www.anybotics.com/news/nihon-binary-partnership-announcement/",
+    "pass": 3
+   },
+   {
+    "quote": "【横河電機/ANYbotics AG】横河電機とANYbotics、OpreX Robot Managem... — Feb 10, 2026 · 横河電機株式会社（本社：東京都武蔵野市 取締役 代表執行役社長：重野 邦正 以下「横河電機」）とスイスの産業点検ロボットのリーディングカンパニーであるANYbotics AG（エニボティクス 本社：チューリッヒ、スイス CEO：Dr. Péter Fankhauser 以下「ANYbotics」) は、横河電機の「OpreX™ Robot Management ...",
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - Siemens — ANYbotics AI主導のロボット検査ソリューションの世界的リーダーであるANYbotics は、安全性、効率、持続可能性における重要な業界の課題に取り組んでいます。",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "pass": 3
+   },
+   {
+    "quote": "Swiss robot maker Anybotics finds Japanese partner — Sep 1, 2023 · Tokyo (SCCIJ) – Anybotics, a Swiss inspection robot producer, has appointed Nihon Binary as a reseller partner in Japan, thus strengthening its presence there. Tokyo-based Nihon Binary plans to increase the inspection robot deployment in the oil & gas, chemical, power & energy, metals, and transportation sectors.",
+    "url": "https://sccij.jp/news/swiss-robot-maker-anybotics-finds-japanese-partner/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies Archives - ANYbotics — Explore robotics case studies that highlight our solutions in real-word action: hear from our customers their success stories.",
+    "url": "https://www.anybotics.com/news/category/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics B2B Case Studies & Customer Successes — ANYbotics, a global leader in AI-driven robot inspection solutions, tackles critical industry challenges in safety, efficiency, and sustainability. Designed for the toughest industrial environments, ANYbotics' ANYmal robots excel in autonomous operations, advanced mobility, and real-time data collection, making them ideal for tasks such as routine ",
+    "url": "https://www.casestudies.com/company/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics Case Study: Outokumpu – This is how Outokumpu wants ... — Outokumpu (Primary Metal Manufacturing) partnered with ANYbotics (Machinery Manufacturing) to solve key challenges. \"This is how Outokumpu wants to make work safer\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/anybotics/case-study/this-is-how-outokumpu-wants-to-make-work-safer",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics – Case Study | PHILIPPS & BYRNE — About ANYbotics Zurich-based ANYbotics, a spin-off of ETH Zurich, develops ANYmal — autonomous legged robots for industrial inspection in energy, process and infrastructure facilities, combining robotics, AI-based perception and a fleet management platform.",
+    "url": "https://www.philipps-byrne.com/case-studies/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics — Customer story | Foxglove — ANYbotics is a Swiss robotics company that develops autonomous, four-legged robots designed for industrial inspections. Their flagship product, the ANYmal robot, navigates complex, hazardous, and multi-floor environments to perform routine monitoring, detect gas leaks, and collect thermal and acoustic data, keeping human workers out of dangerous areas.",
+    "url": "https://foxglove.dev/customers/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics – Market Position & Workforce Comparison – 2026 — Discover ANYbotics's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics Revenue, Funding & Valuation - prospeo.ioANYbotics - 2026 Company Profile, Team, Funding & Competitors ...ANYbotics 2026 Company Profile: Valuation, Funding ...ANYbotics ARR, revenue, valuation and headcount (2026)ANYbotics Revenue 2025: $176.5M Est. - getlatka.comANYbotics — founder & CEO Péter Fankhauser · $240M — ANYbotics has revenue of $4,000,000, estimated valuation of $12,800,000,",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - 2026 Company Profile, Team, Funding & Competitors ...ANYbotics 2026 Company Profile: Valuation, Funding ...ANYbotics ARR, revenue, valuation and headcount (2026)ANYbotics Revenue 2025: $176.5M Est. - getlatka.comANYbotics — founder & CEO Péter Fankhauser · $240M — Mar 22, 2026 · ANYbotics is a series B company based in Zurich (Switzerland), founded in 2016 by Peter Fankhauser, Hanspete",
+    "url": "https://tracxn.com/d/companies/anybotics/__Vn7BHz9bBT8R2cLQ_B1B3hHf-47uVwxrlBrVPLPTLUc",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics 2026 Company Profile: Valuation, Funding ...ANYbotics ARR, revenue, valuation and headcount (2026)ANYbotics Revenue 2025: $176.5M Est. - getlatka.comANYbotics — founder & CEO Péter Fankhauser · $240M — Information on valuation, funding, cap tables, investors, and executives for ANYbotics. Use the PitchBook Platform to explore the full profile. ARR $176.5M revenue (est.) · 236 employees ·",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics ARR, revenue, valuation and headcount (2026) — ARR $176.5M revenue (est.) · 236 employees · HQ Switzerland. ANYbotics on the AI Lounge Revenue Leaderboard of AI companies, private and public: revenue,…",
+    "url": "https://ai.lounge.ai/arr/anybotics",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "ANYbotics: A quadruped robot that walks to inspect hazardous ... ANYbotics, the subject of this article, is a Swiss company that develops industrial facility inspection solutions using the quadruped robot \"ANYmal.\" Founded in 2016 as a spin-off from the Robotics Systems Lab at ETH Zurich, the company is currently headquartered in Zurich. Co-founder and CEO Pé",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics: 爆発の危険がある現場を歩いて点検する四足ロボット Nov 3, 2026 · このようにANYboticsは、危険区域対応、予防保全、無人連続稼働という3つの利用シーンを組み合わせることで、点検業務の大部分を人手からロボットへ移管することを目指しています。",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "4-20. Reading ANYbotics' Physical AI Strategy｜香川友志 Aug 17, 2026 · ANYbotics AG was established in 2016 as a spin-off from ETH Zurich. The names listed as co-founders are Dr. Péter Fankhauser, Christian Gehring, and Marco Hutter (some documents also list Hanspeter Fässler as a co-founder).",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4-20.ANYboticsのフィジカルAI戦略を読む｜香川友志 Aug 17, 2026 · ANYboticsは四足ロボットで産業点検を変えるか――スイス発ロボットと現場フィジカルAI 欧米フィジカルAI 2026 完全版 第20回 シリーズ：欧米フィジカルAI 2026 完全版 副題：ヒューマノイドロボット・自動運転・産業ロボット・ロボット基盤モデルで見る「欧米AI企業TOP20＋番外編」 評価軸：AI部門 ...",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "ANYbotics: A quadruped robot that walks to inspect hazardous, explosion-prone sites｜生成AI事例集",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics: A quadruped robot that walks to inspect hazardous, explosion-prone sites",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics, the subject of this article, is a Swiss company that develops industrial facility inspection solutions using the quadruped robot \"ANYmal.\" Founded in 2016 as a spin-off from the Robotics Systems Lab at ETH Zurich, the company is currently headquartered in Zurich. Co-founder and CEO Péter Fankhauser launched the company based on the quadruped robot research he conducted while at ETH Zuri",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "While many companies in the inspection robot market choose wheeled or wall-climbing models, ANYbotics has focused on legged robots. They developed \"ANYmal X,\" which has obtained explosion-proof certification (ATEX/IECEx Zone 1) for the oil and gas industry, and began accepting orders in September 2022 (with deliveries to customers planned to start in 2026). The total funding raised has reached $15",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The core of the product",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYmal is a quadruped industrial inspection robot available in a standard model, \"ANYmal D,\" and an explosion-proof model, \"ANYmal X.\" It collects four types of data—camera footage, thermal images, sound, and gas concentration—simultaneously using multiple sensor devices mounted on a single unit. It features dust and water resistance (IP67 rating) that completely prevents dust ingress and withstan",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Technical barrier to entry: Explosion-proof certification",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Explosion-proof certification indicates that equipment can be used safely in areas where there is a risk of explosion. ANYmal X has obtained \"Zone 1\" certification under ATEX (Europe) and IECEx (international), the leading standards for this certification. ANYmal X is the only legged robot that holds this certification while being able to walk around facilities with multiple floors connected by st",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics: 爆発の危険がある現場を歩いて点検する四足ロボット｜生成AI事例集",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics: 爆発の危険がある現場を歩いて点検する四足ロボット",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "本稿で取り上げるANYbotics（エニーボティクス）は、四足歩行ロボット「ANYmal（エニマル）」による産業設備点検ソリューションを開発するスイス企業です。2016年にスイス連邦工科大学チューリッヒ校（ETH Zurich）のロボティクス研究室からスピンオフする形で創業し、現在はチューリッヒに本社を置いています。共同創業者でCEOのPéter Fankhauser（ペーター・ファンクハウザー）氏は、ETH Zurich在学中に取り組んだ四足ロボット研究を土台に会社を立ち上げました。従業員数は200名超（2024年12月の公式発表時点）で、人材データ会社LeadIQの集計では約250名（2026年4月時点）とされています。",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "点検ロボット市場では車輪走行型や壁面走行型を選ぶ企業が多いなか、ANYboticsは脚型にこだわり、石油・ガス業界向けに防爆認証（ATEX・IECEx Zone 1）を取得した「ANYmal X」を開発、2022年9月に受注を開始しました（顧客への納入は2026年開始を計画）。累計調達額は$152.4Mに達し（2025年9月時点）、既存顧客だけで今後数年間に300台以上の追加導入を計画しています（2022年3月のANYmal X発表時点）。CEOは顧客の本質的な課題を \"They don't have a robot problem, they have a data problem.\"（顧客が抱えているのはロボットの問題ではなく、データの問題だ）と表現しており、ハードウェアに加え、データ分析までの提供価値を強調しています。本記事では、ANYmalの仕組みと防爆認証、資金調達、導入企業の定",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "ANYmalは四足歩行の産業点検ロボットで、標準モデル「ANYmal D」と防爆モデル「ANYmal X」を展開しています。カメラ映像・熱画像・音・ガス濃度の4種類のデータを、1台に搭載した複数のセンサー機器でまとめて収集します。粉塵の侵入を完全に防ぎ一時的な水没にも耐える防塵防水性能（IP67等級）を持ち、全天候の屋外運用にも対応します。",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "防爆認証とは、爆発の危険がある場所でも安全に使える機器であることを示す認証です。ANYmal Xは、この認証の代表的な規格であるATEX（欧州）とIECEx（国際）の「Zone 1」認証を取得しています。認証を持ちながら、階段でつながった複数フロアの施設を歩き回れる脚型ロボットはANYmal Xだけで、石油・ガス、化学プラントなど爆発の危険がある現場でも作業者に代わって点検を行えます。",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "収集した点検データは自社開発の資産管理ソフト「Data Navigator」に集約され、異常の検知、過去データとの比較、測定値の推移の自動グラフ化を通じて、故障を未然に防ぐ保全につなげます。SAPやIBMなど既存の企業システムとの連携も可能です。",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.anybotics.com/robotics/anymal-x/",
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "pass": 3
+   },
+   {
+    "quote": "4-20.ANYboticsのフィジカルAI戦略を読む｜香川友志",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4-20.ANYboticsのフィジカルAI戦略を読む",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "ANYboticsは四足ロボットで産業点検を変えるか――スイス発ロボットと現場フィジカルAI",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "欧米フィジカルAI 2026 完全版 第20回",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "シリーズ：欧米フィジカルAI 2026 完全版",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "副題：ヒューマノイドロボット・自動運転・産業ロボット・ロボット基盤モデルで見る「欧米AI企業TOP20＋番外編」",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "評価軸：AI部門の有名度 / 資本力 / 技術力 / 収益度 / AI部門価値",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、会社発表・第三者による報道・将来計画・外部推計を区別して記述します。企業が自ら主張している内容は「同社によれば」「会社発表では」と明記し、報道機関が伝えた数字は「報道ベース」と付記しました。まだ実現していない計画は、実績と混同されないよう将来形で記述しています。金額は1ドル＝160円、1ユーロ＝170円で概算換算しています（2026年8月時点の目安）。",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4-20.ANYboticsのフィジカルAI戦略を読む｜香川友志",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "4-20.ANYboticsのフィジカルAI戦略を読む",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "ANYboticsは四足ロボットで産業点検を変えるか――スイス発ロボットと現場フィジカルAI",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "欧米フィジカルAI 2026 完全版 第20回",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "シリーズ：欧米フィジカルAI 2026 完全版",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "副題：ヒューマノイドロボット・自動運転・産業ロボット・ロボット基盤モデルで見る「欧米AI企業TOP20＋番外編」",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "評価軸：AI部門の有名度 / 資本力 / 技術力 / 収益度 / AI部門価値",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、会社発表・第三者による報道・将来計画・外部推計を区別して記述します。企業が自ら主張している内容は「同社によれば」「会社発表では」と明記し、報道機関が伝えた数字は「報道ベース」と付記しました。まだ実現していない計画は、実績と混同されないよう将来形で記述しています。金額は1ドル＝160円、1ユーロ＝170円で概算換算しています（2026年8月時点の目安）。",
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#ANYbotics\" - Results on X | Live Posts & Updates Results for \"#ANYbotics\" on X (Twitter). Find the latest posts, discussions, and updates about #ANYbotics. 20 results found.",
+    "url": "https://x.com/hashtag/ANYbotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics on X: \" Join us at @NVIDIARobotics GTC 2024, where ... 🤖 Join us at @NVIDIARobotics GTC 2024, where ANYbotics' co-founder Christian Gehring will introduce the audience to our autonomous industrial inspection #robot ANYmal and how @nvidia enables us to help #ANYmal train and get smarter.",
+    "url": "https://x.com/anybotics/status/1769678653271461946",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics has secured $50 million in #SeriesB funding to ... ANYbotics (@anybotics). 📣🎉 ANYbotics has secured $50 million in #SeriesB funding to revolutionize industrial inspection with its four-legged #robotic workforce ...",
+    "url": "https://x.com/anybotics/status/1658443428886183936",
+    "pass": 3
+   },
+   {
+    "quote": "BREAKING: @anybotics just started customer deliveries of ... lukas_m_ziegler (Lukas Ziegler). 10 likes 4 replies. 🚨 BREAKING: @anybotics just started customer deliveries of ANYmal X. It's the world’s first legged inspection robot certified for explosive atmospheres.",
+    "url": "https://x.com/lukas_m_ziegler/status/2117207591562412158",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics (@anybotics) / X An end-to-end robotic solution to automate industrial inspections. Our robots provide information to maximize equipment uptime, improve safety and reduce costs.",
+    "url": "https://x.com/anybotics",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ANYbotics - LinkedIn ANYbotics | 118,179 followers on LinkedIn. Swiss robotics company developing autonomous robots for industrial inspections. Let Robots Go Anywhere! | ANYbotics, a global leader in AI-driven robot ...",
+    "url": "https://www.linkedin.com/company/anybotics/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics | LinkedIn ANYbotics | 118,128 followers on LinkedIn. Swiss robotics company developing autonomous robots for industrial inspections. Let Robots Go Anywhere! | ANYbotics, a global leader in AI-driven robot inspection solutions, tackles critical industry challenges in safety, efficiency, and sustainability. Designed for the toughest industrial environments, ANYbotics' ANYmal robots excel ",
+    "url": "https://in.linkedin.com/company/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - LinkedIn ANYbotics | 117.248 seguidores en LinkedIn. Swiss robotics company developing autonomous robots for industrial inspections. Let Robots Go Anywhere! | ANYbotics, a global leader in AI-driven robot inspection solutions, tackles critical industry challenges in safety, efficiency, and sustainability. Designed for the toughest industrial environments, ANYbotics' ANYmal robots excel",
+    "url": "https://es.linkedin.com/company/anybotics",
+    "pass": 3
+   },
+   {
+    "quote": "Péter Fankhauser - CEO & Co-Founder at ANYbotics ...VP Sales, North America at ANYbotics — United States ...Thierry Obédé - Chief Revenue Officer, ANYbotics | LinkedInHead of Revenue & Commercial Operations at ANYbotics ... Sep 25, 2011 · Péter Fankhauser is the Co-Founder and CEO of ANYbotics, a Swiss robotics company pioneering AI-driven autonomous mobile robots for industrial environments. With",
+    "url": "https://ch.linkedin.com/in/peterfankhauser/en",
+    "pass": 3
+   },
+   {
+    "quote": "Péter Fankhauser - CEO & Co-Founder at ANYbotics | Robotics ...Autonomous robotic inspection solutions - ANYboticsDr. Péter Fankhauser – ANYbotics Co-founder & CEOANYbotics - 2026 Company Profile, Funding & Investors | The ...ANYbotics Org Chart + Executive Team - The Official Board Sep 25, 2011 · Péter Fankhauser is the Co-Founder and CEO of ANYbotics, a Swiss robotics company pioneering AI-drive",
+    "url": "https://ch.linkedin.com/in/peterfankhauser/en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ANYbotics | Zürich - FacebookANYbotics - What does it take to make autonomous... | FacebookANYbotics - Welcome to 2025 from #ANYmal ... - FacebookANYbotics - ANYbotics at EUROPEAN ROBOTICS FORUM 2025! ...ANYbotics - KIPIC (Kuwait Integrated Petroleum... | FacebookANYbotics - Join us in Davos at the 2025 ... - FacebookANYbotics - Routine industrial inspections are... | Facebook Nov 12, 2026 · ANYbo",
+    "url": "https://www.facebook.com/anybotics/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - What does it take to make autonomous... | Facebook Nov 12, 2026 · What does it take to make autonomous inspection part of everyday operations? At the ANYbotics Industry Forum 2026, our customers answered with their own experience, from validation to established...",
+    "url": "https://www.facebook.com/anybotics/posts/what-does-it-take-to-make-autonomous-inspection-part-of-everyday-operationsat-th/1766812642120737/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - Welcome to 2025 from #ANYmal ... - Facebook Jan 10, 2025 · Welcome to 2025 from #ANYmal, your autonomous partner in transforming industrial inspections. Are you looking for innovative ways to optimize your industrial operations while improving worker...",
+    "url": "https://www.facebook.com/anybotics/posts/1148886697246671/",
+    "pass": 3
+   },
+   {
+    "quote": "ANYbotics - ANYbotics at EUROPEAN ROBOTICS FORUM 2025! ... Mar 25, 2025 · 🚀 ANYbotics at EUROPEAN ROBOTICS FORUM 2025! 🤖 We’re proud to have Ben Mottis, Global Research Community Manager at ANYbotics, take the stage in two key workshops, sharing insights on the future of robotics: 🔹 March 26 – WS#14 🔧 Mechatronics for Robustness, Resilience, and Reliability of robotic systems 🔹 March 27 – WS#41 🤖 ",
+    "url": "https://www.facebook.com/anybotics/posts/-anybotics-at-european-robotics-forum-2025-were-proud-to-have-ben-mottis-global-/1210373111098029/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.anybotics.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/partners/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/get-started/partners/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/partners/research-academia/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/about-us/company/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/about-us/careers/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/solutions/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/solutions/automate-inspection/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/solutions/shift/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anybotics.com/industries/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anybotics.com/industries/robotic-inspections-for-power-utilities/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anybotics.com/industries/robotic-inspection-mining-metals-minerals/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-oil-gas/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/industries/robotic-inspection-for-chemicals/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/news/category/case-studies/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/about-us/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.anybotics.com/outokumpu-anybotics-partnership/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://bat.bing.net/action/0?ti=187205838&tm=wpp_1.0.7&Ver=2&mid=7dfa1a05-0f63-4c2f-8777-3e58b139c065&bo=3&pi=0&lg=ja-JP&sw=1280&sh=720&sc=24&nwd=1&tl=ANYmal%20at%20your%20doorstep%20through%20our%20global%20partners%20-%20ANYbotics&p=https%3A%2F%2Fwww.anybotics.com%2Fpartners%2F&r=&lt=778&evt=pageLoad&sv=2&asc=D&cdb=AQAQ&rn=489778",
+    "status": "http_204",
+    "method": "http"
+   },
+   {
+    "url": "https://bat.bing.net/action/0?ti=187205838&tm=wpp_1.0.7&Ver=2&mid=8a28ad85-36b8-48b7-9c02-fbffecfd2f56&bo=3&pi=0&lg=ja-JP&sw=1280&sh=720&sc=24&nwd=1&tl=ANYmal%20at%20your%20doorstep%20through%20our%20global%20partners%20-%20ANYbotics&p=https%3A%2F%2Fwww.anybotics.com%2Fpartners%2F&r=&lt=607&evt=pageLoad&sv=2&asc=D&cdb=AQAQ&rn=385150",
+    "status": "http_204",
+    "method": "http"
+   },
+   {
+    "url": "https://bat.bing.com/action/0?ti=187205838&tm=wpp_1.0.7&Ver=2&mid=7b500dbc-53cb-4b39-803c-63a60850cce3&bo=1&sid=1436b5f0eef511f1a2dd93ef8644bff8&vid=1436ee80eef511f18241fd964730e496&vids=1&msclkid=N&pi=0&lg=ja-JP&sw=1280&sh=720&sc=24&nwd=1&tl=Advance%20Robotics%20Research%20with%20ANYmal%20-%20ANYbotics&p=https%3A%2F%2Fwww.anybotics.com%2Fpartners%2Fresearch-academia%2F&r=&lt=722&evt=pageLoad&sv=2&cdb=AQAQ&rn=752787",
+    "status": "http_204",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anybotics.com/wp-content/uploads/2023/04/outokumpu-anybotics-partnership-announcement-1.jpg",
+    "status": "http_403",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nihonbinary.co.jp/Products/Robot/ANYmalX.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.huroc.org/articles/anybotics-anymal-x-explosion-proof-inspection-delivery/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/ANYbotics",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/anybotics",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/anybotics/case-study/this-is-how-outokumpu-wants-to-make-work-safer",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.philipps-byrne.com/case-studies/anybotics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/anybotics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/anybotics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/anybotics/__Vn7BHz9bBT8R2cLQ_B1B3hHf-47uVwxrlBrVPLPTLUc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/234137-44",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kagawatomo/n/nb465f04674ed",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/ANYbotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/anybotics/status/1769678653271461946",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/anybotics/status/1658443428886183936",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lukas_m_ziegler/status/2117207591562412158",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/anybotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/anybotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/anybotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/peterfankhauser/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/anybotics/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/anybotics/posts/what-does-it-take-to-make-autonomous-inspection-part-of-everyday-operationsat-th/1766812642120737/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/anybotics/posts/1148886697246671/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/anybotics/posts/-anybotics-at-european-robotics-forum-2025-were-proud-to-have-ben-mottis-global-/1210373111098029/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/peterfankhauser/en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/ANYbotics",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/anybotics",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ANYbotics 日本 導入",
+   "results": [
+    "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "http://www.nihonbinary.co.jp/Products/Robot/ANYmalX.html",
+    "https://media.huroc.org/articles/anybotics-anymal-x-explosion-proof-inspection-delivery/",
+    "https://www.anybotics.com/news/nihon-binary-partnership-announcement/",
+    "https://robot.digirise.ai/ja/companies/anybotics",
+    "http://www.nihonbinary.co.jp/Products/Robot/ANYmal.html",
+    "https://robotstart.info/article/2026/02/10/381614.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYbotics 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/ANYbotics",
+    "https://www.anybotics.com/partners/",
+    "https://www.anybotics.com/",
+    "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "http://nihonbinary.co.jp/Products/Robot/ANYbotics.html",
+    "http://www.nihonbinary.co.jp/Products/Robot/ANYmal.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYbotics Japan",
+   "results": [
+    "https://www.anybotics.com/news/nihon-binary-partnership-announcement/",
+    "https://www.anybotics.com/",
+    "https://www.yokogawa.co.jp/news/press-releases/2026/2026-02-10-ja/",
+    "https://www.siemens.com/ja-jp/ecosystem/anybotics/",
+    "https://sccij.jp/news/swiss-robot-maker-anybotics-finds-japanese-partner/",
+    "http://www.nihonbinary.co.jp/Products/Robot/ANYmalX.html",
+    "http://www.nihonbinary.co.jp/Products/Robot/ANYmal.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYbotics manufacturing customer case study",
+   "results": [
+    "https://www.anybotics.com/news/category/case-studies/",
+    "https://www.casestudies.com/company/anybotics",
+    "https://www.casestudies.com/company/anybotics/case-study/this-is-how-outokumpu-wants-to-make-work-safer",
+    "https://www.philipps-byrne.com/case-studies/anybotics",
+    "https://foxglove.dev/customers/anybotics",
+    "https://www.tritechsolutions.se/wp-content/uploads/2022/12/Case-Study-Anybotics-Autonomous-inspection-robot.pdf",
+    "https://www.anybotics.com/news/vigier-ciment-autonomous-inspection-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYbotics white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://partner.vw.com/partner",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.teachable.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYbotics founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/anybotics",
+    "https://prospeo.io/c/anybotics-revenue",
+    "https://tracxn.com/d/companies/anybotics/__Vn7BHz9bBT8R2cLQ_B1B3hHf-47uVwxrlBrVPLPTLUc",
+    "https://pitchbook.com/profiles/company/234137-44",
+    "https://ai.lounge.ai/arr/anybotics",
+    "https://getlatka.com/companies/anybotics.com",
+    "https://siliconvalleyinvestclub.com/id/companies/anybotics/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ANYbotics",
+   "results": [
+    "https://note.com/gen_ai/n/n3ebf8716cdaa?hl=en",
+    "https://note.com/gen_ai/n/n3ebf8716cdaa",
+    "https://note.com/kagawatomo/n/nb465f04674ed?hl=en",
+    "https://note.com/kagawatomo/n/nb465f04674ed",
+    "https://note.com/yondo/n/n41590b2c96cc",
+    "https://note.com/robizy/n/nd880ceacc613",
+    "https://note.com/avocado81230/n/nfb3f926bacae"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ANYbotics",
+   "results": [
+    "https://x.com/hashtag/ANYbotics",
+    "https://x.com/anybotics/status/1769678653271461946",
+    "https://x.com/anybotics/status/1658443428886183936",
+    "https://x.com/lukas_m_ziegler/status/2117207591562412158",
+    "https://x.com/anybotics",
+    "https://x.com/anybotics/status/1937080698948452480",
+    "https://x.com/anybotics/status/1825503229393752217"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ANYbotics",
+   "results": [
+    "https://www.linkedin.com/company/anybotics/",
+    "https://in.linkedin.com/company/anybotics",
+    "https://es.linkedin.com/company/anybotics",
+    "https://ch.linkedin.com/in/peterfankhauser/en",
+    "https://www.linkedin.com/jobs/view/vp-sales-north-america-at-anybotics-4472056512",
+    "https://fr.linkedin.com/in/thierry-obédé-7159081",
+    "https://uk.linkedin.com/jobs/view/head-of-revenue-commercial-operations-at-anybotics-4494450523"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ANYbotics",
+   "results": [
+    "https://www.facebook.com/anybotics/",
+    "https://www.facebook.com/anybotics/posts/what-does-it-take-to-make-autonomous-inspection-part-of-everyday-operationsat-th/1766812642120737/",
+    "https://www.facebook.com/anybotics/posts/1148886697246671/",
+    "https://www.facebook.com/anybotics/posts/-anybotics-at-european-robotics-forum-2025-were-proud-to-have-ben-mottis-global-/1210373111098029/",
+    "https://www.facebook.com/anybotics/posts/-kipic-kuwait-integrated-petroleum-industries-company-has-embraced-the-future-of/969820158486660/",
+    "https://www.facebook.com/anybotics/posts/-join-us-in-davos-at-the-2025-world-economic-forumwere-excited-to-host-a-roundta/1151892770279397/",
+    "https://www.facebook.com/anybotics/posts/-routine-industrial-inspections-are-essential-but-when-everything-runs-smoothly-/1158225832979424/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYbotics note 社長",
+   "results": [
+    "https://www.anybotics.com/about-us/company/",
+    "https://siliconvalleyinvestclub.com/companies/anybotics/",
+    "https://ch.linkedin.com/in/peterfankhauser/en",
+    "https://www.anybotics.com/",
+    "https://leadersperception.com/dr-peter-fankhauser-co-founder-ceo-anybotics/",
+    "https://www.thecompanycheck.com/company/b/anybotics/rogh4vje26c5wir1u",
+    "https://www.theofficialboard.com/org-chart/anybotics"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ANYbotics X 投稿",
+   "results": [
+    "https://www.anybotics.com/",
+    "https://x.com/hashtag/ANYbotics",
+    "https://media.huroc.org/articles/anybotics-anymal-x-explosion-proof-inspection-delivery/",
+    "https://x.com/anybotics",
+    "https://anybotics.tw/anymal-x/",
+    "https://www.anybotics.com/robotics/anymal-x/",
+    "https://www.youtube.com/watch?v=RYVbMafGMTc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像4件／外部37頁・検索12回）"
+ }
+}

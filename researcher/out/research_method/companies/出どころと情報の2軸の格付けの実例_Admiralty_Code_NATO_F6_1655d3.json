@@ -8,8 +8,234 @@
  ],
  "context": "突き合わせ・推定",
  "kind": "market",
- "researched_at": "2026-12-01T15:47:46.079994+00:00",
+ "researched_at": "2026-12-03T07:37:33.711611+00:00",
  "evidence": {
+  "実例": [
+   {
+    "quote": "Typical OSINT examples",
+    "url": "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "is not an insult and it is not rare — a single unusual claim early in a case",
+    "url": "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "no piece of information is normally of great value on its own. When first received it is like a sentence without its context. Signal intelligence for example, in its raw state is seldom intelligible on its own to anyone but the expert who extracts it or deciphers it… it cannot be read and understood, even when translated, in isolation",
+    "url": "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "support-example.example.com",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "carrowmere.example.com",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Run the work inside a Case in Forensic Mode so the search history and bookmarks sit with the grades. A reviewer can then see which search produced which graded item.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "@example_handle_support",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "secure-pay.example.org",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "An AML analyst at a payments firm reviews an incoming transfer from a wallet the customer says belongs to their trading company, Example Trading Ltd. A crypto forum post from an unknown account claims the same wallet belongs to an unrelated group.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The customer's claim is upgraded to C1 (confirmed by the company's own long-standing publication and an independent attribution). The forum claim drops to F5. The analyst records both, with dates, and closes the review with a note in the Case. Our",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Information ages. A B1 record of a company's directors from 2023 is good history and possibly stale fact. Add a \"valid as of\" date to every graded item and re-check anything older than your case's decision window.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Collect only what the question needs, record the lawful basis for the research, and keep graded data no longer than the case requires. Respect platform terms when you gather material. Where an item grades low, say so plainly and do not let it drive a decision about an individual on its own. And treat every automated or AI-assisted grade as a suggestion that an analyst confirms and signs.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". One account reaches 100+ third-party data sources, OneScan runs your input across the sources you choose and keeps attribution on every result so you can grade each provider properly, Cases in Forensic Mode keep the search history behind every grade, shared team Cases make calibration easy, and SargeBot can draft a PDF report that you verify, grade and sign.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "OSINT investigation guides, case studies and tooling deep-dives from the UserSearch team.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Here are some examples of Admiralty Code ratings and subsequent actions to be taken:",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example, a rating of",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "IntelTechniques Workbook / Casefile",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Case Study: Misidentification in the Boston Marathon Bombing",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The 2013 Boston Marathon bombing provides a powerful example of how poor OSINT evaluation can lead to serious consequences. In the immediate aftermath of the attack, online communities – particularly Reddit – attempted to crowdsource intelligence to help identify the perpetrators.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This case shows that while open source intelligence can be powerful, it must be used responsibly. Without evaluation, it’s just noise – and in high-stakes situations, that noise can do real damage.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "Circular reporting is when a single original claim is republished by multiple outlets and mistaken for independent corroboration. It artificially inflates credibility ratings and is the most common source-evaluation error in open-source intelligence.",
+    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
+    "pass": 3,
+    "first_seen": "2026-11-10"
+   },
+   {
+    "quote": "They mean \"no basis to judge yet\". E and 5 are the negative grades. Treating F6 as \"unreliable, false\" throws away leads; treating it as \"probably fine\" invites mistakes. It means: do the work.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", found that people rating trustworthiness put substantially more weight on the source than on the information. In other words, analysts naturally over-trust good sources and under-use good information from unknown ones. A written grade for each axis is the practical counter to that bias.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "of the information? This evaluates the source itself—its history, biases, and overall competence. Strong source reliability",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A common rookie mistake—and a dangerous one—is to conflate the two. An analyst might see a report from a top-tier cyber security firm (a source with high reliability) and automatically assume the information within is infallible.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Objectivity and Bias:",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "to quantify their assessments? Be aware of potential biases and distinguish between inherent bias and deliberate misdirection.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "You check a source’s reliability by evaluating it against established criteria, not just gut feeling. This involves assessing its historical accuracy, reputation in the security community, author expertise, transparency of data collection, and potential biases. A great intelligence framework for performing this analysis is the Admiralty Code.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A source is considered unreliable if it has a history of inaccuracies, bias, or the promotion of a particular perspective instead of presenting facts. A lack of transparency is also a red flag; if you don’t know how it obtained the information, it is untrustworthy. Treat anonymous sources with skepticism, considering whether they are involved in spreading disinformation.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Evaluating OSINT effectively requires a structured approach. Rather than relying on gut instinct or assumptions, analysts should assess each piece of information against a set of established criteria. This ensures consistency, reduces bias, and increases the likelihood that your final intelligence product will be trusted and actionable.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Is the content neutral, or does it show bias? Be wary of emotionally charged language, persuasive tone, or content designed to provoke. Identifying whether the source has an agenda can help you judge how much weight to give the information.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "– how dependable the source is based on past performance, access to information, and known biases.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "5. Consider the Source’s Motivation and Bias",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "a source is publishing certain information can help contextualise its reliability. Is the content investigative, promotional, political, or satirical? Is it user-generated or professionally produced? Analysing tone, language, and publication history can reveal bias or intent that may affect credibility.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Even with a solid framework and a set of reliable techniques, OSINT evaluation often comes down to the fine details – the subtle clues, the consistency checks, and the instinct honed by experience. This section offers practical, hands-on advice to help you refine your evaluation skills and avoid common pitfalls.",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Can I identify any potential bias?",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "3. Beware of Confirmation Bias",
+    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "Intelligence analysis methodology: how to produce a defensible assessment",
@@ -307,249 +533,18 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "Circular reporting is when a single original claim is republished by multiple outlets and mistaken for independent corroboration. It artificially inflates credibility ratings and is the most common source-evaluation error in open-source intelligence.",
-    "url": "https://preventio.live/knowledge/source-evaluation-admiralty-code",
-    "pass": 3,
-    "first_seen": "2026-11-10"
-   },
-   {
-    "quote": "They mean \"no basis to judge yet\". E and 5 are the negative grades. Treating F6 as \"unreliable, false\" throws away leads; treating it as \"probably fine\" invites mistakes. It means: do the work.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", found that people rating trustworthiness put substantially more weight on the source than on the information. In other words, analysts naturally over-trust good sources and under-use good information from unknown ones. A written grade for each axis is the practical counter to that bias.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "of the information? This evaluates the source itself—its history, biases, and overall competence. Strong source reliability",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A common rookie mistake—and a dangerous one—is to conflate the two. An analyst might see a report from a top-tier cyber security firm (a source with high reliability) and automatically assume the information within is infallible.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Objectivity and Bias:",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "to quantify their assessments? Be aware of potential biases and distinguish between inherent bias and deliberate misdirection.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "You check a source’s reliability by evaluating it against established criteria, not just gut feeling. This involves assessing its historical accuracy, reputation in the security community, author expertise, transparency of data collection, and potential biases. A great intelligence framework for performing this analysis is the Admiralty Code.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A source is considered unreliable if it has a history of inaccuracies, bias, or the promotion of a particular perspective instead of presenting facts. A lack of transparency is also a red flag; if you don’t know how it obtained the information, it is untrustworthy. Treat anonymous sources with skepticism, considering whether they are involved in spreading disinformation.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Evaluating OSINT effectively requires a structured approach. Rather than relying on gut instinct or assumptions, analysts should assess each piece of information against a set of established criteria. This ensures consistency, reduces bias, and increases the likelihood that your final intelligence product will be trusted and actionable.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Is the content neutral, or does it show bias? Be wary of emotionally charged language, persuasive tone, or content designed to provoke. Identifying whether the source has an agenda can help you judge how much weight to give the information.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "– how dependable the source is based on past performance, access to information, and known biases.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "5. Consider the Source’s Motivation and Bias",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "a source is publishing certain information can help contextualise its reliability. Is the content investigative, promotional, political, or satirical? Is it user-generated or professionally produced? Analysing tone, language, and publication history can reveal bias or intent that may affect credibility.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Even with a solid framework and a set of reliable techniques, OSINT evaluation often comes down to the fine details – the subtle clues, the consistency checks, and the instinct honed by experience. This section offers practical, hands-on advice to help you refine your evaluation skills and avoid common pitfalls.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Can I identify any potential bias?",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "3. Beware of Confirmation Bias",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Typical OSINT examples",
-    "url": "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "is not an insult and it is not rare — a single unusual claim early in a case",
-    "url": "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "no piece of information is normally of great value on its own. When first received it is like a sentence without its context. Signal intelligence for example, in its raw state is seldom intelligible on its own to anyone but the expert who extracts it or deciphers it… it cannot be read and understood, even when translated, in isolation",
-    "url": "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "support-example.example.com",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "carrowmere.example.com",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Run the work inside a Case in Forensic Mode so the search history and bookmarks sit with the grades. A reviewer can then see which search produced which graded item.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "@example_handle_support",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "secure-pay.example.org",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "An AML analyst at a payments firm reviews an incoming transfer from a wallet the customer says belongs to their trading company, Example Trading Ltd. A crypto forum post from an unknown account claims the same wallet belongs to an unrelated group.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The customer's claim is upgraded to C1 (confirmed by the company's own long-standing publication and an independent attribution). The forum claim drops to F5. The analyst records both, with dates, and closes the review with a note in the Case. Our",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Information ages. A B1 record of a company's directors from 2023 is good history and possibly stale fact. Add a \"valid as of\" date to every graded item and re-check anything older than your case's decision window.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Collect only what the question needs, record the lawful basis for the research, and keep graded data no longer than the case requires. Respect platform terms when you gather material. Where an item grades low, say so plainly and do not let it drive a decision about an individual on its own. And treat every automated or AI-assisted grade as a suggestion that an analyst confirms and signs.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". One account reaches 100+ third-party data sources, OneScan runs your input across the sources you choose and keeps attribution on every result so you can grade each provider properly, Cases in Forensic Mode keep the search history behind every grade, shared team Cases make calibration easy, and SargeBot can draft a PDF report that you verify, grade and sign.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "OSINT investigation guides, case studies and tooling deep-dives from the UserSearch team.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Here are some examples of Admiralty Code ratings and subsequent actions to be taken:",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example, a rating of",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "IntelTechniques Workbook / Casefile",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Case Study: Misidentification in the Boston Marathon Bombing",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The 2013 Boston Marathon bombing provides a powerful example of how poor OSINT evaluation can lead to serious consequences. In the immediate aftermath of the attack, online communities – particularly Reddit – attempted to crowdsource intelligence to help identify the perpetrators.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This case shows that while open source intelligence can be powerful, it must be used responsibly. Without evaluation, it’s just noise – and in high-stakes situations, that noise can do real damage.",
-    "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/yama_note_365/n/n83fb14e8bce1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/jpnca/n/n5bed3a92cb08",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/poncorocoro/n/n591851fd08c3",
+    "url": "https://note.com/yama_note_365/n/n83fb14e8bce1",
     "status": "ok",
     "method": "http"
    },
@@ -564,8 +559,18 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/poncorocoro/n/n591851fd08c3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/poncorocoro/n/n444668066be4",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Admiralty_code",
+    "status": "http_429",
     "method": "http"
    },
    {
@@ -574,9 +579,19 @@
     "method": "http"
    },
    {
+    "url": "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf",
     "status": "network_error:ConnectTimeout",
     "method": "pdf"
+   },
+   {
+    "url": "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
@@ -584,47 +599,17 @@
     "method": "http"
    },
    {
-    "url": "https://www.neco.navy.mil/necoattach/N0038326RMB17.pdf",
+    "url": "https://www.neco.navy.mil/necoattach/N0010426QEF69.pdf",
     "status": "network_error:SSLError",
     "method": "pdf"
    },
    {
-    "url": "https://www.matthewwold.net/post/intelligence-grading-why-the-admiralty-code-matters",
+    "url": "https://www.mod.go.jp/atla/ncs.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Admiralty_code",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
+    "url": "https://www.wipo.int/ja/web/pct-system/newslett/practical_advice/pa_122019",
     "status": "ok",
     "method": "http"
    },
@@ -634,7 +619,37 @@
     "method": ""
    },
    {
+    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trexlabel.com/ja/glossary/450/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary311.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://sentry-magazine.com/ja/%E6%88%A6%E7%95%A5%E7%9A%84%E5%8D%94%E5%8A%9B%E9%96%A2%E4%BF%82-%E3%81%AE%E5%BC%B7%E5%8C%96/",
+    "status": "http_502",
+    "method": "http"
+   },
+   {
+    "url": "https://www2.jiia.or.jp/en/article_page.php?id=18",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
     "url": "https://rde.ac/journal/view.php?doi=10.5395/rde.2018.43.2.e25",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nhqc3s.hq.nato.int/apps/DCRA_Report/id-29d4122b072148f5aaf4882ecc5d963c/elements/id-a12476e03b40478db5d119910ae53a4d.html",
     "status": "ok",
     "method": "browser"
    },
@@ -644,24 +659,19 @@
     "method": ""
    },
    {
-    "url": "https://trexlabel.com/ja/glossary/516/",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
-    "url": "https://www.nids.mod.go.jp/publication/commentary/commentary449.html",
+    "url": "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/13733661",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://anticitizenone.medium.com/source-reliability-grading-and-analysis-483eeb57df1a",
-    "status": "ok",
-    "method": "browser"
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
@@ -669,22 +679,12 @@
     "method": "http"
    },
    {
+    "url": "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Admiralty-Code",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://github.com/UseOSINT/Skills/blob/main/skills/investigate-anything/reference/source-grading.md",
     "status": "ok",
     "method": "http"
    }
@@ -694,48 +694,31 @@
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） site:note.com",
    "results": [
-    "https://note.com/yama_note_365/n/n83fb14e8bce1",
     "https://note.com/jpnca/n/n5bed3a92cb08",
-    "https://note.com/poncorocoro/n/n591851fd08c3",
+    "https://note.com/yama_note_365/n/n83fb14e8bce1",
     "https://note.com/poncorocoro/n/n0c7829aee1af",
     "https://note.com/poncorocoro/n/nd71662d63db8",
+    "https://note.com/poncorocoro/n/n591851fd08c3",
     "https://note.com/poncorocoro/n/n444668066be4",
-    "https://note.com/ibdginza/n/n3b7073d4cae7"
+    "https://note.com/pn3/n/nd5ce5222f709"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） note",
    "results": [
-    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
-    "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf",
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://www.neco.navy.mil/necoattach/N0038326RMB17.pdf",
-    "https://www.matthewwold.net/post/intelligence-grading-why-the-admiralty-code-matters",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://www.nids.mod.go.jp/publication/commentary/commentary350.html",
-    "https://trexlabel.com/ja/glossary/516/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） やり方",
-   "results": [
-    "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
-    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
     "https://en.wikipedia.org/wiki/Admiralty_code",
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
     "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
-    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
-    "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
+    "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf",
     "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
-    "https://now.nsf.gov/kb_view.do?sysparm_article=KB0014319",
-    "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf"
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://www.matthewwold.net/post/intelligence-grading-why-the-admiralty-code-matters",
+    "https://nexior-gray.uk/blog/admiralty-code-source-reliability-information-credibility",
+    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e"
    ],
    "engines": [
     "yahoo_jp"
@@ -743,17 +726,34 @@
    "n_hits": 9
   },
   {
+   "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） やり方",
+   "results": [
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
+    "https://www.neco.navy.mil/necoattach/N0010426QEF69.pdf",
+    "https://www.mod.go.jp/atla/ncs.html",
+    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
+    "https://www.wipo.int/pct/ja/newslett/practical_advice/pa_122019.html",
+    "https://www.wis-jma.go.jp/sataid/sc/IR20200630.Z1440",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://trexlabel.com/ja/glossary/450/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） 事例",
    "results": [
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
+    "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary311.pdf",
+    "https://sentry-magazine.com/ja/%E6%88%A6%E7%95%A5%E7%9A%84%E5%8D%94%E5%8A%9B%E9%96%A2%E4%BF%82-%E3%81%AE%E5%BC%B7%E5%8C%96/",
     "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://www.wis-jma.go.jp/sataid/sc/IR20200630.Z1440",
+    "https://www2.jiia.or.jp/en/article_page.php?id=18",
     "https://rde.ac/DOIx.php?id=10.5395/rde.2018.43.2.e25",
+    "https://nhqc3s.hq.nato.int/apps/DCRA_Report/id-29d4122b072148f5aaf4882ecc5d963c/elements/id-a12476e03b40478db5d119910ae53a4d.html",
     "http://www.jamstec.go.jp/jamstec-j/XBR/bv/foram/bvforum32.html",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://www.nids.mod.go.jp/publication/commentary/commentary449.html",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/13733661",
-    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en"
+    "https://trexlabel.com/ja/glossary/516/"
    ],
    "engines": [
     "yahoo_jp"
@@ -767,15 +767,15 @@
     "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
     "https://www.sans.org/blog/enhance-your-cyber-threat-intelligence-with-the-admiralty-system",
     "https://anticitizenone.medium.com/source-reliability-grading-and-analysis-483eeb57df1a",
-    "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
-    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
     "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
+    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
+    "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
     "https://en.wikipedia.org/wiki/Admiralty_code",
     "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
     "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 15
@@ -783,13 +783,13 @@
   {
    "query": "site:note.com 出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件）",
    "results": [
-    "https://note.com/yama_note_365/n/n83fb14e8bce1",
-    "https://note.com/poncorocoro/n/n591851fd08c3",
     "https://note.com/jpnca/n/n5bed3a92cb08",
+    "https://note.com/yama_note_365/n/n83fb14e8bce1",
     "https://note.com/poncorocoro/n/nd71662d63db8",
+    "https://note.com/poncorocoro/n/n591851fd08c3",
     "https://note.com/poncorocoro/n/n0c7829aee1af",
     "https://note.com/poncorocoro/n/n444668066be4",
-    "https://note.com/yorosu13/n/n77ef4ba541d0"
+    "https://note.com/yodatti/n/nfec584e2f35d"
    ],
    "engines": [
     "ddgs:google"
@@ -816,12 +816,12 @@
    "query": "site:linkedin.com 出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件）",
    "results": [
     "https://www.linkedin.com/pulse/assessing-source-credibility-osint-applying-admiralty-matthias-wilson-chqif",
-    "https://www.linkedin.com/pulse/navigating-information-jungle-how-admiralty-code-can-your-jan-novák-qllrf",
-    "https://jp.linkedin.com/pulse/戦場を指揮するnatoのc5isr市場が統合防衛情報の未来を牽引-rahul-salunkhe-qgd4c",
-    "https://be.linkedin.com/in/james-appathurai-99a6904",
     "https://www.linkedin.com/posts/alwynswart-fulcrumanalytics_the-nato-admiralty-score-how-to-rate-your-activity-7421136893293068288-Q--Q",
+    "https://fr.linkedin.com/pulse/navigating-information-jungle-how-admiralty-code-can-your-jan-novák-qllrf?tl=fr",
+    "https://jp.linkedin.com/pulse/戦場を指揮するnatoのc5isr市場が統合防衛情報の未来を牽引-rahul-salunkhe-qgd4c",
+    "https://jp.linkedin.com/pulse/risk-focus-norman-mcnair-gradirm-business-planner-nci-robinson-fcim-?tl=ja",
     "https://www.linkedin.com/posts/forensicosint_matthias-wilsonrecently-shared-a-practical-activity-7333477156246667266-FlIV",
-    "https://www.linkedin.com/posts/cosive_heres-a-cheat-sheet-for-ranking-the-credibility-activity-7309730950572060672-UwHH"
+    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK"
    ],
    "engines": [
     "ddgs:google"
@@ -833,10 +833,10 @@
    "results": [
     "https://www.facebook.com/StratComCOE/",
     "https://www.facebook.com/Rinya.Watanabe/posts/iphone-と-ipad-が機密-nato-情報の取り扱いに承認されましたドイツ政府による厳格なセキュリティテストと広範な評価を経てiphone-と-ipad/3833355320301447/",
-    "https://www.facebook.com/pressajp/posts/英スターマー首相わが国の情報機関および他のnato諸国の評価によれば早ければ2030年にもロシアがnatoを攻撃する可能性があるウクライナ戦争であれだけ損耗して/1545010880314794/",
-    "https://www.facebook.com/Mofa.Japan/posts/茂木外務大臣は訪日中のnato加盟国常駐代表等との意見交換を行い双方は欧州大西洋とインド太平洋の安全保障は密接に関連しているとの認識の下日本とnatonatoと/1410774511090013/",
     "https://www.facebook.com/mod.japn/posts/5月26日小泉防衛大臣はnato-戦略的コミュニケーション研究センターに派遣される山北２等陸佐から出国報告を受けました山北２佐は戦略的コミュニケーションの分野に/1468321478667248/",
     "https://www.facebook.com/nihonmatsu/photos/ご指摘ありがとうございます重要な論点だと思いますただこの点については国連憲章の解釈と実務運用に整理が必要ですまず国連憲章51条は加盟国に限定しない形で自衛権を規/25216311174644424/",
+    "https://www.facebook.com/TheSocialImpact.co.jp/posts/2851480158255471/",
+    "https://www.facebook.com/pressajp/posts/ウォールストリートジャーナルがアメリカの情報機関の分析としてロシアのプーチン大統領がnatoの結束を試すためことしの秋から3年後の2029年にかけて加盟国を攻撃/1597618698387345/",
     "https://www.facebook.com/reel/2587588821653462/"
    ],
    "engines": [
@@ -847,15 +847,15 @@
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） note 社長",
    "results": [
+    "https://www.neco.navy.mil/necoattach/N0038326RMB17.pdf",
+    "https://www.nids.mod.go.jp/publication/commentary/pdf/commentary311.pdf",
     "https://sentry-magazine.com/ja/%E6%88%A6%E7%95%A5%E7%9A%84%E5%8D%94%E5%8A%9B%E9%96%A2%E4%BF%82-%E3%81%AE%E5%BC%B7%E5%8C%96/",
     "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
     "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://note.com/ndsystems_jp/n/n4b6c1ba47433/comments",
     "https://trexlabel.com/ja/glossary/516/",
-    "https://www.nids.mod.go.jp/publication/commentary/commentary350.html",
+    "https://note.com/hirokimiyano/n/n5e0a5e1356e7",
     "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
-    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/13733661",
-    "https://note.com/hirokimiyano/n/n5e0a5e1356e7"
+    "https://dl.ndl.go.jp/view/prepareDownload?itemId=info:ndljp/pid/13733661"
    ],
    "engines": [
     "yahoo_jp"
@@ -864,21 +864,9 @@
   },
   {
    "query": "出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件） X 投稿",
-   "results": [
-    "https://pangearesearch.substack.com/p/the-admiralty-code-nato-6x6-system",
-    "https://en.wikipedia.org/wiki/Admiralty_code",
-    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
-    "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
-    "https://www.blockint.nl/intel-analysis/critical-review-of-the-admiralty-code/",
-    "https://yasashii-cybersecurity.com/osint-information-evaluation-guide/",
-    "https://conservationcriminology.com/wp-content/uploads/2019/09/6x6-Admiralty-System.pdf",
-    "https://www.acams.org/ja/training/webinars/masterclass-global-sanctions-predictions-for-2027",
-    "https://ndupress.ndu.edu/Portals/68/Documents/jfq/jfq-82/jfq-82_62-67_Tomlin.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "Admiralty code source reliability information credibility grading OSINT practice examples site:linkedin.com",
@@ -886,23 +874,25 @@
     "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
     "https://www.linkedin.com/pulse/assessing-source-credibility-osint-applying-admiralty-matthias-wilson-chqif",
     "https://www.linkedin.com/posts/jessicastutzman_ifp-osint-opensourceintelligence-activity-7431823623679766528-eUP9",
-    "https://www.linkedin.com/posts/jessicastutzman_osint-humint-intelligencefundamentals-activity-7427457749053272064-ZI-O",
     "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-analyticstandards-activity-7424124125759299584-GtvN",
-    "https://www.linkedin.com/pulse/trust-me-bro-its-legit-matthias-wilson-uzyrf",
+    "https://www.linkedin.com/posts/jessicastutzman_osint-humint-intelligencefundamentals-activity-7427457749053272064-ZI-O",
     "https://www.linkedin.com/top-content/corporate-social-responsibility/understanding-misinformation-impact/assessing-source-credibility-for-information/",
+    "https://www.linkedin.com/pulse/trust-me-bro-its-legit-matthias-wilson-uzyrf",
     "https://www.linkedin.com/posts/jessicastutzman_intelligenceanalysis-analytictradecraft-activity-7422275524808327168-PJ8D",
-    "https://www.linkedin.com/pulse/osint-future-arno-reuser-fdxxf"
+    "https://www.linkedin.com/pulse/osint-future-arno-reuser-fdxxf",
+    "https://www.linkedin.com/posts/forensicosint_matthias-wilsonrecently-shared-a-practical-activity-7333477156246667266-FlIV"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   }
  ],
  "missing": {
   "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 23,
+ "runs": 24,
  "first_researched_at": "2026-11-05T09:11:14.119716+00:00"
 }

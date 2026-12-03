@@ -1,0 +1,1379 @@
+{
+ "name": "Xbow",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T08:09:20.859957+00:00",
+ "official_url": "https://xbow.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "東京都新宿区四谷1-6-1\nYOTSUYA TOWER 7F",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1952年03月",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "XBOW now tests for it and proves what is exploitable. Patch today, then prove it.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "XBOW breaks into every application you expose, not just the crown jewels, and proves it. Once your team deploys the fix, XBOW re-tests it.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "First autonomous system to rank #1, with 1,500+ reproducible exploits on production targets.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ranked on Microsoft's MSRC leaderboard. Three critical CVEs found and proven on its own.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security teams don't need more findings. They need proof.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scanners and static analysis surface vulnerabilities by the thousands. Finding a flaw is not proving it's exploitable. XBOW attacks your applications and APIs the way an elite attacker does and reports only what it broke into, so your team knows what to fix first.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proof you can act on.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every finding comes with the working exploit, the request, the response and the steps to reproduce it. Findings in generally available classes are confirmed by a deterministic check; preview classes are labeled. Validated findings with the exploit attached, not a backlog.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven in the open, against the best.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sandbox escape. One precise write to native memory.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "printf \\055 → bypass filter",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Exploit no longer reproduces",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Define what XBOW can test. Protected URLs, rate limits and testing windows are yours to set. Pause at any time.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production-safe checks to avoid modifying data or disrupting systems. A command checker blocks destructive actions. No model training with your data.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every XBOW finding is a complete case file: the chained attack path, the working exploit that proves it, a full log of every decision and tactic, and developer-ready remediation.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Working, reproducible exploit",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Before working with XBOW, we relied on a different pentest provider. Their findings lacked depth. Key vulnerabilities remained undetected, leaving us with a false sense of security. Additionally, while we leveraged other security tools like SAST and DAST solutions, they didn't provide the same level of real-world attack simulation that a strong pentest should deliver.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Before XBOW, we had a huge volume of findings which made remediation difficult. With XBOW, every finding comes with an exploit proof. That tells us exactly what to fix first.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A bug bounty finding gets fixed fast because it comes verified, with proof and evidence. XBOW gives us that same value chain on our own terms, without waiting on a researcher or an alert in the middle of the night.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Run it beside your last test, same application. Compare what each proved.",
+    "url": "https://xbow.com/",
+    "pass": 1
+   },
+   {
+    "quote": "XBOW now tests for it and proves what is exploitable. Patch today, then prove it.",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Bring us in for a proof of value on your customer's own assets.",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Proof your customers can act on",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "you source, and we protect them. We extend registrations when deals run long. Our sales team works with you from first call to close.",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Deal registration that protects the deals you source",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the program that fits how you sell and deliver.",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Build XBOW into your security consulting and delivery practices for large enterprise programs.",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Managed Security Service Providers",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "XBOW now tests for it and proves what is exploitable. Patch today, then prove it.",
+    "url": "https://xbow.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How XBOW Transformed PuppyGraph’s Approach to Pentesting",
+    "url": "https://xbow.com/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "XBOW Pricing | See Autonomous Hackers in Action | XBOW",
+    "url": "https://xbow.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "XBOW now tests for it and proves what is exploitable. Patch today, then prove it.",
+    "url": "https://xbow.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": ". It's coverage without the headcount. Pricing is scoped to your environment.",
+    "url": "https://xbow.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Validated findings with proof-of-concept exploits and remediation",
+    "url": "https://xbow.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Usage-based pricing that scales with your coverage, not a fixed annual engagement",
+    "url": "https://xbow.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Prefer Your Cloud Marketplace?",
+    "url": "https://xbow.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "XBOW now tests for it and proves what is exploitable. Patch today, then prove it.",
+    "url": "https://xbow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "We hire smart people, not to follow orders, but to lead with their expertise and insights.",
+    "url": "https://xbow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Practice transparency & candor",
+    "url": "https://xbow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive coverage designed to support your health and well-being.",
+    "url": "https://xbow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Work from wherever you’re most productive, with a globally distributed team.",
+    "url": "https://xbow.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "米国・欧州に加えシンガポールのデータ保管選択肢をprivate previewとして案内",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "buyer、IT、現場、Procurementと社内専門家を束ねる",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "顧客KPI、複数stakeholder、導入・定着までを成果で語れれば、隣接するEnterprise SaaS・AI・業務platformへ再現性を説明しやすい",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "product-market fitの具体性を見る",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "self-source、marketing、partnerのpipeline構成は",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "同じEnterprise Technology領域 / 情報システム部長・事業部長向け営業が近い",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "Content-Type: application/json",
+    "url": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "[✓] not reproducible closed",
+    "url": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "pr@takachiho-kk.co.jp",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "Sign in to save searches, compare competitors, export company data, and claim or update your company profile on CompWorth.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems Inc. (“Crossbow”) is an American small launch services and rocket propulsion technology company. Their solid rocket motor manufacturing technology, combined with their space launch and modular boost platforms, make them a disruptive emerging supplier to the defense and national security industries. Read their Press Releases on the Newsroom section of the website.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems currently has a workforce of over",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Help us improve by verifying company information",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "While we strive for accuracy, these figures represent estimates and may differ from actual company-reported numbers. Financial metrics are typically updated on a quarterly basis.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Is this your company? Claim this profile to correct estimates and update revenue, funding, and team data.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "If you would like to learn more about XBOW, please follow the company's social media on Facebook. The rise of XBOW has undoubtedly brought new vitality to the cybersecurity industry and raised people's expectations for the application of AI in the field of cybersecurity.",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Value-Added Resellers",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   },
+   {
+    "quote": "Bring XBOW to your reseller network, with local contracting and currency in your region.",
+    "url": "https://xbow.com/partners",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by the Security Teams Behind",
+    "url": "https://xbow.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Defense and Space Manufacturing",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems Inc. (“Crossbow”) is an American small launch services and rocket propulsion technology company. Their solid rocket motor manufacturing technology, combined with their space launch and modular boost platforms, make them a disruptive emerging supplier to the defense and national security industries. Read their Press Releases on the Newsroom section of the website.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems is a Defense and Space Manufacturing company headquartered in Albuquerque.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Similar Companies of Defense and Space Manufacturing",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "aphelionaerospace.com",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "XBOWの日本進出可能性・営業としての魅力・企業研究 — Genba",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "過去に日本市場向け公式求人などの動きを確認しましたが、現在は終了しています",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "現行の「日本進出の兆しあり」には含めず、観測履歴として表示します",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場でのニーズと3-5年の成長性の見立て",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場でのニーズと3-5年の成長性の見立てを閉じる",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "APAC営業採用、国際展開投資、シンガポールのデータ保管選択肢はあるが、日本法人、国内拠点、日本担当、日本語支援、国内顧客は未確認",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "gBizINFOの事業所情報で対象法人を特定できず、日本法人での想定従業員数は算定しない",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "IPOの兆しと海外公開情報から読み解く日本での成長性とリスク",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "global momentumではなく、日本で再現できる勝ち筋を見極める局面",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "一方、日本の顧客基盤、ramped sellerの達成率、案件単価は非公開であり、求人の勢いとterritoryの実現可能性を分けて判断する必要がある",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "IPO時期と日本単体の売上は公表されていない",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人・国内拠点・日本在住求人・国内顧客名は未確認",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本勤務・日本担当の求人ではなく、国内応募可能とは扱わない",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "公式求人と顧客事例から、日本で売るための製品・支援体制は存在する",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人、国内拠点、日本在住の営業・技術支援人員は未確認",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本語の契約、製品、セキュリティ、緊急対応情報は未確認",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業の社名入り導入事例と国内パートナーは未確認",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "本番環境を攻撃検証するため、日本顧客向けのデータ所在、承認、停止、損害責任を明確にする必要がある",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本のセキュリティ・開発責任者で有償検証と導入用途を確立する",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本語の契約、セキュリティ資料、運用支援、緊急対応を用意する",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本在住の営業・技術支援人員または国内パートナーを置く",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本顧客が選べるデータ所在と安全な検査承認・停止手順を明確にする",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人・国内拠点または継続提供できる雇用・契約主体を整える",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "日本のquota、達成率、ACV、cycle、昇進分布は十分に公開されていない",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "公式情報から、製品投資と日本向け採用を確認できる",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW｜AI自律型ペネトレーションテスト（ペンテスト） | 高千穂交易株式会社 製品サイト",
+    "url": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "レポートの提供形式および日本語での支援範囲については、高千穂交易よりご説明します",
+    "url": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "導入前の技術的な確認から運用中の問い合わせまで、日本語で対応します",
+    "url": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易、サイバー攻撃に悪用される脆弱性をAIで検証する「XBOW」を販売開始 | 高千穂交易株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易株式会社（本社：東京都新宿区、代表取締役社長：井出尊信、証券コード：2676、以下「当社」）は、XBOW社（本社：米国ワシントン州シアトル）とリセラー契約を締結し、自律型ペネトレーションテスト・プラットフォーム「XBOW」の国内での販売を開始することを発表いたします",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "海外の先進技術を発掘してきた知見と、国内での導入・サポート体制を生かし、日本企業の継続的なセキュリティ検証を支援します",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易は先進的な技術をいち早く見極め、導入から運用に至るまで日本の顧客を支援してきた長い実績があります",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "今回、同社と提携し日本全国の企業に自律型攻撃型セキュリティを提供できることを光栄に思います",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "この度、高千穂交易株式会社とのパートナーシップを通じ、当社のプラットフォームを日本市場に展開できることを大変嬉しく思います",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "同社の卓越した技術的先見性とお客様サポートにおける豊富な実績を活かし、日本全国の企業様へオフェンシブ・セキュリティソリューションを迅速にお届けすべく、協業できることを光栄に存じます",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都新宿区四谷1-6-1",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易、サイバー攻撃に悪用される脆弱性をAIで検証する「XBOW」を販売開始 ～HackerOne米国1位の実績を持つ自律型AI、悪用可能な脆弱性を継続検証～ ｜高千穂交易株式会社 コーポレートサイト",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易株式会社（本社：東京都新宿区、代表取締役社長：井出尊信、証券コード：2676、以下「当社」）は、XBOW社（本社：米国ワシントン州シアトル）とリセラー契約を締結し、自律型ペネトレーションテスト・プラットフォーム「XBOW」の国内での販売を開始することを発表いたします",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "海外の先進技術を発掘してきた知見と、国内での導入・サポート体制を生かし、日本企業の継続的なセキュリティ検証を支援します",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易は先進的な技術をいち早く見極め、導入から運用に至るまで日本の顧客を支援してきた長い実績があります",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "今回、同社と提携し日本全国の企業に自律型攻撃型セキュリティを提供できることを光栄に思います",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "この度、高千穂交易株式会社とのパートナーシップを通じ、当社のプラットフォームを日本市場に展開できることを大変嬉しく思います",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "同社の卓越した技術的先見性とお客様サポートにおける豊富な実績を活かし、日本全国の企業様へオフェンシブ・セキュリティソリューションを迅速にお届けすべく、協業できることを光栄に存じます",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易株式会社について（Webサイト：",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "〒160-0004 東京都新宿区四谷1-6-1 YOTSUYA TOWER 7階",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "2024年年間売上規模（ARR）",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "2023年年間売上規模（ARR）",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "IPOの兆しと海外公開情報から読み解く日本での成長性とリスク",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "IPO時期と日本単体の売上は公表されていない",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems – Revenue, Valuation & Top Competitors – 2026",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems : Revenue, Funding, Valuation & Alternatives",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Discover X-Bow Systems's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue is 50% of total funding raised",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems Revenue & Valuation",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems's current yearly revenue estimate totals",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems's estimated revenue per employee stands at",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Compared to 2 similar companies, X-Bow Systems reports revenue 1534% above the group average.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "The 250-person team generates $282.1K per employee in revenue.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "How much revenue does X-Bow Systems generate?",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems has a revenue of $70.5M",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does X-Bow Systems have?",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems has 200+ employees.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, valuation, and funding figures for",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Is this your company? Claim this profile to correct estimates and update revenue, funding, and team data.",
+    "url": "https://compworth.com/company/x-bow-systems",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "TEL：03-3355-1201 ／ E-mail：",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "XBOWの日本進出可能性・営業としての魅力・企業研究 — Genba — Oct 12, 2026 · XBOWの海外成長、APAC展開、日本対応、営業としての面白さ、日本進出の追い風と反証を公開情報から整理。",
+    "url": "https://genbajapan.com/companies/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW｜AI自律型ペネトレーションテスト（ペンテスト） | 高千穂交易株... — AI が、 ペンテスター のように 攻撃して確かめる。 XBOW は、AI が人間のペンテスターのように対象アプリケーションを調査し、攻撃経路を探し、脆弱性を発見し、実際に攻撃が成立するかを検証するプラットフォームです。",
+    "url": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易、サイバー攻撃に悪用される脆弱性をAIで検証する「XBOW」... — Oct 23, 2026 · 高千穂交易株式会社のプレスリリース（2026年10月23日 13時00分）高千穂交易、サイバー攻撃に悪用される脆弱性をAIで検証する「XBOW」を販売開始",
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易、サイバー攻撃に悪用される脆弱性をAIで検証する「XBOW」... — Oct 23, 2026 · すでに200を超える組織がXBOWに信頼を寄せている理由です。 この度、高千穂交易株式会社とのパートナーシップを通じ、当社のプラットフォームを日本市場に展開できることを大変嬉しく思います。",
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "pass": 3
+   },
+   {
+    "quote": "高千穂交易、AI自律型侵入テスト「XBOW」を国内販売 - VOIX biz — Oct 23, 2026 · 高千穂交易株式会社は、2026年10月23日、米国のXBOW社とリセラー契約（再販契約）を締結し、AI（人工知能）を活用した自律型ペネトレーションテスト（侵入テスト）・プラットフォーム「XBOW」の国内販売を開始した。",
+    "url": "https://voix.jp/biz/news-analysis/180480/",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW-Data-Residency-in-Australia-Canada-and-Japan | XBOW — Oct 14, 2026 · XBOW is now available with data residency in Australia, Canada, and Japan. Keep your security assessment data in-country and run the full XBOW platform.",
+    "url": "https://xbow.com/blog/xbow-data-residency-now-available-in-australia-canada-and-japan",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW Autonomous Offensive Security Platform | AI-Driven ... — XBOW is an autonomous offensive security platform that simulates real attacks to find and validate vulnerabilities in your applications. Get a demo today.",
+    "url": "https://xbow.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Resource Center | XBOW — Jul 9, 2026 · The XBOW Resource Center: The central hub for all of the latest resources, news, events, videos, and more.",
+    "url": "https://xbow.com/customer-stories",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW B2B Case Studies & Customer Successes — See how XBOW solves business challenges—real case studies from satisfied customers across industries.",
+    "url": "https://www.casestudies.com/company/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "Superhuman: Continuous Security Testing at Release Speed | XBOW — Aug 27, 2026 · Learn how Superhuman uses XBOW to continuously test applications, validate exploitable attack paths, prioritize fixes, and keep pace with rapid releases.",
+    "url": "https://xbow.com/customer-stories/superhuman",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How XBOW Uses Software & Services — B2B Case Studies Featuring XBOW as the Customer Explore case studies featuring XBOW as the customer — learn how vendors and partners helped XBOW solve real business challenges. XBOW is the autonomous offensive security company redefining cyber defense for the AI era.",
+    "url": "https://www.casestudies.com/customer/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW: Genuine Leather, Factory Prices | Case study Digital ... — Challenge XBOW wanted to grow e-commerce revenue by leveraging products made in its own leather workshop.",
+    "url": "https://blinkatz.com/en/projects/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "Introducing XBOW: AI-Powered Offensive Security Platform | XBOW — Jul 15, 2024 · Meet XBOW, an AI-powered offensive security platform that enhances penetration testing and automates web app vulnerability discovery.",
+    "url": "https://xbow.com/blog/introducing-xbow",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW USA 2026 Company Profile: Valuation, Funding & Investors ...XBOW - 2026 Company Profile, Team, Funding & Competitors - TracxnX-Bow Systems 2026 Company Profile: Valuation, Funding ...X-Bow Systems — founder & CEO Jason Hundley · $590.65MXbow: Funding & valuationXBOW Funding 2025: $75M Raised - getlatka.com — What is XBOW USA’s current revenue? The current revenue for XBOW USA is . How much fu",
+    "url": "https://pitchbook.com/profiles/company/631437-67",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW - 2026 Company Profile, Team, Funding & Competitors - Tracxn — Jun 22, 2026 · XBOW is a series C company based in Seattle (United States), founded in 2024 by Jonaki Egenolf. It operates as an AI-powered autonomous penetration testing platform. XBOW has raised $270M in funding from investors like Sequoia Capital, DFJ and Northzone, with a current valuation of $ *****. The company has 166 activ",
+    "url": "https://tracxn.com/d/companies/xbow/__Cfo_nfEx1K6ohIzSzhKlwf0IRl2CGCu1ywVn64pc8vw",
+    "pass": 3
+   },
+   {
+    "quote": "X-Bow Systems 2026 Company Profile: Valuation, Funding ...X-Bow Systems — founder & CEO Jason Hundley · $590.65MXbow: Funding & valuationXBOW Funding 2025: $75M Raised - getlatka.com — Apr 26, 2022 · Information on valuation, funding, cap tables, investors, and executives for X-Bow Systems. Use the PitchBook Platform to explore the full profile. X-Bow Systems is an Albuquerque, New Mexico dual-use",
+    "url": "https://pitchbook.com/profiles/company/279564-76",
+    "pass": 3
+   },
+   {
+    "quote": "Xbow: Funding & valuation — Nov 21, 2026 · Xbow Penetration Testing · Cybersecurity AI Seattle, United States Founded in 2023 50+ people xbow.com View 3 jobs Xbow Penetration Testing · Cybersecurity AI Financials Money",
+    "url": "https://alion.io/company/xbow/funding",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "The Most Powerful 'AI Hacker' in the US is Born! XBOW Leaps ... XBOW was founded in 2024 by Oege de Moor. This is not the first time Oege de Moor has made a name for himself in the technology sector. He previously founded Semmle (now GitHub Advanced Security) and GitHub Copilot, accumulating rich experience and deep technical skills in related fields. As an AI-driven, fully automated penetration t",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【AI】XBOW Unleashes GPT-5’s Hidden Hacking Power, Doubling ... Aug 18, 2025 · XBOW - XBOW Unleashes GPT-5’s Hidden Hacking Power, Doubling Performance OpenAI's initial assessment of GPT-5 showed modest cyber capa xbow.com ※XBOWとは、AIを活用した自律型ペネトレーションテスト（侵入テスト）プラットフォームです。",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "アメリカで最も強力な「AIハッカー」が誕生！ XBOWがHackerOneリスト... Jul 10, 2025 · 2025年6月、サイバーセキュリティ分野に衝撃を与えるニュースがありました。AIツールXBOWが、主要な共同脆弱性開示プラットフォームHackerOneですべての人間の参加者を上回り、米国でナンバーワンの「ハッカー」になったのです。同時に、XBOW は 7,500 万ドルのシリーズ B 資金調達ラウンドの完了 ...",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "🏆 The Most Powerful 'AI Hacker' in the US is Born! XBOW Leaps to the Top of the HackerOne List × Secures $75 Million in Series B Funding｜LBAI",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "🏆 The Most Powerful 'AI Hacker' in the US is Born! XBOW Leaps to the Top of the HackerOne List × Secures $75 Million in Series B Funding",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In June 2025, there was news that sent shockwaves through the cybersecurity field. The AI tool XBOW surpassed all human participants on HackerOne, the leading coordinated vulnerability disclosure platform, to become the number one 'hacker' in the United States. At the same time, XBOW announced the completion of a $75 million Series B funding round, with these two major events capturing the industr",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In terms of financing, this round was led by Altimeter. It is worth noting that previous investors Sequoia Capital and Nat Friedman chose to participate again. This fully demonstrates that the investment community highly values XBOW's development potential. With this funding, XBOW's total capital raised has reached $117 million, providing strong financial support for subsequent technical research ",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW was founded in 2024 by Oege de Moor. This is not the first time Oege de Moor has made a name for himself in the technology sector. He previously founded Semmle (now GitHub Advanced Security) and GitHub Copilot, accumulating rich experience and deep technical skills in related fields. As an AI-driven, fully automated penetration testing tool, XBOW operates just like a human penetration testing",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW's technical advantages are immense. First of all, it is highly efficient. It can scan thousands of web applications simultaneously and complete comprehensive penetration tests within a few hours. This is 80 times faster than a human. This allows companies to discover potential security risks in less time and secure valuable time for network security protection. Secondly, its accuracy is excel",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "With its powerful technical capabilities, XBOW has achieved remarkable development results, successfully discovering and reporting multiple security vulnerabilities involving more than 10 well-known companies such as Amazon, Disney, PayPal, and Sony Group, making significant contributions to the network security protection of these companies. Moving forward, XBOW has formulated a clear development",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you would like to learn more about XBOW, please follow the company's social media on Facebook. The rise of XBOW has undoubtedly brought new vitality to the cybersecurity industry and raised people's expectations for the application of AI in the field of cybersecurity.",
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "【AI】XBOW Unleashes GPT-5’s Hidden Hacking Power, Doubling Performance（XBOWがGPT-5の隠されたハッキング能力を解き放ち、パフォ｜STEAM/acc",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "【AI】XBOW Unleashes GPT-5’s Hidden Hacking Power, Doubling Performance（XBOWがGPT-5の隠されたハッキング能力を解き放ち、パフォーマンスを2倍に）",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "自律型ペネトレーションテスト（侵入テスト）プラットフォーム",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "GPT-5 Was Hiding a Cybersecurity Superpower",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "OpenAI said GPT-5 was \"modest\" in offensive cyber tasks. But when XBOW plugged it into their autonomous pentesting platform, performance doubled.",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "It discovered 3x more exploits, cut false positives to zero in some cases, and hacked…",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "https://t.co/K0kzxsLaE8",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "pic.twitter.com/Hl5O6wlCO0",
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "pass": 3
+   },
+   {
+    "quote": "🏆 アメリカで最も強力な「AIハッカー」が誕生！ XBOWがHackerOneリストでトップに躍り出る × シリーズB資金調達で7500万ドルを獲得｜LBAI",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   },
+   {
+    "quote": "🏆 アメリカで最も強力な「AIハッカー」が誕生！ XBOWがHackerOneリストでトップに躍り出る × シリーズB資金調達で7500万ドルを獲得",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   },
+   {
+    "quote": "2025年6月、サイバーセキュリティ分野に衝撃を与えるニュースがありました。AIツールXBOWが、主要な共同脆弱性開示プラットフォームHackerOneですべての人間の参加者を上回り、米国でナンバーワンの「ハッカー」になったのです。同時に、XBOW は 7,500 万ドルのシリーズ B 資金調達ラウンドの完了を発表し、この 2 つの大きな出来事により業界の注目を集めました。",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   },
+   {
+    "quote": "資金調達の面では、今回の資金調達はAltimeterが主導しました。以前の投資家であるセコイア・キャピタルとナット・フリードマンが再び参加することを選択したことは注目に値します。これは、投資コミュニティが XBOW の発展の可能性を高く評価していることを十分に示しています。今回の資金調達により、XBOW の資金調達総額は 1 億 1,700 万米ドルに達し、その後の技術研究開発と事業拡大に強力な資金援助を提供することになります。",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   },
+   {
+    "quote": "XBOWは2024年にOege de Moor氏によって設立されました。Oege de Moor氏がテクノロジー分野で名を馳せるのは今回が初めてではありません。彼はこれまでSemmle（現GitHub Advanced Security）とGitHub Copilotを設立しており、関連分野で豊富な経験と深い技術的スキルを蓄積してきました。 AI 駆動型の完全自動化侵入テスト ツールである XBOW は、人間の介入を必要とせず、人間の侵入テストの専門家と同じように動作します。わずか数時間で包括的な侵入テストを完了できるため、従来の侵入テストのモデルが大きく変わります。",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW の技術的な利点は非常に大きいです。まず第一に、非常に効率的です。数千の Web アプリケーションを同時にスキャンし、包括的な侵入テストを数時間以内に完了できます。これは、人間の 80 倍の速さです。これにより、企業は潜在的なセキュリティリスクをより短時間で発見し、ネットワークセキュリティ保護のための貴重な時間を確保できるようになります。第二に、その精度は優れています。 XBOW は、発見されたすべての脆弱性を確認するために特別に設計された自動ピアレビュー メカニズムである「検証ツール」を開発しました。精度は 75% に達し、これは 20 年の経験を持つ上級侵入テスト専門家のレベルに相当し、誤検知や見逃しの可能性を大幅に低減します。さらに、リモートコード実行、SQLインジェクション、XML外部エンティティインジェクション、パストラバーサル、サーバー側リクエストフォージェリ、クロスサ",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW は、その強力な技術力により、目覚ましい開発成果を達成し、Amazon、Disney、PayPal、ソニーグループなど 10 社以上の有名企業に関わる複数のセキュリティ脆弱性を発見・報告することに成功し、これらの企業のネットワークセキュリティ保護に重要な貢献を果たしました。今後、XBOW は明確な開発計画を策定し、顧客が脆弱性を特定するのに役立つだけでなく、修復の提案や対応するコード例も提供し、ネットワーク セキュリティ サービスの分野での価値をさらに高める新しい機能を追加する予定です。",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW についてさらに詳しく知りたい場合は、同社のソーシャル メディア Facebook をフォローしてください。 XBOW の台頭は、間違いなくサイバーセキュリティ業界に新たな活力をもたらし、サイバーセキュリティ分野における AI の応用に対する人々の期待を高めました。",
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "X-Bow Systems (@XBowSystems) / X X-Bow CTO Max Vozoff returned to his alma mater to discuss how commercial space propulsion technology is transforming defense capabilities at the inaugural USC New Space Economy Forum. It’s a conversation that connects directly to X-Bow’s orbital launch roots. Great to join the @USC community on the future of space innovation.",
+    "url": "https://x.com/XBowSystems",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW @ re:Invent #1934 (@Xbow) / X XBOW can encounter the same underlying weakness across different endpoints, parameters, users, and workflows, filters out redundancies, and avoid mistakenly grouping distinct issues together.",
+    "url": "https://x.com/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW @ re:Invent #1934 on X: \"Amazon released its open-weight ... Amazon released its open-weight Ergo LLM at AWS re:Invent 2026. Within a day we had it running full web security assessments inside XBOW. TL;DR: We ran Amazon Ergo against three complete web applications built for testing, in our production agent harness. Compared with 14 nightly benchmarks that run on Claude Opus 5: same findings, ",
+    "url": "https://x.com/Xbow/status/2128196733796553098",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW @ re:Invent #1934 on X: \"After evaluating leading AI ... Models performed best when they could validate findings against live applications, and XBOW found that removing live-site access hurt performance more than removing source-code access in many cases.",
+    "url": "https://x.com/Xbow/status/2087207577494892923",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "XBOW - LinkedIn XBOW is the autonomous offensive security company redefining cyber defense for the AI era. Combining AI reasoning with offensive security workflows, the XBOW platform delivers expert-level ...",
+    "url": "https://www.linkedin.com/company/xbow",
+    "pass": 3
+   },
+   {
+    "quote": "XBOW | LinkedIn About XBOW autonomously finds exploitable vulnerabilities before attackers do. It plans, executes, and validates real attacks on your web applications on demand. XBOW combines AI reasoning with proven security tooling to run full attack chains in hours, not weeks. Using source-code context, headless browsing, and runtime exploitation, XBOW surfaces zero-days and novel vulnerability",
+    "url": "https://ai.linkedin.com/products/xbow/",
+    "pass": 3
+   },
+   {
+    "quote": "Oege de Moor - XBOW | LinkedInTilly McAdden - Deputy General Counsel at XBOW | LinkedInZac Wallis - XBOW | LinkedInXbow Group | LinkedIn Oege is the founder of GitHub Copilot and GitHub Advanced Security (formerly Semmle). His… · Experience: XBOW · Location: Sliema · 500+ connections on LinkedIn. View Oege de Moor’s profile on LinkedIn, a professional community of 1 billion members. Deputy General",
+    "url": "https://mt.linkedin.com/in/oegedemoor",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "X-Bow Systems | Albuquerque NM - FacebookNew and used Microsoft Xbox 360 Elite Gaming Consoles for ...New and used Xbox 360 Controllers for sale - FacebookKTM X-BOW Fans | FacebookShooting a xbow is easy. It’s far easier than a ... - FacebookKTM X-BOW | Graz - Facebook X-Bow Systems, Albuquerque. 506 followers · 51 talking about this. Since its founding in 2016, X-Bow has focused on design and dev",
+    "url": "https://www.facebook.com/xbowsystems/",
+    "pass": 3
+   },
+   {
+    "quote": "Shooting a xbow is easy. It’s far easier than a ... - Facebook 1 day ago · Shooting a xbow is easy. It’s far easier than a compound bow. The xbow hunters I know hardly practice. Maybe check their scopes at the start of the season, shoot less than a handful of bolts, and...",
+    "url": "https://www.facebook.com/ben.mosley.1800/videos/shooting-a-xbow-is-easy-its-far-easier-than-a-compound-bow-the-xbow-hunters-i-kn/1449443863522029/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://xbow.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xbow.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xbow.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xbow.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://xbow.com/about",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://genbajapan.com/companies/xbow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.witham-cars.com/brand/ktm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ktm-cars.jp/dealerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ktm-cars.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://genbajapan.com/companies/xbow",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ktm-cars.jp/x-bow.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/xbow",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/xbow",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/x-bow-systems",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/631437-67",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/xbow/__Cfo_nfEx1K6ohIzSzhKlwf0IRl2CGCu1ywVn64pc8vw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/279564-76",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/steam0101/n/n507ccea417b5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lbai_/n/n60001c022446",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/XBowSystems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xbow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Xbow/status/2128196733796553098",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Xbow/status/2087207577494892923",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/xbow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ai.linkedin.com/products/xbow/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mt.linkedin.com/in/oegedemoor",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/xbowsystems/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ben.mosley.1800/videos/shooting-a-xbow-is-easy-its-far-easier-than-a-compound-bow-the-xbow-hunters-i-kn/1449443863522029/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/xbow",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xbow",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Xbow 日本 導入",
+   "results": [
+    "https://genbajapan.com/companies/xbow",
+    "https://www.takachiho-kk.co.jp/prod/security/xbow/",
+    "https://prtimes.jp/main/html/rd/p/000000121.000050833.html",
+    "https://corp.takachiho-kk.co.jp/news/details.html?itemid=269",
+    "https://voix.jp/biz/news-analysis/180480/",
+    "https://kabu-ir.com/article/521849474.html",
+    "https://www.xbox.com/ja-jp/ "
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xbow 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.witham-cars.com/brand/ktm/",
+    "https://www.ktm-cars.jp/dealerships.html",
+    "https://www.ktm-cars.jp/",
+    "https://garageshimaya.com/x-bow",
+    "https://www.xbowsystems.com/",
+    "https://www.ktm-xbow.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xbow Japan",
+   "results": [
+    "https://xbow.com/blog/xbow-data-residency-now-available-in-australia-canada-and-japan",
+    "https://genbajapan.com/companies/xbow",
+    "https://xbow.com/",
+    "https://www.ktm-cars.jp/x-bow.html",
+    "https://news.xbox.com/ja-jp/",
+    "https://newsroom.accenture.jp/jp/news/2026/accenture-invests-in-xbow-to-advance-continuous-offensive-security-testing-and-exposure-management",
+    "https://www.xbox.com/ja-JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xbow manufacturing customer case study",
+   "results": [
+    "https://xbow.com/customer-stories",
+    "https://www.casestudies.com/company/xbow",
+    "https://xbow.com/customer-stories/superhuman",
+    "https://www.casestudies.com/customer/xbow",
+    "https://blinkatz.com/en/projects/xbow/",
+    "https://www.usedby.ai/case-studies/xbow-clay",
+    "https://www.stepsecurity.io/case-studies/xbow"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xbow white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://xbow.com/blog/introducing-xbow",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xbow founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/x-bow-systems",
+    "https://pitchbook.com/profiles/company/631437-67",
+    "https://tracxn.com/d/companies/xbow/__Cfo_nfEx1K6ohIzSzhKlwf0IRl2CGCu1ywVn64pc8vw",
+    "https://pitchbook.com/profiles/company/279564-76",
+    "https://alion.io/company/xbow/funding",
+    "https://getlatka.com/companies/xbow.com",
+    "https://siliconvalleyinvestclub.com/companies/xbowsystems/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Xbow",
+   "results": [
+    "https://note.com/lbai_/n/n60001c022446?hl=en",
+    "https://note.com/steam0101/n/n507ccea417b5",
+    "https://note.com/lbai_/n/n60001c022446",
+    "https://note.com/tag/Xbox",
+    "https://note.com/takachiho_koheki/n/nfb1116ceb246?hl=en",
+    "https://note.com/takachiho_koheki/n/nfb1116ceb246",
+    "https://note.com/tk_ax/n/nb336d56c2e8a?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Xbow",
+   "results": [
+    "https://x.com/XBowSystems",
+    "https://x.com/xbow",
+    "https://x.com/Xbow/status/2128196733796553098",
+    "https://x.com/Xbow/status/2087207577494892923",
+    "https://x.com/Xbow/status/2110028814751248455",
+    "https://x.com/Xbow/status/2118780322028638283",
+    "https://x.com/Xbow/status/2047379086943654056"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Xbow",
+   "results": [
+    "https://www.linkedin.com/company/xbow",
+    "https://www.linkedin.com/company/xbowsystems",
+    "https://ai.linkedin.com/products/xbow/",
+    "https://mt.linkedin.com/in/oegedemoor",
+    "https://uk.linkedin.com/in/tillymcadden",
+    "https://uk.linkedin.com/in/zacharywallis",
+    "https://in.linkedin.com/company/xbow-it"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Xbow",
+   "results": [
+    "https://www.facebook.com/xbowarrownation/",
+    "https://www.facebook.com/xbowsystems/",
+    "https://l.facebook.com/marketplace/category/xbox-360-controllers/",
+    "https://www.facebook.com/ben.mosley.1800/videos/shooting-a-xbow-is-easy-its-far-easier-than-a-compound-bow-the-xbow-hunters-i-kn/1449443863522029/",
+    "https://www.facebook.com/groups/2469742502/",
+    "https://www.facebook.com/KTMSportcarGmbH/",
+    "https://upload.facebook.com/marketplace/category/microsoft-xbox-360-elite-gaming-consoles/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xbow note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.linkedin.com/company/xbow",
+    "https://xbow.com/leadership",
+    "https://note.com/mega_syobo2",
+    "https://x.com/sadaaki",
+    "https://biz.chosun.com/jp/jp-it/2026/02/23/AP7ITIMFAJGKZPOPPGXXG2EMRE/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Xbow X 投稿",
+   "results": [
+    "https://x.com/xbow",
+    "https://xbow.com/",
+    "https://www.youtube.com/@xbow-ai",
+    "https://space.bilibili.com/zh-Hans/362914853/video",
+    "https://x.com/XBowSystems",
+    "https://xbow.com/blog",
+    "https://www.xbowsystems.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索12回）"
+ }
+}

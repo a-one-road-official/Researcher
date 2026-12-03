@@ -1,0 +1,1130 @@
+{
+ "name": "Flyability",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T08:21:11.779933+00:00",
+ "official_url": "https://www.flyability.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$202,000",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Route du Lac 3, Lausanne, Vaud 1094, CH",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2014",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "WARNING OF GAS PRESENCE",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Collisions pose a major problem for drone operations indoors—especially in confined spaces. A collision can risk crashing the drone, which could make it break or sustain significant damage.",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Thanks to our proprietary collision tolerant flight algorithm, our latest product—",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "is the leading platform for performing remote visual inspection, 3D mapping, and surveying in confined spaces available in mass production.",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Does Flyability provide inspection services?",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Flyability does not provide inspection services. We are a drone manufacturer that makes drones for inspections. However, we do have an internal team of drone pilots that is primarily assigned to training and demonstrations. We are happy to deploy our staff to your site if you are interested in a demonstration, a proof of concept, or if you want to get personal training on our products.",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "If you are interested in buying our products you can",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Are Flyability products ATEX, Ex Rated, or Intrinsically Safe?",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. We have a network of 50+ resellers around the world who are trained to demonstrate the technology, provide training, and perform maintenance operations on our products. You can find the complete list of our resellers",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy, GTC and Terms of Use",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Elios 3, our flagship drone, is an industry trailblazer. Featuring a protecting cage, modular payload bay, and unique autonomous capabilities, our drone is driving the future of digitized industrial inspections in energy, wastewater, mining, and other major industries.",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "We are a team of roboticists and engineers, marketers and sales representatives, support specialists and trainers. We come from a diverse background of countries and cultures, all united in our core mission: get the Elios 3 into dangerous spaces and keep people out of them.",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "Headquartered in Paudex, Lausanne, with offices in Denver, Shanghai, and Singapore, our global team of specialists provides expert support, helping customers worldwide revolutionize safety and efficiency in their industries.",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "At Flyability, we empower our teams to be bold, embrace new challenges, and champion a culture of innovation and dynamism. If our mission and values resonate with you, check out our careers page for the latest opportunities!",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "Entrepreneurs of the year",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "Modern Intech Opens Elios 3 Training Center to Advance...",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy, GTC and Terms of Use",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "デモ、概念実証（Proof of Concept）、または製品に関する個別トレーニングをご希望の場合は、現地にスタッフを派遣することが可能です",
+    "url": "https://www.flyability.com/ja/",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy, GTC and Terms of Use",
+    "url": "https://www.flyability.com/ja/",
+    "pass": 1
+   },
+   {
+    "quote": "Photogrammetry training",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "Eliodoro Yáñez 2464, Oficina 205, 7510464 Providencia, Santiago, Chile",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "KM17 PH/Aba Express, by Fougerolle Nigeria",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy, GTC and Terms of Use",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "is used to describe any device that is unable, in any condition, to ignite volatile materials and cause an explosion. Intrinsically safe equipment is intentionally designed to be used in spaces where combustible gasses are present in explosive atmospheres and hazardous areas.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "These devices must have very low energy and temperature outputs and be guaranteed not to cause a spark under any circumstances. Using a device that could reach a high temperature or cause sparks could ignite the gasses and cause an explosion, so “accident-proof” technology is critical.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "For a device to be considered intrinsically safe, it must be approved for use in hazardous locations, or HazLoc certified, by a certifying agency.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "provides standards for certification relating to such equipment as well.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "The U.S. has different requirements and regulations, provided by OSHA. Equipment intended for use in potentially explosive atmospheres in the United States must have the specific mark of one of the",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "The first protective measure put in place in these areas was to ventilate the mines with fresh air to dilute the dust and gas to safer levels. (This form of hazard reduction is actually still used today.)",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Motors used in the mines were the first pieces of equipment to be made explosion-proof, and it was discovered that enclosing electrical equipment reduced the risk of explosion. When low-voltage signaling bells were discovered to have caused two devastating mine explosions in the early 1900s, the concept of “intrinsically safe” equipment was born.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Over time, regulatory bodies were formed with a focus on industrial safety, and today we rely on those organizations to test and approve devices used in hazardous locations.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "What is the difference between intrinsically safe and explosion-proof / non-incendive?",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "At the root, the difference between intrinsically safe and explosion-proof is that one is based on explosion prevention and the other is based on containment.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Explosion-proof equipment, on the other hand, is contained and protected in the event of an explosion.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Equipment that is explosion-proof or non-incendive is enclosed and can withstand an explosion caused by ignited vapor or gas. The enclosures are constructed so that any energy in the device will be contained or dissipated if there is an explosion.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "When the equipment is mounted in a hazardous area, protection devices like intrinsically safe barriers prevent excess energy from current surges from being a potential ignition source.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Intrinsically safe equipment is appropriate for any kind of potentially explosive environment.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "“Hazardous environment” is a term used to classify specific working environments in a way that allows appropriate safety standards to be applied.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Various regulations and requirements dictate how products are designed, developed, certified and manufactured before they can be certified as intrinsically safe. Any IS product will have been certified by an appropriate testing organization and will be labeled to show which guidelines it meets.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": ". Currently, the only intrinsically safe remote inspection vehicles are submersible robots used for chemical tank monitoring and inspections. However drone technology is adapting to provide greater capabilities and mitigate the risks associated with drones in explosive environments. An intrinsically safe drone or explosion-proof drone may not be far away.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "of assets which store or process explosive goods, including storage tanks, fluid catalytic crackers, and oil cargo tanks. Specialized drones such as the Elios 3 can be equipped with",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "to alert pilots to the presence of explosive gases. This is an additional safety standard that can give inspectors greater confidence when inspecting areas they cannot check beforehand.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy Policy, GTC and Terms of Use",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Skydio’s mission is to make the world more productive, creative, and safe with autonomous flight. AI and computer vision are foundational to their products, allowing drones to fly autonomously and …",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Let potential prospects find you on the world's only",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "FREE and learn about our upgraded profile options to",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "unlock all of your customer references for prospects",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability has approximately",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Flyability does not provide inspection services. We are a drone manufacturer that makes drones for inspections. However, we do have an internal team of drone pilots that is primarily assigned to training and demonstrations. We are happy to deploy our staff to your site if you are interested in a demonstration, a proof of concept, or if you want to get personal training on our products.",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The cost of performing drone-based indoor inspections instead of manned inspections at your plant depends on many factors including your environment, your team, the material you require, the frequency at which you perform them, and more.",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pioneering safer industrial inspections",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "The Elios 3, our flagship drone, is an industry trailblazer. Featuring a protecting cage, modular payload bay, and unique autonomous capabilities, our drone is driving the future of digitized industrial inspections in energy, wastewater, mining, and other major industries.",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "Patrick Thévoz is the co-founder and CEO of Flyability. After completing a Master’s in Robotics at EPFL, he launched the company with the vision of using flying robots to keep humans out of hazardous environments. Under his leadership, Flyability has grown into a global leader in indoor drone inspections, with its technology used by hundreds of companies in over 60 countries.",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "Vision 21 Industrial Park, Steel Road, Peacehaven, Vereeniging",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "Early coal mines were among the first industrial locations to be understood as hazardous. The mix of methane gas and coal dust in these mines created an environment just as dangerous as you might suspect.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Over time, regulatory bodies were formed with a focus on industrial safety, and today we rely on those organizations to test and approve devices used in hazardous locations.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Equipment that is explosion-proof or non-incendive is enclosed and can withstand an explosion caused by ignited vapor or gas. The enclosures are constructed so that any energy in the device will be contained or dissipated if there is an explosion.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Other materials that could explode include fine powders like those found in pharmaceutical manufacturing and chemical factories, and dust from any kind of particles, including wood, plastic, and even",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "of industrial inspections.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "The goal of intrinsic safety is one that everyone can agree is valuable—to be completely safe in every aspect and in every environment. The continued evolution of intrinsically safe devices, hazard mitigation techniques, and unmanned vehicles may eventually remove human beings from industrial risks altogether.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Gather AI is a warehouse automation company that has created the world's first drone-powered inventory monitoring solution. Cutting-edge warehouses use Gather AI’s solution to decrease the cost of inventory accuracy, …",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Does Flyability work with resellers?",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. We have a network of 50+ resellers around the world who are trained to demonstrate the technology, provide training, and perform maintenance operations on our products. You can find the complete list of our resellers",
+    "url": "https://www.flyability.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Flyability SA was founded in 2014 as a spin-off from the École Polytechnique Fédérale de Lausanne (EPFL) and its Laboratory of Intelligent Systems. With over 120 full-time employees, we are pioneers in indoor drone inspection, constantly pushing the limits of what’s possible.",
+    "url": "https://www.flyability.com/company-page/",
+    "pass": 1
+   },
+   {
+    "quote": "Avenida Navarra 103 Zaragoza",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "When the equipment is mounted in a hazardous area, protection devices like intrinsically safe barriers prevent excess energy from current surges from being a potential ignition source.",
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "pass": 1
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Flyability",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Flyability?",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Flyability have?",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "27か国に広がる販売代理店",
+    "url": "https://www.flyability.com/ja/",
+    "pass": 1
+   },
+   {
+    "quote": "Ichigo Hongo Bldg 4F, 5-33-10 Hongo, Bunkyo-ku, Tokyo",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "【イベントレポート】10/30 「Flyability ユーザーカンファレンス 2026」 - ブルーイノベーション株式会社",
+    "url": "https://www.blue-i.co.jp/cloud_mobility/column_53.html",
+    "pass": 3
+   },
+   {
+    "quote": "Flyabilityの国内正規代理店であるブルーイノベーションは、イベントの運営に携わるとともに、ELIOSユーザーの一社としても登壇しました",
+    "url": "https://www.blue-i.co.jp/cloud_mobility/column_53.html",
+    "pass": 3
+   },
+   {
+    "quote": "トップバッターとして登壇したブルーイノベーションからは、Flyabilityの国内正規代理店としてさまざまな点検現場でELIOSシリーズを運用してきた経験をもとに、",
+    "url": "https://www.blue-i.co.jp/cloud_mobility/column_53.html",
+    "pass": 3
+   },
+   {
+    "quote": "ここまでご紹介させていただいたFlyabilityの点検ドローンですが、日本ではBlue innovation(ブルーイノベーション)が販売代理店となりサービスを展開しています",
+    "url": "https://contech.jp/flyability/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "contact@giv-solutions.com",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "info@vortex-robotics.com",
+    "url": "https://www.flyability.com/distributors",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Flyability Japan User Conference 2026 — 日本国内ユーザーによる導入事例 業界エキスパートによるパネルディスカッション Flyability製品展示・立食懇親会 最新の点検技術を体験し、業界の皆様との情報交換ができる貴重な機会です。 皆様のご参加を心よりお待ちしております。 Flyability",
+    "url": "https://www.flyability.com/japanconnectday2026",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability 密閉空間検査用ドローン | 安全・迅速・コスト削減 — Flyabilityの衝突対応設計のドローンで、密閉空間の検査を新たなレベルへ。安全性を高め、ダウンタイムを短縮し、コストを最大90%削減できます。詳細はお気軽にお問い合わせください！",
+    "url": "https://www.flyability.com/ja/",
+    "pass": 3
+   },
+   {
+    "quote": "【イベントレポート】10/30 「Flyability ユーザーカンファレンス 202... — Nov 26, 2026 · 2026年10月30日、ELIOSユーザー向けカンファレンス「Flyability ユーザーカンファレンス 2026」が開催されました。 本イベントには、ELIOSシリーズを実際の点検・調査業務で活用するユーザーや関係者が集まりました。",
+    "url": "https://www.blue-i.co.jp/cloud_mobility/column_53.html",
+    "pass": 3
+   },
+   {
+    "quote": "人が入れない隙間もドローンで点検！ 屋内点検を可能にするFlyability... — Nov 22, 2021 · ここまでご紹介させていただいたFlyabilityの点検ドローンですが、日本ではBlue innovation (ブルーイノベーション)が販売代理店となりサービスを展開しています。",
+    "url": "https://contech.jp/flyability/",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability | DroneTribune (ドローントリビューン) — ブルーイノベーション株式会社（東京、東証5597）は、同社が日本国内での独占販売権を持つスイスFlyability社が開発した球体ドローン、ELIOS3（エリオススリー）の導入で1日作業が1時間になるなど大幅な時間削減を達成した、東北電力系の点検事業者 ...",
+    "url": "https://dronetribune.jp/articles/tag/flyability/",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability Confined Space Inspection Drones | Safe, Fast, and ... — Revolutionize your confined space inspections with Flyability’s collision-tolerant drones. Improve safety, reduce downtime, and lower costs by up to 90%. Contact us today!",
+    "url": "https://www.flyability.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Flyability - See our Demo Days and Roadshows — Apr 22, 2026 · TRADESHOW JAPAN Join Flyability at SEA JAPAN 2026 Flyability will be at SEA JAPAN 2026 in Tokyo, Japan to demo Elios 3. During the event, you will see a live presentation of the Elios 3 and its payloads (UT, 3D Surveying Payload, RAD) and understand in person why it is an essential tool in the field of industrial inspection!",
+    "url": "https://www.flyability.com/seajapan2026",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability Japan User Conference 2026 — Flyabilityは、設備保全・インフラ点検・非破壊検査や国内ドローン利活用に携わる皆様を対象とした特別イベント 「Flyability ユーザーカンファレンス 2026」 を開催いたします。",
+    "url": "https://www.flyability.com/japanconnectday2026",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability at SEA Japan 2026! - YouTubeFlyability | Great to be part of SEA Japan 2026! We would ...人が入れない隙間もドローンで点検！ 屋内点検を可能にするFlyability...Flyability – DRONE.jp「SEA Japan 2026」Flyability社のブースに出展、ドローンによる超音... — May 15, 2026 · We had an incredible opportunity to be part of SEA Japan 2026! From engaging discussions with maritime professionals to live demonstrations of the Elios 3, the event highlig",
+    "url": "https://www.youtube.com/watch?v=B681m7JqfYc",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability | Great to be part of SEA Japan 2026! We would ... — 36 likes, 2 comments - fly_ability on April 27, 2026: \" Great to be part of SEA Japan 2026! We would like to extend our sincere thanks to everyone who visited our booth. It was a pleasure connecting with you and showcasing the Elios 3, along with our UT payload and Tethered Power Unit - demonstrating how these technologies are transfo",
+    "url": "https://www.instagram.com/p/DXqDfmHkXB0/",
+    "pass": 3
+   },
+   {
+    "quote": "人が入れない隙間もドローンで点検！ 屋内点検を可能にするFlyability... — Nov 22, 2021 · Flyability社が展開するドローン最大の魅力は、通常のドローンでは点検する事ができない配管の入り組んだトンネル内や屋内の狭隘な空間などでも、40cm程度の幅があれば点検する事ができるという点にあります。",
+    "url": "https://contech.jp/flyability/",
+    "pass": 3
+   },
+   {
+    "quote": "Applications — Flyability | Case Study — Power Generation Case Study UK & Ireland 218317307966 Air-Cooled Condenser Drone Inspection with the Elios 3 Case studies",
+    "url": "https://www.flyability.com/casestudies/tag/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability Case Study: Tüpraş – Tüpraş - Customer Case Study ... — Tüpraş (Oil and Gas) partnered with Flyability (Automation Machinery Manufacturing) to solve key challenges. \"Tüpraş - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/flyability/case-study/tupras-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: a world-leading manufacturer of jet engines ... — World-leading Manufacturer of Jet Engines partnered with Flyability (Industrial Automation) to solve key challenges. \"a world-leading manufacturer of jet engines inspects its test cell in under 4 hours with Flyability\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/flyability/case-study/a-world-leading-manufacturer-of-jet-engines-inspects-its-test-cell-in-under-4-hours-with-flyability",
+    "pass": 3
+   },
+   {
+    "quote": "117 Flyability Case Studies, Success Stories, & Customer ... — Discover how other companies use Flyability, get inspired, and find ways to improve your business.",
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Flyability | VISCOY — CASE STUDIES Product Brand All Dancutter Flyability Gutermann Hertzinno IT Concepts Opgal PRO-JETTING RIEZLER Sensor Networks Inc Sewer Robotics The […]",
+    "url": "https://www.viscoy.com/case-studies-flyability/",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability – Performance Metrics & Competitor Intelligence – 2026 — Flyability Revenue & Valuation Flyability reportedly generates an annual revenue of $53.9M. The estimated revenue per employee at Flyability is $379.5K. To date, Flyability has raised $26.6M in funding.",
+    "url": "https://compworth.com/company/flyability",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability 2026 Company Profile: Valuation, Funding ...Flyability Revenue, Funding & Valuation - prospeo.ioFlyability - 2026 Company Profile, Funding & Investors | The ...Flyability - 2025 Company Profile, Team, Funding ... - TracxnFlyability: Revenue, Competitors, Alternatives - GrowjoFLYABILITY - Overview, News & Similar companies | ZoomInfo.com — Flyability FAQs When was Flyability founded? Fly",
+    "url": "https://pitchbook.com/profiles/company/98298-28",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability Revenue, Funding & Valuation - prospeo.io — Flyability has revenue of $26,600,000, estimated valuation of $85,000,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability - 2026 Company Profile, Funding & Investors | The ... — Oct 15, 2026 · Flyability is an Aerospace, Defense & Maritime company based in Paudex, Switzerland, founded in 2014. It has raised $39.2M across 9 funding rounds.",
+    "url": "https://www.thecompanycheck.com/company/b/flyability/onzqciqimp3oalpzi",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability - 2025 Company Profile, Team, Funding ... - TracxnFlyability: Revenue, Competitors, Alternatives - GrowjoFLYABILITY - Overview, News & Similar companies | ZoomInfo.com — Sep 10, 2025 · Flyability is a series C company based in Paudex (Switzerland), founded in 2014 by Patrick Thevoz and Adrien Briod. It operates as a Developer of a collision-tolerant drone for the inspection of indoor sp",
+    "url": "https://tracxn.com/d/companies/flyability/__AQv0AtgLozWtYbe8HXvzuUr51UWJqT0jl41hfLsXk1Y",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Flyability (@flyabilityuk) / Posts / X Flyability and Cambridge Aerotow Club are offering a day of free tandem flights to disabled people to celebrate their new microlight tug. See tiny.cc/flyability for more details!",
+    "url": "https://x.com/flyabilityuk",
+    "pass": 3
+   },
+   {
+    "quote": "\"#FlyAbility\" - Results on X | Live Posts & Updates Results for \"#FlyAbility\" on X (Twitter). Find the latest posts, discussions, and updates about #FlyAbility. 19 results found.",
+    "url": "https://x.com/hashtag/FlyAbility",
+    "pass": 3
+   },
+   {
+    "quote": "ABS will join industry leaders in Houston at Flyability Oil ... ABS will join industry leaders in Houston at Flyability Oil and Gas Drone Days to explore how robotics, drones and digital tools are reshaping inspections across the oil and gas industry.",
+    "url": "https://x.com/ABSeagle/status/2122413148137558355",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability's Elios 3 inspection drone operates in 300°C lava ... Flyability's Elios 3 inspection drone operates in 300°C lava tubes and glacial caves using the Ouster OS0-128 Rev7 for real-time 3D mapping. the Elios 3 is a collision-resistant drone designed for confined space inspection in GPS-denied environments, deployed with customers like @Shell, @exxonmobil, @DowNewsroom, @pfizer, and the Dep",
+    "url": "https://x.com/ousterlidar/status/2027108541434323065",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability (@flyabilityuk) / Posts / X Jun 23, 2016 · Flyability and Cambridge Aerotow Club are offering a day of free tandem flights to disabled people to celebrate their new microlight tug. See tiny.cc/flyability for more details!",
+    "url": "https://x.com/flyabilityuk",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Flyability - LinkedIn Flyability | 71,231 followers on LinkedIn. Introducing the Elios 3, a collision-tolerant drone with a LiDAR sensor that makes 3D maps in real time. | Flyability pioneered confined space inspection ...",
+    "url": "https://www.linkedin.com/company/flyability",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability | LinkedIn Flyability | 71,008 followers on LinkedIn. Introducing the Elios 3, a collision-tolerant drone with a LiDAR sensor that makes 3D maps in real time. | Flyability pioneered confined space inspection drones, creating new technology that allows inspectors to collect data remotely inside dangerous confined spaces instead of in person. Since launching in 2014, Flyability has become",
+    "url": "https://in.linkedin.com/company/flyability",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability - LinkedIn Flyability | 70,198 followers on LinkedIn. Introducing the Elios 3, a collision-tolerant drone with a LiDAR sensor that makes 3D maps in real time. | Flyability pioneered confined space inspection drones, creating new technology that allows inspectors to collect data remotely inside dangerous confined spaces instead of in person. Since launching in 2014, Flyability has become",
+    "url": "https://sg.linkedin.com/company/flyability",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability - LinkedIn Flyability | 56 followers on LinkedIn. Making hang gliding and paragliding accessible to disabled people | Flyability strives to motivate disabled people to become involved in the sport of hang ...",
+    "url": "https://www.linkedin.com/company/flyabilityuk/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Flyability - FacebookFlyability | Paudex - FacebookFlyability - An announcement from Flyability! After 10 ...Flyability - ⚠️Reminder! The Elios 1 and Elios 2 are ...FacebookFlyability - A typical FCC unit inspection in the Oil ...The All-New Elios 3 by Flyability - Facebook Jun 7, 2026 · Flyability. 951 followers. We help disabled people fly hang gliders and paragliders. Flyability is the Disabili",
+    "url": "https://www.facebook.com/flyability/",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability | Paudex - FacebookFlyability - An announcement from Flyability! After 10 ...Flyability - ⚠️Reminder! The Elios 1 and Elios 2 are ...FacebookFlyability - A typical FCC unit inspection in the Oil ...The All-New Elios 3 by Flyability - Facebook Flyability, Paudex. 8,363 followers · 10 talking about this · 32 were here. The Flyability Elios 3 is the most intuitive indoor inspection drone o",
+    "url": "https://www.facebook.com/flyability.elios/",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability - An announcement from Flyability! After 10 ... Jul 10, 2024 · An announcement from Flyability! After 10 years of the Elios 1 and 5 years of the Elios 2, we are starting the End of Life processes for both of these hard-working drones. They've seen a lot and...",
+    "url": "https://www.facebook.com/flyability.elios/posts/an-announcement-from-flyability-after-10-years-of-the-elios-1-and-5-years-of-the/910918207717268/",
+    "pass": 3
+   },
+   {
+    "quote": "Flyability - ⚠️Reminder! The Elios 1 and Elios 2 are ... Aug 8, 2024 · ⚠️Reminder! The Elios 1 and Elios 2 are nearing End of Life. We'll stop selling the Elios 2 after October 31, 2024. If you want to trade-in your old Elios drone in exchange for a discount on the...",
+    "url": "https://www.facebook.com/flyability.elios/posts/️reminder-the-elios-1-and-elios-2-are-nearing-end-of-life-well-stop-selling-the-/929252715883817/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.flyability.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flyability.com/company-page/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flyability.com/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flyability.com/distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flyability.com/blog/what-does-intrinsically-safe-mean",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.flyability.com/hubfs/20230303_HP_Icons_Customers.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flyability.com/hubfs/2021/Logos/Arcelormittal-logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flyability.com/hubfs/2021/Logos/Bureau_Veritas_Logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.flyability.com/hubfs/2021/Logos/Cargill_logo.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.blue-i.co.jp/cloud_mobility/column_53.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://contech.jp/flyability/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=B681m7JqfYc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/p/DXqDfmHkXB0/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.casestudies.com/company/flyability/case-study/tupras-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/flyability/case-study/a-world-leading-manufacturer-of-jet-engines-inspects-its-test-cell-in-under-4-hours-with-flyability",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/flyability",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/98298-28",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/flyability-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/flyability/onzqciqimp3oalpzi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/flyabilityuk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/FlyAbility",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ABSeagle/status/2122413148137558355",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ousterlidar/status/2027108541434323065",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/flyability",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/flyability",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/flyability",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/flyabilityuk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/flyability/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/flyability.elios/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/flyability.elios/posts/an-announcement-from-flyability-after-10-years-of-the-elios-1-and-5-years-of-the/910918207717268/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/flyability.elios/posts/️reminder-the-elios-1-and-elios-2-are-nearing-end-of-life-well-stop-selling-the-/929252715883817/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/flyabilityuk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/FlyAbility",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Flyability 日本 導入",
+   "results": [
+    "https://www.flyability.com/japanconnectday2026",
+    "https://www.flyability.com/ja/",
+    "https://www.blue-i.co.jp/cloud_mobility/column_53.html",
+    "https://contech.jp/flyability/",
+    "https://dronetribune.jp/articles/tag/flyability/",
+    "https://prtimes.jp/main/html/rd/p/000000006.000024707.html",
+    "https://dronetribune.jp/articles/23898/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flyability 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.flyability.com/",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.atlassian.com/ja/blog/atlassian-japan-launched",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flyability Japan",
+   "results": [
+    "https://www.flyability.com/seajapan2026",
+    "https://www.flyability.com/japanconnectday2026",
+    "https://www.youtube.com/watch?v=B681m7JqfYc",
+    "https://www.instagram.com/p/DXqDfmHkXB0/",
+    "https://contech.jp/flyability/",
+    "https://drone.jp/tag/flyability",
+    "https://www.blue-i.co.jp/news/event/20260420.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flyability manufacturing customer case study",
+   "results": [
+    "https://www.flyability.com/casestudies/tag/case-study",
+    "https://www.casestudies.com/company/flyability/case-study/tupras-customer-case-study",
+    "https://www.casestudies.com/company/flyability/case-study/a-world-leading-manufacturer-of-jet-engines-inspects-its-test-cell-in-under-4-hours-with-flyability",
+    "https://www.featuredcustomers.com/vendor/flyability/case-studies",
+    "https://www.viscoy.com/case-studies-flyability/",
+    "https://shivyaanchi.com/portfolio/how-flyability-bagged-high-ticket-clients-using-only-linkedin-ads/",
+    "https://www.flyability.com/casestudies/page/1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flyability white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.teachable.com/partners",
+    "https://www.servicenow.com/partners.html",
+    "https://tools.joinflyp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flyability founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/flyability",
+    "https://pitchbook.com/profiles/company/98298-28",
+    "https://prospeo.io/c/flyability-revenue",
+    "https://www.thecompanycheck.com/company/b/flyability/onzqciqimp3oalpzi",
+    "https://tracxn.com/d/companies/flyability/__AQv0AtgLozWtYbe8HXvzuUr51UWJqT0jl41hfLsXk1Y",
+    "https://growjo.com/company/Flyability",
+    "https://www.zoominfo.com/c/flyability-sa/368221756"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Flyability",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/brave_raven4464",
+    "https://note.com/dashboard",
+    "https://tales.note.com/menmennovel2/works",
+    "https://note.com/yatasaruta_ceo/n/n8edb13018a27?hl=en",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/suits_ceo/n/n429efb1a3965"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Flyability",
+   "results": [
+    "https://x.com/flyabilityuk",
+    "https://x.com/hashtag/FlyAbility",
+    "https://x.com/ABSeagle/status/2122413148137558355",
+    "https://x.com/ousterlidar/status/2027108541434323065",
+    "https://x.com/",
+    "https://x.com/SwissAmbNepal/status/2096128292625756661",
+    "https://x.com/GrescoUas"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Flyability",
+   "results": [
+    "https://www.linkedin.com/company/flyability",
+    "https://in.linkedin.com/company/flyability",
+    "https://sg.linkedin.com/company/flyability",
+    "https://www.linkedin.com/company/flyabilityuk/",
+    "https://cn.linkedin.com/company/flyability",
+    "https://ch.linkedin.com/in/abriod",
+    "https://ch.linkedin.com/in/matteosaglia"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Flyability",
+   "results": [
+    "https://www.facebook.com/flyability/",
+    "https://www.facebook.com/flyability.elios/",
+    "https://www.facebook.com/flyability.elios/posts/an-announcement-from-flyability-after-10-years-of-the-elios-1-and-5-years-of-the/910918207717268/",
+    "https://www.facebook.com/flyability.elios/posts/️reminder-the-elios-1-and-elios-2-are-nearing-end-of-life-well-stop-selling-the-/929252715883817/",
+    "https://www.facebook.com/flyability.gimball/",
+    "https://www.facebook.com/flyability.elios/posts/a-typical-fcc-unit-inspection-in-the-oil-gas-industry-requires-inspectors-to-cut/2719006978328130/",
+    "https://www.facebook.com/flyability.elios/videos/the-all-new-elios-3-by-flyability/1161039854693830/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flyability note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.verve.vc/blog/interview-with-patrick-thevoz-flyability/",
+    "https://www.flyability.com/company-page/",
+    "https://www.flyability.com/",
+    "https://www.thecompanycheck.com/company/b/flyability/onzqciqimp3oalpzi",
+    "https://www.cbinsights.com/company/flyability/people",
+    "https://aiforgood.itu.int/speaker/patrick-thevoz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flyability X 投稿",
+   "results": [
+    "https://x.com/flyabilityuk",
+    "https://x.com/hashtag/FlyAbility",
+    "https://www.flyability.com/",
+    "https://www.flyability.com/zh/",
+    "https://www.instagram.com/fly_ability/",
+    "https://www.douyin.com/user/MS4wLjABAAAAkjyxAter17TvHqFS8DzXERC7pWEnA_htW5nyPhRTMoBo6U9elq1_knbwl20By58g",
+    "https://github.com/Flyability"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像4件／外部32頁・検索12回）"
+ }
+}

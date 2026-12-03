@@ -5,6 +5,7 @@
 ## 人型ロボット（humanoid robot）
 - 文脈：1 AI・半導体 ①フィジカルAI
 - 痛み・損（深さの印）：
+  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/column/18/00001/10853/）
   - 「投資家が注目するのは、受注残が実際の売上に転じるかどうかだ」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
   - 「人手不足倒産225件――人型ロボットは「採用できない1人」を補えるのか｜ビジネスジャーナル編集長 宮下のnote」（https://note.com/legit_sorrel1078/n/n94c28b2d5534）
   - 「人手不足倒産225件――人型ロボットは「採用できない1人」を補えるのか」（https://note.com/legit_sorrel1078/n/n94c28b2d5534）
@@ -19,8 +20,9 @@
   - 「帝国データバンク「人手不足倒産の動向調査（2026年度上半期）」2026年10月7日」（https://biz-journal.jp/economy/post_396757.html）
   - 「職員の離職率が年間25%から8%に改善しました」（https://kibo-robo.jp/robotics-labor-shortage-solutions/）
   - 「2026 Global Robotics Shakeout Report: Bankruptcies, Liquidations & Shutdowns」（https://robottoday.com/industry-briefing/gmo-air-becomes-official-distributor-for-top-humanoid-robot-unitree-robotics-offering-one-stop-sales-and-support-in-japan/6463）
-  - 「2025年に量産を始めてから、月に100台を出荷し、受注残は1,000台余りあるそうです」（https://note.com/shin_tomomura/n/nb9ad32e43aca）
 - 顧客（金を払う側）：
+  - 「中国ユニツリーの1体約200万円という価格帯、BMWの工場で1,250時間以上稼働するフィギュア社のゼロツー、テスラが車の生産ラインを閉じてロボット量産工場に転換する計画」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「量産の動きが複数の拠点で同時に立ち上がっている」（https://rss.com/podcasts/asanorinkaku/2771507/）
   - 「会場には中国の工場で実際に働くロボットも展示されていました」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
   - 「東京商工リサーチによりますと、人手不足によって倒産した企業は2025年度には442件となり、過去最多を記録しました」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
   - 「物価高騰や人件費の上昇などで収益が落ち込み「人を採用して補う」従来の方法が難しくなりつつある中、限られた人数で店舗を運営することが求められています」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
@@ -34,41 +36,42 @@
   - 「日本の中小企業は人型ロボットを導入できるのか」（https://biz-journal.jp/economy/post_396757.html）
   - 「政府は5月に「AIロボティクス戦略」を取りまとめ、2040年までに国内で1000万台規模のAIロボットを導入する目標を掲げた」（https://biz-journal.jp/economy/post_396757.html）
   - 「海外では人型ロボットの開発企業が新型機を相次いで投入し、実際の現場への展開を競っている」（https://biz-journal.jp/economy/post_396757.html）
-  - 「工場で決まった作業をこなすだけなら、ロボットが人の姿をしている必要はない」（https://biz-journal.jp/economy/post_396757.html）
-  - 「工場も倉庫も、作業台の高さから工具の形、通路の幅まで、人の体を前提につくられている」（https://biz-journal.jp/economy/post_396757.html）
 - 顧客の顧客（発注元が求めること）：
+  - 「第10章では、ヒューマノイドロボットに使用される原材料、サプライヤー、生産コスト、製造プロセス、関連サプライチェーンを調査します」（https://www.atpress.ne.jp/news/6814765）
+  - 「日本の自動車サプライヤーと連携 独自機構のヒューマノイドを国内で」（https://kojomag.nikkan.co.jp/koukan/542）
+  - 「それどころか日本の製造業のサプライチェーンを活用することで、ヒューマノイドを国内で生産する方針を打ち出し、タマチ工業（同品川区）をはじめ、完成車メーカーおよび自動車サプライヤーなどと連携に向けた協議を加速させている」（https://kojomag.nikkan.co.jp/koukan/542）
+  - 「ランサム被害の大崎電気工業、出荷停止続く 多要素認証の隙突かれた可能性」（https://xtech.nikkei.com/atcl/nxt/column/18/00001/10853/）
+  - 「建設では、実証用の施設で先に確かめてから現場に入れ、認証を経て導入の費用まで支援する道筋を作る計画です」（https://robo-ken.jp/media/data/korea-humanoid-physical-ai-budget-2030/）
+  - 「需要側の企業と国内のAI・ロボット・部品の企業が組んで取り組み、性能が確かめられた製品は普及・購入・認証などの後続の事業につなげる計画です」（https://robo-ken.jp/media/data/korea-humanoid-physical-ai-budget-2030/）
+  - 「また、広範な輸入禁止よりも、製品ラベリング、セキュリティ認証、責任規定によってリスクに対処する方が効果的であるとも主張した」（https://www.businessinsider.jp/article/202608-robotics-humanoid-china-unitree/）
+  - 「日本がヒューマノイドロボット市場から恩恵を受ける最大のルートは、完成品メーカーではなく部品サプライヤーとしてのポジションです」（https://physicalai-jobs.com/articles/japan-humanoid-robot-2026/）
+  - 「挽回策としては、(1) 部品サプライヤーとしての地位を強化する、(2) 特定用途に特化したロボット（GITAI型戦略）で勝負する、(3) 海外メーカーとの合弁・提携で技術を取り込む、という3つの方向性が考えられます」（https://physicalai-jobs.com/articles/japan-humanoid-robot-2026/）
+  - 「EIR四川具身科技の「愛湫」に代表されるサービスロボットや、製造ラインで人間と協働する産業用人型ロボットは、ISO 10218（産業用ロボットの安全要求事項）やISO 13482（生活支援ロボットの安全要求事項）への適合が義務付けられる」（https://techshift.jp/2026/08/21/post-2085/）
+  - 「2nm微細化に伴うプラズマ耐性や熱均一性の要求に対応する新生産体制を整える」（https://techshift.jp/2026/08/21/post-2085/）
+  - 「部材調達律速による装置納期遅延 -> 日米亜6拠点体制での部材7割増強による先端半導体量産の加速」（https://techshift.jp/2026/08/21/post-2085/）
   - 「3年間にわたって利用料を受け取る契約だが、実現は納期と約束した機能の納入にかかっている」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
   - 「導入動機は、直接的な人件費削減、身体的負担の大きい作業の代替（結果として従業員の定着率向上）、元請けからの効率化要求への対応、そして補助金制度の活用」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
   - 「大手ゼネコンから下請けへの生産性向上・デジタル化要求：」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「関連する主要な規格として、産業用ロボットの安全要求事項であるISO 10218-1 (JIS B 8433-1) およびISO 10218-2 (JIS B 8433-2)」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「、協調ロボットに関するISO/TS 15066、パーソナルケアロボットの安全要求事項であるISO 13482」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「これらの規格に準拠した設計・運用、徹底したリスクアセスメントの実施、必要な認証の取得が求められる」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「したがって、建設分野での成功は、ヒューマノイドプラットフォームを、他の要求の厳しい産業向けのプレミアムで信頼性の高い選択肢として位置づけ、実績のあるタフネスと適応性に基づいて価格設定や市場シェア獲得に繋がる可能性がある」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「関文科相 ことしのパーティー2回に防衛省や経産省の職員が参加」（https://news.web.nhk/newsweb/na/na-k10015190561000）
-  - 「2027年6月をめどにAIロボット協会が基盤モデルをオープンソースで提供する計画もあり、安全性認証制度の整備や人材育成の支援もあわせて進められる見通しです」（https://robot-with.com/humanoid/japan-humanoid-robot）
-  - 「安全認証制度で国内IT市場が変わる…クラウド選びは「安さ」から「説明できる信頼」へ」（https://biz-journal.jp/ai/pickup-news/post_337372.html）
-  - 「労働者たちは部分ストライキ（一部の労働者が参加するストライキ）を実施し、ある要求を明確に打ち出した」（https://forbesjapan.com/articles/detail/104327）
-  - 「自動車、建設機械メーカーから、ソフトウェアハウスや開発ベンチャー、官公庁、大学・高専等の教育機関まで、幅広い顧客にサービス提供しています」（https://techshare.co.jp/unitree-g1-pressrelease/）
-  - 「2026年9月、トヨタモーターヨーロッパの投資家向けイベントで中嶋裕樹副社長兼CTOが、世界約60工場で2028年以降に年1兆円規模を投じ、ロボット約40万台（トヨタ・グループで約15万台、サプライヤーで約25万台）を更新・新設する構想を説明したと報じられた」（https://note.com/kagawatomo/n/n3fd85875b2d4）
-  - 「ヒューマノイドを年間数十万台、数百万台へ拡大する世界では、モーターや減速機の性能だけでなく、部品点数削減、組立工数、品質保証、原価企画、サプライヤー管理、保守性が決定的になる」（https://note.com/kagawatomo/n/n3fd85875b2d4）
-  - 「つまりパナソニックは、完成機を発表するより先に、電池サプライヤーとしてヒューマノイド市場へ足を入れている」（https://note.com/kagawatomo/n/n3fd85875b2d4）
 - 顧客の競合（奪いに来る側）：
-  - 「中国、2030年までに高速鉄道を1万キロ新設へ すでに結ばれた都市間にも「第2ルート」を造る理由」（https://36kr.jp/492924/）
-  - 「中国のEV充電設備数、10月末時点で2539万1千基」（https://36kr.jp/492924/）
-  - 「中国のオートバイ販売、10月は15％増の201万台 輸出も2割増」（https://36kr.jp/492924/）
-  - 「中国製EV、韓国市場でシェア43.5％に拡大 輸出額倍増でアジア最大市場に」（https://36kr.jp/492924/）
-  - 「中国の大型旅客機「C919」の量産を支える移動式ロボット 穴あけ・リベット打ちを自動化」（https://36kr.jp/492924/）
-  - 「中国自動車業界、1〜9月は利益の65％が上位10社に集中 326社の純利益は23％減」（https://36kr.jp/492924/）
-  - 「世界生産の約9割を占める中国」（https://hellofuture-mynt.com/article/newsweek-globaltrendsandinsights-3/）
-  - 「商用導入は9拠点、1000台・3億ドル超の受注を抱えるが、フィギュアAIなど非上場競合に比べ評価額は低く、収益化への道筋が問われる」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「競合との評価格差、中国勢の存在感」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「アジリティの評価額25億ドル（約4,000億円）は、非上場の競合を大きく下回る」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「調査会社オムディア（Omdia）によると、2025年のヒューマノイドロボット出荷台数の約9割を中国企業が占めた」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「中国情報通信研究院によると、2026年上半期の世界の人型ロボット出荷台数のうち、娯楽・イベント出演と科学教育・データ収集が合わせて60％以上を占めたが、フロスト＆サリバンの集計では生産業務に使用された人型ロボットはおよそ1200台にとどまるとされ、総出荷台数の6％未満だったという」（https://www.recordchina.co.jp/b995746-s25-c20-d0052.html）
-  - 「中国の著名な投資家の朱嘯虎（ジュー・シアオフー）氏が昨年に「今や人型ロボットならどれであれ宙返りができるが、商業化はどこにあるのか」と指摘していたことに触れ、「相次ぐ人型ロボット企業の経営破綻や事業停止、チームの解散は、技術の進歩や出荷台数の増加だけでは事業を維持できず、何よりも実際の収益を確立することが重要であることを示している」と論じた」（https://www.recordchina.co.jp/b995746-s25-c20-d0052.html）
-  - 「※記事中の中国をはじめとする海外メディアの報道部分、およびネットユーザーの投稿部分は、各現地メディアあるいは投稿者個人の見解であり、RecordChinaの立場を代表するものではありません」（https://www.recordchina.co.jp/b995746-s25-c20-d0052.html）
-  - 「日本が圧倒する半導体重要部材「マスクブランクス」、中国の国産化率はわずか2％―中国メディア」（https://www.recordchina.co.jp/b995746-s25-c20-d0052.html）
+  - 「「中国勢とのコスト差は30％」 現代自動車、3年で縮小目指す」（https://36kr.jp/492924/）
+  - 「中国ユニツリーの1体約200万円という価格帯、BMWの工場で1,250時間以上稼働するフィギュア社のゼロツー、テスラが車の生産ラインを閉じてロボット量産工場に転換する計画」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「一方で韓国・現代自動車の労組は「1台たりとも労使合意なしに入れない」と宣言し、日本では今年の夏に介護助手ロボットの80法人実証が始まる」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「第三国経由の遠隔利用を遮断、フアン氏復帰も政策転換は不変 中国の国産化加速か」（https://jbpress.ismedia.jp/articles/-/82100）
+  - 「トランプ米政権、中国製の最新ヒト型ロボットの輸入を禁止へ」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「中国は世界最大のヒト型ロボット製造国となっている」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「これらのロボットの多くは中国で製造されている」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「中国はロボット工学や人工知能（AI）の開発においてアメリカと競合している」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「米首都ワシントンの中国大使館は、アメリカが「根拠のない口実」に基づいて貿易問題を「政治化」し、制裁を科すことに、中国政府は長年反対してきたと述べた」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「ワシントンの中国大使館はこれに対し、中国政府は自国の利益を損なういかなる動きに対しても「必要なあらゆる措置を講じる」と強調」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「そのうえでアメリカに対し、「覇権主義的な考え方を捨て、中国企業を中傷したり、制裁で脅したりするのをやめるべきだ」と求めた」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「BBCは、中国の大手ロボットメーカーであるユニツリー（宇樹科技）、UBTECH（ユービーテック、優必選科技）、AGIBOT（アジボット、智元机器人）にそれぞれコメントを求めた」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「トランプ政権が世界第2位の経済大国である中国との貿易不均衡に対処しようとする中で、中国の輸出はアメリカによる厳しい監視の対象となっている」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「世界最大の電気自動車（EV）輸出国であるにもかかわらず、中国は高額な関税によって事実上、アメリカ市場から締め出されている」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「米政府はまた、国家安全保障を守り、中国の軍事近代化を遅らせ、AI分野におけるアメリカの優位性を維持するために、最先端のアメリカ製半導体の中国への販売を阻止している」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
 - 自社の競合（商社・代理店・仲介）：
+  - 「AstraBrain（銀河星脳）、AstraBrain-Agent、AstraBrain-WBC、WAM-TTT技術」（https://techshift.jp/2026/08/21/post-2085/）
+  - 「ELA HarnessマルチモーダルAgent、超短焦3D表情プロジェクション（59骨格点制御）」（https://techshift.jp/2026/08/21/post-2085/）
+  - 「LLMベースの高次推論エージェント（AstraBrain-Agent等）は、周囲環境の文脈理解に数十ミリ秒から数百ミリ秒を要する」（https://techshift.jp/2026/08/21/post-2085/）
   - 「特に中小企業にとっては、導入の仲介役として極めて重要な存在となり得る」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
   - 「（3万9,900元）などは研究・開発者向けに一般販売されており、日本国内でも代理店経由で入手できます」（https://humanoidrobot-world.com/humanoid/）
   - 「SAP at Hannover Messe 2026: Operationalizing Agentic AI to Drive Resilient, End-to-End Manufacturing」（https://www.deloitte.com/jp/ja/Industries/telecom-media-entertainment/perspectives/making-robots-ai-native.html）
@@ -81,42 +84,46 @@
   - 「当社は「Pudu Robotics」の一次代理店です」（https://www.rbb.co.jp/）
   - 「GMO AIRは2026年4月に東京・渋谷にヒューマノイド専用のラボ・ショールームを開設し、6月19日には中国Unitree Roboticsと国内正規代理店契約を結んでG1、H1などの販売と導入支援・保守を始めた」（https://note.com/kagawatomo/n/n3fd85875b2d4）
   - 「GMOはUnitreeの国内正規代理店として販売、SI、保守、レンタル、運用データをどこまで積み上げるかが重要である」（https://note.com/kagawatomo/n/n3fd85875b2d4）
-  - 「【9449】GMOインターネットグループ――子会社GMO AI&ロボティクス商事がヒューマノイドのレンタル・導入提案、Unitree国内正規代理店（2026年6月）」（https://note.com/kagawatomo/n/n3fd85875b2d4）
-  - 「GMO AI&ロボティクス商事、Unitree Roboticsの国内正規代理店に（PR TIMES）」（https://note.com/kagawatomo/n/n3fd85875b2d4）
-  - 「GMOインターネットグループ社史「Unitree Robotics国内正規代理店」」（https://note.com/kagawatomo/n/n3fd85875b2d4）
 - 政治（法・予算・規制）：
+  - 「補助金をうまく取る企業が生き残っても日本経済は成長しない、今こそ必要な産業政策の転換」（https://jbpress.ismedia.jp/articles/-/82100）
+  - 「米、AI半導体の対中輸出規制を厳格化、政権内の対立と揺らぐ「管理された依存」の均衡」（https://jbpress.ismedia.jp/articles/-/82100）
+  - 「スイス、厳格な武器輸出規制を緩和 国民投票で法改正支持」（https://www.bbc.com/japanese/articles/czxq0vng4z0o）
+  - 「ヤコブセン氏はノルウェー政府でサイバーセキュリティーの仕事に関わった経験があり、東京工業大学（現東京科学大学）との共同研究に参画」（https://kojomag.nikkan.co.jp/koukan/542）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/column/18/00001/10853/）
+  - 「刷新控えた大臣認定申請システムに不正アクセス、個人情報含む24件が漏洩」（https://xtech.nikkei.com/atcl/nxt/column/18/00001/10853/）
+  - 「国家AI基金600億元、引導基金1兆元」（https://note.com/routexstartups/n/n1dbdc2b74c2c）
+  - 「「国が1兆元規模の基金」「地方政府が1,000億元」」（https://note.com/routexstartups/n/n1dbdc2b74c2c）
+  - 「国の基金のお金が、企業に届くまでの流れ」（https://note.com/routexstartups/n/n1dbdc2b74c2c）
+  - 「企業が実際に受け取った補助金を、年報で確かめる方法（越疆の例）」（https://note.com/routexstartups/n/n1dbdc2b74c2c）
+  - 「中国移動の調達予算を「売上」と読んではいけない理由」（https://note.com/routexstartups/n/n1dbdc2b74c2c）
   - 「零一創投（01VC）、無限基金（SEE Fund）、星連資本（Lin […]」（https://36kr.jp/492924/）
   - 「アメリカ政府が外国製ロボットへの規制を強めるなか、アジリティはオレゴン州の工場でDigitを製造しており、地政学的な追い風も受けうる」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
   - 「2026年6月、日本政府は「フィジカルAI」（ロボットや機械を制御するAI）への官民投資として10.5兆円を目標に掲げ、2040年までに」（https://news.cision.com/global/san-francisco-oy/r/_____ai____________-____________________o-id-2_____,c4402063）
   - 「このうち政府投資は2024年度で約23兆6,600億円を占め」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「したがって、後述するRaaS（Robot as a Service）モデルやリース、政府の補助金制度の活用」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「導入動機は、直接的な人件費削減、身体的負担の大きい作業の代替（結果として従業員の定着率向上）、元請けからの効率化要求への対応、そして補助金制度の活用」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「販売価格の低下（第4章4-5節のシナリオ）、政府による補助金制度」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「国土交通省や経済産業省は、建設DXやロボット導入を推進しており、「中小建設業DX推進補助金」（最大500万円）や「建築GX・DX推進事業」（2025年度予算65億円）のような具体的な支援策が用意されている」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「特に政府の補助金制度は、単にコスト負担を軽減するだけでなく、政府がその技術を戦略的に支持しているというシグナルとなり、導入を検討する企業（特に中小企業）の信頼感を醸成し、製造業者が日本市場に投資するインセンティブにもなり得る」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「これらの補助金の活用と広報は、短期から中期的な市場成長の重要な起爆剤となるだろう」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「「建築GX・DX推進事業」のような補助金制度もBIM導入を後押ししており」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「PoCを成功させるためには、明確な目標、評価指標、フィードバックループを伴う構造化されたアプローチが重要であり、補助金制度を活用したPoCや共同出資によるPoCは、このプロセスを加速させる可能性がある」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「これらの団体は既に会員とのコミュニケーションチャネルと信頼関係を確立しており、ヒューマノイドに関する情報提供、ワークショップ開催、さらには共同RaaS契約や補助金申請の促進といった面で連携することで、中小企業の導入を大幅に加速できる可能性がある」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「また、中小企業にとっては、最小限のリスクでヒューマノイドを試用できること（例：短期レンタル、補助金付きPoC）が、大手ゼネコン以上に重要となる」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「予算が限られ、投資の失敗が経営に与える影響が大きい中小企業は、迅速かつ具体的な便益を実感する必要がある」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
 - 経済（規模・価格・為替）：
-  - 「ロボットに「考える皮膚」、1万個超のセンサーを集積 中国新興が数億円調達」（https://36kr.jp/492924/）
-  - 「売上高は前年同期比5.9％減の102億7000万ドル（約1兆6000億円）」（https://36kr.jp/492924/）
-  - 「金属を使った熱制御材料を開発する中国メーカー「一盛新材料（Yisheng New Materials）」はこのほど、シリーズAの追加ラウンドで約1億元（約23億円）を調達した」（https://36kr.jp/492924/）
-  - 「「家からの接客」で月10万円の収入を得る人も」（https://hellofuture-mynt.com/article/newsweek-globaltrendsandinsights-3/）
-  - 「2026年6月、この介護報酬が改定され、月最大1.9万円の賃上げが可能になりま...」（https://hellofuture-mynt.com/article/newsweek-globaltrendsandinsights-3/）
-  - 「米アジリティ・ロボティクス、ナスダック上場 時価総額4000億円でヒューマノイド初の株式公開 — BigGo ファイナンス」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「米アジリティ・ロボティクス、ナスダック上場 時価総額4000億円でヒューマノイド初の株式公開」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「SPACとの合併で約4億6500万ドル（約740億円）を調達し、既存株式の評価額は約25億ドル（約4,000億円）」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「2025年は売上高180万ドルに対し純損失1億3810万ドルと赤字が続く」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「合併は11月4日に完了し、既存株式の評価額は約25億ドル（約4,000億円）となった」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「すでに受け取った1億ドル（約160億円）を含め、費用控除前で約4億6500万ドル（約740億円）を調達する見込みだ」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「売上高180万ドルに対し純損失220億円」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「2025年の売上高は180万ドル（約2.9億円）にとどまる一方、純損失は1億3810万ドル（約220億円）に達した」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「売上高の半分以上は、投資家の1社が購入した5台のロボットによるものだった」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「損失の内訳をみると、約3800万ドル（約60億円）は従業員への株式報酬に伴う非現金費用だ」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
+  - 「細胞の反応をAIで予測 中国・無界進化、「仮想細胞」開発で約24億円調達」（https://36kr.jp/492924/）
+  - 「中国のバイオテック企業「無界進化（INFevo）」はこのほど、プレシリーズAで1億元（約24億円）超の資金を調達した」（https://36kr.jp/492924/）
+  - 「中国の動画配信大手、嗶哩嗶哩（ビリビリ）がこのほど発表した2026年第3四半期（7～9月）決算は、売上高が前年同期比8％増の83億2000万元（約2000億円）、調整後純利益が8億3000万元（約199億円）、粗利益が1 […]」（https://36kr.jp/492924/）
+  - 「中国ユニツリーの1体約200万円という価格帯、BMWの工場で1,250時間以上稼働するフィギュア社のゼロツー、テスラが車の生産ラインを閉じてロボット量産工場に転換する計画」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「中国UBTECH、日韓から人型ロボット受注 海外契約11億円超 - 36Kr Japan | 最大級の中国テック・スタートアップ専門メディア」（https://36kr.jp/502670/）
+  - 「中国UBTECH、日韓から人型ロボット受注 海外契約11億円超」（https://36kr.jp/502670/）
+  - 「中国の人型ロボット（ヒューマノイド）大手「優必選科技（UBTECH Robotics）」はこのほど、日本、韓国、欧州の顧客から相次いで受注し、海外での受注額が5000万元（約11億5000万円）を超えたと発表した」（https://36kr.jp/502670/）
+  - 「UBTECHの2026年1〜6月期の売上高は前年同期比104.2％増の12億7000万元（約290億円）」（https://36kr.jp/502670/）
+  - 「細胞の反応をAIで予測 中国・無界進化、「仮想細胞」開発で約24億円調達」（https://36kr.jp/502670/）
+  - 「中国のバイオテック企業「無界進化（INFevo）」はこのほど、プレシリーズAで1億元（約24億円）超の資金を調達した」（https://36kr.jp/502670/）
+  - 「中国の動画配信大手、嗶哩嗶哩（ビリビリ）がこのほど発表した2026年第3四半期（7～9月）決算は、売上高が前年同期比8％増の83億2000万元（約2000億円）、調整後純利益が8億3000万元（約199億円）、粗利益が1 […]」（https://36kr.jp/502670/）
+  - 「資本金：1億円」（https://ai-robotics.gmo/news/article/gmo-unitree/）
+  - 「資本金：50億円」（https://ai-robotics.gmo/news/article/gmo-unitree/）
+  - 「韓国で広がる「AI眼鏡」不正受験 レンタル業者の正体は高校生 1カ月で26万円の収入 ソウルからヨボセヨ」（https://www.itmedia.co.jp/news/article/2606/19/1260619118/）
+  - 「例えば、ロボット向け汎用AI基盤モデルを開発する米国のSkild AIは、2026年にNVIDIAやJeff Bezos氏などから約14億ドル（約2,100億円）もの資金調達を実施した」（https://www.mirait-one.com/miraiz/whatsnew/trend-data_0068.html）
 - 社会（人・担い手）：
+  - 「人型ロボットの運用コストが時給およそ2ドルまで下がりうるという試算が目を引くが、その背景にあるのは技術革新よりも、先進国で加速する人手不足の構造だった」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「深刻な人手不足に悩む日本こそ、こうしたテクノロジーが最も必要とされる現場の一つです」（https://www.senxeed.com/post/ubtech-walkers-130）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGKKZO97853510Z20C26A7FF8000/）
+  - 「【SIer協会 高本専務インタビュー】ロボットSI検定を拡充し人材育成のすそ野を広げたい」（https://factoryjournal.jp/44115/）
+  - 「AIでドーピングしたコンサルの実力は 使わない人材との能力差、BCG約500人で検証 Nature系列誌」（https://www.itmedia.co.jp/news/article/2606/19/1260619118/）
+  - 「2026年の成長戦略では、AIインフラと社会オペレーションを支える事業を重視し、人手不足解消を長期的な課題として明示している」（https://note.com/kagawatomo/n/n3fd85875b2d4）
+  - 「日本製ヒューマノイドも、大学やスタートアップが自由に使えるモデルを提供しなければ、ソフトウェア人材が育たない」（https://note.com/kagawatomo/n/n3fd85875b2d4）
   - 「ヒューマノイドロボットは工場の雇用を奪うのか？製造業の人手不足と自動化の現実を解説 - iCOM技研ブログ」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
   - 「ヒューマノイドロボットは工場の雇用を奪うのか？製造業の人手不足と自動化の現実を解説」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
   - 「本記事では、ヒューマノイドロボットが工場の雇用にどのような影響を与えるのかを、製造業の人手不足、人口統計、人件費、ロボット導入の現実、そして日本における雇用面の考え方から整理します」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
@@ -125,45 +132,38 @@
   - 「ヒューマノイドロボットが注目される背景には、製造業の人手不足があります」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
   - 「一方で、65歳以上人口の割合は高まっており、製造現場では作業者の高齢化や若手採用の難しさが課題になっています」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
   - 「人手不足と同時に、人件費の上昇も企業の課題になっています」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
-  - 「ヒューマノイドロボットの導入は、人件費そのものを削減するだけでなく、採用難、教育負担、離職リスク、作業負荷といった複数の課題を減らす手段として検討される可能性があります」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
-  - 「ヒューマノイドロボットが最初に導入されやすいのは、熟練技能が必要な作業ではなく、比較的手順が決まっている作業です」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
-  - 「このように、ヒューマノイドロボットは雇用を単純に消すのではなく、職務内容を変える可能性があります」（https://www.icom-giken.com/blog/humanoid-robot-factory-employment/）
-  - 「ジョンソン氏は、人手不足が工場や倉庫の需要を押し上げるとみる」（https://finance.biggo.jp/news/afcfae74-c544-4876-8fb9-bc77ef93b6e3）
-  - 「日本の深刻な人手不足、中国製ロボットが補う―中国メディア」（https://www.recordchina.co.jp/b995746-s25-c20-d0052.html）
-  - 「日本の「フィジカルAI」優位が揺らぐ、投資と人材で米中が猛追―台湾メディア」（https://www.recordchina.co.jp/b995746-s25-c20-d0052.html）
-  - 「人口の高齢化に伴い、日本の労働力人口は減少が見込まれています」（https://news.cision.com/global/san-francisco-oy/r/_____ai____________-____________________o-id-2_____,c4402063）
 - 技術（新しい技術・実証）：
+  - 「人型ロボットはすでに何ができるのか――先行企業の挑戦」（https://biz-journal.jp/economy/post_396757.html）
+  - 「人型ロボットは「人間1人分」の仕事ができるのか」（https://biz-journal.jp/economy/post_396757.html）
+  - 「日本の中小企業は人型ロボットを導入できるのか」（https://biz-journal.jp/economy/post_396757.html）
+  - 「問われるのは、ロボットの性能だけではない」（https://biz-journal.jp/economy/post_396757.html）
+  - 「フィジカルAIとは、AIがカメラやセンサーで周囲を認識して判断し、ロボットなどを通じて現実世界で作業する技術の総称だ」（https://biz-journal.jp/economy/post_396757.html）
+  - 「生成AIが文章や画像の仕事を変えたのに対し、こちらは「手足を持ったAI」と考えると分かりやすい」（https://biz-journal.jp/economy/post_396757.html）
+  - 「従来の産業用ロボットは、教えられた動作を速く正確に繰り返すのが得意だ」（https://biz-journal.jp/economy/post_396757.html）
+  - 「39話 時給2ドルの同僚 人型ロボットが埋める空席の正体 | AIの裏側｜綴目透子 | RSS.com」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「39話 時給2ドルの同僚 人型ロボットが埋める空席の正体」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「経営コンサルティング大手ローランド・ベルガーが「ヒューマノイドロボット2026 収束の瞬間」と題したレポートを公開した」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「人型ロボットの運用コストが時給およそ2ドルまで下がりうるという試算が目を引くが、その背景にあるのは技術革新よりも、先進国で加速する人手不足の構造だった」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「中国ユニツリーの1体約200万円という価格帯、BMWの工場で1,250時間以上稼働するフィギュア社のゼロツー、テスラが車の生産ラインを閉じてロボット量産工場に転換する計画」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「一方で韓国・現代自動車の労組は「1台たりとも労使合意なしに入れない」と宣言し、日本では今年の夏に介護助手ロボットの80法人実証が始まる」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「https://retail-news.de/humanoide-roboter-markt-studie-2026/」（https://rss.com/podcasts/asanorinkaku/2771507/）
   - 「自ら行動するロボットが即戦力の“従業員”へ 「人手不足倒産」過去最多…解消の切り札に｜ニュース｜TOKYO MX」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「自ら行動するロボットが即戦力の“従業員”へ 「人手不足倒産」過去最多…解消の切り札に」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「AIを搭載した人型ロボット＝「ヒューマノイドロボット」を専門に扱った日本初の展示会が東京・江東区の東京ビッグサイトで開催されました」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「国内外から多くの人が訪れ、ロボットが来場者にドリンクを渡すパフォーマンスも見られました」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「「フィジカルAI」と呼ばれる、周りの状況を自ら判断して動くロボットで労働環境をサポートし、人手不足の解消につながることが期待されています」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「会場にはボールを追いかけたり段差をすいすい乗り越えたりと、自ら考え行動する「フィジカルAI」と呼ばれるロボットが数多く展示されました」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「人による操作が必要ないフィジカルAIは今、世界で労働者の手に変わるものとして活用が進められています」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「会場には中国の工場で実際に働くロボットも展示されていました」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「このロボットは両腕で最大50キロの物を運ぶことができ、製造業など重い荷物を扱う業種の負担軽減につながると期待されています」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「一方、ロボットだけでなく“未来の接客”をテーマとした「アバター対応」システムも開発が進められています」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「AIを“即戦力の従業員”にすることで、業務の効率化や人手不足の解消につなげる動きが加速しています」（https://s.mxtv.jp/mxnews/article/business/1tutzzwkaa86qo02j.html）
-  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/94528）
-  - 「人を育て、事業を育てて次世代へとつなぐ」（https://forbesjapan.com/articles/detail/94528）
-  - 「“無駄のための効率化”が100年続く文化をつくる 小杉湯原宿・ゆあそびとアドビが語る、AI時代の本質」（https://forbesjapan.com/articles/detail/94528）
-  - 「〜決断する人のAI〜インフラ企業はAIとどう向き合うべきか」（https://forbesjapan.com/articles/detail/94528）
 - 検索結果の抜粋：
+  - 「39話 時給2ドルの同僚 人型ロボット が埋める空席の正体 — 39話 時給2ドルの同僚 人型ロボット が埋める空席の正体 RSS.com https://rss.com > podcasts > asanorinkaku」（https://rss.com/podcasts/asanorinkaku/2771507/）
+  - 「2026 年に注目すべきヒューマノイド ロボット 企業トップ8 — 2026 年に注目すべきヒューマノイド ロボット 企業トップ8 EVST https://www.evsint.com > top-8-humanoid-robot-compani...」（https://www.evsint.com/ja/top-8-humanoid-robot-companies-2026/）
+  - 「米シリコンバレーでヒューマノイド・サミット開催、商業化の ... — 米シリコンバレーでヒューマノイド・サミット開催、商業化の ... ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > biznews > 2025/12」（https://www.jetro.go.jp/biznews/2025/12/f3c3fb0aecefe753.html）
+  - 「日本上場企業のヒューマノイド ロボット 戦略 2026 ｜香川友志 — 日本上場企業のヒューマノイド ロボット 戦略 2026 ｜香川友志 note https://note.com > 科学・テクノロジー > ロボット技術」（https://note.com/kagawatomo/n/n3fd85875b2d4）
+  - 「フィジカルAI適用 ロボット の出荷台数は 2026 年に前年比47.7 ... — フィジカルAI適用 ロボット の出荷台数は 2026 年に前年比47.7 ... IT Leaders https://it.impress.co.jp > articles」（https://it.impress.co.jp/articles/-/30001）
+  - 「日本上場企業のヒューマノイド ロボット 戦略2026｜香川友志 — 日本上場企業のヒューマノイド ロボット 戦略2026｜香川友志 note https://note.com > 科学・テクノロジー > ロボット技術」（https://note.com/kagawatomo/n/n3fd85875b2d4）
+  - 「ヒューマノイド導入補助金 2026 ｜対象制度と申請の注意点 — ヒューマノイド導入補助金 2026 ｜対象制度と申請の注意点 GA Robotics https://ga-robotics.co.jp > column > subsidies-guide」（https://ga-robotics.co.jp/column/subsidies-guide/）
+  - 「物流の自動化めざし…人手不足の現場に人型ロボット インフラ支える未... — 7 hours ago · その後の荷台の荷物を降ろす機能というものが宙に浮いてしまうので、そこの自動化が必要だろう。 三菱地所は、自動運転トラックとヒューマノイドを組み合わせることで物流の自動化を進め、2030年代前半の実装を目指しています。」（https://www.fnn.jp/articles/-/1163986）
+  - 「日本の人型ロボット開発の現状2026年版｜国内メーカーの最新動向と課... — Apr 5, 2026 · 日本の人型ロボット開発の現状｜2026年の全体像 日本はASIMO（2000年）で世界のヒューマノイドロボット開発をリードした歴史を持ちますが、2026年現在、商用ヒューマノイドの分野では米国・中国に大きく後れを取っています。」（https://physicalai-jobs.com/articles/japan-humanoid-robot-2026/）
+  - 「人型ロボットの現場展開とデータ蓄積の仕組み｜GPT-2段階から2028年量... — Aug 21, 2026 · 人型ロボット競争は後半戦へ突入した。 ハードウェアの誇示から「現場展開とデータ蓄積」へと軸足が移り、具身知能がGPT-2段階にある今、物理インタラクションデータの閉ループ構築が新たな参入障壁となる。」（https://techshift.jp/2026/08/21/post-2085/）
+  - 「現代自動車が「CES 2026」でヒューマノイドを初公開 年3万台を生産、... — Jan 6, 2026 · ヒョンデ（Hyundai Motor Group:現代自動車）とボストン・ダイナミクス（Boston Dynamics）は、共同で次世代ロボットを「CES 2026」報道関係者向けイベントで公開した。 電動ヒューマノイドロボット「Atlas」のプロトタイプを一般公開するのは初。」（https://robotstart.info/article/2026/01/06/381536.html）
+  - 「国内初、空港におけるヒューマノイドロボット活用の実証実験を開始｜... — Apr 27, 2026 · 【実証実験の概要】 2026年5月から着手する本プロジェクトでは、中長期的かつ段階的な検証を進めてまいります。 初期段階では空港現場における業務の可視化・分析を行い、ヒューマノイドロボットが安全に作業できる領域を特定いたします。」（https://press.jal.co.jp/ja/release/202604/009501.html）
+  - 「Japan’s Humanoid Robot Restart in 2026: From HRP Heritage to ... — Nov 25, 2026 · The numbers are not straightforward as Kawada’s NEXTAGE is an upper-body factory robot, Telexistence’s Ghost is a retail restocking system, Pepper is wheeled, and imported robots used at airports and research labs demonstrate Japanese demand rather than domestic humanoid production.」（https://theaiinsider.tech/2026/11/25/japans-humanoid-robot-restart-in-2026-from-hrp-heritage-to-the-factory-floor/）
   - 「人手不足 を救う 人型ロボット 導入意向は4割超 - Forbes JAPAN — 人手不足 を救う 人型ロボット 導入意向は4割超 - Forbes JAPAN Forbes JAPAN https://forbesjapan.com > テクノロジー > サービス」（https://forbesjapan.com/articles/detail/94528）
   - 「モジュール式ヒューマノイド ロボット 開発のO-ID、2 億円 を調達 — モジュール式ヒューマノイド ロボット 開発のO-ID、2 億円 を調達 Cision News https://news.cision.com > global > san-francisco-oy」（https://news.cision.com/global/san-francisco-oy/r/_____ai____________-____________________o-id-2_____,c4402063）
-  - 「建設現場の労働者 不足 を解消するヒューマノイド（ 人型 ロボ ... — 建設現場の労働者 不足 を解消するヒューマノイド（ 人型 ロボ ... オルタナティブ・ブログ https://blogs.itmedia.co.jp > serial > 2025/06 > post_8650」（https://blogs.itmedia.co.jp/serial/2025/06/post_8650.html）
-  - 「中国製ロボット、 海外導入 広がる 羽田空港で 人型ロボット 実証 — 中国製ロボット、 海外導入 広がる 羽田空港で 人型ロボット 実証 Science Portal Asia Pacific https://spap.jst.go.jp > china > news > topic_2_01」（https://spap.jst.go.jp/china/news/260602/topic_2_01.html）
-  - 「ヒューマノイド ロボット メーカー16社 - Metoree — ヒューマノイド ロボット メーカー16社 - Metoree Metoree https://metoree.com > ロボット」（https://metoree.com/categories/9681/）
-  - 「【2026年最新】日本の人型ロボットメーカー一覧｜国産ヒューマノイド... — 2 days ago · 日本の人型ロボット（ヒューマノイドロボット）8社・8機種を、身長・体重・上場状況で一覧比較できます。 大手製造業の川崎重工・THKから、東京ロボティクス・ZEALS・ugoなどのスタートアップまで、国産ヒューマノイドの現在地をまとめました。」（https://humanoidrobot-world.com/japan.html）
-  - 「【2026年最新】世界の人型ロボット（ヒューマノイドロボット）メーカ... — 1 day ago · 世界15カ国・地域、86社の人型ロボット（ヒューマノイドロボット）90機種を、身長・体重・上場状況で一覧比較できる図鑑データベースです。 国や上場状況を選ぶと、その国・上場状況の機種だけを集めた専用ページに移動します。」（https://humanoidrobot-world.com/humanoid/）
-  - 「人型ロボットの日本企業一覧と産業戦略を解説【2026年最新】 — May 22, 2026 · 本記事を読めば、日本の人型ロボットが世界のなかでどう位置づけられているかを具体的な企業名や事例とともに理解でき、自社での活用や情報収集の判断材料が得られます。 ここから日本の人型ロボットの全体像を順番に見ていきましょう。」（https://robot-with.com/humanoid/japan-humanoid-robot）
-  - 「フィジカルAI・ヒューマノイド・AMRならRBB株式会社｜Agibot・HIKrobo... — Aug 27, 2026 · RBB株式会社は、Agibot・PUDUロボティクスの日本第一販売代理店として、人型ロボット・サービスロボット・AGVの導入支援・販売・保守を行う企業です。 製造・物流・飲食・観光・医療など幅広い現場の省人化・自動化を支援します。」（https://www.rbb.co.jp/）
-  - 「ヒューマノイドロボットの日本企業19社まとめ｜上場企業・スタートア... — Mar 22, 2026 · ヒューマノイドロボットに関わる日本企業19社を徹底網羅。 トヨタ・Honda・川崎重工の大手完成品メーカーから、テムザック/KyoHA・Telexistence・カワダロボティクス・Mujinなどの専業企業、ハーモニック・ドライブ・ファナック・安川電機などの部品 ...」（https://humanoidpress.jp/humanoid-robot-japan-companies/）
-  - 「世界No.1の 人型ロボット （ヒューマノイド） メーカー Unitree ... — 世界No.1の 人型ロボット （ヒューマノイド） メーカー Unitree ... GMO AI&ロボティクス商事 https://ai-robotics.gmo > news > article > gmo-unitree」（https://ai-robotics.gmo/news/article/gmo-unitree/）
-  - 「ヒューマノイド ロボット 世界 市場 に関する調査を実施（ 2026 ... — ヒューマノイド ロボット 世界 市場 に関する調査を実施（ 2026 ... yano.co.jp https://www.yano.co.jp > press-release > show > press_id」（https://www.yano.co.jp/press-release/show/press_id/4111?srsltid=AY6E961ZjzYqBESZN5zK849wF0cdJHd44t9Dscdd9VPpbR7iwotNxJ7s）
-  - 「ヒューマノイド ロボット の 市場 を種類別に調査。2040年の ... — ヒューマノイド ロボット の 市場 を種類別に調査。2040年の ... fkg-report.jp https://www.fkg-report.jp > market-trends > 2026」（https://www.fkg-report.jp/market-trends/2026/3218.html）
-  - 「2026年ロボット主要トレンド –3つの技術トレンドがロボットのAIネイテ... — Jun 29, 2026 · ロボット業界の主要トレンドとして、「フィジカルAI」、「マルチAIエージェント」、「次世代ロボットプラットフォーム」に関する3つの技術観点が相互に進化しながらロボットのAIネイティブ化を促進している。 (ア) トレンド1：デジタルと実世界が融合する「フィジカルAI」へシフト ...」（https://www.deloitte.com/jp/ja/Industries/telecom-media-entertainment/perspectives/making-robots-ai-native.html）
-  - 「人型ロボットが現実社会へ進出！2026年最新・開発競争の全真相 — Nov 23, 2026 · 人型ロボットがついに現実社会へ進出！トヨタ・ホンダ・テスラが競う開発競争の裏側とは？驚きの最新技術から実用化の経緯・今後の展望まで、わかりやすく徹底解説します。2026年、人型ロボット（ヒューマノイドロボット）はついに商用化元年を迎え 、工場の現場、物流倉庫、そして私 ...」（https://pim.jcb.com/lifestyle/hitogatarobotto-36190/）
 
 ## エッジAIチップ（edge AI chip）
 - 文脈：1 AI・半導体 ②中核半導体
@@ -331,6 +331,7 @@
 ## 生成AI半導体（AI accelerator chip）
 - 文脈：1 AI・半導体 ②中核半導体
 - 痛み・損（深さの印）：
+  - 「multi-year backlog-driven expansion cycle」（https://www.datamintelligence.com/news/japan-semiconductor-ai-investment-2-3-trillion-market-outlook-2026）
   - 「【不動産69社】倒産危険度ランキング2027最新版！大手デベロッパーも上位にランクイン、1位・2位は経営悪化で資金繰りに窮する」（https://diamond.jp/articles/-/347623）
   - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
   - 「社員1人当たりの損失額、年収別労働効率表」（https://onedata.jp/article202061015/）
@@ -345,24 +346,26 @@
   - 「NVIDIAがAIエージェント必須半導体、性能35倍 受注残は159兆円 - 日本経済新聞」（https://www.nikkei.com/article/DGXZQOGN150C80V10C26A3000000/）
   - 「AI半導体が依然好調で2027年までの受注残が1兆ドル（約159兆円）に達したことも明らかにした」（https://www.nikkei.com/article/DGXZQOGN150C80V10C26A3000000/）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOGN150C80V10C26A3000000/）
-  - 「【前編】半導体不足で11兆円の機会損失（4ページ目） | 一歩先への道しるべ ビズボヤージュ」（https://project.nikkeibp.co.jp/onestep/feature/00003/092100005/?P=4）
 - 顧客（金を払う側）：
-  - 「AI半導体メーカー徹底比較：生成AIを支える技術革新と市場動向 | オルテディア」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「AI半導体メーカー徹底比較：生成AIを支える技術革新と市場動向」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「さらに、世界の主要AI半導体メーカーの動向と、日本企業がこの分野でどのような役割を果たし、今後どのような展開が期待されるのかを深掘りしていきます」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「この巨大な市場では、世界中の半導体メーカーが激しい競争を繰り広げています」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「AI半導体分野は、主に米国とアジアの企業が市場を牽引しています」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「高性能AI半導体に必要なHBM（高帯域幅メモリ）の主要メーカー」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「NVIDIAやAppleなど多くのAI半導体メーカーの製品を製造」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「エッジAI向け高効率AIチップを開発する新興企業」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「エヌビディアがけん引するAI半導体市場の今後 重要な役割を果たす日本企業は | NOMURA ウェルスタイル – 野村の投資＆マネーライフ」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「エヌビディアがけん引するAI半導体市場の今後 重要な役割を果たす日本企業は」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「GPUのトップメーカーとして知られる米エヌビディアが今年６月に一時、時価総額で世界首位となったのも記憶に新しいところです」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「では、AI半導体の市場で日本企業はどのような役割を果たしているのでしょうか」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「また、投資家はどのような視点で日本の半導体関連企業を見るべきなのでしょうか」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「「製造工程を支える技術力」が日本企業の強み」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「AI半導体市場における日本企業の強みや役割について教えてください」（https://www.nomura.co.jp/wealthstyle/article/0201/）
+  - 「コスパに勝る中国企業、性能面でも追い上げ」（https://sinology-initiative.com/economy/45731/）
+  - 「この分野ではアメリカと中国の企業による競争が激しく展開されている」（https://sinology-initiative.com/economy/45731/）
+  - 「しかし、2025年1月に中国杭州市の投資ファンド、幻方量化がDeepSeek（ディープシーク） V3をネット上に公開し、中国企業が有力なライバルであることを示した」（https://sinology-initiative.com/economy/45731/）
+  - 「DeepSeek V3の公開は、AIの開発には大量のGPUが必要だというそれまでの業界の常識を揺るがし、GPUの主要メーカーであるエヌビディアの株価を急落させた（編集部：関連記事として丸川知雄「」（https://sinology-initiative.com/economy/45731/）
+  - 「2026年7月には中国の新興AI企業、月之暗面（ムーンショットAI）が開発したKimi K3が公開され、「Kimiショック」を引き起こした」（https://sinology-initiative.com/economy/45731/）
+  - 「ムーンショットAIはそれまで中国でも無名な企業だったにもかかわらず、Kimi K3の性能は公開時点ではアンソロピックのフェイブル、オープンAIのGPT-5.6に次いで世界3位だったからである（『日本経済新聞』2026年7月19日）」（https://sinology-initiative.com/economy/45731/）
+  - 「しかも、その利用料金は競合する生成AIモデルの3分の1だったため、それまでAIブームで急騰していた半導体や電子部品メーカーの株価が急落した」（https://sinology-initiative.com/economy/45731/）
+  - 「米中の企業が開発した生成AIモデルの実力はどうなのだろうか」（https://sinology-initiative.com/economy/45731/）
+  - 「上位を占めているのはアンソロピックやオープンAIなどのアメリカ企業のモデルで、2026年7月のリリース時には3位だったKimi K3は、9月の段階では9位にまで後退している」（https://sinology-initiative.com/economy/45731/）
+  - 「それによると、2026年9月28日までの1週間では、開発企業別に集計するとディープシークが24.7%を占めて1位だった」（https://sinology-initiative.com/economy/45731/）
+  - 「なお、9月下旬にステルスという正体不明の企業が開発したSpace Bunny Alphaというモデルがオープンルーターのサイト上に公開されたため、それを実験してみようとしたユーザーが多かったらしく、ステルスが4位に入っている（なお、『日本経済新聞』2026年10月7日付の報道によれば、「ステルス」の正体は、中国のミニマックス（上海稀宇科技有限公司）だという）」（https://sinology-initiative.com/economy/45731/）
+  - 「以上、米中の生成AIモデルをいくつかの指標によって比較したが、2026年9月末時点でみるとアメリカ企業の方がAIの性能面では一定のリードを保っているものの、中国企業のキャッチアップも急であることがわかる」（https://sinology-initiative.com/economy/45731/）
+  - 「また、利用料金の点では中国企業のAIに優位性がある」（https://sinology-initiative.com/economy/45731/）
+  - 「一定の負担をしてでもAIに高度なタスクを任せたいユーザーにはアメリカ企業のモデルが魅力的に映るだろうし、初心者やAIにさほど高度なタスクを求めていないユーザーには中国企業のモデルが適しているだろう」（https://sinology-initiative.com/economy/45731/）
+  - 「次のページ 一定のハンディを課されている中国企業」（https://sinology-initiative.com/economy/45731/）
 - 顧客の顧客（発注元が求めること）：
+  - 「導入企業数は3000超に上り、企業のみならず、官公庁や自治体などでも導入されています」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「From an investment standpoint, this creates a multi-year visibility cycle for capex-heavy OEMs, improving earnings predictability and strengthening valuation multiples.」（https://www.datamintelligence.com/news/japan-semiconductor-ai-investment-2-3-trillion-market-outlook-2026）
+  - 「Presenc AI tracks brand-mention rates inside AI assistant queries about AI chips, accelerators, and AI compute infrastructure. For brands selling AI silicon, alternative compute, or AI infrastructure services, this is the operational visibility into a high-stakes discovery surface where journalism, analysts, and procurement teams converge.」（https://presenc.ai/research/ai-chip-market-share-2026）
   - 「ランサム被害の大崎電気工業、出荷停止続く 多要素認証の隙突かれた可能性」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
   - 「Nvidiaはフアン氏のCEO退任をめぐる混乱のなかで堅調な決算を示し、中国でのH200販売終了と復帰要求を退ける姿勢が伝えられています」（https://ism-tech.jp/aiLabDetail/C/BleqTXbgatRgpAXD6cOz）
   - 「同時に、最近の企業調査では、半導体およびデータセンター分野からの強い需要が示されており、日本のチップ、装置、部品サプライヤーに機会を創出しています」（https://japan.zdnet.com/release/31228710/）
@@ -375,26 +378,31 @@
   - 「For enterprises deploying AI training clusters, high-performance computing (HPC) workloads, or large-scale data center operations, working with a certified semiconductor distributor eliminates counterfeit risk, reduces procurement lead times, and provides access to volume pricing that retail channels cannot match. At Servchip, we hold authorized distribution agreements with」（https://servchip.com/）
   - 「End-of-life procurement」（https://servchip.com/）
   - 「Architecture review and workload optimization across all major chip platforms. Free technical consultations for enterprise AI hardware procurement decisions.」（https://servchip.com/）
-  - 「ISO 9001:2015 certified quality management system governs procurement, warehousing, and fulfillment. An enterprise chip distributor you can audit with confidence.」（https://servchip.com/）
-  - 「また、脱炭素化の進展により、EV向けインバーターや再生可能エネルギー設備に不可欠な高効率パワーデバイスの需要が高まっており、インフィニオン、STマイクロエレクトロニクス、NXPといった欧州大手メーカーが市場成長の中心となる可能性が高い」（https://media.stockmark.co.jp/articles/semiconductor-2026/）
-  - 「AI半導体市場、チップタイプ別（グラフィックスプロセッシングユニット（GPU）、特定用途向け集積回路（ASIC/TPU）、AI最適化CPUおよびAPU、エッジAI NPUおよびSoC、フィールドプログラマブルゲートアレイ（FPGA）、高帯域幅メモリおよびAIメモリ、AIネットワーキングおよびインターコネクトチップ）、機能別（AIトレーニング、AI推論）、展開別 (データセンターとクラウドAI、エッジとオンデバイスAI)、エンドユーザー別(クラウドとハイパースケールデータセンター、エンタープライズITとハイパフォーマンスコンピューティング、家庭用電化製品、自動車とモビリティ、産業オートメーションとロボティクス、ヘルスケア、その他のアプリケーション)、販売チャネル別(メーカー直販、代理店、半導体サプライヤー)、地理別(北米、ラテンアメリカ、ヨーロッパ、アジア太平洋、中東、アフリカ)」（https://www.coherentmarketinsights.com/ja/AI%E5%8D%8A%E5%B0%8E%E4%BD%93%E5%B8%82%E5%A0%B4）
 - 顧客の競合（奪いに来る側）：
+  - 「Onsemi（米国） 5.3%」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/seichosenryakuwg/aisemicon01/shiryo04.pdf）
+  - 「(米国 2007年、」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/seichosenryakuwg/aisemicon01/shiryo04.pdf）
+  - 「AI半導体分野は、主に米国とアジアの企業が市場を牽引しています」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「AIサーバー向けGPU市場で約9割のシェア」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「米国の輸出規制下でも独自AIチップ「Ascend」シリーズを展開」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「: AI半導体製造に不可欠なエッチング装置やコータデベロッパ（塗布・現像装置）で世界トップクラスのシェアを誇ります」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「GoogleのTPU、AppleのNeural Engine、そしてGroqのLPU（大規模言語モデル推論特化）やCerebras Systemsのウェハースケールエンジンなど、多様なアーキテクチャを持つ新興企業が独自の強みを発揮し、市場シェアを拡大しようと試みています」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「米国は、中国への先端半導体や製造装置、設計ツールの輸出規制を強化しており、日本やオランダなどの同盟国と連携して中国への包囲網を築いています」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「これにより、これまでグローバルに連携していた半導体サプライチェーンが、米国・同盟国陣営と中国陣営に分断される「デカップリング」が進行しています」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「米国の規制に対抗し、中国はAI半導体の国産化やサプライチェーンの内製化を国家戦略として強力に推進しています」（https://orutedia.com/ai-semiconductor-manufacturer/）
+  - 「これにより、効率性や価格競争力が低下するリスクがあり、同じ技術に対する「二重投資」が発生することで、世界全体の半導体供給体制が非効率化する恐れがあります」（https://orutedia.com/ai-semiconductor-manufacturer/）
   - 「大きなシェアを握っている企業が多いようですが、各分野で寡占化が進んでいるのはなぜでしょうか」（https://www.nomura.co.jp/wealthstyle/article/0201/）
   - 「具体的には、先端のパッケージ基板で高いシェアを有しているイビデンや、ウェハーを薄く加工する装置にも強みがあるディスコなどが挙げられます」（https://www.nomura.co.jp/wealthstyle/article/0201/）
   - 「また、AIを開発する米国の大手テクノロジー企業の決算でも、AIに対する積極的な投資姿勢に変更はありませんでした」（https://www.nomura.co.jp/wealthstyle/article/0201/）
   - 「野村證券・米国株ストラテジストが語る「生成AIの恩恵が期待できる次の有望セクター・企業」」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「ETF・ETNの投資リスクに関する説明書＜先物指数型、米国上場3倍ブル・ベア型について＞」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「中でも、生成AI向け半導体で90％のシェアを握る覇者が、米NVIDIA（エヌビディア）だ」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「米NVIDIA（エヌビディア）の強さの源泉は、CUDA（Compute Unified Device Architecture）エコシステム及び台湾積体電路製…」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「中でも、生成AI向け半導体で90％のシェアを握る覇者が、米NVIDIA（エヌビデ…」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「電池パックのフタは車の床、中国EV「B05」を分解 コスパの源泉に迫る」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「スペースXを猛追する中国ニュースペース、3750件の特許で見る開発の布陣」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「AD/ADASで攻勢かけるヴァレオ、欧州品質と中国スピードを融合」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「27年の中国自動車「10大技術」、全固体電池にブレークスルー E2Eは外れる」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「アステモが見せた「軽い」自動運転技術、中国勢と一線を画す現実路線」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「米国で建設中のトンネル崩落、裏込め注入不足が主因か 訴訟にも発展」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
 - 自社の競合（商社・代理店・仲介）：
+  - 「ウォーレン・バフェット氏による商社株への買いや、東証によるPBR1倍割れ企業へのPBR改善要請等があり、割安感の強い日本株が見直されています」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「エヌビディアの決算発表日である5/24（水）から、6/15（木）までのＴＯＰＩＸ構成銘柄（時価総額1千億円超）値上がり率上位をみると、第1位ソシオネクスト（6526 カスタム半導体）、第2位アドバンテスト（6857 半導体検査装置）、第3位Appier Group（4180 ＡＩを活用）、第4位マクニカホールディングス（3132 エレクトロニクス商社）、第5位大阪ソーダ（4046 次世代電池材料）でした」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「■マクニカホールディングス（3132）～独立系エレクトロニクス商社」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「生成ＡＩについては、エヌビディアのGPUを取り扱う代理店として恩恵が期待できますが、ネットワーク事業やサービス・ソリューションモデルへの取り込みを含め、中長期的視野で取り組みを開始します」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「SBI証券で取り扱っている商品等へのご投資には、各商品毎に所定の手数料や必要経費等をご負担いただく場合があります」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「各商品等への投資に際してご負担いただく手数料等及びリスクは商品毎に異なりますので、詳細につきましては、SBI証券WEBサイトの当該商品等のページ、」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「Hire agents, not agencies.」（https://presenc.ai/research/ai-chip-market-share-2026）
+  - 「Presenc is a team of AI agents that builds the pages your buyers search for, and a person checks every one. We take on a few teams at a time.」（https://presenc.ai/research/ai-chip-market-share-2026）
   - 「サプライチェーンを脅かすメール攻撃──専門商社が実践したセキュリティ対策」（https://japan.zdnet.com/article/35204631/）
   - 「サプライチェーンを脅かすメール攻撃──専門商社が実践したセキュリティ対策」（https://japan.zdnet.com/release/31228710/）
   - 「【独自】NTTドコモに代理店100社削減構想が浮上、最大3400万円の“手切れ金”で経営譲渡の圧力も…内部資料で判明した「ドコモショップ大再編」の全貌とは？」（https://diamond.jp/articles/-/347623）
@@ -402,15 +410,14 @@
   - 「9月にはSynopsysが「AgentEngineer」と基盤の「Autopilot Platform」を正式発表し（GAは2026年末予定）、CadenceはChipStackに自然言語の仕様からRTLを生成するエージェントを加えた」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
   - 「Synopsys AgentEngineer / Cadence ChipStack・InnoStack / Siemens Questa One・Fuse」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
   - 「AgentEngineer＋Autopilot Platform」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「Questa One Agentic Toolkit / Fuse EDA AI Agent / Solido」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「Synopsys｜AgentEngineerとAutopilot Platformを正式発表（GAは2026年末予定）」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「Synopsysは2026年9月28日、長時間の作業を自律でこなすエージェント群「AgentEngineer」と、それを動かす基盤「Autopilot Platform」を正式に発表した」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「この流れが9月のAgentEngineerにまとめられている（出典:」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「Cadenceは検証エージェント「ChipStack AI Super Agent」を軸に、2026年に段階的な発表を重ねてきた」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「: ChipStack AI Super Agent を発表（2025年11月のChipStack買収が起点）」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「物理設計（配置配線）側には「InnoStack AI Super Agent」があり、2026年にはRapidusとソシオネクストがこれを自社の設計フローに組み込むと発表した」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
-  - 「Questa One Agentic Toolkit（2026年2月27日）」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
 - 政治（法・予算・規制）：
+  - 「米USTR、14カ国・地域に301条関税を提案、日本は最大15％で半導体支援も名指しー「構造的な過剰生産」を理由にした新たな関税案」（https://semicon.today/archives/11740）
+  - 「NVIDIA、フアン氏をCEOに復帰、11日間の空白が突きつけたガバナンスと輸出管理ー取締役会は米政府の意見も踏まえ全会一致で決定」（https://semicon.today/archives/11740）
+  - 「製造業のＤＸ化や各国政府による半導体支援、EV化等が追い風となったもようです」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「「Muse」を安全に活用してAI予算を最大限に活用する方法--絶対にさせないこと」（https://japan.zdnet.com/article/35204631/）
+  - 「日本政府のAI戦略から読み解く、企業競争力を左右するソブリンAIの要点」（https://japan.zdnet.com/article/35204631/）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
+  - 「ただ、前年同期比での円高・ドル安の影響や米関税強化が響いており、それを除けば実質増益、価格転嫁やコストダウンの効果で経常利益や純利益は増益を確保しました」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_251226.html）
   - 「日本政府はAIと半導体を戦略産業と位置付けており、約50兆円の官民投資を誘発し、国内の半導体供給を強化することを目的とした政策措置を講じています」（https://japan.zdnet.com/release/31228710/）
   - 「一方、政府および産業界による取り組みでは、レジリエンスの向上と電力制約への対応を目的として、地方への展開も促進されています」（https://japan.zdnet.com/release/31228710/）
   - 「2026年2月、Rapidusは2nm半導体プログラムを推進するため、日本政府および民間企業から2,676億円の資金調達を完了しました」（https://japan.zdnet.com/release/31228710/）
@@ -419,30 +426,27 @@
   - 「不可欠であり、経済安全保障上極めて重要な物資」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf）
   - 「・政府調達や制度改革により初期需要を積極的に喚起し、開発投資支援で事業拡大を加」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf）
   - 「本改正で米国は、AI開発等に用いられる先端GPUやサーバーに関し、中国系企業等がAIデータセンター等にリモートアクセスして計算能力を利用することに着目した新たな規制を導入しました」（https://www.morihamada.com/ja/insights/newsletters/149301）
-  - 「また、東南アジア等でデータセンター事業を行う場合には、先端GPUやこれを搭載したサーバーの調達に新たな規制上のハードルが生じるため、関連する投資判断や事業計画にも影響が及ぶ可能性があります」（https://www.morihamada.com/ja/insights/newsletters/149301）
-  - 「本ニュースレターでは、米国による先端GPU・データセンター関連の規制強化の経緯を簡単に振り返った上で、今回の改正のポイントを整理します」（https://www.morihamada.com/ja/insights/newsletters/149301）
-  - 「米国は、近年、中国による半導体やAI技術の軍事転用等への警戒を背景に、先端GPUをはじめとする半導体関連の輸出規制を強化してきました」（https://www.morihamada.com/ja/insights/newsletters/149301）
-  - 「同改正で、米国は、AIの開発等に用いられる先端GPUや、これらを搭載したサーバー等をリスト規制品目に追加し、中国向け輸出を原則として許可制としました」（https://www.morihamada.com/ja/insights/newsletters/149301）
-  - 「この規制は、NVIDIA等の米国系企業が、台湾など海外のファウンドリ（受託製造工場）で委託生産した製品にも適用され、また、日本など第三国から中国に向けた輸出にも適用されます」（https://www.morihamada.com/ja/insights/newsletters/149301）
-  - 「さらに、米国は、先端GPU等の迂回輸出防止等の観点から、その後の改正を通じ、規制対象仕向地を中国以外の懸念国」（https://www.morihamada.com/ja/insights/newsletters/149301）
-  - 「では、中国系企業等が、東南アジアなどの第三国に設置したデータセンター等で先端GPUを調達・利用することを防ぐため、先端GPU等の輸出先が中国等以外の第三国であっても、その供給先が中国等に本社又は最終親会社を置く企業である場合には、BISの許可を必要とする規制を導入しました」（https://www.morihamada.com/ja/insights/newsletters/149301）
 - 経済（規模・価格・為替）：
+  - 「エヌビディアの決算発表日である5/24（水）から、6/15（木）までのＴＯＰＩＸ構成銘柄（時価総額1千億円超）値上がり率上位をみると、第1位ソシオネクスト（6526 カスタム半導体）、第2位アドバンテスト（6857 半導体検査装置）、第3位Appier Group（4180 ＡＩを活用）、第4位マクニカホールディングス（3132 エレクトロニクス商社）、第5位大阪ソーダ（4046 次世代電池材料）でした」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「世界17都市に拠点があるグローバル企業で、地域別の売上高構成比は、日本を含む収益基盤である北東アジア地域が60％、成長後ドライバーであるグレーターチャイナ(台湾、香港、中国)が20％、米国およびEMEAが12％、東南アジアが5％となっています(22.12期)」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「前期(22.12期)にようやく営業損益が0.5億円に黒字転換を達成」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「引き続き、今期(23.12期)も先行投資を行う計画ながらも、粗利率の改善等により営業利益は5.3億円(前期比970%増)と本格的な黒字化の兆しが見えてきた段階です」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「営業利益を概観すると、16.3期・17.3期に100億円前後、18.3期・19.3期、20.3期に150億円前後で推移した後、近年は21.3期187億円、22.3期367億円と増加が加速」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「23.3期は売上高1兆293億円（前期比35%増）、営業利益616億円（同67%増）と大幅増収・増益が続きました」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「「集積回路及び電子デバイスその他事業」の売上高9,290億円に対し46％を占める産業機器向けが前期比50%増、同18%を占める車載向けが同66%増と急増しました」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「24.3期営業利益は620億円（会社計画）、25.3期は670億円（会社中期計画）の予想です」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「AI領域含め、積極的に先行投資を行う企業で、22.2期、23.2期に、売上高こそ二桁台成長を続けたものの、営業利益の減少が続いたことが嫌気され株価の低迷が続いていました」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「また、各商品等は価格の変動等により損失が生じるおそれがあります（信用取引、先物・オプション取引、商品先物取引、外国為替保証金取引、取引所CFD（くりっく株365）では差し入れた保証金・証拠金（元本）を上回る損失が生じるおそれがあります）」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
   - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発 Stripeは1兆円買収」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
   - 「◆半導体デバイス15品目 224.0兆円(2.3倍)」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
   - 「･AI関連 130.0兆円(4.4倍) ･その他 94.0兆円(43.1%増)」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
   - 「●HBM 49.7兆円(12.1倍)」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
   - 「AI及びデータセンター関連の活発な投資が半導体デバイス市場の成長に直結しており､関連の深いサーバー向けCPU､AIアクセラレーターチップ､データセンター向けスイッチIC､SSDコントローラー､各種メモリーが市場をけん引している｡2026年の市場は､前年比6割以上の大幅増が見込まれる｡特に供給不足によるメモリーの価格高騰が市場を押し上げている｡」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
-  - 「市場は中長期的にメモリー市場の動向に左右されるとみられる｡メーカーの設備投資によって､メモリーの供給不足は2028年頃に解消される見通しであり､その際に単価が2025年の水準まで下がり､メモリー市場が縮小することで､2020年代後半には半導体デバイス市場も一時的にほぼ横ばいになると予想される｡」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
-  - 「しかし、メモリーメーカー各社は過去のシリコンサイクルの経験から設備投資には非常に慎重であり、2026年は供給不足により価格が高騰している」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
-  - 「今後DRAM(DDR)、NANDの供給能力が増強されることで需給バランスが正常化し、2028年頃には2025年の価格水準に落ち着くとみられる」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
-  - 「2026年の市場は、価格高騰のため前年比3倍近くまで伸びると見込まれる」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
-  - 「ただし、メモリー価格の高騰はスマートフォンやノートPC市場の低迷を招いており、容量ベースの伸びは抑制され同10%程度の見込みである」（https://www.fuji-keizai.co.jp/press/detail.html?cid=26056&la=ja）
-  - 「AI向けGPU基板の増産に1715億円、イビデンが岐阜県の大野事業場に追加投資」（https://news.mynavi.jp/techplus/article/20260917-4880844/）
-  - 「NVIDIA、取締役会長「ファン氏復帰させず」 11〜1月売上高9割増」（https://www.nikkei.com/article/DGXZQOGN150C80V10C26A3000000/）
-  - 「2026年春、中東情勢の緊迫化でヘリウム価格が急騰し「半導体ヘリウム不足」が現実味を帯びた」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
-  - 「クボタは4年延期で投資額は2倍超に、調査で判明した大規模開発の難しさ」（https://xtech.nikkei.com/atcl/nxt/column/18/03043/）
 - 社会（人・担い手）：
+  - 「世界のGDPが7兆ドル押し上げられる効果が期待できる反面、雇用の18%がＡＩに置き換えられるという試算もあります」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「専門人材がデータを分析し、SaaSプロダクトでデータを活用」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「SNS解析やAIテキストマイニング、AI人材育成のプログラミング研修などを顧客企業に提供」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
+  - 「社内のテック人材も豊富で、全エンジニアの中のAIエンジニアの割合は70％と高水準です」（https://go.sbisec.co.jp/media/report/dom_senryaku/dom_senryaku_230616.html）
   - 「: JEITA半導体部会の試算では、主要9社だけで今後10年に約4万3,000人の追加人材が必要とされる」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
   - 「「半導体人材白書2026」でも2030年に4万人超の不足が指摘されている（いずれも媒体経由の数値のため、投資判断に使う場合は一次資料を確認してほしい）」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
   - 「AI導入は「効率化の選択肢の一つ」ではなく、人材不足を埋めながら開発速度を保つための手段になりつつある」（https://ai-revolution.co.jp/media/ai-in-semiconductor/）
@@ -454,27 +458,26 @@
   - 「出典: ガートナー「Hype Cycle for AI 2025」では、生成AIがROI・ガバナンス・人材の課題から幻滅期（Trough of Disillusionment）に入ったと分析されている」（https://crien.jp/blog/posts/ai-chip-market-2026）
   - 「AI時代の開発力を左右する先端半導体 設計人材の「圧倒的不足」解消の鍵は：国を挙げて育成目指す - EE Times Japan」（https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html）
   - 「AI時代の開発力を左右する先端半導体 設計人材の「圧倒的不足」解消の鍵は」（https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html）
-  - 「だが日本では、最先端半導体を設計できる人材が圧倒的に不足している」（https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html）
-  - 「これを打破すべく、経済産業省主導でNEDO委託事業「ポスト5G情報通信システム基盤強化研究開発事業/人材育成/最先端デジタルSoC設計人材育成」プログラムが2024年に始動した」（https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html）
-  - 「設計人材の育成だけでなく、半導体の“選球眼”を磨くことも狙う」（https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html）
-  - 「半導体業界における人材不足は、もはや構造的な問題になっている」（https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html）
 - 技術（新しい技術・実証）：
-  - 「AI半導体メーカー徹底比較：生成AIを支える技術革新と市場動向 | オルテディア」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「AI半導体メーカー徹底比較：生成AIを支える技術革新と市場動向」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「AI技術の進化は目覚ましく、特に生成AI（Generative AI）は私たちの生活やビジネスに革新をもたらしています」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「この生成AIを支える心臓部こそが、」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「従来の汎用プロセッサでは対応しきれない膨大なデータ処理と複雑な計算を、高速かつ効率的に行うために特化して設計されたAI半導体は、現代のデジタル社会において不可欠な存在となっています」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「本記事では、AI半導体とは何か、その種類、そして生成AIとの密接な関係について解説します」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「さらに、世界の主要AI半導体メーカーの動向と、日本企業がこの分野でどのような役割を果たし、今後どのような展開が期待されるのかを深掘りしていきます」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「AI半導体とは？生成AIを動かす「脳」の秘密」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「グローバルAI半導体市場の競争と主要プレイヤー」（https://orutedia.com/ai-semiconductor-manufacturer/）
-  - 「エヌビディアがけん引するAI半導体市場の今後 重要な役割を果たす日本企業は | NOMURA ウェルスタイル – 野村の投資＆マネーライフ」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「エヌビディアがけん引するAI半導体市場の今後 重要な役割を果たす日本企業は」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「生成AIの登場により、AI半導体市場が急速に拡大しています」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「AI半導体とは、効率的にAIの演算処理を行うことに特化した半導体デバイスを指し、さまざまなデータからパターンを学ぶ学習用や、学習したデータから別の新しいデータを予測して分類する推論用があります」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「学習用のAI半導体では、同時に大量の計算を行うことが可能なGPUが使用されます」（https://www.nomura.co.jp/wealthstyle/article/0201/）
-  - 「では、AI半導体の市場で日本企業はどのような役割を果たしているのでしょうか」（https://www.nomura.co.jp/wealthstyle/article/0201/）
+  - 「米中AI・半導体競争 | 経済 | 中国学.com」（https://sinology-initiative.com/economy/45731/）
+  - 「AI開発はアメリカがリードし、中国が僅差で追う構図がこれからも続くであろう」（https://sinology-initiative.com/economy/45731/）
+  - 「写真は世界人工知能大会で披露された華為のAIクラスター「昇騰950超節点」」（https://sinology-initiative.com/economy/45731/）
+  - 「人工知能（AI）にはさまざまなタイプがあるが、なかでも特に注目度が高いのが、新しい文章や画像を作る生成AIモデルである」（https://sinology-initiative.com/economy/45731/）
+  - 「先鞭（せんべん）をつけたのが2022年11月のChat GPT（オープンAIの生成AIモデル）の公開だった」（https://sinology-initiative.com/economy/45731/）
+  - 「自然言語によって対話ができ、無限の知識と驚くほどの応答速度を持つChat GPTの登場は、生成AIの有用性を強く印象付けた」（https://sinology-initiative.com/economy/45731/）
+  - 「それまで生成AIの開発には多数のGPU（Graphic Processing Unit画像処理素子）を使って膨大な電力を費やしていた」（https://sinology-initiative.com/economy/45731/）
+  - 「例えば、オープンAIのGPT-4oには25000個のGPUが使われ、1億ドルの開発費が投入された」（https://sinology-initiative.com/economy/45731/）
+  - 「ところが、DeepSeekはそれを上回る性能を出しつつも、使ったGPUは2000個で、開発費はわずか557.6万ドルだった[1]」（https://sinology-initiative.com/economy/45731/）
+  - 「DeepSeek V3の公開は、AIの開発には大量のGPUが必要だというそれまでの業界の常識を揺るがし、GPUの主要メーカーであるエヌビディアの株価を急落させた（編集部：関連記事として丸川知雄「」（https://sinology-initiative.com/economy/45731/）
+  - 「2026年7月には中国の新興AI企業、月之暗面（ムーンショットAI）が開発したKimi K3が公開され、「Kimiショック」を引き起こした」（https://sinology-initiative.com/economy/45731/）
+  - 「ムーンショットAIはそれまで中国でも無名な企業だったにもかかわらず、Kimi K3の性能は公開時点ではアンソロピックのフェイブル、オープンAIのGPT-5.6に次いで世界3位だったからである（『日本経済新聞』2026年7月19日）」（https://sinology-initiative.com/economy/45731/）
+  - 「しかも、その利用料金は競合する生成AIモデルの3分の1だったため、それまでAIブームで急騰していた半導体や電子部品メーカーの株価が急落した」（https://sinology-initiative.com/economy/45731/）
+  - 「 米中のAI半導体対立は、2025年末に米国がNVIDIAのH200を対中輸出解禁したことで新たな段階に入っ」（https://www.mitsui.com/mgssi/ja/report/detail/__icsFiles/afieldfile/2026/03/24/2603_tsujiisobeli.pdf）
+  - 「米国は、最先端品の輸出は引き続き禁止しつつも、AI開発で主力となるH200の中国等への輸出を」（https://www.mitsui.com/mgssi/ja/report/detail/__icsFiles/afieldfile/2026/03/24/2603_tsujiisobeli.pdf）
 - 検索結果の抜粋：
+  - 「AI Chip Market Share 2026 - Presenc AI — Research AI Chip Market Share 2026 Market share data for AI accelerator chips in 2026: NVIDIA, AMD, Apple Silicon, Google TPU, AWS Trainium / Inferentia, plus emerging players (Cerebras, Groq, Etched, Tenstorrent).」（https://presenc.ai/research/ai-chip-market-share-2026）
+  - 「AI Accelerator Chip Market 2026 - semiconductorinsight.com — Jun 4, 2026 · This market research report provides a comprehensive analysis of the AI Accelerator Chip Market , covering the forecast period 2026–2034. It offers detailed insights into market dynamics, technological advancements, competitive landscape, and key trends shaping the industry.」（https://semiconductorinsight.com/report/ai-accelerator-chip-market-2/）
+  - 「The 10 Hottest AI Chips Of 2026 - CRN — 1 day ago · CRN rounds up the 10 hottest AI accelerator chips coming out this year from dominant providers like Nvidia and Google as well as contenders such as Microsoft and Axelera AI.」（https://www.crn.com/news/components-peripherals/2026/the-10-hottest-ai-chips-of-2026）
   - 「AI Accelerator Market Size And Share Report, 2026-2033 — The market is driven by AI accelerator vendors increasingly integrating high-bandwidth memory, chiplet-based architectures, and energy-efficient designs to support larger AI models and faster inference.」（https://www.grandviewresearch.com/industry-analysis/ai-accelerator-market-report）
   - 「Artificial Intelligence (AI) Chip Market Companies, Size ... — Oct 13, 2026 · Increasing demand for deep learning and deployment of artificial intelligence (AI) in various industries are boosting the growth of the artificial intelligence chip market. AI chip demand is moving beyond GPU-only scaling as generative, agentic, and physical AI add new workloads.」（https://www.precedenceresearch.com/artificial-intelligence-chip-market）
   - 「Best AI Chip Companies 2026 — AI Accelerators & Hardware Compared — Compare the leading AI chip companies in 2026: Cerebras, Tenstorrent, SambaNova, Groq, AMD, and NVIDIA. Expert guide to wafer-scale engines, LPU inference, reconfigurable dataflow chips, and GPU accelerators for AI training and inference.」（https://artificialintelligencecompanies.com/best/ai-chip-companies/）
@@ -487,9 +490,6 @@
   - 「AI Accelerator Chips Market Size & Share 2026-2035 — The ai accelerator chips market was estimated at USD 120.2 billion in 2025 and is expected to grow at a CAGR of 23.6% between 2026 and 2035.」（https://www.gminsights.com/industry-analysis/ai-accelerator-chips-market）
   - 「Best AI Chip Companies 2026 — AI Accelerators & Hardware Compared — Home › Best AI Companies › AI Chip Companies Best AI Chip Companies 2026 The AI accelerator market exceeded $100 billion in 2025 and is growing at 35%+ annually — the fastest growth in semiconductor history.」（https://artificialintelligencecompanies.com/best/ai-chip-companies/）
   - 「AI Accelerator Chip Market 2026 - semiconductorinsight.com — May 26, 2026 · This market research report provides a comprehensive analysis of the AI Accelerator Chip Market , covering the forecast period 2026–2034. It offers detailed insights into market dynamics, technological advancements, competitive landscape, and key trends shaping the industry.」（https://semiconductorinsight.com/report/ai-accelerator-chip-market/）
-  - 「AI Accelerator Market 2026, $10B Microsoft Japan Deal - ENKI — Aug 31, 2026 · The New AI Supply Chain: Custom ASICs by Google & AWS Challenge GPU Monoculture The rise of in-house custom silicon, particularly from hyperscalers like Google, AWS, and Microsoft, marks the most significant strategic shift in the AI hardware market. According to market analysis, shipments of custom AI chips are projecte」（https://enkiai.com/ai-infrastructure/ai-accelerator-market-2026-10b/）
-  - 「Japan AI Accelerator Chip Market Size By Application 2025 — Sep 22, 2025 · Japan AI Accelerator Chip Market was valued at USD 1.20 Billion in 2022 and is projected to reach USD 6.」（https://www.linkedin.com/pulse/japan-ai-accelerator-chip-market-size-application-6kewc）
-  - 「AI Chip & Accelerator Guide 2026: NPUs, GPUs, Edge AI ... — Jun 17, 2026 · AI chip landscape 2026 — NVIDIA H200/B200, Hailo-8, Google Edge TPU, Rockchip NPUs, and Chinese AI accelerators compared. Selection guide for cloud training, edge inference, and embedded AI.」（https://partscubeglobal.com/blog/ai-chip-accelerator-guide）
 
 ## 定置用蓄電池（stationary energy storage battery）
 - 文脈：2 デジタル・サイバー ④蓄電池
@@ -510,38 +510,46 @@
   - 「提案の遅れや内容の不備により、営業担当1人あたり年間10件（大企業は5件）の案件を失注すると仮定」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
   - 「(人員 x 失注件数 x 案件単価 x 粗利率20%)」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
 - 顧客（金を払う側）：
-  - 「次世代半導体CFET、imecのCEO「0.5ナノから」 量産想定36年に後退」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「期待外れだったIT企業コンサルタント、同席のエンジニアは的確にアドバイス」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「スズキ、EV電池の「BYD頼み」脱却できるか 29年に国内LFP工場」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「インフロニアHD、企業版ふるさと納税で自治体のインフラ課題を公募 業界初」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「を掲げ、再生可能エネルギーの最大限の導入を国家戦略として位置づけ」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「この巨大な成長の波は、すべての企業を等しく押し上げる優しい潮流ではありません」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「準備のできていない企業を容赦なく飲み込み、淘汰する荒波」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「太陽光・蓄電池の販売・施工に携わる企業の実に88.2%が、その提案プロセスに重大な課題を抱えていると回答」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「累計600社以上が導入！電力ビジネスの基礎を学ぶなら、この講座」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「新電力の方はもちろん、 再エネや蓄電池などの電力ビジネスに新規参入される企業、 自社に最適な電力調達を検討している企業にもおすすめのeラーニング講座です」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「AIエージェントがDXを「吸い取る」、解雇できない日本企業を待つ悲惨な未来」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「相次ぐサイバー攻撃、漏洩メアドが次の標的に 努力不足の企業に罰則強化論」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「世田谷区が内水氾濫防ぐ「雨庭」を住宅地に導入、都内初の流域対策指針」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「1級建築士が「採用したい」建材・設備メーカー、全30部門最新ランキング」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「採用したい建材・設備メーカーランキング2026 from 日経アーキテクチュア」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「住宅への導入を検討する場合は、」（https://pps-net.org/glossary/173776）
+  - 「津和野町再生可能エネルギー設備等導入支援事業補助金」（https://pps-net.org/glossary/173776）
+  - 「いの町事業所LED照明導入促進事業費補助金」（https://pps-net.org/glossary/173776）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「Microsoft 365障害、企業が12月中に確認すべき2点 補償内容と偽通知」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「欧州の水素導入目標と現実に隔たり、電化をさらに優先に」（https://project.nikkeibp.co.jp/energy/atcl/19/feature/00022/051900020/?P=3）
+  - 「定置用蓄電の現状と課題整理、普及拡大に向け政府・業界・メーカーへ対応提示 | 環境ビジネスオンライン」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「定置用蓄電の現状と課題整理、普及拡大に向け政府・業界・メーカーへ対応提示」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「再生可能エネルギーの導入拡大や電力の安定供給を支えるために不可欠な蓄電システムの普及を加速させるため、同国内市場の現状把握、課題整理ならびに課題解決に向けたアイデアについてまとめた」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「ウェブマガジン「環境ビジネスオンライン」では、環境業界の注目ニュース・最新トレンド・政策・企業情報解説記事など、実務に役立つ情報・サービスを提供しており、多くの実務層の方々にご参照いただいています」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「ペロブスカイト太陽電池の導入・施工を支援、関東以外も対応 東電ら3社協業」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「ソフトバンク系物流など2社、スコープ3排出量見える化 商用EV導入視野に」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「環境省、工場・事業場の脱炭素セミナー開催 SHIFT補助金活用事例など紹介」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「北海道が描く未来の姿、国産蓄電システム工場とGX投資で地域に貢献」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「グリーン冷媒「R1234yf」を採用したノンフロンチラー」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
 - 顧客の顧客（発注元が求めること）：
-  - 「ランサム被害の大崎電気工業、出荷停止続く 多要素認証の隙突かれた可能性」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「ランサム被害の大崎電気工業、出荷停止続く 多要素認証の隙突かれた可能性」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
-  - 「「太陽光・蓄電池導入意思決定白書2026」の監修、独自調査、官公庁・自治体の試算支援、APIを活用したサービス開発・協業にも取り組みます」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「エネがえるは、官公庁・自治体、大手メーカー、商社、電力・ガス会社、住宅メーカー、有力販売施工店など、全国700社以上に導入されています」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「総合マーケティングビジネスの株式会社富士経済（東京都中央区日本橋 社長 菊地 弘幸）は、世界各国で再生可能エネルギーへの転換および脱炭素化への移行が積極的に進められる中、再エネの主力電源化を実現する技術として注目が集まる定置用蓄電システムに搭載される蓄電池の電池種別市場を調査した」（https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/）
-  - 「消費者視点の電動車課題等を基に予測 電動車の規制動向と普及目標、OEMの電動化戦略を基に予測 短期的に欧・米・他アジアの減速感はあるが、中国が拡大し、中長期的には増加すると予測 現在政策を反映した予測」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/0007/shiryo03.pdf）
-  - 「保、高い信頼性が要求されるため、」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/0007/shiryo03.pdf）
-  - 「物品等協賛ゴールドサプライヤーとして協賛いたします」（https://www.eliiypower.co.jp/）
-  - 「弊社は、国が実施する「定置用リチウムイオン蓄電池導入促進対策事業費補助金」の対象となる量産機器の認証を行う指定認証機関として登録を受けておりますが、2012年6月12日付けで、大型カスタム蓄電システムの製品審査機関としても、」（https://japan.ul.com/news/%E3%80%8C%E5%AE%9A%E7%BD%AE%E7%94%A8%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E3%82%A4%E3%82%AA%E3%83%B3%E8%93%84%E9%9B%BB%E6%B1%A0%E5%B0%8E%E5%85%A5%E4%BF%83%E9%80%B2%E5%AF%BE%E7%AD%96%E4%BA%8B%E6%A5%AD-2/）
-  - 「同補助金では、申請者様は、製品審査の前に下記の審査・認証を受ける必要があります」（https://japan.ul.com/news/%E3%80%8C%E5%AE%9A%E7%BD%AE%E7%94%A8%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E3%82%A4%E3%82%AA%E3%83%B3%E8%93%84%E9%9B%BB%E6%B1%A0%E5%B0%8E%E5%85%A5%E4%BF%83%E9%80%B2%E5%AF%BE%E7%AD%96%E4%BA%8B%E6%A5%AD-2/）
-  - 「(２) リチウムイオン電池の部品認証」（https://japan.ul.com/news/%E3%80%8C%E5%AE%9A%E7%BD%AE%E7%94%A8%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E3%82%A4%E3%82%AA%E3%83%B3%E8%93%84%E9%9B%BB%E6%B1%A0%E5%B0%8E%E5%85%A5%E4%BF%83%E9%80%B2%E5%AF%BE%E7%AD%96%E4%BA%8B%E6%A5%AD-2/）
-  - 「(２) の部品認証に関しては、SIIの指定する技術要件「SBA S1101：2011」に基づき、」（https://japan.ul.com/news/%E3%80%8C%E5%AE%9A%E7%BD%AE%E7%94%A8%E3%83%AA%E3%83%81%E3%82%A6%E3%83%A0%E3%82%A4%E3%82%AA%E3%83%B3%E8%93%84%E9%9B%BB%E6%B1%A0%E5%B0%8E%E5%85%A5%E4%BF%83%E9%80%B2%E5%AF%BE%E7%AD%96%E4%BA%8B%E6%A5%AD-2/）
-  - 「2000年衆議院議員初当選、以後3期10年にわたり脱炭素政策・エネルギー政策の推進に取り組む」（https://prtimes.jp/main/html/rd/p/000000002.000181124.html）
-  - 「導入時には電気料金削減やBCPのための資産だったハードウェアが、寿命末期には撤去費、原状復旧費、安全処理費、運搬費、処分費を伴う「負の資産」へ変わる」（https://www.ieee802.co.jp/articles/article-226-lithium-battery-disposal.php）
-  - 「「エコでありBCPでもある」設備として売られた」（https://www.ieee802.co.jp/articles/article-226-lithium-battery-disposal.php）
+  - 「脱炭素現実主義 現実から乖離した気候変動政策の代償」（https://pps-net.org/glossary/173776）
+  - 「長期脱炭素電源オークションのルール変更に注意、2027年1月に第4回入札」（https://project.nikkeibp.co.jp/energy/atcl/19/feature/00022/051900020/?P=3）
+  - 「環境省、工場・事業場の脱炭素セミナー開催 SHIFT補助金活用事例など紹介」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「脱炭素計画策定システム『Green AI』」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「家庭用蓄電池は定置用蓄電池導入量の大半を占めており、導入が拡大しているだけでなく、BCPや需給調整など、用途も多様化しつつある」（https://solarjournal.jp/news/59286/）
+  - 「BCP対策や需給調整市場参入で大容量化が進む」（https://solarjournal.jp/news/59286/）
+  - 「また電気安全環境研究所（JET）認証の取得に手間とコストを要する」（https://solarjournal.jp/news/59286/）
+  - 「しかし、最近では災害対策のBCP用としても設置されるケースが出てきたため、家庭用でも容量が拡大する傾向にある」（https://solarjournal.jp/news/59286/）
+  - 「また脱炭素、環境価値などに対するユーザー側の関心を喚起するような取り組みを官民一体で検討したいという声も挙がっている」（https://solarjournal.jp/news/59286/）
+  - 「（１）定置用蓄電池については、政府等による導入補助金や、2023年度に開始した長期脱炭素電源オークションなどの支援により導」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「➢ 政府は、住宅の脱炭素化と光熱費削減を目的とした家庭向け支援プログラム「 Warm Homes Plan 」に」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「※１：陸上風力の de facto ban （事実上の禁止）の解除、脱炭素・インフラ・成長産業への民間投資を促進するための国家投資ファンドである「 National Wealth Fund 」の設立、民間投資が進みに」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「レジリエンス価値単価[円/kWh/年]×BCP用容量[kWh]」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「パターン3 BCP対応」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「廃止措置費用 建設費の5% • 長期脱炭素電源オークションの諸元を基に設定」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
 - 顧客の競合（奪いに来る側）：
+  - 「ホンダ、インド生産のEV「アルファ」発売 LFP電池はCATLのインドネシア産」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「アーチオン小木曽CTO「丸かぶり」を強みに、マルチパスウェイで中国勢に挑む」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「韓国・現代建設、作業員の退勤後にロボットが資材運搬…ソウルの現場で実証」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「中国製の太陽光発電はエネルギー安全保障のリスクなのか？」（https://project.nikkeibp.co.jp/energy/atcl/19/feature/00022/051900020/?P=3）
+  - 「欧州の水素導入目標と現実に隔たり、電化をさらに優先に」（https://project.nikkeibp.co.jp/energy/atcl/19/feature/00022/051900020/?P=3）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/）
+  - 「米で外国製・定置用蓄電池に規制、中国製の扱いが焦点 | 日経クロステック（xTECH）」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
+  - 「米で外国製・定置用蓄電池に規制、中国製の扱いが焦点」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
   - 「スペースXを猛追する中国ニュースペース、3750件の特許で見る開発の布陣」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
   - 「AD/ADASで攻勢かけるヴァレオ、欧州品質と中国スピードを融合」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
   - 「• 中国市場では、将来の車載用液系LiBの需要規模を大幅に上回る生産能力が存在」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/0007/shiryo03.pdf）
@@ -549,15 +557,10 @@
   - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
   - 「電池パックのフタは車の床、中国EV「B05」を分解 コスパの源泉に迫る」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
   - 「アステモが見せた「軽い」自動運転技術、中国勢と一線を画す現実路線」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「27年の中国自動車「10大技術」、全固体電池にブレークスルー E2Eは外れる」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「米国で建設中のトンネル崩落、裏込め注入不足が主因か 訴訟にも発展」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「競合他社が新しいツールを導入し、提案スピードを2週間から1日に短縮し」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「提案スピードの遅れによって競合に敗れる、シミュレーションの数字の信頼性が低く顧客に不信感を与えてしまう、複雑な蓄電池併設提案ができずに大型案件を逃す：これらはすべて、」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「全国700社以上が導入し、国内No.1のシェアを誇るという事実」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「顧客に絶対的な安心感を与え、競合他社に対する決定的な差別化要因」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「なぜなら、あなたの会社が立ち止まっている間にも、競合他社は着実に前進しているからです」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「また、中国で開発や量産化が加速しているナトリウムイオン電池（SiB）も新たに対象とした」（https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/）
 - 自社の競合（商社・代理店・仲介）：
+  - 「一方、蓄電池を導入することで経済的なメリットが生まれるストレージパリティ達成のために補助金は有効だが、補助金を活用せずに導入することでマージンを確保する事業者もみられる」（https://solarjournal.jp/news/59286/）
+  - 「[ドイツ]Bundesnetzagentur, “Monitoringbericht 2025”, 閲覧日：2025年１２月24日, https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Monitoringberichte/Monitoringberic」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「Commissioning, Completion & Operations」（https://winfieldjapan.com/en/business/bess/）
   - 「その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます」（https://www.gminsights.com/ja/industry-analysis/stationary-battery-storage-market）
   - 「エネがえるは、官公庁・自治体、大手メーカー、商社、電力・ガス会社、住宅メーカー、有力販売施工店など、全国700社以上に導入されています」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
   - 「（中規模の販売施工店、商社、メーカー、電力・ガス会社など）では、問題は個人のスキル依存から」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
@@ -570,42 +573,41 @@
   - 「ジャパンブランディング、「系統用蓄電池と家庭用蓄電池の違い」ウェビナーを9月中旬開催――GUS Technology日本総代理店が語る、電力インフラ事業の本質 | ジャパンブランディング株式会社のプレスリリース」（https://prtimes.jp/main/html/rd/p/000000002.000181124.html）
   - 「ジャパンブランディング、「系統用蓄電池と家庭用蓄電池の違い」ウェ��ビナーを9月中旬開催――GUS Technology日本総代理店が語る、電力インフラ事業の本質」（https://prtimes.jp/main/html/rd/p/000000002.000181124.html）
   - 「Behind the Meter／Front of the Meterの境界線から、事業の本質を日本総代理店が解説～」（https://prtimes.jp/main/html/rd/p/000000002.000181124.html）
-  - 「蓄電システムの企画・設計から運営までを手がけるジャパンブランディング株式会社（本店：愛知県犬山市、代表取締役：西村雄吉、以下「当社」）は、GUS Technology（格斯科技）蓄電池の日本総代理店として、「系統用蓄電池と家庭用蓄電池の違い」をテーマとしたウェビナーを、2026年9月中旬にオンラインで開催します」（https://prtimes.jp/main/html/rd/p/000000002.000181124.html）
-  - 「『GUS Technology日本総代理店が語る、再エネ時代の蓄電池事業の勘所』」（https://prtimes.jp/main/html/rd/p/000000002.000181124.html）
-  - 「当社は、GUS Technology蓄電池の日本総代理店として、系統用蓄電池をはじめとする蓄電システムに関する情報発信とウェビナー開催を続けます」（https://prtimes.jp/main/html/rd/p/000000002.000181124.html）
 - 政治（法・予算・規制）：
-  - 「6月は返す額が上回った――トランプ政権の"関税"は、アメリカの財政をどのように動かしたか」（https://newspicks.com/news/17544223/body/）
-  - 「消費者視点の電動車課題等を基に予測 電動車の規制動向と普及目標、OEMの電動化戦略を基に予測 短期的に欧・米・他アジアの減速感はあるが、中国が拡大し、中長期的には増加すると予測 現在政策を反映した予測」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/0007/shiryo03.pdf）
-  - 「米で外国製・定置用蓄電池に規制、中国製の扱いが焦点 | 日経クロステック（xTECH）」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
-  - 「米で外国製・定置用蓄電池に規制、中国製の扱いが焦点」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
-  - 「今回の規制によって、電力系統の安全保障と、急増するBESS需要を支えるサプライチェーンの確保をどう両立するかが課題となる」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
-  - 「「対象外国事業体」には、米国の武器禁輸・制裁制度の対象となる国の政府や、その所有・支配下にある企業などが含まれる」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
-  - 「刷新控えた大臣認定申請システムに不正アクセス、個人情報含む24件が漏洩」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
-  - 「刷新控えた大臣認定申請システムに不正アクセス、個人情報含む24件が漏洩」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「原料高騰の影響については、西田CFOが「中東情勢悪化に伴うナフサ価格の高止まりが続く可能性があることに加え、米国・カナダ間の関税影響による悪化も見込んでおり、上期より影響額は大きくなると想定しています」と警戒感を示した」（https://finance.biggo.jp/news/JP_4204.T_2026-10-30）
-  - 「住宅の新築受注については、吉田執行役員が「住宅ローン金利の上昇に伴い、顧客の予算が縮小傾向にあり、戸建ては苦戦いたしましたが、需要が顕著な集合住宅の拡販により、金額は対前年102%で着地いたしました」と説明」（https://finance.biggo.jp/news/JP_4204.T_2026-10-30）
-  - 「住宅・産業用太陽光、蓄電池、EV・V2H、PPA、電力料金・補助金の経済効果を扱い、SaaS・API・BPOによる比較提案・導入判断を支援しています」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「政府の強力な政策推進と市場の構造的変化がもたらす、確実な未来です」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「最新の電気料金プランや燃料費調整費単価、複雑化する補助金制度を正確に反映し続けることは、手作業ではほぼ不可能」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「営業担当者が最新の電気料金プラン、補助金情報を手作業で探し、確認する時間」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「営業担当者が本来顧客に向き合うべき時間を、Webサイトを巡回して最新の燃料費調整費単価や、自治体ごとに異なる補助金情報を探すといった、」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
+  - 「津和野町再生可能エネルギー設備等導入支援事業補助金」（https://pps-net.org/glossary/173776）
+  - 「いの町事業所LED照明導入促進事業費補助金」（https://pps-net.org/glossary/173776）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「定置用蓄電の現状と課題整理、普及拡大に向け政府・業界・メーカーへ対応提示 | 環境ビジネスオンライン」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「定置用蓄電の現状と課題整理、普及拡大に向け政府・業界・メーカーへ対応提示」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「各自治体・環境対策設備ごとの補助金が探せる「補助金情報検索システム」も利用可能」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「環境省、工場・事業場の脱炭素セミナー開催 SHIFT補助金活用事例など紹介」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「一方、蓄電池を導入することで経済的なメリットが生まれるストレージパリティ達成のために補助金は有効だが、補助金を活用せずに導入することでマージンを確保する事業者もみられる」（https://solarjournal.jp/news/59286/）
+  - 「さらに低圧リソース特性を踏まえた市場設計が不十分という点については、①電力系統の混雑緩和を目的とした分散型エネルギーリソース（DER）の制御技術を開発するNEDO（新エネルギー・産業技術総合開発機構）事業のFLEXDERプロジェクト実証による低圧リソース活用の系統混雑緩和技術開発、②政府・関係機関での低圧リソースの特徴も踏まえた需給調整市場における低圧リソースの取引開始に向けた制度整備などの推進が提案された、」（https://solarjournal.jp/news/59286/）
+  - 「政府の支援制度や技術開発の促進、人材育成など、多方面からの後押しが必要です」（https://media.e-energy.earth/grid-battery-future/）
+  - 「本章では、現在の補助金や制度の状況を整理し、技術的・政策的な展望、そして日本独自のビジネスモデル構築の可能性について掘り下げます」（https://media.e-energy.earth/grid-battery-future/）
+  - 「現在、日本政府は系統用蓄電池の導入促進のため、複数の補助金制度を用意しています」（https://media.e-energy.earth/grid-battery-future/）
+  - 「代表的なものに「定置用蓄電池導入促進事業」や「再エネ導入加速化基金」などがあり、設備費や工事費の一部が支援対象となります」（https://media.e-energy.earth/grid-battery-future/）
+  - 「ただし、補助金の申請には事前の計画策定や、事業終了後の効果検証などが必要となり、手続きには一定の専門知識が求められます」（https://media.e-energy.earth/grid-battery-future/）
+  - 「そのため、政府は「日本型の蓄電池事業モデル」の確立を目指しています」（https://media.e-energy.earth/grid-battery-future/）
 - 経済（規模・価格・為替）：
+  - 「円高・円安水準 50.98 円（円安傾向）」（https://pps-net.org/glossary/173776）
+  - 「GDP 599.46 兆円(2026Q3)」（https://pps-net.org/glossary/173776）
+  - 「家庭用蓄電池価格 2023年度は低下も人件費高騰」（https://solarjournal.jp/news/59286/）
+  - 「家庭用蓄電池の価格水準は、補助事業では23年度で電池部分がkWhあたり5万6000円、PCSが同15万5000円、工事費は同4万円で、合計11.万1000円となり前年度の11万7000円からやや低下した」（https://solarjournal.jp/news/59286/）
+  - 「補助事業以外では設備費が同15～20万円、工事費同2万円が標準的な水準となっている」（https://solarjournal.jp/news/59286/）
+  - 「容量別で見ると、5kWhを分岐点に、それ以上の規模ではkWhあたりのシステム価格が大きく低減している」（https://solarjournal.jp/news/59286/）
+  - 「家庭用蓄電池のシステムコストは22年度より低減しているものの、足下では人件費も高騰しており、補助事業以外の場合の工事費はｋWhあたり2万円程度が標準的だ」（https://solarjournal.jp/news/59286/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/）
+  - 「ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
+  - 「出所）省エネプラス , “ 蓄電池の普及率は？今後の価格や動向について解説” , 閲覧日： 2025 年12 月12 日, https://syoueneplus.com/blog/kiso/penetration/」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「蓄電システムの導入量 2024まで 実績値 富士経済「エネルギー・大型二次電池・材料の将来展望」シリーズ、「定置用蓄電池・ＥＳＳ関連市場の現状と将来展望2025」蓄電デバイスの市場規模推移・予測の日本における導入容量実績を引用」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
+  - 「BUSINESS INSIGHTS, ” U.K. Battery Market Size, Share & Analysis”, 閲覧日：2025年12月12日, https://www.fortunebusinessinsights.com/uk-battery-market-114177 及び各種報道等を基に三菱総研作成」（https://www.meti.go.jp/meti_lib/report/2025FY/080825/report_202608251639_0.pdf）
   - 「だが、日中しか発電しない太陽光発電では夜間の電力需要は賄えないし、太陽光発電が普及したことで電力の需給調整に支障を来たし、卸電力取引の価格差が100円を超える異常事態が発生した」（https://www.pveye.jp/special_contents/detail/110/）
   - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発 Stripeは1兆円買収」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
   - 「ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「クボタは4年延期で投資額は2倍超に、調査で判明した大規模開発の難しさ」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「特に高機能プラスチックスカンパニーが売上高2,641億円（同18.2%増）、営業利益383億円（同35.1%増）と大幅な増収増益となり、全社業績を牽引した」（https://finance.biggo.jp/news/JP_4204.T_2026-10-30）
-  - 「2,641億円」（https://finance.biggo.jp/news/JP_4204.T_2026-10-30）
-  - 「2030年度には自家消費型市場だけで6,277億円」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「定置用蓄電池市場に至っては、2035年に約3.4兆円」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「蓄電池の国内製造基盤確立のために官民合わせて3.4兆円もの巨額投資を計画」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「「10万円を得る喜び」と「10万円を失う苦痛」を天秤にかけると、多くの人は後者の苦痛を圧倒的に大きく感じます」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「例えば月額18万円のツールなら、年間約216万円の「痛み」として、経営者の脳に直接突き響く」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「「これを導入すれば100万円儲かります」と言うよりも、「これを導入しないと毎年100万円損し続けます」と訴えかける方が遥かに効果的なのは、この損失回避性を突いているから」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「3.4兆円市場を戦い抜くための事業戦略を構築することは、砂上の楼閣を築くようなもの」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「複数の調査から、営業職の平均年収を約500万円と設定」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
-  - 「年間労働時間を2,000時間（月166.7時間）と仮定し、時間単価を」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
 - 社会（人・担い手）：
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/）
   - 「同項9号 必要な知識及び技能を有する者に設備の各部分」（https://www.fdma.go.jp/singi_kento/kento/items/post-116/01/shiryou3-1.pdf）
   - 「電気・配管工事の技能者不足が顕著、DC特需で一般建築にしわ寄せも」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
   - 「人は育たず、定着もせず、常に人手不足の状態から抜け出せません」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
@@ -619,25 +621,26 @@
   - 「今、行動を起こさなければ、あなたの会社は機会の損失、人材の流出、競争力の低下という三重苦に苛まれ、2030年を迎える頃には、市場から忘れ去られた存在になっているかもしれません」（https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc）
   - 「電気・配管工事の技能者不足が顕著、DC特需で一般建築にしわ寄せも」（https://xtech.nikkei.com/atcl/nxt/column/18/02443/100200180/）
   - 「2026年版 人材ビジネスの現状と展望 PART2 業種・職種別人材サービス編」（https://www.yano.co.jp/market_reports/C68116800?srsltid=AYCX9vK5LlW-EWeFd6dZY88gq5YtYz_WMIkfT8zS1hcrdkQAW3oPAyBL）
-  - 「2026年版 人材ビジネスの現状と展望 PART2 業種・職種別人材サービス編」（https://www.yano.co.jp/market_reports/C68116800?srsltid=AYCX9vL-6LlZ-nQlhgSircOp992u9ZIHl6b9_B2x0WRdnWUh2j1btqvj）
-  - 「韓国、首都圏に7万6700戸供給へ…「自立型都市」掲げるも雇用目標は未提示」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
 - 技術（新しい技術・実証）：
-  - 「デルタ電子、雪国の店舗で蓄電池実証開始」（https://www.pveye.jp/special_contents/detail/110/）
-  - 「次世代半導体CFET、imecのCEO「0.5ナノから」 量産想定36年に後退」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「買収の先に「AI時代のカメラ」 カラー・深度・偏光統合へ、米Metalenz」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「スペースXを猛追する中国ニュースペース、3750件の特許で見る開発の布陣」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「フィジカルAIの進化を支える「世界モデル」、米Runwayはロボット制御に応用」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「データファクトリー日本上陸 フィジカルAIの主戦場、開発工程8割支援」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発 Stripeは1兆円買収」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「（出典） Global Data 「 Global Light Vehicle Battery Forecast 」（2025/Q3）、「Global Light Vehicle Powertrain Forecast with Battery & eMotor Module」 （2025/Q3）、富士経済「xEV・車載電池・電池構成部材市場の現状と将来展望」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/0007/shiryo03.pdf）
-  - 「1) 富士経済「xEV・車載電池・電池構成部材市場の現状と将来展望 2026」、2)「定置用蓄電池・ESS関連市場の現状と将来展望 2025」 、3) 富士キメラ総研「2025 データセンター・AI／キーデバイス市」（https://www.meti.go.jp/policy/mono_info_service/joho/conference/battery_strategy2/0007/shiryo03.pdf）
-  - 「シスコ、量子ネットワーク大規模化へ コントローラーとコンパイラーを試作」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「フィジカルAI、後追いの日本は「有利」 ウーブン・シティで家事データ収集」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「スペースXの技術をライバル特許から考察、鍵はブルーオリジンの214件」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「「中国ZTEとチャイナモバイル、ロボット犬で通信網点検」など5本」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
-  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「第２回［九州］次世代エネルギー展【同時開催 第4回［九州］半導体産業展】」（https://pps-net.org/glossary/173776）
+  - 「AIデータセンター時代の電力システム改革 安定供給を支える電源・系統投資と新たな事業機会」（https://pps-net.org/glossary/173776）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「NTTデータ、AIでCOBOLをJavaにリビルド 「可変状態」の保持が重要」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「最先端AIによるサイバー攻撃、NTTは通信サービス停止の選択肢も提起」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/）
+  - 「ホンダ次世代ハイブリッド第1弾「アヴァンシア」登場 EVと開発同時並行で」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「脱炭素計画策定システム『Green AI』」（https://www.kankyo-business.jp/news/820e2135-f96d-4cb5-b798-2fb2dc0d334d）
+  - 「さらにグリッドコードなどの改定内容によっては製品の保守に関する開発投資が必要となるケースもある」（https://solarjournal.jp/news/59286/）
+  - 「また26年度からの低圧リソース（主に蓄電池）の需給調整市場への参入に向けて、家庭用蓄電システムの導入拡大やリソース制御の実証が進められている」（https://solarjournal.jp/news/59286/）
+  - 「また経済性評価についてはメーカーや販売会社による収益性評価の販売ツール開発、普及促進を図ることも提案された」（https://solarjournal.jp/news/59286/）
+  - 「さらに低圧リソース特性を踏まえた市場設計が不十分という点については、①電力系統の混雑緩和を目的とした分散型エネルギーリソース（DER）の制御技術を開発するNEDO（新エネルギー・産業技術総合開発機構）事業のFLEXDERプロジェクト実証による低圧リソース活用の系統混雑緩和技術開発、②政府・関係機関での低圧リソースの特徴も踏まえた需給調整市場における低圧リソースの取引開始に向けた制度整備などの推進が提案された、」（https://solarjournal.jp/news/59286/）
+  - 「さらにメーカー・販売会社による電力小売事業者との連携により、時間帯によって料金が異なるプランを活用したTOU（Time of Use）の促進、環境価値などと家庭用蓄電池を組み合わせた販売手法の開発なども提案された」（https://solarjournal.jp/news/59286/）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/）
 - 検索結果の抜粋：
+  - 「「中途半端」に陥りかねない日本の 定置用蓄電池 産業（3/5） — 「中途半端」に陥りかねない日本の 定置用蓄電池 産業（3/5） 日経BP https://project.nikkeibp.co.jp > energy > atcl > feature」（https://project.nikkeibp.co.jp/energy/atcl/19/feature/00022/051900020/?P=3）
+  - 「定置用 蓄電システム向け 蓄電池 の 市場 を調査。2045年の世界 ... — 定置用 蓄電システム向け 蓄電池 の 市場 を調査。2045年の世界 ... fkg-report.jp https://www.fkg-report.jp > market-trends > 2026」（https://www.fkg-report.jp/market-trends/2026/3440.html）
+  - 「2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 — 2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 yano.co.jp https://www.yano.co.jp > market_reports」（https://www.yano.co.jp/market_reports/C68116800?srsltid=AY6E962PRXnDZsGeWbmvNe6UL51ulQ5CW7IblkUs8w5YGeYRsihLcdFh）
   - 「2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 — 2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 yano.co.jp https://www.yano.co.jp > market_reports」（https://www.yano.co.jp/market_reports/C68116800?srsltid=AY6E963PHxuJF9c4wyoIhgrqxkZhEjWeAaVyqGhhPrP1tN2BEC9kspNH）
   - 「定置用蓄電池 ・ESS関連 市場 の現状と将来展望 2026 ｜ 調査 ... — 定置用蓄電池 ・ESS関連 市場 の現状と将来展望 2026 ｜ 調査 ... 富士経済グループ https://www.fuji-keizai.co.jp > report > detail」（https://www.fuji-keizai.co.jp/report/detail.html?code=112603819&la=ja）
   - 「2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 — 2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 yano.co.jp https://www.yano.co.jp > market_reports」（https://www.yano.co.jp/market_reports/C68116800?srsltid=AY6E960n9PiBEbARYsn78NptysAUKdidhShwLzdbGmJyZger7N_-V8GX）
@@ -650,9 +653,6 @@
   - 「2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 — 2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 yano.co.jp https://www.yano.co.jp > market_reports」（https://www.yano.co.jp/market_reports/C68116800?srsltid=AYCX9vLL4xsQR4C3q47SyIKsslJlBknc9LGRtuXebVL7jmZHeqOoa8gI）
   - 「2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 — 2026 年版 定置用蓄電池 （ESS） 市場 の現状と将来展望 yano.co.jp https://www.yano.co.jp > market_reports」（https://www.yano.co.jp/market_reports/C68116800?srsltid=AYCX9vKTOisw12hYTkPEywt-GdMcBTIjOsRGqyW0SeIn11-pu7H4KMJ_）
   - 「数字は正直か――経産省 定置用 蓄電システム普及拡大検討会 ... — 数字は正直か――経産省 定置用 蓄電システム普及拡大検討会 ... 慧通信技術工業株式会社 https://www.ieee802.co.jp > articles > article-034-re-evalu...」（https://www.ieee802.co.jp/articles/article-034-re-evaluation-grid-scale-battery.php）
-  - 「世界の 定置用 蓄電システム市場 2026 -2030年予測 高成長 ... — 世界の 定置用 蓄電システム市場 2026 -2030年予測 高成長 ... エネがえる https://www.enegaeru.com > エネがえるAPI」（https://www.enegaeru.com/globalstationaryenergystoragesystemmarketforecast2026-2030）
-  - 「CATL社と 定置用蓄電池 の供給契約を締結 - ダイヘン — CATL社と 定置用蓄電池 の供給契約を締結 - ダイヘン 株式会社ダイヘン https://www.daihen.co.jp > newinfo_2025 > news_250806」（https://www.daihen.co.jp/newinfo_2025/news_250806.html）
-  - 「2024年度 定置用 蓄電システム普及拡大検討会の 結果 ... — 2024年度 定置用 蓄電システム普及拡大検討会の 結果 ... 経済産業省 PDF https://www.meti.go.jp > storage_system > pdf」（https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/2024_005_03_00.pdf）
 
 ## 軍用ドローン（military drone）
 - 文脈：5 防衛 ①小型無人航空機
@@ -662,6 +662,8 @@
   - 「Shutdown woes, Tricare open season and tips for avoiding scams | MOAA Headlines」（https://www.defensenews.com/global/asia-pacific/2026/06/19/japan-joins-the-global-craze-to-field-interceptor-drones/）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGKKZO92783770U5A121C2FF8000/）
 - 顧客（金を払う側）：
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
   - 「監修範囲：メーカー仕様、法令、数値、導入条件、出典の確認」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「国家間の関係悪化が、データ管理や部品供給への不信を強め、調達規制と自国産業の育成につながっています」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「国際関係・市場分断、DJIの調達制限に関する出典は同年10月8日に確認」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
@@ -675,9 +677,10 @@
   - 「米国：政府調達と民間利用に、異なるルールが重なる」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「国防総省のドローン調達・運用にはNDAA第848条、連邦機関や連邦資金を使う調達・運用にはAmerican Security Drone Act（ASDA）が関わります」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「山火事対応や捜索救助などには例外があり、対象外国企業かどうかを判断する制度です」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「10月13日施行予定の新規則も、掲載企業の部品が一つ入ればあらゆる機器を禁止するものではなく、対象機器・論理部品の条件や、既存の認証等に関する区別があります」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「防衛調達融資のSAFEは最大1,500億ユーロ」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
 - 顧客の顧客（発注元が求めること）：
+  - 「昨年までのJapan Droneにおいても、海外のドローンメーカーやコンポーネントサプライヤーの出展が見られたが、今年はウクライナの軍事ドローンメーカーであるGeneral Cherry社が出展していたほか、2025年10月に発足したLow Altitude Economy Partnership（LAEP）に加盟するベトナム企業4社が「ベトナムパビリオン」として出展」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
+  - 「最近、日本でも防衛省がドローンの導入をすすめているが、こうしたニーズを受けてのことと見られる」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
+  - 「CIRCの担当者は「来場者からは『これは（コンポーネント）すべてが台湾製か？ 中国製の部品は含まれていないか？』と聞かれることが多い」といい、「CIRCの製品は認証制度を踏まえてバッテリーなども含め、すべて台湾製」と説明していた」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
   - 「政府調達の制限、FCCの機器認証、関税」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「政府の調達方針、補助・起債の要件、国内生産支援」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「日本製・欧州製の新機種も、適用除外に当たらなければ認証を受けられません」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
@@ -690,26 +693,25 @@
   - 「日本の調達方針は、メーカーを問わず運用でできる対策も、情報の機微性に応じて求めています」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「官公庁・重要インフラ向けドローンの情報セキュリティ要件【2026年版】」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「米国の認証制限や関税も、機体・部品を供給する側の条件を変えています」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「「NDAA準拠」という表記だけで、政府による認証・審査済みとは判断できません」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「米国政府全体の「公認」や、FAAの安全認証ではありません」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「FCCの機器認証や、TAAの原産国ルールも、それぞれ別の基準です」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
 - 顧客の競合（奪いに来る側）：
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
+  - 「台湾のドローン産業は日本の調達をどう変える？ 試験候補地18か所と2,400億台湾ドルの対象」（https://skylinkjapan.com/blog/japan-defense-public-safety-uav-manufacturers-2026/）
+  - 「ロシアとの戦争で実戦投入されてきた無人機技術を、台湾有事など東アジアの抑止力強化に生かせると見込んでいるためです」（https://tokyonewsmedia.com/archives/24242）
+  - 「また、防衛装備の国産化と経済効果を重視する政府方針との整合性や、中国製部品への依存をどう減らすかといった供給網の安全保障も大きなテーマとなっています」（https://tokyonewsmedia.com/archives/24242）
+  - 「ドローンが「安価で大量に配備可能な新たな防衛プラットフォーム」として定着する中、日本とウクライナの協力が、アジアの安全保障環境と国内産業政策の双方にどう影響するのかが注目されています」（https://tokyonewsmedia.com/archives/24242）
+  - 「国内長期金利が30年ぶりの高水準となる3.075%へ急上昇 米国…」（https://tokyonewsmedia.com/archives/24242）
+  - 「ウクライナ・台湾・ベトナム企業などが出展 軍事用ドローンと民生用ドローンの展示動向をレポート - ドローンジャーナル」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
+  - 「ウクライナ・台湾・ベトナム企業などが出展 軍事用ドローンと民生用ドローンの展示動向をレポート」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
+  - 「特に今回はウクライナから軍事用ドローンメーカーであるGeneral Cherry社がブースを構えたほか、台湾のドローン関連企業の多くが、攻撃用ドローンなどやはり軍事用ドローンを展示」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
+  - 「また、台湾は「Taiwan Defense Industry Development Association（TW DIDA）」としてドローン関連企業が出展していた」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
+  - 「INSANIXは光ファイバーによる通信システムを搭載した攻撃用ドローンを展示する等、現在の台湾が置かれた情勢を受けて開発されたドローンを展示」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
+  - 「CIRCの担当者は「来場者からは『これは（コンポーネント）すべてが台湾製か？ 中国製の部品は含まれていないか？』と聞かれることが多い」といい、「CIRCの製品は認証制度を踏まえてバッテリーなども含め、すべて台湾製」と説明していた」（https://drone-journal.impress.co.jp/docs/event/1188711.html）
   - 「非中国製ドローンはなぜ求められる？DJI規制・NDAA・Blue UASと日米欧の動向」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「なぜ「非中国製ドローン」が求められるのか？｜米国・欧州・日本の動向と機体選定【2026年版】」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「なぜ「非中国製ドローン」が求められるのか？」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「｜米国・欧州・日本の動向と機体選定【2026年版】」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「中国製ドローンを避ける動きを理解する鍵は、米中対立です」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「中国製ドローンが敬遠される背景は、米中対立」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「米国・欧州・日本では、制限する対象が違う」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「私たちは、非中国製を求める動きの大きな背景をここに見ています」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「米国は2025年6月の大統領令で、民間利用の拡大、米国製機の優先調達、供給網の保護、軍への配備を一つの政策にまとめました」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「外務省の外交青書2026は、2025年11月以降、中国が日本への批判や威圧的措置を強めたと説明しています」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「中国商務部は2026年1月6日、日本の軍事利用者・軍事用途などへの軍民両用品の輸出を禁止し、その背景として日本側の台湾に関する発言を挙げました」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「民主主義国を中心とする米国側と、共産党が統治する中国を中心とする側」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「IMFも、米国寄り・中国寄りの国々の間で貿易が弱まる一方、両者をつなぐ非同盟国の役割を指摘しています」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「ことが、非中国製を求める動きの核心にあります」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「米国大統領令14307「Unleashing American Drone Dominance」（2025年6月6日、第7〜9節）」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
 - 自社の競合（商社・代理店・仲介）：
+  - 「グローバルインフォメーションは360iResearch (360iリサーチ)の日本における正規代理店です」（https://newscast.jp/smart/news/2579014）
+  - 「＜アジア最大の市場調査レポート販売代理店＞」（https://newscast.jp/smart/news/2579014）
   - 「カタログにない条件は、メーカーや国内代理店から書面で回答を得ておくと、更新計画を立てやすくなります」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「保守契約、メーカー・代理店の書面」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「案件で書面での回答が必要になりそうな場合は、早めにメーカーや国内代理店へ照会しておくと、入札や仕様確定の段階で慌てずに済みます」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
@@ -723,8 +725,6 @@
   - 「＜アジア最大の市場調査レポート販売代理店＞」（https://www.atpress.ne.jp/news/2579014）
   - 「Distributors, dealers, and drone service providers delivering platforms to end users and operating commercial drone services including inspection, agriculture, and logistics.」（https://www.imarcgroup.com/japan-drones-market）
   - 「記事が描いたのは、重工大手からドローン専業、さらにはIT企業や商社、造船会社までが、防衛向けの無人機に一斉に動き出した姿です」（https://note.com/hirokimiyano/n/nbe40e805c9ca）
-  - 「重工、電機、IT、商社、造船と、業種の壁を越えて参入が相次いでいます」（https://note.com/hirokimiyano/n/nbe40e805c9ca）
-  - 「商社は、海外メーカーと日本の官公庁や企業をつなぐ窓口として、防衛分野で長い経験を持っています」（https://note.com/hirokimiyano/n/nbe40e805c9ca）
 - 政治（法・予算・規制）：
   - 「非中国製ドローンはなぜ求められる？DJI規制・NDAA・Blue UASと日米欧の動向」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「国家間の関係悪化が、データ管理や部品供給への不信を強め、調達規制と自国産業の育成につながっています」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
@@ -742,22 +742,25 @@
   - 「そのうえで、政府調達や補助・起債、個別の仕様書が条件を加えます」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「政府が保有する機体に加え、業務委託先が使う機体も関わるため、民間企業も発注者の条件を確認する必要があります」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
 - 経済（規模・価格・為替）：
+  - 「日本では、防衛費の増額とともに無人機の大規模調達が進められており、政府は2026年度防衛予算案で、無人機活用に約2773億円を計上しました」（https://tokyonewsmedia.com/archives/24242）
+  - 「日本政府は、防衛費の過去最大水準となる約9兆0353億円の2026年度防衛予算案を決定し、そのうち自衛隊の防衛力整備費として約8兆8093億円を計上しました」（https://tokyonewsmedia.com/archives/24242）
+  - 「軍事用ドローン市場は、2032年までにCAGR9.95％で329億7,000万米ドル規模に拡大すると予測されています」（https://newscast.jp/smart/news/2579014）
+  - 「CAGR（%） 9.95%」（https://newscast.jp/smart/news/2579014）
+  - 「CAGRは9.95%です」（https://newscast.jp/smart/news/2579014）
+  - 「電気駆動型イオン除去モジュールの世界市場（2026年～2032年）、市場規模（標準EDIモジュール、高純度EDIモジュール）・分析レポートを発表」（https://newscast.jp/smart/news/2579014）
+  - 「自動車用チップ抵抗器の世界市場（2026年～2032年）、市場規模（厚膜チップ抵抗器、薄膜チップ抵抗器、合金チップ抵抗器）・分析レポートを発表」（https://newscast.jp/smart/news/2579014）
+  - 「新エネルギー乗用バスの世界市場（2026年～2032年）、市場規模（純電気バス、ハイブリッドバス）・分析レポートを発表」（https://www.atpress.ne.jp/news/2579014）
+  - 「包装用アルミニウムエアゾール缶の世界市場（2026年～2032年）、市場規模（200ml以下、200ml～500ml、500ml超）・分析レポートを発表」（https://www.atpress.ne.jp/news/2579014）
+  - 「約2兆円のペット市場に岡崎の中小企業が挑戦！」（https://www.atpress.ne.jp/news/2579014）
   - 「無人航空機は2025年12月に特定重要物資へ指定され、2025年度補正予算で139億円を計上」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「性能と価格を出発点に、セキュリティ、データ管理、サプライチェーン、自律性、長期供給、国内サポートを加えた8つの評価軸を示す、SkyLink Japanの機体選定の考え方」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「GAOの2024年報告では、米内務省が購入したドローンの平均単価は、2017〜2020年度の約2,600ドルから2023年度には1万5,000ドル超へ上昇しました（2023年ドル換算）」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「EU理事会「SAFE: Council adopts €150 billion boost for joint procurement on European security and defence」2025年5月27日」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「https://www.consilium.europa.eu/en/press/press-releases/2025/05/27/safe-council-adopts-150-billion-boost-for-joint-procurement-on-european-security-and-defence/」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「高市首相の｢ビジュアル支出576万円｣に批判殺到…選挙の追い風にもなった《見た…」（https://toyokeizai.net/articles/-/911296?display=b）
-  - 「⚫ 我が国は外国為替及び外国貿易法（外為法）に基づき、輸出管理等※３を実施」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
-  - 「年間賞金｢4800万円｣でもスマホなし､二段ベッド…大事故から復帰した49歳オ…」（https://toyokeizai.net/articles/-/911296?display=b）
-  - 「自民党の提言案｢第3子以降に1000万円支給｣に賛否…"子ども3人以上"と同居…」（https://toyokeizai.net/articles/-/911296?display=b）
-  - 「価格そのままで肉1.5倍､サラダバーは品数3倍に…｢あさくま｣が28年ぶりに売…」（https://toyokeizai.net/articles/-/911296?display=b）
-  - 「軍事用ドローン市場は、2032年までにCAGR9.95％で329億7,000万米ドル規模に拡大すると予測されています」（https://www.atpress.ne.jp/news/2579014）
-  - 「CAGR（%） 9.95%」（https://www.atpress.ne.jp/news/2579014）
-  - 「CAGRは9.95%です」（https://www.atpress.ne.jp/news/2579014）
-  - 「日経平均8万円も射程圏内へ！ 経済評論家・渡邉哲也が激動の2年間を読み解く」（https://www.atpress.ne.jp/news/2579014）
-  - 「ストレッチ天井の世界市場（2026年～2032年）、市場規模（PVCフィルム、ファブリック）・分析レポートを発表」（https://www.atpress.ne.jp/news/2579014）
 - 社会（人・担い手）：
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
+  - 「そして中国はドローンに限らず、ロボット産業全般において莫大な人材・コストを費やしています」（https://product.acsl.co.jp/useful/post-415/）
+  - 「日本では他国以上に少子高齢化の問題が進んでいることを背景に、災害救助やインフラ整備はもちろんのこと、農業や流通、サービス業などでのドローン活用が進められています」（https://product.acsl.co.jp/useful/post-415/）
   - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
   - 「障害者雇用ビジネス規制へ､厚労省が法改正･ガイドライン策定を検討､問われる業者…」（https://toyokeizai.net/articles/-/911296?display=b）
   - 「｢雇用支援ビジネスは本当に悪なのか｣利用企業と有識者､業者が激論､働く障害者の…」（https://toyokeizai.net/articles/-/911296?display=b）
@@ -770,10 +773,9 @@
   - 「無人機は、安全保障の道具であると同時に、人手不足への答えでもあるのです」（https://note.com/hirokimiyano/n/nbe40e805c9ca）
   - 「造船は、日本が設備と技能を国内に残している数少ない重工業分野です」（https://note.com/hirokimiyano/n/nbe40e805c9ca）
   - 「補助金や公募といった政策は動き出していますが、工場、人材、部品の供給網がそろうまでには時間がかかります」（https://note.com/hirokimiyano/n/nbe40e805c9ca）
-  - 「野尻湖畔のリゾート事業 後継者は幼少時から知るスキーヤー」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
-  - 「そのうえで今回特徴的なのは、その担い手の顔ぶれです」（https://innovatopia.jp/drones/drones-news/116189/）
-  - 「今回の件では、以前から存在する海外技術の導入経路に、楽天のように防衛を主業としてこなかった企業が新たな担い手として加わりました」（https://innovatopia.jp/drones/drones-news/116189/）
 - 技術（新しい技術・実証）：
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
   - 「CHCNAV AA6（AlphaAir 6）」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「CHCNAV AA10（AlphaAir 10）」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「CHCNAV AA15（AlphaAir 15）」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
@@ -787,8 +789,6 @@
   - 「使う側の条件が変わると、メーカーの投資先や製品開発も変わります」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「NEDO「安全安心なドローン基盤技術開発」事業原簿」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
   - 「設計・製造元と、ファームウェアの開発元」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「連邦官報「Federal Acquisition Regulation: Prohibition on Unmanned Aircraft Systems From Covered Foreign Entities」2024年11月12日」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
-  - 「https://www.federalregister.gov/documents/2024/11/12/2024-26061/federal-acquisition-regulation-prohibition-on-unmanned-aircraft-systems-from-covered-foreign」（https://skylinkjapan.com/blog/why-non-chinese-drones-us-europe-japan-2026/）
 - 検索結果の抜粋：
   - 「Effective 14 July 2026 , off-base drone (UAS) restriction ... — Effective 14 July 2026 , off-base drone (UAS) restriction ... Facebook https://www.facebook.com > cfayokosuka > posts > effect...」（https://www.facebook.com/cfayokosuka/posts/effective-14-july-2026-off-base-drone-uas-restriction-zones-expanded-from-300-me/1457902876367322/）
   - 「「小型無人機等飛行禁止法」 法改正 について｜ 2026 年3月24日 ... — 「小型無人機等飛行禁止法」 法改正 について｜ 2026 年3月24日 ... セイエン株式会社 https://innovatesurveying.com > 「小型無人機等飛行禁...」（https://innovatesurveying.com/%E3%80%8C%E5%B0%8F%E5%9E%8B%E7%84%A1%E4%BA%BA%E6%A9%9F%E7%AD%89%E9%A3%9B%E8%A1%8C%E7%A6%81%E6%AD%A2%E6%B3%95%E3%80%8D%E6%B3%95%E6%94%B9%E6%AD%A3%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C2026/）
@@ -809,70 +809,76 @@
 ## 艦艇（naval vessels）
 - 文脈：5 防衛 ②艦艇
 - 痛み・損（深さの印）：
+  - 「利益率18％、離職率6％とい…」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「「4年弱」の受注残が映すものは、好況ではなく「前提の脆さ」である」（https://note.com/deltacf/n/n600ad077278a）
+  - 「受注残の厚みは、市況が構造的に強いことの証明ではなく、地政学リスクという一時的な歪みに支えられている可能性がある」（https://note.com/deltacf/n/n600ad077278a）
+  - 「年間30隻規模で受注残4年弱という数字は、概算で百隻超の建造枠が埋まっていることを意味する」（https://note.com/deltacf/n/n600ad077278a）
+  - 「この見方は、現行の船型で受注残が積み上がっていることを踏まえれば妥当である」（https://note.com/deltacf/n/n600ad077278a）
+  - 「JMUの受注残は4年弱に達し、操業環境は確かに堅調である」（https://note.com/deltacf/n/n600ad077278a）
+  - 「受注残の数字は、過去の成果を示すにすぎない」（https://note.com/deltacf/n/n600ad077278a）
+  - 「他方で、職人不足や高齢化で技能継承が進まないほか、協力会社の廃業なども重なり、増産要請に人的・設備面で余力に乏しく、受注は堅調でも売上計上が進まない例もみられた」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「また、ティア2における倒産（経営破綻）のリスクが高まる「債務超過（自己資本がマイナス）」の割合は、サプライチェーン全体で2024年度に12.82％となった」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「日本の商船の受注残は2020年度、約20年ぶりの低水準に沈み、足元でも鋼材などコスト高に悩まされる」（https://www.nikkei.com/article/DGXZQOUC2959K0Z21C21A0000000/）
+  - 「足元では「艦艇事業の受注残は低調」（同）なだけに、今後の受注に向け今回の買収で競争力を保ちたい考えだ」（https://www.nikkei.com/article/DGXZQOUC2959K0Z21C21A0000000/）
+  - 「受注残高「51兆円」防衛の超ビッグ企業“政府の橋渡し役”のお仕事とは？ 日本が拡げるべき分野と「課題」を聞いた」（https://trafficnews.jp/post/717397）
   - 「舶用エンジン大手のジャパンエンジンコーポレーション（J-ENG）は、2026年4〜6月期の受注高が104億9,000万円（前年同期比22.9%増）、6月末の受注残高は375億6,000万円（同36.3%増）でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「厚板・舶用エンジン・船舶塗料など裾野の部材メーカーで受注・受注残の増加が数字として出ており、AIロボットや人材育成サービスなど造船所を直接の顧客としない分野にも事業機会が広がっています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「【不動産69社】倒産危険度ランキング2027最新版！大手デベロッパーも上位にランクイン、1位・2位は経営悪化で資金繰りに窮する」（https://diamond.jp/articles/-/110896）
-  - 「予測においては、追加予算は売上高を押し上げる前に受注残を増加させ、その影響は10年末まで米国の攻撃型潜水艦および弾道ミサイル潜水艦で最も大きい」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「米国のジョン・ルイス級補給艦と新型中型揚陸艦が受注残の中核を占める」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「世界の造船所は依然として受注残と労働力不足に悩まされており、造船能力の制約により、新しい商船や特殊船舶のタイムリーな納入が阻害されている」（https://straitsresearch.com/jp/report/marine-vessel-market）
-  - 「Skilled Labor Shortages」（https://www.nexdigm.com/market-research/report-store/japan-naval-vessels-market/）
-  - 「Skilled labor shortage and technical expertise gap」（https://www.nexdigm.com/market-research/report-store/japan-naval-vessels-market/）
-  - 「【化学15社】倒産危険度ランキング2027最新版！13位DIC、前回5位のUBEは何位に？」（https://diamond.jp/articles/-/110896）
-  - 「といった部分の整理） 、⑧乗組員の欠員への対策（補充）及び⑨他船への救助についても検討されて」（https://www.mod.go.jp/gsdf/tercom/img/file16.pdf）
-  - 「さらに、⑧乗組員の欠員への対策（補充）については、自衛隊の艦船の性質上、商船以上に即応態」（https://www.mod.go.jp/gsdf/tercom/img/file16.pdf）
-  - 「勢を高いレベルで維持する必要があり、極論で言えば、仮に乗組員全員が病気等で欠員になってもす」（https://www.mod.go.jp/gsdf/tercom/img/file16.pdf）
-  - 「昨年韓国の造船３社は１１００億ドルの受注残高を記録し４年分の工事量を確保しているが、慢性的な熟練人材不足問題は解決できていない」（https://japanese.joins.com/JArticle/328687?sectcode=320&servcode=300）
-  - 「3月末時点の受注残6隻を26年1月までに全て引き渡し、その後は、洋上風力発電向けを中心とする海洋構造物と関連船舶建造などに事業をシフトする」（https://hotservice.com.tw/ja/%E3%80%90%E4%BA%BA%E6%89%8B%E4%B8%8D%E8%B6%B3-%E9%99%B8%E3%83%BB%E6%B5%B7%E3%83%BB%E7%A9%BA-%E8%8D%92%E6%B3%A2%E3%81%AE%E5%85%88%E3%80%91-%EF%BC%884%EF%BC%89%E9%80%A0%E8%88%B9%E3%81%AE%E5%8D%94/）
-  - 「高付加価値船への移行により価格競争からは抜けつつあるが、受注残高は供給網の遅延リスクという不安要素を抱える」（https://merkmal-biz.jp/post/112064/2）
 - 顧客（金を払う側）：
-  - 「JFEエンジ、ごみ処理プラント受注で最高更新 縦割り打破で静脈メジャーへ」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
-  - 「豪州政府は5日、豪州海軍が導入を計画している新型艦について、日本が提案する三菱重工業の最新鋭「もがみ」型護衛艦（FFM）を基にした共同開発を採用すると発表した」（https://www.asahi.com/articles/AST8541VHT85UTFK00XM.html）
-  - 「ところが、人的基盤強化の入り口である自衛官の募集について見てみると、例えば自衛官候補生の採用者数は４年連続で計画を下回り」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「の募集に対し採用数が９４４名」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「これに極力歯止めをかけるために募集時の施策として、採用上限年齢の２７歳未満から３３歳未満への引上げ」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「（自衛官候補生及び一般曹候補生）、女性の採用比率拡大」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「、採用時身体検査基準（体重の上限）の緩和」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「ところで、上記の施策により人手不足の解消が図られる一方、採用上限年齢及び定年年齢の引上げが、強健な体力が要求される自衛官の体力及び健康面でマイナスに作用することは否めない」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「また、健康管理に関しては、法律に基づき４０歳以上の隊員を対象に生活習慣病の発症や重症化を予防するための特定健康診査と該当者に対する特定保健指導を実施しており、採用年齢及び定年年齢引上げが人的基盤強化の妨げにならないように配慮している」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「採用上限年齢の引上げは負の側面もあるが、多様な人材を採用できる利点も併せ持つため、多角的な分析による施策の検討を進めていく必要があるだろう」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「：REUTERS 2018/09/19 19:29「焦点：自衛隊に迫る「静かな有事」、少子化で採用難」」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「：防衛白書 平成30年版「資料60自衛官などの応募及び採用状況（平成29年度）」」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「：防衛白書 平成30年版「女性職員の活躍推進のための改革（３）女性職員の採用の拡大」」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「：産経新聞2018/10/8 05:00「自衛官採用、志願者の体重制限を緩和 BMI「28」→「30」 人材確保「急務」」」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「人事戦略と企業理念、連携に課題」（https://www.nikkei.com/article/DGKKZO96636330S6A600C2BZ0000/）
+  - 「中小企業経営者のための月刊誌「日経トップリーダー」の記者やベテランデスクが、関係…」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「西田精機が実現したSAPのERP導入・競争力強化の軌跡」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「安全リスクを抱える企業が取り組むべきAI活用 真のリスクを可視化し対策につなげる」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「⑴ 要望品調達等のための不実の変更工事指示書の発出 ........................ 20」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「ア 物品の調達・補給手続に関する原則とその問題点 ........................ 20」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「( イ) 総合調達 .......................................................... 20」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「( エ) Ｗｅｂ調達 ........................................................ 20」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑶ ＫＨＩ神戸造船工場修繕部における架空取引の背景の一つとなったこと ...... 26」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑷ 需給統制を困難にし、 調達された物品の保管 ・ 管理の状況も掌握が困難であること」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑸ 調達価格が割高になっている可能性があること ............................ 27」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「２ 工具類・部材、艦船用備品及び潜水艦乗組員の個人装備の調達・整備をめぐる問題」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑸ 正規の調達・補給手続が艦船乗組員の要望に応えていない可能性 ............ 51」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑶ いわゆる「一人発注・一人検収」構造の存在 .............................. 57」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「２ 潜水艦に係る備品等、個人装備等の整備・調達の改善 ........................ 65」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑷ 調達・補給手続の改善を含めた必要な補給品の提供 ........................ 67」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
 - 顧客の顧客（発注元が求めること）：
-  - 「風力補助推進・性能予測の蘭ソフト、NKの革新技術認証を取得」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「建造できる造船所はごく限られているため、納期は予算よりも生産能力に左右される」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「バージニア級潜水艦、DDG-51駆逐艦、ジョン・ルイス級補給艦の一括購入契約は、造船所に受注の見通しをもたらす一方、新規受注が売上高に転化する速度は、労働力とサプライヤーの供給能力によって制約される」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「購入者は艦艇の役割に応じてディーゼル、ガスタービン、電気推進の組み合わせを指定し、Rolls-Royce、MTU、General Electricなどのサプライヤーが主要造船所に多くのシステムを供給する」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「これにより艦艇1隻当たりのセンサー搭載額が増加し、Leonardo、Thales、Saabなどのサプライヤーに有利に働く」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「サプライヤーは通常、造船会社の下で業務を担う専門企業であり、受注は船体の建造スケジュールに沿って進む」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「ライフサイクル全体にわたる業務が購買判断にますます組み込まれており、新造艦事業での信頼性と改修対応力を兼ね備えたサプライヤーが最も有利な立場にある」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「競争力を左右するのは、原子力推進技術、確保可能な建造枠、納期遵守の実績、戦闘システムの統合能力、現地建造や技術移転に応じる姿勢である」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「このため、同計画が縮小された後も、米国での生産経験とサプライヤーとの関係を有し、将来の海軍需要を見据えてFREMM EVOを提案している」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「同社はオランダのサプライヤー網と連携して同国のOrka級潜水艦計画を主導しており、各国政府がますます求める産業提携の実践モデルを有する」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「ハードウェアOTPトークン認証：市場シェア分析、業界動向と統計、成長予測（2026～2031年）」（https://newscast.jp/news/6756490）
-  - 「①船舶建造体制の強靱化、②造船人材の確保・育成、③脱炭素化等を通じたゲームチェンジ、④安定的な需要の確保、⑤同志国・グローバルサウスとの連携です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「次世代の脱炭素燃料エンジン（アンモニア・水素）の実証運転に生産ラインの一部を割いた影響で、新造エンジンの売上高は同期40%減の28億円でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「防衛省が自衛隊員の人材確保策の立案を急いでいる」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
-  - 「同省が２月に設置した「防衛省・自衛隊の人的基盤の強化に関する有識者検討会」は今夏をめどに提言をまとめる見通しだ」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
+  - 「防衛省防衛監察本部は、 令和６年７月５日付け 「潜水艦修理契約における」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「）に基づいて行われる「制度調査」のうち、年度の計画外で、防衛省側による臨時調査の申」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「2 契約に関する行政文書は通常、当該契約が終了する日に係る特定日以後５年間保存することとされている（防衛省行」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「防衛装備庁から、防衛省の要請を受けて各社が実施した自社点検の結」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「防衛監察本部は、防衛監察の円滑かつ効率的な運営を図るため防衛省・」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「が可能であるものの、造船会社との関係では、防衛省との調達契約に附帯」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「できるにとどまる上、防衛省との契約関係がない相手方（典型的には、造」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「踏まえて修理契約の調達を要求し、 その実際の履行を監督する造修補給所の」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「づく計画整備に係る調達要求書（仕様書）の作成業務や、造修規則・会計」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「監督官は、担当する艦船が水上艦であれ潜水艦であれ、調達要求元とし」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑦ 定期検査の場合で、仕様書上、艦の性能試験が要求されているとき」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「には、検査の要求水準を満たしていることを明らかにするために、造」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「船会社側が、検査成績書（艦船部が仕様書で要求した事項）又は工事」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「報告書（武器部が仕様書で要求した事項）を作成するところ、監督官」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「）により、要望品の調達費用相当額が防衛省から造船会社」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「ホンダ失速が直撃、中国で苦境の日系部品各社 「とどまるも地獄、退くも地獄」」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
-  - 「中国サイバー攻撃は「未知の破壊力」 台湾グレーゾーン事態、危機が連鎖」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGKKZO96636330S6A600C2BZ0000/）
-  - 「金正恩氏、国賓初訪中で「中国最重視」鮮明 北朝鮮報道は米朝触れず」（https://www.asahi.com/articles/AST8541VHT85UTFK00XM.html）
-  - 「「知ったつもり」の米国 自由？豊か？日大芸術学部生が映画祭で問う」（https://www.asahi.com/articles/AST8541VHT85UTFK00XM.html）
-  - 「三井住友信託、欧州船舶金融の市場動向を解説、中期的にスプレッド上昇へ」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「10月の自動車輸出、11%増、北米・欧州向け大幅増」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「米国の人口、2026年に初の減少の可能性 移民規制強化で」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
-  - 「防衛白書、中国・ロシア「戦略的連携」に危機感 日本周辺で共同活動」（https://www.nikkei.com/article/DGKKZO96636330S6A600C2BZ0000/）
-  - 「ドローン部隊で潜水艦を探知 海上自衛隊、中国念頭に監視網を拡大」（https://www.nikkei.com/article/DGKKZO96636330S6A600C2BZ0000/）
-  - 「ホンダやデンソーが挑む「走行中給電」は日本の勝ち筋か EVの中国依存に風穴」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
-  - 「JR東日本、インド高速鉄道に新幹線「E5」譲渡へ インフラ輸出の決め手に」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
-  - 「レーダーに映りにくいステルス性能にも優れ、豪州の同盟国である米国製ミサイルなども搭載しやすい」（https://www.asahi.com/articles/AST8541VHT85UTFK00XM.html）
-  - 「海自とフィリピン軍が南シナ海で演習 記者が同乗、中国軍艦が接近」（https://www.asahi.com/articles/AST8541VHT85UTFK00XM.html）
+  - 「中国「台湾の平和統一」なら日本は？ 米軍の防衛ライン後退か」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「「正当かつプロフェッショナルな活動」防衛省が中国側に反論 「日本が挑発」受け入れず」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
+  - 「中国、日本など対象のビザ免除措置延長 28年末まで、仏独など49カ国対象 外務省発表」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
+  - 「維新新人vs離党届提出の現職、茨城県議選で競合 離反相次ぎ「茨城維新の会」年内解散へ」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
+  - 「米国の危機意識、欧州・インドの支援策、船主・オペレーターによる国内建造能力の維持要請が重なり、造船業の社会的評価は高まった」（https://note.com/deltacf/n/n600ad077278a）
+  - 「ただ、建造設備を含めて新設・更新費用は巨額で、サプライチェーンにおける中小企業の設備投資マインドをどのように上向かせるかが課題となる」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「実際に、LNG推進船をはじめ、アンモニアや水素、エタノールを動力源とした環境低負荷型船舶の需要が高まり、中国・韓国勢に押された「低価格競争」から脱却できる道筋も見えてきた」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「巨額の費用を要する設備更新に対して、サプライチェーンの中小企業の投資マインドをいかに上向かせるかがポイントとなるだろう」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「帝国データバンクが特許を取得した「個別企業間の全取引シェアを推計するモデル」を用いて、任意の頂点企業における商流上（サプライチェーン）の傘下企業や取引企業において、各社の売上高が頂点企業にどの程度依存しているかを算出（特許取得済）したデータの総称」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「報道によると、現在候補に挙がっているのは、オーストラリアが次期汎用フリゲートとして採用を決定している日本の新型FFM（もがみ型能力向上型）、2024年から運用が開始されている韓国の忠南（チョンナム）級フリゲート、そしてインドネシア海軍向けの建造計画が進められているトルコのイスタンブール級ミサイルフリゲートの3艦級となっているようです」（https://trafficnews.jp/post/705464）
+  - 「ヘグセス米国防長官の後任相談か トランプ氏、与野党反発で」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
+  - 「米国連邦高裁、元少佐の銃殺刑認める 基地乱射で13人殺害」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
+  - 「商船の分野で日米は中国や韓国に押されていますが、このUSVでの協業には、軍事的な目的だけではなく、産業面でも新しい相乗効果を期待できる可能性を秘めていると筆者は思います」（https://www.thenews.ne.jp/detail/3756096/）
+  - 「韓国造船所は2024年、米海軍艦艇の建造とMRO（メンテナンス・修理・オーバーホール）事業で協力準備を具体化させることに成功した」（https://www.jmd.co.jp/article.php?no=303463）
 - 自社の競合（商社・代理店・仲介）：
+  - 「「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「利及び両社が二次下請業者に支払ったマージンが含まれている（その合」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「商社・海運は、共通購買で調達価格が下がる効果を、船価交渉や長期傭船計画に織り込む視点を持つべきである」（https://note.com/deltacf/n/n600ad077278a）
+  - 「1）船舶代理店事業（海軍関連）」（https://yahata-marine.com/service/）
+  - 「Commissioned Research :」（https://newscast.jp/smart/news/7626300）
+  - 「https://www.reportocean.co.jp/commissioned-research-services」（https://newscast.jp/smart/news/7626300）
   - 「グローバルインフォメーションはTechNavio（テクナビオ）の日本における正規代理店です」（https://newscast.jp/news/6756490）
   - 「＜アジア最大の市場調査レポート販売代理店＞」（https://newscast.jp/news/6756490）
   - 「ふるさと納税、手数料が高すぎる？仲介サイトは「もうけすぎ」か…1兆3000億円市場、政府は規制検討に着手」（https://jbpress.ismedia.jp/articles/-/47563?page=3）
@@ -882,77 +888,72 @@
   - 「https://www.reportocean.co.jp/commissioned-research-services」（https://newscast.jp/news/7626300）
   - 「A社が、逆に日本の重工業企業や商社から出資を受け、又は買収される場合はどうでしょうか」（https://innovationlaw.jp/japan-defense-export-reform/）
   - 「、制度上の障害が緩和されたことで、日本の重工業企業や商社が、海外の防衛テック企業への出資や買収の担い手になりやすくなる可能性があります」（https://innovationlaw.jp/japan-defense-export-reform/）
-  - 「日本企業との関係づくりの例としては、Andurilが、日本法人の設立に先立つ2023年5月、日本の商社3社と覚書を締結したと発表しています」（https://innovationlaw.jp/japan-defense-export-reform/）
-  - 「覚書の相手方は、住友商事グループの住商エアロシステム、伊藤忠商事と、社名を公表していない商社1社である」（https://innovationlaw.jp/japan-defense-export-reform/）
-  - 「· Commissioned at Kure, tenth Mogami-class multi-mission stealth frigate.」（https://www.globalmilitary.net/navies/jpn/）
-  - 「· Commissioned at MHI Nagasaki Shipyard; ninth Mogami-class (30FFM) multirole frigate, among the first with Mk-41 VLS fitted from keel.」（https://www.globalmilitary.net/navies/jpn/）
-  - 「· Decommissioned at Maizuru after 38 years, first of the eight Asagiri-class destroyers to retire.」（https://www.globalmilitary.net/navies/jpn/）
-  - 「· Decommissioned at Yokosuka after 40 years, replaced by the new research ship Akashi.」（https://www.globalmilitary.net/navies/jpn/）
 - 政治（法・予算・規制）：
-  - 「米国の人口、2026年に初の減少の可能性 移民規制強化で」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
-  - 「坂東眞理子基金「第19回昭和女子大学女性文化研究賞」募集開始 男女共同参画や女性文化研究に寄与する2026年刊行書を顕彰」（https://www.atpress.ne.jp/news/9465387）
-  - 「需要を左右しているのは、海軍力の拡大を計画段階から契約段階へと移した各国政府である」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「最も複雑な艦艇を建造する造船所は数が限られ、その多くがほぼフル稼働しているため、予算規模と同様に納入ペースも重要である」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「この水準への到達を左右するのは、新たな予算発表よりも造船所が納入ペースを維持できるかどうかである」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「同盟国の再軍備や潜水艦・フリゲート艦計画が受注を押し上げる一方、造船所の人手不足や納入の遅れにより、売上高の計上は予算から想定される時期より後ろ倒しになっている」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「予算の伸びが2027年以降も続けば需要は2030年代まで拡大する一方、主要なNATO加盟国が予算を削減すれば、発注は先送りされる」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「Mitsubishi Heavy Industries, Ltd. “Australian Government Concludes Contract with MHI for Joint Development and Production of Australia's New General-Purpose Frigates.” mhi.com」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「欧州の予算が造船会社にとって重要なのは、明確な生産能力不足を背景に予算が投入されているためである」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「バルト海、北海、地中海周辺の各国政府は、艦隊への投資が長期間低迷した後、数十年前に就役したフリゲート艦や潜水艦の更新を進めている」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「オーストラリアとの契約では、最初の艦艇は三菱重工業の長崎造船所で建造され、その後の艦艇は政府の継続的な造船政策に沿って西オーストラリア州に移される」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「日本にとっては、輸出規制緩和後初となる本格的なフリゲート輸出であり、オーストラリアにとっては、長期にわたる開発計画を成熟した設計で置き換えるものとなる」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「U.S. Government Accountability Office. “Navy and Coast Guard Shipbuilding: A Disciplined, Strategy-Driven Approach Is Needed to Achieve Ambitious Goals (GAO-26-109068).” gao.gov」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「鋳物、バルブ、鍛造品の供給業者の生産量が年間の潜水艦納入数の上限となっているため、予算が増えても艦体の増産にはすぐにつながらない」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
-  - 「予測期間の初期に予算計上されていた収益の発生は後ろ倒しとなり、Electric BoatとNewport News Shipbuildingはともに、限られた熟練技能者をコロンビア級と攻撃型潜水艦のどちらの作業に充てるか選択を迫られる」（https://www.gminsights.com/ja/industry-analysis/naval-vessels-market）
+  - 「⑸ 予算の配分・執行計画 .................................................. 75」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「衛隊員倫理法 （平成11 年法律第 130 号） 及び自衛隊員倫理規程 （平成12 年」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「ＫＨＩが弁護士法人北浜法律事務所に委託して設置した特別調査委員」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「に基づいて行ったが、 そこで最も有力な認定根拠となり得るのは、不正加」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「② 艦船側が前記①のとおり列挙した要修理箇所について、予算執行上」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「る下見積を徴し、予算の上限との関係で当該の定年検で実施すべき工」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「10 ただし、期間の経過に伴う証拠資料の散逸等が理由で、詳細かつ客観的な事実認定には至らなかったものの、ＭＨＩ」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「区別することが困難であるところ（中間報告第３・７⑸参照）、本報告書では、物品の性状から客観的に私物と認定で」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「体的に特定する形で認定するには至らなかった」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「得可能であり、潜水艦乗組員は、常時、管制額（与えられた予算）の」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「係で変更工事の手続を履践する暇がないか、又は当該艦の修理予算の残」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「また、後者の予算と」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「選択したことは、少なくとも、予算執行職員の職務上の注意義務に反する」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「船修理契約のために監督官が確保した予算の枠内に収まらなくなったり」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「る予算が不足するために、③監督官が工担に対し、Ｂ艦の修理契約で代」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
 - 経済（規模・価格・為替）：
-  - 「地銀の船舶融資、残高伸びず、売船圧力と為替影響で、28年度以降は増加へ」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「三井海洋開発、自己株式を82億円取得」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...」（https://www.dreamnews.jp/press/0000362503）
-  - 「溶岩石（溶岩石）の世界市場（2026年～2032年）、市場規模（砕いた溶岩、研磨された溶岩、その他）・分析レポートを発表」（https://www.atpress.ne.jp/news/9465387）
-  - 「日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファブへの投資が巨大なビジネス機会を創出」（https://www.dreamnews.jp/press/0000361813）
-  - 「日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...」（https://www.dreamnews.jp/press/0000361813）
-  - 「世界の海軍艦艇市場は、2025年から2030年にかけて242億3,200万米ドルの成長が見込まれており、予測期間中のCAGRは6.3％と予測されています」（https://newscast.jp/news/6756490）
-  - 「本報告書では、世界の海軍艦艇市場に関する包括的な分析、市場規模と予測、動向、成長要因、課題に加え、約25社のベンダー分析を提供しております」（https://newscast.jp/news/6756490）
-  - 「前年比2026年 5.9％」（https://newscast.jp/news/6756490）
-  - 「CAGR 6.3%」（https://newscast.jp/news/6756490）
-  - 「第4章 市場規模」（https://newscast.jp/news/6756490）
-  - 「第5章 市場規模実績」（https://newscast.jp/news/6756490）
-  - 「高電圧ケーブル絶縁コンパウンドの世界市場（2026年～2032年）、市場規模（高電圧（110～220kV）、超高電圧（220kV以上））・分析レポートを発表」（https://newscast.jp/news/6756490）
-  - 「トウモロコシ胚芽の世界市場（2026年～2032年）、市場規模（一般、有機）・分析レポートを発表」（https://newscast.jp/news/6756490）
-  - 「オンライン監視用赤外線サーマルイメージャーの世界市場（2026年～2032年）、市場規模（短波、中波、長波）・分析レポートを発表」（https://newscast.jp/news/6756490）
+  - 「⑸ 調達価格が割高になっている可能性があること ............................ 27」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑵ 価格形成が実際の原価と乖離し、かつ、交渉性も欠如していたこと .......... 59」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「５ 仕様書、価格形成手法及び契約方法の見直し ................................ 70」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑵ 変更契約に係る価格形成の適正化 ........................................ 71」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「⑶ 契約方法及び価格形成と検査・修理の実情との整合 ........................ 71」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「受領した私物の金額は、一人当たりおおむね数万円ないし 10 万円程」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「度であったが、中には、合計で約 50 万円相当12の私物を受領していた者」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「12 いずれも、ＫＨＩの工担らから依頼を受けたＡ社が物品を手配しているところ、価格に関しては、証憑類によりＡ社」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「令和６年２月から試行されている手続で購入単価５万円以内の消耗」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「立民・村田享子参院議員側、出身労連に政治資金 動画作成費180万円、政策秘書が兼職」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
+  - 「第3子以降1000万円給付の自民案 下村氏、児童手当月額5万円への拡充も「選択肢」」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
+  - 「主要造船のサプライチェーン 全国1.8万社 取引規模は3兆円 受注「倍増」で1万人超の人手不足、試算生産性向上が課題に | 株式会社帝国データバンクのプレスリリース」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「主要造船のサプライチェーン 全国1.8万社 取引規模は3兆円 受注「倍増」で1�万人超の人手不足、試算生産性向上が課題に」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「造船サプライチェーンを構築する企業は全国に1万8766社判明し、年間最大3兆3335億円規模の取引が、造船サプライチェーン内で発生していることが判明した」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「頂点の造船12社の単純売上高合計約3兆円と合わせると、総額6兆円規模の産業となる」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
 - 社会（人・担い手）：
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGKKZO96636330S6A600C2BZ0000/）
-  - 「尾道の造船系16社が連携、市に産業計画策定を要望、人材育成やインフラ支援など」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
-  - 「日本教育クリエイト、特定技能(介護分野)人材を」（https://www.atpress.ne.jp/news/9465387）
-  - 「日本企業にとって、これは従来型の輸出を超えた新たなビジネスモデルにつながる可能性があり、合弁事業、エンジニアリング提携、ライセンス生産、現地造船所との協力、人材育成、技術移転契約などが含まれます」（https://www.dreamnews.jp/press/0000361813）
-  - 「防衛省が自衛隊員の人材確保策の立案を急いでいる」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
-  - 「だが、複数の関係者によると、数カ月に及ぶ航海が忌避されることから艦艇乗員の希望者は少なく、慢性的な人手不足の傾向にある」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
-  - 「ところで、上記の施策により人手不足の解消が図られる一方、採用上限年齢及び定年年齢の引上げが、強健な体力が要求される自衛官の体力及び健康面でマイナスに作用することは否めない」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「強健な体力は、適正な体力把握及び健康管理が重要であり、体力把握に関しては例えば、隊員の高齢化等を踏まえ、年に一回以上実施する体力測定をより科学的・合理的な方法へ見直すなど充実を図る必要があるかもしれない」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「採用上限年齢の引上げは負の側面もあるが、多様な人材を採用できる利点も併せ持つため、多角的な分析による施策の検討を進めていく必要があるだろう」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「：REUTERS 2018/09/19 19:29「焦点：自衛隊に迫る「静かな有事」、少子化で採用難」」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「：産経新聞2018/10/8 05:00「自衛官採用、志願者の体重制限を緩和 BMI「28」→「30」 人材確保「急務」」」（https://www.mod.go.jp/msdf/navcol/index.html?c=columns&id=133）
-  - 「マンション再考！ 金利上昇に人手不足、激変時代の見直し術」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
-  - 「毎年恒例の自衛隊「観閲式」中止へ 背景には深刻な人手不足」（https://www.asahi.com/articles/AST8541VHT85UTFK00XM.html）
-  - 「「人手不足」が追い風 200人の人員削減も」（https://www.asahi.com/articles/AST8541VHT85UTFK00XM.html）
+  - 「「最上義光像」を鋳造、山形鋳物の老舗が破産 消えゆく伝統工芸の担い手」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「の人手不足を理由に、 約１か月弱かけて、 電池室の清掃及び主蓄電池冷却」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「主要造船のサプライチェーン 全国1.8万社 取引規模は3兆円 受注「倍増」で1万人超の人手不足、試算生産性向上が課題に | 株式会社帝国データバンクのプレスリリース」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「主要造船のサプライチェーン 全国1.8万社 取引規模は3兆円 受注「倍増」で1�万人超の人手不足、試算生産性向上が課題に」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「官民ともに船舶受注の拡大が見込める点は追い風となるが、建造現場での「人手不足」を補う生産性向上が課題」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「他方で、職人不足や高齢化で技能継承が進まないほか、協力会社の廃業なども重なり、増産要請に人的・設備面で余力に乏しく、受注は堅調でも売上計上が進まない例もみられた」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「次世代燃料船などの技術開発や、設備投資、人材育成を重点的に支援する方針で、官民で1兆円規模の投資を行う計画も判明している」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「他方で、造船のサプライチェーン企業からは人手不足や職人の高齢化などに直面しており、設備更新による生産効率化などの対応に迫られている」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「なお、少子高齢化が今後も進み、就業者を確保できないことで現状より従業員数が1割減少した状態では、最大で計1.7万人が不足する試算となった」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「いずれの計画内容も、全国平均の水準を上回っており、老朽化した設備の更新や人手不足に対応した省人化投資といった需要は引き続き大きい様子がみられた」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「他方で、職人の不足や高齢化による技能継承の遅れ、設備投資への消極的な姿勢が造船サプライチェ―ンの成長を阻害するリスク要因となる可能性もある」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「近年は防衛・沿岸警備向け各種艦艇の修繕需要も旺盛となるなか、ドック等の設備を有する地域では「人手不足が顕著」という指摘はサプライヤーからも多く、今後は案件増に耐えうるだけの受注能力をそろえることができるかが焦点となる」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「昨今では少子高齢化で従業員の増加が難しいなか、受注増に対応するためには大幅な生産性向上を実現する設備投資が課題となる」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUA050990V00C25A8000000/）
 - 技術（新しい技術・実証）：
-  - 「NECのAI組織改革！人間はゴールを決めることに集中」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
-  - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発」（https://www.nikkei.com/article/DGKKZO96636330S6A600C2BZ0000/）
-  - 「東京海上日動、第30回石油・天然ガス開発セミナー、保険市場動向・新たなリスク解説」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「三井海洋開発、自己株式を82億円取得」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「舶用機関ライセンサー、主機関を軸に船舶全体の省エネ追求、技術開発の幅広げる」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「風力補助推進・性能予測の蘭ソフト、NKの革新技術認証を取得」（https://www.kaijipress.com/news/shipbuilding/2026/05/201750/）
-  - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
-  - 「日本の先端パッケージング装置市場：AI半導体ブーム、HBM製造、ハイブリッドボンディングへの投資が巨大なビジネス機会を創出」（https://www.dreamnews.jp/press/0000362503）
-  - 「日本の炭化ケイ素（SiC）パワーデバイス市場：EV、AIデータセンター、産業用パワーエレクトロニクス分野の需要が巨大なビジネス機会を創出」（https://www.dreamnews.jp/press/0000362503）
-  - 「日本のデータセンター向け液浸冷却液市場：AIデータセンターの拡大と高性能誘電性冷却液の需要増加が大きなビジネス機会を創出」（https://www.dreamnews.jp/press/0000362503）
-  - 「日本の人工知能（AI）データセンター向け電源市場：AIインフラブーム、400MW規模のデータセンタープロジェクト、電力設備需要の拡大が大きな事業機会を創出」（https://www.dreamnews.jp/press/0000362503）
-  - 「日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...」（https://www.dreamnews.jp/press/0000362503）
-  - 「日本の活性炭市場：AIデータセンター、半導体製造、高度水処理が収益性...」（https://www.dreamnews.jp/press/0000362503）
-  - 「＜独自＞政府、規制改革で弁理士の業務範囲見直しに着手へ AIサービスとの線引き明確化」（https://www.sankei.com/article/20230509-URHHFHHIHBLAZATECSJWFMHF2Q/）
-  - 「徹底予測2027 AI・金利・サイバー… …」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「DSS Sustainable Solutions Japan」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「安全リスクを抱える企業が取り組むべきAI活用 真のリスクを可視化し対策につなげる」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「富士通に訊く 因果AIで拓く新たな意思決定のかたちとは？」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「2027年に注目の女性リーダー7人 政治、AI、医療、教育の最前線から」（https://business.nikkei.com/atcl/gen/19/00800/060400025/）
+  - 「システム開発隊（艦艇装備幹部の総員及び監督官・検査官を経験した海」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「曹士）、技術評価開発隊（艦艇装備幹部の総員及び監督官・検査官を経」（https://www.mod.go.jp/igo/inspection/pdf/special_kannsatukekka_houkokusyo.pdf）
+  - 「次世代燃料船などの技術開発や、設備投資、人材育成を重点的に支援する方針で、官民で1兆円規模の投資を行う計画も判明している」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「帝国データバンクが特許を取得した「個別企業間の全取引シェアを推計するモデル」を用いて、任意の頂点企業における商流上（サプライチェーン）の傘下企業や取引企業において、各社の売上高が頂点企業にどの程度依存しているかを算出（特許取得済）したデータの総称」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「アメリカの次世代フリゲートとして、日本の「もがみ」型護衛艦が候補の一つとなっていることが、2026年9月2日、アメリカ海軍協会の公式メディアである「USNI News」の報道で明らかになりました」（https://trafficnews.jp/post/705464）
+  - 「今回の案は、国際的な建艦競争を背景に、トランプ政権が艦隊を迅速に拡大しようとしていることを受けたもので、最大2隻を開発国の造船所で建造した後、アメリカ国内の造船所へ建造を移行する案が含まれる可能性があるとのことです」（https://trafficnews.jp/post/705464）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOGN0938M0Z00C26A9000000/）
+  - 「陸海空三自衛隊の合同部隊である「自衛隊海上輸送群」が2026年10月現在運用する、にほんばれ型輸送艦3隻とようこう型輸送艦1隻は、いずれも内海造船が開発と建造を行いました」（https://www.thenews.ne.jp/detail/3756096/）
+  - 「尾道造船が手掛けるUSVは、アメリカのスタートアップ企業である「ブルワーク・ダイナミクス」が開発する無人揚陸艇「Caravel」シリーズです」（https://www.thenews.ne.jp/detail/3756096/）
+  - 「ブルワーク社はすでにアメリカで全長15フィート（約5m）の試作機を用い、無人航行やビーチへの上陸・荷下ろし・離岸の一連の流れを、人的介入なしで実証したとしています」（https://www.thenews.ne.jp/detail/3756096/）
 - 検索結果の抜粋：
+  - 「オーストラリアと 日本 、70億ドルの軍艦取引 開始 契約に調印 — オーストラリアと 日本 、70億ドルの軍艦取引 開始 契約に調印 アラブニュース https://www.arabnews.jp > 日本」（https://www.arabnews.jp/japan/%E3%82%AA%E3%83%BC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%AA%E3%82%A2%E3%81%A8%E6%97%A5%E6%9C%AC70%E5%84%84%E3%83%89%E3%83%AB%E3%81%AE%E8%BB%8D%E8%89%A6%E5%8F%96%E5%BC%95%E9%96%8B%E5%A7%8B%E5%A5%91%E7%B4%84%E3%81%AB%E8%AA%BF%E5%8D%B0-174774）
   - 「世界の海軍 艦艇市場2026 -2030年 - Newscast.jp — 世界の海軍 艦艇市場2026 -2030年 - Newscast.jp Newscast.jp https://newscast.jp > ... > 世界の海軍艦艇市場2026-2030年」（https://newscast.jp/news/6756490）
   - 「オリジナル フレーム切手セット「自衛隊観艦式2019年 艦艇 編 ... — オリジナル フレーム切手セット「自衛隊観艦式2019年 艦艇 編 ... 郵便局 https://www.post.japanpost.jp > pressrelease > 05_skanto」（https://www.post.japanpost.jp/notification/pressrelease/2019/05_skanto/1001_01.html）
   - 「2026 年度の海軍 予算 では、19隻の軍艦の購入が求められてい ... — 2026 年度の海軍 予算 では、19隻の軍艦の購入が求められてい ... Reddit https://www.reddit.com > navy > comments > navy_budg...」（https://www.reddit.com/r/navy/comments/1llidne/navy_budget_for_fiscal_2026_calls_for_purchase_of/?tl=ja）
@@ -967,154 +968,153 @@
   - 「艦艇・特殊機械事業におけるDX推進への挑戦,三菱重工技報 Vol.63 No.3... — た最新設備・技術の導入や業務のデジタル化推進は必須となっている。艦艇・特殊機械事業部においては,水上艦,潜水艦,特殊機械,海洋無人機など多様な装備品を長崎,神戸,横浜,玉野の複数拠点にて生産しており,各拠点での生産効率化に向けたデジタル化 ...」（https://www.mhi.com/jp/technology/review/sites/g/files/jwhtju2326/files/2026-07/633100.pdf）
   - 「Japan Naval Vessels Market Growth and Tread — Jul 22, 2026 · Gives an in-depth analysis of the impact of trends in naval fleet modernization, defense budget expansion, and development in maritime combat systems on the Japan Naval Vessels Market growth.」（https://www.decisionsadvisors.com/insights/japan-naval-vessels-market）
   - 「U.S. Eyes Warships from Japanese and South Korean Shipyards — Jun 4, 2026 · The United States may be on the verge of an unprecedented step: procuring major naval vessels from allied shipbuilders in Japan and South Korea to help address growing capacity constraints in the U.S. naval industrial base.」（https://www.navalnews.com/naval-news/2026/06/u-s-eyes-warships-from-japanese-and-south-korean-shipyards/）
-  - 「これだけ知っておけば大丈夫！ 日本 海軍 艦艇 10の基本 — これだけ知っておけば大丈夫！ 日本 海軍 艦艇 10の基本 WEB歴史街道 https://rekishikaido.php.co.jp > detail」（https://rekishikaido.php.co.jp/detail/2422）
 
 ## 防衛装備品（defense equipment）
 - 文脈：5 防衛 ③デュアルユース
 - 痛み・損（深さの印）：
+  - 「機械受注の受注残高が＋16.5兆円 背景に防衛力の強化？ | TBS CROSS DIG with Bloomberg」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「機械受注の受注残高が＋16.5兆円 背景に防衛力の強化？」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「機械受注全体の受注残高の増加に防衛力強化も寄与している可能性」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「一方、そうした計画に見合うだけの設備投資（機械投資や建設投資など）の実績が十分に表れてきていないことも指摘されており、機械受注統計においても、機械投資における進捗の遅れが、受注残高の積み上がりとして表れている可能性があるとされている」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「民需や官公需等を含めた機械受注全体の受注残高を見ると、2022年以降に急速に上昇しており、2021年に30.7兆円だったものが、2025年には47.2兆円と、2021年対比で＋16.5兆円も増加している」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「それによって受注残高が急速に増加していると考えられる」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「また、近年の物価上昇により、受注単価自体が上昇している影響もあるが、日本銀行の「最終需要・中間需要物価指数」における資本財（国内品）をデフレーターとして受注残高を実質化してみても、やはりその伸びは急速である」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「この点、受注残高と販売額については、需要者別には調査されていないため、官公需の影響は直接には分からないものの、受注残高を機種別に見ると、2021年から2025年にかけて受注残高が大きく増加した上位3位は、電子・通信機械（＋4.3兆円）、船舶（＋3.4兆円）、航空機（＋3.1兆円）となっている」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「先述のとおり、防衛装備品は国債負担行為の仕組みを使って複数年契約で発注・納品されるものも多く、航空機などが受注残高の増加に影響している可能性がある」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「機械受注全体に占める規模感を見ても、2023年度以降の防衛力強化の取組が、全体の受注残高増加に寄与している可能性は十分あると考えられる」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「また、前掲の図3が示しているように、1兆円を超えるような規模の受注が年度末に集中しているのは、執行面で発注時期の平準化が十分でない状況を窺わせ、そのことも受注残高の増加につながっている可能性が考えられる」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「本調査では、記録的な受注残高を抱える同産業が直面する深刻な人材不足の原因を分析するとともに、世界的なトレンドと日本市場特有の傾向を浮き彫りにしています」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「従業員の75%以上が新たな機会にオープンである中、離職を防ぐためには「競争力のある報酬」と「柔軟な働き方」の拡充が不可欠です」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「シンフォニア5連騰で28%高、終値は上方修正前日を20円下回る──半導体向けのクリーン搬送受注は2.1倍、全社受注残は1,828億円」（https://note.com/tag/%E9%98%B2%E8%A1%9B%E8%A3%85%E5%82%99%E5%93%81）
   - 「・受注残は2026年3月末時点で6.25兆円で、前年度末比15%増です」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「三菱重工業、川崎重工業、IHIの受注残は6兆円を超えています」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・重工3社の防衛の売上と受注残が過去最高を更新する」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「受注残が6兆円を超えています」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「機械の受注残50兆円超、問われる供給力 積極財政に壁」（https://www.nikkei.com/article/DGXZQOUA118KK0R10C26A5000000/）
-  - 「【株価変動が未来を語る！】三菱重工業【国家安全保障とインフラ/AI電力需要とガスタービン/受注残と安定収益モデル/業績修正と市場心理/シナリオ分析と投資シグナル】」（https://note.com/tag/%E9%98%B2%E8%A1%9B%E8%A3%85%E5%82%99%E5%93%81%E8%BC%B8%E5%87%BA）
-  - 「この「装備品の長寿命」と「部品のライフタイムサイクル」の圧倒的な非対称性により、まだ十分に使えるはずの装備品が、「直したくても、世界中どこを探しても交換部品が生産されていない」という、防衛組織のコントロールを超えた稼働停止リスクに直面し続けることになります」（https://madehere.co.jp/insight/dmsms-jsdf）
-  - 「当該企業が廃業・撤退した場合、代替供給源が存在しないまま部品が市場から消滅します」（https://madehere.co.jp/insight/dmsms-jsdf）
-  - 「目下、需要が急拡大する一方で、一時期の防衛事業の低迷等も背景に、熟練技能を有する技術者の離職が進み、人材不足に直面している」（https://www.keidanren.or.jp/policy/2026/026_honbun.html）
-  - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUA240HP0U6A820C2000000/）
-  - 「重工3社の防衛事業、受注残15%増の6兆円 5類型撤廃で積み増しへ」（https://www.nikkei.com/article/DGXZQOUA152T50V10C26A5000000/）
-  - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUA152T50V10C26A5000000/）
-  - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/topics/22A00456）
-  - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUA170ZV0X10C26A4000000/）
-  - 「重工3社の受注残高の推移です」（https://note.com/tatsuya_sabato/n/nddfeaa9f5333）
 - 顧客（金を払う側）：
-  - 「防衛装備の発注、最大8割減の方針 防衛費を抑える前に考えるべき日本の継戦能力と国内サプライチェーン|セキュリティ対策Lab」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛装備の発注、最大8割減の方針 防衛費を抑える前に考えるべき日本の継戦能力と国内サプライチェーン」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「2026年11月24日、時事通信は、安全保障関連3文書の改定に向けた防衛費の調整を受け、防衛省が装備品メーカーに概算要求を大幅に下回る予算枠を伝え、一部企業には最大80％の減額方針が示されたと報じました」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「こうした状況で、政府が防衛産業に生産能力の拡大を促しながら、その後に大幅な発注縮小を示すことは妥当なのでしょうか」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「政府が示すべきは長期的な調達の見通しと産業基盤を守る方針」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「時事通信によると、日本防衛装備工業会は会員企業への聞き取り結果を11月24日に国会内で開かれた日本維新の会の安全保障調査会で示しました」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「同工業会の調査では、防衛省が11月第1週に予算減を見込んだ生産計画の見直しを企業に求めていたとされています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「一部企業で最大80％の減額方針と報道」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「財務省側の案は現行計画の43兆円を名目上は上回りますが、既に契約した装備品の支払い、物価上昇や円安による調達費の増加を考慮すると、新たな装備取得や生産能力の拡充に充てられる余力がどの程度残るかは別の問題です」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「長期にわたる危機に備えるという観点では、平時の在庫だけでなく、必要な物資を継続的に調達できる産業基盤を維持する必要があります」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「これは単なる企業支援ではなく、防衛政策そのものです」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛省の令和8年版防衛白書によれば、日本の防衛生産は国営工場ではなく、民間の大企業と多数の中小サプライヤーに大きく依存しています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「装備品に関わる企業数は、戦車や戦闘機でそれぞれ1,000社以上、護衛艦で8,000社以上とも指摘されています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「装備品の製造には、特殊な加工技術、厳格な品質管理、長期的な技術継承、機密情報の保護などが伴い受注が縮小すれば、設備投資や人材育成への支出を維持できなくなる企業も出てきます」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「発注減少による影響は、最終製品を製造する企業だけではありません」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「防衛費圧縮 企業に伝達 試算から大幅減 業界反発 | 沖縄タイムス＋プラス」（https://www.okinawatimes.co.jp/articles/-/1969458）
+  - 「防衛費圧縮 企業に伝達 試算から大幅減 業界反発」（https://www.okinawatimes.co.jp/articles/-/1969458）
+  - 「防衛省が、防衛産業に関わる大手企業に対し、来年度以降の防衛費が想定より大幅に圧縮される見通しを伝えていたことが分かった」（https://www.okinawatimes.co.jp/articles/-/1969458）
+  - 「影響する受注額の減額幅を企業ごとに示し、事業計画の見直しも要請した」（https://www.okinawatimes.co.jp/articles/-/1969458）
+  - 「防衛省が企業に「装備発注・最大8割減」を通知し波紋広がる→「ハシゴ外し」批判の一方でコマツの装甲車撤退の経緯や技術面の指摘も - Togetter」（https://togetter.com/li/2775327）
+  - 「防衛省が企業に「装備発注・最大8割減」を通知し波紋広がる→「ハシゴ外し」批判の一方でコマツの装甲車撤退の経緯や技術面の指摘も」（https://togetter.com/li/2775327）
+  - 「装備発注、最大８割減 防衛省、企業に通知」（https://togetter.com/li/2775327）
+  - 「財務省は下請けの中小企業と町工場○す気か？」（https://togetter.com/li/2775327）
+  - 「これ、すでに設備投資して増産体制を組んだ企業は泣き寝入りするしかないってことですかね」（https://togetter.com/li/2775327）
+  - 「防衛省や防衛装備庁に言われて設備投資した企業がどれだけあるか」（https://togetter.com/li/2775327）
+  - 「ただ、装備品が８割近くガッツリ減らされた場合、国内の防衛産業を担っている企業に大きな痛手になるだろうし、下手したら防衛装備品作れなくなる事案だから、なんとかしてもらいたい……」（https://togetter.com/li/2775327）
+  - 「工場狭いしまずは年間2～3機づつでいい？」」（https://togetter.com/li/2775327）
 - 顧客の顧客（発注元が求めること）：
-  - 「2026年11月24日、時事通信は、安全保障関連3文書の改定に向けた防衛費の調整を受け、防衛省が装備品メーカーに概算要求を大幅に下回る予算枠を伝え、一部企業には最大80％の減額方針が示されたと報じました」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛省が求める70～80兆円に対し、財務省は50兆円台を主張」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「同工業会の調査では、防衛省が11月第1週に予算減を見込んだ生産計画の見直しを企業に求めていたとされています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「同通信は、次期5年間の防衛費について、防衛省側が70～80兆円を求め、財務省側が50兆円台を主張していると報じています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛省の令和8年版防衛白書によれば、日本の防衛生産は国営工場ではなく、民間の大企業と多数の中小サプライヤーに大きく依存しています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛省の基本方針も、国内で維持すべき分野を明確にしつつ、国際共同開発やライセンス国産などを進める考え方を示しています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「サプライヤーの選定、契約、再委託先の把握、継続的な監督などについては、」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛省の要求額を無条件に認めるということではありません」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「政府には、次期計画の総額だけでなく、調達方針が変更された場合に産業基盤へどのような影響が及ぶのかを説明する責任があります」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「中小サプライヤーを含む産業基盤への影響を評価し、代替困難な技術や事業の継承を支援する」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「装備発注、最大8割減 防衛省、企業に通知（2026年11月24日） – 時事通信」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「令和8年版防衛白書 防衛力整備計画について – 防衛省」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「令和8年版防衛白書 「三文書」の改定について – 防衛省」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「令和8年版防衛白書 わが国の防衛生産・技術基盤を取り巻く環境 – 防衛省」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「令和8年版防衛白書 防衛生産基盤強化法と基本方針 – 防衛省」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
+  - 「防衛省が、防衛産業に関わる大手企業に対し、来年度以降の防衛費が想定より大幅に圧縮される見通しを伝えていたことが分かった」（https://www.okinawatimes.co.jp/articles/-/1969458）
+  - 「関文科相辞任検討、重ねて要求 維新前代表、法案成立が必要」（https://www.okinawatimes.co.jp/articles/-/1969458）
+  - 「防衛省が企業に「装備発注・最大8割減」を通知し波紋広がる→「ハシゴ外し」批判の一方でコマツの装甲車撤退の経緯や技術面の指摘も - Togetter」（https://togetter.com/li/2775327）
+  - 「防衛省が企業に「装備発注・最大8割減」を通知し波紋広がる→「ハシゴ外し」批判の一方でコマツの装甲車撤退の経緯や技術面の指摘も」（https://togetter.com/li/2775327）
+  - 「装備発注、最大８割減 防衛省、企業に通知」（https://togetter.com/li/2775327）
+  - 「防衛省も防衛産業もかわいそうだし、この選択肢が今後どうなるか......」（https://togetter.com/li/2775327）
+  - 「防衛省や防衛装備庁に言われて設備投資した企業がどれだけあるか」（https://togetter.com/li/2775327）
+  - 「この「防衛省のハシゴ外し」ってのは今回が初ってわけじゃなくて」（https://togetter.com/li/2775327）
+  - 「防衛省「米国がアパッチの生産やめたんでもうアパッチ作んなくていいわ」」（https://togetter.com/li/2775327）
+  - 「最高裁「防衛省は富士重に351億円はらいなさい」」（https://togetter.com/li/2775327）
+  - 「という事件もあったのでつまり防衛省は兵器の発注をするのがものすごく下手ということではないか」（https://togetter.com/li/2775327）
+  - 「防衛省だけじゃなくて、民間の色んな長期契約って ほんま先払いして欲しい」（https://togetter.com/li/2775327）
+  - 「防衛省は、このいい加減な体質に加えて、アメリカ都合の兵器ばかり購入し、肝心の日本国土の防衛に適した装備開発や配備計画などはおざなりになり、不必要な予算ばかり膨らますダメダメ組織になってる」（https://togetter.com/li/2775327）
+  - 「藤井総務大臣 小池都知事の交付税見直し要求に「財政力格差が拡大」」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「防衛省が、年末に改定を予定する安全保障関連3文書のうち防衛力整備計画に基づく主要装備品の発注規模を当初より「半減程度」へ大幅縮小する可能性が浮上していることが20日、分かった」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
 - 顧客の競合（奪いに来る側）：
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
-  - 「日本周辺では中国の軍事活動が活発化し、北朝鮮の核・ミサイル開発やロシアとの軍事協力も続いています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「ロシアのウクライナ侵攻、中国の軍事力の急拡大、台湾海峡と朝鮮半島の緊張、中東の不安定化」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「米国の減少の影響が大きく、米国以外では9.2%の増加」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・米国：9,540億ドル（前年比7.5%減）」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・欧州：8,640億ドル（14%増）」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・中国：約3,360億ドル（7.4%増）」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・台湾：182億ドル（14%増）」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「欧州連合も、最大8,000億ユーロ規模の再軍備の計画（ReArm Europe）を打ち出しています」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「欧州の再軍備は、米国のトランプ政権が同盟国に防衛の負担の増加を強く求めたことと、ロシアの脅威の高まりの両方が背景にあります」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「欧州の防衛産業（ラインメタル、BAEシステムズ、レオナルド、タレス、サーブなど）の株価は、2022年以降、数倍に上がりました」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・スタンドオフ防衛能力：相手の射程の外から攻撃できる長射程のミサイル（12式地対艦誘導弾の能力向上型、米国製トマホークの取得、極超音速の兵器）」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「ライセンスで生産した装備品の、ライセンス元の国への輸出（パトリオットミサイルの米国への輸出）、国際共同開発の装備品（次期戦闘機）の第三国への輸出の容認」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・パトリオットミサイル（米国）：ライセンスで生産したミサイルを、ライセンス元の米国に輸出」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「米国のウクライナ支援で減った在庫の補充です」（https://note.com/izuku_idea/n/nde4d771249a4）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「防衛省「米国がアパッチの生産やめたんでもうアパッチ作んなくていいわ」」（https://togetter.com/li/2775327）
+  - 「エヌビディアのフアンCEO、中国への半導体流出疑惑「真相究明したい」－公開の議会証言控え協力姿勢」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「必要とされるIT・ソフトウェア関連人材のプールはIT業界に集中しており、例えば米国ではIT業界へ採用範囲を広げることで、220万人以上の追加スキル人材へのアクセスが可能になります」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「米国では最高機密の審査に平均243日（約8ヶ月）、英国でも6〜9ヶ月を要しています」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「世界的に女性の防衛産業への進出が進む中、ノルウェー（34.0%）、スウェーデン（24.0%）、米国（19.7%）などの先進国と比較し、日本の防衛関連組織における女性比率はわずか9.1%（2025年）にとどまっています」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「米国の防衛企業が「随意雇用（at-will）」モデルなどを背景に36〜50日で重要ポジションを採用しているのに対し、日本の主要防衛企業ではシステムエンジニアの採用に101日、電子エンジニアに98日を要するなど、採用のスピードにおいて大きな後れを取っています」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「調査対象国・地域： 世界主要14カ国（米国、カナダ、英国、ドイツ、オランダ、ベルギー、フランス、スペイン、イタリア、ノルウェー、スウェーデン、日本、インド、オーストラリア）、および北米（NAM）、欧州・中東・アフリカ（EMEA）、アジア太平洋（APAC）地域」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUA251IV0V21C25A2000000/）
+  - 「韓国、防衛費GDP比3.5%へ 米韓共同文書、米はウラン濃縮支持」（https://www.asahi.com/articles/ASTCL36LDTCLUTFK01DM.html）
+  - 「充電1回で台湾縦断の鴻海EV テスラより安い秘訣はスマホに共通点」（https://www.asahi.com/articles/ASTCL36LDTCLUTFK01DM.html）
+  - 「【映像】日本と中国でどれほど差が？ 日中の防衛費推移（グラフ）」（https://topics.smt.docomo.ne.jp/article/abematimes/nation/abematimes-10292295）
+  - 「米国の防衛テック企業Anduril Industriesは、2025年12月、東京に日本法人を設立し、2026年6月には、日産自動車の追浜工場の取得を協議していると報じられました(Reutersが関係者の話として報じたもので、Andurilと日産はいずれも交渉の事実を公表していません」（https://innovationlaw.jp/japan-defense-export-reform/）
+  - 「本稿では、架空の米国企業A社が、日本に子会社を設けて攻撃用と監視用のドローンを作り、同志国に輸出しようとする場面を例にとって、本改正が海外の防衛テック企業や、防衛分野に投資する投資家にとって何を意味するかを検討します」（https://innovationlaw.jp/japan-defense-export-reform/）
+  - 「武器技術の提供も三原則の対象)、米国の再輸出規制の4つです」（https://innovationlaw.jp/japan-defense-export-reform/）
 - 自社の競合（商社・代理店・仲介）：
-  - 「｢投資の神様｣バフェット氏が死去…転機となった日本商社株投資の裏に2000ペー…」（https://toyokeizai.net/articles/-/908290?display=b）
-  - 「｢投資の神様｣バフェット氏が死去…転機となった日本商社株投資の裏に2000ページの分厚い英文｢四季報｣」（https://toyokeizai.net/articles/-/908290?display=b）
-  - 「弊社は海外軍事ブランドの各社正規販売代理および輸入販売・卸売り官公庁納品を行っております」（https://www.militive.com/）
-  - 「小型電子イヤープラグ M23T AI Bluetooth対応 電子聴覚保護イヤープラグ NRR25・AI翻訳・IPX5 日本技術基準適合認定 軍納品ブランド【日本正規販売代理店】」（https://www.militive.com/）
-  - 「UNITY Tactical AXON Switch / UNITY タクティカル AXON スイッチ【GBRS GROUP日本正規販売代理店】」（https://www.militive.com/）
-  - 「6ピン NATOインターフェイスケーブル EARMOR M33対応 デュアル通信PTT用【日本正規代理店】」（https://www.militive.com/）
-  - 「M20/M20T Pro用 充電ケース用 収納ホルダー【日本正規代理店】」（https://www.militive.com/）
-  - 「リモートスイッチ サイレントフィンガーボタン プッシュ to トーク スナイパー【日本正規代理店】」（https://www.militive.com/）
-  - 「UNITY Tactical AXON SL Switch / UNITY タクティカル AXON SL スイッチ【GBRS GROUP日本正規販売代理店】」（https://www.militive.com/）
-  - 「インビジブル コミュニケーション イヤピース / 秘匿型通信イヤピース【日本正規販売代理店】」（https://www.militive.com/）
-  - 「Cronus Tactical G2 UHD 7-42×60 TSSR FFP MIL レティクル タクティカルスポッティングスコープ 米国実物 【 ATHLON OPTICS 】 日本正規代理店」（https://www.militive.com/）
-  - 「M33 MILPro Headset Tactical Communication & Hearing Protection ヘッドセット 戦術電子通信および聴覚保護 イヤーマフ ノイズキャンセリング 軍納品ブランド【日本正規販売代理店】」（https://www.militive.com/）
-  - 「具体的には、国際平和協力活動・災害派遣・警戒監視・通信等の多様なニーズに応えるべく、主に欧米の友好国企業の国内代理店として、航空機や艦船等に搭載される装備品及びサービスを自衛隊及び関係企業に提供します」（https://aerospace.mitsui.co.jp/products/defense/）
-  - 「また、国内・海外企業間の技術提携業務による国産化支援はもとより、ロジスティクス提案、装備品のまとめ調達提案といった商社機能の枠を超えたビジネスソリューションをご提供して参ります」（https://aerospace.mitsui.co.jp/products/defense/）
-  - 「会社概要 | 装備開発機構 | 防衛・防災・警備の特殊装備などを扱う専門商社」（https://e-d-o.co.jp/profile/）
+  - 「ウーバーイーツジャパン 公正取引委員会が聞き取り 「店頭と同じ価格」の契約で飲食店側に手数料引き下げ提案か」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「日本の防衛関連商社一覧｜三菱商事マシナリ・双日エアロスペースから独立系まで、自衛隊の「輸入」を仕切る企業と歴史を解説」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「総合商社系｜7グループの顔ぶれ」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「商社と軍の150年｜高田商会からロッキードまで」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「輸出時代の商社｜輸入代理店から「装備移転」の前線へ」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「自衛隊の装備を語るとき、三菱重工や川崎重工の名前は出ても、商社の名前はまず出てこない」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「それらを海外メーカーから買い付け、防衛省に納め、20年30年と部品供給と整備を面倒見続けるのが防衛商社の仕事だ」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「派手さは皆無だが、自衛隊が動く裏には必ず商社がいる」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「防衛と商社の関係は、金と権力が交差する場所でもあった」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「この記事では、日本の防衛関連商社を総合商社系と独立系に分けて一覧にし、それぞれが何を扱っているか、防衛調達の中で商社がどこに位置するか、そして投資家として商社株を防衛の文脈でどう見るかを整理する」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「ロッキード・マーティン、RTX、シコルスキーの本邦代理店」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「ボーイング（F-15J、AH-64D）、ボンバルディア、RUAGの代理店」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「F-35やイージスシステム、トマホークのような大物はFMSで、商社は関与しない」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「商社が入るのはそれ以外の「一般輸入」で、海外メーカーが直接日本の防衛省と契約せず、日本の商社を代理店にして納める形になる」（https://whiteorder.net/japan-defense-trading-companies-list/）
+  - 「この「面倒を見続ける」部分が商社の本当の価値であり、収益源でもある」（https://whiteorder.net/japan-defense-trading-companies-list/）
 - 政治（法・予算・規制）：
-  - 「2026年11月24日、時事通信は、安全保障関連3文書の改定に向けた防衛費の調整を受け、防衛省が装備品メーカーに概算要求を大幅に下回る予算枠を伝え、一部企業には最大80％の減額方針が示されたと報じました」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「こうした状況で、政府が防衛産業に生産能力の拡大を促しながら、その後に大幅な発注縮小を示すことは妥当なのでしょうか」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「国民の生命と領土を守る能力を優先する立場からは、防衛費の抑制ありきではなく、必要な防衛力と産業基盤を積み上げた上で予算規模を決めるべきです」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「政府が示すべきは長期的な調達の見通しと産業基盤を守る方針」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「同工業会の調査では、防衛省が11月第1週に予算減を見込んだ生産計画の見直しを企業に求めていたとされています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「2022年に閣議決定された防衛力整備計画も、同盟国などの支援を受けながら、日本が主体となって侵攻に対処できる体制を目標とし、持続性・強靱性と防衛生産・技術基盤を重視しています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「今回の予算枠見直しで実際にどの企業が撤退するかは別途確認が必要ですが、政策の予見可能性を損なうことによって、こうした既存の課題が悪化する懸念があります」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「有事には国際物流の混乱、輸出規制、原材料不足などが同時に起こり得ます」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「2026年度の防衛関係予算についても、財務省は財政の持続可能性に配慮した財源確保の必要性を示しています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「ただし、予算の上限を先に設定し、その範囲で装備や産業基盤を削っていくことが、国防という観点で妥当かは検証されるべきです」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛力の低下や産業基盤の喪失による将来の負担は、当年度の予算書だけでは十分に把握できません」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「その上で、必要な防衛能力に予算が足りないのであれば、財源も含めて正面から議論し、必要な増額を行うのが本来の順序です」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛産業の経営判断は、単年度の予算だけではなく、数年から十数年単位の受注見通しに左右されます」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「政府には、次期計画の総額だけでなく、調達方針が変更された場合に産業基盤へどのような影響が及ぶのかを説明する責任があります」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛上必要な能力と既存装備の維持にかかる経費を積み上げ、物価・為替の変動も含めて予算を評価する」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
+  - 「「工業会の深山延暁専務理事（元防衛装備庁長官）は会合後、記者団に「『生産能力を拡大してください』というのが政府のメッセージだったはずだ」（https://togetter.com/li/2775327）
+  - 「方向性が違うだけで日本政府の兵器または装備品の発注に対する横暴さは帝国の頃とそう大差ない」（https://togetter.com/li/2775327）
+  - 「防衛省は、このいい加減な体質に加えて、アメリカ都合の兵器ばかり購入し、肝心の日本国土の防衛に適した装備開発や配備計画などはおざなりになり、不必要な予算ばかり膨らますダメダメ組織になってる」（https://togetter.com/li/2775327）
+  - 「今年は安保関連三文書の前倒し改定を控え、防衛費の更なる規模拡大も取り沙汰されているところであるが、単純に予算を拡大させたとしても、実際の機械設備の供給は、人手の充足や工場の稼働率などの状況に応じ、出来るものから供給していく他はない」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「政府が財政資源を注ぎ込んで官による投資を増やすに当たっては、その実際の供給をどう実現するかも含め、戦略的に優先順位を見極めていく必要があると考えられる」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「・「D＆Iアワード2025」より最高評価のベストワークプレイスに4年連続認定 (2025年12月）」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「防衛主要企業は令和9年度予算での発注規模について、今年8月の概算要求段階から大幅減となる見通しを防衛省から示されたという」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
+  - 「防衛省は9年度当初予算の概算要求に長距離攻撃が可能な無人機、人工知能（AI）を使った意思決定支援システム、F35戦闘機の整備費などを計上した」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
+  - 「防衛装備品は買い手が政府に限られ、施設整備に巨額投資と、生産に長期間を要する」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
+  - 「予算編成では企業側の過剰投資や在庫リスクを防ぐため事前に調達見通しを示して生産能力を確認する」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
+  - 「政府が年内の改定を目指す安保3文書をめぐり、次の5年間（2027年度～）の防衛費の規模が焦点となっている」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「防衛省側が求める80兆円近くに対し、財務省側は50兆円台前半を目安とする案を示したと報じられる中、『ABEMA Prime』では「50兆円」の背景と「70～80兆円」が必要とされる理由、予算の使い方や現場の課題について議論した」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「日本維新の会の阿部圭史衆議院議員は、政府が掲げる防衛費の名目GDP比2％（GDPが約700兆円なら年14兆円×5年で70兆円）が一つの目安になるほか、現行計画からの繰り越し分や人件費・食費、円安や物価高による装備品価格の上昇を踏まえると、現状維持でも60兆円台になり、防衛力を強化するなら70兆円程度が視野に入ると説明」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「予算の使い方や現場の実態をめぐっては厳しい指摘も相次いだ」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「政府は26日決定した2026年度予算案に米軍再編経費などを含め9兆353億円の防衛費を計上した」（https://www.nikkei.com/article/DGXZQOUA251IV0V21C25A2000000/）
 - 経済（規模・価格・為替）：
-  - 「防衛省が求める70～80兆円に対し、財務省は50兆円台を主張」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「同通信は、次期5年間の防衛費について、防衛省側が70～80兆円を求め、財務省側が50兆円台を主張していると報じています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「テレビ朝日も11月18日、財務省が50兆円台前半を目安とする案を提示したと報道しました」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「約43兆円（計画上の整備水準）」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「70～80兆円と報道」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「50兆円台と報道」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「財務省側の案は現行計画の43兆円を名目上は上回りますが、既に契約した装備品の支払い、物価上昇や円安による調達費の増加を考慮すると、新たな装備取得や生産能力の拡充に充てられる余力がどの程度残るかは別の問題です」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「27年度から5年間の防衛費 財務省 50兆円台前半案提示（2026年11月18日） – テレビ朝日」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「2022年末に、5年間（2023〜2027年度）で総額43兆円の防衛力整備計画を決めました」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「それまでの5年間（約27兆円）の約1.6倍です」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・米国：9,540億ドル（前年比7.5%減）」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「【43兆円の計画】」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・2023〜2027年度の5年間で総額43兆円」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・防衛関係費は約9.04兆円で過去最高」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・関連の経費を含めると約10.6兆円で、GDP比は約1.9%（防衛相の説明）」（https://note.com/izuku_idea/n/nde4d771249a4）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「最高裁「防衛省は富士重に351億円はらいなさい」」（https://togetter.com/li/2775327）
+  - 「機械受注の受注残高が＋16.5兆円 背景に防衛力の強化？ | TBS CROSS DIG with Bloomberg」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「機械受注の受注残高が＋16.5兆円 背景に防衛力の強化？」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「民需や官公需等を含めた機械受注全体の受注残高を見ると、2022年以降に急速に上昇しており、2021年に30.7兆円だったものが、2025年には47.2兆円と、2021年対比で＋16.5兆円も増加している」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「この点、受注残高と販売額については、需要者別には調査されていないため、官公需の影響は直接には分からないものの、受注残高を機種別に見ると、2021年から2025年にかけて受注残高が大きく増加した上位3位は、電子・通信機械（＋4.3兆円）、船舶（＋3.4兆円）、航空機（＋3.1兆円）となっている」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「また、前掲の図3が示しているように、1兆円を超えるような規模の受注が年度末に集中しているのは、執行面で発注時期の平準化が十分でない状況を窺わせ、そのことも受注残高の増加につながっている可能性が考えられる」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「[売 上] 4兆2,537億円(230億7,700万ユーロ) 2025年度実績(12月決算)」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「[資 本 金] 7,376億8,866万円(40億200万ユーロ) 2025年12月末時点」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「*¹ Staffing Industry Analysts 2025、人材サービス企業売上ランキングより」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「3文書改定を巡っては、9年度から5年間の防衛費総額について、当初は現行計画の計約43兆円を上回る約80兆円を示した」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
+  - 「しかし、同省関係者によると、財務省は財源難から50兆円台を主張し、大幅な圧縮を迫られている」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
+  - 「一方で、50兆円から70兆円へとさらに20兆円増やすとなると、新たに確保すべき財源は31.5兆円規模に膨らみ、2028年度からの4年間で約30兆円の財源を集めるのは「財布を逆さに振ってもお金が出てこない」ほど難しくなるという」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「土居氏は、50兆円なら財政リスクは抑えられるが安保上のリスクを十分に回避できない可能性があり、80兆円では国債増発による財政リスクが伴うとし、「50と80の真ん中あたり」でリスクのバランスをどう取るかが問われると指摘した」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「防衛ジャーナリストの清谷信一氏も、日本はGDPの2倍を超える債務を抱えており、過大な防衛費で財政規律が揺らげば円安やインフレが進む恐れがあると警鐘を鳴らす」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
 - 社会（人・担い手）：
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
-  - 「装備品の製造には、特殊な加工技術、厳格な品質管理、長期的な技術継承、機密情報の保護などが伴い受注が縮小すれば、設備投資や人材育成への支出を維持できなくなる企業も出てきます」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「設備や熟練人材を失った後で生産能力を再構築する費用、競争相手が減った結果としての調達価格の上昇、供給途絶への備えにかかる費用も考慮する必要があります」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「中長期の調達見通しを示し、企業が設備投資と人材育成を計画できる環境を整える」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「・長期の契約：複数年度にまとめて発注することで、企業が設備や人材に投資しやすくしました」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・生産の能力：受注は急増していますが、生産のラインの拡張、熟練した人材の確保、中小の部品メーカーの育成には時間がかかります」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「前回までの人手不足のテーマと同じ問題が、防衛産業にもあります」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・中小の供給網：一度撤退した企業は戻りにくく、技術と人材の継承が途切れた分野もあります」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・生産のラインを維持でき、技術と人材を継承できます」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「ただし、生産の能力と人材が追いつかない懸念があります」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・中小の部品メーカー：受注の増加の恩恵がある一方、設備投資、人材の確保、サイバーセキュリティ、品質の管理の要求の負担が増えます」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・地域：防衛産業の工場や基地のある地域では、雇用と経済の効果が期待されます」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「一方で、財源、人材、社会の受容という3つの制約は、他のテーマ以上に大きく、政治の状況によって政策が揺れ動く可能性も高い領域です」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUA30A3M0Q6A131C2000000/）
-  - 「防衛費「50兆円」か「70～80兆円」か 財源の壁と装備・人手不足をめぐり議論」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「日本新聞協会が年１回、優れた報道の担い手に贈る賞です」（https://www.okinawatimes.co.jp/articles/-/1969458）
+  - 「近年、景気の回復や、深刻化する人手不足に対応するための省力化投資・DX投資の必要性の高まりを背景に、企業の設備投資意欲は旺盛であり、日銀短観など企業の計画からもそのことが裏付けられている」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「しかし、人手不足で機械の製造が追いつかないことや、同じく人手不足や建設費高騰などにより建設工事が停滞し機械搬入の時期が後ろ倒しになるといった背景から、支払時期が遅れ、販売額（売上）が受注額に追いついていない」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「日本全体で人手不足は深刻な状況にあり、受注をさばくための供給体制にも限界がある」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「他方で、現在の我が国は少子高齢化の中、投資を拡大するにしても、そのための供給能力自体にボトルネックを抱えるというジレンマに直面している」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「このようなことは、広範な産業で人手不足が広がる我が国においては、防衛費に限った話ではない可能性もある」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「日本の防衛人材、SE採用に100日以上、IT業界との人材獲得競争が激化女性比率はわずか9％」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「ランスタッドは14カ国調査「2026年防衛・航空宇宙産業の人材レポート」を発表」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「総合人材サービスを提供するランスタッド株式会社（本社:東京都千代田区 代表取締役会長兼CEO 道上 淳之介、代表取締役社長 猿谷 哲）は、世界の防衛・航空宇宙（A&D）産業における最新の労働市場動向と人材不足の実態をまとめた調査レポート「2026年防衛産業人材：グローバルな労働力不足の再定義」のインサイトを発表いたします」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「本調査では、記録的な受注残高を抱える同産業が直面する深刻な人材不足の原因を分析するとともに、世界的なトレンドと日本市場特有の傾向を浮き彫りにしています」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「■ 世界のトレンド：深刻な人材不足と異業種との競争激化」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「1. IT・テクノロジー業界との熾烈な人材獲得競争」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「現代の防衛装備品や航空機の開発はソフトウェアが中心となっており、防衛産業はビッグテックなどと直接人材を奪い合っています」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
 - 技術（新しい技術・実証）：
-  - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
-  - 「日本周辺では中国の軍事活動が活発化し、北朝鮮の核・ミサイル開発やロシアとの軍事協力も続いています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「防衛省の基本方針も、国内で維持すべき分野を明確にしつつ、国際共同開発やライセンス国産などを進める考え方を示しています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「その後、システムエンジニアへ転身し、MDMや人事系SaaSの開発に携わる」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「8年の実務経験と開発者としての知見を活かし、「セキュリティ対策Lab」ではダークウェブ調査、セキュリティインシデントの分析、および高度なセキュリティ対策解説の執筆・編集を統括しています」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「攻撃者がAIを活用する時代にAIで防御するヤグラセキュリティプラットフォーム」（https://rocket-boys.co.jp/security-measures-lab/japan_defense_budget_domestic_industrial_base_2026/）
-  - 「・民生技術への波及：防衛のために開発された技術が、民間の産業や生活に広がっていく」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「・2027年度に、防衛費と関連の経費（海上保安庁、公共インフラ、研究開発など）を合わせて、GDP比2%にする目標」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「ライセンスで生産した装備品の、ライセンス元の国への輸出（パトリオットミサイルの米国への輸出）、国際共同開発の装備品（次期戦闘機）の第三国への輸出の容認」（https://note.com/izuku_idea/n/nde4d771249a4）
-  - 「生成AIの利用者は｢大卒･大都市･大企業｣に偏っている―AIを使えるかどうかが､評価と所得を分けていく」（https://toyokeizai.net/articles/-/908290?display=b）
-  - 「費：約3,600億円 → F-35開発費：約12兆円）」（https://www.meti.go.jp/shingikai/mono_info_service/defense_industry_wg/pdf/001_04_00.pdf）
-  - 「今後想定される開発について、人材確保の面も含め」（https://www.meti.go.jp/shingikai/mono_info_service/defense_industry_wg/pdf/001_04_00.pdf）
-  - 「促しつつ、各社が有する開発・生産のリソースを最大限活用することが必要であり、防衛事業者同士の」（https://www.meti.go.jp/shingikai/mono_info_service/defense_industry_wg/pdf/001_04_00.pdf）
-  - 「• 航空機の開発総経費は、日米、また軍用機・民航機を問わず、大幅に増大する傾向」（https://www.meti.go.jp/shingikai/mono_info_service/defense_industry_wg/pdf/001_04_00.pdf）
-  - 「※１ 開発総経費の算定期間は、運用開始まで（軍用機の場合、初期作戦能力（IOC: Initial Operating Capability）の獲得まで）としている」（https://www.meti.go.jp/shingikai/mono_info_service/defense_industry_wg/pdf/001_04_00.pdf）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUA247JZ0U6A121C2000000/）
+  - 「防衛省は、このいい加減な体質に加えて、アメリカ都合の兵器ばかり購入し、肝心の日本国土の防衛に適した装備開発や配備計画などはおざなりになり、不必要な予算ばかり膨らますダメダメ組織になってる」（https://togetter.com/li/2775327）
+  - 「AIブームで水は石油並みの重要資源に－データセンターの水需要急増、仏ヴェオリアCEOが指摘」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「日本独自のAIモデル開発に「絶好のタイミング」-サカナAIのハCEO」（https://newsdig.tbs.co.jp/articles/withbloomberg/2597677?page=3）
+  - 「現代の防衛装備品や航空機の開発はソフトウェアが中心となっており、防衛産業はビッグテックなどと直接人材を奪い合っています」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「日本は、高齢化する労働力への対策と将来のクリアランス（適格性）要員を内部で育成するための積極的な措置として、長期的なパイプライン開発に大きく投資しているのが特徴です」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「設計サイクルを最大60%削減 AIと自動化によるアップスキリング：」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「生成AIやデジタルツールを活用し、従来のエンジニアリング業務の設計サイクルを最大60%削減」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「また、AIアシストを活用することで、新人スタッフが短期間で専門家レベルの品質チェックを実行できるようにすること」（https://prtimes.jp/main/html/rd/p/000000382.000004185.html）
+  - 「防衛省は9年度当初予算の概算要求に長距離攻撃が可能な無人機、人工知能（AI）を使った意思決定支援システム、F35戦闘機の整備費などを計上した」（https://www.sankei.com/article/20261121-JUI4BLCFDFPVPJRG5JMYCXQUBE/）
+  - 「防衛研究所上席研究官の高橋杉雄氏は、国土の近くで迎え撃つだけでなく「もっと遠くで撃破する」考え方へシフトしており、宇宙や無人機の活用、長射程ミサイル、サイバー防衛、AIなどが柱になると解説する」（https://news.tv-asahi.co.jp/news_society/articles/900205253.html）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUA251IV0V21C25A2000000/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUA251IV0V21C25A2000000/）
+  - 「収縮力は「世界最強」培養筋肉を開発 100円玉をくいっと持ち上げ」（https://www.asahi.com/articles/ASTCL36LDTCLUTFK01DM.html）
 - 検索結果の抜粋：
   - 「防衛装備品 の輸出、2035年メドに1兆円 政府が初の数値目標 — 防衛装備品 の輸出、2035年メドに1兆円 政府が初の数値目標 日本経済新聞 https://www.nikkei.com > article」（https://www.nikkei.com/article/DGXZQOUA30A3M0Q6A131C2000000/）
   - 「日本 成長戦略会議 第1回 防衛 産業WG 事務局 参考資料 — 日本 成長戦略会議 第1回 防衛 産業WG 事務局 参考資料 経済産業省 PDF https://www.meti.go.jp > defense_industry_wg > pdf」（https://www.meti.go.jp/shingikai/mono_info_service/defense_industry_wg/pdf/001_04_00.pdf）
@@ -1135,6 +1135,8 @@
 ## 民間航空機（commercial aircraft）
 - 文脈：6 航空・宇宙 ①民間航空機
 - 痛み・損（深さの印）：
+  - 「ボーイングは過去最高の7,150億ドル（約109.7兆円）の受注残を抱えながら、四半期のフリーキャッシュフローはわずか6.31億ドル（約970億円）にとどまった」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「株価が一部の公正価値評価に対して小幅なプレミアムで取引されている中、受注残を航空機、キャッシュ、そして納入エンジンが勢いを増している証拠へと転換していく過程で、同社に実行上のミスは許されない状況だ」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
   - 「2022年12月31日現在、民間航空機部門の受注残は4,578機です」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
   - 「◼ 受注残を2030年に$10Bに、EVEを加えて$14Bにする（E-Jets 700機の販売が必要）」（https://www.iadf.or.jp/document/survey/2023-1.pdf）
   - 「◼ 傘下のイブ・ホールディングによるUAM事業の推進（non-binding backlog が~$8.6B）」（https://www.iadf.or.jp/document/survey/2023-1.pdf）
@@ -1148,25 +1150,30 @@
   - 「完成機の納期は、製造レートと受注残により異なるが、例えばＢ737では月産 38機の製造レート」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
   - 「を前提として、受注残が 2000 機以上（ボーイング 2010 年 9 月 16 日ニュースリリース）であること」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
   - 「念されたため、そのオファーは断った」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
-  - 「航空宇宙・防衛（A&D）業界は、力強い事業成長の一方で、離職率の上昇と人材採用の問題」（https://harukanaru-oozora.conohawing.com/talent-shortage-in-the-aviation-industry/5601/2025/06/）
-  - 「5.7%増加しましたが、複数の人材維持策にもかかわらず、離職率は15%にとどまりました」（https://harukanaru-oozora.conohawing.com/talent-shortage-in-the-aviation-industry/5601/2025/06/）
 - 顧客（金を払う側）：
-  - 「ボーイング、民間航空機部門の2022年受注・納入実績を発表」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「ボーイングは本日、2022年における民間航空機部門の受注数が774機となりましたことを発表しました」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「新規受注からキャンセル及び変更分を差し引いた昨年の受注機数の内訳は、737型機ファミリーが561機と市場をリードするワイドボディ機の213機です」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「また、通年の納入機数は480機となり、12月単月の納入機数は69機で、そのうち53機が737 MAX型機です」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「貨物機は78機を受注」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「優れた積載能力と効率性を誇る777-8型貨物機をローンチし、50機超の受注を獲得（変更分を含む）」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「2022年12月31日現在、民間航空機部門の受注残は4,578機です」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「民間航空機部門の2022年受注・納入実績の詳細は下記サイト（英語版）をご覧ください」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「https://www.boeing.com/commercial/#/orders-deliveries」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
-  - 「DRAMニュース SK、100層の3D DRAMをCY31頃に量産へ」（https://www.iru-miru.com/article/86771）
-  - 「Aviation Week 航空宇宙防衛業界フォーラム2026のディフェンスセッションでは、防衛省および政府関係者、メーカーほか防衛関連企業の関係者が集い、日本の航空宇宙防衛分野の次なるフェーズを形づくる技術、パートナーシップ、優先投資対象を検証します」（https://pgs.aviationweek.com/JP-briefing-2026-Signup）
-  - 「*無料参加は、航空機・エンジンメーカー（OEM）、航空会社、空港、金融/リース/保険会社、整備・修理・検査（MRO）会社、サプライチェーン企業、次世代エアモビリティ（AAM）開発企業、政府機関、教育機関、航空関連の研究機関に勤務する、フルタイム従業員の方に限定させていただいております」（https://pgs.aviationweek.com/JP-briefing-2026-Signup）
-  - 「日本の航空市場の変化、運航上の課題、アフターマーケット、持続可能性に関する動向を把握したいとお考えの、航空会社・空港の経営幹部、MRO事業者、メーカー、リース会社、サプライヤー、テクノロジーイノベーターの皆さま」（https://pgs.aviationweek.com/JP-briefing-2026-Signup）
-  - 「日本の防衛力近代化の優先事項、将来の調達ニーズ、国際協力の機会に関するインサイトを得たいとお考えの、防衛省関係者、戦略立案者、防衛力整備計画担当者、リスク・インテリジェンスアナリスト、航空・陸上・海上領域の研究者、大手防衛関連企業の皆さま」（https://pgs.aviationweek.com/JP-briefing-2026-Signup）
-  - 「航空宇宙・防衛分野のクライアントによる戦略立案や、大手メーカーや政府機関のプロジェクトにおいて、意思決定者の期待を上回る成果を出すための支援を専門としています」（https://pgs.aviationweek.com/JP-briefing-2026-Signup）
+  - 「ボーイング、8月の納入51機に減少 787型のペース鈍化 — BigGo ファイナンス」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「ボーイング、8月の納入51機に減少 787型のペース鈍化」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「ボーイングは8月に民間航空機51機を納入した」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「737 MAXが41機と納入の中心を担った一方、787ドリームライナーはわずか4機にとどまり、2025年8月の9機から大幅に減少した」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「8月の新規受注は15機でキャンセルはなく、年初来の純受注は453機となった」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「エアバスは同月に57機を納入し、67機の受注を記録した」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「7月の53機から小幅に減少し、前年同月の57機と比べると約11%少ない水準だが、航空宇宙大手として2018年以来最も好調な1～8月の納入ペースを維持している」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「月曜日に発表された数値によると、同社は8月までの累計で418機を出荷しており、これは8年間で最も高い1～8月の納入実績となった」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「737 MAXファミリーが引き続き納入の柱となり、月間51機のうち41機を占めた」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「ボーイングが8月に納入した787ドリームライナーはわずか4機で、2025年同月の9機から減少し、通年目標の90～100機を達成するために必要なペースを大きく下回った」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「8月までのドリームライナーの累計納入は54機」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「目標レンジの中間値を達成するには、残り4カ月で約41機の追加納入が必要となり、月平均10機以上が求められる計算だ」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「ボーイングの広報担当者は、ドリームライナーの納入が少なかった月について、生産の混乱やサプライチェーンの制約、認証上の障害によるものではないと述べた」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「同社は787型の年間納入目標を再確認し、2026年の最終盤に向けてワイドボディ機の生産ラインが加速できるとの自信を示した」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「受注面では、ボーイングは8月に新規総受注15機を計上した」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
 - 顧客の顧客（発注元が求めること）：
+  - 「ボーイングはドリームライナーの減少について、生産やサプライチェーン、認証の問題ではなくタイミングによるものだと説明し、通年目標の90～100機を再確認した」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「ボーイングの広報担当者は、ドリームライナーの納入が少なかった月について、生産の混乱やサプライチェーンの制約、認証上の障害によるものではないと述べた」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「さらに、航空規制当局が課す厳格な認証要件により、メーカーは航空機が商業運航に入る前に、広範な試験、検証、および適合性確認プロセスを実施する必要があり、これにより開発コストがさらに増加し、製品投入までの期間が長期化しています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「日本と韓国は、高い航空宇宙生産能力と整備されたサプライヤーネットワークを背景に、依然として重要な役割を果たしています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「2026年、コスト削減、納期短縮、地域のニーズや嗜好に合わせた航空機のカスタマイズといった現地生産のメリットを強調するイベントにおいて、インドの国産製造が脚光を浴びました」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「関税によるコスト圧力はサプライヤーネットワーク全体に波及し、メーカーは調達の見直しや生産の再配分を迫られます」（https://newscast.jp/news/4239767）
+  - 「短期的な現地調達と多様化されたサプライヤーを組み合わせた調達戦略を策定しています」（https://newscast.jp/news/4239767）
   - 「認証取得（ISO45001）」（https://www.mhi.com/jp/business/products-services/aviation/civil-aircraft）
   - 「ど完成機メーカーの調達方針も、直接取引するサプライヤーを絞り、モジュール単位」（https://www.dbj.jp/upload/investigate/docs/tokai1109_01.pdf）
   - 「での納入を要求するように変化してきており、これへの対応も必要である」（https://www.dbj.jp/upload/investigate/docs/tokai1109_01.pdf）
@@ -1175,29 +1182,22 @@
   - 「1一2一5 完成機メーカーの調達方針.……………………ーーーー………ーーーーーーー12」（https://www.dbj.jp/upload/investigate/docs/tokai1109_01.pdf）
   - 「1一3一2 国内航空機サプライヤーの特徴.…せee14」（https://www.dbj.jp/upload/investigate/docs/tokai1109_01.pdf）
   - 「第１０章には、原材料とサプライヤー、大型民間航空機の製造コスト構造、製造プロセス、産業チェーン構造に関する分析が記載されている」（https://www.atpress.ne.jp/news/8708832）
-  - 「業界のリーダーたちは、脱炭素化という必須課題と、信頼性や単位コスト効率といった運用上の要求とのバランスを取ろうとしており、一方でサプライチェーンの利害関係者は、ニアショアリングや部品調達の多様化という新たな常態に対応しています」（https://newscast.jp/news/4239767）
-  - 「その結果、経営幹部は、調達動向、機体の退役スケジュール、アフターマーケットサービスの需要、サプライヤーの生産能力調整など、多岐にわたるシグナルを解釈し、短期的な意思決定や長期的な資本計画を策定しなければなりません」（https://newscast.jp/news/4239767）
-  - 「一次調査では、航空会社、リース会社、OEMの製品戦略担当者、ティアサプライヤー、アフターマーケットサービスプロバイダーとの議論を行い、運用の実態、調達理由、技術の成熟度に関する見解を把握しました」（https://newscast.jp/news/4239767）
-  - 「これらの定性的な情報は、公開されている規制文書、認証プロセス、技術ホワイトペーパー、業界誌の体系的なレビューと統合され、観察された動向を裏付けるとともに、技術の成熟度や政策の動向に関する主張を検証しました」（https://newscast.jp/news/4239767）
-  - 「脱炭素の部屋#299 「夕方の電気」の主役交代―蓄電池とAIが変える再エネの値打ち」（https://www.iru-miru.com/article/86771）
-  - 「アジア太平洋地域の旅客需要は引き続き拡大していますが、航空会社、空港、サプライヤーは、サプライチェーンの混乱、機材不足、エンジン信頼性の課題、地政学的な不確実性、そして加速する技術革新という、複雑な環境の中で事業を展開しています」（https://pgs.aviationweek.com/JP-briefing-2026-Signup）
-  - 「Aviation Week 航空宇宙防衛業界フォーラム2026のディフェンスセッションでは、防衛省および政府関係者、メーカーほか防衛関連企業の関係者が集い、日本の航空宇宙防衛分野の次なるフェーズを形づくる技術、パートナーシップ、優先投資対象を検証します」（https://pgs.aviationweek.com/JP-briefing-2026-Signup）
 - 顧客の競合（奪いに来る側）：
-  - 「エヌビディアCEO、不倫相手が中国情報機関の協力者とは認識せず 米議会で非公開聴取」（https://www.cnn.co.jp/business/35045315-2.html）
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXMZO24642020U7A211C1TI1000/）
-  - 「MLCC輸出入Report #92輸出 2026年台湾向けの輸出平均単価上昇中」（https://www.iru-miru.com/article/86771）
-  - 「水酸化リチウム輸入Report #94 2026年後半中国からの輸入再び緩やかに増加」（https://www.iru-miru.com/article/86771）
-  - 「マレーシア手袋のワン・グローブ、レアアース精錬を強化 脱中国依存進める」（https://www.iru-miru.com/article/86771）
-  - 「LMEニッケル在庫、中国向けに流動化へ キャンセルワラント5万トン増、インドネシアの供給制約が背景」（https://www.iru-miru.com/article/86771）
-  - 「【図表14.世界の航空機トップ100に対するトップ20のシェア】」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「 世界の受注機数シェアは、ボーイング（米）とエアバス（仏）２社で全体の９割を占める」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「のメーカー別シェア】（2016年）」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「 エンジン市場は、GEが世界市場の約３割のシェアを占める」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「 日本では、国内主要３社の世界シェアはあわせて約6％」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「【図表19.主要エンジンメーカーの売上シェア】」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「の３社が約７割のシェア」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「 国内装備品メーカーは、ジャムコ（ギャレー、ラバトリー）、ブリヂストン（航空機タイヤ）などが世界トップシェアを獲得している」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
-  - 「ﾊﾟﾅｿﾆｯｸｱﾋﾞｵﾆｸｽ (米国) 機内娯楽装置等 ○ ○ ○ ○ ○ ○ ○ ○」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「欧州のライバルであるエアバスは8月、納入57機、新規受注67機と、両面でボーイングを上回った」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「2026年10月 タングステンスクラップ輸出入統計分析 輸出入とも22トンに縮小、中国との取引再開」（https://www.iru-miru.com/article/86771）
+  - 「インドネシア、27年のニッケル採掘割当量は最大2億5000万トン規模か 26年から引き下げ」（https://www.iru-miru.com/article/86771）
+  - 「精製鉛輸出入Report158輸入 2026年オーストラリア 台湾 韓国 インドともに輸入減少」（https://www.iru-miru.com/article/86771）
+  - 「精製鉛輸出入Report#159輸出 2026年中国向け硬鉛輸出急増」（https://www.iru-miru.com/article/86771）
+  - 「双日は昭和31 （1956） 年以来、 米国 ・ ボーイング」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「旅客機が採用され、 一時期は日本の空のシェア90％以上を占めていました」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「双日では現在、 米国と欧州の二大民間航空機市場において本事業」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「ボーイング社は、 航空機分野では世界最大の企業であり、 売上高では米国最大の輸出」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「を行っ てきて、 一時は 90％を超えるシェアを誇りました」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「こうして長年にわたりシェアを獲得できている要因はマーケッ トをよく知っ ている」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「マーケッ トに対する知見を強みにト ップシェアを堅持」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「米国の最新鋭の機材を納入し、 日商とし て航空分野の知見を蓄えた」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「穀物、 牛肉、 木材など巨額の米国産品を取り扱う双日 （当時は日商岩井） は」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「米国の財界の中でも注目を浴びる存在となった」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
 - 自社の競合（商社・代理店・仲介）：
   - 「グローバルインフォメーションは360iResearch (360iリサーチ)の日本における正規代理店です」（https://newscast.jp/news/4239767）
   - 「＜アジア最大の市場調査レポート販売代理店＞」（https://newscast.jp/news/4239767）
@@ -1215,37 +1215,37 @@
   - 「図2 エアラインにおける税引き前利益・EBITマージンの推移」（https://www.nri.com/jp/knowledge/publication/chitekishisan_202412/files/000041235.pdf）
   - 「在留許可手数料の見直しや電子渡航認証制度（Ｊ27」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai7/shiryou7.pdf）
 - 政治（法・予算・規制）：
-  - 「Reliable RoboticsFAA は、ロボティクスのパイロットレス技術の認定基準を受...」（https://harukanaru-oozora.conohawing.com/talent-shortage-in-the-aviation-industry/5601/2025/06/）
-  - 「イスラエルのレバノン攻撃は戦争犯罪の可能性大、国連報告書が認定」（https://www.cnn.co.jp/business/35045315-2.html）
-  - 「2026年11月LMEアルミ相場 月間9.1％安、3M下落と現物高が併存 逆ザヤ405ドルでLMEが緊急規制」（https://www.iru-miru.com/article/86771）
-  - 「坂東眞理子基金「第19回昭和女子大学女性文化研究賞」募集開始 男女共同参画や女性文化研究に寄与する2026年刊行書を顕彰」（https://www.atpress.ne.jp/news/8708832）
-  - 「●具体化すべき政策手法： ①目標、②法制度（規制改革等）、③標準、④税、⑤予算、⑥金融、⑦公共調達等」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「空機に関してプロジェクトを組成し参画事業者に予算を配分」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「（EU政府が€1.7B(約2,380億円)を拠出）」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「5,200億円)の予算で343のプロジェクトを組成」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「➢ 2022年3月、英国政府は、今後3年間の予算として、」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「各国政府・研究機関の航空分野ネットゼロに向けた支援策」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「⚫ 欧米では、航空機の脱炭素化に関する研究開発に対して、多額の政府資金が投入されている」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「13出典：NEDO「2022年度成果報告書 グリーンイノベーション基金事業／次世代航空機の開発/次世代航空機の開発に関する情報収集等調査」を経済産業省にて編集」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「14出典：NEDO「2022年度成果報告書 グリーンイノベーション基金事業／次世代航空機の開発/次世代航空機の開発に関する情報収集等調査」を経済産業省にて編集」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「この飛行は、イギリス政府の航空宇宙技術研究所（ATI）が支援する主」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/017_03_00.pdf）
-  - 「現在、カナダのコミューター航空会社 Harbour Air は、電動化した de Havilland Canada DHC-2 Beaver を用いてすでに90回以上の飛行を実施しており、2026年から2027年頃にカナダの規制当局から正式認証を取得する見込みです」（https://accuristech.com/ja/blog/sustainable-aircraft/）
+  - 「※政府としては、要素技術開発（経済産業省）、安全審査体制（国土交通省）等の事業環境整備を支援」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「出典：NEDO「2022年度成果報告書 グリーンイノベーション基金事業／次世代航空機の開発/次世代航空機の開発」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「各規制機関は、規制作」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「欧米政府におけるサプライチェーン強靱化の動向」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「2023年3月16日、欧州委員会は「重要原材料の安定的かつ持続可能な供給確保に向けた規制枠組み」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「✓ こうした基盤を構築するに当たっては、これまでの完成機事業・国際共同開発事業・ 研究開発事業で得られた設備等や、政府で」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「さらに、空港インフラの急速な拡大、航空業界を支援する政府の好意的な政策、および航空業界の近代化に向けた投資の増加により、航空各社は将来の旅客需要に対応するため、大型航空機の大量発注を進めています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「航空機メーカーは、運用効率の向上、排出ガスの削減、そして変化し続ける規制要件への対応を図るため、軽量複合材料、低燃費エンジン、デジタルコックピットシステム、人工知能（AI）を活用した整備ソリューション、および持続可能な航空技術の採用をますます進めています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「同時に、各国政府は空港拡張プロジェクト、地域間接続の取り組み、航空インフラの近代化に多額の投資を行っており、これにより航空会社はこれまで十分にサービスが行き届いていなかった市場に参入し、運航頻度を増やすことが可能になっています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「さらに、航空規制当局が課す厳格な認証要件により、メーカーは航空機が商業運航に入る前に、広範な試験、検証、および適合性確認プロセスを実施する必要があり、これにより開発コストがさらに増加し、製品投入までの期間が長期化しています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「これらのイノベーションは、燃料効率の向上、二酸化炭素排出量の削減、運用パフォーマンスの向上、そしてますます厳格化する環境規制への対応に不可欠ですが、不確実な収益見通しと長期にわたる商品化サイクルを伴う、数十億ドル規模の長期的な研究開発投資を必要とします」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「国際貿易量が拡大し続ける中、各国政府はサプライチェーンの接続性を強化するため、空港の近代化、貨物ターミナル、自由貿易地域、およびマルチモーダル物流インフラへの投資を進めています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「安全性の向上と通信ネットワークに対する規制当局の重点的な取り組みが、予測期間における同セグメントの市場成長を後押しします」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「各国政府は、航空需要の増加に対応するため、新空港と地域航空路への大規模な投資を行っています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
+  - 「空港への政府投資、地域間接続プログラム、低コスト航空会社のネットワーク拡大、そして現地の航空機製造イニシアチブなどが、同地域の市場での地位をさらに強固なものにしています」（https://www.reportocean.co.jp/industry-reports/commercial-aircraft-manufacturing-market）
 - 経済（規模・価格・為替）：
-  - 「皆さんこんにちは！プライベートジェット購入で数億円を溶かす？航空法務の専門家デビッド・G・メイヤー氏が明かす「3つの致命的な落とし穴」」（https://harukanaru-oozora.conohawing.com/talent-shortage-in-the-aviation-industry/5601/2025/06/）
-  - 「MLCC輸出入Report #92輸出 2026年台湾向けの輸出平均単価上昇中」（https://www.iru-miru.com/article/86771）
-  - 「WSTS2026年秋季半導体市場予測報告 2026年は前年比2.26倍の1.8兆ドル、2027年は2.6兆ドル予想」（https://www.iru-miru.com/article/86771）
-  - 「欧州における大型民間航空機市場は、2025年の百万米ドルから2032年には百万米ドルに増加すると予測されており、2026年から2032年までの年平均成長率（CAGR）は%です」（https://www.atpress.ne.jp/news/8708832）
-  - 「売上高ベースでは、世界最大手2社が2025年には約%のシェアを占める見込みです」（https://www.atpress.ne.jp/news/8708832）
-  - 「第２章には、世界の大型民間航空機市場の概要（2021年から2032年の年間販売、地域別・国別の現在および将来の分析）、タイプ別（ナローボディ、ワイドボディ）および用途別（航空会社、航空機リース会社など）の販売、収益、市場シェア、販売価格の詳細が収録されている」（https://www.atpress.ne.jp/news/8708832）
-  - 「第３章には、企業別の大型民間航空機の年間販売、販売市場シェア、年間収益、収益市場シェア、販売価格に関する情報が記載されている」（https://www.atpress.ne.jp/news/8708832）
-  - 「第４章には、世界の大型民間航空機市場の地理的地域別および国別の過去の市場規模（2021年から2026年）における年間販売と年間収益の推移が収録されている」（https://www.atpress.ne.jp/news/8708832）
-  - 「第１３章には、主要企業（Airbus、Boeing、COMAC）ごとの企業情報、製品ポートフォリオと仕様、販売、収益、価格、粗利（2021年から2026年）、主要事業概要、最新の動向に関する詳細な分析が収録されている」（https://www.atpress.ne.jp/news/8708832）
-  - 「大型民間航空機の世界市場（2026年～2032年）、市場規模（ナローボディ、ワイドボディ）・分析レポートを発表 | 株式会社マーケットリサーチセンター」（https://www.atpress.ne.jp/news/8708832）
-  - 「超音波伝達剤の世界市場（2026年～2032年）、市場規模（水系タイプ、油系タイプ、高温タイプ、ドライパウダータイプ）・分析レポートを発表」（https://www.atpress.ne.jp/news/8708832）
-  - 「民間航空機市場は2025年に2,376億2,000万米ドルと評価され、2026年には2,535億7,000万米ドルに成長し、CAGR 7.50％で推移し、2032年までに3,944億6,000万米ドルに達すると予測されています」（https://newscast.jp/news/4239767）
-  - 「CAGR（%） 7.50%」（https://newscast.jp/news/4239767）
-  - 「CAGRは7.50%です」（https://newscast.jp/news/4239767）
-  - 「モジュラー型ビデオウォールプロセッサの世界市場（2026年～2032年）、市場規模（4K、8K）・分析レポートを発表」（https://newscast.jp/news/4239767）
+  - 「ボーイングは過去最高の7,150億ドル（約109.7兆円）の受注残を抱えながら、四半期のフリーキャッシュフローはわずか6.31億ドル（約970億円）にとどまった」（https://finance.biggo.jp/news/aade3c7b-8ea4-4fef-a073-b98300d895df）
+  - 「青山鋼鉄、12月の高炭素フェロクロム購入価格を150元引き下げ 市場は底を打ったか」（https://www.iru-miru.com/article/86771）
+  - 「⚫ 我が国航空機産業は着実に成長を続けており、コロナ前には売上高ベースで2兆円規模にまで発展した」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「（2016~2018年平均）」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「約2000億円ともいわれる」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「機体 55.0%（0.61兆円） 29.0%（2.86兆円）」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「エンジン 33.3%（0.37兆円） 32.6%（3.22兆円）」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「装備品 11.7%（0.13兆円） 38.4%（3.79兆円）」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「合計 1.11兆円 9.87兆円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「注）記載の金額は各社航空部門の売上額（2022年時点、一部2021年時点）」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「（※）民間部門から撤退 売上額は2018年のもの防衛機事業に参画民間航空機事業にも参画」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「1.38兆円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「69兆円*3」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「3.1兆円*6」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「4.2兆円*7」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
 - 社会（人・担い手）：
   - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXMZO24642020U7A211C1TI1000/）
   - 「日本教育クリエイト、特定技能(介護分野)人材を」（https://www.atpress.ne.jp/news/8708832）
@@ -1263,22 +1263,23 @@
   - 「三井金属、亜鉛建値を18円引き下げ661円 米雇用統計受けたドル高が重荷 銅・真鍮削粉は据え置き」（https://www.iru-miru.com/article/83296）
   - 「気質がはびこり始め、首脳も官庁から派遣されてきた人材（いわば」（https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%88%AA%E7%A9%BA%E6%A9%9F%E8%A3%BD%E9%80%A0）
 - 技術（新しい技術・実証）：
-  - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発」（https://www.nikkei.com/article/DGXMZO24642020U7A211C1TI1000/）
-  - 「⚫ 加えて、エンジン事業は開発、販売時における大きな投資を経て、アフターマーケットにおいて利益を回収す」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
-  - 「国際共同開発への参画において、参画部位の設計製」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
-  - 「世界有数の航空機メーカーに、民間機の主要構造である主翼や胴体を供給するなど、国際共同開発・製造パートナーとして、世界屈指の規模や技術力を有しています」（https://www.mhi.com/jp/business/products-services/aviation/civil-aircraft）
-  - 「ボーイング727型機が開発され、」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
-  - 「E-mail ɿyama@fc.ritsumei.ac.jp」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「ϥϯεͷ SafranʢSafran Aircraft Enginesɼ౰࣌͸ Snecmaʣ͕.ˋɼIHI ͕.ˋɼGEnx」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「（ ３ ）開発と販売のプロセスにみる主導性：初期設計・システム統合・アフターマーケット」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「Newhouse, John () Boeing versus Airbus : the inside story of the greatest international」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「Peter, James St. () The History of Aircraft Gas Turbine Engine Development in the United」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「The Structure of International Division of Labor in the Commercial Aircraft」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「international division of labor in terms of commercial aircraft engine manufacturing.」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「Meanwhile, the leadership position is maintained by engine makers and Japanese」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「成田や関空など19空港、インフラの異常をAI検知 住商と老朽化対策」（https://www.nikkei.com/article/DGXMZO24642020U7A211C1TI1000/）
-  - 「SAP、少なくとも1万人の人員削減を検討 3年で2度目のAI向け再編」（https://ja.martincid.com/bussines-ja/%E3%83%9C%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0%E3%80%81%E6%B0%91%E9%96%93%E6%A9%9F%E9%83%A8%E9%96%80%E3%81%AE%E5%BE%93%E6%A5%AD%E5%93%A15%E5%89%8A%E6%B8%9B%E3%81%B8/）
+  - 「銅条輸出Report#74 2026年神戸からのAI関連向け輸出量急増」（https://www.iru-miru.com/article/86771）
+  - 「ニッケル輸出入Report #232ニッケル粉フレーク輸入 2026年AI関連の電子部品向け需要増加」（https://www.iru-miru.com/article/86771）
+  - 「昭和27 （1952） 年に平和条約が締結され航空機分野の開発が解禁されると、 政府は」（https://www.sojitz.com/pdf/jp/corporate/history/sky_comic.pdf）
+  - 「 航空機の開発は、大規模な資金獲得やリスク分散の観点から国際共同開発が世界的趨」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「勢となる中で、民間航空機開発プログラムへの日本企業の参加状況を整理します」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「今後の民間航空機開発プログラムと、想定される参入タイミングを整理します」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「資料）日本航空機開発協会(JADC)「 民間航空機に関する市場予測2017-2036」 2017.3より三菱UFJリサーチ＆コンサルティング作成」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「資料）ICF international 「Aerospace Production & Supply Chain Outlook」 2015」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「【図表7.主要機体メーカー（Boeing /Airbus）における主要機種別の市場予測】」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「資料）文部科学省/次世代航空科学技術タスクフォース「戦略的次世代航空機研究開発ビジョン」2014年8月、経済産業省「工業統計」2014年、日本自動車工業会ウエブサイト、」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「 開発期間：通常10年以上」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「 開発期間：通常1～2年程度」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「一方で、他産業で開発された先端技術が航」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「注釈*）1：主要企業の売上高合計（2012年）Airline Businessより、2：主要航空企業の燃料支出合計（推計）（2012年）IATAより、3,4,5：主要企業の売上高合計」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
+  - 「（2010年）現代航空論より、6：主要企業の保有機材価値（2013年現在）、Airline Businessより、7:主要企業の売上高合計（2012年）Airline Businessより」（https://www.kanto.meti.go.jp/seisaku/kouku_uchu/data/doko_timing.pdf）
 - 検索結果の抜粋：
+  - 「新旧 民間航空機 の受注納入について（26年10月） - MIRU — 新旧 民間航空機 の受注納入について（26年10月） - MIRU Iru-miru.com https://www.iru-miru.com > article」（https://www.iru-miru.com/article/87329）
   - 「ボーイング、 民間航空機 部門の2022年 受注 ・納入実績を発表 — ボーイング、 民間航空機 部門の2022年 受注 ・納入実績を発表 ボーイング ジャパン https://www.boeing.jp > プレスリリース」（https://www.boeing.jp/press-releases/2023/boeing-reports-2022-commercial-airplanes-orders-deliveries）
   - 「民間航空機受注 納入統計(26年6月） - MIRU — 民間航空機受注 納入統計(26年6月） - MIRU Iru-miru.com https://www.iru-miru.com > article」（https://www.iru-miru.com/article/84613?ranking_terms=1year）
   - 「米、 民間航空機 やジェットエンジン関連への関税を当面見送り — 米、 民間航空機 やジェットエンジン関連への関税を当面見送り Bloomberg https://www.bloomberg.com > news > articles > 2026-07-10」（https://www.bloomberg.com/jp/news/articles/2026-07-10/THXLELKK3NY900）
@@ -1293,7 +1294,6 @@
   - 「民間航空機 用プロペラシステム市場：世界市場予測、2026年 ... — 民間航空機 用プロペラシステム市場：世界市場予測、2026年 ... Newscast.jp https://newscast.jp > smart > news」（https://newscast.jp/smart/news/5928499）
   - 「民間航空機 MRO市場、2031年に1281億7000万米ドル規模 ... — 民間航空機 MRO市場、2031年に1281億7000万米ドル規模 ... CNET Japan https://japan.cnet.com > リリース」（https://japan.cnet.com/release/31220147/）
   - 「民間航空機受注 納入統計(26年4月） - MIRU — 民間航空機受注 納入統計(26年4月） - MIRU Iru-miru.com https://www.iru-miru.com > article」（https://www.iru-miru.com/article/83296）
-  - 「民間航空機 受注納入統計(26年4月） - MIRU — 民間航空機 受注納入統計(26年4月） - MIRU Iru-miru.com https://www.iru-miru.com > article」（https://www.iru-miru.com/article/83296）
 
 ## 航空機エンジン（aircraft engine）
 - 文脈：6 航空・宇宙 ①民間航空機
@@ -1509,21 +1509,21 @@
   - 「アメリカで製造されている「ANAFI USA」は、消防士や捜索救助隊、警備会社、測量・点検の専門家の高い要求に応えるために作られたパワフルなドローンです」（https://bluesky.vie-orner.com/column-2592）
   - 「製品に対しての見積り依頼と自分が選定したスペックの確認 回答まで24時間以内に先方から連絡があり少し待ってほしいといわれました 納期の兼合いがありましたのでメトリーで確認しました」（https://metoree.com/categories/8233/）
 - 顧客の競合（奪いに来る側）：
+  - 「：日本政府の調達方針と、米国の連邦資金プロジェクトにおける禁止規定」（https://skylinkjapan.com/blog/china-drone-supply-chain-risk-2026/）
+  - 「ランス、ドイツ、ギリシャ、ハンガリー、アイルランド、イタリア、日本、韓国、ルクセンブルグ、オランダ、ニュージー」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
+  - 「ランド、ノルウェー、ポーランド、ポルトガル、スペイン、スウェーデン、スイス、英国、米国 ※グループA」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
+  - 「言わずと知れたドローン業界の王者で、世界中で圧倒的シェアを誇るドローンメーカーがDJIです」（https://skylinkjapan.com/blog/drone-maker/）
+  - 「中国・深圳に本社を置き、世界中に開発・営業拠点を構え、コンシューマー/プロシューマー向けの空撮ドローンではほぼDJI以外の選択肢がないといえるほど圧倒的なポジションを築いています」（https://skylinkjapan.com/blog/drone-maker/）
+  - 「世界のドローンの7割以上のシェアを持っているとされており、産業向けドローンとしても農業/測量/点検/調査など、各用途に向けたハードウェアを展開しています」（https://skylinkjapan.com/blog/drone-maker/）
+  - 「現在は点検や測量用途に向けたコンパクトなハイエンドドローン「ANAFI」を主体とし業界でのシェアをより高めています」（https://skylinkjapan.com/blog/drone-maker/）
+  - 「2014年に設立されたAutel Roboticsは、中国深圳に本社をおき、欧米そして日本にも拠点を構えるドローンメーカーです」（https://skylinkjapan.com/blog/drone-maker/）
+  - 「台湾のドローン産業は日本の調達をどう変える？ 試験候補地18か所と2,400億台湾ドルの対象」（https://skylinkjapan.com/blog/drone-maker/）
+  - 「中国の「無翼飛車」が初飛行 車体に収めた3段ファンの仕組み」（https://skylinkjapan.com/blog/drone-maker/）
   - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
   - 「中国で「低空経済」が活況 人材不足100万人超との声も | Science Portal China」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
   - 「中国で「低空経済」が活況 人材不足100万人超との声も」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
   - 「中国民用航空局はこのほど、中国の「低空経済」（低空域飛行活動による経済形態）の市場規模が今年、1兆5000億元（1元＝約20円）となり、2035年には3兆5000億元に達するとの予測を発表した」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
   - 「データによると、24年末現在、中国国内にはドローン産業の運営企業が2万社以上あり、年間売上高は前年比39.5％増の約2100億元だった」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
-  - 「中国でドローン操縦士が人気に 月給60万円以上も」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
-  - 「マゼックスの代行サービス利用者には、更新時期のリマインド通知も提供されています」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「※２ 我が国との防衛装備品技術移転協定の締結国は、現在、１８カ国（米国、英国、豪州、インド、フィリピン、フランス、ドイツ、マレ」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
-  - 「ーシア、イタリア、インドネシア、ベトナム、タイ、スウェーデン、シンガポール、UAE、モンゴル、バングラデシュ、カナダ）」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
-  - 「この構造変化は、米国の政策にも表れている」（https://drone-journal.impress.co.jp/docs/special/1188632.html）
-  - 「米国では、Defense Innovation Unit（DIU）やAFWERXのような組織が、スタートアップや新興企業が防衛領域にアクセスするための仕組みを制度化してきた」（https://drone-journal.impress.co.jp/docs/special/1188632.html）
-  - 「DIUは、米国防総省がシリコンバレーなどの民間技術を国防領域へ取り込むために設けた組織である」（https://drone-journal.impress.co.jp/docs/special/1188632.html）
-  - 「この流れの先に、米国防総省のReplicator Initiativeも位置づけられる」（https://drone-journal.impress.co.jp/docs/special/1188632.html）
-  - 「富士フイルムの挑戦、インドに半導体材料工場 原料調達にも骨折る」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
-  - 「次の半導体大国、インド」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
 - 自社の競合（商社・代理店・仲介）：
   - 「登録手数料は1機体あたり2,400円で、登録後はリモートIDへの情報書き込みと機体への登録記号表示が必要です」（https://mazex.jp/blog/legal-hurdles.html）
   - 「登録手数料や申請費用、リモートID搭載のコストなど、導入時の追加費用が発生します」（https://mazex.jp/blog/legal-hurdles.html）
@@ -1541,6 +1541,7 @@
   - 「Boran Japan 日本総代理店就任のお知らせ - 【札幌のドローンスクール】ドローンライセンス・農業用ドローンの農薬散布講習｜NEXT INNOVATION株式会社」（https://next-innovation-g.com/boran-japan-exclusive-distributor/）
   - 「Boran Japan 日本総代理店就任のお知らせ」（https://next-innovation-g.com/boran-japan-exclusive-distributor/）
 - 政治（法・予算・規制）：
+  - 「※ 3 「輸出管理等」とは、貨物の輸出及び技術の提供の管理をいう」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
   - 「規制は２種類」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
   - 「＊1:外為法：外国為替及び外国貿易法 ＊2:輸出令：輸出貿易管理令 ＊3:外為令：外国為替令」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
   - 「リスト規制に該当する場合、用途・需要者にかかわらず、」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
@@ -1555,39 +1556,38 @@
   - 「させていることから、適切な輸出管理が重要」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
   - 「出典： Reuters、ウクライナ政府公式SNS」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
   - 「⚫ それらを未然に防ぐため、先進国を中心とした国際的な枠組（国際輸出管理レジーム）によ」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
-  - 「⚫ 我が国は外国為替及び外国貿易法（外為法）に基づき、輸出管理等※３を実施」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
 - 経済（規模・価格・為替）：
+  - 「同月24日には経済産業省の無人機産業基盤強化検討会が中間取りまとめを公表し、2030年に約8万台（想定需要約14万台の約6割）の国内供給体制構築を目標に掲げ、2025年度補正予算で量産体制構築支援に139億円を計上、設備投資費用等を最大2分の1補助するとしています」（https://skylinkjapan.com/blog/china-drone-supply-chain-risk-2026/）
+  - 「＊1:外為法：外国為替及び外国貿易法 ＊2:輸出令：輸出貿易管理令 ＊3:外為令：外国為替令」（https://www.meti.go.jp/policy/anpo/seminer/shiryo/anpo_drone.pdf）
+  - 「【技適なしでの飛行リスク】 違反行為: 電波法第4条違反 罰則: 以下のいずれか ├─ 1年以下の懲役 ├─ 100万円以下の罰金 摘発事例（2025年）: ├─ 無認証DJI Phantom で違反送検（5件） ├─ Amazon で購入した無認証機で飛行（3件） └─ 各事件で 100万円の罰金」（https://mmoww.net/jp/drone/drone-import-regulation-2026/）
+  - 「【ドローン販売店などが行う輸入】 Step 1: 仕入れ先との契約 └─ 海外メーカーと商品＆価格合意 Step 2: 船荷証券（B/L）の取得 ├─ フォワーダー（国際物流業者）に依頼 └─ 「ドローン 100台」などの詳細を指定 Step 3: 輸出国での手続き └─ 出荷国での電波認証確認 └─ 輸出申告（出荷国税関） Step 4: 日本税関への正式申告 ├─ 輸入申告書の提出（税務署対応） ├─ 商品説明書・技術仕様書の提出 ├─ インボイス（請求書）の提出 └─ 関税額の支払（銀行振込または立替） Step 5: 検査・許可 ├─ 税関検査官による検査（可能性） ├─ 必要に応じて 1個体の試験機抜き取り └─ 許可書発行 Step 6: 配送 └─ 日本の港湾から陸送で納品」（https://mmoww.net/jp/drone/drone-import-regulation-2026/）
+  - 「技適なしドローンの購入＆使用 → 特に Phantom 3 などの古い機体 → 電波法違反で 100万円罰金」（https://mmoww.net/jp/drone/drone-import-regulation-2026/）
+  - 「ポッポ「Amazon.com での購入なら、ほぼ関税なし（小額免税）」 ピヨ「商品価格が $500 の場合、関税 $0 となるケース多し」（https://mmoww.net/jp/drone/drone-import-regulation-2026/）
+  - 「100％の追加関税は、店頭価格が必ず2倍になるという意味ではありません」（https://nouka-otetsudai.jp/report/%E7%B1%B3%E5%9B%BD%E3%81%8C%E3%83%89%E3%83%AD%E3%83%BC%E3%83%B3%E8%BC%B8%E5%85%A5%E8%A6%8F%E5%88%B6%E3%82%92%E5%BC%B7%E5%8C%96/）
+  - 「2010年台前半から徐々に世の中に普及してきたドローンは、機体性能の進化や世界各国での法律の整備が進んでおり、国内のドローンビジネスの市場規模も拡大し続けています」（https://skylinkjapan.com/blog/drone-maker/）
+  - 「2009年創業のマゼックスは、農業・林業・電設・運搬などさまざまな産業向けの高機能・低価格を両立した産業用ドローンを独自の技術により開発しています」（https://skylinkjapan.com/blog/drone-maker/）
   - 「中国民用航空局はこのほど、中国の「低空経済」（低空域飛行活動による経済形態）の市場規模が今年、1兆5000億元（1元＝約20円）となり、2035年には3兆5000億元に達するとの予測を発表した」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
   - 「データによると、24年末現在、中国国内にはドローン産業の運営企業が2万社以上あり、年間売上高は前年比39.5％増の約2100億元だった」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
   - 「登録していない機体を飛行させると、50万円以下の罰金が科される可能性があります」（https://mazex.jp/blog/legal-hurdles.html）
   - 「国内のドローンビジネス市場は2025年度には4,987億円（前年比13.4%増）に拡大すると予測されており、適切な登録制度への対応は、この成長市場で事業を展開するための基本条件といえるでしょう」（https://mazex.jp/blog/legal-hurdles.html）
   - 「まず法的には、航空法違反として50万円以下の罰金が科される可能性があります」（https://mazex.jp/blog/legal-hurdles.html）
   - 「国内ドローンビジネスの市場規模は2030年度には1兆195億円に達する見込みであり、特にサービス市場は2024年度の2,295億円から2030年度には5,288億円へと年平均成長率14.9%で拡大すると予測されています」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「2.代行サービスの利用： マゼックスでは、提携の行政書士による代行申請サービスをメーカー特別価格で提供しています」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「・自家運用：初期費用110万円（機体+研修）、年間維持費13万円、5年総額175万円」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「・委託業務：初期費用なし、年間費用350万円、5年総額1,750万円」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「を誇り、創業10年の知識と経験を活かして高機能かつ低価格な製品を提供しています」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「A: 機種や性能によって50万円～300万円程度が一般的です」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「運用に資格取得が必要になるのでスクールなどの費用が20～30万円程度かかります」（https://agri-drone.jp/merit-demerit/）
-  - 「その後、機体購入という流れになりますがドローン機体は100万円以上かかるものが多く、運用し続けるためには毎年のメンテナンス費も必要になってきます」（https://agri-drone.jp/merit-demerit/）
-  - 「10haの圃場に1回散布すると20～30万円の収入になる」（https://drone-navigator.com/drone-pesticide-spraying-business）
-  - 「初期費用+諸経費の目安は300万円前後」（https://drone-navigator.com/drone-pesticide-spraying-business）
 - 社会（人・担い手）：
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
-  - 「中国で「低空経済」が活況 人材不足100万人超との声も | Science Portal China」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
-  - 「中国で「低空経済」が活況 人材不足100万人超との声も」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
-  - 「現在、200以上の応用シーンが確認されており、今後数年間で、民生用ドローン、つまり『低空経済』分野の人材は100万人以上不足するだろう」と述べた」（https://spap.jst.go.jp/china/news/250604/topic_5_01.html）
-  - 「スバルで働くなら期間工と派遣どっち？給料・寮・雇用条件を比較」（https://factory-dx-center.com/industrial-drone-manufacturers/）
-  - 「テラドローンが機体の要求仕様を定め、業務提携先が持つ既存の設備、人材、量産・品質管理ノウハウを活用し、国内で設計、組み立て、検査、品質保証を行います」（https://terra-drone.net/27927）
-  - 「2.5.1 無人航空機操縦者技能証明制度に基づいた登録講習機関」（https://research.impress.co.jp/report/list/drone/502419）
-  - 「​外部環境を見ると、様々な現場作業における人手不足／業務効率化志向を背景としたドローン活用ニーズがあり、実需面でのドローン活用は安定推移する見込みである」（https://www.yano.co.jp/press-release/show/press_id/4036?srsltid=AY6E962ApwUS6LIJ4cFzM6-rD6lR3X1CZMtWtjeybCIKZKZdp6k3J6Xm）
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOFD1787C0X10C26A4000000/）
-  - 「人材開発支援助成金等の厚生労働省管轄の助成金については、社会保険労務士と連携してサポートします」（https://kddi.smartdrone.co.jp/column/subsidy/814/）
-  - 「中小企業省力化投資補助金（一般型）は、人手不足に悩む中小企業等に対して、個別の現場や事業内容に合わせた設備導入・システム構築等の多様な省力化投資を支援する補助金です」（https://kddi.smartdrone.co.jp/column/subsidy/814/）
-  - 「人材開発支援助成金は、企業が雇用する労働者に対して職務に関連する訓練を実施する場合に、訓練経費や訓練期間中の賃金の一部について助成を受けられる制度です」（https://kddi.smartdrone.co.jp/column/subsidy/814/）
-  - 「作業効率の大幅な向上や人手不足の解消など、多くのメリットをもたらす一方で、2022年に施行されたドローン登録制度への対応が必須となりました」（https://mazex.jp/blog/legal-hurdles.html）
-  - 「人手不足も解消する！？農薬散布用ドローンがもたらすメリットとデメリットとは？ ｜ 農薬散布ドローン販売・スクール・散布代行｜株式会社SWIFT」（https://agri-drone.jp/merit-demerit/）
-  - 「人手不足も解消する！？農薬散布用ドローンがもたらすメリットとデメリットとは？」（https://agri-drone.jp/merit-demerit/）
+  - 「また、少子高齢化に伴う労働力不足への対策として、建設現場の自動測量や農薬散布の自動化が急速に進展したのもこの時期の特徴です」（https://akihabara-ds.com/column/detail/40/）
+  - 「人手不足が深刻化する建設や農業の現場では、ドローン活用が標準的な業務プロセスとして定着しました」（https://akihabara-ds.com/column/detail/40/）
+  - 「特に運用コストの高さと、高度な自律飛行を支える専門人材の不足が大きな懸念として挙げられます」（https://akihabara-ds.com/column/detail/40/）
+  - 「従来の建設機械や農業機械と同様、深刻化する人手不足を補い、現場の生産性を向上させるツールとして、今後も市場拡大を後押しすることが期待されます」（https://research.impress.co.jp/report/list/drone/502419）
+  - 「1.7.1 2022年の改正で創設された機体認証と技能証明の2制度」（https://research.impress.co.jp/report/list/drone/502419）
+  - 「1.7.4 無人航空機操縦者技能証明制度」（https://research.impress.co.jp/report/list/drone/502419）
+  - 「2.4.4 人材会社」（https://research.impress.co.jp/report/list/drone/502419）
+  - 「さらに、物流・農業分野での担い手不足の解消に向け、ドローン技術への期待が高まっています」（https://column.suzak.inc/market-industry-analysis/drone-market-size/）
+  - 「建設・インフラ業界の担い手不足を補う手段としても注目され、投資や研究開発が継続すると見込まれます」（https://column.suzak.inc/market-industry-analysis/drone-market-size/）
+  - 「物流・農業分野での担い手不足を背景に、自律飛行による業務代替への期待が高まっています」（https://column.suzak.inc/market-industry-analysis/drone-market-size/）
+  - 「一方で、収益化モデルの確立やパイロット人材の育成、セキュリティ対策などが業界共通の課題として残っています」（https://column.suzak.inc/market-industry-analysis/drone-market-size/）
+  - 「先の米国の法改正を受けて、パイロット人材の育成だけでなく、事業者としての認証についても、今後日本でも検討が始まると考えています」（https://column.suzak.inc/market-industry-analysis/drone-market-size/）
+  - 「国土交通省操縦者・運航管理者の技能確保WG委員」（https://column.suzak.inc/market-industry-analysis/drone-market-size/）
+  - 「​外部環境を見ると、様々な現場作業における人手不足／業務効率化志向を背景としたドローン活用ニーズがあり、実需面でのドローン活用は安定推移する見込みである」（https://www.yano.co.jp/press-release/show/press_id/4036?srsltid=AY6E962jX-uhMa4YrVQLVZE4aeMlsbQ4g0oyNQW8RbYRwUgEjaGoTLro）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOFD1787C0X10C26A4000000/）
 - 技術（新しい技術・実証）：
   - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発」（https://www.nikkei.com/article/DGXZQOUC17B9X0X10C24A1000000/）
   - 「クアルコムがフィジカルAI開発拠点「QJRC」 トヨタやソニー、ドコモ、KDDIらも参画」（https://businessnetwork.jp/article/6198/）
@@ -1605,21 +1605,21 @@
   - 「2020.6.19 ニュースリリース『「2019年度みちびきを利用した実証実験」の国内・海外実験結果のインタビュー取材記事掲載』」（https://www.funlead.co.jp/media/20210212/）
   - 「TEL：03-5656-0055 E-mail：」（https://www.funlead.co.jp/media/20210212/）
 - 検索結果の抜粋：
-  - 「ドローン ソリューション 市場 に関する調査を実施（ 2026 年） — ドローン ソリューション 市場 に関する調査を実施（ 2026 年） yano.co.jp https://www.yano.co.jp > press-release > show > press_id」（https://www.yano.co.jp/press-release/show/press_id/4036?srsltid=AY6E962ApwUS6LIJ4cFzM6-rD6lR3X1CZMtWtjeybCIKZKZdp6k3J6Xm）
-  - 「人手不足倒産が過去最多に。今こそ企業が考えるべき「ドローン人材」... — Aug 2, 2026 · 人手不足倒産が過去最多に。採用だけでは解決できない時代へ 建設業でも人手不足は深刻化している 人手不足対策として注目される「ドローン活用」 ドローンは「人の代わり」ではなく「人の価値を上げる道具」 必要なのは「飛ばせる人」ではなく「仕事にできるドローン人材」 企業が ...」（https://sky-stage.jp/column/drone-jinzai-jigyo）
-  - 「人手不足が深刻化する農業現場に向けて、農業用ドローンの活用事例、... — Jul 27, 2026 · 4-3. 用途別に見る機種選定の考え方 5. よくある質問 6. まとめ 日本では少子高齢化による人口減少が進み、農業現場での 人手不足 が大きな課題となっています。 こうした状況を背景に、農薬散布や農作業の効率化を担うドローンの活用が広がっています。」（https://column.suzak.inc/agriculture-forestry/agricultural-drone-usage/）
-  - 「自律飛行ドローンで人口不足に直面する業務を効率化：日経ビジネス電... — Jul 12, 2019 · 橋梁下や屋内など、非GPS環境下でも自ら考えて飛ぶ産業用ドローンを提供。インフラ点検や配送業務など危険や人手不足に直面する業務の効率化、無人化を目指す。」（https://business.nikkei.com/atcl/NBD/19/00111/00027/）
-  - 「現場で進むドローンAI導入｜業務効率と安全性を高める実践事例 | Beyo... — 人手不足という構造的課題に対し、テクノロジーが熟練技術者の知見を継承し、24時間365日、現場の健全性を守り続ける未来がすぐそこまで来ています。 ドローンAIの導入をご検討中の方へ」（https://www.beyondai.co.jp/media/droneai/）
-  - 「防衛省・自衛隊と接点があるドローンメーカー12社【2026年】 — Sep 11, 2026 · シリーズ：産業用ドローン／UAV市場 2026（全3本） 第1回： 【2026年最新版】産業用ドローンメーカー35社｜5つのトレンドと選び方 第2回（このブログ）：日本の防衛省・自衛隊と接点があるUAVメーカー12社を調べてみた。 採用と実証は別だった【2026年版】」（https://skylinkjapan.com/blog/japan-defense-public-safety-uav-manufacturers-2026/）
-  - 「Japan Commercial Drone Market Size, Share & Growth Report By 2034 — The Japan Commercial Drone Market size was valued at USD 435.98 Million in 2025 and is projected to reach USD 1824.66 Million by 2034, growing at a CAGR of 17.24% during the forecast period (2026-2034).」（https://deepmarketinsights.com/vista/insights/commercial-drone-market/japan）
-  - 「Japan Commercial Drone Market Outlook, 2030 - Grand View Research — Jun 3, 2026 · The commercial drone market in Japan is expected to reach a projected revenue of US$ 3,069.4 million by 2030. A compound annual growth rate of 14.9% is expected of Japan commercial drone market from 2025 to 2030.」（https://www.grandviewresearch.com/horizon/outlook/commercial-drone-market/japan）
-  - 「japan UAV (Drone) Market Size, Share,Trends, Growth Analysis ... — The JAPAN UAV (Drone) Market was valued at $494 Million in 2025 and projected to reach to $732.3 Million by 2030, representing a compound annual growth rate of 8.2%. Japan's UAV market is positioned for sustained growth through 2030, supported by government initiatives promoting drone adoption and a mature regulatory environment th」（https://www.marketsandmarkets.com/Market-Reports/geography/unmanned-aerial-vehicles-uav-market/japan）
-  - 「働く ドローン 続々！ビジネスの課題を急ピッチで解決 - IR情報 — 働く ドローン 続々！ビジネスの課題を急ピッチで解決 - IR情報 古河電池 https://corp.furukawadenchi.co.jp > news > news-20240220」（https://corp.furukawadenchi.co.jp/ja/news/news-20240220.html）
-  - 「【特集】 ドローン ビジネス市場規模は2030年度に9544 億円 へ — 【特集】 ドローン ビジネス市場規模は2030年度に9544 億円 へ ドローンジャーナル https://drone-journal.impress.co.jp > ... > 市場規模/データ」（https://drone-journal.impress.co.jp/docs/special/1188507.html）
-  - 「中国で｢農業 用ドローン ｣市場が急拡大する背景 2大メーカー ... — 中国で｢農業 用ドローン ｣市場が急拡大する背景 2大メーカー ... 東洋経済オンライン https://toyokeizai.net > articles」（https://toyokeizai.net/articles/-/397398?display=b）
-  - 「防衛は 輸入 だけでは築けない――1兆円の無人アセット投資が ... — 防衛は 輸入 だけでは築けない――1兆円の無人アセット投資が ... ドローンジャーナル https://drone-journal.impress.co.jp > 特集 > 防犯/監視/警備」（https://drone-journal.impress.co.jp/docs/special/1188632.html）
-  - 「ドローン 関税100%の衝撃 日本製「15%上限」に付いた条件と — ドローン 関税100%の衝撃 日本製「15%上限」に付いた条件と note https://note.com > 政治・経済 > ビジネス・経済」（https://note.com/hirokimiyano/n/nd5329520fe61）
-  - 「産業用ドローン メーカー53社 - メトリー — 産業用ドローン メーカー53社 - メトリー Metoree https://metoree.com > ロボット」（https://metoree.com/categories/8233/）
+  - 「産業用ドローン の有名国内・ 海外 メーカー8選 - ドロサツ!! — 産業用ドローン の有名国内・ 海外 メーカー8選 - ドロサツ!! Drosatsu https://drosatsu.jp > information > sangyo-ki-maker-syoukai」（https://drosatsu.jp/blogs/information/sangyo-ki-maker-syoukai?srsltid=AY6E9609GiUoB5aUqH9k-ANdndujTp2Itc3wWsTjBgr69XToacL8theY）
+  - 「ドローン ソリューション 市場 に関する調査を実施（ 2026 年） — ドローン ソリューション 市場 に関する調査を実施（ 2026 年） yano.co.jp https://www.yano.co.jp > press-release > show > press_id」（https://www.yano.co.jp/press-release/show/press_id/4036?srsltid=AY6E962jX-uhMa4YrVQLVZE4aeMlsbQ4g0oyNQW8RbYRwUgEjaGoTLro）
+  - 「AIドローンで建設現場の人手不足を解消する12の活用事例と導入効果 — 2026年の建設現場で深刻化する人手不足。 AIドローンを活用した現場DXで、測量や安全管理を効率化し生産性を向上させる12の活用事例と導入効果を徹底解説します。」（https://tomorrowai.jp/drone/ai-drone/）
+  - 「担い手不足の建設・土木現場をどう支えるか──ドローン自動化とデジタ... — Jun 19, 2026 · 国の支援事業や地域の共創プログラムが、その実装を後押ししている点も心強い動きです 6 4。 こうした自動化・遠隔運航の現場で力を発揮するには、機体の操縦技術だけでなく、飛行計画や安全管理、データ活用までを見通す視点が求められます。」（https://seino-drone.com/2026/06/19/担い手不足の建設・土木現場をどう支えるか──/）
+  - 「人手不足倒産が過去最多に。今こそ企業が考えるべき「ドローン人材」... — Aug 2, 2026 · 人手不足の時代だからこそ、人と企業に新しい価値を。 SKYSTAGEは、ドローンを通じて、これからの働き方と事業づくりをサポートします。 マンション・ビル等の赤外線調査・外壁調査・修繕見積のご依頼は専用フォームから（担当が優先対応します）。」（https://sky-stage.jp/column/drone-jinzai-jigyo）
+  - 「【なぜ今、ドローンなのか】人手不足の時代から、労働供給制約の時代... — Sep 7, 2026 · AIやロボティクスを扱う専門人材も不足するため、専門知識がなくても使える仕組みづくりが重要です。 ドローンは省人化の道具にとどまらず、人が判断に集中できる環境をつくる手段になります。」（https://column.suzak.inc/news/drone-solution/）
+  - 「【2026年最新版】産業用ドローンメーカー35社｜用途別の選び方と導入... — Jul 30, 2026 · 2026年8月時点の公開情報で産業用ドローンメーカー35社を調査。 ドローンポート、AI解析、型式認証など5つの最新トレンドを押さえたうえで、国籍・得意分野・代表製品・日本での販売状況を比較表で整理し、用途別の選び方と導入時の確認項目を解説します。」（https://skylinkjapan.com/blog/industrial-drone-manufacturers-2026/）
+  - 「AIドローンの最新技術2026 自律飛行・レベル4・点検まで実用段階を読... — Jun 5, 2026 · AIドローン最新技術を2026年の実用段階から解説。 自律飛行、エッジAI、レベル4、インフラ点検、物流、防災、ドローンポート、運航管理の現在地と未来を整理します。」（https://tomorrowai.jp/drone/japan-drone-2026/）
+  - 「【2026年最新】ドローン技術の最前線5選！非GPS完全自律からAIスウォ... — Sep 28, 2026 · こんにちは！ ドローンの最先端テクノロジーと産業実装のトレンドを追う技術解説シリーズです。 2026年現在、ドローンを取り巻くハードウェア・ソフトウェアの進化スピードはかつてない領域に突入しています。」（https://note.com/y_drone_a/n/n83d44e90bc35）
+  - 「ドローンビジネス調査報告書2026 | インプレス総合研究所 — 本書の概要 今年12年目の発行となるドローンビジネス調査報告書の2026年度版。 ドローンの業務活用は、実証実験のフェーズから実業務での利用に移行され始めています。 本書は、実運用にあたっての課題をとらえるべくリニューアルします。」（https://research.impress.co.jp/report/list/drone/502419）
+  - 「【2026年】産業用ドローンのおすすめ10製品（全13製品）を徹底比較！... — Jul 15, 2026 · 産業用ドローンとは？ 産業用ドローンとは、 業務利用を前提に開発された無人航空機 のことです。 農業・建設・物流・点検・測量など、多様な産業分野で活用されています。」（https://www.itreview.jp/categories/industrial-drone）
+  - 「ドローンは2026年に何が変わった？新たな規制と技術動向を解説 | MBPJ... — Jul 9, 2026 · 特に法律上の飛行禁止区域の拡大や重積荷無人航空機の開発、AIによる自律飛行、商用用途での実運用の見通しなど、多くの変化が現実のものとなりました。 この記事では、最新情報をもとにドローン 2026年 何が変わったかを包括的に解説します。」（https://www.mbpjapan.net/archives/1208）
+  - 「Japan Commercial Drone Market Size & Outlook, 2026-2033 — Jun 3, 2026 · Horizon Databook provides a detailed overview of country-level data and insights on the Japan Commercial Drone Market Outlook, including forecasts for subscribers.」（https://www.grandviewresearch.com/horizon/outlook/commercial-drone-market/japan）
+  - 「Japan Commercial Drone Market Size, Share & Growth Report By 2034 — Evaluate Japan Commercial Drone Market estimates and forecast assumptions to inform strategic planning, using the reported 17.24% CAGR for 2026–2034. Explore potential revenue opportunities across the Commercial Drone Market segmentation landscape, including Fixed-Wing, Mapping.」（https://deepmarketinsights.com/vista/insights/commercial-drone-market/japan）
+  - 「Japan Drones Market Size, Share, Trends & Outlook 2034 — Oct 29, 2026 · The Japan drones market grew from USD 1.21 Billion in 2020 to USD 2.01 Billion in 2025, and further to USD 2.22 Billion in 2026, underpinned by sustained growth in commercial drone adoption and supportive government policy.」（https://www.imarcgroup.com/japan-drones-market）
 
 ## 空飛ぶクルマ（eVTOL）
 - 文脈：6 航空・宇宙 ③空飛ぶクルマ
@@ -1628,53 +1628,53 @@
   - 「機体メーカーと国内運航会社の調達・法務担当への聞き取りと、上場メーカーの年次報告書にある受注残の注記を照合して確かめる」（https://zukan365.com/aam-uam/）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOCC0391J0T00C26A7000000/）
 - 顧客（金を払う側）：
-  - 「空飛ぶクルマの実用化に取り組むベンチャーやスタートアップ企業にとっても、非常に心強いことだといえますね」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「──福澤さんは有志団体「CARTIVATOR」と、空飛ぶクルマによるビジネス創出を目指す企業「SkyDrive」の2つの組織を立ち上げられています」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「：まずCARTIVATORに関しては、自動車メーカーの若手エンジニアを中心とした課外活動です」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「また、NECや自動車メーカーをはじめとするさまざまな企業からのスポンサーシップも獲得できました」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「ロードマップも2020年のさらに先を見据えており、2023年に機体の販売を開始、2026年に量産開始、さらに2050年には、誰もが自由に空を飛べる時代を創り上げるというビジョンを描いています」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「NECとしても、CARTIVATOR／SkyDriveをはじめとした機体メーカーやほかのさまざまな業種のパートナーと力を合わせ、事業開発と技術開発を着実にステップバイステップで進めていきたいと思います」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「・欧米メーカーの開発先行による国産機体の市場形成の不確実性」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・自動・自律飛行や航続距離延長に向けた要素技術研究開発、サプライヤー生産設備投資」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「ビジネスモデルの不確実性、欧米メーカーの先行、」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・開発状況では、欧米メーカーが一歩先を歩んでおり、欧米航空当局への機体認証取得に向けた動きも進んでいると見られている」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「また、いくつかの地域では、地域の特長を活かした取組を地元企業や関連事業者と連携し、社会実装に向けた取組を実施中」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「開発で先行する欧米メーカーが世界シェアを先行取得する可能性があり、国産機体の早期参入には、OEMや裾野産業における要素技術開発や設備投資が重要」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「地域の特長を活かした取組を地元企業や関連事業者と連携し、社会実装に向けた取組を実施中」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「空飛ぶクルマは世界的に技術開発段階にあり、機体・サービス市場は未成立で、欧米メーカーが開発で一歩先を歩んでいます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「自動車部品・電機・精密加工などのものづくり企業が地域にあれば、空飛ぶクルマの部品やMROの分野に挑戦するきっかけになります」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
+  - 「非軍事用の無人航空機（UAV）は当初、純粋な娯楽用ガジェットとして売り出されていましたが、起業家や産業界の大企業がその無限ともいえる可能性に目を向けるまで、そう時間はかかりませんでした」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「また、「誰もが空を飛べる」という構想を掲げるドイツの新興企業ボロコプターは、2Xを開発しました」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「それでも、その規制が導入される前でさえ、遊覧飛行は月5,000便未満でした」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC248230U4A720C2000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC248230U4A720C2000000/）
+  - 「23. 植物工場 ・・・p.112」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・構造的な人手不足を背景とする潜在的な導入需要を顕在化さ」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・自律性と汎用性を高めたAIロボットの実現により、これまでロボットの導入が十分に」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・経済的重要性：フィジカルAI導入を通じたサプライチェーン全体のDX・GXを実現」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・戦略的重要性：フィジカルAI導入による省力化を通じ構造的人手不足の解決に貢献」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・ハードとソフトの統合力に加えて、導入後の運用力が競争力を左」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「右するフィジカルAIは、工場等の現場データやノウハウ、高い品」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・こうした我が国の強みを最大限に活用し、供給側（開発・量産・」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「サプライチェーン）と需要側（導入・運用・制度・現場環境）に」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・市場規模、導入ニーズ、技術的な導入容易性等を踏まえ、重点的」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
 - 顧客の顧客（発注元が求めること）：
-  - 「また、国土交通省や海外の監督官庁の認証もきちんと取得する必要があります」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「課題は認証・試験の人材不足、離着陸場（バーティーポート）などのインフラ不足、ビジネスモデルや国際規格の不確実性、社会的受容性です」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・認証に関する国際的な統一基準がなく、諸外国でも制度整備が進行中」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・自動・自律飛行や航続距離延長に向けた要素技術研究開発、サプライヤー生産設備投資」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・認証取得を促進するため、認証ノウハウの蓄積とともに、認証に使用する規格の国際標準化を推進」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「主な課題はビジネスモデルと国産機体の市場形成の不確実性、認証に関する国際的な統一基準がないことです」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「また、飛行試験ができる環境は不足しており、技術開発や認証のボトルネックになり得る」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・開発状況では、欧米メーカーが一歩先を歩んでおり、欧米航空当局への機体認証取得に向けた動きも進んでいると見られている」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「開発で先行する欧米メーカーが世界シェアを先行取得する可能性があり、国産機体の早期参入には、OEMや裾野産業における要素技術開発や設備投資が重要」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「欧米の航空当局での機体認証取得の動きも進む」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・国内サプライヤーでは、国内外の部品・MRO市場（特に付加価値の高い分野）において、主たる地位とシェアの獲得を目指す」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「地域未来戦略のKPIとしては、たとえば「空飛ぶクルマ・航空関連の部品開発に取り組む地元企業の数」「航空分野の認証や品質管理の研修受講者数」「観光地での短距離運航の実証件数」などが、このロードマップと方向をそろえやすい指標です」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「国内サプライヤーは、国内外の部品・MRO市場（特に付加価値の高い分野）で主たる地位とシェアの獲得を目指します」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・海外の技術や設備では取得できない認証に有利な試験機能」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「認証支援・試験・人材・産学官のプラットフォームを整えることで、関連企業が特定の地域に集まることを目指している、と読めます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
+  - 「し、重要なコンポーネントの開発・製造能力やOEM機能を強化」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・AIロボットのOEMや重要コンポーネントの開発・製造機能」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・産業用ロボットや自動車産業など、日本の競争力あるサプライチェーンと連携し、多用途ロボットOEMの育成を推進」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・ティーチングカスタマーやOEM等と協働し、工場、物流、小売、防災、介護、家庭等への導入を念頭にモックアップ環境で」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「性認証制度や安全規制の在り方をAISIと連携しながら検討」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「グカスタマー、OEM、ユー」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「ロボットOEMの育成や、」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「• 国内のデータ連携のためのトラストサービスを体系化するとともに、国が整備する法人トラスト認証」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「の仕組みを活用して、データの信頼性を高め、他国との関係でも相互認証されるよう検討を進める」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「や認証の基盤等）は、行政運営や国民生活に不可欠」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・データプラットフォームについては、安全な認証基盤、データ連携・システム間連携によ」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・データプラットフォーム：安全な認証基盤、データ連携により、より」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「• 公共分野のDX基盤（端末やネットワーク、クラウドやAIの基盤、データ連携や認証の基盤、基幹的な情」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「 国・地方のDX基盤（GSS、ネットワーク、ガバメントクラウド、データ連携基盤・認証基盤、外国人政策のDX基盤等）は行政運営や国民」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・ハイパースケーラー等の導入先の要求仕様の先読みや、 国研や大学・研究機関との連携によるAPN関」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「部品・MRO（整備・修理・オーバーホール）市場での主たる地位とシェアの獲得、航空産業の新たなサプライチェーン構築も目標です」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・開発支援を行っている国内機体（マルチコプター型）は、都市内運航や観光などの短距離路線で強みを持ち、これらのニーズがある都市及び観光地において価格競争力を活かしながらビジネスモデルを構築し、市場展開する」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・国内外の部品・MRO市場において、主たる地位とシェアの獲得を目指す」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「空飛ぶクルマの国内機体（マルチコプター型）は、都市内運航や観光などの短距離路線で強みを持ち、価格競争力を生かしてビジネスモデルを構築します」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年頃に約1500億円の国内外市場の獲得と、部品・MRO市場での主たる地位とシェアの獲得を目指します」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・我が国でも、国内のスタートアップを中心に安価かつコンパクトな機体や、ハイブリッド機体を開発中」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「開発で先行する欧米メーカーが世界シェアを先行取得する可能性があり、国産機体の早期参入には、OEMや裾野産業における要素技術開発や設備投資が重要」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・国内サプライヤーでは、国内外の部品・MRO市場（特に付加価値の高い分野）において、主たる地位とシェアの獲得を目指す」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「（特に付加価値の高い分野）で主たる地位とシェア」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「国内サプライヤーは、国内外の部品・MRO市場（特に付加価値の高い分野）で主たる地位とシェアの獲得を目指します」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「空飛ぶクルマの勝ち筋は、国内機体が強みを持つ都市内運航や観光などの短距離路線で、価格競争力を生かしてビジネスモデルを構築し市場展開することです」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「都市内運航や観光などの短距離路線で強みを持つ国内機体（マルチコプター型）を育て、価格競争力を生かしたビジネスモデルで市場展開する計画です」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年頃に約1500億円の国内外市場の獲得と、部品・MRO市場での主たる地位とシェアの獲得を目指し、ビジネスモデル検証・制度整備・要素技術開発・規格の国際標準化を進めます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「あわせて、国内サプライヤーが部品・MRO市場で主たる地位とシェアを獲得し、航空産業の新たなサプライチェーンを構築して自律性を確保することが戦略的な目標です」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「国内機体（マルチコプター型）が強みを持つ都市内運航や観光などの短距離路線で、価格競争力を生かしたビジネスモデルを構築し市場展開することです」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC248230U4A720C2000000/）
+  - 「シェア約7割を有し、モーター、減速機等の主要コンポーネントでも高い競争力を持」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「一方、サービスロボット市場（約2.8兆円）での世界シェアは１割強にとどまる」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「 現状、我が国は、産業用ロボット市場で世界シェア約7割を有し、モーター、減速機、センサー、蓄電池等の主要部品でも高い」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「して、世界シェア3割超の獲得」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・かつて我が国半導体産業は世界シェアの約50％を誇ったが、日米貿易摩擦、日の丸」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・半導体設計は米国、製造は台湾、製造装置は日本・米国・欧州、部素材は日本に強」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「 かつて我が国半導体産業は世界シェア約50％を誇ったが、日米貿易摩擦や国内のデジタル化低迷等を背景に凋落し、現在は」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「• データ精製・データ連携を中核的に担う安価な国内プラットフォームサービスを育成する」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「証を通じ、これらを中核的に担う安価な国内プラッ」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「流の素材や部品の領域においては市場シェア 1位で市場競争力も有しているものの、 サプライ」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「チェーン下流の光通信機器の国内ベンダーはそれらに見合ったグローバルシェアを獲得できてい」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「はじめとして市場シェアを拡大し、2030年」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「までにグローバルシェア10％(現状 約5％)」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「シェアを拡大し、それを梃子としてグローバル市場におけるシェア拡大」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
 - 自社の競合（商社・代理店・仲介）：
   - 「エアモビリティ、スイスの「空飛ぶクルマ」メーカーと代理店契約 │ LOGI-BIZ online（ロジビズ・オンライン）」（https://online.logi-biz.com/42936/）
   - 「エアモビリティ、スイスの「空飛ぶクルマ」メーカーと代理店契約」（https://online.logi-biz.com/42936/）
@@ -1692,70 +1692,75 @@
   - 「航空会社のとなりで、商社と鉄道会社も大切な役割を担っています」（https://tobuzo30000ft.com/japan-evtol-operators/）
   - 「商社は、海外メーカーの機体を日本に持ち込み、事業として成り立たせる「橋渡し役」です」（https://tobuzo30000ft.com/japan-evtol-operators/）
 - 政治（法・予算・規制）：
-  - 「熱を帯びる「空飛ぶクルマ」開発レース、欧米政府は支援を強化」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「・スタートアップをはじめとした革新的技術の社会実装を後押しするため、バッテリ性能向上、機体軽量化、動力ハイブリッド化、遠隔・自動・自律飛行、シミュレーション等を用いた設計など、経済安全保障の視点やデュアルユースも想定した研究開発支援」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「Q. 空飛ぶクルマの補助金や公募はありますか？」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「ロードマップには、研究開発支援、部品開発や生産設備の導入支援、ビジネスモデル検証、離着陸場の整備・普及の促進などの方向性が書かれていますが、具体的な補助事業・予算・公募の内容は記載されていません」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「空飛ぶクルマやドローンの研究開発をめぐる国の公募事業で、日本航空（JAL）が補助金や委託費を不適切に受給していたことが分かりました」（https://tokyonewsmedia.com/archives/24729）
-  - 「JALは記者会見で、イノベーション本部長の飯山高広氏が「誠に申し訳ございませんでした」と陳謝し、原因として予算の100％執行に対する現場への過度なプレッシャーがあったと説明しました」（https://tokyonewsmedia.com/archives/24729）
-  - 「今回の不適切受給は、国が次世代空モビリティ分野に投じてきた研究開発予算の使われ方にも波紋を広げています」（https://tokyonewsmedia.com/archives/24729）
-  - 「JALは補助金の返還と事業辞退という形で一定の対応を示しました」（https://tokyonewsmedia.com/archives/24729）
-  - 「政府やNEDOには透明性の高い制度運営が、企業側には内部統制の徹底が、それぞれ求められる局面といえそうです」（https://tokyonewsmedia.com/archives/24729）
-  - 「米国、輸入ドローンに最大100％関税 中国依存低減へ供給網を再編…」（https://tokyonewsmedia.com/archives/24729）
-  - 「米政府がアンソロピックAI輸出規制を解除、「Fable 5」世界展開が再開へ」（https://tokyonewsmedia.com/archives/24729）
-  - 「政府は2023年をめどに空飛ぶクルマの事業開始を実現したい考え」（https://online.logi-biz.com/42936/）
-  - 「同州にあるコロンビア・メトロポリタン空港とグリーンビル・ダウンタウン空港から都心までの距離が、SkyDriveの空飛ぶクルマ「SD-05」の航続距離に適していることから、同州の政府機関や自治体との協力しながら、空港を起点にしたユースケース開発を行う米国拠点にすることを決めたようだ」（https://jidounten-lab.com/u_39556）
-  - 「【日本】政府、地域未来戦略で地場産業プラン支援を強化」（https://sustainablejapan.jp/2026/03/29/japan-aam/123429）
-  - 「【中国】政府、仮想発電所（VPP）の電力市場取引参加促進」（https://sustainablejapan.jp/2026/03/29/japan-aam/123429）
+  - 「を受け、ハドソン川沿いにある市内の主要ヘリポートの一つから出発する遊覧飛行事業者への規制が強化されました」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「それでも、その規制が導入される前でさえ、遊覧飛行は月5,000便未満でした」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「たとえばブラジルでは、政府がカメラを搭載したドローンを使い、労働法違反の疑いがある遠隔地の農業生産者を調査しています」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「４．セキュリティの確保された政府・地方公共団体のDX基盤 ・・・p.17」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「また、フィジカルAIのサプライチェーンを国内で確保することは経済安全保障上の」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「性認証制度や安全規制の在り方をAISIと連携しながら検討」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「不可欠であり、経済安全保障上極めて重要な物資」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・環境規制・許認可のスピード等、国際水準に近づける取組を検討」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・戦略的重要性：製造業等の国内データホルダーにとって、産業競争力や経済安全保障に係」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「４．セキュリティの確保された政府・地方公共団体のDX基盤」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・人口減少と経済・社会のデジタル化が進展する中で、政府や地方公共団体（公共分野）の」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「-政府機関におけるPQCへの移行（原則として、」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・需要面では、政府や地方公共団」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「補正予算による整備が、官民」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「-クラウドを基盤とした政府内での国産AI・AIエージェントの活用」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
 - 経済（規模・価格・為替）：
-  - 「空飛ぶクルマとは｜官民投資ロードマップの目標1500億円・投資額0.4兆円・政策をやさしく解説｜官民投資ロードマップをやさしく読む」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年頃に約1500億円の市場獲得」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年度までで0.4兆円」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年度までで1.9兆円」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「空飛ぶクルマは世界的に技術開発段階にあり、機体・サービス市場はまだ成立していませんが、2040年時点の世界市場規模は約1.5兆ドルと予測されています」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「国内機体（マルチコプター型）は都市内運航や観光などの短距離路線で強みを持ち、2040年頃に約1500億円の国内外市場の獲得を目指します」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「官民投資額は2040年度までで0.4兆円、経済波及効果は2040年度までで1.9兆円と想定されています」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・欧米製機体と差別化が可能な路線（都市内運航、観光などの短距離路線）を中心に、2040年頃:約1500億円の国内外市場の獲得を目指す」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年頃に約1500億円」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年頃に約1500億円の国内外市場の獲得と、部品・MRO市場での主たる地位とシェアの獲得を目指します」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・経済的重要性：空飛ぶクルマは、革新的な移動手段として人・物の移動や地域経済を活性化させるとともに、機体・サービス・インフラなど新たな産業や需要を創出、2040年時点での世界市場規模は約1.5兆ドルと予測」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年時点の世界市場規模は約1.5兆ドルと予測され、設備・サプライチェーン・人材は防衛産業との共通部分が多く安全保障上も重要とされています」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「約1500億円の」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「「空飛ぶクルマ」研究に不正受給 日航、約2.9億円を国に返還 - 東京報道新聞」（https://tokyonewsmedia.com/archives/24729）
-  - 「「空飛ぶクルマ」研究に不正受給 日航、約2.9億円を国に返還」（https://tokyonewsmedia.com/archives/24729）
+  - 「3割超の獲得を通じて、2040年に20兆円の市場獲得を目指」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「市場規模として50兆ドルが見込まれるとの見方（NVIDIA社）もある」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「し、2040年に約60兆円規模へ成長すると見込まれる」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・現状、我が国は、ロボット分野のうち、産業用ロボット市場（約0.8兆円）で世界」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「一方、サービスロボット市場（約2.8兆円）での世界シェアは１割強にとどまる」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「今後、AIロボットは多様な現場へ実装されることが期待され、市場規模は2040年に約60兆円規模へ成長すると見込」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「を通じ、20兆円の市場を獲得」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・経済的重要性：半導体の市場規模は2035年に190兆円規模に成長する見込み」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・半導体の市場規模はAIの実装拡大に伴って、2030年まで」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「に約140兆円を超え、2035年には約190兆円規模へと」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「で2040年までに累計で今後約3000兆円の投資需要が生」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「約60兆円規模にまで加速度的に拡大していく」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「心に、2030年に国内で生産される半導体の売上高15兆円、」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「14万円のWi-Fi 8対応ハイエンドルーター TP-Linkから27年1月登場」（https://www.watch.impress.co.jp/docs/news/1448744.html）
+  - 「14万円のWi-Fi 8対応ハイエンドルーター TP-Linkから27年1月登場」（https://www.watch.impress.co.jp/docs/news/1493448.html）
 - 社会（人・担い手）：
-  - 「課題は認証・試験の人材不足、離着陸場（バーティーポート）などのインフラ不足、ビジネスモデルや国際規格の不確実性、社会的受容性です」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・戦略的重要性：機体開発において必要な設備やサプライチェーン、人材等は防衛産業と共通部分も多くシナジー効果が高く安全保障上も重要」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「2040年時点の世界市場規模は約1.5兆ドルと予測され、設備・サプライチェーン・人材は防衛産業との共通部分が多く安全保障上も重要とされています」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「認証支援・試験・人材・産学官のプラットフォームを整えることで、関連企業が特定の地域に集まることを目指している、と読めます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「：機体設計や運航管理、整備の人材育成を、地元の教育機関と組んで進められます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「社会実装・認証支援、技術開発・実証、認証に有利な試験機能、専門人材、産学官のプラットフォームと産業集積の形成を構築すべき機能としています」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「離着陸場の整備はスタートアップを含む企業と国が担い手とされ、地域インフラとして自治体のまちづくりとも関わります」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・人材：認証取得、試験・実証の知見を有する人材が不足」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「：地元の高専・大学や職業訓練と連携して、試験・整備の人材を育てることもできます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「空飛ぶクルマのリソース制約は、認証取得や試験・実証の知見を持つ人材の不足と、離着陸場（バーティーポート）等のインフラ整備不足です」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・有人機と無人機の認証経験のシナジーを見据えた認証に係る官民のノウハウの共有・蓄積のための取組や、機体設計/運航管理/ソフトウェア開発などの実務人材の育成を支援」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「また、試験技術を維持向上し企業に提供するための専門人材をJAXAに継続的に確保」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・実験機プロジェクトをJAXA等を中心に展開し、人材育成、試験・認証能力開発を支援」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「ビジネスモデル検証、規格の国際標準化、実務人材育成、高度な運航の制度整備、」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「：機体設計・運航管理・ソフトウェア開発の人材を、地元の教育機関と育てられます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC248230U4A720C2000000/）
+  - 「・構造的な人手不足を背景とする潜在的な導入需要を顕在化さ」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「人手不足の解消・生産性向上により、産業競争力の強化」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・戦略的重要性：フィジカルAI導入による省力化を通じ構造的人手不足の解決に貢献」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「発・検証・試験設備を活用しながら、ロボットを導入してデータ収集、検証、標準化、人材育成を同時に進める社会実装の」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「ハブとなる環境を構築することで、世界から優秀な人材が集まるAIロボティクスのCenter of Excellenceやテストベットを」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・産学官が連携したハッカソンやコンペティション等の人材育成の取組を検討」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・グローバルに活躍できる高度人材の育成の観点から、国内外企業とも連携をして、最先端環境を有する」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・産官学連携で創設した各地域のコンソーシアムの取組等を通じて、現場人材も含めた人材育成を強化」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「設計開発支援を強化するとともに設計人材を育成」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「を蓄積・可視化したデジタル人材スキルプラットフォームによりデータマネジメント人材の活躍を推」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「国内市場の需要を創出し、国内の製品・サービスの供給、人材の育成を促す観点から重要」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・中小企業・スタートアップ、新規参入者向けのシステムの開発、人材」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「サイバー攻撃に対応可能なセキュリティ人材の育成環境」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「②地方における官民双方のデジタル人材育成やDX推進エコシステムの構築」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
 - 技術（新しい技術・実証）：
-  - 「そんな世界を実現する立役者が、世界中で研究開発が進められている「」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「誰もが空を飛べる時代を目指して今後も開発を推進」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「──次世代の交通や物流を担う新たな移動手段として「空飛ぶクルマ」への関心が急速に高まっています」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「各メンバーが自分の会社で開発の中心に入れるようになるには、一定の年次にならないと難しく、その前に何か自分たちで作ってしまおうというのがこの集まりの主旨ですね」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「そうした中で、空飛ぶクルマを作ろうという話が持ち上がり、実際に1/5スケールや1/1スケールの試作機も製作しました」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「NECでは、空飛ぶクルマの管理基盤の構築に向けた取り組みの第一歩として、試作機の浮上実験を行いましたが、これも許可が必要なのでどこでも飛ばすという訳にはいきません」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「その第一段階として、我孫子事業所内に設置した実験場で試作機の公開浮上実験を行いました」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「NECとしても、CARTIVATOR／SkyDriveをはじめとした機体メーカーやほかのさまざまな業種のパートナーと力を合わせ、事業開発と技術開発を着実にステップバイステップで進めていきたいと思います」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「熱を帯びる「空飛ぶクルマ」開発レース、欧米政府は支援を強化」（https://wisdom.nec.com/ja/article/2019101804/index.html）
-  - 「空飛ぶクルマは世界的に技術開発段階にあり、機体・サービス市場はまだ成立していませんが、2040年時点の世界市場規模は約1.5兆ドルと予測されています」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「政策パッケージには、離着陸場の整備・普及、JAXAへの低速風洞整備、関西での地域未来戦略と連携した実証・実装機能の拡充などが並びます」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・空飛ぶクルマは、世界的に技術開発段階にあり、機体・サービス市場は未成立」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「各国において、人々のニーズに応じた多様なサービス市場が創出され、それに応じて機体市場も飛躍的に拡大することを見越し、積極的に開発競争が展開」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・開発支援を行っている国内機体（マルチコプター型）は、都市内運航や観光などの短距離路線で強みを持ち、これらのニーズがある都市及び観光地において価格競争力を活かしながらビジネスモデルを構築し、市場展開する」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
-  - 「・欧米メーカーの開発先行による国産機体の市場形成の不確実性」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
+  - 「Flights of fancy ... are airborne vehicles a feasible mode of transport?」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「このページは、生成AIにより自動翻訳されています」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「また、「誰もが空を飛べる」という構想を掲げるドイツの新興企業ボロコプターは、2Xを開発しました」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「の改善により、自動運転の乗用車、トラック、船は、同僚たちと私がアムステルダムで試作している」（https://jp.weforum.org/stories/industries-in-depth/heres-why-policy-makers-need-to-think-twice-about-flying-cars）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC248230U4A720C2000000/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUC248230U4A720C2000000/）
+  - 「１．フィジカルAI（特にAIロボット） ・・・p.2」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「８．民間航空機（次期単通路機・次世代航空機） ・・・p.37」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「13. 次世代船舶 ・・・p.62」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「19. 次世代型太陽電池（ペロブスカイト太陽電池等） ・・・p.92」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「1．フィジカルAI（特にAIロボット）」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・特にAIロボットにおいては、世界市場の急拡大に対応し、我」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・ また、AIロボットに限らず、フィジカルAIは現実世界で作」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「・AIロボット市場の成長を取り込むべく、供給能力（設計・量」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
+  - 「等）を強化し、我が国AIロボティクス産業を世界に伍して戦」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai3/shiryou2.pdf）
 - 検索結果の抜粋：
+  - 「空飛ぶクルマ の国内外の最新動向 2026 | 法人向けセミナー — 空飛ぶクルマ の国内外の最新動向 2026 | 法人向けセミナー 新社会システム総合研究所 https://www.ssk21.co.jp > ...」（https://www.ssk21.co.jp/S0000103.php?gpage=26308）
+  - 「【 空飛ぶクルマ 】 EH216 が 日本 の試験飛行許可を取得し — 【 空飛ぶクルマ 】 EH216 が 日本 の試験飛行許可を取得し YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=V5is2uCDowc）
+  - 「日本の 空飛ぶクルマ市場 2024～2031年 - アットプレス — 日本の 空飛ぶクルマ市場 2024～2031年 - アットプレス アットプレス https://www.atpress.ne.jp > news」（https://www.atpress.ne.jp/news/8049768）
+  - 「空飛ぶクルマ ビジネス調査報告書 2026 - Google Books — 空飛ぶクルマ ビジネス調査報告書 2026 - Google Books Google Books https://books.google.com > ... > Industries > General」（https://books.google.com/books/about/%E7%A9%BA%E9%A3%9B%E3%81%B6%E3%82%AF%E3%83%AB%E3%83%9E%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E8%AA%BF%E6%9F%BB%E5%A0%B1.html?id=Xa8GEgAAQBAJ）
+  - 「【資料解説】 空飛ぶクルマ 、 国内 の有力7社の取り組みまとめ — 【資料解説】 空飛ぶクルマ 、 国内 の有力7社の取り組みまとめ 自動運転ラボ https://jidounten-lab.com > 国内ニュース」（https://jidounten-lab.com/u_23063）
   - 「空飛ぶクルマ とは｜官民投資ロードマップの目標1500 億円 ... — 空飛ぶクルマ とは｜官民投資ロードマップの目標1500 億円 ... 日本DX地域創生応援団 https://digital-supporter.net > ... > (6) 航空・宇宙」（https://digital-supporter.net/mirai-ai/17invest/soratobu-kuruma.html）
   - 「【“不正受給”】「 空飛ぶクルマ ｣研究などめぐり JALが国に約2 ... — 【“不正受給”】「 空飛ぶクルマ ｣研究などめぐり JALが国に約2 ... YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=RtrQjcxSagU）
   - 「「 空飛ぶクルマ 」研究に不正受給 日航、約2.9 億円 を国に返還 — 「 空飛ぶクルマ 」研究に不正受給 日航、約2.9 億円 を国に返還 東京報道新聞 https://tokyonewsmedia.com > archives」（https://tokyonewsmedia.com/archives/24729）
@@ -1766,15 +1771,11 @@
   - 「Japan eVTOL Aircraft Market (2031-2036) - MarketsandMarkets — Japan eVTOL Aircraft Market (2031-2036) - MarketsandMarkets MarketsandMarkets https://www.marketsandmarkets.com > ...」（https://www.marketsandmarkets.com/Market-Reports/geography/evtol-aircraft-market/Japan）
   - 「空飛ぶクルマ 業界の構造・競争・AIの影響 — 空飛ぶクルマ 業界の構造・競争・AIの影響 zukan365.com https://zukan365.com > 自動車・モビリティ」（https://zukan365.com/aam-uam/）
   - 「【 空飛ぶクルマ 事業性調査】94％以上が ... - 株式会社SkyDrive — 【 空飛ぶクルマ 事業性調査】94％以上が ... - 株式会社SkyDrive 株式会社SkyDrive https://skydrive.co.jp > NEWS」（https://skydrive.co.jp/news/7613/）
-  - 「「 空飛ぶクルマ の国内外の最新動向 2026 」と題して - MOTA — 「 空飛ぶクルマ の国内外の最新動向 2026 」と題して - MOTA MOTA https://autoc-one.jp > news」（https://autoc-one.jp/news/5041976/）
-  - 「空飛ぶクルマ 「EH216」販売 日本の空の未来を切り拓く | AirX — 空飛ぶクルマ 「EH216」販売 日本の空の未来を切り拓く | AirX AIROS Skyview https://skyview.airos.jp > ehang」（https://skyview.airos.jp/ehang）
-  - 「空飛ぶクルマ 、ついに米国で「5年以内」実用化 - 自動運転ラボ — 空飛ぶクルマ 、ついに米国で「5年以内」実用化 - 自動運転ラボ 自動運転ラボ https://jidounten-lab.com > 海外ニュース」（https://jidounten-lab.com/u_60174）
-  - 「空飛ぶクルマ 、一般予約 販売開始 約2億円 - Impress Watch — 空飛ぶクルマ 、一般予約 販売開始 約2億円 - Impress Watch Impress Watch https://www.watch.impress.co.jp > docs > news」（https://www.watch.impress.co.jp/docs/news/1493448.html）
-  - 「空飛ぶクルマ市場規模 ・予測レポート（ 2026 〜2035年） — 空飛ぶクルマ市場規模 ・予測レポート（ 2026 〜2035年） Global Market Insights Inc. https://www.gminsights.com > flying-cars-market」（https://www.gminsights.com/ja/industry-analysis/flying-cars-market）
 
 ## ロケット打上げ（space launch services）
 - 文脈：6 航空・宇宙 ④ロケット・射場
 - 痛み・損（深さの印）：
+  - 「廃業危機をどう乗り越えた？長浜の第三セクター「黒壁」が選んだ経営改革と新たな挑戦」（https://abizaid.carleton.ca/variety/jaxa-uchiage-76455/）
   - 「上げに伴い獲得できたであろう射場・宇宙港周辺地域への波及効果等、継続的な機会損失が生」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
   - 「プロジェクト収益や営業損失、受注残高、306億円の資金調達に加え、ADRAS-J2や...」（https://space-connect.jp/h3f10-mmx/）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGKKZO95475540W6A400C2TJK000/）
@@ -1789,24 +1790,25 @@
   - 「Ariane 6は、欧州宇宙機関（ESA）加盟国からの資金提供と、Amazon Leoミッションを含む受注残を背景に、定期的な年間運用へと拡大することを目指している」（https://www.gminsights.com/ja/industry-analysis/satellite-launch-vehicle-slv-market）
   - 「ロケット・ラボはブラックスカイ社と、エレクトロン専用ロケット4基の打ち上げに関する複数回打ち上げ契約を締結し、商業打ち上げの受注残を拡大した」（https://straitsresearch.com/jp/report/small-launch-vehicle-market）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUA082GP0Y6A001C2000000/）
-  - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOSG256940V20C26A2000000/）
 - 顧客（金を払う側）：
-  - 「寝そべって聴くオーケストラが10万人動員を達成――マーケティング支援企業indiが事業に挑むワケ」（https://forbesjapan.com/articles/detail/104156）
-  - 「〜決断する人のAI〜インフラ企業はAIとどう向き合うべきか」（https://forbesjapan.com/articles/detail/104156）
-  - 「非GAAPベースのフリーキャッシュフロー（営業活動で得た資金から設備投資などを差し引いたもの）は、2026年第2四半期に1億1010万ドル（約172億円）の流出となった」（https://forbesjapan.com/articles/detail/104156）
-  - 「府目標」）として掲げており、文部科学省「中小企業イノベーション創出推進事業（SBIR フ」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「ケット開発企業として先進的な企業の 1 つである」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「などを開発する企業が製造原価の低減や工期短縮など高頻度化に対応できるよう、サプラ」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「日鉄、「AKB」でレトロ工場刷新 USスチールに90年ぶり4700億円投資」（https://business.nikkei.com/atcl/gen/19/00155/112700212/）
-  - 「「走行中給電」は日本の勝ち筋か／顧客データが「負債」に／ワコムの非公開化（2026年12月1日版）」（https://business.nikkei.com/atcl/gen/19/00155/112700212/）
-  - 「（社説）ふるさと納税 企業版も是正が必要だ」（https://www.asahi.com/articles/DA3S15992965.html）
-  - 「なかでも国際競争力の向上は、激化する衛星打ち上げ市場において、H3ロケットが輸送手段としてどのような強みを発揮し、国内外問わず衛星の打ち上げ案件を受注できるかという戦略的な視点が求められるテーマだ」（https://space-connect.jp/h3-world/）
-  - 「一定の生産規模を維持できる打ち上げ機数を確保することは、ロケット製造メーカー/ サプライヤの製造基盤や品質を維持するためにも極めて重要な要素になる」（https://space-connect.jp/h3-world/）
-  - 「商業衛星や海外衛星の受注を増やし、打ち上げ数を拡大することで、製造メーカーやサプライヤーの生産ラインを安定的に稼働させ、品質や技術の維持・向上を図ることにつながるのだ」（https://space-connect.jp/h3-world/）
-  - 「日本の商業衛星の打ち上げ案件を受注すれば資金の国外流出を防ぐこともでき、海外衛星の打ち上げ案件を受注すれば外貨獲得」（https://space-connect.jp/h3-world/）
-  - 「こうした背景から、H3ロケットは「年間3機以上の商業衛星打ち上げ案件を受注すること」を国際競争力確保を考える上での1つの目標値としている」（https://space-connect.jp/h3-world/）
-  - 「民間企業の参入や新興国の台頭、再使用技術の進化によりロケットの国際競争が加速しており、H3ロケットの国際競争力を考えるうえで、世界的な変化の中で自らをどう位置づけるかが問われている」（https://space-connect.jp/h3-world/）
+  - 「国内外の衛星打上げ需要に応える、国際競争力のある宇宙輸送システムの構築が必要であるが、そのためには、ロケット部品・コンポーネント等の量産化・小型軽量化・低コスト化等のみならず、生産に係るリードタイムの短縮も必要不可欠です」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「しかし、一部のロケット部品等において、既存の製造方法では生産量の増加や生産時間の縮小、低コスト化等には限界があり、早期に高頻度打上げを実現するためには、量産化に対応した製造プロセスの確立が必要です」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「ョスタートアップ ョ大手企業 ョ大学・大学院(教育機関) =研究機関 ョ業界団体」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「※スタートアップ企業について、「事業者数300人以下」かつ「事業歴20年以内」と定義し、それ以外の企業を大手企業として分別した」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「【企業における宇宙事業従事者数】(n=17) 【企業における宇宙事業歴】(n=17)」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「宇宙人材の「採用」に関する課題について(1/3)」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「①「求める人材像やスキルを潜在的な候補者に適切に伝えられていない」と回答した委員はスタートアップが多い(8/11) 一方で、大企業は」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「少ない(1/6)ことから、大企業のように比較的分業された体制であることが人材像の伝えやすさに寄与している可能性がある」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「②「資格や高度な技術・スキルが必要なため、条件に見合う志望者が少ない」と回答した委員は、企業(スタートアップ・大企業)が多く」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「(12/17), 企業側が欲する人材が市場に極めて少ないことがうかがえる」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「スタートアップ 大企業 教育機関 業界団体」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「企業の経済状況等から、 人員を増やすことが難しい (8)」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「外国人労働者を採用したいが、滞在資格等の受入のハードルが高い EE (6)」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「プロジェクトマネジメントのできる人材が少ない、キャリア採用応募が少ない」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「特に課題は感じていない | (0O) ・ 採用にかける費用失出が難しい」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
 - 顧客の顧客（発注元が求めること）：
+  - 「自治体の産業振興策（設備投資の相談、品質認証の取得支援、人材確保）と組み合わせやすい分野です」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「H3を支える国内サプライヤーの技術力については」（https://xn--29sob207cg49a.com/business/h3-rocket-progress-2026/）
   - 「認証取得（ISO45001）」（https://www.mhi.com/jp/news/261120.html）
   - 「ハードウェアOTPトークン認証：市場シェア分析、業界動向と統計、成長予測（2026～2031年）」（https://newscast.jp/smart/news/8522974）
   - 「商業衛星や海外衛星の受注を増やし、打ち上げ数を拡大することで、製造メーカーやサプライヤーの生産ラインを安定的に稼働させ、品質や技術の維持・向上を図ることにつながるのだ」（https://space-connect.jp/h3-world/）
@@ -1820,24 +1822,22 @@
   - 「Space Systems Commandは、New Glennの認証取得を待つBlue Originに対し、2026会計年度のLane 2ミッションを割り当てなかった」（https://www.gminsights.com/ja/industry-analysis/satellite-launch-vehicle-slv-market）
   - 「New Glennの認証取得まで、大型・超大型ロケットによる政府向け売上高の成長は抑えられる」（https://www.gminsights.com/ja/industry-analysis/satellite-launch-vehicle-slv-market）
   - 「2027会計年度の機会に間に合う形で認証を取得すれば、供給が拡大し、見通しも上向く」（https://www.gminsights.com/ja/industry-analysis/satellite-launch-vehicle-slv-market）
-  - 「New Glennは、認証により供給が長期間抑制され得ることを示している」（https://www.gminsights.com/ja/industry-analysis/satellite-launch-vehicle-slv-market）
-  - 「3社目の事業者が認証されるまでは、国家安全保障上、最も厳しい要件が課されるペイロードが限られた機体を奪い合い、大型打ち上げの価格が下がる理由も乏しい」（https://www.gminsights.com/ja/industry-analysis/satellite-launch-vehicle-slv-market）
 - 顧客の競合（奪いに来る側）：
-  - 「金正恩氏、国賓初訪中で「中国最重視」鮮明 北朝鮮報道は米朝触れず」（https://www.asahi.com/articles/DA3S15992965.html）
-  - 「「知ったつもり」の米国 自由？豊か？日大芸術学部生が映画祭で問う」（https://www.asahi.com/articles/DA3S15992965.html）
-  - 「H3シリーズ全体では、ブースタやエンジン基数の組み合わせにより、欧州の「アリアン5」などと同条件の静止トランスファ軌道（GTO）へ約2〜7トンの打ち上げ能力をカバーする」（https://japan.cnet.com/article/35248804/）
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXZQOSG159XN0V10C26A4000000/）
-  - 「今回のミッションは、打ち上げコストの低減をめざすもので、低コスト化と高頻度打ち上げを進める海外勢との競争において、日本の競争力を占ううえで重要な試みでした」（https://money-bu-jpx.com/news/article070520/）
-  - 「米国や中国では、月以遠への大量輸送を目的とした超大型ロケットの開発が進む一方で、各国では民間企業による小型・中型ロケットの開発も活発化しています」（https://money-bu-jpx.com/news/article070520/）
-  - 「小型打上げロケット市場の規模、シェア、成長および世界の業界分析：種類・用途別、地域別インサイト、2026年～2034年の予測 | NEWSCAST」（https://newscast.jp/smart/news/8522974）
-  - 「小型打上げロケット市場の規模、シェア、成長および世界の業界分析：種類・用途別、地域別インサイト、2026年～2034年の予測」（https://newscast.jp/smart/news/8522974）
-  - 「株式会社グローバルインフォメーション（所在地：神奈川県川崎市、代表者：樋口荘祐、証券コード：東証スタンダード 4171）は、市場調査レポート「小型打上げロケット市場の規模、シェア、成長および世界の業界分析：種類・用途別、地域別インサイト、2026年～2034年の予測」（Fortune Business Insights Pvt. Ltd.）の販売を開始しました」（https://newscast.jp/smart/news/8522974）
-  - 「冷凍庫がサイバー攻撃で50度の熱さに 欧州で相次ぐ被害 日本は？」（https://www.asahi.com/articles/DA3S15992965.html）
-  - 「同じく米国では、ボーイングとロッキード・マーティンの合弁企業であるUnited Launch Alliance（ULA）が、米国版H3ロケットともいえる「ヴァルカン」新型ロケット の初飛行を2024年1月に実施」（https://space-connect.jp/h3-world/）
-  - 「一方、欧州では、Ariane Space（アリアンスペース）が「アリアン5」ロケットの後継機となる「アリアン6」ロケットを開発」（https://space-connect.jp/h3-world/）
-  - 「そのほかにも、中国やインドも自国の基幹ロケットによる打ち上げ能力を有しているほか、世界各国でベンチャー企業による小型・中型ロケットの開発も進んでおり、衛星打ち上げ市場は激しい競争に晒されている」（https://space-connect.jp/h3-world/）
-  - 「H3プロジェクトチームの顧客ヒアリングや競合分析によると、強みとしては、以下の3点が列挙された」（https://space-connect.jp/h3-world/）
-  - 「価格競争だけではなく、信頼性や軌道対応力、そして「1社独占を避けたい」という衛星事業者のニーズに応える市場戦略を通じて、独自のポジションを築くことができるかが、今後のカギとなるだろう」（https://space-connect.jp/h3-world/）
+  - 「外国籍の優秀なエンジニアの採用で人材不足を補完したいと考えているが、情報保全や取引先の要請により実現困難である(特に中国籍の方)」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「2025年の打上げ成功数は米国192回、中国91回に対して日本は3回で、国内衛星の国内打上げは50％（2015-2024年累計）にとどまっています」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・アジア・中東・欧州等の新規の衛星の打上げ需要を獲得」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・米国、中国、欧州、インドはロケット打上げ増」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・米国スペースXはロケット打上げ年160回超（2025年、世界需要の半分）を複数の射場・射点からの打上げで実現」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「（2025年：米国（SpaceX含む）192回、中国91回、日本3回）※軌道投入ロケットの打上げ成功数」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・欧印等でも打上げ回数増加に向けた射場整備等の政府支援拡大(欧州・ロケットの打上げ支援実施」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「衛星コンステレーションの拡大で米中を中心に打上げ回数が急増し、2025年は米国192回、中国91回、日本3回でした」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「多様な打上げ能力を有するロケット（小型～大型）により、海外流出している国内打上げ需要を獲得することに加え、アジア地域からの輸送コスト、ロケット打上げ需要に対する即応性等の優位性も活かして、アジア・中東・欧州地域を始めとした海外衛星の打上げ需要を獲得する」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「アジア地域からの輸送コストと即応性の優位性を生かし、アジア・中東・欧州地域等の海外衛星の打上げ需要も獲得します」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・市場：米国中心とした打上げ供給の急拡大による価格競争(SpaceX, Rocket Lab等)」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「打上げ失敗リスクが事業継続に直結し、米国中心の打上げ供給の急拡大による価格競争もあります」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「2025年の軌道投入ロケットの打上げ成功数は米国（SpaceX含む）192回、中国91回に対して日本は3回でした」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「その上で、民間の技術力を最大限活用して2030年頃までに製造能力向上・射場等インフラ整備への投資を進め、中長期的に基幹ロケットで10～22機/年、新規参入ロケットで20～30機/年の高頻度打上げを目指し、アジア・中東・欧州地域等の海外衛星の打上げ需要も獲得します」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「不確実性としては、打上げ失敗リスクが事業継続に直結すること、米国中心の打上げ供給の急拡大による価格競争、大規模な先行投資と長い回収期間、安全保障上の顧客制限、失敗への寛容の醸成が挙げられています」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
 - 自社の競合（商社・代理店・仲介）：
   - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/104156）
   - 「グローバルインフォメーションはFortune Business Insights Pvt. Ltd.社 の日本における正規代理店です」（https://newscast.jp/smart/news/8522974）
@@ -1855,121 +1855,129 @@
   - 「(日本総代理店,」（https://japanesedistributors.com/top-japanese-aerospace-distributors-importers/）
   - 「Looking for a Japanese distributor that fits your brand? We can help you find the right partner.」（https://japanesedistributors.com/top-japanese-aerospace-distributors-importers/）
 - 政治（法・予算・規制）：
-  - 「規制薬物の譲受容疑で早稲田大学生3人を逮捕 大麻リキッド30本か」（https://www.asahi.com/articles/DA3S15992965.html）
-  - 「日本政府もこの流れを踏まえ、2030年代前半までに官民合わせて年間30件程度の打ち上げ能力を確保する方針を掲げています」（https://money-bu-jpx.com/news/article070520/）
-  - 「これに対して日本政府は、安全保障の観点からも、自国の衛星を国内のロケットで打ち上げる割合（2015～24年累計で約50%）（内閣府「宇宙輸送に係る最近の状況」より）を高める方針を示しており、国内企業への発注拡大につながる可能性があります」（https://money-bu-jpx.com/news/article070520/）
-  - 「政府は、重要部品の国産化やサプライチェーンの自律性強化に向けた対応を講じるとの方針を示しており、国内の部材メーカーにとって新たなビジネス機会の拡大が期待されます」（https://money-bu-jpx.com/news/article070520/）
-  - 「H3ロケットは、日本の基幹ロケットとして、政府衛星、商業衛星、科学衛星など、幅広い打上げ需要への対応が期待されている」（https://space-connect.jp/h3-f6/）
-  - 「実際に国際競争力が十分でなければ、ロケットの打ち上げが内需（自国の政府衛星等）に依存してしまい、年間の打ち上げ回数はおおむね3機程度にとどまってしまう」（https://space-connect.jp/h3-world/）
-  - 「従来よりも半額近い低コスト化を目指し、政府衛星や商業衛星のミッションを担う次世代機として、本格運用に向けた準備を進めている」（https://space-connect.jp/h3-world/）
-  - 「ElevationSpace、宇宙戦略基金「高頻度物資回収システム技術」に採択」（https://space-connect.jp/h3-world/）
-  - 「政府系の衛星などを打ち上げる役割を担う日本の基幹ロケットは現在、機体を１回しか使えない使い捨て型だ」（https://japan-forward.com/ja/%E6%AC%A1%E4%B8%96%E4%BB%A3%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88%E5%86%8D%E4%BD%BF%E7%94%A8%E5%9E%8B%E3%81%AB%E3%80%80%E6%89%93%E3%81%A1%E4%B8%8A%E3%81%92%E8%B2%BB25%E5%84%84%E5%86%86/）
-  - 「経済安全保障の観点から、ロケット打上げの高頻度化を実現し得る産業基盤を国内」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「政府は経済・社会・安全保障の観点からロケット・射場を不可欠なインフラと位置づけ、」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「ェーズ 3 事業）」（以下「SBIR」）や JAXA「宇宙戦略基金」などを通じて、国内の宇宙開発を」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「り、政府の打上げ目標を実現する上で有望な射場の 1 つである」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「2025 年の国内からのロケット打上げ回数 3 回の我が国において、政府目標の実現に貢献」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「場運用の効率化や技術開発の早期化を阻害することにならないよう、関連する規制・制度」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
+  - 「高頻度打上げに資するロケット製造プロセスの刷新 | 宇宙戦略基金」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「政策パッケージには、射場・試験設備の整備支援、アンカーテナンシー構築、宇宙活動法改正を含む制度整備、地域未来戦略と連携した射場整備などが並びます」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・我が国は、宇宙戦略基金により技術開発を支援」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・欧印等でも打上げ回数増加に向けた射場整備等の政府支援拡大(欧州・ロケットの打上げ支援実施」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・他方、我が国では国内打上げの選択肢が少なく国内衛星の多く(政府衛星除く)は海外から打上げ（国内衛星の国内打上げ：50％（2015-2024年累計））」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・打上実証機会の確保、部品等のロケット製造能力の強化、打上げ回数増を見据えた射点等の施設・設備の整備及び数の増加、それらを支えるサプライチェーンの構築/産業の集積、試験設備の整備、関連する各種規制への対応」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「a)【基幹ロケット】安全保障を中心とする政府のミッションを達成するため、国内に保持し、宇宙システムの自立性を確保する上で不可欠な輸送システム」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「とは、政府が「最初のお得意さん（アンカー）」として、一定の量を計画的に買う約束をすることです」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「（文部科学省SBIRフェーズ3、宇宙戦略基金、JAXA技術基盤・人的資源強化等）」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・国内外の打上げ需要獲得支援（宇宙戦略基金における国内打上げ原則、海外市場開拓支援等)」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・宇宙活動法改正含め高頻度打上げや多様な宇宙輸送形態に関連する各種制度及び体制の整備・改善」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・地域未来戦略と連携しながら、ロケットの高頻度打上げを可能とする射場整備、特区制度の活用による規制改革等の推進」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・宇宙戦略基金における、各国宇宙機関の協調による「Co-funded事業推進枠組み」を使用した技術開発」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「技術開発・実証と打上げ実績蓄積の支援（SBIRフェーズ3、宇宙戦略基金等）、」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「：宇宙戦略基金の中で、打上げを国内で行うことを原則とする考え方です（詳しい運用は所管府省庁の資料で確認してください）」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
 - 経済（規模・価格・為替）：
-  - 「1日2万円の下請けから、来期売上高18億円へ」（https://forbesjapan.com/articles/detail/104156）
-  - 「JAXAが「打上げ価格の低減を目指した形態」と位置づける、H3のコスト戦略の本命だ」（https://japan.cnet.com/article/35248804/）
-  - 「30形態はそのラインナップの「下限」を受け持ち、低軌道・中型衛星クラスの打ち上げを低価格で担う役割となる」（https://japan.cnet.com/article/35248804/）
-  - 「H3開発の柱は柔軟性・高信頼性・低価格の3つ」（https://japan.cnet.com/article/35248804/）
-  - 「JAXA宇宙輸送技術部門は、H-IIAの後継機としての価格目標について「固体ロケットブースタを装着しない軽量形態で約半額を目指しています」と説明しており、この「軽量形態」こそが30形態だ」（https://japan.cnet.com/article/35248804/）
-  - 「文部科学省の宇宙開発利用部会に提出されたJAXA資料でも、30形態は「太陽同期軌道4トン以上の打上能力で、打上げ価格の低減を目指した形態」と明記されている」（https://japan.cnet.com/article/35248804/）
-  - 「1本あたり平均推力220トンのSRB-3を省略できることが、価格低減の鍵となる」（https://japan.cnet.com/article/35248804/）
-  - 「世界経済フォーラム（WEF）の2024年の試算では、宇宙関連ビジネスの市場は2023年から2035年にかけて年率平均9%成長し、市場規模は2023年の6,300億ドルに対して、2035年には1兆7,900億ドルに達するとされています」（https://money-bu-jpx.com/news/article070520/）
-  - 「この2つの目標のもと、柔軟性・高信頼性・低価格をめざしています」（https://sorabatake.jp/46332/）
-  - 「30形態は、高度500kmの太陽同期軌道に4トン以上を運べる能力を持ちながら、ラインアップで最も低価格な構成です」（https://sorabatake.jp/46332/）
-  - 「その背景には、形態を問わずH3全体で進める低価格化があり、機体の設計だけでなく、製造や運用のやり方の見直しで実現を目指しています」（https://sorabatake.jp/46332/）
-  - 「こうした積み重ねで、30形態では、定常的に運用する段階で一定の条件のもと、H-IIAの機体価格の約半額をめざしています」（https://sorabatake.jp/46332/）
-  - 「そこに最も低価格な30形態も加わり、より安く運べる選択肢が増えました」（https://sorabatake.jp/46332/）
-  - 「IHI、防衛売上高は4年2.8倍へ 副社長「脱・自前主義で変化対応」」（https://business.nikkei.com/atcl/gen/19/00155/112700212/）
-  - 「日鉄、「AKB」でレトロ工場刷新 USスチールに90年ぶり4700億円投資」（https://business.nikkei.com/atcl/gen/19/00155/112700212/）
+  - 「ロケット・射場とは｜官民投資ロードマップの高頻度打上げ・投資額2.3兆円・政策をやさしく解説｜官民投資ロードマップをやさしく読む」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「2040年に最大年3,000億円の打上げ需要」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「2040年度までで2.3兆円」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「2040年度までで5.5兆円」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「宇宙空間の利用が進み2030年代の世界の宇宙市場は約150兆円ともいわれ、人工衛星を打ち上げるロケット・射場は経済・社会・安全保障に不可欠なインフラです」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「国内衛星の国内打上げ比率を60～80％（2030～2040年）以上に引き上げ、2040年には最大年3,000億円規模の打上げサービス需要の獲得を目指します」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「官民投資額は2040年度までで2.3兆円、経済波及効果は2040年度までで5.5兆円と想定されています」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「※2040年には最大年3,000億円規模の打上げサービス需要獲得」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「最大年3,000億円」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「国内衛星の国内打上げ比率を60～80％（2030～2040年）以上にし、2040年には最大年3,000億円規模の打上げサービス需要の獲得を目指します」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・通信、観測、測位、安全保障などで宇宙空間の利用が進み、2030年代における世界の市場規模は150兆円ともいわれる」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・経済的重要性：宇宙分野の世界市場の規模が2030年代で約150兆円と予測される中、宇宙産業や宇宙関連産業の成長を我が国の更なる経済成長に取り込むことが重要」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「2030年代の世界の宇宙市場は約150兆円ともいわれ、人工衛星を打ち上げるロケット・射場は経済・社会・安全保障に不可欠なインフラです」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「・加えて、国内ロケット市場の更なる拡大に向け、欧米の通信コンステレーション需要や、アジア・中東地域を始めとした新規の衛星の打上げ需要を獲得することにより、2040年には最大年3,000億円規模の打上げサービス需要獲得を目指す」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
+  - 「最大年3,000億円規模」（https://digital-supporter.net/mirai-ai/17invest/rocket.html）
 - 社会（人・担い手）：
-  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/104156）
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOSG159XN0V10C26A4000000/）
-  - 「宇宙業界では現在、様々な企業が人材を募集している」（https://space-connect.jp/h3-f6/）
-  - 「業界特化型の人材マッチングサービス「スぺジョブ」」（https://space-connect.jp/h3-f6/）
-  - 「そのためには、防災・減災、国土強靱化をはじめ、特に、人口減少下で人手不足などの」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「宇宙人材について、宇宙活動を支える基盤であるが、宇宙分野における人材需要が増加」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「している中、専門性が求められることから、宇宙関連企業は即戦力人材の確保や人材育成」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「また、国内では 2050 年までに多様な分野の人材（宇宙機器分」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「けては、ものづくり人材獲得の重要性が増しており、地域の高等教育機関と連携した対応」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「選択肢と考えにくいなどの課題があるほか、教育機関側からは産業界との連携、人材受け」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「の伴走支援を通じて人材育成にもつなげるほか、ソリューションの実証支援、自治体にお」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「宇宙人材は、幅広い職種があるため、大学・高等専門学校等の高等教育機関における宇」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「宇宙関連企業における人材育成・確保を支援する」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「術・人材ニーズなどの情報を発信する取組などを進めていく」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「【目標となる人材育成数】2,400 人（2026 年度～2040 年度の 15 年間）」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
+  - 「2024年度 内閣宇宙開発戦略推進事務局 調査事業「ロケット開発等人材基盤を強化するスキル標準に関する調査」 宇宙業界における人材関連の課題に関するアンケート」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「調査対象:「ロケット開発等人材基盤を強化するスキル標準に関する調査」検討会 委員41名」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「宇宙人材の「採用」に関する課題について(1/3)」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「①「求める人材像やスキルを潜在的な候補者に適切に伝えられていない」と回答した委員はスタートアップが多い(8/11) 一方で、大企業は」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「少ない(1/6)ことから、大企業のように比較的分業された体制であることが人材像の伝えやすさに寄与している可能性がある」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「兼任が多いスタートアップでは人材像が多様化していることで伝えにくさが発生している可能性がある」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「(12/17), 企業側が欲する人材が市場に極めて少ないことがうかがえる」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「7/12) 、特に新卒人材である学生の宇宙業界のイメージが「高スキル」「低賃金」に類するものであることがうかがえる」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「プロジェクトマネジメントのできる人材が少ない、キャリア採用応募が少ない」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「、 ・ 必要としている分野の人材が他の業種と重複している」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「2024年度 内閣宇宙開発戦略推進事務局 調査事業「ロケット開発等人材基盤を強化するスキル標準に関する調査」宇宙業界における人材関連の課題に関するアンケート」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「宇宙人材の「採用」に関する課題について(2/3) 5し: ee」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「Se nan EP OAR EE, 軌道系設計、熱制御系設計、信頼性設計、その他衛星システム全体に関わる統合システム設計等)を保有している人材」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「「軌道制御」「航法誘導」といった宇宙特有の専門分野は他業界の技術でも転用が効かかないのでそもそもの人材の母数が少ない」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「大企業に宇宙分野固有の技術・ノソウハウを持った人材が抱えられており、転職市場においてリーチができていない」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
 - 技術（新しい技術・実証）：
-  - 「熟練者の知恵を、次世代の競争力へ」（https://forbesjapan.com/articles/detail/104156）
-  - 「アドビとSpark+が語る、AIとPDFによる日本の製造業の技術継承」（https://forbesjapan.com/articles/detail/104156）
-  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/104156）
-  - 「人を育て、事業を育てて次世代へとつなぐ」（https://forbesjapan.com/articles/detail/104156）
-  - 「“無駄のための効率化”が100年続く文化をつくる 小杉湯原宿・ゆあそびとアドビが語る、AI時代の本質」（https://forbesjapan.com/articles/detail/104156）
-  - 「〜決断する人のAI〜インフラ企業はAIとどう向き合うべきか」（https://forbesjapan.com/articles/detail/104156）
-  - 「海道大樹町）（以下「IST 社」）は、開発拠点として同地で事業を開始したほか、北海道大樹町」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「ト ZERO（以下「ZERO」）の開発を進めている」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「タの解析やソリューション開発を行う企業のほか、北都システム(株)、SOC(株)などの IT 企業」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「場、ロケット打上げ、ロケット・部品、人工衛星関連の開発、衛星データソリューション開発」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「ェーズ 3 事業）」（以下「SBIR」）や JAXA「宇宙戦略基金」などを通じて、国内の宇宙開発を」（https://www.hkd.meti.go.jp/hoksr/20260731/plan02.pdf）
-  - 「ただ、開発を手掛けた宇宙航空研究開発機構（ＪＡＸＡ）の「マネジメント改革検討委員会報告書」を読めば、足元での不安は拭えない」（https://www.asahi.com/articles/DA3S15992965.html）
-  - 「不正アクセスにAIの痕跡 複数機関が分析、攻撃者の「道具箱」に」（https://www.asahi.com/articles/DA3S15992965.html）
-  - 「2025年6月3日、宇宙航空研究開発機構（以下、JAXA）のH3プロジェクトチームは、「基幹ロケット開発に係る有識者検討会（第3回）」にて、H3ロケットの高度化に関する最新の検討状況を公表した」（https://space-connect.jp/h3-world/）
-  - 「従来よりも半額近い低コスト化を目指し、政府衛星や商業衛星のミッションを担う次世代機として、本格運用に向けた準備を進めている」（https://space-connect.jp/h3-world/）
+  - 「近年の我が国の国内ロケットの年間打上げ機数は10機未満となっており、国内の衛星事業者の需要を満たすことができず、衛星事業者は打上げ機会を求めて、海外での打上げを選ばざるを得ないため、経済的損失や技術開発の遅れなどが生じています」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「国内外の衛星打上げ需要に応える、国際競争力のある宇宙輸送システムの構築が必要であるが、そのためには、ロケット部品・コンポーネント等の量産化・小型軽量化・低コスト化等のみならず、生産に係るリードタイムの短縮も必要不可欠です」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「しかし、一部のロケット部品等において、既存の製造方法では生産量の増加や生産時間の縮小、低コスト化等には限界があり、早期に高頻度打上げを実現するためには、量産化に対応した製造プロセスの確立が必要です」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「例えば、難加工・特殊加工工程を含むロケットタンク等の大型部品に対して、新しい加工技術の獲得、多くの人手を必要とするロケットの組立作業に対して、ロボット等を用いて自動化を図ること、各ロケット共用で使用できる試験装置用の自動プログラムの開発等は、単体のロケットはもちろんのこと、複数のロケットのサプライチェーンにも裨益する形で生産性の向上が期待できます」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「これにより、別テーマである「高頻度打上げに資するロケット部品・コンポーネント等の開発」と合わせて、我が国の宇宙輸送システムの根幹である国内サプライチェーンの強靱化を強力に後押しし、早期に国内ロケットの高頻度打上げの実現を目指します」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「本事業は、府省共通研究開発管理システム「e-Rad」にて応募を受け付けます」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「2024年度 内閣宇宙開発戦略推進事務局 調査事業「ロケット開発等人材基盤を強化するスキル標準に関する調査」 宇宙業界における人材関連の課題に関するアンケート」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「1. 目的: ロケットや人工衛星に関する教育・学術研究・設計・開発・製造・運用等の現場における人的課題を調査・整理し、」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「「ロケット開発等スキル標準(仮称) 」の試作版の参考とするため」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「調査対象:「ロケット開発等人材基盤を強化するスキル標準に関する調査」検討会 委員41名」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「内閣府宇宙開発戦略推進事務局 | 3」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「PEONZEME, SZAICPIO-FCEC Gl) i es (10)」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「2024年度 内閣宇宙開発戦略推進事務局 調査事業「ロケット開発等人材基盤を強化するスキル標準に関する調査」宇宙業界における人材関連の課題に関するアンケート」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「特に、ロケットエンジン開発経験のある人材等はそもそも」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
+  - 「人エエ衛星や関連事業の開発にあたり、通信ネットワークやデータソリューション提供等、人工衛星開発の技術だけでは解決することのできない技術領域があり、それらの専門」（https://www8.cao.go.jp/space/skill/questionnaire.pdf）
 - 検索結果の抜粋：
-  - 「「H3」 ロケット打ち上げ 中止…JAXAが記者会見で状況説明 — 「H3」 ロケット打ち上げ 中止…JAXAが記者会見で状況説明 YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=uHeNXOOBxig）
-  - 「H3 ロケット 開発遅れ・ジェット旅客機挫折は日本の有能 ... — H3 ロケット 開発遅れ・ジェット旅客機挫折は日本の有能 ... 現代ビジネス https://gendai.media > articles」（https://gendai.media/articles/-/106377?page=2）
-  - 「H3 ロケット 11号機の 打上げ について | 三菱重工 — H3 ロケット 11号機の 打上げ について | 三菱重工 Mitsubishi Heavy Industries, Ltd. https://www.mhi.com > news」（https://www.mhi.com/jp/news/261120.html）
-  - 「H3 ロケット 6号機の 打ち上げ 成功｜「H3-30形態」が初めて ... — H3 ロケット 6号機の 打ち上げ 成功｜「H3-30形態」が初めて ... space-connect.jp https://space-connect.jp > News」（https://space-connect.jp/h3-f6/）
-  - 「「H3 ロケット 」 打ち上げ を三菱重工へ JAXAに代わり民間初の ... — 「H3 ロケット 」 打ち上げ を三菱重工へ JAXAに代わり民間初の ... YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=uXbLHDProe8）
-  - 「Tanegashima | Jaxa | 日本 の ロケット打ち上げ N18G - YouTube — Tanegashima | Jaxa | 日本 の ロケット打ち上げ N18G - YouTube YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=saxCFOZ-vOo）
-  - 「ブースターなしで飛ぶ 日本 初の大型 ロケット 、H3「30形態 ... — ブースターなしで飛ぶ 日本 初の大型 ロケット 、H3「30形態 ... CNET Japan https://japan.cnet.com > ニュース > 製品・サービス」（https://japan.cnet.com/article/35248804/）
-  - 「衛星 打ち上げロケット 用エンジンの世界 市場 （ 2026 年～2032 ... — 衛星 打ち上げロケット 用エンジンの世界 市場 （ 2026 年～2032 ... アットプレス https://www.atpress.ne.jp > news」（https://www.atpress.ne.jp/news/1322498）
-  - 「2026年度 ロケット打上げ計画書 — 1. 概要 国立研究開発法人宇宙航空研究開発機構(以下、「JAXA」という。)は、2026年度にイプシロンロケット7号機(イプシロンSロケット実証機)(以下、「ε-7」という。)により、イプシロンSロケットの飛行実証を行うとともに、実証機ペイロードの打上げを行う。」（https://www.jaxa.jp/press/2026/12/files/jaxa20261201-1_01.pdf）
-  - 「ホンダ 再使用型ロケット開発ロードマップ【2026年版】— 3事業の現状... — Apr 13, 2026 · 2025年6月17日に北海道大樹町で成功した国内民間初の垂直離着陸実験（到達高度271m）、液体酸素・メタンクラスターエンジンの技術詳細、2029年サブオービタル飛行目標へのロードマップ、衛星燃料補給・月面ロボットを含む宇宙3事業の最新進捗を整理。」（https://xn--29sob207cg49a.com/business/honda-reusable-rocket-technology-2026/）
-  - 「イプシロンロケット7号機（イプシロンSロケット実証機）特設サイト | ... — 1 day ago · What's NEW プレスリリース「イプシロンロケット7号機（イプシロンSロケット実証機）の打上げ」を公開しました。 （2026年12月1日） 特設サイトをオープンしました（2026年12月1日）」（https://fanfun.jaxa.jp/countdown/epsilon7/index.html）
-  - 「ロケットラボがJAXA「革新的衛星技術実証4号機」の超小型衛星8機を打... — Apr 24, 2026 · Rocket Labは2026年4月23日、JAXAの「革新的衛星技術実証4号機」の超小型衛星8機を搭載したElectronロケットの打ち上げに成功しました。 名古屋大学や早稲田大学など、国内の大学や企業が開発した8つの個性的なミッションと、これまでの経緯を説明します」（https://sorae.info/ssn/20260424-kakushin-rising.html）
-  - 「JAXAが「イプシロンS」実証機となるイプシロンロケット7号機の打ち上... — Nov 10, 2026 · JAXAは2026年11月10日、内之浦宇宙空間観測所でイプシロンロケット7号機（イプシロンS実証機）の打ち上げリハーサルを実施しました。第2段モータを変更し、2026年度内の打ち上げを目指します。性能確認用ペイロードと発射直前までの手順を確かめた訓練を紹介」（https://sorae.info/space/20261110-epsilon-7.html）
-  - 「H3ロケット6号機の打ち上げ成功｜「H3-30形態」が初めて宇宙へ | SPAC... — Jun 12, 2026 · 補助の固体ロケットブースターを装着せず、3基のメインエンジン「LE-9」のみでリフトオフする日本初の大型液体ロケット、H3ロケット6号機の打ち上げが2026年6月12日に実施された。」（https://space-connect.jp/h3-f6/）
-  - 「Japan Space Launch Services Market Size & Forecast 2034 — Nov 17, 2026 · Market Overview: Japan space launch services market size increased from USD 1,146.1 Million in 2025 to USD 1,345.3 Million in 2026. Looking forward, IMARC Group expects the market to reach USD 4,849.9 Million by 2034, exhibiting a growth rate (CAGR) of 17.39% during 2026-2034.」（https://www.imarcgroup.com/japan-space-launch-services-market）
+  - 「高頻度 打上げ に資する ロケット 製造プロセスの刷新 — 高頻度 打上げ に資する ロケット 製造プロセスの刷新 宇宙戦略基金 https://fund.jaxa.jp > techlist > theme2_20」（https://fund.jaxa.jp/techlist/theme2_20/）
+  - 「H3 ロケット 8号機に関する記者会見 - YouTube — H3 ロケット 8号機に関する記者会見 - YouTube YouTube https://www.youtube.com > live」（https://www.youtube.com/live/Y00mSyccSTA）
+  - 「ロケット 1本あたり12 億円 の地域効果！？【連載】ゼロから ... — ロケット 1本あたり12 億円 の地域効果！？【連載】ゼロから ... SpaceStep https://space.japanstep.jp > learn > 2026/02」（https://space.japanstep.jp/learn/2026/02/1616/）
+  - 「米 ロケット ・ラボ、第3四半期売上高73%増も 損失 拡大 中性子 ... — 米 ロケット ・ラボ、第3四半期売上高73%増も 損失 拡大 中性子 ... BigGo ファイナンス https://finance.biggo.jp > news」（https://finance.biggo.jp/news/4f1206d9-d041-4117-9185-2666f022eb28）
+  - 「H3 ロケット 7号機が 打ち上げ 新型補給機「HTV-X1」を搭載 ... — H3 ロケット 7号機が 打ち上げ 新型補給機「HTV-X1」を搭載 ... YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=FbfRtazCNpA）
+  - 「H3 ロケット の 打ち上げ 実績とスケジュール｜ 日本 の宇宙輸送 ... — H3 ロケット の 打ち上げ 実績とスケジュール｜ 日本 の宇宙輸送 ... space-connect.jp https://space-connect.jp > Business」（https://space-connect.jp/h3-mission/）
+  - 「【宇宙産業の転換点】JAXA 打ち上げ の最前線！H3 ロケット ... — 【宇宙産業の転換点】JAXA 打ち上げ の最前線！H3 ロケット ... Carleton University https://abizaid.carleton.ca > variety > jaxa-uchiage-76455」（https://abizaid.carleton.ca/variety/jaxa-uchiage-76455/）
+  - 「高頻度 打上げ に資する ロケット 部品・コンポーネント等の開発 — 高頻度 打上げ に資する ロケット 部品・コンポーネント等の開発 宇宙戦略基金 https://fund.jaxa.jp > techlist > theme2_19」（https://fund.jaxa.jp/techlist/theme2_19/）
+  - 「2026年のロケット打ち上げ一覧｜日本と世界の結果｜ロケット.com — Nov 20, 2026 · 2026年の日本のロケット打ち上げの一覧と公式の結果。カイロス3号機、H3ロケット6号機・9号機・10号機（MMX）、Starship の試験飛行、アルテミスII などを日付順に整理しています。」（https://www.xn--rcktbp9l.com/record/2026/）
+  - 「H3ロケットは打ち上げ再開済み｜2026年6月12日に復帰し3機連続成功・1... — Mar 19, 2026 · H3ロケットは2025年12月の8号機失敗で打ち上げを停止していましたが、2026年6月12日の6号機で再開済みです。以降8月11日の9号機と10月20日の10号機（MMX）も成功し3機連続。停止の原因だったPSS剥離と対策、全10機の実績を整理します。」（https://xn--29sob207cg49a.com/business/h3-rocket-progress-2026/）
+  - 「イプシロンロケット7号機（イプシロンSロケット実証機）特設サイト | ... — 2 days ago · What's NEW プレスリリース「イプシロンロケット7号機（イプシロンSロケット実証機）の打上げ」を公開しました。 （2026年12月1日） 特設サイトをオープンしました（2026年12月1日）」（https://fanfun.jaxa.jp/countdown/epsilon7/index.html）
+  - 「中国が「長征6号丙」を打ち上げ 軌道上クラウドやAI画像解析の技術を... — 1 day ago · CASC（中国航天科技集団）は日本時間2026年11月29日、太原衛星発射センターから「長征 6号丙」ロケットを打ち上げ、 中国科学院 の「天基雲技術 ...」（https://news.yahoo.co.jp/articles/f3beb29ba7db52d9e811217612a4e2f97a822b6d）
+  - 「2023-2024 Directory of Japanese Space Products & Services — H3 Launch Vehicle The H3 Launch Vehicle is Japan's new generation flagship rocket that achieves high flexibility, high reliability, and a high level of cost/performance with the goal of leading in Space Transportation Technology. With two types of fairing, two or three first-stage engines (LE-9), and zero, two or four solid rocket booster」（https://www.sjac.or.jp/wp-content/uploads/2026/02/Directory_of_Japanese_Space_ProductsServices_2023-2024.pdf）
+  - 「Japan Space Launch Services Market Size & Forecast 2034 — Nov 17, 2026 · The Japan space launch services market size increased from USD 1,146.1 Million in 2025 to USD 1,345.3 Million in 2026 and grow at a CAGR of 17.39% to reach USD 4,849.9 Million by 2034.」（https://www.imarcgroup.com/japan-space-launch-services-market）
+  - 「Global Launch Services Market Analysis 2026 | New Space Economy — Mar 30, 2026 · Defense satellites, Earth observation assets, navigation systems, and crewed missions to the International Space Station and eventually the Moon all require launch services. Other governments, from Japan and India to France and the United Kingdom, are also increasing their space expenditures, adding further demand lay」（https://newspaceeconomy.ca/2026/03/30/global-launch-services-market-analysis-2026/）
 
 ## 人工衛星（satellite manufacturing）
 - 文脈：6 航空・宇宙 ⑤人工衛星・サービス
 - 痛み・損（深さの印）：
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム｜アクセルスペース」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「ひとつは、受注残高が前年同期比591.4%増の約548億円となったこと」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「大きく動いた受注残高と、一度落ち着いた売上高」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高、7倍へ──防衛省436億円受注の背景」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「ここからは、もうひとつの数字、約548億円まで積み上がった受注残高について、その背景をお伝えしていきます」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高が前年同期比591.4%増の約548億円にまで積み上がった最大の要因は、防衛省の「衛星コンステレーションの整備・運営等事業」を受注したことです」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高548億円が売上に変わっていく、その道筋」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「「これだけ大きな受注残高が積み上がったのなら、売上もすぐに増えるのでは?」」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高は今後の事業年度にわたって、段階的に売上へと変換されていきます」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高が前年同期比591.4%増の約548億円となったこと」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「一方で、受注残高の積み上がりは、当社の事業がいま、確かに前進している実態を示しています」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「なお、宇宙戦略基金第二期の案件は、Q3末時点の受注残高には含まれていません」（https://note.com/axelspace/n/nc36b59ade9f5）
   - 「衛星データ企業ICEYEとPlanet Labsが黒字化の兆し、受注残高は両社合計で4,000億円超に」（https://sorabatake.jp/45521/）
   - 「両社の財務実績で注目すべきは「EBITDA黒字化」「キャッシュフローの改善」「バックログ（受注残高）の急増」の3点です」（https://sorabatake.jp/45521/）
-  - 「Scaling sovereign intelligence from space: ICEYE announces 2025 financials: €250M+ revenue, €100M+ profitability and €1.5B backlog」（https://sorabatake.jp/45521/）
-  - 「Rocket Lab は2025年末時点で受注残約18.5億ドルの約74%を Space Systems 部門が占める）」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「2026年12月期Q2で受注残高」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「多数衛星によるミサイル追跡の受注と欧州の主権型コンステレーションが受注残を拡大させる一方、コンステレーション運営事業者の打ち上げ遅延や商業衛星の単価下落が売上高への転換を遅らせている」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「購入者にとっては、軍事監視・偵察分野の受注残が契約締結日を大幅に超えて複数年にわたり積み上がることを意味する」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「予測では、この圧力が2030年まで続き、より高価格で受注されるソフトウェア定義型ペイロードの更新が受注残に加わる段階でのみ、緩和すると見込む」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「認定済みサプライヤーが発表した生産能力の拡大が実現すれば、受注残はより早期に解消される」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「防衛関連の顧客は、レジリエンス、セキュリティ、迅速な納入に対価を支払うため、商業顧客よりも衛星1基当たりの高い価格を受け入れ、最大手企業の受注残を支えている」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「タレス・アレーニア・スペースは、OneWeb低軌道（LEO）衛星コンステレーションの拡張に向けた衛星製造に関して、ユーテルサットと契約を締結し、衛星生産の受注残高を強化した」（https://straitsresearch.com/jp/report/satellite-manufacturing-market）
-  - 「Synspective（290A）、防衛省衛星コンステ事業が寄与し受注残高は前期末比+967.5億円の大幅増 通期業績見通しは変更なし - ログミーファイナンス」（https://finance.logmi.jp/articles/385534）
-  - 「まず、ビジネス面では、第2四半期末の受注残高が1,217億1,000万円に達しています」（https://finance.logmi.jp/articles/385534）
-  - 「Synspective、受注残高が前期末比＋196億円と急拡大 宇宙戦略基金の支援予定上限額237.9億円を公表」（https://finance.logmi.jp/articles/385534）
-  - 「2025年度：増加する期初受注残が売上を牽引、費用構造変革で収益性も改善」（https://group.nec/assets/global/ja/about/ir/library/pdf/241007/social-infrastructure.pdf）
 - 顧客（金を払う側）：
-  - 「宇宙産業に関わる日本の企業は現在、わずか12社」（https://www.komei.or.jp/komeinews/p2913/）
-  - 「その意味で経済産業省が今月、宇宙分野が専門の人材を登録し、宇宙産業関連の企業に紹介する新しい仕組みの創設などを提言する報告書をまとめたことは評価できる」（https://www.komei.or.jp/komeinews/p2913/）
-  - 「経産省は、企業が活用できるよう、政府の人工衛星が集めたデータの公開も検討している」（https://www.komei.or.jp/komeinews/p2913/）
-  - 「学生を対象とした衛星開発・宇宙実験プログラムのほか、企業向けの宇宙ビジネス人材育成など、多様な教育活動に数多く取り組んでまいりました」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「学生・企業・自治体など、宇宙産業への参入を目指す幅広い層をターゲット」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「宇宙ビジネスへの新規参入や事業の強化を急ぐ企業、既に宇宙関連事業を展開しエンジニア育成や研修に十分なリソースを割けていない企業のほか、宇宙業界へキャリアチェンジを目指す方や、専門知識を習得したい個人でも受講が可能です」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「保険会社がその一例で、大手保険会社は販売店での顧客業務を代理店に委託し、手数料を支払っています」（https://sorabatake.jp/1347/）
-  - 「IACで各国宇宙機関や民間企業が大きな発表を行うことが多く、過去には2016年にSpaceX社CEOのイーロンマスク氏が火星移住計画を発表したことが記憶に新しいです」（https://sorabatake.jp/1347/）
-  - 「宇宙ビジネスとは~業界マップ、ビジネスモデル、注目企業・銘柄、市場規模~」（https://sorabatake.jp/1347/）
-  - 「衛星データ企業ICEYEとPlanet Labsが黒字化の兆し、受注残高は両社合計で4,000億円超に」（https://sorabatake.jp/45521/）
-  - 「衛星のように設備投資が重く減価償却費が大きい企業で、本業の収益力を測る指標として使われます」（https://sorabatake.jp/45521/）
-  - 「テック企業では従業員への株式報酬が大きな費用となるため、これを除いた数値で本業の収益力を示すことが一般的です」（https://sorabatake.jp/45521/）
-  - 「ICEYEは2014年にフィンランドで設立されたSAR衛星の製造・運用企業です」（https://sorabatake.jp/45521/）
-  - 「一方のPlanet Labsは2010年に米国で設立された光学衛星企業で、2021年にNYSEへ上場しました」（https://sorabatake.jp/45521/）
-  - 「同社は約200機の小型衛星で地球全体を毎日数回撮像する能力を持ち、農業、保険、政府機関など幅広い顧客にデータを提供しています」（https://sorabatake.jp/45521/）
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム｜アクセルスペース」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「ひとつは、受注残高が前年同期比591.4%増の約548億円となったこと」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「大きく動いた受注残高と、一度落ち着いた売上高」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「このプロジェクトには、大きく分けて「材料を調達するフェーズ」と「設計・製造フェーズ」があります」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「材料を調達するフェーズでは売上原価が大きく発生するため、売上も伸びやすくなります」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注している金額そのものの減少ではありません」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「部材の納入時期にずれが生じると業績修正につながる理由」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「この主な理由は、Kプログラムにおいて今期中に予定していた一部の高額部材の納入が、来期（2027年5月期）へとずれ込む見通しになったことです」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「宇宙環境でも正常に動作する専門的な部品を製造するメーカーには、高い技術が求められ、部品によっては世界的にもごく限られます」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「そのため、調達先がどうしても限定的になりやすく、メーカー側のスケジュールが動けば、当社のスケジュールも連動して動かざるをえないことがあります」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高、7倍へ──防衛省436億円受注の背景」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「ここからは、もうひとつの数字、約548億円まで積み上がった受注残高について、その背景をお伝えしていきます」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高が前年同期比591.4%増の約548億円にまで積み上がった最大の要因は、防衛省の「衛星コンステレーションの整備・運営等事業」を受注したことです」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「2026年5月期第3四半期時点でも、同事業の顧客は政府系機関だけでなく民間企業や海外にも広がっています」（https://note.com/axelspace/n/nc36b59ade9f5）
 - 顧客の顧客（発注元が求めること）：
+  - 「受注残高、7倍へ──防衛省436億円受注の背景」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「受注残高が前年同期比591.4%増の約548億円にまで積み上がった最大の要因は、防衛省の「衛星コンステレーションの整備・運営等事業」を受注したことです」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「防衛省案件の主な内容は５年間にわたる「画像データ取得業務」です」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「実際、防衛省への画像データ提供サービスは、すでに2026年4月から開始しています」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「防衛省案件の436億円に加えて、宇宙戦略基金第二期での3件採択、AxelLiner Laboratory（AL Lab）における民間案件の獲得など、複数の軸でパイプラインが着実に積み上がってきました」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「経営を止めるな--ITリーダーが装備すべきBCP・防災の思考法」（https://japan.zdnet.com/article/35179140/）
+  - 「2027年度概算要求においては、これまで補正予算に頼ってきた予見可能な投資を「強く豊かな日本」投資枠に振り向けている」（https://www.nomura.co.jp/wealthstyle/article/0967/）
+  - 「information. The hiring of a lawyer is an important decision. Before you decide, ask for written information about the lawyer's legal qualifications」（https://www.gtlaw.com/-/media/files/insights/alerts/2026/04/gt-alert_japan-shifts-to-next-generation-space-transportation-regulation-with-space-activities-act-amendment-jpn.pdf?rev=5ff3b08450524eba931de272b8ea2a6f）
   - 「限られた時間でも、要求整理から設計、試験、製作フェーズまでの工程を俯瞰的に理解できるカリキュラムです」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「SAR、九州発、防衛省契約」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
   - 「（うち防衛省の衛星コンステレーション事業が約952億円）」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
@@ -1977,15 +1985,14 @@
   - 「2026年9月28日、特別買収目的会社（SPAC）のProem Acquisition Corp Iと合併すると公表した」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
   - 「出典: Astro Digital — Astro Digital, Premier Builder of Satellites for Commercial, Civil and Defense Applications, to Become Public Through Merger with Proem Acquisition Corp I」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
   - 「Astro Digital — Astro Digital, Premier Builder of Satellites for Commercial, Civil and Defense Applications, to Become Public Through Merger with Proem Acquisition Corp I（2026年9月28日）」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「The competitive landscape is oligopolistic at the prime contractor level but shows increasing signs of diversification at the subsystem and smallsat levels. The market is defined by deep, long-term relationships between the government, JAXA, and the major industrial players, creating high barriers to entry for new primes.」（https://www.indexbox.io/store/japan-satellite-manufacturing-technologies-market-analysis-forecast-size-trends-and-insights/）
-  - 「OEM/ODM and ecosystem demand signals」（https://www.indexbox.io/store/japan-satellite-manufacturing-technologies-market-analysis-forecast-size-trends-and-insights/）
-  - 「Verified reviewers highlight faster qualification, clearer collaboration, and stronger bid readiness.」（https://www.indexbox.io/store/japan-satellite-manufacturing-technologies-market-analysis-forecast-size-trends-and-insights/）
-  - 「Leading Japanese prime contractor」（https://www.indexbox.io/store/japan-satellite-manufacturing-technologies-market-analysis-forecast-size-trends-and-insights/）
-  - 「固定価格によりコストリスクは製造企業側に移るため、連続生産ラインとセンサーの自社製造能力を持つサプライヤーが有利となり、単発の組み立てを行う企業は不利となる」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「防衛分野と商業分野の製造企業が同じ認定サプライヤーを奪い合うため、収益の計上時期は受注ではなく納入時期によって決まる」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「太陽電池と耐放射線プロセッサーが最も制約となる可能性が高く、新たな認定サプライヤーの生産能力が整えば納入ペースは回復する」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「、耐放射線プロセッサ、光通信端末は認定供給元が少なく、宇宙分野の買い手は、より大きな産業に製品を供給する半導体・太陽光発電関連のサプライヤーにとって小口顧客である」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
 - 顧客の競合（奪いに来る側）：
+  - 「レシップHD、米国向け運賃収受システムの大口売上が牽引し上期増収 各段階利益で黒字転換を達成」（https://finance.logmi.jp/articles/385534）
+  - 「インドの宇宙開発は何が凄いのか~PSLVロケット、技術、予算、計画~」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「欧州に学ぶ！衛星データ利用事例まとめ～農業・輸送・物流・インフラ・旅行～」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「衛星データ利用が進む欧州では、続々と衛星データ利用事例が生まれています」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「そこで、宙畑では欧州の利用事例を徹底調査しました！」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「➢ Capella(米国)、ICEYE(フィンランド)が機数で先行」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「2020年に欧州最大の応用研究機関 Fraunhofer研究機構の研究者らにより設立され、小型衛星コンステレーションを用いて 地表の正確な熱赤外データ（地表温度） を提供しています」（https://www.skyperfectjsat.space/jp/news/20260202_2）
   - 「米国では、広大なトウモロコシ畑を人工衛星で観測し、トウモロコシの成長状況の把握や、収穫量の予測に利用している」（https://www.komei.or.jp/komeinews/p2913/）
   - 「一方のPlanet Labsは2010年に米国で設立された光学衛星企業で、2021年にNYSEへ上場しました」（https://sorabatake.jp/45521/）
   - 「米国防総省傘下の組織で、民間の先端技術を国防に迅速に導入することを目的としています」（https://sorabatake.jp/45521/）
@@ -1994,14 +2001,15 @@
   - 「ロシアのウクライナ侵攻以降、欧州を中心に国防費が急増しており、衛星による常時監視能力への需要は構造的に拡大しています」（https://sorabatake.jp/45521/）
   - 「2005年から2010年の間に年率平均11.2%で成長している（出典：米国衛星工業会「State of the Satellite Industry Report」）」（https://www.jaxa.jp/article/special/spaceindustry/inahata01_j.html）
   - 「インターナショナルでオープンマインド、そして包摂的な価値観を持ち、多様な考え方、信念、ライフスタイルを尊重し受け入れます」（https://www.astroscale.com/ja/about）
-  - 「🇺🇸 米国 9社」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「🇪🇺 欧州 10社（量産化進行）」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「F. 中国企業 5社」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「G. 韓国・インド・南半球 8社」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「競合比較、市場規模、SpaceX全体の文脈をたどれるようにしました」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「欧州ではAirbus・Thales・Leonardoが衛星事業の統合を進めている」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「売上の国別なら米国が約6割、地球観測衛星の機数ならPlanetと中国の長光衛星が上位に来る（」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
 - 自社の競合（商社・代理店・仲介）：
+  - 「サプライチェーンを脅かすメール攻撃──専門商社が実践したセキュリティ対策」（https://japan.zdnet.com/article/35179140/）
+  - 「当社で取扱う商品等へのご投資には、各商品等に所定の手数料等（国内株式取引の場合は約定代金に対して最大1.43％（税込み）（20万円以下の場合は、2,860円（税込み））の売買手数料、投資信託の場合は銘柄ごとに設定された購入時手数料（換金時手数料）および運用管理費用（信託報酬）等の諸経費、年金保険・終身保険・養老保険の場合は商品ごとに設定された契約時・運用期間中にご負担いただく費用および一定期間内の解約時の解約控除、等）をご負担いただく場合があります」（https://www.nomura.co.jp/wealthstyle/article/0967/）
+  - 「証券保管振替機構を通じて他の証券会社等へ株式等を移管する場合には、数量に応じて、移管する銘柄ごとに11,000円（税込み）を上限額として移管手数料をいただきます」（https://www.nomura.co.jp/wealthstyle/article/0967/）
+  - 「商品ごとに手数料等およびリスクは異なりますので、当該商品等の契約締結前交付書面、上場有価証券等書面、目論見書、等をよくお読みください」（https://www.nomura.co.jp/wealthstyle/article/0967/）
+  - 「国内株式（国内REIT、国内ETF、国内ETN、国内インフラファンドを含む）の売買取引には、約定代金に対し最大1.43％（税込み）（20万円以下の場合は2,860円（税込み））の売買手数料をいただきます」（https://www.nomura.co.jp/wealthstyle/article/0967/）
+  - 「ただし、相対取引による売買においても、お客様との合意に基づき、別途手数料をいただくことがあります」（https://www.nomura.co.jp/wealthstyle/article/0967/）
+  - 「外国株式（外国ETF、外国預託証券を含む）の売買取引には、売買金額（現地約定金額に現地手数料と税金等を買いの場合には加え、売りの場合には差し引いた額）に対し最大1.045％（税込み）（売買代金が75万円以下の場合は最大7,810円（税込み））の国内売買手数料をいただきます」（https://www.nomura.co.jp/wealthstyle/article/0967/）
+  - 「外国の金融商品市場での現地手数料や税金等は国や地域により異なります」（https://www.nomura.co.jp/wealthstyle/article/0967/）
   - 「Space BDは、日本の宇宙ビジネスを、世界を代表する産業に発展させることを目指す「宇宙商社®」です」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「代理店、国家機関」（https://sorabatake.jp/1347/）
   - 「代理店という訳を見て「？」と感じる人も多いでしょう」（https://sorabatake.jp/1347/）
@@ -2009,47 +2017,41 @@
   - 「保険会社がその一例で、大手保険会社は販売店での顧客業務を代理店に委託し、手数料を支払っています」（https://sorabatake.jp/1347/）
   - 「EU Agency for the Space Programme. “Commission accelerates IRIS² deployment with enhanced security and expanded satellites network.” euspa.europa.eu」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
   - 「Federal Communications Commission, Space Bureau. “Order DA 26-553: Kuiper Systems LLC Limited Waiver of Space Station Milestone Deployment Requirements.” fcc.gov」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます」（https://www.gminsights.com/ja/industry-analysis/satellite-manufacturing-market）
-  - 「その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます」（https://www.gminsights.com/ja/industry-analysis/small-satellite-market）
-  - 「アメリカのFCC(Federal Communications Commission)がSpaceXによる衛星コンステレーション運用計画を認可しました」（https://sorabatake.jp/topics/satellite-solutions/?popular_sort=1）
-  - 「LINEヤフーのAIエージェント「Agent i」アプリ版登場 ウィジェット対応」（https://www.watch.impress.co.jp/docs/topic/2074910.html）
-  - 「ドリコム、主力モバイルゲームが堅調、通期利益予想を増額修正 決済手数料低下と広告宣伝費の運用効率化も寄与」（https://finance.logmi.jp/articles/385534）
-  - 「AX Agent Suite for 業務改善」（https://industrial-x.jp/info/2026/10/06/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%E3%80%90%E6%96%B0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E7%99%BA%E5%A3%B2%E3%80%91industrial-x%E3%80%81%E5%AE%87/）
-  - 「AX Agent Suite for 生産管理」（https://industrial-x.jp/info/2026/10/06/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%E3%80%90%E6%96%B0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E7%99%BA%E5%A3%B2%E3%80%91industrial-x%E3%80%81%E5%AE%87/）
-  - 「https://industrial-x.jp/ai-agent/process-improvement/」（https://industrial-x.jp/info/2026/10/06/%E3%80%90%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E3%80%91%E3%80%90%E6%96%B0%E3%83%AC%E3%83%9D%E3%83%BC%E3%83%88%E7%99%BA%E5%A3%B2%E3%80%91industrial-x%E3%80%81%E5%AE%87/）
 - 政治（法・予算・規制）：
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム｜アクセルスペース」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「当社の主要プロジェクトのひとつである「Kプログラム（経済安全保障重要技術育成プログラム）」は、「使ったお金（売上原価） × 一定の利益率 ＝ 売上」という考え方で収益を計上しています」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「これは、政府案件については履行義務の充足に係る進捗度に基づき収益を認識する形になっているためです」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「政府系機関からの補助金は、会計上は「営業外収益」に分類されるため売上高には含まれません」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「2026年5月期第3四半期時点でも、同事業の顧客は政府系機関だけでなく民間企業や海外にも広がっています」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「防衛省案件の436億円に加えて、宇宙戦略基金第二期での3件採択、AxelLiner Laboratory（AL Lab）における民間案件の獲得など、複数の軸でパイプラインが着実に積み上がってきました」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「なお、宇宙戦略基金第二期の案件は、Q3末時点の受注残高には含まれていません」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「インドの宇宙開発は何が凄いのか~PSLVロケット、技術、予算、計画~」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「Space Lawyerになるまでの経緯と仕事のモチベーション、そしてTMI総合法律事務所に所属する傍ら、現在理事を務めている、一般社団法人Space Port Japanでの取り組みについて語っていただきました」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
   - 「経産省は、企業が活用できるよう、政府の人工衛星が集めたデータの公開も検討している」（https://www.komei.or.jp/komeinews/p2913/）
   - 「世界で急成長する宇宙産業において、日本政府は宇宙産業を日本の成長エンジンと位置づけ、その市場規模を2030年代前半に8兆円規模へ拡大するという目標を掲げています」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「同社は契約から3ヶ月での打ち上げという迅速なサービスが特徴であり、現時点では主にアメリカ政府の衛星を打ち上げています」（https://sorabatake.jp/1347/）
   - 「JAXAは、日本国政府から資金を提供され日本の宇宙開発政策を行う機関です」（https://sorabatake.jp/1347/）
   - 「JAXAは日本国政府から専門的な宇宙分野の政策の業務や権限を移譲されて機能しているため、agencyという語が使用されます」（https://sorabatake.jp/1347/）
-  - 「同社は約200機の小型衛星で地球全体を毎日数回撮像する能力を持ち、農業、保険、政府機関など幅広い顧客にデータを提供しています」（https://sorabatake.jp/45521/）
-  - 「具体的な契約を確認するとNATO（7桁ドル規模）、ドイツ政府（2.4億ユーロ）、米海軍（7桁ドル規模）など米欧双方で契約を積み上げており、米NGA（国家地理空間情報局）やDIU（国防イノベーションユニット）との既存契約も拡大しています」（https://sorabatake.jp/45521/）
-  - 「政府が必要に応じて発注できる枠組み契約であり、選定された企業は今後の個別発注（タスクオーダー）に対して受注する資格を得ます」（https://sorabatake.jp/45521/）
-  - 「両社に共通するのは、安全保障需要を積極的に取り込み、政府との複数年契約で安定した収益基盤を築いている点です」（https://sorabatake.jp/45521/）
-  - 「＜宇宙法アップデート＞ 宇宙活動法の改正について―「人工衛星」から「宇宙ロケット」へ：規制体系の転換と新制度の創設― | 著書/論文 | 長島・大野・常松法律事務所」（https://www.nagashima.com/publications/publication20260702-1/）
-  - 「＜宇宙法アップデート＞ 宇宙活動法の改正について―「人工衛星」から「宇宙ロケット」へ：規制体系の転換と新制度の創設―」（https://www.nagashima.com/publications/publication20260702-1/）
-  - 「人工衛星等の打上げ及び人工衛星の管理に関する法律（以下「宇宙活動法」といいます」（https://www.nagashima.com/publications/publication20260702-1/）
-  - 「）は、日本における人工衛星等の打上げと人工衛星の管理に係る許可制度や人工衛星等の落下等により生ずる損害の賠償に関する制度等を規定する法律として2018年に施行されましたが、近年の急速な技術進歩に伴い、従来の宇宙活動法では対応できない新たな宇宙活動が出現しつつありました」（https://www.nagashima.com/publications/publication20260702-1/）
-  - 「」（2025年3月）が公表され、宇宙活動法の見直しの基本的方向性が示されると、その後、同小委員会に設置された「宇宙活動法改正ワーキンググループ」において、法技術的事項の検討が行われ、その検討結果等を取りまとめた「」（https://www.nagashima.com/publications/publication20260702-1/）
-  - 「そして、2026年3月に「⁠人工衛星等の打上げ及び人工衛星の管理に関する法律等の一部を改正する法律案⁠」が閣議決定され、第221回国会（特別会）に提出され、2026年6月11日に本法案が成立しました」（https://www.nagashima.com/publications/publication20260702-1/）
 - 経済（規模・価格・為替）：
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム｜アクセルスペース」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「売上が一度静まり、受注残高は約7倍へ──政府系案件が動いた四半期の、収益のリズム」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「ひとつは、受注残高が前年同期比591.4%増の約548億円となったこと」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「もうひとつは、売上高が前年同期比21.7%減の約9.6億円となったこと」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「今回の決算（2026年5月期 第3四半期）の総収入は約14.5億円となりました」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「⚫ 現在の世界の宇宙産業の規模は約54兆円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「⚫ モルガン・スタンレーによると、世界の宇宙産業の市場規模は、2040年までに140兆円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「⚫ 市場規模は約４兆円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「政府は2030年代早期の倍増（約8兆円）を目指している」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「打上げ価格は、2000年」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「価格、納期 1機数百億円、5~10年程度 1機数千万～数十億円程度、1～3年程度」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「打ち上げサービスは2025年に市場の40.62%を占め、2035年には市場規模が126.0億米ドルに達すると予測される」（https://www.gminsights.com/ja/industry-analysis/small-satellite-market）
+  - 「地上セグメントは2035年に市場規模が103.1億米ドルに達し、2026〜2035年に年平均成長率（CAGR）13.14%で拡大すると予測される」（https://www.gminsights.com/ja/industry-analysis/small-satellite-market）
+  - 「衛星運用・サポートサービスの市場規模は2025年に6億米ドルとなり、2035年には市場収益の10.00%を占めると予測される」（https://www.gminsights.com/ja/industry-analysis/small-satellite-market）
   - 「2016年の時点で、その市場規模は、世界全体で約37兆円に上り、11年から16年までの5年間で、年平均4％増の右肩上がりで拡大し続けている」（https://www.komei.or.jp/komeinews/p2913/）
-  - 「これは、同時期の世界経済全体の成長率である年平均3.6％増を上回る」（https://www.komei.or.jp/komeinews/p2913/）
-  - 「宇宙産業の市場規模は、30年代には70兆円に達すると見込まれているが、残念ながら、日本は出遅れている」（https://www.komei.or.jp/komeinews/p2913/）
-  - 「国内の市場規模も約1.2兆円にとどまる」（https://www.komei.or.jp/komeinews/p2913/）
-  - 「世界で急成長する宇宙産業において、日本政府は宇宙産業を日本の成長エンジンと位置づけ、その市場規模を2030年代前半に8兆円規模へ拡大するという目標を掲げています」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「衛星データ企業ICEYEとPlanet Labsが黒字化の兆し、受注残高は両社合計で4,000億円超に」（https://sorabatake.jp/45521/）
-  - 「ICEYEは売上2.5億ユーロ超（前年比約2倍）、EBITDA 1億ユーロ超、営業キャッシュフロー（本業で得た現金）1.3億ユーロ超を達成」（https://sorabatake.jp/45521/）
-  - 「Planet Labsは売上3億770万ドル（前年比26%増）、Adjusted EBITDA 1,550万ドルで初の通期黒字を達成」（https://sorabatake.jp/45521/）
-  - 「バックログは9億ドル（前年比79%増）に拡大しています」（https://sorabatake.jp/45521/）
-  - 「ICEYEは2027年に売上10億ユーロ超、Planet LabsはFY2027に売上4億1,500万〜4億4,000万ドルを見込んでおり、両社ともさらなる成長を目指しています」（https://sorabatake.jp/45521/）
-  - 「年商32兆円のAI計算インフラ企業が宇宙を正式市場に【宇宙ビジネスニュース】」（https://sorabatake.jp/45521/）
-  - 「11月：AAC Clyde Spaceの9か月売上は25%増、それでも部品不足で日程に遅れ」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「売上の国別なら米国が約6割、地球観測衛星の機数ならPlanetと中国の長光衛星が上位に来る（」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「衛星売上の国別シェアは米国が約6割・欧州が約2割で、残りを日本・中国・ロシアなどが分け合う構造（内閣府宇宙政策委員会資料）」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
-  - 「小型衛星の打上げ数が増えても、衛星1機あたりの単価低下や垂直統合の範囲によって、メーカー売上への影響は異なる」（https://xn--29sob207cg49a.com/business/global-satellite-makers-comprehensive-2026/）
 - 社会（人・担い手）：
+  - 「「SPACE Media」にANAホールディングス株式会社と当社が共同で進めている航空整備士養成訓練を応用した人材育成プログラムの開発に関する記事が掲載されました」（https://www.inet.co.jp/product/space/）
+  - 「ANAホールディングスとアイネットは、航空整備士養成訓練を応用した衛星製造・検査事業者向け基礎技能訓練プログラムの共同開発およびサービス提供の検討を開始します」（https://www.inet.co.jp/product/space/）
   - 「特に、人材不足が大きな課題だ」（https://www.komei.or.jp/komeinews/p2913/）
   - 「日本経済の将来のためにも、この分野の人材確保を急ぐべきだ」（https://www.komei.or.jp/komeinews/p2913/）
   - 「その意味で経済産業省が今月、宇宙分野が専門の人材を登録し、宇宙産業関連の企業に紹介する新しい仕組みの創設などを提言する報告書をまとめたことは評価できる」（https://www.komei.or.jp/komeinews/p2913/）
@@ -2063,25 +2065,26 @@
   - 「HURDLESは、こうした活動を通じて得た専門知識を体系化、宇宙産業の成長を根底から加速させる”即戦力の専門人材”の育成を目的に開発されました」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「衛星開発の各フェーズを横断的に理解し、即戦力となる人材を育成します」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「宇宙関連の人材育成にあたっての要検討事項（秋山教授提出資料）」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「グリム童話の「ブレーメンの音楽隊」で知られるメルヘンチックな町ですが、造船や航空宇宙産業が活発であり、ドイツ国内では最も宇宙産業の雇用が多い町です」（https://sorabatake.jp/1347/）
-  - 「エンジニアリング、ポリシー、コミュニケーション、事業開発など、あらゆるバックグラウンドを持ち、才能豊かで情熱的な人材を求めています」（https://www.astroscale.com/ja/about）
 - 技術（新しい技術・実証）：
+  - 「Kプログラムにより目指す技術開発のイメージ」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「仮に打上げ失敗で衛星が全損した場合でも、保険金によって、開発および打上げにかかったコストの大半はカバーできる体制を整えております」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「当社は衛星の開発から運用までを一気通貫で手がけているため、万が一不具合が生じた際にも、自社の知見を活かして復旧に向けた対応が可能です」（https://note.com/axelspace/n/nc36b59ade9f5）
+  - 「金融機関による責任あるAI導入に関する監督指針（通貨金融庁）の公表（シンガポール）」（https://www.nagashima.com/publications/publication20260702-1/）
+  - 「NO&T Technology Law Update ～テクノロジー法ニュースレター～ No.90（2026年7月）」（https://www.nagashima.com/publications/publication20260702-1/）
+  - 「インドの宇宙開発は何が凄いのか~PSLVロケット、技術、予算、計画~」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「宇宙開発は国家機関がやることだと思われがちですが、近年では民間ベンチャー企業が数多く起業し、宇宙ビジネスが盛んになってきています」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「進む民間ロケット開発、それを支えるアメリカの官需【週刊宇宙ビジネスニュース 4/29~5/5】」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「ロケット開発ベンチャー企業とビジネストレンド2017」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
+  - 「近年のロケット開発ベンチャー企業について、宙畑編集部で一度まとめてみました」（https://sorabatake.jp/tag/%E6%B5%B7%E5%A4%96/?popular_sort=1）
   - 「日本でも開発が進められている自動運転にも、人工衛星による車の位置情報の観測データが欠かせない」（https://www.komei.or.jp/komeinews/p2913/）
   - 「宇宙産業における総合的なサービスを展開するSpace BD株式会社（本社：東京都中央区、代表取締役社長：永崎将利）は、衛星開発の実務を短期間で体系的に学べる教育プログラム「HURDLES（ハードルズ）」を開発したことをお知らせします」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「本プログラムは、宇宙産業の急拡大に伴い高まる専門人材の育成ニーズに応え、趙 孟佑（ちょう めんう）氏（千葉工業大学 宇宙・半導体工学科 教授／九州工業大学 大学院工学研究院 宇宙システム工学研究系 教授）および株式会社ArkEdge Space（本社：東京都江東区、代表取締役CEO：福代 孝良）の協力のもと開発し、2026年1月より順次カリキュラムの提供開始を予定しています」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「さらに、宇宙開発プロジェクトは長期にわたることが多く、設計から試験、運用まで、衛星開発の全工程を俯瞰できる人材が限定的であるという課題も抱えています」（https://www.space-bd.com/ja/news/news20251028-001.html）
   - 「当社はこれまで、教育事業を重要な柱として位置づけ、実際の衛星開発や打上げ支援、国際宇宙ステーション（ISS）を活用した実証実験で培った知見や」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「学生を対象とした衛星開発・宇宙実験プログラムのほか、企業向けの宇宙ビジネス人材育成など、多様な教育活動に数多く取り組んでまいりました」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「HURDLESは、こうした活動を通じて得た専門知識を体系化、宇宙産業の成長を根底から加速させる”即戦力の専門人材”の育成を目的に開発されました」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「HURDLESは、内閣府が定める「宇宙スキル標準（試作版）」に準拠し、実務レベルの衛星開発プロセスを体系的かつ短期的に学べる教育プログラムです」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「内閣府が定める「宇宙スキル標準（試作版）」に準拠」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「実際の小型衛星（CubeSat／10cm四方の超小型衛星）開発で使用される設計書や試験手順書をベースに、現場で必要とされる実践的スキルを習得できます」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「衛星開発の各フェーズを横断的に理解し、即戦力となる人材を育成します」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「実際の衛星システム開発に即した実習だったため、大変満足できる内容だった」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「衛星開発の全体像を掴むのに、最適な講義だと感じた」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「技術力に立脚した営業力・事業開発力を礎に、多様なキャリアバックグラウンドを持ったメンバーが、宇宙を活用した官民の事業化支援・事業変革、教育分野などに事業を展開しています」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「オリオン宇宙船とは、ロッキードマーティン社が開発を行っている有人宇宙船です」（https://sorabatake.jp/1347/）
 - 検索結果の抜粋：
+  - 「小型 衛星市場規模 ・予測レポート 2026 〜2035年 — 小型 衛星市場規模 ・予測レポート 2026 〜2035年 Global Market Insights https://www.gminsights.com > small-satellite-market」（https://www.gminsights.com/ja/industry-analysis/small-satellite-market）
+  - 「Satellite Manufacturing Technologies Market in Japan | Report ... — Feb 11, 2026 · This report provides an in-depth analysis of the Satellite Manufacturing Technologies market in Japan, including market size, structure, key trends, and forecast.」（https://www.indexbox.io/store/japan-satellite-manufacturing-technologies-market-analysis-forecast-size-trends-and-insights/）
+  - 「Top Satellite Manufacturing Companies 2026: The 25 to Know — May 20, 2026 · Japan (MHI, NEC), India (ISRO contractor ecosystem, Dhruva), Israel (IAI, Spacecom), and South Korea (KAI, Satrec Initiative) operate full-stack indigenous bus capability that doesn't need US export licenses. The bottleneck for new entrants is not technology — it's the qualification campaign.」（https://newspacetracker.com/articles/top-satellite-manufacturers-2026/）
   - 「人工衛星 にも保険が必要？？第28回「今週のSPACE ... - 宙畑 — 人工衛星 にも保険が必要？？第28回「今週のSPACE ... - 宙畑 宙畑 https://sorabatake.jp > ...」（https://sorabatake.jp/1347/）
   - 「Japan Satellite Manufacturing and Launch Market 2026 — Oct 30, 2026 · Japan Satellite Manufacturing and Launch Market is projected to reach USD 890 Million by 2032 from USD 530 Million in 2025, at a CAGR of 7.7% during 2026–2032.」（https://www.6wresearch.com/industry-report/japan-satellite-manufacturing-and-launch-market）
   - 「小型 衛星市場規模 ・予測レポート 2026 〜2035年 — 小型 衛星市場規模 ・予測レポート 2026 〜2035年 Global Market Insights Inc. https://www.gminsights.com > small-satellite-market」（https://www.gminsights.com/ja/industry-analysis/small-satellite-market）
@@ -2094,13 +2097,14 @@
   - 「About us: JSI - jsicorp.jpTop 61 Satellite Imagery Companies in Japan (2026) | ensunDirectory of Japanese Space Products & Services - sjac.or.jpSpace Companies — Satellite Manufacturing · UchUchUList of Satellite Companies in Japan — Leveraging a global partner network, we maximize our capabilities in providing a wide range of solutions, including SAR satellite data, value-added products derived f」（https://www.jsicorp.jp/en/profile.html）
   - 「Satellite Manufacturing Market Size & Share Report, 2033 — The Asia Pacific satellite manufacturing market is anticipated to grow at a CAGR of around 15.1% from 2026 to 2033. This growth is attributed to the increasing government investments, rising commercial space ventures, and advancements in satellite technology.」（https://www.grandviewresearch.com/industry-analysis/satellite-manufacturing-market-report）
   - 「Japan Satellite Manufacturing and Launch Market 2026 — The Japan Satellite Manufacturing and Launch Market is experiencing growth, with Japan launching 15 satellites in 2022, reflecting strong demand from domestic users and international partnerships.」（https://www.6wresearch.com/industry-report/japan-satellite-manufacturing-and-launch-market）
-  - 「Japan Satellite Manufacturing and Launch Market 2026 — According to 6Wresearch internal database and industry insights, the Japan Satellite Manufacturing and Launch Market was valued at USD 530 Million in 2025 and is projected to reach USD 890 Million by 2032, growing at a CAGR of approximately 7.7% during 2026–2032.」（https://www.6wresearch.com/industry-report/japan-satellite-manufacturing-and-launch-market）
-  - 「Satellite Manufacturing Market Size, Trends & Forecast, 2026-2033 — Jan 12, 2026 · Centered on meticulous engineering, Japan's satellite manufacturing market thrives through inventive design rather than broad generalizations. Mitsubishi Electric along with NEC Corporation leads progress in satellite systems, shifting emphasis toward functionality over flash.」（https://www.coherentmarketinsights.com/industry-reports/satellite-manufacturing-market）
-  - 「人工衛星 、 海外 へ「安く早く」 国内2強、工場新設し売り込み — 人工衛星 、 海外 へ「安く早く」 国内2強、工場新設し売り込み 朝日新聞 https://www.asahi.com > articles」（https://www.asahi.com/articles/DA3S11225975.html）
 
 ## 衛星データ（satellite data services）
 - 文脈：6 航空・宇宙 ⑤人工衛星・サービス
 - 痛み・損（深さの印）：
+  - 「政府アンカー契約（長期・大型、受注残として可視化）」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「受注残（バックログ）が業績の先行指標（例：SynspectiveのSAR受注残は2026年3月末で約1,243億円に拡大）」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「契約済み受注残高は5億ドルを超える」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
+  - 「宇宙関連市場が2023年の6,300億ドルから2035年には1兆8,000億ドル（年平均成長率9％）へ拡大すると見込まれる中、宇宙インフラの海外依存は経済成長の機会損失に直結します」（https://syakainoarukikata.com/space-2/）
   - 「「せっかく内定を出したのに、年明けに辞退の連絡が来た…」そんな経験はありませんか？😥 実は、 内定辞退や入社直後の離職を防ぐカギは、内定から入社日までの“連絡と準備” にあります」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
   - 「衛星データ企業ICEYEとPlanet Labsが黒字化の兆し、受注残高は両社合計で4,000億円超に」（https://sorabatake.jp/45521/）
   - 「両社の財務実績で注目すべきは「EBITDA黒字化」「キャッシュフローの改善」「バックログ（受注残高）の急増」の3点です」（https://sorabatake.jp/45521/）
@@ -2112,321 +2116,319 @@
   - 「総収入・損益の概要に加え、防衛省案件による受注残高1,243.9億円への拡大、小型SAR衛星の運用機数、宇宙戦略基金、海外ソブリン需要、ソリューション事業の進捗を整理」（https://space-connect.jp/synspective-2026q1/）
   - 「プロポーザル提出辞退後もしくは失注後、受注した場合は履行期間終了時に速やかに」（https://www2.jica.go.jp/ja/announce/pdf/20230726_235381_1_01.pdf）
   - 「受注残は9億米ドル超（」（https://zukan365.com/satellite-data/）
-  - 「契約済み受注残15億ユーロ（」（https://zukan365.com/satellite-data/）
-  - 「ただし、本業界に限定した欠員率、求人倍率、労働生産性は確認できず、人手不足の程度を数値で断定することはできない」（https://zukan365.com/satellite-data/）
-  - 「一方でPlanetの2026年1月期の売上高は26%増、受注残は79%増の9億米ドル超で、衛星サービス契約を12か月で3件得た（」（https://zukan365.com/satellite-data/）
-  - 「企業の評価も、衛星の機数より長期契約の受注残で行うべきと考えられる」（https://zukan365.com/satellite-data/）
 - 顧客（金を払う側）：
-  - 「人材育成・採用から現場の知恵まで、建設業の情報をお届けします」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「協力会社や職人とのマッチングはもちろん、求人掲載や採用活動にも対応」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「条件を入力するだけで最適な人材・企業が見つかり、AIによる募集文生成機能も搭載」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「発注・受注から採用まで、業界の課題をスマートに解決します」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「生産性向上、採用・教育に関するヒントを」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「制度解説や業界トレンド、現場改善、生産性向上、採用・教育に関するヒントを毎日発信中」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「単純に」 普通高校を卒業して車の整備工場に就職し、1年半ほどで退職」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「工場建設・データセンターの人手不足に国が本腰｜設備工事の中小企業に追い風の兆し」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「半導体工場やデータセンターの建設が進む一方で、「現場を担う人が足りない」という声が国の会議でもはっきりと示されました」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「特に電気・空調などの設備工事を担う中小企業にとっては、今後の動きを押さえておく価値がある内容です」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「公共工事の標準仕様書が示す「塗装を行なわない」条件 判断の拠り所になるのが、文部科学省の 「建築工事標準仕様書」 （標準仕様書とは：発注者が工事の品質を確保するため、材料や施工方法の標準を定めた文書）です」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「一方で、求人を出しても応募はゼロ、受注は三次下請けが中心という悩みも抱えています」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「電気工事会社の社長さんにとって、この時期に頭を悩ませるのが 竣工書類 （竣工書類とは：工事完了時に発注者へ提出する図面・試験記録・写真などの書類一式）の作成ではないでしょうか」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「今回は 絶縁抵抗測定の記録をアプリで残す方法 と、まず1現場で試す導入手順をご紹介します」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「そうした中、空間データ活用の基盤サービスを提供する企業が公式サイトを刷新し、業界ごとの活用イメージをより具体的に示す取り組みを発表した」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
+  - 「３．調達等合理化計画の点検の概要 ....................................................................................................... ３」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「）は、「独立行政法人における調達等合理化の取組の」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「）が毎年度策定する調達等合理化計画（以下「計画」という」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「３．調達等合理化計画の点検の概要」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「なお、ベンチャー企業等の新規参入企業を含む民間の活用促進を」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「果的な調達を行うための取組として、 ベンチャー企業等新規参入企業」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「が参入しやすいよう、「技術力ある中小企業者等の入札参加機会の拡」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「大について」（政府調達（公共事業を除く）手続の電子化推進省庁連絡」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「法人における調達等合理化の取組の推進について」（平成２７年５」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「月２５日総務大臣決定）及び「独立行政法人における調達等合理」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「する業務改革を踏まえた妥当な調達等合理化の計画となっている」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「①機構の原局及び調達部門の担当者から、資料により、調達・契」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「でも、今後の調達・契約に当たって改善を検討すべき事項、留意」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「第１回 ２０２５年１０月２９日 ・２０２５年度調達等合理化計画の第１四半期」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「第２回 ２０２６年２月２０日 ・２０２５年度調達等合理化計画の第２四半期」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
 - 顧客の顧客（発注元が求めること）：
-  - 「減収の主な要因は、前年同期に計上されていた防衛省向けのSAR衛星宇宙実証案件が、今期第1四半期には寄与しなかったことである」（https://space-connect.jp/synspective-2026q1/）
-  - 「防衛省「衛星コンステレーションの整備・運営等事業」に関する売上高を第2四半期以降に計上予定」（https://space-connect.jp/synspective-2026q1/）
-  - 「主な要因は、防衛省「衛星コンステレーションの整備・運営等事業」に関わる画像データ取得業務委託契約である」（https://space-connect.jp/synspective-2026q1/）
-  - 「防衛省、安全保障向け衛星の整備へ｜2,831億円でトライサットと契約」（https://space-connect.jp/synspective-2026q1/）
-  - 「防衛省が「衛星コンステレーションの整備・運営等事業」における事業契約の内容を公表」（https://space-connect.jp/synspective-2026q1/）
-  - 「2026年12月期第1四半期のSynspectiveは、売上面では前年同期比で減収となった一方、防衛省案件の開始や受注残高の大幅な拡大により、今後の売上成長に向けた基盤を強めた」（https://space-connect.jp/synspective-2026q1/）
-  - 「今後は、防衛省案件を着実に実行しながら、運用機数の拡大、海外政府向けのデータ販売、ソリューション事業の成長をどこまで進められるかが焦点となる」（https://space-connect.jp/synspective-2026q1/）
-  - 「総収入・損益の概要に加え、防衛省案件による受注残高1,243.9億円への拡大、小型SAR衛星の運用機数、宇宙戦略基金、海外ソブリン需要、ソリューション事業の進捗を整理」（https://space-connect.jp/synspective-2026q1/）
-  - 「この認証は、公共エリアにおける遠隔操作型モビリティソリューションの実装に向けた大きな一歩となります」（https://newscast.jp/news/9609529）
-  - 「11, 防衛省 30 A6 2,183 +854 2,213 +847」（https://www8.cao.go.jp/space/budget/r08/fy08yosan_fy7hosei.pdf）
-  - 「© 宇宙技術を活用したアフリカ・太平洋島唄国の 5億円 【防衛省】※歳出予定額を記載 2.2 1 3億円」（https://www8.cao.go.jp/space/budget/r08/fy08yosan_fy7hosei.pdf）
-  - 「経常枠の増加は事実上、防衛省1省で説明できる」（https://xn--29sob207cg49a.com/business/japan-space-budget-breakdown-2026/）
-  - 「2. 宇宙安全保障（防衛省 2,213億円）」（https://xn--29sob207cg49a.com/business/japan-space-budget-breakdown-2026/）
-  - 「ところが防衛省の当初予算だけで+854億円増えている」（https://xn--29sob207cg49a.com/business/japan-space-budget-breakdown-2026/）
-  - 「防衛省を除く10府省の当初予算は、合計すると差し引きで微減だ」（https://xn--29sob207cg49a.com/business/japan-space-budget-breakdown-2026/）
+  - 「問や追加の資料要求を行うなど必要なチェックを行っている」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「訓登録簿の変更管理、経営報告資料の作成及び情報共有、官公庁向け提出資料の」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「•入札説明会を開催し、入札参加希望者の要求仕様の理解促進に努めた」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「認識し、応札者拡大のために、作業要求の詳細化や入札説明会の開催、十分な入」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「定については希望があれば開催することとし、入札参加希望者の要求仕様の理解」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「要求仕様は調達仕様書等において明確にし、入札説明会も（希望があれば開催」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「を）設定しており、要求仕様が不明確といった理由で参加者が制限されたとは考え」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「のであり、やむを得ない部分があると考えているが、可能な範囲で要求業務の一」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「また、委員より、技術要求が明」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「トやイプシロン S ロケットのミッション要求の設定や、その後の審査会において同」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「要求が引き続き妥当であるか等の確認に用いてきた」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「要求仕様は、特異な要求も無く、規模感等を」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「示していることから、要求仕様が過大・不明瞭とは言えないと考える」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「果、入札時期が、１月～２月の期間であり、他の官公庁の保険契約の入札時期と重」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「特に気液分離機能を微小重力環境下で実現する要求は、」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「一方のPlanet Labsは2010年に米国で設立された光学衛星企業で、2021年にNYSEへ上場しました」（https://sorabatake.jp/45521/）
-  - 「米国防総省傘下の組織で、民間の先端技術を国防に迅速に導入することを目的としています」（https://sorabatake.jp/45521/）
-  - 「2025年以降だけでもポーランド（約2億ユーロ）、フィンランド（約1.58億ユーロ）、ドイツ（Rheinmetallとの合弁で約17億ユーロ）など、欧州各国の防衛機関と大型契約を相次いで締結しています」（https://sorabatake.jp/45521/）
-  - 「ICEYEと独防衛企業のRheinmetall AGが新会社設立、欧州の主権的な防衛能力の確保へ」（https://sorabatake.jp/45521/）
-  - 「ロシアのウクライナ侵攻以降、欧州を中心に国防費が急増しており、衛星による常時監視能力への需要は構造的に拡大しています」（https://sorabatake.jp/45521/）
-  - 「シンガポール、米国、ドイツを軸に海外展開を進めている」（https://space-connect.jp/synspective-2026q1/）
-  - 「米国では米国の現地法人を軸に、現地企業とのパートナーシップを通じて事業拡大を図る」（https://space-connect.jp/synspective-2026q1/）
-  - 「欧州・中東・アフリカ地域では、Airbus Defence and Spaceとの提携に加え、ドイツで現地法人の設立を進めており、同地域での契約獲得を目指す」（https://space-connect.jp/synspective-2026q1/）
-  - 「具体的には、米国オクラホマ州クッシングの石油タンク群を対象に、在庫量に応じて屋根が数メートル上下する浮き屋根式の石油タンクの変動を遠隔監視する技術を実証した」（https://space-connect.jp/synspective-2026q1/）
-  - 「韓国宇宙航空庁、衛星画像6万7,000枚を無償公開｜韓国企業のAI開発を支援」（https://space-connect.jp/synspective-2026q1/）
-  - 「別提案・別見積は技術評価・価格競争の対象外とし、契約交渉時に契約に含めるか否」（https://www2.jica.go.jp/ja/announce/pdf/20230726_235381_1_01.pdf）
-  - 「また、台湾国家宇宙センターは、2019年にAEP へ国土全体の衛星」（https://www2.jica.go.jp/ja/announce/pdf/20230726_235381_1_01.pdf）
-  - 「アメリカ航空宇宙局や台湾国家宇宙センター、メキシコ宇宙機構、アルゼンチン宇」（https://www2.jica.go.jp/ja/announce/pdf/20230726_235381_1_01.pdf）
-  - 「市場全体の分母と各社の対象売上がそろわず、上位企業の集中度や正確なシェアは算出できない」（https://zukan365.com/satellite-data/）
-  - 「無償衛星画像、航空測量、地上センサー、現地調査が用途別に競合」（https://zukan365.com/satellite-data/）
+  - 「辞退理由は、他受注業務との日程競合や繁忙期により人的リソースの確保が困難、」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「て、時期的に他の国際会議等との競合があったこと、実費精算金額の占める割合が」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「いたものの、他のイベントと日程が競合したため札入れに至らなかった」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「米国防総省当局者、日本の防衛投資「太平洋地域のリーダーとして見合うものに」」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
+  - 「アジア市場（中国・東南アジア・インド）攻略」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「：東南アジア・インドは観測（農業・防災・インフラ）と通信の需要が大きい」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「中国はソブリン・安全保障の観点で競合かつ参入障壁」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「【2026年版】世界の衛星製造スタートアップ完全ガイド — 米国・欧州・アジアの主要30社を比較 | 宇宙旅行.com」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
+  - 「【2026年版】世界の衛星製造スタートアップ完全ガイド — 米国・欧州・アジアの主要30社を比較」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
+  - 「Satrec Initiative（サトレック・イニシアティブ、韓国）」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
+  - 「Pixxel（ピクセル、インド）」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
+  - 「GalaxEye（ギャラクスアイ、インド）」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
+  - 「本稿では米国・欧州・アジアの主要30社以上を国別・セクター別に整理し、衛星製造ビジネスの最前線を解説する」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
+  - 「Lockheed Martin・Airbus・三菱電機などの大手を含む業界全体の地図、衛星製造の市場規模、メーカーのシェアは」（https://xn--29sob207cg49a.com/business/global-satellite-manufacturers-startups-2026/）
 - 自社の競合（商社・代理店・仲介）：
+  - 「：代理店（データ再販）、SIer（業界システムへの組込み）、顧問、衛星相乗り仲介（Space BD）など」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「JV／代理店 → 現地パートナー経由でローカライズ」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「株式会社NTTデータ（以下：NTTデータ）は、民間衛星会社である米国DigitalGlobe社（以下：DigitalGlobe社）と、国内における一層の衛星データの利用拡大のため、4月にDigitalGlobe社製品の販売代理店契約を締結しました」（https://www.nttdata.com/global/ja/news/release/2019/041000/）
+  - 「DigitalGlobe社と販売代理店契約を締結することで、衛星データの民需拡大に向けた衛星画像提供サービスを開始します」（https://www.nttdata.com/global/ja/news/release/2019/041000/）
+  - 「NTTデータ、米DigitalGlobe社と販売代理店契約を締結 - 日本経済新聞」（https://www.nikkei.com/article/DGXLRSP507346_Q9A410C1000000/）
+  - 「(以下:NTTデータ)は、民間衛星会社である米国DigitalGlobe社(以下:DigitalGlobe社)と、国内における一層の衛星データの利用拡大のため、4月にDigitalGlobe社製品の販売代理店契約を締結しました」（https://www.nikkei.com/article/DGXLRSP507346_Q9A410C1000000/）
+  - 「DigitalGlobe社と販売代理店契約を締結することで、衛星データの民需拡大に向けた衛星画像提供サービスを開始します」（https://www.nikkei.com/article/DGXLRSP507346_Q9A410C1000000/）
+  - 「フランス Airbus Defence and Space(Airbus DS社)の日本における衛星画像販売の一次代理店です」（https://www.satim.co.jp/）
+  - 「衛星画像を利用したソリューションが必要なお客様には販売代理店をご紹介します」（https://www.satim.co.jp/）
+  - 「当社では、リモートセンシング技術による空間計測サービスとともに、これらの衛星画像データの販売代理も行っております」（https://www.kkc.co.jp/service/item/5263/）
+  - 「10 European Commission「The EU Space Programme: more satellites and new services underway」（2025 年１月）」（https://www.meti.go.jp/policy/economy/economic_security/artificial-satellite/artificial-satellite-torikumihoshin.pdf）
   - 「画像: 自動車・タイヤ・電機・航空・商社・建設・通信など日本の非宇宙企業が宇宙領域へ進出する構図を表した記事用ビジュアル」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
   - 「自動車・タイヤ・電機・航空・商社・建設・通信」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
   - 「①自社のコア技術を宇宙環境向けに転用（ブリヂストンのタイヤ、横河電機の計測制御）、②衛星データを本業に活用（商社・保険・農業）、③宇宙を新規事業・ブランド体験として展開（ソニー、ANA）」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
   - 「旅行代理店が海外の宇宙旅行プログラムの取り扱いを始めるなど、旅行業界からの参入も広がっている」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「総合商社は、事業投資・トレーディング・社会実装の目利きを武器に、衛星データのバリューチェーンへ入り込んでいる」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「商社型の参入は、自社で衛星を持たずとも、農業・物流・与信・災害対応など幅広い顧客基盤へ衛星データを流通させられる点が特徴だ」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「第四は、観測データの権利と販売先を両方確保する能力であり、JSATの事業統合や各社の代理店・解析企業との提携が対応する」（https://zukan365.com/satellite-data/）
-  - 「Synspectiveにはジャカルタの鉄道・工事管理分野で現地測量と照合する実証例があり、単なる輸出代理店契約とは異なる進出方法である」（https://zukan365.com/satellite-data/）
-  - 「売上高は小さいものの、保険会社、商社、物流企業の地域統括拠点が集中していることを反映している」（https://www.gminsights.com/ja/industry-analysis/satellite-data-services-market）
-  - 「広告代理店がクライアントに企画提案をする際に、衛星データをからめた企画を立てられたら、他社とは一味ちがった提案ができるのではないでしょうか」（https://sorabatake.jp/21882/）
-  - 「マーケットプレイスは中間マージン（10〜25%程度）が乗るため、大規模調達では割高になる」（https://xn--29sob207cg49a.com/satellite/satellite-data-complete-guide-2026/）
-  - 「NTTデータは2022年11月に株式を保有しているアメリカの地球観測企業Earth Observantの衛星画像の販売に関する代理店契約を締結し、日本国内における独占販売権を獲得しました」（https://sorabatake.jp/32386/）
-  - 「グローバルに展開する製造業、商社、小売業、およびそれらを支える海運会社、物流会社、倉庫会社など、複雑な輸送網を持つ大企業」（https://documents.research.global.fujitsu.com/space-data-on-demand/）
-  - 「リチェルカの「Agentic ERP」がもたらすサプライチェーン変革」（https://it.impress.co.jp/articles/-/27910）
-  - 「出所：European Commission」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/006_03_00.pdf）
 - 政治（法・予算・規制）：
-  - 「結論から言うと、政府は 建設分野の人材確保を成長戦略の課題 として正面から取り上げ、 年内に政策パッケージ（政策パッケージとは：複数の施策をひとまとめにした政府の対策集）をとりまとめる 方針です」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「同社は約200機の小型衛星で地球全体を毎日数回撮像する能力を持ち、農業、保険、政府機関など幅広い顧客にデータを提供しています」（https://sorabatake.jp/45521/）
-  - 「具体的な契約を確認するとNATO（7桁ドル規模）、ドイツ政府（2.4億ユーロ）、米海軍（7桁ドル規模）など米欧双方で契約を積み上げており、米NGA（国家地理空間情報局）やDIU（国防イノベーションユニット）との既存契約も拡大しています」（https://sorabatake.jp/45521/）
-  - 「政府が必要に応じて発注できる枠組み契約であり、選定された企業は今後の個別発注（タスクオーダー）に対して受注する資格を得ます」（https://sorabatake.jp/45521/）
-  - 「両社に共通するのは、安全保障需要を積極的に取り込み、政府との複数年契約で安定した収益基盤を築いている点です」（https://sorabatake.jp/45521/）
-  - 「政府案件や海外展開も進みつつあり、日本発の商業SAR企業として国際市場での存在感を高めている」（https://space-connect.jp/synspective-2026q1/）
-  - 「また、宇宙戦略基金については、第1期で支援予定上限額237.9億円のうち164.6億円が交付決定済みとなっており、2026年3月末時点で累計24.8億円を計上している」（https://space-connect.jp/synspective-2026q1/）
-  - 「衛星量産や技術開発を進めるうえで、政府支援を活用した資金基盤の確保が進んでいる」（https://space-connect.jp/synspective-2026q1/）
-  - 「Synspectiveは、国内政府を中心に契約実績を積み上げている」（https://space-connect.jp/synspective-2026q1/）
-  - 「加えて、宇宙戦略基金でも進展があった」（https://space-connect.jp/synspective-2026q1/）
-  - 「その後は、機数の増加に伴い、海外政府へのデータ販売を拡大する計画である」（https://space-connect.jp/synspective-2026q1/）
-  - 「また、8号機の運用開始、9号機の打上げ予定、宇宙戦略基金第二期の採択により、衛星コンステレーションの拡大と観測技術の高度化も進んでいる」（https://space-connect.jp/synspective-2026q1/）
-  - 「今後は、防衛省案件を着実に実行しながら、運用機数の拡大、海外政府向けのデータ販売、ソリューション事業の成長をどこまで進められるかが焦点となる」（https://space-connect.jp/synspective-2026q1/）
-  - 「総収入・損益の概要に加え、防衛省案件による受注残高1,243.9億円への拡大、小型SAR衛星の運用機数、宇宙戦略基金、海外ソブリン需要、ソリューション事業の進捗を整理」（https://space-connect.jp/synspective-2026q1/）
-  - 「単一ミッションの政府プログラムにおける打ち切りリスク」（https://www.gminsights.com/ja/industry-analysis/satellite-data-services-market）
+  - 「検・見直しについて」（平成２１年１１月１７日閣議決定）に基づき、契約の点検及び見直しを行い、」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「大について」（政府調達（公共事業を除く）手続の電子化推進省庁連絡」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「計画案の策定、公表等の手続きが、政府の要請文書（「独立行政」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「計画案の内容が、政府の要請文書（上記①）に合致しているかど」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「大久保 涼 長島・大野・常松法律事務所 弁護士」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「（４）宇宙戦略基金を財源とする委託事業に関する事後点検の取扱いについて」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「事務局（評価・監査部長 ）より宇宙戦略基金を財源とする委託事業に関する事」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「対して、予算上の限界はあるが、検討の余地あり」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「また、実費精算対応に関して、複数予算ごとに管理およ」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「STARTUP の認定もあり、国に認められたスタートアップ企業という前提があったこ」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「し、予算の設定時期が早まれば入札時期を早めることも可能と考えられるため、今後」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「から、PFI や中小企業への配慮について、政府の要請が最適な状況を超えない」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「された同計画について、その後、宇宙戦略基金事業に関連する数値に誤記があ」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「その際、委員から、誤記の再発防止について質問があり、宇宙戦略基金事業」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「データセンター建設加速へ、一定条件で電力系統への優先接続も…政府が政策集を策定」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
 - 経済（規模・価格・為替）：
-  - 「衛星データ企業ICEYEとPlanet Labsが黒字化の兆し、受注残高は両社合計で4,000億円超に」（https://sorabatake.jp/45521/）
-  - 「ICEYEは売上2.5億ユーロ超（前年比約2倍）、EBITDA 1億ユーロ超、営業キャッシュフロー（本業で得た現金）1.3億ユーロ超を達成」（https://sorabatake.jp/45521/）
-  - 「Planet Labsは売上3億770万ドル（前年比26%増）、Adjusted EBITDA 1,550万ドルで初の通期黒字を達成」（https://sorabatake.jp/45521/）
-  - 「バックログは9億ドル（前年比79%増）に拡大しています」（https://sorabatake.jp/45521/）
-  - 「ICEYEは2027年に売上10億ユーロ超、Planet LabsはFY2027に売上4億1,500万〜4億4,000万ドルを見込んでおり、両社ともさらなる成長を目指しています」（https://sorabatake.jp/45521/）
-  - 「年商32兆円のAI計算インフラ企業が宇宙を正式市場に【宇宙ビジネスニュース】」（https://sorabatake.jp/45521/）
-  - 「受注残高は1,243.9億円へ、10機前後の運用で黒字化想定」（https://space-connect.jp/synspective-2026q1/）
-  - 「2026年12月期第1四半期の総収入は7.46億円となり、前年同期比で約35％減少した」（https://space-connect.jp/synspective-2026q1/）
-  - 「売上高は6.97億円で、前年同期の11.38億円から減少している」（https://space-connect.jp/synspective-2026q1/）
-  - 「防衛省「衛星コンステレーションの整備・運営等事業」に関する売上高を第2四半期以降に計上予定」（https://space-connect.jp/synspective-2026q1/）
-  - 「としており、第1四半期は大型案件の売上貢献がまだ反映されていない段階といえる」（https://space-connect.jp/synspective-2026q1/）
-  - 「売上原価は11.42億円、販売費及び一般管理費は11.68億円となり、営業損失は16.13億円、経常損失は16.94億円、親会社株主に帰属する四半期純損失は17.31億円となった」（https://space-connect.jp/synspective-2026q1/）
-  - 「2026年3月末時点の現金及び預金は199.88億円となり、前期末の245.42億円から45.53億円減少した」（https://space-connect.jp/synspective-2026q1/）
-  - 「主な減少要因としては、衛星資産の増加26.8億円、当期純損失17.3億円が挙げられている」（https://space-connect.jp/synspective-2026q1/）
-  - 「固定資産は258.60億円となり、前期末から30.28億円増加した」（https://space-connect.jp/synspective-2026q1/）
+  - 「競争入札 一般競争 価格評価 ２件」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「競争入札 一般競争 価格評価 ３件」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「⑤2025 年度～2030 年度 きぼう利用実験データの公開作業[競争入札（価格評価」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「矢野経済研究所によると、衛星データを活用した農業分野を含むサービスの国内市場規模は、２０２２年度の１６１億円から、３０年度には３４０億円に拡大する見込みだ」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
+  - 「第3子出産1000万円給付に賛否「時代錯誤」「育児放棄増える」」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
+  - 「全問的中者から50人に賞金3万円」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
+  - 「：政府目標の8兆円が視野に入り、Synspective黒字化を皮切りに黒字化が波及、データ利活用が地上産業に浸透」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「受注残（バックログ）が業績の先行指標（例：SynspectiveのSAR受注残は2026年3月末で約1,243億円に拡大）」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「Synspectiveの2026年黒字化見込み、QPS研究所の高成長（売上+340%）、防衛省のSAR大型受注が転換点になり得る」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「決算:アクセルスペース最終赤字36億円 27年5月期、衛星不具合で特損 - 日本経済新聞」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「（HD）は6日、2027年5月期の連結最終損益が36億円の赤字（前期は40億円の赤字）になる見通しだと発表した」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「従来予想は2億4000万円の赤字だった」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「小型衛星の不具合で18億円の特別損失を計上する」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「売上高は前期比2.7倍の67億円、営業損益は23億円の赤字（前期は38億円の赤字）を見込む」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「それぞれ23億円、15億円下方修正した」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
 - 社会（人・担い手）：
-  - 「人材育成・採用から現場の知恵まで、建設業の情報をお届けします」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「条件を入力するだけで最適な人材・企業が見つかり、AIによる募集文生成機能も搭載」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「業界が抱える人材不足の問題を、スマートに解決します」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「中小建設業の人材・経営・現場に効く実践メディア」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「建設円陣PLUS｜中小建設業の人材・経営・現場に効く実践メディア」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「工場建設・データセンターの人手不足に国が本腰｜設備工事の中小企業に追い風の兆し」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「結論から言うと、政府は 建設分野の人材確保を成長戦略の課題 として正面から取り上げ、 年内に政策パッケージ（政策パッケージとは：複数の施策をひとまとめにした政府の対策集）をとりまとめる 方針です」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「国が「建設人材」専門のタスクフォースを立ち上げ 内閣官房は 2026年10月30日 、総理大臣官邸で「 17の戦略分野の投資を支える建設分野の人」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「人手不足や熟練技術者の高齢化が進む中、現場の状況を遠隔から正確に把握できる仕組みへの関心は高まっている」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「業界特化型の人材マッチングサービス「スぺジョブ」」（https://space-connect.jp/synspective-2026q1/）
-  - 「建設業界の参入は実現時期こそ遠いが、技術開発と人材育成の面で早くから種をまいている」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「坪井 氏： 農業分野は、高齢化や後継者不足といった課題を抱える一方で、DX化が最も進むべき分野の一つだと感じています」（https://note.com/spurcle_tohoku/n/nd038269fce43）
-  - 「日本の農業における高齢化や耕作放棄地の増加といった課題に対し、行政向けに農地調査の効率化ツールなどを提供することで貢献しています」（https://note.com/spurcle_tohoku/n/nd038269fce43）
-  - 「具体的な人材育成の方法に関してはプロポーザルでの提案を」（https://www2.jica.go.jp/ja/announce/pdf/20230726_235381_1_01.pdf）
-  - 「具体的な人材育成の方法に関してはプロポーザルで」（https://www2.jica.go.jp/ja/announce/pdf/20230726_235381_1_01.pdf）
+  - 「ためスタッフのバックアップ体制を求めるため、対応する人材を擁する事業者が多く」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「する人材を擁する事業者が多くない事が理由として考えられる」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「衛星データで農業活性化、気象・生育・放棄地など情報集約…人手不足に対応 : 読売新聞」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
+  - 「衛星データで農業活性化、気象・生育・放棄地など情報集約…人手不足に対応」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
+  - 「一方で、農業の現場では人手不足が深刻化しており、対応を迫られている」（https://www.yomiuri.co.jp/economy/20250902-OYT1T50108/）
+  - 「9. 人材・組織戦略」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「：宇宙工学人材は希少で、新興企業は異業種転職者が約8割」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「：異業種（IT・製造・データ・金融）人材の比重が大きい」（https://note.com/izuku_idea/n/n4db860c63d07）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC0687K0W6A001C2000000/）
+  - 「宇宙業界では現在、様々な企業が人材を募集している」（https://space-connect.jp/heo-seriesb/）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXLRSP507346_Q9A410C1000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXLRSP507346_Q9A410C1000000/）
+  - 「高度経済成長期などに整備されたインフラの高齢化が進んでいます」（https://www.kkc.co.jp/service/item/5263/）
+  - 「一方で、少子高齢化に伴う人口減少下においては維持管理や更新のための費用と人的リソースの確保などの懸念があることから、より効率的・戦略的なインフラの維持管理が求められています」（https://www.kkc.co.jp/service/item/5263/）
 - 技術（新しい技術・実証）：
-  - 「条件を入力するだけで最適な人材・企業が見つかり、AIによる募集文生成機能も搭載」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「求人原稿の作成もAIがサポートするので、ゼロから書く必要はありません」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「多摩地域で動く公共性の高い開発案件として、地元の建設会社にとっても見逃せない動きです」（https://kensetsu-engine-media.jp/tag/%E6%A5%AD%E5%8B%99%E6%94%B9%E5%96%84）
-  - 「地球観測衛星の開発・運営を行う宇宙スタートアップの主要な2社がほぼ同時期に黒字化の兆しを見せたことは、宇宙業界にとって大きな意味を持ちます」（https://sorabatake.jp/45521/）
-  - 「【民間企業による安全保障の変革が進む】Planet LabsのAI戦略と国際的な大型契約【宇宙ビジネスニュース】」（https://sorabatake.jp/45521/）
-  - 「「Intelligence, Surveillance and Reconnaissance」の略で、軍事作戦に必要な情報収集活動の総称です」（https://sorabatake.jp/45521/）
-  - 「年商32兆円のAI計算インフラ企業が宇宙を正式市場に【宇宙ビジネスニュース】」（https://sorabatake.jp/45521/）
-  - 「BlackSky、ICEYEも参加！ デジタルツイン「Project Orbion」とは～AIが地球全体をリアルタイムで把握する時代へ～【宇宙ビジネスニュース】」（https://sorabatake.jp/45521/）
-  - 「地球観測衛星データの世界のトップランナー！Planetに聞く、次世代衛星データ構想と日本のポテンシャル【前編】」（https://sorabatake.jp/45521/）
-  - 「2026年5月15日、小型SAR衛星を開発・運用するSynspectiveは、2026年12月期第一四半期（Q1）の決算説明資料を公表した」（https://space-connect.jp/synspective-2026q1/）
-  - 「Synspectiveは、小型合成開口レーダー（SAR）衛星の開発・運用と、観測データを活用したソリューション提供を行う日本の宇宙スタートアップである」（https://space-connect.jp/synspective-2026q1/）
-  - 「主力は独自開発の小型SAR衛星「StriX」シリーズ」（https://space-connect.jp/synspective-2026q1/）
-  - 「Synspectiveが開発する小型SAR衛星のイメージ画像 ©株式会社Synspective」（https://space-connect.jp/synspective-2026q1/）
-  - 「減収の主な要因は、前年同期に計上されていた防衛省向けのSAR衛星宇宙実証案件が、今期第1四半期には寄与しなかったことである」（https://space-connect.jp/synspective-2026q1/）
-  - 「衛星運用機数の増加や、次世代衛星の研究開発、販売体制の拡大、海外展開によりコストが増加」（https://space-connect.jp/synspective-2026q1/）
+  - 「国立研究開発法人宇宙航空研究開発機構契約監視委員会（以下」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「注：改組前の宇宙航空研究開発機構契約監視委員会は、「独立行政法人の契約状況の点」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「委員会は、国立研究開発法人宇宙航空研究開発機構（以下「機構」」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「うか並びに国立研究開発法人である機構の事務・事業の特性及び」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「杢野 正明 国立研究開発法人宇宙航空研究開発機構 監事」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「宮島 香澄 国立研究開発法人宇宙航空研究開発機構 監事」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「PI ワークショップは、衛星プロジェクトのアルゴリズム開発、校正・検証、ならびに応」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「② 宇宙機推進系ヘルスモニタ技術実証実験装置 Haru-X（BBM）の開発」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「宇宙機推進系ヘルスモニタ技術実証実験装置（ Haru-X）は、リアルタイムかつ自」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「既存 IF （筐体取り付けにかかる機械的 I/F 等）を活用することで開発リスクの低減」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「また、本結果を踏まえ、PFM 開発」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「本案件（BBM 開発）の前フェーズとして予備」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「③ 有人与圧ローバー適用を想定した疎水性金属有機構造体 CO2 吸着剤の試作お」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「要ガス吸着剤としての適用が期待される MOF の少量試作を行う」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
+  - 「と、事業の継続性に関しては、研究開発段階のため、まずは単年度の契約先とし」（https://stage.tksc.jaxa.jp/compe/kanshi/matome_2025.pdf）
 - 検索結果の抜粋：
+  - 「衛星データ 市場規模と成長予測 2026 — 地球観測からAI分析まで — 衛星データ 市場規模と成長予測 2026 — 地球観測からAI分析まで 宇宙旅行.com https://宇宙旅行.com > satellite-data-market-size-2026」（https://xn--29sob207cg49a.com/satellite/satellite-data-market-size-2026/）
+  - 「衛星データ 利用に関する今後の取組 方針 について（改訂案） — 衛星データ 利用に関する今後の取組 方針 について（改訂案） 内閣府ホームページ PDF https://www8.cao.go.jp > taskforce > dai4 > siryou3」（https://www8.cao.go.jp/space/taskforce/rs/dai4/siryou3.pdf）
+  - 「国土交通省インフラ分野の 衛星データ 利用に 関する取組 方針 ... — 国土交通省インフラ分野の 衛星データ 利用に 関する取組 方針 ... 国土交通省 https://www.mlit.go.jp > press > kanbo08_hh_001360」（https://www.mlit.go.jp/report/press/kanbo08_hh_001360.html）
+  - 「自治体で広がる衛星データ活用の現場｜TerraScope — Jul 15, 2026 · 衛星画像そのものを購入して庁内で解析する方式は専門人材を要するため、多くの自治体は「解析済みの結果」をサービスとして購入する方式を選んでいます。 複数の自治体が共同で調達し、単価を下げる広域連携の事例も出始めました。」（https://satellite-data.businesshub.trueone.co.jp/blog/20260715-02.html）
+  - 「衛星データ活用アワード2026-2027 NEDO Challenge, Satellite Data — 目次 ... 1 衛星データ活用アワード趣旨 衛星データ活用アワードは、NEDO懸賞金活用型プログラム「NEDO Challenge, Satellite Data -衛星データで革新する未来の都市インフラ-」と連携した衛星データ活用プログラムです。」（https://space-data-challenge.nedo.go.jp/infrastructure/file/Award_Application_Guidelines.pdf）
+  - 「About us: JSI - jsicorp.jp日本の衛星データ企業30社2026｜Synspective・QPS研究所・アクセルス...JEOSS - 日本地球観測衛星サービス株式会社日本スペースイメージング（JSI）Top 61 Satellite Imagery Companies in Japan (2026) | ensunThe Earth observation satellite operators and data distributors — Leveraging a global partner network, we maximize our capabilities in providing a wide range of solutions, including SAR satellite data, value-added products derived」（https://www.jsicorp.jp/en/profile.html）
+  - 「Japan Satellite Image Data Services Market Size 2026 — According to 6Wresearch internal database and industry insights, the Japan Satellite Image Data Services Market was valued at USD 388 Million in 2025 and is projected to reach USD 678 Million by 2032, growing at a CAGR of approximately 8.3% during 2026–2032.」（https://www.6wresearch.com/industry-report/japan-satellite-image-data-services-market）
+  - 「In-Depth Review of the Japan Satellite Data Services Market ... — Oct 19, 2026 · The Japan Satellite Data Services Market is experiencing steady growth, driven by increasing demand for geospatial intelligence in agriculture, infrastructure, and disaster management.」（https://www.linkedin.com/pulse/in-depth-review-japan-satellite-data-services-market-size-fghke）
+  - 「Japan Satellite Imagery Services Market (2026-2032 ... — According to 6Wresearch internal database and industry insights, the Japan Satellite Imagery Services Market was valued at USD 407 Million in 2025 and is projected to reach USD 714 Million by 2032, growing at a CAGR of approximately 8.4% during 2026–2032.」（https://www.6wresearch.com/industry-report/japan-satellite-imagery-services-market）
+  - 「衛星データサービス市場 | 市場規模 分析 予測 2026-2032年 【市場調... — Jul 9, 2026 · 衛星データサービスは、専門的なリモートセンシングセグメントから、政府、企業、保険会社、エネルギー事業者、農業関連企業、防衛機関、気候リスク対策チームにとって不可欠なデジタルインフラの中核層へと進化しました。 その需要は、衛星画像、地球観測データ、合成開口レーダー、GNSSによる測位、海事・航空追跡、気象データ、クラウドネイティブな地理空間分析に支えられています。 低地球軌道衛星コンステレーション、クラウドコンピューティング、エッジ処理、用途特化型分析の融合により、衛星データサービスの状況は再構築されつつあります。」（https://www.gii.co.jp/report/ires2083885-satellite-data-services-market-by-service-type.html）
+  - 「Japan Satellite Data Services Market (2025-2031) | Trends ... — Aug 4, 2025 · The Japan Satellite Data Services Market is poised for significant growth in the coming years as the demand for satellite imagery and data analytics continues to rise across various industries such as agriculture, urban planning, disaster management, and infrastructure development.」（https://www.6wresearch.com/industry-report/japan-satellite-data-services-market）
   - 「衛星データ 活用サービス市場に関する調査を実施（2025年） — 衛星データ 活用サービス市場に関する調査を実施（2025年） yano.co.jp https://www.yano.co.jp > press-release > show > press_id」（https://www.yano.co.jp/press-release/show/press_id/3824?srsltid=AY6E961dCfPPg-AMJEpvS6HDfrbp59JjLZVvXUY7g4VqtaTnqOtqFOqq）
   - 「衛星データ 利用システム 海外 実証」の実施機関が決定 ほか3件 — 衛星データ 利用システム 海外 実証」の実施機関が決定 ほか3件 spacemedia.jp https://spacemedia.jp > news」（https://spacemedia.jp/news/14701）
   - 「「スペース・トランスフォーメーション（SX）実現に向けた衛星データ... — Jan 20, 2026 · 令和5年度より、株式会社NTTデータ、株式会社パスコ、一般財団法人リモート・センシング技術センターは文部科学省により採択された「スペース・トランスフォーメーション実現に向けた高分解能光学衛星のデータ解析技術の研究と利用実証」に取り組んで ...」（https://www.restec.or.jp/notice/notice_year_2026/20260120.html）
   - 「About us: JSI - jsicorp.jpJEOSS - 日本地球観測衛星サービス株式会社JAPAN SPACE IMAGING CORPORATION - jsicorp.jp日本の衛星データ企業30社2026｜Synspective・QPS研究所・アクセルス...Satellite Data Services Co., Ltd. | LinkedIn — JSI has been expanding the utilization of satellite data in Japan as a distributor of high-resolution optical satellite data. Leveraging a global partner network, we maximize our capabilities in providing a wide ra」（https://www.jsicorp.jp/en/profile.html）
-  - 「Satellite Data Services Co., Ltd. | LinkedIn — Satellite Data Services Co., Ltd. 宇宙研究・技術 Chiyoda city、Tokyo 131人のフォロワー Building an accessible satellite data model to drive practical use, enhance disaster resilience and solve global issues. 概要 We aim to build a business model that makes satellite data more accessible and user-friendly.」（https://jp.linkedin.com/company/satellite-data-services-co-ltd）
-  - 「衛星データ ・宇宙利用業界の構造・競争・AIの影響 — 衛星データ ・宇宙利用業界の構造・競争・AIの影響 zukan365.com https://zukan365.com > 機械・重工・宇宙防衛」（https://zukan365.com/satellite-data/）
-  - 「衛星データ サービス市場規模・予測レポート（ 2026 〜2035年） — 衛星データ サービス市場規模・予測レポート（ 2026 〜2035年） Global Market Insights Inc. https://www.gminsights.com > satellite-data-services-market」（https://www.gminsights.com/ja/industry-analysis/satellite-data-services-market）
-  - 「衛星データ サービス市場規模、シェア |成長 [ 2026 -2034] — 衛星データ サービス市場規模、シェア |成長 [ 2026 -2034] Fortune Business Insights https://www.fortunebusinessinsights.com > 家庭 > 宇宙技術」（https://www.fortunebusinessinsights.com/jp/%E8%A1%9B%E6%98%9F%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E5%B8%82%E5%A0%B4-108359）
-  - 「衛星データ 利用システム 海外 実証（フィージビリティスタディ） — 衛星データ 利用システム 海外 実証（フィージビリティスタディ） 宇宙戦略基金 https://fund.jaxa.jp > techlist > theme19」（https://fund.jaxa.jp/techlist/theme19/）
-  - 「人工衛星データに基づく予測でキャベツの広告・店頭 ... - JAXA — 人工衛星データに基づく予測でキャベツの広告・店頭 ... - JAXA Japan Aerospace Exploration Agency https://global.jaxa.jp > press > 2026/08」（https://global.jaxa.jp/press/2026/08/20260824-1_e.html）
-  - 「広がる宇宙ビジネスと 日本 企業（2）リモートセンシングの ... — 広がる宇宙ビジネスと 日本 企業（2）リモートセンシングの ... SOMPOインスティチュート・プラス https://www.sompo-ri.co.jp > 2023/10/31」（https://www.sompo-ri.co.jp/2023/10/31/10121/）
-  - 「衛星データ サービス 市場規模 ・予測レポート（ 2026 〜2035年） — 衛星データ サービス 市場規模 ・予測レポート（ 2026 〜2035年） Global Market Insights Inc. https://www.gminsights.com > satellite-data-services-market」（https://www.gminsights.com/ja/industry-analysis/satellite-data-services-market）
-  - 「衛星データ市場規模 と成長予測 2026 — 地球観測からAI分析まで — 衛星データ市場規模 と成長予測 2026 — 地球観測からAI分析まで 宇宙旅行.com https://宇宙旅行.com > satellite-data-market-size-2026」（https://xn--29sob207cg49a.com/satellite/satellite-data-market-size-2026/）
-  - 「衛星データ活用アワード2026-2027 NEDO Challenge, Satellite Data — 1 衛星データ活用アワード趣旨 衛星データ活用アワードは、NEDO懸賞金活用型プログラム「NEDO Challenge, Satellite Data -衛星データで革新する未来の都市インフラ-」と連携した衛星データ活用プログラムです。」（https://space-data-challenge.nedo.go.jp/infrastructure/file/Award_Application_Guidelines.pdf）
-  - 「「NEDO懸賞金活用型プログラム／衛星データを活用したソリューション... — Apr 16, 2025 · NEDO（国立研究開発法人新エネルギー・産業技術総合開発機構）では、2025～2026年度にかけて、農林水産分野の社会課題解決に資する衛星データ等を活用した技術シーズの発掘および将来的な事業化・社会実装に向けた共同研究等に繋げることを目的とした懸賞金活用型コンテスト（NEDO challenge ...」（https://www.nedo.go.jp/koubo/SR1_100018.html）
 
 ## 宇宙ステーション（commercial space station）
 - 文脈：6 航空・宇宙 ⑥月面・低軌道
 - 痛み・損（深さの印）：
-  - 「・シナリオモード：社員0人・資金1,000万円からの創業、倒産寸前の会社の再建、放漫経営の立て直し」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「倒産からの再建融資と、買収のあとの買い戻しの借入は、返済年数を5年から30年まで選べます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「■ 倒産しても、再建して続けられます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「倒産の画面に「再建して続ける」を加えました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「前に倒産した会社も、セーブの一覧から開けば再建できます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「・倒産寸前からの再建：赤字の現場と重い借入を抱えた会社を、5年以内に立て直す」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「CM やスポーツで上がり、採用費と離職が減り、民間の特命や時価総額が増えます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「ほかに、口コミからの特命、身の丈に合わない大口の打診、施主の倒産、信用不安の噂といった出来事も起きます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「負債が倒産の線（総資産の1.8倍）の60%・80%に達するとお知らせし、立て直しの手を並べます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「線を超えても、その月は最後通告にとどめ、翌月の締めでも超えていれば倒産します」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「「超難関で最初に2〜3件取ると、着手金や人件費ですぐ倒産してしまう」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「7,000回以上の試算で調べたところ、開始資金を増やすだけでは倒産は減らず、原因は2つありました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「会社の立ち上がり（STAGE2まで・竣工24件まで）は、受注残に見合う人数だけ新卒を採るようにしました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「最初に3件取って月を進めた場合の3年以内の倒産は、試算で66%から2%になりました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「「借り換えを繰り返せば、まったく倒産しない」というご意見をいただきました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
+  - 「・シナリオモード：社員0人・資金1,000万円からの創業、倒産寸前の会社の再建、放漫経営の立て直し」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「倒産からの再建融資と、買収のあとの買い戻しの借入は、返済年数を5年から30年まで選べます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「■ 倒産しても、再建して続けられます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「倒産の画面に「再建して続ける」を加えました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「前に倒産した会社も、セーブの一覧から開けば再建できます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・倒産寸前からの再建：赤字の現場と重い借入を抱えた会社を、5年以内に立て直す」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「CM やスポーツで上がり、採用費と離職が減り、民間の特命や時価総額が増えます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「ほかに、口コミからの特命、身の丈に合わない大口の打診、施主の倒産、信用不安の噂といった出来事も起きます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「負債が倒産の線（総資産の1.8倍）の60%・80%に達するとお知らせし、立て直しの手を並べます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「線を超えても、その月は最後通告にとどめ、翌月の締めでも超えていれば倒産します」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「「超難関で最初に2〜3件取ると、着手金や人件費ですぐ倒産してしまう」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「7,000回以上の試算で調べたところ、開始資金を増やすだけでは倒産は減らず、原因は2つありました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「会社の立ち上がり（STAGE2まで・竣工24件まで）は、受注残に見合う人数だけ新卒を採るようにしました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「最初に3件取って月を進めた場合の3年以内の倒産は、試算で66%から2%になりました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「「借り換えを繰り返せば、まったく倒産しない」というご意見をいただきました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
 - 顧客（金を払う側）：
-  - 「また現在、ISSの後継機として、NASAの支援を受けて民間企業による商業宇宙ステーションの開発が進行中です」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「ブルー・オリジンやアクシアム・スペースなどの企業は、2020年代後半の運用開始を目指しており、2030年に引退するISSからの円滑な移行が計画されています」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「スペースX、株式上場で750億ドルを調達へ マスク氏史上初の1兆ドル長者に」（https://www.cnn.co.jp/fringe/35248544.html）
-  - 「「日本の自動車メーカーとは大違い」…中国EVにシフトしたタイから悲鳴」（https://courrier.jp/columns/313741/）
-  - 「具体的には開発仕様やスケジュール策定、リスク分析、費用算定、実施体制の構築等について、パートナー企業と連携し、日本モジュールに必要な技術を有する新型宇宙ステーション補給機の一部改修開発をベースに事業化を検討します」（https://www.mitsui.com/jp/ja/topics/2023/1247312_13930.html）
-  - 「三井物産は、「世界中の未来をつくる」を企業使命に、さまざまなステークホルダーの期待と信頼に応え、大切な地球と人びとの豊かで夢あふれる明日を実現すべく、サステナビリティ経営の重要課題としてマテリアリティを特定しています」（https://www.mitsui.com/jp/ja/topics/2023/1247312_13930.html）
-  - 「有人宇宙産業の未来を切り拓く企業理念を制定」（https://prtimes.jp/topics/keywords/%E5%9B%BD%E9%9A%9B%E5%AE%87%E5%AE%99%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3）
-  - 「ニコンは３月6日、商業宇宙ステーション事業を手がける米国の宇宙企業Vast（ヴァスト）に出資したと発表した」（https://japan.cnet.com/article/35244842/）
-  - 「Vastは、商業宇宙ステーションの設計・開発・製造・運用を手がける企業で、2030年ごろに退役が予定されている国際宇宙ステーション（ISS）に代わる民間宇宙拠点の構築を目指している」（https://japan.cnet.com/article/35244842/）
-  - 「同社が開発している宇宙ステーション「Haven-1」は、宇宙飛行士の滞在や微小重力環境での研究などに利用する商業宇宙ステーションで、民間企業や研究機関による宇宙活動の拠点としての活用が想定されている」（https://japan.cnet.com/article/35244842/）
-  - 「MAで小さい企業が変化をリードできるように--HubSpotのハリガンCEO」（https://japan.cnet.com/article/35244842/）
-  - 「「完璧過ぎて、うり二つ」-- AIで磨き上げられた履歴書が採用担当者の新たな悩みの種に」（https://japan.cnet.com/article/35244842/）
-  - 「「Android」、アプリの「バブル」化機能を導入--アプリへのアクセスが容易に」（https://japan.cnet.com/article/35244842/）
-  - 「日本の宇宙企業として、さまざまなネットワーク・ノウハウをもつJAMSSならではのご支援をいたします」（https://www.jamss.co.jp/space_utilization/join/）
-  - 「Sierra SpaceとVast Space、同日に両社ともに700億円超を調達も両社の資金使途に違い【宇宙ビジネスニュース】 | 宙畑」（https://sorabatake.jp/45227/）
+  - 「③ 経営：部署の育成・採用・資金調達で会社を強化」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・部署育成、採用と人材の個性、人員方針（維持／適正化）、銀行融資、投資開発、海外進出など奥深い経営要素」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・株式と上場：取引先の株を持ち、会社を上場させて銀行に頼らない大型の資金調達を行う」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・届いた注文は「特命◯件を一括受注」でまとめて受けられます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・実績が3つ増えました（受注1件・竣工5件・竣工10件）」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「中途採用で適正を超えるときは、採用の前にお知らせします」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・海外受注は、世界一のあと本社の年商に合わせて伸びます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「開札待ちの案件は受注率の見込みで数え、候補が0件のときは理由を出します」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・改修の受注：自社で建てた建物から、竣工の10年ほどあとに改修の話が来ます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・工事部の人手が足りないまま2ヶ月たつと知らせが出て、その場で不足ぶんを中途採用できるようになりました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「CM やスポーツで上がり、採用費と離職が減り、民間の特命や時価総額が増えます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「「借金をしてとにかく受注すれば成功する」というご意見をいただきました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「工事部の人数を大きく超えて受注すると労災・施工不良・指名停止が起きやすくなり、借入が年商の0.5倍を超えると金利が上がります（STAGE2から）」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「施主に物価スライド特約を求めるか、調達購買部で資材を先行手配するかを選べます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「大型の案件のまとめての応札、特命のまとめての受注、自社不動産のまとめての着工、中途採用の人数指定もできます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
 - 顧客の顧客（発注元が求めること）：
-  - 「お問い合わせ 地域は、NASAと米国防衛省を通じて、世界最大の宇宙予算、および世界有数の打ち上げおよび衛星会社の大部分を持っています」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「要求は2つの方向から来ます」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「米国の6社と提携し、NASAなどの顧客向けにこれらのステーションの開発・認証を行っています」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「スペース企業は、サプライヤーを購入しています」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「MDAは現在、外部サプライヤーからガイダンスやポインティングシステムなどの精密コンポーネントを購入し、そのサプライチェーンを衛星プラットフォーム向けに社内で展開します」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「で 2026. 地域は、NASAと米国防衛省を通じて、世界最大の政府の宇宙予算を持ち、SpaceX、Lockheed Martin、Northrop Grumman、Boeing、L3Harrisなどの業界最大級の企業が数多くいます」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「NASAは、この年後に提案の最終リクエストを要求しました」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「それはまた、スターリンクを実行します, 世界最大の衛星コンステレーション, これは、主要なサプライヤーと宇宙インフラの主要な買い手の両方を作る. ロッキード・マーティン、ノースロップ・グルマン、ボーイングとL3ハリスは、ナビゲーションとミサイル・ウォーニング衛星から乗った宇宙船まで、米国の防衛と政府プログラムを支配します」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「企業は、サプライヤーを購入することで反応しています」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「その結果、価値は、衛星を覆う、打ち上げ、地上ネットワークとデータサービスを一緒に提供することができるサプライヤーにシフトする可能性があります」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「宇宙開発庁の追跡衛星や宇宙フォースの宇宙ベースのインターセプターのような契約は、米国の企業にとって、サプライヤーの予測可能な仕事の年を与えます」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「ISO 9001:2015認証取得」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「主な議題は「令和9年度宇宙関係予算の各省庁の概算要求状況」「宇宙戦略基金の進捗状況」「宇宙基本計画改定の論点整理に向けたポイント」の主な3点です」（https://sorabatake.jp/47014/）
-  - 「まず、古川大臣は各府省からの概算要求の報告について、次のように語りました」（https://sorabatake.jp/47014/）
-  - 「「本日の議題の中で、各省から概算要求情報のご報告をいただきますが、今回の概算要求は、7月に高市総理からご発言があったように、シーリング枠を設けない強く豊かな日本投資枠を含めた初めての予算編成になります」（https://sorabatake.jp/47014/）
+  - 「給与が相場を大きく上回る会社には賃上げの要求を小さくし、役員の報酬の相場も社員の給与を追いかけないようにしました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・労働組合の春闘で、賃上げに加えて賞与（年間◯ヶ月）の要求も届くようになりました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「社員が300名を超えると労働組合ができ、毎年2月に賃上げの要求が届きます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「通信や制御システムは「故障してもバッファーを用意すれば有事にも対応できる」と割り切り、トライ&エラーをどんどん繰り返しながら約1年で要求通りのロボットを完成させた」（https://business.nikkei.com/atcl/NBD/19/special/00810/）
+  - 「渡邊 RE 愛知工業大学 須賀 真一 東京大学 篠原 AB 京都大学 片岡 晴彦 元防衛省 青木 節子 千葉工業大学」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「(委員) OP ae tetany | | SE 東京大学 (委員) 片岡 晴彦 元防衛省」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「我が国は衛星バスの生産能力を有しているものの、量産実績が乏しく、コストや納期」（https://www.meti.go.jp/policy/economy/economic_security/artificial-satellite/artificial-satellite-torikumihoshin.pdf）
+  - 「2030 年代早期までに国内の衛星生産需要を満たす供給力確保に向けて、コスト・納期・信」（https://www.meti.go.jp/policy/economy/economic_security/artificial-satellite/artificial-satellite-torikumihoshin.pdf）
+  - 「納期・信頼性を備えた競争力ある生産基盤の構築を通じ、複数の事業者向けの太陽電池セル」（https://www.meti.go.jp/policy/economy/economic_security/artificial-satellite/artificial-satellite-torikumihoshin.pdf）
+  - 「能・性能向上やQCD（Q：品質、C：コスト、D：納期）の課題解決に必要な技術開発に取り」（https://www.meti.go.jp/policy/economy/economic_security/artificial-satellite/artificial-satellite-torikumihoshin.pdf）
+  - 「は、 長期の安定供給確保に資するサプライヤーによる設備投資等が可能となるような取引価」（https://www.meti.go.jp/policy/economy/economic_security/artificial-satellite/artificial-satellite-torikumihoshin.pdf）
+  - 「JAXAは利用要求・調達方針を計画的に提示」（https://www.mext.go.jp/content/20260827-mxt_uchukai01-000051666_08.pdf）
+  - 「最も注目すべきは、NASAの宇宙飛行士を受け入れるための認証要件として、2029年までに有人飛行試験を完了することを義務付けた点だ」（https://www.zaikei.co.jp/article/20260712/860785.html）
+  - 「NASAは、開発、認証、そして最終的なステーションサービスの提供をカバーする、確定固定価格（FFP）の複数受賞型・無期限量不確定（IDIQ）契約を予定している」（https://www.zaikei.co.jp/article/20260712/860785.html）
+  - 「初期開発フェーズでは少なくとも2社を選定して競争環境を維持し、その後のタスクオーダープロセスで最終設計、試験、評価、認証を行う企業を絞り込む」（https://www.zaikei.co.jp/article/20260712/860785.html）
 - 顧客の競合（奪いに来る側）：
-  - 「日本人宇宙飛行士がISSにいない間は、米国やロシアなど、国際パートナー（IP）の宇宙飛行士が対応します」（https://humans-in-space.jaxa.jp/faq/detail/000504.html）
-  - 「これに対して、米国の宇宙ジャーナリストであるエリック・バーガー（Eric Berger）氏が詳細を尋ねたところ、「決定権は大統領にあるが、できるだけ早く実行すべきだ」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「米国、ロシア、欧州、日本、カナダが共同で運用するISSは、現在2030年までの運用が予定されています（ロシアは2028年までの参加に同意しており、その後は自国のモジュールを独立させる可能性が囁かれています）」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「そして2031年初頭に、イーロン・マスク氏率いるスペースXが開発する「米国軌道離脱機（U.S. Deorbit Vehicle）」を使い、ISSを軌道から離脱させ、南太平洋にあるポイント・ネモ（別名「宇宙機の墓場」）に、安全に落下させ、処分することになっています」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「スペースXが開発予定の米国軌道離脱機（U.S. Deorbit Vehicle）の想像図 (C) SpaceX」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「これ以上、有用性はほとんどない」と述べていますが、米国をはじめとする参加各国は、ISSを舞台に多彩な科学実験や技術実証の計画を進めています」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「なお、NASAの調査では、米国、欧州、日本のモジュールは2030年以降も健全性を保てるとされており、たとえばロシア側モジュールを切り離して、西側モジュールのみで運用を続けることも可能とされています（ロシアが2028年以降に自国のモジュールを独立させる計画もこれに関連します）」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「もうひとつ注意したいのは、トランプ氏とマスク氏が、中国の存在をどう見ているかです」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「中国は2022年に、独自の宇宙ステーション「CSS（Chinese Space Station）」を完成させ、3人の宇宙飛行士が常駐しています」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「こうした、中国の存在を無視しているかのような傾向は、月探査をめぐってもみられます」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「のとおり、トランプ氏は今年1月の就任演説で、米国人宇宙飛行士を火星に送ることを表明し、それに先立ちマスク氏は、「」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「と言うのも、中国が早ければ2028年にも有人月周回飛行を実施し、2030年までに宇宙飛行士を月面に送り込む計画を明らかにしているからです」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「つまり、米国が火星に行こうと準備をしている最中に、中国の宇宙飛行士が月面に降り立つ可能性があるわけです」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「その状況を、トランプ大統領とその支持者が納得するとは考えにくいため、アルテミス計画は縮小しながらも続けられ、少なくとも中国より先に月へ到達することを目指すだろう、というのが私の見解でした」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「しかし、トランプ氏とマスク氏とが、宇宙ステーションという地球低軌道での大きなプレゼンスを放棄し、むざむざと中国に明け渡すというのであれば、有人月探査に関しても同じことが行う可能性が出てくる、すなわちマスク氏の「私たちはまっすぐ火星へ行く」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
+  - 「■ 世界1位のあと、ライバルが追い上げてきます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・英語表示の用語を米国の建設用語にそろえ、英語だけで崩れていた画面を直しました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「住商のレアアース調達、パナソニックとサムスンの電池再編も？ 中国依存を減らす日米・日韓連携」（https://jbpress.ismedia.jp/articles/-/95099）
+  - 「産業用ロボットではファナックと安川電機を中心に世界シェアの6割弱を占める」（https://business.nikkei.com/atcl/NBD/19/special/00810/）
+  - 「中国に続き日本も参入、加熱する宇宙ステーション構築競争」（https://www.chosun.com/jp/international-jp/2022/12/18/MYYTSYZTGE3DIM3EGA4DOYRUG4/）
+  - 「文部科学省の専門家会議は15日、国際宇宙ステーション（ISS）の後継基地について、米国政府の支援を受けて米企業が開発する基地に民間主体で協力するとの方針案を示した」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「有人宇宙拠点の利用を民間移管する米国の方針に合わせて、日本の宇宙ビジネスの発展・拡大を図る」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「ブタの腎臓、韓国から空輸しサルに移植 東京慈恵会医科大学など成功」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZRSP691595_X20C25A5000000/）
+  - 「充電1回で台湾縦断の鴻海EV テスラより安い秘訣はスマホに共通点」（https://www.asahi.com/articles/ASV5G2JZTV5GUTFL00MM.html）
+  - 「JTB、米国の宇宙施設をめぐる企業向け視察プログラムを開発へ、宇宙港運営会社と連携」（https://www.travelvoice.jp/20250529-157789）
+  - 「三井物産エアロスペース株式会社（本社：東京都千代田区、以下「当社」）の戦略的パートナーで、世界初の民間宇宙ステーション開発に取り組むAxiom Space, Inc.（本社：米国テキサス州、以下「Axiom Space」）が、宇宙産業の活性化や新規宇宙事業創出をサポートする株式会社DigitalBlast（本社：東京都千代田区、以下「DigitalBlast」）と、国際宇宙ステーション(以下「ISS」)に於ける小型ライフサイエンス実験装置「AMAZ(アマツ)」(DigitalBlast発表：」（https://prtimes.jp/main/html/rd/p/000000031.000074539.html）
+  - 「Axiom Spaceは、ISSへの商業宇宙ステーション用モジュール設置を米国航空宇宙局(以下「NASA」)から承認されている唯一の民間事業者です」（https://prtimes.jp/main/html/rd/p/000000031.000074539.html）
+  - 「JAXA選定の公式事業者として、国際宇宙ステーション日本実験棟「きぼう」からの超小型衛星放出サービスや、米国打上事業者Firefly Aerospace Inc.社の代理店として小型ロケットAlpha、中型ロケットEclipse、月面着陸機Blue Ghost、軌道遷移機Elytra等による輸送サービスを提供しており、お客様の要望に沿った打上げ機会をご案内しております」（https://mba-space.com/）
 - 自社の競合（商社・代理店・仲介）：
-  - 「画像: 自動車・タイヤ・電機・航空・商社・建設・通信など日本の非宇宙企業が宇宙領域へ進出する構図を表した記事用ビジュアル」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「自動車・タイヤ・電機・航空・商社・建設・通信」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「①自社のコア技術を宇宙環境向けに転用（ブリヂストンのタイヤ、横河電機の計測制御）、②衛星データを本業に活用（商社・保険・農業）、③宇宙を新規事業・ブランド体験として展開（ソニー、ANA）」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「旅行代理店が海外の宇宙旅行プログラムの取り扱いを始めるなど、旅行業界からの参入も広がっている」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「総合商社は、事業投資・トレーディング・社会実装の目利きを武器に、衛星データのバリューチェーンへ入り込んでいる」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「商社型の参入は、自社で衛星を持たずとも、農業・物流・与信・災害対応など幅広い顧客基盤へ衛星データを流通させられる点が特徴だ」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「代理店は、少なくとも2つのステーションビルダーに早期開発契約を授与することを意図したことを示しました」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「衛星プラットフォームのリスクを低マージンのサブコントラクターにのみ構築する企業」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「・U.S.-China Economic and Security Review Commission「Chapter 7: The Final Frontier: China's Ambitions to Dominate Space」（2025年11月）https://www.uscc.gov/sites/default/files/2025-11/Chapter_7--The_Final_Frontier_Chinas_Ambitions_to_Dominate_Space.pdf」（https://note.com/hiroki_maji/n/n2e661575a8c7）
-  - 「Space BDは、日本の宇宙ビジネスを、世界を代表する産業に発展させることを目指す「宇宙商社®」です」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「2022年1月には、NASAがVADR（Venture-Class Acquisition of Dedicated and Rideshare）というプログラムのなかで、有力なロケットベンチャーおよび代理店を12社の選定し、資金を提供する契約を発表しています」（https://note.com/nec_iise/n/n2acc7e64147a）
-  - 「ニュースペース時代では「低コスト化」と「大量生産」が求められるため、世界中から最適な部品を調達し、安定したサプライチェーンを築く能力（ロケットメーカーと部品メーカーの仲介）を持つ卸売業の存在が不可欠になっています」（https://note.com/good_dill292/n/n48138e01f4a1）
-  - 「特に総合商社は、単に物を右から左へ流すだけでなく、有望な宇宙スタートアップへの出資や、インフラ整備への参入といった「事業投資」のノウハウを持っています」（https://note.com/good_dill292/n/n48138e01f4a1）
-  - 「総合商社は、宇宙空間そのものをビジネスフィールドと捉え、大型のプロジェクトを推進しています」（https://note.com/good_dill292/n/n48138e01f4a1）
-  - 「人工衛星の打ち上げ仲介（インテグレーション）：」（https://note.com/good_dill292/n/n48138e01f4a1）
+  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/94852）
+  - 「当社仲介によりAxiom Space, Inc.が、株式会社DigitalBlastと国際宇宙ステーションでの実証実験実施に関する業務委託契約を締結 | 三井物産エアロスペース株式会社のプレスリリース」（https://prtimes.jp/main/html/rd/p/000000031.000074539.html）
+  - 「当社仲介によりAxiom Space, Inc.が、株式会社DigitalBlastと国際宇宙ステーションでの実証実験実施に関する業務委託契約を締結」（https://prtimes.jp/main/html/rd/p/000000031.000074539.html）
+  - 「当社が戦略的パートナーシップを締結するAxiom Spaceが、当社仲介によりDigitalBlastと業務委託契約を締結しました」（https://prtimes.jp/main/html/rd/p/000000031.000074539.html）
+  - 「1982年の会社設立以来 約40年に亘り、「航空宇宙・防衛の専門商社」として、ヘリコプターや航空機、宇宙・防衛・セキュリティ関連機器の輸入販売及び関連サービスの提供を通じ、日本の航空宇宙業界の発展や安全保障に貢献して参りました」（https://prtimes.jp/main/html/rd/p/000000031.000074539.html）
+  - 「JAXA選定の公式事業者として、国際宇宙ステーション日本実験棟「きぼう」からの超小型衛星放出サービスや、米国打上事業者Firefly Aerospace Inc.社の代理店として小型ロケットAlpha、中型ロケットEclipse、月面着陸機Blue Ghost、軌道遷移機Elytra等による輸送サービスを提供しており、お客様の要望に沿った打上げ機会をご案内しております」（https://mba-space.com/）
+  - 「10 European Commission「The EU Space Programme: more satellites and new services underway」（2025 年１月）」（https://www.meti.go.jp/policy/economy/economic_security/artificial-satellite/artificial-satellite-torikumihoshin.pdf）
+  - 「Decommissioned missions」（https://en.wikipedia.org/wiki/JAXA）
+  - 「WINDS was decommissioned on 27 February 2019.」（https://en.wikipedia.org/wiki/JAXA）
+  - 「(TRMM) joint NASA-JAXA weather satellite, 1997–2015 (decommissioned)」（https://en.wikipedia.org/wiki/JAXA）
+  - 「Magnetosphere observation satellite, 1989–2015 (decommissioned)」（https://en.wikipedia.org/wiki/JAXA）
+  - 「X-ray astronomy satellite, 2005–2015 (decommissioned)」（https://en.wikipedia.org/wiki/JAXA）
+  - 「Earth observation satellite, 2006–2011 (decommissioned)」（https://en.wikipedia.org/wiki/JAXA）
+  - 「satellite, 2006–2011 (decommissioned)」（https://en.wikipedia.org/wiki/JAXA）
+  - 「Asteroid sample return mission, 2003–2010 (decommissioned)」（https://en.wikipedia.org/wiki/JAXA）
 - 政治（法・予算・規制）：
-  - 「その目的は、「火星へ行こう」という言葉にも表れているように、ISSに費やされている予算を、有人火星探査のために振り向けることにあるのでしょう」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「前倒しを実施する場合には、追加の予算も必要になりますが、今後、他のNASAのプロジェクトを削るなどして捻出できるという算段があるのかもしれません」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「イスラエルのレバノン攻撃は戦争犯罪の可能性大、国連報告書が認定」（https://www.cnn.co.jp/fringe/35248544.html）
-  - 「日本政府は2023年6月に閣議決定した宇宙基本計画に、ISSきぼうを活用した民間の利用ニーズ掘り起こしの重要性やポストISSにおける日本としての在り方を検討する方針を明記しています」（https://www.mitsui.com/jp/ja/topics/2023/1247312_13930.html）
-  - 「宇宙戦略基金事業（第二期）「船外利用効率化技術」に採択」（https://prtimes.jp/topics/keywords/%E5%9B%BD%E9%9A%9B%E5%AE%87%E5%AE%99%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3）
-  - 「カタール政府系ファンドのQatar Investment Authority、三井物産、MUFG、ニコンなど多様な投資家が参加しています」（https://sorabatake.jp/45227/）
-  - 「VastのHaven Stationは、微小重力研究や宇宙空間での製造に、安全かつ費用対効果の高い形でアクセスできるよう設計されており、政府機関や民間パートナーがこの新たな宇宙時代の商業的可能性を最大限に引き出せるようにします」」（https://sorabatake.jp/45227/）
-  - 「Sierra SpaceはOrbital Reefのパートナー企業でもありますが、今回の資金調達では政府需要への対応を優先しているようです」（https://sorabatake.jp/45227/）
-  - 「楽天モバイルはJAXAの宇宙戦略基金にも採択され、衛星と地上通信を自動で切り替えるAI技術の開発を進めている」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「倍率だけ高い粗悪品を避けるチェックポイント、予算1万円〜3万円のおすすめ機種、最初に見るべき天体も解説」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「1万円台・3万円台・5万円以内など予算別の失敗しない選び方と、目的別10機種比較を2026年版で即答する」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「２．日本政府の宇宙政策の推進体制」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
-  - 「４．宇宙戦略基金及び宇宙技術戦略について」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
-  - 「⚫ 全体の約4分の１が政府予算、約４分の３が民間衛星・打ち上げ関連」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
-  - 「政府は2030年代早期の倍増（約8兆円）を目指している」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「・まとめて応札の予算を「全部落札したときの初月の支出」で測るようにしました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「予算を決め、高い物件から／安い物件からを選ぶと、その範囲に入る案件が並びます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「予算を決めて、並び順（利回りが高い順／投資額が安い順／投資額が高い順）を選ぶと、入るところまでまとめて投資します」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「令和5年6月、宇宙安全保障構想の策定や民生分野を含めた最新の宇宙開発動向を踏まえ、宇宙基本計画を閣議決定」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「菊池 正子 JAMSS Be 上特大営 | | 野村 英子 国立天文台 佐藤 292 経団連 法律事務所」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「法律事務所 佐藤 SA BOS = 宮田喜久子 名城大学」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「> 「宇宙戦略基金」により、 速やかに総額 1 兆円規模の支援を目指し、 民間企業による技術開発への支援を強化・加速する必要がある」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「・測地学及び政府機関の測地事業計画に係る事項」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「文部科学省の専門家会議は15日、国際宇宙ステーション（ISS）の後継基地について、米国政府の支援を受けて米企業が開発する基地に民間主体で協力するとの方針案を示した」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「国際宇宙ステーション（ISS）の2030年ごろの退役後を見すえ、商業宇宙ステーションの運用を29年に始め、日本の政府や研究機関、企業の利用需要を取り込むねらいがある」（https://www.asahi.com/articles/ASV5G2JZTV5GUTFL00MM.html）
+  - 「※８年間の基金事業船舶間通信衛星（VDES） 147億円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「※６年間の基金事業小型多波長センサ開発 50億円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「※５年間の基金事業リモートセンシング高度化 147億円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「※５年間の基金事業月面ランダー開発 120億円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/space_industry/pdf/001_05_00.pdf）
+  - 「米政府、耐量子暗号への早期移行を呼びかけ テック企業8社が政府方針を支持」（https://www.watch.impress.co.jp/docs/topic/2074910.html）
 - 経済（規模・価格・為替）：
-  - 「総務省のJ-LEO事業で最大1,500億円規模の支援対象となった」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「総務省の低軌道衛星インフラ整備事業（J-LEO）では、楽天・AST連合が3年間で最大1,500億円規模の支援対象となった」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「楽天・AST連合は総務省のJ-LEO事業で3年間最大1,500億円規模の支援対象となりました」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「日本経済新聞 — 三井住友海上ら損保、宇宙保険で100兆円市場」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「日本経済新聞 — 日本版スターリンクに楽天勢、J-LEO 1500億円補助」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「倍率だけ高い粗悪品を避けるチェックポイント、予算1万円〜3万円のおすすめ機種、最初に見るべき天体も解説」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「天体望遠鏡 初心者おすすめは「月＝ラプトル50（約1.5万円）／土星＝ポルタII（約6万円）／星雲＝DOB6（約3.7万円）」が結論」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「1万円台・3万円台・5万円以内など予算別の失敗しない選び方と、目的別10機種比較を2026年版で即答する」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
-  - 「宇宙インフラ市場規模、動向、予測、2026～2033年」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「グローバル宇宙インフラ市場規模と予測 - 2026 へ 2033」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「2033年、化合物の年間成長率で」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「(CAGR) 10.0%の」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「, 65%は、前年の上昇. 衛星は、ビルドするためにも安くなっています: 以上 4,400 商業的に作られた衛星がで発売されました 2025, 衛星製造収益はわずかにに達している間 20.4 億米ドル そして、ほとんど移動. ユニットコストを下げると、注文が来るのを抑える大きなネットワークが手頃な価格になります」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「グローバル衛星ブロードバンド加入者は、62%以上で成長しました 10 百万 2025, 売上高は16%増加しました. より多くのユーザーは、オペレータが衛星を追加し、地上ネットワークを拡大し続ける必要があることを意味します」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「レコード4,434衛星は、2025年に地球軌道に打ち上げられました, 65%は、前の年を増加します, そして、商業打ち上げ売上高は33%からUSD 12.4億を上回りました. 打ち上げがルーチンになるように, オペレータは、数百または数千の衛星のネットワークを計画することができます. これらのネットワークのそれぞれは、地上局、ユーザーターミナル、および交換衛星を必要とします」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
+  - 「・シナリオモード：社員0人・資金1,000万円からの創業、倒産寸前の会社の再建、放漫経営の立て直し」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・給与と福利厚生：係員・主任・課長・部長の月給と賞与月数に加え、社員寮・家賃補助・単身赴任・現場手当・資格取得支援・家族手当・健康管理・持株会・退職金の9制度を「単価 × 対象人数」で設計する」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「売上は年数・本社から回った案件の実績・本社の工事部のLvで、資本金の2倍まで育ちます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・巨大資本は、自社のここ3期の売上の伸びより速くは伸びません」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「1人の所長が受け持つ現場が1件ふえるごとに原価が上がり続け、数百の現場を兼務すると工事原価が売上を大きく超えていた不具合を直しました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「自社不動産には3,000兆円と1京円の物件を加えました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「資本金を入れるほど売上が増え、3年かけて満額になります」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「1日2万円の下請けから、来期売上高18億円へ」（https://forbesjapan.com/articles/detail/94852）
+  - 「宇宙飛行士1人当たりのコストは年間400億円」（https://business.nikkei.com/atcl/NBD/19/special/00810/）
+  - 「時給換算なら500万円とべらぼうに高いが、連続して宇宙に滞在できるのはせいぜい半年、トータルでも1人約2年だ」（https://business.nikkei.com/atcl/NBD/19/special/00810/）
+  - 「2040年の世界の宇宙市場は 1 兆ドル超の市場規模に成長するとの予測も」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「> 「宇宙戦略基金」により、 速やかに総額 1 兆円規模の支援を目指し、 民間企業による技術開発への支援を強化・加速する必要がある」（https://www.mext.go.jp/content/20250530-mxt_uchukai01-000042869_2.pdf）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「4億5000万円」（https://prtimes.jp/main/html/rd/p/000000031.000074539.html）
+  - 「14万円のWi-Fi 8対応ハイエンドルーター TP-Linkから27年1月登場」（https://www.watch.impress.co.jp/docs/topic/2074910.html）
 - 社会（人・担い手）：
+  - 「健康保険・厚生年金・雇用保険・労災保険の会社負担分（法定福利費）が毎月かかり、労災保険料は事故と安全衛生でメリット制のとおり上下します」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・部署育成、採用と人材の個性、人員方針（維持／適正化）、銀行融資、投資開発、海外進出など奥深い経営要素」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「健康保険・介護保険・厚生年金・雇用保険・労災保険の会社負担分（賃金総額の約16%）が、給与とは別に毎月かかります」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「転職離職に加えて、手が空いている社員の自己都合退職（士気は下がりません）と、人手不足に耐えかねた離職（士気が下がります）が毎月起きます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・工期優先（突貫）や人手不足が続くと残業が積み重なり、是正勧告、さらには書類送検（指名停止）に至ります」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・売上高と営業利益を大きく表示し、売上の内訳（施工・設計・投資開発・自社不動産・海外・買収）と費用の内訳（工事原価・人件費・人材確保費・借入利息）を並べます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/94852）
+  - 「「ダントツ経営」コマツ坂根氏が8年前に指摘、「現場力」を育んだ雇用慣行が生産性を下げる理由」（https://jbpress.ismedia.jp/articles/-/95099）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOSG151TY0V10C25A1000000/）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZRSP691595_X20C25A5000000/）
+  - 「ソフト面) 「きぼう」利用の成果創出・最大化を促進、 国際貢献や次世代人材を育成」（https://www.mext.go.jp/content/20260827-mxt_uchukai01-000051666_08.pdf）
+  - 「システム面) JAXAの情報発信・技術的助言、 広報活動、また、 国やJAXAの関与での国際ルールの整備・調整、 国際協力、 人材育成が重要」（https://www.mext.go.jp/content/20260827-mxt_uchukai01-000051666_08.pdf）
   - 「建設業界の参入は実現時期こそ遠いが、技術開発と人材育成の面で早くから種をまいている」（https://xn--29sob207cg49a.com/business/non-space-companies-entering-space-2026/）
   - 「2026年 世界規模の宇宙インフラ市場シェア 衛星は、あらゆる宇宙ネットワークの核であり、政府は、高齢化艦隊を交換し、能力を追加するために新しいものを注文し続ける」（https://www.coherentmarketinsights.com/ja/%E5%AE%87%E5%AE%99%E3%82%A4%E3%83%B3%E3%83%95%E3%83%A9%E5%B8%82%E5%A0%B4）
-  - 「OS-50 宇宙産業・ビジネス人材育成の実践と将来展望」（https://smartconf.jp/content/get/4319fca61db795ed60bbd5fbb6a65080）
-  - 「健康保険・厚生年金・雇用保険・労災保険の会社負担分（法定福利費）が毎月かかり、労災保険料は事故と安全衛生でメリット制のとおり上下します」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「・部署育成、採用と人材の個性、人員方針（維持／適正化）、銀行融資、投資開発、海外進出など奥深い経営要素」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「健康保険・介護保険・厚生年金・雇用保険・労災保険の会社負担分（賃金総額の約16%）が、給与とは別に毎月かかります」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「転職離職に加えて、手が空いている社員の自己都合退職（士気は下がりません）と、人手不足に耐えかねた離職（士気が下がります）が毎月起きます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「・工期優先（突貫）や人手不足が続くと残業が積み重なり、是正勧告、さらには書類送検（指名停止）に至ります」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「・売上高と営業利益を大きく表示し、売上の内訳（施工・設計・投資開発・自社不動産・海外・買収）と費用の内訳（工事原価・人件費・人材確保費・借入利息）を並べます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hant-TW）
-  - 「宇宙産業人材向け実践型教育プログラム「HURDLES」発表」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「急成長する宇宙産業を支える専門人材の育成を加速」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「本プログラムは、宇宙産業の急拡大に伴い高まる専門人材の育成ニーズに応え、趙 孟佑（ちょう めんう）氏（千葉工業大学 宇宙・半導体工学科 教授／九州工業大学 大学院工学研究院 宇宙システム工学研究系 教授）および株式会社ArkEdge Space（本社：東京都江東区、代表取締役CEO：福代 孝良）の協力のもと開発し、2026年1月より順次カリキュラムの提供開始を予定しています」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「2050年には、約16万人の宇宙人材が必要（※２）とも言われ、この成長を見据えた人材不足が深刻化しています」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「さらに、宇宙開発プロジェクトは長期にわたることが多く、設計から試験、運用まで、衛星開発の全工程を俯瞰できる人材が限定的であるという課題も抱えています」（https://www.space-bd.com/ja/news/news20251028-001.html）
-  - 「学生を対象とした衛星開発・宇宙実験プログラムのほか、企業向けの宇宙ビジネス人材育成など、多様な教育活動に数多く取り組んでまいりました」（https://www.space-bd.com/ja/news/news20251028-001.html）
 - 技術（新しい技術・実証）：
-  - 「そして2031年初頭に、イーロン・マスク氏率いるスペースXが開発する「米国軌道離脱機（U.S. Deorbit Vehicle）」を使い、ISSを軌道から離脱させ、南太平洋にあるポイント・ネモ（別名「宇宙機の墓場」）に、安全に落下させ、処分することになっています」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「前述のように、ISSの軌道離脱機はスペースXが開発することになっています」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「そのため、軌道離脱機の開発や打ち上げを前倒しすることは可能なのかもしれません」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「たしかに、月や火星といった未知の世界へ赴くのに比べ、ISSはその特性が十分にわかっており、さらに既存の宇宙船の改造であれば、比較的開発のハードルは低いと考えられます」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「また、クルー・ドラゴンはまもなく新造機の製造が終わり、あとは再使用して運用するための整備のみとなるため、それによって余剰となる技術者や設備などのリソースを、軌道離脱機の開発に充てられるという背景もあるでしょう」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「スペースXが開発予定の米国軌道離脱機（U.S. Deorbit Vehicle）の想像図 (C) SpaceX」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「これ以上、有用性はほとんどない」と述べていますが、米国をはじめとする参加各国は、ISSを舞台に多彩な科学実験や技術実証の計画を進めています」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「また現在、ISSの後継機として、NASAの支援を受けて民間企業による商業宇宙ステーションの開発が進行中です」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「くわえて、商業宇宙ステーションの開発は以前から遅れが指摘されており、そもそもISSが2030年まで運用されたとしても、円滑な移行が難しいのでは、という指摘も出ていました」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
-  - 「JAXA（宇宙航空研究開発機構）によると、国際宇宙ステーション(ISS)／きぼうが、今日11月12日(木)17時58分頃から日本付近を通過します」（https://weathernews.jp/news/202611/110151/）
-  - 「三井物産株式会社（本社：東京都千代田区、社長：堀 健一、以下「三井物産」）は、国立研究開発法人宇宙航空研究開発機構（本社：東京都調布市、理事長：山川宏、以下「JAXA」）による「民間主導の地球低軌道有人拠点事業における米国商業宇宙ステーション接続型日本モジュールの概念検討（以下「本業務」）」の事業者選定入札に応募し、事業者として選定されました」（https://www.mitsui.com/jp/ja/topics/2023/1247312_13930.html）
-  - 「具体的には開発仕様やスケジュール策定、リスク分析、費用算定、実施体制の構築等について、パートナー企業と連携し、日本モジュールに必要な技術を有する新型宇宙ステーション補給機の一部改修開発をベースに事業化を検討します」（https://www.mitsui.com/jp/ja/topics/2023/1247312_13930.html）
-  - 「三井物産は、ISSや日本モジュールを活用した新たな商業利用の促進及び米国商業宇宙ステーション開発事業者との連携に取り組むことで、地球低軌道における日本の強みを活かした経済圏の構築、日本の宇宙戦略の実現に寄与し、豊かな暮らしづくり、新たな価値を生む人づくりに貢献します」（https://www.mitsui.com/jp/ja/topics/2023/1247312_13930.html）
-  - 「JAXAが開発中の新型宇宙ステーション補給機（HTV-X） (C)JAXA」（https://www.mitsui.com/jp/ja/topics/2023/1247312_13930.html）
-  - 「Space Quarters は 2028 年に実施する国際宇宙ステーションの「きぼう」日本実験棟の船外環境での電子ビーム溶接・X 線透過検査の実証に関して、Space BD 株式会社との契約締結」（https://prtimes.jp/topics/keywords/%E5%9B%BD%E9%9A%9B%E5%AE%87%E5%AE%99%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3）
+  - 「・部署育成、採用と人材の個性、人員方針（維持／適正化）、銀行融資、投資開発、海外進出など奥深い経営要素」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「世界一のあとの部署と技術開発の上限を Lv700 から Lv13,000 にしました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「技術開発に「まとめて開発」を加え、上げる Lv の数を選んで一度に開発できます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「技術開発の札と人事の部署の行には、いまの会社で実際に効いている値を出します」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「世界一のあとは、宇宙開発部を除く部署と、技術開発のレベルをさらに上げられます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「部署はLv101から、技術開発はLv11から、1つ1京円で始まり、上げるたびに5%ずつ高くなります」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「宇宙開発部から、月・火星・小惑星帯・木星の衛星・太陽系の外縁へ探査を出せます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「技術開発には、原価を下げる「施工の自動化」、宇宙の案件の原価を下げる「宇宙建設の標準化」、自社不動産の利回りを上げる「建物運営のDX」を加えました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「銀行に預金できるようになり、投資開発に大きな案件が加わりました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「経費・減価償却・赤字の繰越・部署の育成と技術開発・社用の品で税を減らせます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「・STAGE7 からは宇宙開発部を設立できます」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「地盤の悪い案件の地歴と追加のボーリング調査、何年か前に予告される地域の大型計画（新幹線の延伸・国際博覧会など）、副社長の管掌（国家プロジェクト・海外事業・財務・宇宙開発）、築10年を過ぎた自社不動産の改修を加えました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「■ 投資開発に50兆円・200兆円規模の案件」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「投資開発部 Lv21 から〜50兆円、Lv25 から〜200兆円の案件が出るようにしました」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
+  - 「社長の下に建築事業本部・土木事業本部・開発事業本部・管理本部・技術本部が並び、その下に部・課・グループが広がります」（https://apps.apple.com/us/app/build-empire-%E5%BB%BA%E8%A8%AD%E4%BC%9A%E7%A4%BE%E7%B5%8C%E5%96%B6/id6794272593?l=zh-Hans-CN&platform=vision）
 - 検索結果の抜粋：
+  - 「中国に続き 日本 も参入、加熱する 宇宙ステーション 構築競争 — 中国に続き 日本 も参入、加熱する 宇宙ステーション 構築競争 조선일보 https://www.chosun.com > international-jp > 2022/12/18」（https://www.chosun.com/jp/international-jp/2022/12/18/MYYTSYZTGE3DIM3EGA4DOYRUG4/）
+  - 「ポストISS時代を見据えた我が国の地球低軌道活動の在り方 ... — ポストISS時代を見据えた我が国の地球低軌道活動の在り方 ... 文部科学省 PDF https://www.mext.go.jp > content > 20260827-mxt_...」（https://www.mext.go.jp/content/20260827-mxt_uchukai01-000051666_08.pdf）
+  - 「2026年 | ニュース | JAXA 有人宇宙技術部門 — 6 days ago · JAXA有人宇宙技術部門のニュースページです。国際宇宙ステーション（ISS）や「きぼう」日本実験棟、宇宙ステーション補給機、宇宙飛行士の活動など有人宇宙開発の最新情報をお届けします。」（https://humans-in-space.jaxa.jp/news/2026/）
+  - 「JAXA | トピックス（2026年） — 一般財団法人日本航空協会より、新型宇宙ステーション補給機（HTV-X）プロジェクトチーム、気象影響防御技術（WEATHER-Eye）コンソーシアム、小型ソーラー電力セイル実証機IKAROSチームが表彰を受け、9月18日に表彰式が行われました。 HTV-XプロジェクトチームとWEATHER-Eyeコンソーシアムが「航空 ...」（https://www.jaxa.jp/topics/2026/index_j.html）
+  - 「NASA、ポストISSの民間宇宙ステーション開発へ本格始動――2029年の有人... — Jul 12, 2026 · NASAは2026年7月7日、国際宇宙ステーション（ISS）の後継となる民間宇宙ステーションの建設・運用に向けた提案要請書（RFP）の草案を正式に公開し ...」（https://zaikei.co.jp/article/20260712/860785.html）
+  - 「国際宇宙ステーション（ISS） | JAXA 有人宇宙技術部門 — Sep 17, 2026 · 国際宇宙ステーション（ISS）は、地上から約400km上空に建設された巨大な有人実験施設。 1998年に宇宙での建設が始まり、2011年7月に完成しました。 主な役割は宇宙だけの特殊な環境を利用したさまざまな実験や研究を長期間行える場所を確保すること。」（https://humans-in-space.jaxa.jp/iss/）
+  - 「Japanese Space Station Module (Mitsui) - Wikipedia — The Japan Module, [1] also known as the Kibō successor module, [2] is a commercial space module for scientific research being studied by the Japanese space agency JAXA and private venture Japan LEO Shachu, a wholly owned subsidiary of conglomerate Mitsui & Co., that will be docked to a yet-to-be-identified American commercial space station. The 」（https://en.wikipedia.org/wiki/Japanese_Space_Station_Module_(Mitsui)）
+  - 「Japan LEO Shachu (Mitsui & Co) - Factories in Space — Jul 10, 2024 · The goal of the company, he said, is to “leverage Japan’s strengths in LEO” building upon past work by Mitsui, which included handling cubesat deployments from Japan’s Kibo module on the International Space Station. Mitsui also invested in commercial space station developer Axiom Space in 2021.」（https://www.factoriesinspace.com/japan-leo-shachu）
+  - 「商業宇宙ステーション比較2026 — Axiom/Vast/Starlab/Orbital Reef — Feb 20, 2026 · ISS退役後の商業宇宙ステーション4計画を徹底比較。Axiom Station・Vast Haven-1・Starlab・Orbital Reefの打ち上げ時期・乗員数・与圧容積・価格を最新の一覧表で整理。NASA CLDプログラムの2026年最新動向も解説する。」（https://xn--29sob207cg49a.com/business/space-station-commercial-2026/）
+  - 「Commercial Space Station Market Report 2026 — The Commercial Space Station Market, valued at USD 6.96B in 2026, is projected to reach USD 12.93B by 2030, growing at a 16.7% CAGR.」（https://www.researchandmarkets.com/reports/6226079/commercial-space-station-market-report）
+  - 「Commercial Space Station Market Size & Forecast 2026-2034 — Nov 4, 2026 · Commercial space station market size was USD 5.88 Bn in 2025 and is projected to reach USD 23.51 Bn by 2034 at a 16.6% CAGR. See segments, regions and players.」（https://www.polarismarketresearch.com/industry-analysis/commercial-space-station-market）
+  - 「Who Will Become the Customers of Commercial Space Stations? — Nov 26, 2026 · Who Will Become the Customers of Commercial Space Stations? NASA ’s October 2026 commercial space-station solicitation describes a customer buying research, technology development, crew training, and preparation for exploration missions. Commercial space stations would supply the destination and associated services.」（https://newspaceeconomy.ca/2026/11/26/customers-commercial-space-stations/）
   - 「イーロン・マスク氏の「国際 宇宙ステーション は2年後に処分 ... — イーロン・マスク氏の「国際 宇宙ステーション は2年後に処分 ... note https://note.com > 科学・テクノロジー > 宇宙科学」（https://note.com/celestial_worlds/n/n4e4a1159abfa）
   - 「三菱電機：DSPACE 宇宙ステーション 400 億円 の成果って ... — 三菱電機：DSPACE 宇宙ステーション 400 億円 の成果って ... mitsubishielectric.co.jp https://www.mitsubishielectric.co.jp > dspace > column」（https://www.mitsubishielectric.co.jp/me/dspace/column/c1407_1.html）
   - 「国際 宇宙ステーション (ISS)／きぼう 11月12日(木)17時58分頃 ... — 国際 宇宙ステーション (ISS)／きぼう 11月12日(木)17時58分頃 ... ウェザーニュース https://weathernews.jp > news > 202611」（https://weathernews.jp/news/202611/110151/）
-  - 「今夜6日は国際 宇宙ステーション (ISS) 「きぼう」を見よう 好 ... — 今夜6日は国際 宇宙ステーション (ISS) 「きぼう」を見よう 好 ... tenki.jp https://tenki.jp > ... > 気象予報士 > 藤川　徹」（https://tenki.jp/forecaster/t_fujikawa/2026/07/06/39616.html）
-  - 「商業 宇宙ステーション 開発を進める米Vastが5億ドル調達 ... — 商業 宇宙ステーション 開発を進める米Vastが5億ドル調達 ... sorae 宇宙へのポータルサイト https://sorae.info > 宇宙開発」（https://sorae.info/space/20260306-vast-500m-funding.html）
-  - 「宇宙飛行士の“業務省力化ロボ”開発へ スペースエントリーと日本低軌道... — Nov 26, 2025 · スペースエントリーは遠隔化・自動化・自律化技術を搭載した宇宙ロボットを開発することで、「宇宙飛行士のタスクを増やさずに多くの企業が ...」（https://news.mynavi.jp/techplus/article/20251126-3721147/）
-  - 「2026年 | ニュース | JAXA 有人宇宙技術部門 — Nov 25, 2026 · JAXA有人宇宙技術部門のニュースページです。 国際宇宙ステーション（ISS）や「きぼう」日本実験棟、宇宙ステーション補給機、宇宙飛行士の活動など有人宇宙開発の最新情報をお届けします。」（https://humans-in-space.jaxa.jp/news/2026/）
-  - 「新型宇宙ステーション補給機(HTV-X) プロジェクトの終了について — 1. プロジェクトの概要(2)HTV-Xの概要(1/2) HTV-XIは、国際宇宙ステーション(ISS)に物資補給を行った「こうのとり」(HTV)の技術を活かし、輸送能力や運用性を向上させた新たな物資補給機。」（https://www.mext.go.jp/content/20261126-mxt_uchukai01-000053487_004.pdf）
-  - 「JAXA | HTV-X1号機のH-SSOD技術実証の実施と超小型衛星放出完了 — Mar 12, 2026 · JAXAは、2026年3月11日、新型宇宙ステーション補給機1号機（HTV-X1）の離脱後、最初の技術実証ミッションとして、衛星放出を実施したことをお知らせします。」（https://www.jaxa.jp/press/2026/03/20260312-1_j.html）
-  - 「昨年10月よりISSに結合していた新型 宇宙ステーション 補給機 ... — 昨年10月よりISSに結合していた新型 宇宙ステーション 補給機 ... Instagram https://www.instagram.com > reel」（https://www.instagram.com/reel/DVxuVUwj0Sn/）
-  - 「商用 宇宙ステーション 関連の 国内市場 、2035年に1900億円 ... — 商用 宇宙ステーション 関連の 国内市場 、2035年に1900億円 ... spacemedia.jp https://spacemedia.jp > news」（https://spacemedia.jp/news/13615）
-  - 「ポストISS時代を  据えた我が国の地球低軌道活動 の在り方 ... — ポストISS時代を  据えた我が国の地球低軌道活動 の在り方 ... 内閣府ホームページ PDF https://www8.cao.go.jp > kagaku-dai68 > siryou4-1」（https://www8.cao.go.jp/space/comittee/27-kagaku/kagaku-dai68/siryou4-1.pdf）
-  - 「ポストISS時代を見据えた我が国の地球低軌道活動の在り方 ... — ポストISS時代を見据えた我が国の地球低軌道活動の在り方 ... 文部科学省 PDF https://www.mext.go.jp > content > 20261130-mxt_...」（https://www.mext.go.jp/content/20261130-mxt_uchukai01-000053550_05.pdf）
-  - 「2026年 | ニュース | JAXA 有人宇宙技術部門 — 6 days ago · JAXA有人宇宙技術部門のニュースページです。 国際宇宙ステーション（ISS）や「きぼう」日本実験棟、宇宙ステーション補給機、宇宙飛行士の活動など有人宇宙開発の最新情報をお届けします。」（https://humans-in-space.jaxa.jp/news/2026/）
-  - 「Japanese Space Station Module (Mitsui) - Wikipedia — A dedicated subsidiary, Japan LEO Shachu, was established by Mitsui on 1 July 2024 to develop the module concept and establish connections with interested commercial space station partners.」（https://en.wikipedia.org/wiki/Japanese_Space_Station_Module_(Mitsui)）
 
 ## 次世代船舶（alternative fuel vessels）
 - 文脈：8 造船 ①次世代船舶
 - 痛み・損（深さの印）：
+  - 「結果として、船舶の部品等について、製造事業者が廃業・統合等によ」（https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000318901）
+  - 「1,800万総トンは受注残や完成船数ではなく、年間建造量・建造能力の目標として示されている」（https://note.com/yo4shi80/n/n3346511da7a4）
   - 「LPG運搬船の受注残は10隻」（https://zosenblog.com/zosenshoraisei2026/）
   - 「新造船の受注残は4,221億円」（https://zosenblog.com/zosenshoraisei2026/）
   - 「：川崎重工の受注残が10隻と高水準」（https://zosenblog.com/zosenshoraisei2026/）
@@ -2440,9 +2442,13 @@
   - 「国連貿易開発会議によると、2025年初頭には中国が総トン数ベースで世界の造船受注残の63.7％を占めており、市場集中の進行が示されています」（https://newscast.jp/news/6375352）
   - 「受注数量、契約額、受注残、引き渡し実績をそれぞれ分けて評価する必要があります」（https://www.atpress.ne.jp/news/5632976）
   - 「主要造船所に数年先まで受注残が積み上がる局面では、船主が希望する引き渡し時期を確保できず、建造先や船型を見直す可能性もあります」（https://www.atpress.ne.jp/news/5632976）
-  - 「海運市況が好調な時期の大量発注は将来の引き渡し時点で供給過剰につながる可能性もあり、受注残の拡大が必ずしも造船所の収益改善を意味するわけではありません」（https://www.atpress.ne.jp/news/5632976）
-  - 「第517話 ”視界良好”造船業界 手厚い受注残高を背に次の一手は？ | いちよし証券」（https://www.ichiyoshi.co.jp/topic/kabuto517）
 - 顧客（金を払う側）：
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
   - 「【2025年人材特集】【業界研究/造船】技術開発力強化へ 国内企業連携で中韓に対抗|日本海事新聞 電子版」（https://www.jmd.co.jp/article.php?no=303567）
   - 「技術開発力強化へ 国内企業連携で中韓に対抗」（https://www.jmd.co.jp/article.php?no=303567）
   - 「2030年に次世代船舶の受注量で世界トップシェアを目指す」（https://www.jmd.co.jp/article.php?no=303567）
@@ -2452,44 +2458,38 @@
   - 「今治造船と三菱重工の合弁会社「MI LNGカンパニー」は13年4月の設立以来、LNG船の設計・販売を手掛けてきたが、今年1月1日付で新規分野の船舶設計を手掛ける企業に刷新」（https://www.jmd.co.jp/article.php?no=303567）
   - 「• 上流から下流までシステムインテグレートするバーチャルエンジニアリング等を導入し、」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
   - 「多様化する顧客ニーズに対応した高性能な船舶の開発・設計・建造期間の短縮」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「• ゼロエミッション船等の建造に必要な設備投資」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「導入促進のための条約改正案に合意 2」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「受注量におけるトップシェアを確保」の実現に向けて、以下の施策を実施」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「代船舶の受注量におけるトップシェアを確保」を設定した」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「タンクメーカー等の生産能力に影響する最低限の要素（タンク直径等）について定める蓄圧式アンモニア燃料タンク（Type-」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「C）の標準（今後の新燃料船需要の高まり、具体的な発注案件の表面化に先立ち、タンク・鏡板メーカーの設備状況と海運会社・」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
 - 顧客の顧客（発注元が求めること）：
+  - 「邦船大手3社と三菱重工、今治造船、ジャパンマリンユナイテッド（JMU）、今治造船とJMUの合弁会社日本シップヤード（NSY）の国内造船4社は昨年から、脱炭素化の進展で新たな需要創出が見込まれるLCO2船の標準仕様・船型の確立に向けた共同検討を開始した」（https://www.jmd.co.jp/article.php?no=310432）
+  - 「この枠組みでは、LCO2船にとどまらず、アンモニア燃料船など脱炭素化技術を活用した新燃料船の設計・開発・建造していく方針」（https://www.jmd.co.jp/article.php?no=310432）
+  - 「○ 技術開発と並行して、安全面から規制・基準として認証する （ガイドライン化する） 等」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/033_i01_00.pdf）
+  - 「先般、ギリシャの海事展ポシドニアの前後に欧州を訪問しましたが、当社建造船は他国より船価が高いものの、品質と実海域性能を優先して評価いただき、2030年納期の案件でも商談が着実に成約へとつながることに手応えを感じました」（https://www.imazo.co.jp/news/260724/）
+  - 「本年5月に開催されたMEPC84において、GHG削減関連規則の採択が延期された関係から新造船の商談・受注における新燃料適用への要求はあまり進んでいません」（https://www.imazo.co.jp/news/260724/）
+  - 「果たして、これらの新造船が納期通り竣工していくかは疑問ですが、今後の動向を注視していく必要があります」（https://www.imazo.co.jp/news/260724/）
+  - 「日本造船業に起きた静かな革命──1兆円投資・歴史的統合・脱炭素が描く2030年の航海図｜2025年度総括」（https://zosenblog.com/zosenshoraisei2026/）
+  - 「造船業界の将来性は？｜手持ち工事量3.5年分・3強時代・防衛・自律運航・脱炭素で『再復活』フェーズの実像を一次情報で徹底解説」（https://zosenblog.com/zosenshoraisei2026/）
+  - 「もとにしたのは、各社の決算短信や日本船舶輸出組合・日本船舶海洋工学会・官公庁の公表資料といった」（https://zosenblog.com/zosenshoraisei2026/）
   - 「①船舶建造体制の強靱化、②造船人材の確保・育成、③脱炭素化等を通じたゲームチェンジ、④安定的な需要の確保、⑤同志国・グローバルサウスとの連携です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「次世代の脱炭素燃料エンジン（アンモニア・水素）の実証運転に生産ラインの一部を割いた影響で、新造エンジンの売上高は同期40%減の28億円でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「政策パッケージは、建造体制の強靱化、造船人材の確保・育成、脱炭素化によるゲームチェンジ、需要の確保、同志国・グローバルサウスとの連携の5本柱です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
   - 「脱炭素化でコストが大きく上がる、船が複雑になり」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
   - 「（グリーンイノベーション基金）は脱炭素の技術開発を長期で支える国の基金、」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
   - 「は脱炭素への移行を支えるために国が発行する債券です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「①船舶建造体制の強靱化（生産設備の整備支援、AIを活用した次世代型造船ロボットの研究開発支援など）、②造船人材の確保・育成に向けた教育研究体制等の整備、③IMOでの国際ルール策定の主導とGI基金による技術開発・実証などの脱炭素化を通じたゲームチェンジ、④GX経済移行債や海運税制等による導入支援などの安定的な需要の確保、⑤同志国・グローバルサウスとの連携の5本柱で進めます」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「内海造船は、防衛省が進める島しょ部への輸送能力強化に関連し、輸送艦の建造実績を持っています」（https://note.com/keizai_newsdiary/n/n0e3179f0489e）
-  - 「防衛省の新規契約や予算資料を継続して確認する必要があります」（https://note.com/keizai_newsdiary/n/n0e3179f0489e）
-  - 「防衛案件の納期変動、部材調達、政策・予算への依存、複数事業を持つことによるテーマ感応度の希薄化」（https://note.com/keizai_newsdiary/n/n0e3179f0489e）
-  - 「内海造船は、造船、防衛、物流、脱炭素、経済安全保障という複数のテーマが交差する位置にいます」（https://note.com/keizai_newsdiary/n/n0e3179f0489e）
-  - 「防衛省「輸送艦『にほんばれ』命名式・進水式」」（https://note.com/keizai_newsdiary/n/n0e3179f0489e）
-  - 「政府が官民投資工程表で国産LNG運搬船「2035年以降に年3〜5隻」の建造再開を明記、海事局は27年度概算要求も視野」（https://zosenblog.com/zosen-hitode-fukayomi/）
-  - 「既存船については船舶の燃費性能を事前に検査・認証するEEXI（Energy Efficiency Existing Ship Index）規制の導入が決まりました」（https://green-innovation.nedo.go.jp/article/ship-aircraft/）
-  - 「次世代航空機(1)：日本の航空機産業と脱炭素化の流れ」（https://green-innovation.nedo.go.jp/article/ship-aircraft/）
 - 顧客の競合（奪いに来る側）：
-  - 「2030年に次世代船舶の受注量で世界トップシェアを目指す」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「中国・韓国をはじめとする海外勢に対抗するため、国土交通省海事局は昨年7月に「船舶産業の変革実現のための検討会」報告書を公表」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「船舶産業の目標として2030年に次世代船舶の受注量で世界トップシェアを確保することを掲げた」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「国内建造シェアの過半数を占める今治造船・JMU連合と、かつて業界の盟主と呼ばれた三菱重工グループ（三菱造船）を含む連携の動きは、国内の他造船会社の参加も視野に、日本造船全体の技術開発力強化を想定しているとみられる」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
-  - 「アンモニア原料は天然ガスを使っており、原料が安いインドネシアから大量に生産し、輸入しています」（https://hps-connect.com/column/trade-news/p6124/）
-  - 「ピークシーズン消滅｜米国輸入急減とイラン戦争の真因」（https://hps-connect.com/column/trade-news/p6124/）
-  - 「日本はここで技術の先頭に立ち、中国・韓国に押されていた造船の地位を取り戻そう、というのがこの計画の骨格です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「・我が国造船業は、韓国・中国と比較して、船舶建造の生産性が高く、ゼロエミッション船、自動運航船等の次世代船舶（以下単に「次世代船舶」という」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「（２）鋼材・資材の高騰を背景に船価が高く、中国・韓国造船業との厳しい競争の中で建造能力を縮小」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「・中国・韓国の造船業に負けない国際競争力を確保」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「中国・韓国に負けない国際競争力、「日本の船は日本で造る」安全保障体制、地域の経済・雇用を支えることが戦略的な目標です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「・将来、船舶の大半がLNG、メタノール、アンモニア、水素等の新燃料に移行するとともに自動運航船の本格的な商用運航が実現するとの想定の下、次世代船舶の技術開発・生産体制整備・国際ルール・国際標準の策定の主導・導入支援策を通じた初期需要の創出等により、中国や韓国に対する優位性を確立し、先行者利益とシェアを獲得する」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「船価で中国・韓国に負けても、燃料代が安く済めばトータルでは選ばれる、という考え方です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「新燃料船・自動運航船の技術開発、生産体制整備、国際ルール・国際標準の主導、初期需要の創出で、先行者利益とシェアを獲得することが勝ち筋です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「日立の白物家電、ノジマ傘下で再始動 競合量販店への販路に縮小懸念」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「国土交通省海事局の資料（2025年6月時点）によれば、世界の新造船受注に占める日本のシェアは、かつて15〜16%で推移していたものが2024年には8%まで下落しています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「ロードマップが挙げる要因のうち、まず目立つのは韓国・中国の造船所と比べて事業所の規模が小さいことです」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「鋼材・資材の高騰を背景に船価が相対的に高く、中韓との価格競争で建造能力を縮小してきた経緯もあります」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「2022年以降は日本船主による中国造船所への発注が全体の3〜4割程度まで増えています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「国交省はこの目標を「中国・韓国の造船業に負けない国際競争力を確保」「我が国の安全保障を支える体制（日本の船は日本で造る）を実現」する姿として説明しています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「日本の新造船受注シェア（2024年・かつては15〜16%）｜」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「韓国MASGA構想の対米投資規模（2026年7月時点の表明額）」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「韓国のMASGA構想とは、1,500億ドルの対米投資が示すもの」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「韓国政府は2025年7月下旬、対米関税交渉のなかで「MASGA（Make American Shipbuilding Great Again）」と名付けた造船協力構想を米国側に提案しました」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「その後2026年5月8日、韓国産業通商資源部と米商務省が「韓米造船協力パートナーシップ・イニシアチブ」の覚書を締結し、2026年7月23日にはワシントンD.C.に実務機関「韓米造船協力センター（KUSPC）」が開設されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「韓華オーシャンの米国子会社は、米国の次世代ミサイル防衛体制「ゴールデンドーム」を支える海上ミサイル試験計測船を受注したと報じられています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「ただし米国の軍艦建造には自国建造を原則とする法規制があり、韓国勢が入れるのは主に投資・技術協力・修繕領域です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
 - 自社の競合（商社・代理店・仲介）：
   - 「造船・鉄鋼・重工の株をチェックするなら、手数料の安い証券口座を比べて選ぶのがおすすめです」（https://zosenblog.com/zosenshoraisei2026/）
   - 「FUEL ADDITIVE COMPANY APPOINTS JAPANESE DISTRIBUTOR - Clean Shipping International」（https://www.cleanshippinginternational.com/fuel-additive-company-appoints-japanese-distributor/）
@@ -2507,70 +2507,73 @@
   - 「 エージェント型AI(Agentic AI)の社会実装やAIを軸とした経営改革（AX）の進展により、想定以上の付加価値の創出が期待されて」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf）
   - 「また、我が国は造船業、舶用工業、海運業を中心に、研究機関、金融、商社等の関連分」（https://www.mlit.go.jp/maritime/content/001964465.pdf）
 - 政治（法・予算・規制）：
-  - 「・国際的な環境規制への対応に伴う試験工数の増」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「政府が掲げる造船の倍増計画に暗雲が立ち込めている」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
-  - 「石油連盟会長、ガソリン補助金「長きにわたりすぎ」 段階縮小に対応」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
-  - 「新しい燃料の船は、安全基準や環境規制などの国際ルールがまだ固まっていません」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「・GI基金を通じて、ゼロエミッション船関連の技術開発・実証を支援する」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「併せて、これを補強すべく、我が国の経済安全保障に資する海外建造について、民間事業者による取組ごとの課題（リスク軽減、資金調達等）に応じ必要な措置を講ずる」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「を第一の目標に、経済安全保障に資する海外建造への措置、ODA等による需要創出・人材育成」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「（グリーンイノベーション基金）は脱炭素の技術開発を長期で支える国の基金、」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「③④ゲームチェンジと需要確保：IMOでの国際ルール策定の主導、GI基金による技術開発・実証、GX経済移行債や海運税制等による導入支援を行います」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「⑤国際連携：国内建造による自律を第一義的な目標とし、経済安全保障に資する海外建造やODA等による需要創出・人材育成を進めます」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「①船舶建造体制の強靱化（生産設備の整備支援、AIを活用した次世代型造船ロボットの研究開発支援など）、②造船人材の確保・育成に向けた教育研究体制等の整備、③IMOでの国際ルール策定の主導とGI基金による技術開発・実証などの脱炭素化を通じたゲームチェンジ、④GX経済移行債や海運税制等による導入支援などの安定的な需要の確保、⑤同志国・グローバルサウスとの連携の5本柱で進めます」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「Q. 次世代船舶の補助金や公募はありますか？」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「ロードマップには、ゼロエミッション船等の生産設備の整備支援、次世代型造船ロボットの研究開発支援、GI基金による技術開発・実証、GX経済移行債や海運税制等による導入支援などの方向性が書かれていますが、具体的な補助事業・予算・公募の内容は記載されていません」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「政府は「日本成長戦略会議」において、造船産業を重要産業と位置付けています」（https://www.ichiyoshi.co.jp/topic/kabuto517）
-  - 「かつて造船大国であった日本ですが、政府の補助を背景とする中国や韓国の台頭により現在は大きく水をあけられています」（https://www.ichiyoshi.co.jp/topic/kabuto517）
+  - 「2026年7月21日に閣議決定された「日本成長戦略」は、17の戦略分野のうち造船を、先端技術で世界を狙う「成長投資」ではなく、リスクを最小化する「危機管理投資」の側に置きました」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「1つは、経済安全保障・食料安全保障・エネルギー安全保障などのリスクに官民が先手を打つ「危機管理投資」」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「「造船業は、我が国の貿易量のほぼ全てを担う海上輸送に不可欠な船舶を安定的に供給し、国民生活や経済活動を支える経済安全保障上重要な産業であり、艦船、巡視船等を安定供給する安全保障上も重要な産業である」」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「2026年度予算では艦艇分野への防衛調達を含む投資が約3,400億円と別枠で計上されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「海事産業強化法・経済安全保障推進法に基づくツーステップローン等の金融支援」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「「造船業再生基金」等による機器導入・施設整備、AIを活用した次世代型造船ロボットの研究開発」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「「造船業再生基金」は成果目標を見ながら10年間で合計3,500億円規模を目指すとされ、あわせてAIを活用した次世代型造船ロボットの研究開発に120億円（〜2030年度）、ゼロエミッション船等の生産設備整備支援に約960億円（2025〜2029年度）が計上されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「1兆円は10年間の累計額であり、単年度予算ではない」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「韓国政府は2025年7月下旬、対米関税交渉のなかで「MASGA（Make American Shipbuilding Great Again）」と名付けた造船協力構想を米国側に提案しました」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「ただし米国の軍艦建造には自国建造を原則とする法規制があり、韓国勢が入れるのは主に投資・技術協力・修繕領域です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「協力分野は、①日米両国の建造能力拡大、②米国海事産業基盤への投資促進、③経済安全保障上重要な公船・商船の需要明確化、④造船人材育成のための教育・研修、⑤先進的な建造技術・船舶設計の共同開発の5つです」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「①907万総トン・1,800万総トンは「建造能力」の目標値で、その年の実際の建造量とは区別して読む ②官民1兆円は10年間（2026〜2035年度）の累計額で単年度予算ではない ③MASGAの1,500億ドルは韓国側の投資方針の表明額で確定した契約総額ではない ④「造船」分野と「艦艇」（防衛産業分野）は制度上別枠だが、設備・人材は同じ造船所が担う」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「2025年11月4日に新設された「日本成長戦略本部」（本部長：内閣総理大臣）が造船を含む17分野を選定し、2026年7月21日に「日本成長戦略」として閣議決定されました」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「危機管理投資は経済安全保障等のリスクに官民が先手を打つ投資、成長投資は日本が優位性を持つ先端技術をビジネス化する投資です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「艦艇は別分野「防衛産業」の項目で、2026年度予算では艦艇分野への防衛調達を含む投資が約3,400億円と別枠で計上されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
 - 経済（規模・価格・為替）：
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「成長17分野の「造船」分野に紐づく主要な製品・技術等は、①次世代船舶（2034年度までで官民投資1.0兆円）、②船舶修繕（2035年度までで0.1兆円）、③LNG運搬船（現在国内建造なし・検討中）の3つです」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「2026年度予算では艦艇分野への防衛調達を含む投資が約3,400億円と別枠で計上されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「官民1兆円は、どこに、いくら流れるのか」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「ロードマップが示す投資規模は、2035年までの10年間で官民合計「1兆円規模」です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「民：3,500億円規模」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「官：3,800億円規模」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「官民：2,800億円規模」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「「造船業再生基金」は成果目標を見ながら10年間で合計3,500億円規模を目指すとされ、あわせてAIを活用した次世代型造船ロボットの研究開発に120億円（〜2030年度）、ゼロエミッション船等の生産設備整備支援に約960億円（2025〜2029年度）が計上されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「1兆円は10年間の累計額であり、単年度予算ではない」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「両社とも4月契約分から1トン当たり1万円（5〜10%）の引き上げで、造船・建設向けを含む全面値上げとしては2024年以来約2年ぶりです」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「舶用エンジン大手のジャパンエンジンコーポレーション（J-ENG）は、2026年4〜6月期の受注高が104億9,000万円（前年同期比22.9%増）、6月末の受注残高は375億6,000万円（同36.3%増）でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「次世代の脱炭素燃料エンジン（アンモニア・水素）の実証運転に生産ラインの一部を割いた影響で、新造エンジンの売上高は同期40%減の28億円でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「三菱重工、下関造船所に官民で1000億円投資 商船の建造能力25%増」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
-  - 「次世代船舶とは｜官民投資ロードマップの目標1,800万総トン・投資額1.0兆円・政策をやさしく解説｜官民投資ロードマップをやさしく読む」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「2035年に1,800万総トン・約5兆円」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「2034年度までに1.0兆円」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「2034年度までに9.7兆円」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「目標は、次世代船舶の技術をてこに2035年に国内で1,800万総トン（市場規模約5兆円、2024年比倍増）を建造することです」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「官民投資額は2034年度までで1.0兆円、経済波及効果は2034年度までで9.7兆円と想定されています」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「・次世代船舶に係る技術をてこに、我が国において1,800万総トン※（市場規模約５兆円）を建造（2035年）」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「2035年に1,800万総トン（市場規模約5兆円）」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「次世代船舶の官民投資ロードマップは、ゼロエミッション船等の建造技術で世界を主導し、2035年に国内で1,800万総トン（市場規模約5兆円）を建造する計画です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「・次世代船舶に係る技術をてこに、我が国において1,800万総トン（市場規模約５兆円）を建造する（2035年）」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「1,800万総トン（市場規模約5兆円）」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「次世代船舶の技術をてこに、2035年に日本で1,800万総トン（市場規模約5兆円）を建造することが目標です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「投資額1.0兆円・」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「経済波及効果9.7兆円」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
 - 社会（人・担い手）：
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「設計・現場双方での人材不足も重なっています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「①船舶建造体制の強靱化、②造船人材の確保・育成、③脱炭素化等を通じたゲームチェンジ、④安定的な需要の確保、⑤同志国・グローバルサウスとの連携です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「業界紙の分析では、国内各社の船台は2029年ごろまで契約で満杯であり、深刻な人材不足もあって新たな注文を物理的に受け入れる余地がない状態が続いているといわれています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「協力分野は、①日米両国の建造能力拡大、②米国海事産業基盤への投資促進、③経済安全保障上重要な公船・商船の需要明確化、④造船人材育成のための教育・研修、⑤先進的な建造技術・船舶設計の共同開発の5つです」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「受注を受けきれない局面での人材不足という注意点」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「造船業（2023年度）の産業規模は3.0兆円・従業員7.0万人・事業者数約900、舶用工業は0.9兆円・従業員4.6万人・事業者数約1,000という国交省海事局の資料（2025年6月時点）の規模感に対し、人材確保の速度が建造能力の拡大計画に追いつくかどうかが最大の変数です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「1つは、外国人技能者の受け入れ拡大やAI・ロボット導入（ロードマップは2035年までに約50%の建造能力向上、約25%の生産性向上を掲げる）が計画どおり進み、1,800万総トンに接近する展開」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「もう1つは、人材確保のペースが追いつかず、船台や設備は整っても動かす人がいないために建造量が伸び悩む展開です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「どちらに転ぶかは鋼材・エンジン・塗料・ロボット・人材育成といった裾野産業側の対応力にも懸かります」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「【2025年人材特集】【業界研究/造船】技術開発力強化へ 国内企業連携で中韓に対抗|日本海事新聞 電子版」（https://www.jmd.co.jp/article.php?no=303567）
   - 「2025年人材特集】」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「船舶の建造には直接建造に携わる現場作業員に加えて、営業から設計などまで多くの人材が求められるが、足元では人材不足が喫緊の課題となっている」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「さらに、全体的な船舶の需要量・建造量の増加、ゼロエミッション船など次世代船舶の設計開発に人的リソースを割く必要があることも人手不足の原因となっている」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「この実現に向け、報告書ではGX（グリーントランスフォーメーション）、DX（デジタルトランスフォーメーション）、人材確保などに関する取り組みやロードマップ、今後の実施体制を盛り込んでいる」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
-  - 「国内造船の倍増遠く 25年度受注15%減、人手不足救うロボットに活路 - 日本経済新聞」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
-  - 「JMU広瀬社長「造船ロボットで品質も安定へ」 人手不足で導入拡大」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
-  - 「課題は、事業所の小ささ、船価の高さ、人材不足（造船業就労者は約9万人から約7万人へ）、長期・多額の設備投資です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「政策パッケージは、建造体制の強靱化、造船人材の確保・育成、脱炭素化によるゲームチェンジ、需要の確保、同志国・グローバルサウスとの連携の5本柱です」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「原文の政策パッケージでは、「地域未来戦略と連携しながら、瀬戸内や九州を中心とした造船関連産業の集積地域」での建造能力の強靱化や人材の確保・育成を検討すると明記されています」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「造船所がない自治体でも、部品・溶接・塗装などの協力企業や、高校・高専の人材育成で関われる可能性があります」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「（３）設計や現場において人材不足が深刻化（造船業就労者；2019年約９万人→2024年約７万人）」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「・国内生産比率が約８割、地域生産比率９割以上であることに加え、ほぼ全ての部品を国内調達しており、地域の経済・雇用を支えている」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
-  - 「弱みは、事業所の規模が小さいこと、鋼材などの高騰で船価が高いこと、人材不足の3つです」（https://digital-supporter.net/mirai-ai/17invest/jisedai-senpaku.html）
 - 技術（新しい技術・実証）：
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUC103UF0Q6A410C2000000/）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUC2027Z0Q5A120C2000000/）
+  - 「首相官邸が示した令和7年総合経済対策でも、危機管理投資の対象として「AI・半導体、造船、量子、フュージョン、創薬、バイオ、航空、宇宙等」が列記されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「成長17分野の「造船」分野に紐づく主要な製品・技術等は、①次世代船舶（2034年度までで官民投資1.0兆円）、②船舶修繕（2035年度までで0.1兆円）、③LNG運搬船（現在国内建造なし・検討中）の3つです」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「「造船業再生基金」等による機器導入・施設整備、AIを活用した次世代型造船ロボットの研究開発」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「「造船業再生基金」は成果目標を見ながら10年間で合計3,500億円規模を目指すとされ、あわせてAIを活用した次世代型造船ロボットの研究開発に120億円（〜2030年度）、ゼロエミッション船等の生産設備整備支援に約960億円（2025〜2029年度）が計上されています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「今治造船は2026年7月の定例記者会見で、JMUの独自溶接ロボットや自社のAIロボット連携といった生産性向上の取り組みを挙げつつ、「オールジャパンで日本の造船建造量を拡大していく必要がある」と述べています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
+  - 「次世代の脱炭素燃料エンジン（アンモニア・水素）の実証運転に生産ラインの一部を割いた影響で、新造エンジンの売上高は同期40%減の28億円でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「【2025年人材特集】【業界研究/造船】技術開発力強化へ 国内企業連携で中韓に対抗|日本海事新聞 電子版」（https://www.jmd.co.jp/article.php?no=303567）
   - 「技術開発力強化へ 国内企業連携で中韓に対抗」（https://www.jmd.co.jp/article.php?no=303567）
   - 「2030年に次世代船舶の受注量で世界トップシェアを目指す」（https://www.jmd.co.jp/article.php?no=303567）
   - 「さらに、全体的な船舶の需要量・建造量の増加、ゼロエミッション船など次世代船舶の設計開発に人的リソースを割く必要があることも人手不足の原因となっている」（https://www.jmd.co.jp/article.php?no=303567）
   - 「船舶産業の目標として2030年に次世代船舶の受注量で世界トップシェアを確保することを掲げた」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「M&A（合併・買収）を伴う動きは一段落した格好だが、足元では中韓との競争激化を踏まえ、日本造船業の設計力（技術開発力）強化に向け、一部の主要造船などが連携し始めている」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「海運・造船7社連合が共同で取り組む液化CO2輸送船や、新燃料船の標準船型確立に向けた共同開発を加速する」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「国内建造シェアの過半数を占める今治造船・JMU連合と、かつて業界の盟主と呼ばれた三菱重工グループ（三菱造船）を含む連携の動きは、国内の他造船会社の参加も視野に、日本造船全体の技術開発力強化を想定しているとみられる」（https://www.jmd.co.jp/article.php?no=303567）
-  - 「• 次世代船舶に係るコア技術及び周辺舶用機器の開発」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「→世界初の商用アンモニア燃料船が竣工、大型船向け開発も推進」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「経済安全保障推進法に基づく「デジタル技術を用いた高性能次世代船舶開発技術」等開発（120億円）」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「• 2024年７月に船舶産業の変革実現のための検討会において取りまとめられた「我が国海事産業が次世代船舶の」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「我が国産業のカーボンニュートラル実現を見据え、次世代船舶の新たな需要に主眼をおいて、CN貨物の運搬船を」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「※1 国立研究開発法人海上安全技術研究所の協力を得て実施」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
-  - 「輸送船を開発し、2024年9月に、2船型※について、」（https://www.mlit.go.jp/maritime/content/001895998.pdf）
 - 検索結果の抜粋：
+  - 「次世代船舶の開発 | NEDO グリーンイノベーション基金 — Nov 20, 2025 · LNG燃料船のメタンスリップ対策 温室効果の高いメタンの排出量削減のため、LNG燃料エンジンについて、触媒方式・エンジン改良方式のメタンスリップ対策技術を開発し、2026年までにLNG燃料船のメタンスリップ削減率60%以上を実現します。」（https://green-innovation.nedo.go.jp/project/development-next-generation-vessels/）
+  - 「次世代船舶 進捗モニタリング｜2026年7月〜10月 — Oct 20, 2026 · 次世代船舶は、戦略17分野のうち造船分野の「主要な製品・技術等」です。2026年3月の素案で先行して検討が進められ、7月21日に日本成長戦略本部で官民投資ロードマップとして決定されました。」（https://www.marketsupporter-ai.com/reports/next-gen-ship-progress-monitor.html）
+  - 「「次世代船舶の開発」プロジェクト 海運のカーボンニュートラルを取り... — 令和5年5月、J-ENGが2ストロークエンジンとして 世界初のアンモニア燃烧試験開始 令和6年8月、国産エンジンを搭載した世界初の商用アンモニア燃料船(タグボート)が運航開始。」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/industrial_restructuring/pdf/033_03_00.pdf）
   - 「DNV: Alternative-fuel vessel orders rise 57% in 2026 led by ... — Nov 3, 2026 · Overall, DNV’s latest figures indicate that investment in alternative-fuel vessels continues to accelerate, although LNG remains the dominant choice and the development of other fuel pathways is progressing at different speeds.」（https://safety4sea.com/dnv-alternative-fuel-vessel-orders-rise-57-in-2026-led-by-lng/）
   - 「Peer Review of the Japanese Shipbuilding Industry 2026 — From 2020 to 2023, over 35% of completions featured alternative fuels or energy-saving tech. Japan retained a niche in high-tech, environmentally specialised vessels through ongoing investment in automation, modular propulsion, and compliance-driven design.」（https://www.oecd.org/en/publications/peer-review-of-the-japanese-shipbuilding-industry-2026_717ba40f-en/full-report/component-4.html）
   - 「Japan's First Ammonia-Fuelled Car Carriers Set To Cross The ... — 5 days ago · Shipping lines are turning to alternative fuels like ammonia to power large cargo vessels across oceans because batteries are too heavy for long ocean voyages.」（https://www.marineinsight.com/mitsubishi-ammonia-fuel-system-japan-car-carriers-japan-ammonia-fuelled-car-carr/）
@@ -2583,9 +2586,6 @@
   - 「Alternative-Fuel Ship Models 2026: LNG, Methanol & Ammonia ... — Nov 1, 2026 · DNV-related figures reported 119 alternative-fuel vessel orders during the first five months of 2026, with LNG leading the activity. LPG and ethane carriers were also active, while smaller numbers of methanol-, ammonia- and hydrogen-capable vessels continued to enter the orderbook.」（https://marineshipmodels.com/alternative-fuel-ship-models-2026-lng-methanol-ammonia-vessels-in-scale/）
   - 「グリーンイノベーション基金事業「次世代船舶の開発」プロジェクト — 「次世代船舶の開発」プロジェクトには、大きく3つの研究開発項目があります。 1．水素燃料船の開発 目標：水素燃料エンジン、燃料タンク・燃料供給システムを開発し、2030年までに水素燃料船の実証運航を完了」（https://www.mlit.go.jp/maritime/maritime_tk7_000041.html）
   - 「九州大学大学院工学研究院附属次世代造船リサーチセンター（RINGS） –... — 5 days ago · RINGS の詳細を見る → 研究 次世代船舶 Next-Generation Ships 自律運航技術や先進船舶設計の研究を通じて、次世代海上輸送システムの実現を目指します。」（https://rings.kyushu-u.ac.jp/）
-  - 「Alternative-Fuel Ship Models 2026: LNG, Methanol & Ammonia ... — Nov 1, 2026 · New environmental requirements, fuel strategies and propulsion technologies are influencing the vessels being ordered by shipping companies and built by shipyards. In 2026, alternative-fuel vessel ordering remains an important part of the newbuilding market.」（https://marineshipmodels.com/alternative-fuel-ship-models-2026-lng-methanol-ammonia-vessels-in-scale/）
-  - 「造船業再生 基金 、最初の8件で最大3,110億円。 次世代船舶 は ... — 造船業再生 基金 、最初の8件で最大3,110億円。 次世代船舶 は ... note https://note.com > ビジネス > 戦略・組織論」（https://note.com/busintemasamo1/n/n6ff5481c9957）
-  - 「次世代船舶の開発 | NEDO グリーンイノベーション基金 — Nov 20, 2025 · アンモニア燃料エンジン、燃料タンク・燃料供給システムの開発及び舶用アンモニア燃料供給体制の構築により、2028年までのできるだけ早期に商業運航を実現 2026年までにLNG燃料船のメタンスリップ削減率60%以上を実現」（https://green-innovation.nedo.go.jp/project/development-next-generation-vessels/summary/）
 
 ## 船舶修繕（ship repair）
 - 文脈：8 造船 ②船舶修繕
@@ -5098,6 +5098,7 @@
 ## バーティカルAI（vertical AI）
 - 文脈：1 AI・半導体 ③バーティカルAI
 - 痛み・損（深さの印）：
+  - 「：汎用AIには流通業界特有の評価指標（例えば、売上機会損失の最小化）を設定することが難しいため、追加のカスタマイズが必要です」（https://note.com/taca_kobayashi/n/nc2f6045e6306）
   - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
   - 「Agentic AI has the potential to address labor shortages, enabling vertical AI companies to grow larger than previously imagined.」（https://www.wellington.com/en-us/intermediary/insights/the-transformative-power-of-vertical-ai-agents）
   - 「Health care is a complex, high-cost industry drowning in information. Many countries, including the US, face the dual challenges of worsening labor shortages and rising demand from aging populations. By 2030, one in six people will be aged 60 or older.」（https://www.wellington.com/en-us/intermediary/insights/the-transformative-power-of-vertical-ai-agents）
@@ -5112,56 +5113,60 @@
   - 「人手不足倒産、1万3500社が「予備軍」 飲食や介護に急増リスク」（https://www.nikkei.com/article/DGXZQOCD3097Z0Q5A930C2000000/）
   - 「4〜9月の企業倒産4％増、13年ぶり高水準 人手不足理由が過去最多」（https://www.nikkei.com/article/DGXZQOCD3097Z0Q5A930C2000000/）
   - 「1〜8月の人手不足倒産、過去最多の333件 TSR調べ」（https://www.nikkei.com/article/DGXZQOCD3097Z0Q5A930C2000000/）
-  - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOCD3097Z0Q5A930C2000000/）
 - 顧客（金を払う側）：
+  - 「米ベンチャーキャピタルのMenlo Ventures は、米国企業による 2025 年の生成 AI 支出は 370」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「向かっていることから、同社は、企業が長期的なインフラ投資よりも即時の生産性向上を重視」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「これらの結果は、企業の投資対象が基盤モデルに加え、実際の業」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「重点領域を設定し、人材やデータを含めたAI基盤への集中投資と、政府調達や制度改革によ」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「や行政とAIの融合 、AI導入と開発の好循環を進め、世界有数のバーティカルAIの中核拠点と」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「導入により、 民間の技術力向上の機会をつくることが、官民のデジタル化推進の起」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「業務実施環境(GSS) のユーザー拡大、新たなセキュリティ技術の導入・運用等を通じ、高度な」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「同時にそうした製品・サービスの導入を促進して市場を拡大することにより、我が国に」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「大規模に量産可能な国が限られる中で、日」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「海外企業からの調達が拡大する中、自律性確保が急務」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「子通信・ネットワーク技術は、 量子コンピュータによる暗号解読リスクへの対策や次世代 | 準公共分野への導入を通じた国内需要創出、ユースケースの実証とサービスの提供」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「また、USV/UUV等に活用される新技術の早期導入による民生分野への横」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「な装備品量産に資するものであり、安全保障上極めて重要」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
   - 「2026年のAI導入は「検証」から「実行」へ」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
   - 「日米の導入格差から見る日本企業の組織課題とVertical AIの可能性」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日本国内でも特定領域でのAI導入は着実に進んでいるものの、米国企業の8割近く（78%）が実業務でAIを稼働させているのに対し日本国内の導入率は約4割（42.7%）に留まるというデータも出ており、多くの日本企業は目まぐるしく進歩するAIというテクノロジーと、日本特有の意思決定・組織構造のギャップに頭を悩ませているのではないでしょうか」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「本記事では、Plug and Play Japanで新たに設立される「AI Center of Excellence」の桂本 昌輝とともに、日米に共通する課題意識、日本企業の既存の組織構造の難しさ、そして「SaaSの死」の先に広がる「Vertical AI」の勝機まで、現在の日本企業のAI活用の現在地点とこれからについて考察します」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日本国内でも特定領域でのAI導入は着実に進んでいるものの、米国企業の8割近く（78%）が実業務でAIを稼働させているのに対し日本国内の導入率は約4割（42.7%）に留まるというデータも出ており」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「、多くの日本企業は目まぐるしく進歩するAIというテクノロジーと、日本特有の意思決定・組織構造のギャップに頭を悩ませているのではないでしょうか」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「1. グローバルと日本企業のAI活用の現在地：「PoC」から「結果」を求めるフェーズへ」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「── 米国などの諸外国と比較したときに、日本企業のAI活用の現状をどう見ていますか？」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「米国が日本と比べてAI活用が圧倒的に進んでいるかというと、MicrosoftやGoogleなど一部の先行している企業を除けば、本質的な課題は日本と大きく変わらない印象を持っています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日本のAI導入では「PoC止まり」のプロジェクトの多さが取り沙汰されますが、米国でも「PoCで止まる」という言葉を使っていないだけで、劇的な効果が出せている企業ばかりではありません」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「彼らは導入を着実に進めており、効果が出ている案件が徐々に現れています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「米国でもモルガン・スタンレーなどがAI導入において先行しており、金融領域がフロントランナーである点は共通しています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「── なぜ金融領域でAI導入が進みやすいのでしょうか？」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「金融業界のリサーチ業務や分析業務といったホワイトカラー的な労働は現在のLLMが得意とする領域で、そういった知的労働比率が高ければ高いほどAI導入後に業務効率化などの効果を得やすいです」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「逆に、物流、小売、製造など利益率が低く、数でビジネスを伸ばしていく業界は、フィジカルな業務が多いだけでなく、初期の巨額な投資に対してROI（投資対効果）を示しにくいためAI導入が進みづらい側面があります」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
 - 顧客の顧客（発注元が求めること）：
+  - 「端末やネットワーク、クラウドやAIの基盤、基幹情報システム、認証基盤等の政府・」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「すべく、 次期単通路機では仕様設計・認証等への参画に向けた技術実証や開発・量産体」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「との国際共同開発のための投資や認証取得能力の向上等により、 サプライチェーンの強」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「民防の需要に向けた国内量産体制の構築や、認証取得能力の向上、AIなどソフトウェアの」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「要素技術開発やサプライヤー育成は、安全保障上も重要な航空機産業 | た投資、認証取得能力の向上等により、国内外において短距離路線へのニーズが高い市」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「心に素材製造プロセスの脱炭素化要請が高まる中で、世界に先駆けたグ」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「また、脱炭素電力・水素・」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「造プロセスの脱炭素化要請が高まる中、製造工程の脱炭素化やリサイクル」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「安全保障や脱炭素の観点で重要な製品の初期需要創出の取組等を促進することに」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「ちなみに、動画生成AIについては中国のAIが先に進んでいることはアメリカのメディアでも語られていまして、中国のAIの優位性は、「データの規模、垂直統合、政府支援、攻撃的な価格設定、そして世界でもっとも要求水準の高い視聴者市場のひとつとなった巨大な国内市場」にあるとしていますが、ここでいう国内市場は、縦型のショートドラマのマーケットです」（https://uhuru.co.jp/library/articles/dialogue-wakabayashi-sakamoto-part2/）
   - 「ランサム被害の大崎電気工業、出荷停止続く 多要素認証の隙突かれた可能性」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
   - 「論点3. AX社会実装の加速 ①ハーネス、②ID認証、③ガードレール、④⑭権限管理、⑤評価、(⑥監」（https://www8.cao.go.jp/cstp/ai/ai_expert_panel/7kai/shiryo1.pdf）
   - 「海外勢の強さが目立った長期脱炭素電源「蓄電池」オークション」（https://infrabiz.co.jp/7378/）
   - 「なお、この記事は2026年11月19日時点の情報で、金額はすべて各省庁が財務省に出した希望額（概算要求）です」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
   - 「いずれも概算要求の段階で、対象や条件は公募要領で確定します」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「概算要求とは、各省庁が財務省に出す来年度の希望額で、年末にかけての調整で内容が変わりうる段階の数字です」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「令和9年度のAI関連予算の要求額は2兆9,392億円（ほかに金額を示さない「事項要求」が26件）で、2026年9月18日に内閣府が公表しました」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「AIを導入するときの中心は、省力化・デジタル化・AI投資補助金（要求額3,746億円、新規）です」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「令和9年度の概算要求では、「省力化・デジタル化・AI投資補助金」（3,746億円、新規）が、AIの活用、ITツール、省力化設備の導入を一体的に支援」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「令和9年度の概算要求では、中小機構への運営費交付金に6,980億円（令和8年度当初188億円、令和7年度補正3,400億円）」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「建設・インフラや物流は国土交通省（インフラ分野のDXアクションプランの推進に438億円）、創薬・医療は厚生労働省（AI for Healthに約153億円＋事項要求）、大学や高専との連携は文部科学省（AI for Scienceに3,789億円）にも、関連の予算があります」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「概算要求の資料には、書類づくりにAIを使ってよいかは書かれていません」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「内閣府「令和9年度AI関連予算要求について」（2026年9月18日公表）」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「経済産業省「令和9年度 経済産業省関係 概算要求等概要」」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
-  - 「経済産業省・中小企業庁「令和9年度 中小企業・小規模事業者関係 概算要求等ポイント」」（https://note.com/tenjo_kanazawa/n/n8e68ce6e75c2）
 - 顧客の競合（奪いに来る側）：
+  - 「世界自動車販売シェア約2596、 多様な走行環境車両製造技術等を活かし、E2E(認識から経」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「行で進め世界自動運転販売シェア確保を目指す」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「即応した研究開発や国内での実装・ユースケース創出を進め、北米市場でのシェア」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「我が国では、規模の経済を背景にした海外事業者にサプライチェーンや | を進めることにより、一定の世界シェア確保を背景とした強共なサプライチェーン構築」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「鉄の市場は2050年に約5億トンまで拡大するポテンシャルがあり、欧州を中」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「アルミニウムやレアメタルを中心に、欧州をはじめとし需要サイドでも素材製」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「の感染症対応医薬品の海外展開により、一定の世界シェア獲得が見込まれる」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「ホンダ、インド生産のEV「アルファ」発売 LFP電池はCATLのインドネシア産」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
+  - 「アーチオン小木曽CTO「丸かぶり」を強みに、マルチパスウェイで中国勢に挑む」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
+  - 「韓国・現代建設、作業員の退勤後にロボットが資材運搬…ソウルの現場で実証」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
+  - 「今回の調査では、米国トップVC4社（」（https://blog.allstarsaas.com/posts/ai-lab-01）
   - 「日本国内でも特定領域でのAI導入は着実に進んでいるものの、米国企業の8割近く（78%）が実業務でAIを稼働させているのに対し日本国内の導入率は約4割（42.7%）に留まるというデータも出ており、多くの日本企業は目まぐるしく進歩するAIというテクノロジーと、日本特有の意思決定・組織構造のギャップに頭を悩ませているのではないでしょうか」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
   - 「日本国内でも特定領域でのAI導入は着実に進んでいるものの、米国企業の8割近く（78%）が実業務でAIを稼働させているのに対し日本国内の導入率は約4割（42.7%）に留まるというデータも出ており」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
   - 「── 米国などの諸外国と比較したときに、日本企業のAI活用の現状をどう見ていますか？」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
   - 「米国が日本と比べてAI活用が圧倒的に進んでいるかというと、MicrosoftやGoogleなど一部の先行している企業を除けば、本質的な課題は日本と大きく変わらない印象を持っています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日本のAI導入では「PoC止まり」のプロジェクトの多さが取り沙汰されますが、米国でも「PoCで止まる」という言葉を使っていないだけで、劇的な効果が出せている企業ばかりではありません」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「米国でもモルガン・スタンレーなどがAI導入において先行しており、金融領域がフロントランナーである点は共通しています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「によれば、米国企業の78%がすでに少なくとも1つのAIツールを実業務で稼働させています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「電池パックのフタは車の床、中国EV「B05」を分解 コスパの源泉に迫る」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「スペースXを猛追する中国ニュースペース、3750件の特許で見る開発の布陣」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「AD/ADASで攻勢かけるヴァレオ、欧州品質と中国スピードを融合」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「27年の中国自動車「10大技術」、全固体電池にブレークスルー E2Eは外れる」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「アステモが見せた「軽い」自動運転技術、中国勢と一線を画す現実路線」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「米国で建設中のトンネル崩落、裏込め注入不足が主因か 訴訟にも発展」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「Plug and Play Japan、Mighty NetおよびINNOPAD TAIPEIと連携し、台湾におけるアクセラレータープログラムを開始」（https://japan.plugandplaytechcenter.com/vertical/ai-coe）
 - 自社の競合（商社・代理店・仲介）：
+  - 「自律行動型AI(Agentic ADの浸透やAlを軸とした経営改革により、」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「平日ITサポート「Nice Touch One」の取り扱い（総代理店契約）スタート」（https://www.vertical.co.jp/about/）
+  - 「ありていに言いますとコンサルタントや調査会社、広告代理店のような職種ですが、これは、必ずしもこうした職種の思考様式が特殊だということではなく、歴史的に言って、こうした仕事が登場したことを、労働の機械化の歴史のなかに置くことができると考えられるからです」（https://uhuru.co.jp/library/articles/dialogue-wakabayashi-sakamoto-part2/）
+  - 「同社は日本では現地代理店と連携し、主力製品「」（https://36kr.jp/491800/）
+  - 「加えて、エージェント型A 1 (Agentic Al) の出現でA 1 が業務全体を」（https://www8.cao.go.jp/cstp///ai/ai_hq/5kai/shiryo2_2.pdf）
   - 「a-commerceはEC事業者向けにB to Bで提供されるマルチAI Agent用ソフトウェア及び関連ハードウェアの総称です」（https://about.avatarin.com/info-news/news-release/9863/）
   - 「Free Agentforce Coworker Puts Pressure on HubSpot and Zoho」（https://futurumgroup.com/insights/scsk-bets-on-vertical-ai-agents-to-crack-japans-real-estate-market/）
   - 「Keith Kirkpatrick, VP, Research at Futurum, shares his insights on Salesforce adding Agentforce Coworker to Starter and Pro Suites at no added cost and what it means for HubSpot, Zoho,...」（https://futurumgroup.com/insights/scsk-bets-on-vertical-ai-agents-to-crack-japans-real-estate-market/）
@@ -5172,12 +5177,14 @@
   - 「では、Agentforceが定型の問い合わせに応じ、担当者の対応が必要な案件ではチケットを作成し、それまでのやり取りを要約して渡しています」（https://www.ai-agent-x.com/media/vertical-ai-toha/）
   - 「※ 株式売買手数料に1約定ごとのプランがないので、1日定額制プランを掲載」（https://diamond.jp/zai/articles/-/1070254）
   - 「◆【松井証券のおすすめポイントは？】1日50万円以下の株取引は手数料0円（無料）！ その他の無料サービスと個性派投資情報も紹介」（https://diamond.jp/zai/articles/-/1070254）
-  - 「信用取引の売買手数料は無料で、信用金利も低めに抑えられており、信用取引を多用するアクティブトレーダーにおすすめだ」（https://diamond.jp/zai/articles/-/1070254）
-  - 「AIエージェント全体への期待と可能性は、いま「バーティカルAIエージェント（Vertical AI Agents）」へと集約されつつあります」（https://www.makinarocks.ai/ja/blog/%E7%94%A3%E6%A5%AD%E3%82%92%E7%90%86%E8%A7%A3%E3%81%97%E3%80%81%E4%BC%81%E6%A5%AD%E3%82%92%E5%A4%89%E9%9D%A9%E3%81%99%E3%82%8B%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABai%E3%82%A8%E3%83%BC/）
-  - 「Compound AI Systemの下では、多数のVector DB、API、AIモデル、AIエージェント、そしてAgentic Systemが相互に連携しながら課題解決を行います」（https://www.makinarocks.ai/ja/blog/%E7%94%A3%E6%A5%AD%E3%82%92%E7%90%86%E8%A7%A3%E3%81%97%E3%80%81%E4%BC%81%E6%A5%AD%E3%82%92%E5%A4%89%E9%9D%A9%E3%81%99%E3%82%8B%E3%83%90%E3%83%BC%E3%83%86%E3%82%A3%E3%82%AB%E3%83%ABai%E3%82%A8%E3%83%BC/）
-  - 「NIST, AI Agent Standards Initiative, 2026.」（https://note.com/legit_cobra5046/n/nc63e9514cd5c）
-  - 「NIST NCCoE, Accelerating the Adoption of Software and Artificial Intelligence Agent Identity and Authorization, 2026.」（https://note.com/legit_cobra5046/n/nc63e9514cd5c）
 - 政治（法・予算・規制）：
+  - 「・ 各戦略分野において、①国内の経済安全保障等の様々なリスク低減の必要性、②海外市場の獲得可能性、③関係技術の革新性等の観点から、官民投資を優先的に支援すること」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「する能力の確保が急務であり、経済安全保障上も重要」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「重点領域を設定し、人材やデータを含めたAI基盤への集中投資と、政府調達や制度改革によ」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「産業競争力や経済安全保障に係るデータを他国のブラッ」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「端末やネットワーク、クラウドやAIの基盤、基幹情報システム、認証基盤等の政府・」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「国産クラウド、SaaSへの初期需要の提供、生成Al・AIエージェントの徹底活用や、政府共通の」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「盤の国内供給は、経済成長・経済安全保障の双方の観点から重要」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
   - 「しかし、解雇規制がある日本ではAIで業務を効率化したからといって容易に人を解雇できないので、これをAI導入の効果とするのは本質的ではありません」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
   - 「刷新控えた大臣認定申請システムに不正アクセス、個人情報含む24件が漏洩」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
   - 「医療、金融、法律、製造業など、特定の産業向けに開発されるAIが代表例です」（https://mono-prism.jp/what-is-verticalai/）
@@ -5186,62 +5193,58 @@
   - 「本稿では、政府資料に明記された方針と、今後具体化される政策を分けて整理する」（https://note.com/kagawatomo/n/n8e833f87f11c）
   - 「AIを前提として、行政、産業、組織、意思決定、業務、雇用、教育、規制、社会制度を根底から組み直す「AIトランスフォーメーション」を意味する」（https://note.com/kagawatomo/n/n8e833f87f11c）
   - 「そして、この国内政策とほぼ並行して、日本政府はフランス、インド、ASEAN、中央アジア、アフリカをはじめとする国々とのAI協力を拡大し始めている」（https://note.com/kagawatomo/n/n8e833f87f11c）
-  - 「産業政策、行政改革、経済安全保障、外交、安全保障、教育、エネルギー政策をAIによって統合する国家改造計画」（https://note.com/kagawatomo/n/n8e833f87f11c）
-  - 「しかし三層を重ねると、国内需要を政府が作り、国内の現場データと製造力でAIを育て、同志国との供給網と海外市場へ展開する、一つの産業循環が見えてくる」（https://note.com/kagawatomo/n/n8e833f87f11c）
-  - 「政府が最初の巨大ユーザーになる「行政AX」」（https://note.com/kagawatomo/n/n8e833f87f11c）
-  - 「→ 第7期科学技術・イノベーション基本計画（5年計画、2026年3月閣議決定）」（https://note.com/kagawatomo/n/n8e833f87f11c）
-  - 「日本成長戦略本部は成長投資と産業政策、CSTIは科学技術政策、人工知能戦略本部はAI法に基づくAI政策を担い、重なる分野を政府内で調整する関係である」（https://note.com/kagawatomo/n/n8e833f87f11c）
-  - 「本稿では、政府の政策目標と外部市場予測を混同しないため、単一の数字を確定的な国内市場規模として採用しない」（https://note.com/kagawatomo/n/n8e833f87f11c）
-  - 「政府が示した第2期計画案は、AI政策を次の四つの基本方針で整理している」（https://note.com/kagawatomo/n/n8e833f87f11c）
 - 経済（規模・価格・為替）：
-  - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発 Stripeは1兆円買収」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「クボタは4年延期で投資額は2倍超に、調査で判明した大規模開発の難しさ」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「評価額$3B（約4,500億円）でSequoia Capitalなどから大型調達を発表」（https://blog.allstarsaas.com/posts/ai-lab-01）
-  - 「同戦略では、「成長投資」と「危機管理投資」を柱として17の戦略分野を定め、2040年度までに累計370兆円超の官民投資を目指しています」（https://money-bu-jpx.com/news/article071262/）
-  - 「政府はこうした変革を後押しするため、AI・半導体分野を成長戦略の重点領域に位置付けており、同分野における2040年度までの官民投資額は累計101.6兆円を想定しており、全体の約3割に達する見通しです」（https://money-bu-jpx.com/news/article071262/）
-  - 「政府も同分野の育成を重点政策のひとつに掲げており、日本成長戦略では2040年度までにバーティカルAIへ累計23.1兆円の官民投資、経済波及効果222兆円を想定しています」（https://money-bu-jpx.com/news/article071262/）
-  - 「政府は2030年における世界のバーティカルAIの市場規模を33兆円程度と見込み、そのうち少なくとも5兆円以上の市場を日本が獲得する目標を掲げています」（https://money-bu-jpx.com/news/article071262/）
-  - 「日本成長戦略では2040年度までに累計10.5兆円の官民投資、経済波及効果は144兆円を想定しており、2040年に米中に並ぶ第三極として世界のフィジカルAI市場で3割強のシェア獲得を目指すとしています」（https://money-bu-jpx.com/news/article071262/）
-  - 「日本成長戦略17分野、62製品・技術の投資額、経済波及効果、目標一覧 - InfraBiz -インフラビズ-」（https://infrabiz.co.jp/7378/）
-  - 「日本成長戦略17分野、62製品・技術の投資額、経済波及効果、目標一覧」（https://infrabiz.co.jp/7378/）
-  - 「政府は2026年7月に日本成長戦略を閣議決定し、AI・半導体や量子、情報通信、航空・宇宙、防衛産業など戦略17分野（62主要製品・技術等）を対象に40年度までに官民累計370兆円超の投資（危機管理投資、成長投資）を実行する方針を示した」（https://infrabiz.co.jp/7378/）
-  - 「・2030年に世界のバーティカルAI市場33兆円として、内外で少なくとも5兆円の獲得を目指す」（https://digital-supporter.net/mirai-ai/17invest/vertical-ai.html）
-  - 「政府は日本成長戦略で、バーティカルAIの国内の市場が2030年に約3兆円になるという予測もあるとしたうえで、世界のバーティカルAIの市場のうち5兆円以上を2030年に獲得する目標を掲げた」（https://harch.jp/ai/glossary/vertical-ai）
-  - 「2040年度までのバーティカルAIへの官民の投資額は、人工知能基本計画の注で23.1兆円と想定されている」（https://harch.jp/ai/glossary/vertical-ai）
-  - 「令和9年度（2027年度）の概算要求では、AXを実現するためにバーティカルAIの導入と開発・利用を進める新しい事業に、内閣府が約1,009億円を求めた」（https://harch.jp/ai/glossary/vertical-ai）
+  - 「ス等の多用途ロボットを中心に市場が拡大(2040年に約60兆円)」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「2030年のバーティカルAIの国内市場は約3兆円」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「データ・AL利活用を支える基盤であり、 国内で足元4兆円規模・年2096超で拡大を続」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「で50兆円規模に及ぶ医療提供体制全体の効率化・質向上の観点からも重要」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「年に約53兆円予測)」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「界市場は現時点の5.000億円程度から2030年には7.500億円規模に成長する見込み」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「年成長率2096以上で急拡大を続け、2040年に世界で最大約5兆円規模になることが見 | 我が国が強みを持つ量子暗号通信(QKD)やオール光ネットワーク(APN)における技」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「③量子センシング 1.5兆円に拡大する見込み」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「2030年には世界の機体市場は1.5兆円に」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「通信・観測・測位・安全保障等で宇宙利用が進み、2030年代には約150兆円の市 | 基幹ロケット等の信頼性を向上させながら、打上げ実績を早期に蓄積し、高頻度打上げに」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「2040年に世界の月面市場は年2.5兆円、低軌道市場は年3兆円程度の見込みであ」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「は1.5兆円を超える市場に」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「素材・食品・エネルギー等の新たな製法として、2030-40年には約165兆円の経」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「中国AI「MiniMax」、2カ月で株価が6倍に暴騰 「OpenClaw」旋風で時価総額7.6兆円へ」（https://36kr.jp/491800/）
+  - 「細胞の反応をAIで予測 中国・無界進化、「仮想細胞」開発で約24億円調達」（https://36kr.jp/491800/）
 - 社会（人・担い手）：
-  - 「、社員のリスキリングを行い、より一層企業の生産性を向上させたり、新しい事業を生み出せるような人材を育てたりということも非常に重要になってきています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「電気・配管工事の技能者不足が顕著、DC特需で一般建築にしわ寄せも」（https://xtech.nikkei.com/atcl/nxt/keyword/18/00002/081700324/）
-  - 「AIを経営や事業に取り込むためには、技術導入だけでなく、組織や人材を含めた変革が求められます」（https://japan.plugandplaytechcenter.com/vertical/ai-coe）
-  - 「AIスタートアップとの協業や人材・組織変革まで、AIを起点とした事業成長を支援します」（https://japan.plugandplaytechcenter.com/vertical/ai-coe）
-  - 「最新AIトレンドの学習やDX人材の育成、社内起業プログラムなどを通じ、AIを活用できる人材と組織づくり・文化醸成を支援し、継続的な事業成長へとつなげるための「変革の担い手」を育成します」（https://japan.plugandplaytechcenter.com/vertical/ai-coe）
-  - 「人員や外注（BPO）が担ってきた業務プロセスを自動化することで、人材やリソースをより付加価値の高い業務へ集中させることが可能になります」（https://blog.allstarsaas.com/posts/ai-lab-01）
-  - 「AIエージェントは24時間365日稼働可能で、多言語対応、即時応答が可能であり、人材の採用・研修・維持の負荷を軽減できます」（https://blog.allstarsaas.com/posts/ai-lab-01）
-  - 「かに、 人手不足問題の緩和と成長戦略の実現を図ってください」（https://www8.cao.go.jp/cstp/ai/ai_expert_panel/7kai/shiryo1.pdf）
-  - 「製造業界において、労働人口の減少に伴う人手不足と業務の属人化は深刻な経営課題です」（https://www.interfactory.co.jp/topics_detail.html?info_id=4467）
-  - 「人手不足の中でも売上・利益を伸ばしていくための現実的なアプローチと、自社に最適な着手点のヒントをぜひお持ち帰りください」（https://www.interfactory.co.jp/topics_detail.html?info_id=4467）
-  - 「一方で、その担い手はいま退職期にあるケースが多いのが実情です」（https://www.interfactory.co.jp/topics_detail.html?info_id=4467）
-  - 「人手不足への対応としてAIやデジタルツールへの期待が高まる一方、「自社のどの業務に使えるのか分からない」「何から手をつければよいか決められない」という企業も少なくありません」（https://www.interfactory.co.jp/topics_detail.html?info_id=4467）
-  - 「規制緩和・中小企業補助金・AI実装人材創出による導入促進、政府による率先導入、AISI等を通じた安全性・セキュリティ評価機能を構築すべき機能としています」（https://digital-supporter.net/mirai-ai/17invest/vertical-ai.html）
-  - 「製造の領域の節では、現場の工程や品質の保証を理解したうえでAIで解く課題を決め、実装して運用まで受け持つ人材の不足が課題に挙がっている」（https://harch.jp/ai/glossary/vertical-ai）
-  - 「自社主導の実装は、自社データ や業務知識を反映しやすいが、AI 開発人材や継続」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「重点領域を設定し、人材やデータを含めたAI基盤への集中投資と、政府調達や制度改革によ」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「進エコシンステムの確立、人材育成の推進を図る」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「また、通信機器・関連産業について、研究開発投資、人材育成等によって」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「開発のサプライチェーンや人材等は防衛産業とのシナジー効果も高く、安全保障」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「朝化や人材の育成と併せて、自律的に発展可能な国内技術基盤を確立する」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「等による自動化・省人化等) 、総合的な人材確保・育成を進めるとともに、日本の外航船の主要航路」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「基礎研究力や高品質な治験の強みを活かし、実用化を担う人材の育成・流動性向上」（https://www5.cao.go.jp/keizai-shimon/kaigi/minutes/2026/0624_shiryo02.pdf）
+  - 「日本国内のA I 開発力の強化 データセット創出、 内外トップ人材確保、 モデル開発高度化、 評価基盤・テストベッド整備」（https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_20260714.pdf）
+  - 「A I を前提とした産業構造・雇用環境の構築 中小企業、地方含むA X 推進 (取組可視化等) 、雇用への影響を調査研究」（https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_20260714.pdf）
+  - 「A IT 時代の人材の育成・確保 A { 実装人材育成・確保、 全ての国民のA 1 に関するリテラシー向上、リ・スキリング支援」（https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_20260714.pdf）
+  - 「・ 計算資源、電力、 人材、データ、 制御・管理や制度・政策まで、総体としてのA 1 実装能力強化が必要」（https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_20260714.pdf）
+  - 「> 信頼性確保にも留意しつつ、 トップ人材を含めたA 1 研究者・開発者を確保、A 1 駆動型の」（https://www8.cao.go.jp/cstp/ai/ai_plan/aiplan_g_20260714.pdf）
+  - 「● あらゆる業種の土日祝および平日の人材不足の解決」（https://www.vertical.co.jp/about/）
+  - 「一方で制作コストの上昇やクリエイター人材不足は深刻な課題となっている」（https://36kr.jp/491800/）
+  - 「」を掲げ、プレシード・シード期のスタートアップを中心に、日本発の起業家がグローバル市場へ挑戦するための資金、ネットワーク、人材、戦略支援を提供している」（https://36kr.jp/491800/）
 - 技術（新しい技術・実証）：
-  - 「2026年のAI導入は「検証」から「実行」へ」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日米の導入格差から見る日本企業の組織課題とVertical AIの可能性」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「2026年、生成AIは「可能性を模索する」フェーズから、明確な「実行と結果」が問われるフェーズへと移行しつつあります」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日本国内でも特定領域でのAI導入は着実に進んでいるものの、米国企業の8割近く（78%）が実業務でAIを稼働させているのに対し日本国内の導入率は約4割（42.7%）に留まるというデータも出ており、多くの日本企業は目まぐるしく進歩するAIというテクノロジーと、日本特有の意思決定・組織構造のギャップに頭を悩ませているのではないでしょうか」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「本記事では、Plug and Play Japanで新たに設立される「AI Center of Excellence」の桂本 昌輝とともに、日米に共通する課題意識、日本企業の既存の組織構造の難しさ、そして「SaaSの死」の先に広がる「Vertical AI」の勝機まで、現在の日本企業のAI活用の現在地点とこれからについて考察します」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日本国内でも特定領域でのAI導入は着実に進んでいるものの、米国企業の8割近く（78%）が実業務でAIを稼働させているのに対し日本国内の導入率は約4割（42.7%）に留まるというデータも出ており」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「、多くの日本企業は目まぐるしく進歩するAIというテクノロジーと、日本特有の意思決定・組織構造のギャップに頭を悩ませているのではないでしょうか」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「1. グローバルと日本企業のAI活用の現在地：「PoC」から「結果」を求めるフェーズへ」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「── 米国などの諸外国と比較したときに、日本企業のAI活用の現状をどう見ていますか？」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「米国が日本と比べてAI活用が圧倒的に進んでいるかというと、MicrosoftやGoogleなど一部の先行している企業を除けば、本質的な課題は日本と大きく変わらない印象を持っています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「日本のAI導入では「PoC止まり」のプロジェクトの多さが取り沙汰されますが、米国でも「PoCで止まる」という言葉を使っていないだけで、劇的な効果が出せている企業ばかりではありません」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「そのような中、日本国内でAI活用が先行しているのは金融領域です」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「米国でもモルガン・スタンレーなどがAI導入において先行しており、金融領域がフロントランナーである点は共通しています」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「── なぜ金融領域でAI導入が進みやすいのでしょうか？」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
-  - 「金融業界のリサーチ業務や分析業務といったホワイトカラー的な労働は現在のLLMが得意とする領域で、そういった知的労働比率が高ければ高いほどAI導入後に業務効率化などの効果を得やすいです」（https://japan.plugandplaytechcenter.com/insight/05-21-ai-coe-launch-interview）
+  - 「AI アナリティックリサーチ室 主任研究員 He RB」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「生成AI をめぐる競争の焦点は、汎用的な基盤モデルの性能向上に加え、AI を特定の産」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「形態は、業界特化モデル、業務特化 AI アプリ、バーティカル AI エージェントなど多」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「米国ではバーティカル AI への企業支出が増加しており、事例からは、日常」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「自社主導の実装は、自社データ や業務知識を反映しやすいが、AI 開発人材や継続」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「する業務慣行などの面で、バーティカル AI の導入に適している」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「生成 AT をめぐる競争の焦点は、汎用的な基盤モデルの性能向上に加え、AI を特定の産業や」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「専門知識を活用する「バーティカル AI」である」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「法務や医療などの分野では、バーティカル AI」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「日本の勝ち筋の追求に向けた重点分野の 1つとしてバーティカル AI を挙げ、その開発や活用を」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「本稿では、バーティカル AI の定義と市場の現在地を整理した上で、その普及を左右する条件」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「バーティカル AI とは、幅広い用途に利用できる汎用 AI に対し、業界固有のデータで専門知」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「具体的には、特定分野の知識を強化した AI モデル (業界特化モデル) 、契約審査や診療記録」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「ルールに基づき、複数の作業を自律的に進める AL エージェント (バーティカル AI エージェン」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
+  - 「これらは相互に排他的な分類ではなく、バーティカル AI を実現する」（https://www.dir.co.jp/report/research/economics/japan/20260930_026094.pdf）
 - 検索結果の抜粋：
+  - 「2026 年のVertical AI を3層で整理する # AI ガバナンス - Qiita — 2026 年のVertical AI を3層で整理する # AI ガバナンス - Qiita Qiita https://qiita.com > AIガバナンス」（https://qiita.com/GhostDriftResearch/items/82cca2d3813d2a284743）
+  - 「バーティカルAI 領域別戦略 中間とりまとめ — バーティカルAI 領域別戦略 中間とりまとめ 内閣府ホームページ PDF https://www8.cao.go.jp > ai > ai_hq > shiryo2_2」（https://www8.cao.go.jp/cstp///ai/ai_hq/5kai/shiryo2_2.pdf）
+  - 「vertical AI sold through someone else's 50000 customers — vertical AI sold through someone else's 50000 customers provenstartups.com https://provenstartups.com > projects」（https://provenstartups.com/projects/japan-ai-vertical-ai-distributor-channel）
   - 「業界特化型「Vertical AI SaaS」の本格提供を 開始 。初期費用0 ... — 業界特化型「Vertical AI SaaS」の本格提供を 開始 。初期費用0 ... 株式会社AITECH https://aitech-japan.co.jp > bizsearch > products」（https://aitech-japan.co.jp/bizsearch/products/3075374000005）
   - 「「 バーティカルAI 領域別戦略」から読み解く、2030年に向け ... — 「 バーティカルAI 領域別戦略」から読み解く、2030年に向け ... NewsPicks https://newspicks.com > ... > デジタル政策と未来社会」（https://newspicks.com/news/17139933/body/）
   - 「今こそ バーティカルAI 参入の時期世界と戦うためのインフラと ... — 今こそ バーティカルAI 参入の時期世界と戦うためのインフラと ... 日経BP Special https://special.nikkeibp.co.jp > ONB > genai0220 > optage」（https://special.nikkeibp.co.jp/atclh/ONB/26/genai0220/optage/）
@@ -5254,13 +5257,18 @@
   - 「バーティカルAI とは？ホリゾンタルAIとの違いと政府19領域 — バーティカルAI とは？ホリゾンタルAIとの違いと政府19領域 株式会社一創 https://www.issoh.co.jp > コラム > AI」（https://www.issoh.co.jp/column/details/13980/）
   - 「Vertical AI Agents Transform Japan Real Estate — Sep 18, 2026 · SCSK unveiled its Real Estate Industry AI Agent Set on September 18, 2026, delivering pre-built, vertically packaged AI solutions for sales brokerage, rental management, and leasing workflows across 50+ enterprise clients.」（https://futurumgroup.com/insights/scsk-bets-on-vertical-ai-agents-to-crack-japans-real-estate-market/）
   - 「ANDPAD Named to "NextGen Tech 30 2026" as One of Asia's 30 ... — 2 days ago · ANDPAD Inc. (headquartered in Minato City, Tokyo; hereinafter "ANDPAD"), operator of the construction vertical AI "ANDPAD," has been recognized as one of Asia's 30 leading growth companies in the ...」（https://finance.yahoo.com/technology/ai/articles/andpad-named-nextgen-tech-30-050000012.html?fr=sycsrp_catchall）
-  - 「Japanese AI Startups to Watch - AI Market Watch — 1 day ago · Track Japanese AI startups across robotics, productivity, healthcare, enterprise software, and vertical AI applications. AI Market Watch tracks 182 comp...」（https://www.ai-market-watch.com/markets/japan-ai-startups）
-  - 「フィジカルAI・ バーティカルAI とは（ 日本 成長戦略 全文と解説） — フィジカルAI・ バーティカルAI とは（ 日本 成長戦略 全文と解説） 日本DX地域創生応援団 https://digital-supporter.net > seichou17 > ai-handoutai」（https://digital-supporter.net/mirai-ai/seichou17/ai-handoutai.html）
-  - 「AI・半導体｜フィジカルAI・バーティカルAIとは（日本成長戦略 全文と... — Oct 3, 2026 · AI・半導体分野の主要な製品・技術等は、フィジカルAI（特にAIロボット）、フィジカル・インテリジェント・システムの中核を担う半導体、バーティカルAI（領域特化型AI）の3つです。」（https://digital-supporter.net/mirai-ai/seichou17/ai-handoutai.html）
 
 ## 造船の受注残と人手不足（一次）（shipbuilding order backlog labor shortage Japan）
 - 文脈：8 造船 ④受注残と人手
 - 痛み・損（深さの印）：
+  - 「日本造船業の新造船受注残、2992万トンで3.5年分 | 造船・舶用 | ニュース | 海事プレスONLINE」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「日本造船業の新造船受注残、2992万トンで3.5年分」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「日本造船業の新造船受注残、2981万総トンに減少 | 造船・舶用 | ニュース | 海事プレスONLINE」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
+  - 「日本造船業の新造船受注残、2981万総トンに減少」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
+  - 「日本造船業の新造船受注残、3.3年分の2991万トン | 造船・舶用 | ニュース | 海事プレスONLINE」（https://www.kaijipress.com/news/shipbuilding/2026/08/203659/）
+  - 「日本造船業の新造船受注残、3.3年分の2991万トン」（https://www.kaijipress.com/news/shipbuilding/2026/08/203659/）
+  - 「日本造船業の新造船受注残、2936万トンに減少 | 造船・舶用 | ニュース | 海事プレスONLINE」（https://www.kaijipress.com/news/shipbuilding/2026/02/199237/）
+  - 「日本造船業の新造船受注残、2936万トンに減少」（https://www.kaijipress.com/news/shipbuilding/2026/02/199237/）
   - 「LPG運搬船の受注残は10隻」（https://zosenblog.com/zosenshoraisei2026/）
   - 「新造船の受注残は4,221億円」（https://zosenblog.com/zosenshoraisei2026/）
   - 「：川崎重工の受注残が10隻と高水準」（https://zosenblog.com/zosenshoraisei2026/）
@@ -5268,68 +5276,75 @@
   - 「深読み解説｜造船・舶用の上期決算 第2弾──名村は受注残9%増でも株価下落、川重の船舶は新造受注ゼロ、舶用エンジンは「アフター」が稼ぐ」（https://zosenblog.com/zosen-hitode-fukayomi/）
   - 「名村造船所は受注残9%増でも株価下落、川崎重工業の船舶は上期の新造受注ゼロ、ジャパンエンジンは修理・部品が売上の6割」（https://zosenblog.com/zosen-hitode-fukayomi/）
   - 「商船の更新需要、防衛主導の調達、規制適合に向けた推進システム投資により、受注残はより高仕様の船舶へと移行している」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「こうした参入障壁により、海軍向け受注残は収益の見通しを立てるうえで特に重要となる」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「熟練労働者の不足により、予測期間の中盤まで技術力の高い造船所での能力拡大が制約され、契約済み受注残の売上への転換が抑制される」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「そのため、受注残が増加しても、短期的な売上高の増加に直結するとは限らず、納期の厳守が高付加価値造船所にとって競争上の差別化要因となる」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「2025年 造船業界トピックス｜年間5大まとめ・受注残・日米協力・今治JMU統合」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「受注残3.7年分・日米協力・フェリー大量発注・政府3,500億円支援・今治JMU統合まで、業界の構造変化を一気にチェック」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「舶用エンジン大手のジャパンエンジンコーポレーション（J-ENG）は、2026年4〜6月期の受注高が104億9,000万円（前年同期比22.9%増）、6月末の受注残高は375億6,000万円（同36.3%増）でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「厚板・舶用エンジン・船舶塗料など裾野の部材メーカーで受注・受注残の増加が数字として出ており、AIロボットや人材育成サービスなど造船所を直接の顧客としない分野にも事業機会が広がっています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「新造船の受注は1隻（前年同期は7隻）で、受注残は1,171億7,700万円（16.2%減）」（https://zosenblog.com/261107zosentopix/）
 - 顧客（金を払う側）：
+  - 「造船・海運・重工業の平均年収ランキング2026年版｜最新有報で上場大手から非上場の造船企業まで16社を比較・前年比つき」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「──坂出工場に10年で約1,000億円を投資します」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「造船・舶用に関わる人の必修ニュース 2026年11月第2週｜国交相がLNG船の建造再開は1社では困難と発言・名村は経常320億円に上方修正・川重は新造受注ゼロ・中国で休眠造船所が再稼働──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「名村造船所・三井E&S・ジャパンエンジンが上方修正する一方、川重の船舶は新造受注ゼロ」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「造船・舶用に関わる人の必修ニュース 2026年9月第4週｜原子力商船の船体「日本最優先」・中小造船は手持ち3.9年分・英船主が福岡造に発注」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「日本造船業の新造船受注残、2992万トンで3.5年分 | 造船・舶用 | ニュース | 海事プレスONLINE」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「日本造船業の新造船受注残、2992万トンで3.5年分」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「コンテナ船社・国内CT、長期蔵置貨物の搬出再要請、特別保管料導入も」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「サムスン重工、LNG船とシャトルタンカー受注、年間受注目標達成視野に」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「LNG船、新造発注は来年も年間100隻規模か、韓国に加え中国も強気予測」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「滬東中華、LNG船受注が年初来17隻に、2隻追加成約、手持ち工事57隻」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
   - 「2025年12月認定の京浜ドックでも、受注、設計、調達段階から生産阻害要因を先回りで潰す事業プロセス改革が柱になっています」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「国内の設備投資と代替燃料船の需要動向をレポートプライムが分析」（https://newscast.jp/smart/news/5632976）
   - 「日本では2026年9月、造船業再生基金を通じた設備投資の供給確保計画が相次いで認定され、建造能力の強化が実際の投資段階へ進みました」（https://newscast.jp/smart/news/5632976）
   - 「船台の空き、人材、主要機器の調達、鋼材価格を含めて市場を評価することが、受注増加の持続性を判断するうえで欠かせません」（https://newscast.jp/smart/news/5632976）
-  - 「ばら積み貨物船、コンテナ船、タンカー、ガス運搬船などの発注金額を中心に考え、海運会社の運賃収入や既存船隊の資産価値とは区別しています」（https://newscast.jp/smart/news/5632976）
-  - 「受注数量、契約額、受注残、引き渡し実績をそれぞれ分けて評価する必要があります」（https://newscast.jp/smart/news/5632976）
-  - 「ドックの拡張、クレーンの導入、製造工程の省力化・自動化などが支援対象となっており、造船所の生産基盤を中長期で再構築する動きとして注目されています」（https://newscast.jp/smart/news/5632976）
-  - 「ただし、この投資規模は将来の新造船受注額や売上高を示すものではありません」（https://newscast.jp/smart/news/5632976）
-  - 「設備整備が進んでも、熟練工の確保や舶用機器の調達に制約が残れば、建造量の増加には時間がかかります」（https://newscast.jp/smart/news/5632976）
-  - 「二元燃料船は複数の燃料を利用できる設計ですが、実際にどの燃料を使用するかは燃料調達網、港湾インフラ、運航航路、価格条件によって変わります」（https://newscast.jp/smart/news/5632976）
-  - 「輸送需要の変化は新造船発注に影響しますが、設備要件や納期の違いも船価を左右します」（https://newscast.jp/smart/news/5632976）
-  - 「そのため、ガス運搬船の契約増加が市場全体に及ぼす影響を検討する際には、受注隻数と金額の両面を見ることが重要です」（https://newscast.jp/smart/news/5632976）
-  - 「コンテナ船では国際物流網の再編と船隊更新、タンカーではエネルギー輸送構造の変化、ばら積み貨物船では資源・穀物輸送の動向が発注を左右します」（https://newscast.jp/smart/news/5632976）
-  - 「これらの船種は運賃や世界貿易の循環に影響されるため、発注が集中した後の供給過剰にも注意が必要です」（https://newscast.jp/smart/news/5632976）
-  - 「短期的な受注増を長期的な成長と同一視せず、船隊の年齢構成と引き渡し予定を合わせて評価することが求められます」（https://newscast.jp/smart/news/5632976）
 - 顧客の顧客（発注元が求めること）：
+  - 「日本建造バルカーの新造船価が強含み、NOx規制改正の駆け込み発注や期近納期の高値成約も」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「26年9月末時点の手持ち工事の納期別内訳は、2026年度引き渡し分が91隻・395万総トン、27年度が193隻・965万総トン、28年...」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「ワンハイ、高雄港の新CT開業、処理能力2倍、スマート化・脱炭素化推進」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「【OXExpo】横浜市、環境NGOと覚書締結、港湾・海運の脱炭素化へ国際連携」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「25年7月末時点の手持ち工事の納期別の内訳は、2025年度引き渡し分137隻・620万総トン、26年度177隻・817万総トン、2...」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
+  - 「ワンハイ、高雄港の新CT開業、処理能力2倍、スマート化・脱炭素化推進」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
+  - 「【OXExpo】横浜市、環境NGOと覚書締結、港湾・海運の脱炭素化へ国際連携」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
+  - 「26年7月末時点の手持ち工事の納期別内訳は、2026年度引き渡し分114隻・494万総トン、27年度191隻・953万総トン、28...」（https://www.kaijipress.com/news/shipbuilding/2026/08/203659/）
+  - 「ワンハイ、高雄港の新CT開業、処理能力2倍、スマート化・脱炭素化推進」（https://www.kaijipress.com/news/shipbuilding/2026/08/203659/）
+  - 「【OXExpo】横浜市、環境NGOと覚書締結、港湾・海運の脱炭素化へ国際連携」（https://www.kaijipress.com/news/shipbuilding/2026/08/203659/）
   - 「木造高層ビル建設が加速、1兆円市場を支える法改正と脱炭素投資」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「1リットル52.4円と過去最高の支給が続く中、家計・物流・地方経済への影響、原油と為替で変わる店頭価格、巨額の財政負担、脱炭素との両立、消費者が備えるべき確認点を詳しく解説する」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「マイナ認証の導入相談が急増、企業が進める画像保管削減の実務手順」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「デジタル庁のマイナンバーカード認証への導入相談が急増している」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「認証APIと署名APIの違い、申込からテスト・本番移行までの手順、画像削除、代替手段、運用時のセキュリティ課題を企業向けに解説する」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
-  - 「もとにしたのは、各社の決算短信や日本船舶輸出組合・日本船舶海洋工学会・官公庁の公表資料といった」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「2030年度納期がじわり拡大」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「：受注残・脱炭素の設備投資・防衛シフトの収益への寄与を追う」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「：再編後の調達体制や、脱炭素対応の仕様変更を継続してフォロー」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「納期は、2030年度まで入り始めています」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「日本は単価・技術・脱炭素・防衛という別の軸の競争」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「──中韓の量の圧力・人手不足・脱炭素コスト・サイクルの変動は織り込みが必要」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「造船再生はなぜ金額を書かない「事項要求」なのか」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「地熱熱供給ネットワーク市場、2035年に160億米ドルへ拡大予測｜脱炭素化と地域熱エネルギーの高度利用が牽引、年平均成長率18.3％」（https://newscast.jp/smart/news/5632976）
-  - 「一方、海軍認証、統合エンジニアリング、代替燃料への対応が求められる分野では、要件を満たす造船所がより強い競争力を持つ」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
 - 顧客の競合（奪いに来る側）：
+  - 「造船・舶用に関わる人の必修ニュース 2026年11月第2週｜国交相がLNG船の建造再開は1社では困難と発言・名村は経常320億円に上方修正・川重は新造受注ゼロ・中国で休眠造船所が再稼働──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「国交相のLNG船建造再開発言、中国の休眠造船所の再稼働、外航海運税制の議論まで解説します」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「世界最大LNGコンテナ船「CMA CGM NOTRE DAME」とは｜24,212TEU・全長400m・中国建造の10隻シリーズを徹底解説」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「中国Jiangsu Yangzi Xinfu建造、Mark IIIメンブレン型LNG燃料タンク容量18,600m³、10隻シリーズ初船の仕様・命名・航路・日本造船との対比まで一次情報で徹底解説」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「鉄鋼業界に関わる人の必修ニュース 2026年11月第4週｜日本製鉄・君津の厚板工場が火災で圧延停止・韓国中国製めっき鋼板に5年の反ダンピング関税へ・共英製鋼は2カ月連続値上げ──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「《連載》欧州海運レポート⑦、欧州銀の積極融資、競合激化でSLBが苦境、中国リース復権で」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「LNG船、新造発注は来年も年間100隻規模か、韓国に加え中国も強気予測」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「記者座談会／造船この1カ月、中国造船、「異次元」の拡大続く」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「Over The Top（OTT）：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）」（https://www.atpress.ne.jp/news/5632976）
+  - 「北米のポリマーエマルジョン：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）」（https://www.atpress.ne.jp/news/5632976）
+  - 「《連載》欧州海運レポート⑦、欧州銀の積極融資、競合激化でSLBが苦境、中国リース復権で」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
+  - 「LNG船、新造発注は来年も年間100隻規模か、韓国に加え中国も強気予測」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
+  - 「記者座談会／造船この1カ月、中国造船、「異次元」の拡大続く」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
   - 「LNG運搬船の国内建造再開、国交省が韓国と調整」（https://zosenblog.com/zosenshoraisei2026/）
   - 「──韓国のHD現代三湖に2隻」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「：建造量のシェアでは、依然として中国・韓国に大きく劣る」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「A. 建造の「量」のシェアでは引き続き中韓が上位です」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「JMUの上期決算と廣瀬社長の投資計画、国内造船の受注動向と内海造船、造工専務理事のLNG船建造再開への言及、中国造船の主機不足、MEPC85とNZF、重工・海運の決算をまとめました」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「鉄鋼業界に関わる人の必修ニュース 2026年11月第4週｜日本製鉄・君津の厚板工場が火災で圧延停止・韓国中国製めっき鋼板に5年の反ダンピング関税へ・共英製鋼は2カ月連続値上げ──これだけ押さえれば情報通」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「海洋船舶市場 サイズとシェア 2026-2035」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「General Dynamics Marine Systemsは、2025年に7.9%を超える市場シェアを獲得し、首位に立った」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「NATOの欧州加盟国とカナダの防衛支出は2024年に20%増加した」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「特に、欧州、米国、韓国、オーストラリアの防衛艦艇建造能力を持つ造船所が恩恵を受ける」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「資格を有する船舶エンジニア、認定を受けた造船設計技術者、専門溶接工の構造的な不足により、韓国、日本、欧州、米国の高付加価値造船所では建造能力が制約されている」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「レクリエーション船は、2025年の市場シェア8.0%から、2035年までに148億米ドルに達すると予測される」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「Marine Vessels Market Share By Vessel Capacity Class 2025」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「Marine Vessels Market Share By Region 2025 And 2035」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「同地域では、中国が商用船舶建造の規模で優位に立ち、韓国が技術的に複雑な新造船に強みを持つ一方、日本、インド、オーストラリアなどのインド太平洋市場では海軍調達が拡大している」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
 - 自社の競合（商社・代理店・仲介）：
+  - 「バフェット氏死去、伊藤忠が「経営の師」と悼む商社投資の遺産と課題」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
+  - 「バークシャーが日本の5大商社を長期保有した理由、円建て調達が生んだ投資構造、東京海上との提携、グレッグ・アベル体制で変わる点を整理し、日本企業に残した資本配分と統治の課題、今後の後継経営の焦点を詳細に読み解く」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
+  - 「バフェット氏が変えた日本株、五大商社の上昇と次の評価軸を読む」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
+  - 「バークシャー・ハサウェイが2020年に公表した五大商社への投資は、6年間で平均500％超のリターンを生み、日本株再評価の呼び水となった」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
+  - 「バフェット氏死去、伊藤忠が「経営の師」と悼む商社投資の遺産と課題」（https://research.nicoxz.com/articles/japan-shipbuilding-labor-shortage）
+  - 「バークシャーが日本の5大商社を長期保有した理由、円建て調達が生んだ投資構造、東京海上との提携、グレッグ・アベル体制で変わる点を整理し、日本企業に残した資本配分と統治の課題、今後の後継経営の焦点を詳細に読み解く」（https://research.nicoxz.com/articles/japan-shipbuilding-labor-shortage）
+  - 「バフェット氏が変えた日本株、五大商社の上昇と次の評価軸を読む」（https://research.nicoxz.com/articles/japan-shipbuilding-labor-shortage）
+  - 「バークシャー・ハサウェイが2020年に公表した五大商社への投資は、6年間で平均500％超のリターンを生み、日本株再評価の呼び水となった」（https://research.nicoxz.com/articles/japan-shipbuilding-labor-shortage）
   - 「造船・鉄鋼・重工の株をチェックするなら、手数料の安い証券口座を比べて選ぶのがおすすめです」（https://zosenblog.com/zosenshoraisei2026/）
   - 「造船・鉄鋼・重工の株をチェックするなら、手数料の安い証券口座を比べて選ぶのがおすすめです」（https://zosenblog.com/zosen-hitode-fukayomi/）
   - 「その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
   - 「米通商代表部（USTR）は2025年10月14日、中国で建造された船や中国の船社が運航する船が米国の港に入る際の手数料を発効させました」（https://timewell.jp/columns/japan-shipbuilding-revival-economic-security-defense-2026）
 - 政治（法・予算・規制）：
+  - 「日本の造船会社ランキング2026｜売上・年収・将来性を最新決算で比較・再生基金の認定一覧つき｜12月最新版」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「──熟練技能者を「舶用マイスター」に認定し、今年度の34人で累計628人になりました」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「造船・舶用に関わる人の必修ニュース 2026年7月第1週｜日本建造バルカー船価が強含み・政府成長戦略に造船明記・さんふらわあRORO3隻を内海造船で──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「日本建造バルカーの新造船価が強含み、NOx規制改正の駆け込み発注や期近納期の高値成約も」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「政府の日本成長戦略に造船が明記されLNG船年3〜5隻を経済安保と位置づけ」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「鉄鋼業界に関わる人の必修ニュース 2026年11月第4週｜日本製鉄・君津の厚板工場が火災で圧延停止・韓国中国製めっき鋼板に5年の反ダンピング関税へ・共英製鋼は2カ月連続値上げ──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「民泊規制の常駐義務がホテルを直撃、自治体条例で無人化に逆風強まる」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「坂東眞理子基金「第19回昭和女子大学女性文化研究賞」募集開始 男女共同参画や女性文化研究に寄与する2026年刊行書を顕彰」（https://www.atpress.ne.jp/news/5632976）
   - 「木造高層ビル建設が加速、1兆円市場を支える法改正と脱炭素投資」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「2030年度に1兆1400億円と予測される非住宅木造市場の成長要因を、法改正、耐火技術、炭素貯蔵、調達・維持管理の課題から解説する」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
@@ -5338,30 +5353,31 @@
   - 「少額予算と生活必需品への集中、セール長期化やポイント施策の狙い、消費者が「本当のお得」を見分ける方法から、小売各社の需要喚起が直面する限界まで詳しく解説する」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「モデル重みの保護、アラインメント、自己改善の待機期間という施策を検証し、安全を掲げる企業統治の実効性、株価上昇の意味、自主規制を競争力へ変える条件と企業利用者への影響を読み解く」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「日本の造船会社ランキング2026｜売上・年収・将来性を最新決算で比較・再生基金の認定一覧つき｜12月最新版」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「──事務次官は「なんとか形にしたい」、海事局長は割高な船の値段との差を「補助金でできるかどうかを模索している」と述べました」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「：2026年3月から政府のWGで議論が本格化」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「に沿って、補助金・基金・WGの議論が同時に動いています」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「日本勢は技術でリードを取りに行き、政府もGX移行債1,200億円超などで後押ししています」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「造船・舶用 2026年前半の歩み｜国内再編・政府支援・艦艇輸出・自律運航——4大潮流を月別と論点で総覧」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「国内再編(今治JMU・3強時代)、政府支援(3,800億円基金/GX/LNG船WG)、艦艇輸出(豪州FFM)、自律運航と環境対応船まで構造的に整理」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「「高齢歩行者の横断歩道外横断に注意」 交通事故専門の弁護士法人しまかぜ法律事務所がコラムを公開」（https://newscast.jp/smart/news/5632976）
 - 経済（規模・価格・為替）：
+  - 「造船・海運・重工業の平均年収ランキング2026年版｜最新有報で上場大手から非上場の造船企業まで16社を比較・前年比つき」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「日本の造船会社ランキング2026｜売上・年収・将来性を最新決算で比較・再生基金の認定一覧つき｜12月最新版」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「──坂出工場に10年で約1,000億円を投資します」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「造船・舶用に関わる人の必修ニュース 2026年11月第2週｜国交相がLNG船の建造再開は1社では困難と発言・名村は経常320億円に上方修正・川重は新造受注ゼロ・中国で休眠造船所が再稼働──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「深読み解説｜2026年の製鉄所の事故・災害9件は業績と株価にどう響いたか──室蘭は約400億円、JFE千葉は年500億円、中山製鋼所は6.5億円程度」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「造船・舶用に関わる人の必修ニュース 2026年11月第4週｜国交次官がLNG船支援「なんとか形にしたい」・川崎汽船がVLGCを初めて海外に発注・J-ENGは売上高500億円目標──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「日銀9月短観では大企業製造業DIが24へ上昇し、販売価格判断DIも高止まりしました」（https://research.nicoxz.com/articles/japan-shipbuilding-labor-shortage）
+  - 「AI関連需要と円安・原油高の価格転嫁が収益を押し上げる一方、家計調査では7月の実質消費支出が3.6%減少」（https://research.nicoxz.com/articles/japan-shipbuilding-labor-shortage）
+  - 「民間：約3,500億円規模」（https://ais.angleinc.jp/manufacturing/japan-shipbuilding-revival-trillion-yen/）
+  - 「官：約3,800億円規模」（https://ais.angleinc.jp/manufacturing/japan-shipbuilding-revival-trillion-yen/）
+  - 「造船業再生基金（10年間で3,500億円目指す）、先端重要技術研究開発支援（120億円、〜2030年）、AI活用の次世代型造船ロボット研究開発（150億円、〜2026年）等」（https://ais.angleinc.jp/manufacturing/japan-shipbuilding-revival-trillion-yen/）
   - 「木造高層ビル建設が加速、1兆円市場を支える法改正と脱炭素投資」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「2030年度に1兆1400億円と予測される非住宅木造市場の成長要因を、法改正、耐火技術、炭素貯蔵、調達・維持管理の課題から解説する」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「高市早苗首相は、ガソリン価格を抑える基準を12月から春先にかけて毎月5円ずつ引き上げ、補助金を段階的に縮小する方針を示した」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「1リットル52.4円と過去最高の支給が続く中、家計・物流・地方経済への影響、原油と為替で変わる店頭価格、巨額の財政負担、脱炭素との両立、消費者が備えるべき確認点を詳しく解説する」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
-  - 「アシックス初任給35万円、10%賃上げに映る人材争奪戦の激化」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
-  - 「アシックスは2027年入社の大卒初任給を2万円増の35万円、大学院卒を37万円とし、既存社員の基本給も約10%引き上げる方針です」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
-  - 「造船・海運・重工業の平均年収ランキング2026年版｜最新有報で上場大手から非上場の造船企業まで16社を比較・前年比つき」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「日本の造船会社ランキング2026｜売上・年収・将来性を最新決算で比較・再生基金の認定一覧つき｜12月最新版」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「3,321億円」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「1,451億円」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「新造船の受注残は4,221億円」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「2029年納入・1兆円規模の大型案件です」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「官民1兆円規模の」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「GX移行債1,200億円超」（https://zosenblog.com/zosenshoraisei2026/）
-  - 「日本勢は技術でリードを取りに行き、政府もGX移行債1,200億円超などで後押ししています」（https://zosenblog.com/zosenshoraisei2026/）
 - 社会（人・担い手）：
+  - 「を見ると、人手不足の実態がはっきりします」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「造船所本体の社員だけでなく、協力会社（下請け）の社員や外国人材も含めた、各年4月1日時点の数字です」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「外国人材を除く数は、合計から外国人材を引いたもの」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「外国人材は2015年から数に入っています」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「「外国人材を除く」の列はおじさんが合計から外国人材を引いて出した数で、国交省の資料ではこの層を日本人就労者として説明しています」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「おじさんは、増えた分のほとんどは次の章で見る外国人材だと見ています」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「技能実習・特定活動・特定技能で働く外国人材は、2022年の5,737人から2025年には」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「民泊トラブル対策が旅館・ホテル全体へ及ぶ法的構造、宿泊施設の72.2％が人手不足を訴える現場へのコスト、既存施設との格差、安全と技術を両立する今後の制度設計を詳しく解説します」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「日本教育クリエイト、特定技能(介護分野)人材を」（https://www.atpress.ne.jp/news/5632976）
   - 「中小企業デジタル投資倍増、人手不足が迫る生産性革命の成否を読む」（https://research.nicoxz.com/articles/japan-shipbuilding-order-decline）
   - 「：溶接工・設計者など現場の人材確保が、中長期の最大の課題」（https://zosenblog.com/zosenshoraisei2026/）
@@ -5369,27 +5385,19 @@
   - 「──中韓の量の圧力・人手不足・脱炭素コスト・サイクルの変動は織り込みが必要」（https://zosenblog.com/zosenshoraisei2026/）
   - 「造船所の労働力の高齢化と熟練人材の供給制約」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
   - 「認定溶接工、造船設計者、システムエンジニア、原子力関連の有資格技能者は、特に高度なプログラムでは迅速に代替できない」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「Despite a robust order book and supportive policies to revitalize the shipbuilding industry, Japanese shipbuilders’ order volumes have declined for four consecutive years due to factors such as labor shortages.」（https://www.imarinenews.com/34482.html）
-  - 「In addition, Japanese media cited labor shortages as the main reason for the decline in shipyard operating rates, with some shipyards unable to operate at full capacity due to insufficient manpower. Despite major Japanese shipbuilders increasing their recruitment efforts, they have still been unable to fill the manpower gap.」（https://www.imarinenews.com/34482.html）
-  - 「設計・現場双方での人材不足も重なっています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「①船舶建造体制の強靱化、②造船人材の確保・育成、③脱炭素化等を通じたゲームチェンジ、④安定的な需要の確保、⑤同志国・グローバルサウスとの連携です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「業界紙の分析では、国内各社の船台は2029年ごろまで契約で満杯であり、深刻な人材不足もあって新たな注文を物理的に受け入れる余地がない状態が続いているといわれています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「協力分野は、①日米両国の建造能力拡大、②米国海事産業基盤への投資促進、③経済安全保障上重要な公船・商船の需要明確化、④造船人材育成のための教育・研修、⑤先進的な建造技術・船舶設計の共同開発の5つです」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「受注を受けきれない局面での人材不足という注意点」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
-  - 「造船業（2023年度）の産業規模は3.0兆円・従業員7.0万人・事業者数約900、舶用工業は0.9兆円・従業員4.6万人・事業者数約1,000という国交省海事局の資料（2025年6月時点）の規模感に対し、人材確保の速度が建造能力の拡大計画に追いつくかどうかが最大の変数です」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
 - 技術（新しい技術・実証）：
+  - 「集める＝人を集める・定着させる、育てる＝人を育てる・技を伝える、減らす＝自動化・AIで人の仕事を減らす」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「170人を抱えるベトナムの設計会社「DAIZO TEC」には、詳細設計に加えて一部の上流設計も任せる方針です」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「工程の制約や熟練者のノウハウを組み込んだAIエージェントを束ねる「AIブレーン」の構想も示しています」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「目的は自動化・ロボット化、デジタルシップヤード化、建造能力の増加です」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「10月6日のAI・ロボティクスのシンポジウムでは、造船現場の技術者の長年の経験や判断を、どうデータ化・構造化するかが課題として示されました」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「国交相のLNG船建造再開発言、中国の休眠造船所の再稼働、外航海運税制の議論まで解説します」（https://zosenblog.com/zosen-hitode-fukayomi/）
+  - 「大館市、鉄道モーダルシフト実証を公開、内陸デポ構想実現へ」（https://www.kaijipress.com/news/shipbuilding/2026/10/204939/）
+  - 「半導体組立および試験サービス市場は2032年に約1,008億米ドルへ――AI半導体と先端パッケージングが成長を後押し」（https://www.atpress.ne.jp/news/5632976）
+  - 「大館市、鉄道モーダルシフト実証を公開、内陸デポ構想実現へ」（https://www.kaijipress.com/news/shipbuilding/2025/08/195172/）
   - 「実証船すいそふろんてぃあの約30倍、蒸発する水素で発電して走るBOG活用設計、神戸製鋼の圧縮機供給に見る造船×鉄鋼の国産サプライチェーンまで、2030年度実証への道筋を解説します」（https://zosenblog.com/zosenshoraisei2026/）
   - 「商船三井マリテックスが目指す次世代海事産業〜海事コンサルティングとカーボンニュートラルへの挑戦〜」（https://zosenblog.com/zosenshoraisei2026/）
   - 「スローネ、フランスの映画制作会社GAIJINおよび SARMADI CINEMAと戦略的パートナーシップを締結」（https://newscast.jp/smart/news/5632976）
   - 「スローネ、フランスの映画制作会社GAIJINおよび」（https://www.atpress.ne.jp/news/5632976）
   - 「帯広食べ歩きまち株式会社との協働で、12月1日から実証を開始」（https://www.atpress.ne.jp/news/5632976）
   - 「General Dynamics Marine Systems、HD Hyundai Heavy Industries、Hanwha Ocean、Fincantieri、Samsung Heavy Industries」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「次世代代替燃料向けバンカリングインフラの未整備」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「そのため、規格化された商船への依存度が高い造船所は、海軍、海洋開発、特殊船の各プログラムによって需要が分散されている造船所よりも、受注状況の変動が大きくなりやすい」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「短期的な進展は、公的支援を受けた実証プログラム、港湾での水素供給、安全かつ商業的に実用可能な船上貯蔵・電力管理ソリューションの開発にかかっている」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「オフショアの石油・ガス活動は引き続き重要である一方、風力発電の開発により、サービス運用船、設置作業船、ケーブル敷設船、専門的な保守プラットフォームへの需要が拡大している」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「同地域の造船活動はブラジルに集中しており、主に海洋開発支援、資源関連の海上輸送、国内の海軍需要、一部の港湾サービス用途に関連している」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「海事産業の育成プログラム、海洋エネルギー開発、海軍の近代化、主要な国際海運航路に沿った同地域の立地が需要を支えている」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「HD Hyundai Heavy Industries」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「海洋船舶市場の主要企業には、General Dynamics Marine Systems、HD Hyundai Heavy Industries、Hanwha Ocean、Fincantieri、Samsung Heavy Industriesなどがある」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）
-  - 「最終段階では、各分野の専門家が選別済みデータを目視で確認し、自動化されたシステムでは見落とし得る微妙な差異や文脈上の誤りを特定します」（https://www.gminsights.com/ja/industry-analysis/marine-vessels-market）

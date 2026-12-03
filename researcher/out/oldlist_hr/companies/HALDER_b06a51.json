@@ -1,0 +1,1524 @@
+{
+ "name": "HALDER",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T08:50:25.999423+00:00",
+ "official_url": "https://www.halder.com/",
+ "identified_by": "search:ddgs:google:HALDER",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "XX",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Spring Plungers plastic",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with collar and ball, front slot",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers smooth, with collar and ball",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with pin and internal hexagon",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers headed, with ball and internal hexagon",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with ceramic ball and slot, stainless steel A4",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with pin and slot",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers smooth, with collar and pin, flattened",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fork Heads DIN 71752, without pin",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fork Heads similar DIN 71752, with pin",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Joint Pieces for fork heads",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mounting Units modular, with spring return, captive",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mounting Units with palm grips and spring return, captive",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mounting Units with star grips and spring return, captive",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "INCH Products Overview",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contact Aviation Products",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Information material Aviation Products",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Promotional Box Dreamteam Masonry work including PICARD Masons' Hammer BlackGiant",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electronic Product Data",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Erwin Halder KG - Standard Parts, Aviation Products and Hand Tools",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Please select your appropriate market and language.",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of our ongoing portfolio development and strategic focus in clamping technology, we will phase out the fixture systems with the product groups T-slot systems (V40 & V70) and hole and dowel systems (L12 & L16), as well as the basic elements, effective December 31",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Use our digital catalogue and browse through our extensive product range. The linked article numbers will take you directly to the webshop.",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "High flexibility, high precision and efficient production are the demands of a highly dynamic and complex market we and our customers are facing.",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Due to our high quality standards and our target-oriented thinking aimed at ensuring an optimal utilization of our products, Halder is firmly established as a competent partner helping to meet market requirements.",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers plastic",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with collar and ball, front slot",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers smooth, with collar and ball",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with pin and internal hexagon",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers headed, with ball and internal hexagon",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with ceramic ball and slot, stainless steel A4",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with pin and slot",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers smooth, with collar and pin, flattened",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Fork Heads DIN 71752, without pin",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Fork Heads similar DIN 71752, with pin",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Joint Pieces for fork heads",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Mounting Units modular, with spring return, captive",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Mounting Units with palm grips and spring return, captive",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Mounting Units with star grips and spring return, captive",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "INCH Products Overview",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Contact Aviation Products",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Information material Aviation Products",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Promotional Box Dreamteam Masonry work including PICARD Masons' Hammer BlackGiant",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Electronic Product Data",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "High flexibility, high precision and efficient production are the demands of a highly dynamic and complex market we and our customers are facing.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Due to our high quality standards and our target-oriented thinking aimed at ensuring an optimal utilization of our products, Halder is firmly established as a competent partner helping to meet market requirements.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "More than 85 years of experience, around 220 employees worldwide, sophisticated machinery as well as a wide range of products are the essential prerequisites enabling us to rapidly and reliably fulfill the most diverse needs of our customers.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Apart from offering a large variety of high-quality products, equal importance is attached to the rendition of customer-oriented and after-sales service.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "As this necessitates a high level of qualification among the members of staff, we offer excellent career opportunities to junior staff members. The share of employees accounted for by trainees amounts to approx. 10 %.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Precision made in Germany - a great challenge which we are meeting day by day on a world-wide scale thanks to our international knowledge.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers plastic",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with collar and ball, front slot",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers smooth, with collar and ball",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with pin and internal hexagon",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers headed, with ball and internal hexagon",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with ceramic ball and slot, stainless steel A4",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers with pin and slot",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Spring Plungers smooth, with collar and pin, flattened",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Fork Heads DIN 71752, without pin",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Fork Heads similar DIN 71752, with pin",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "according to DIN/ISO and factory standards",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Because we develop and produce ourselves, we are always able to assist you with advice and support. Should you require certain adjustments such as dimensional changes or other material properties, please contact us. As a manufacturer, we are able to implement such requests together with you.",
+    "url": "https://www.halder.com/company/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Almost 90% of our total assortment is in stock and therefore available for you at short notice. For orders placed before 4 pm the goods leave the warehouse on the same day.",
+    "url": "https://www.halder.com/company/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "The company files with the Register of Companies. The first factory is built.",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "Completion of the new factory building.",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "Completion and occupation of the newly built standard parts factory building and warehouse in Bronnen.",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company/quality-environment",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company/sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Combined heat and power plant",
+    "url": "https://www.halder.com/company/sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Operation of a combined heat and power plant to generate heat and electricity",
+    "url": "https://www.halder.com/company/sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company/associated-companies",
+    "pass": 1
+   },
+   {
+    "quote": "Hammer manufacturer and sales partner of soft-face mallets made by Erwin Halder KG.",
+    "url": "https://www.halder.com/company/associated-companies",
+    "pass": 1
+   },
+   {
+    "quote": "Distribution of products by Erwin Halder KG and manufacturer of SECURAL Mallets.",
+    "url": "https://www.halder.com/company/associated-companies",
+    "pass": 1
+   },
+   {
+    "quote": "Because we develop and produce ourselves, we are always able to assist you with advice and support. Should you require certain adjustments such as dimensional changes or other material properties, please contact us. As a manufacturer, we are able to implement such requests together with you.",
+    "url": "https://www.halder.com/jp/1/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Almost 90% of our total assortment is in stock and therefore available for you at short notice. For orders placed before 4 pm the goods leave the warehouse on the same day.",
+    "url": "https://www.halder.com/jp/1/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/company/associated-companies/roemheld-halder-k.k.-japan",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/eng/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "according to DIN/ISO and factory standards",
+    "url": "https://www.halder.com/eng/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/ca/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "according to DIN/ISO and factory standards",
+    "url": "https://www.halder.com/ca/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive / commercial vehicles",
+    "url": "https://www.halder.com/gb/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "according to DIN/ISO and factory standards",
+    "url": "https://www.halder.com/gb/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD · INDUSTRIAL SOLUTIONS",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As part of our ongoing portfolio development and strategic focus in clamping technology, we will phase out the fixture systems with the product groups T-slot systems (V40 & V70) and hole and dowel systems (L12 & L16), as well as the basic elements, effective December 31",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "More than 85 years of experience, around 220 employees worldwide, sophisticated machinery as well as a wide range of products are the essential prerequisites enabling us to rapidly and reliably fulfill the most diverse needs of our customers.",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As this necessitates a high level of qualification among the members of staff, we offer excellent career opportunities to junior staff members. The share of employees accounted for by trainees amounts to approx. 10 %.",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "More than 85 years of experience, around 220 employees worldwide, sophisticated machinery as well as a wide range of products are the essential prerequisites enabling us to rapidly and reliably fulfill the most diverse needs of our customers.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "As this necessitates a high level of qualification among the members of staff, we offer excellent career opportunities to junior staff members. The share of employees accounted for by trainees amounts to approx. 10 %.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Are you having trouble clamping certain workpieces? No problem! Contact us and we'll arrange an appointment at our location. In our fully equipped workshop, we'll work together to find the optimal solution for your workpiece.",
+    "url": "https://www.halder.com/company/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Erwin Halder KG has been successful in the market for over 85 years. What began in a small workshop in 1938 is now a medium-sized family business with around 220 employees and an international orientation.",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "Promotion of e-mobility by providing charging stations for guests, employees and fleet vehicles",
+    "url": "https://www.halder.com/company/sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Are you having trouble clamping certain workpieces? No problem! Contact us and we'll arrange an appointment at our location. In our fully equipped workshop, we'll work together to find the optimal solution for your workpiece.",
+    "url": "https://www.halder.com/jp/1/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "スロベニアに子会社 Halder d.o.oを設立",
+    "url": "https://www.halder.com/jp/1/4",
+    "pass": 1
+   },
+   {
+    "quote": "韓国に子会社 Halder・Roemheld Koreaを設立",
+    "url": "https://www.halder.com/jp/1/4",
+    "pass": 1
+   },
+   {
+    "quote": "アメリカ合衆国に子会社 Halder Inc.を設立",
+    "url": "https://www.halder.com/jp/1/4",
+    "pass": 1
+   },
+   {
+    "quote": "日本に子会社ロー ムヘルド・ハルダーCo., Ltd.を設立",
+    "url": "https://www.halder.com/jp/1/4",
+    "pass": 1
+   },
+   {
+    "quote": "フランスに子会社 Halder France SASを設立",
+    "url": "https://www.halder.com/jp/1/4",
+    "pass": 1
+   },
+   {
+    "quote": "More than 85 years of experience, around 220 employees worldwide, sophisticated machinery as well as a wide range of products are the essential prerequisites enabling us to rapidly and reliably fulfill the most diverse needs of our customers.",
+    "url": "https://www.halder.com/eng/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "As this necessitates a high level of qualification among the members of staff, we offer excellent career opportunities to junior staff members. The share of employees accounted for by trainees amounts to approx. 10 %.",
+    "url": "https://www.halder.com/eng/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "More than 85 years of experience, around 220 employees worldwide, sophisticated machinery as well as a wide range of products are the essential prerequisites enabling us to rapidly and reliably fulfill the most diverse needs of our customers.",
+    "url": "https://www.halder.com/ca/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "As this necessitates a high level of qualification among the members of staff, we offer excellent career opportunities to junior staff members. The share of employees accounted for by trainees amounts to approx. 10 %.",
+    "url": "https://www.halder.com/ca/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "More than 85 years of experience, around 220 employees worldwide, sophisticated machinery as well as a wide range of products are the essential prerequisites enabling us to rapidly and reliably fulfill the most diverse needs of our customers.",
+    "url": "https://www.halder.com/gb/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "As this necessitates a high level of qualification among the members of staff, we offer excellent career opportunities to junior staff members. The share of employees accounted for by trainees amounts to approx. 10 %.",
+    "url": "https://www.halder.com/gb/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Halder Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Halder",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Halder?",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Halder generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Halder have?",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Venture (BOM:539854) Revenue",
+    "url": "https://stockanalysis.com/quote/bom/539854/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Venture Revenue",
+    "url": "https://stockanalysis.com/quote/bom/539854/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Venture had revenue of 2.40B INR in the quarter ending September 30, 2026, with 144.84% growth. This brings the company's total for the last twelve months to 8.72B, up 23.76% year-over-year. In the fiscal year ending March 31, 2026, Halder Venture had annual revenue of 6.46B, down 23.48%. That makes Halder Venture the 23,205th largest company in the world by revenue and 1,437th in India.",
+    "url": "https://stockanalysis.com/quote/bom/539854/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/bom/539854/revenue/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "For contact by email please use:",
+    "url": "https://www.halder.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Because we develop and produce ourselves, we are always able to assist you with advice and support. Should you require certain adjustments such as dimensional changes or other material properties, please contact us. As a manufacturer, we are able to implement such requests together with you.",
+    "url": "https://www.halder.com/company/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Are you having trouble clamping certain workpieces? No problem! Contact us and we'll arrange an appointment at our location. In our fully equipped workshop, we'll work together to find the optimal solution for your workpiece.",
+    "url": "https://www.halder.com/company/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Because we develop and produce ourselves, we are always able to assist you with advice and support. Should you require certain adjustments such as dimensional changes or other material properties, please contact us. As a manufacturer, we are able to implement such requests together with you.",
+    "url": "https://www.halder.com/jp/1/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Are you having trouble clamping certain workpieces? No problem! Contact us and we'll arrange an appointment at our location. In our fully equipped workshop, we'll work together to find the optimal solution for your workpiece.",
+    "url": "https://www.halder.com/jp/1/benefits",
+    "pass": 1
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Foundation of the branch in South Korea Halder • Roemheld Korea Ltd.",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "Foundation of the branch Roemheld • Halder Co., Ltd. in Japan.",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "Halder • Roemheld Korea Ltd., South Korea",
+    "url": "https://www.halder.com/company/associated-companies",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan",
+    "url": "https://www.halder.com/company/associated-companies",
+    "pass": 1
+   },
+   {
+    "quote": "韓国に子会社 Halder・Roemheld Koreaを設立",
+    "url": "https://www.halder.com/jp/1/4",
+    "pass": 1
+   },
+   {
+    "quote": "Halder • Roemheld Korea Ltd., 韓国",
+    "url": "https://www.halder.com/jp/1/3",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan",
+    "url": "https://www.halder.com/jp/1/3",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan | Halder EN",
+    "url": "https://www.halder.com/company/associated-companies/roemheld-halder-k.k.-japan",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan",
+    "url": "https://www.halder.com/company/associated-companies/roemheld-halder-k.k.-japan",
+    "pass": 1
+   },
+   {
+    "quote": "https://www.roemheld-halder.co.jp/",
+    "url": "https://www.halder.com/company/associated-companies/roemheld-halder-k.k.-japan",
+    "pass": 1
+   },
+   {
+    "quote": "– Roemheld Halder K.K.",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ROEMHELD / CLAMPING TECHNOLOGY",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ROEMHELDの高品質な製品と技術サポートで、",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ROEMHELD / HALDER / STARK",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ROEMHELD · INDUSTRIAL SOLUTIONS",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "01 / ROEMHELD · HILMA",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K. — CUSTOMER SUPPORT",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "HALDER | ハンマー・斧・標準機械部品・航空関連部品｜ロームヘルド・ハルダー株式会社｜ROEMHELD HALDER K.K.",
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "pass": 3
+   },
+   {
+    "quote": "– Roemheld Halder K.K.",
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Foundation of the branch Roemheld • Halder Co., Ltd. in Japan.",
+    "url": "https://www.halder.com/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan",
+    "url": "https://www.halder.com/company/associated-companies",
+    "pass": 1
+   },
+   {
+    "quote": "日本に子会社ロー ムヘルド・ハルダーCo., Ltd.を設立",
+    "url": "https://www.halder.com/jp/1/4",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan",
+    "url": "https://www.halder.com/jp/1/3",
+    "pass": 1
+   },
+   {
+    "quote": "Erwin Halder KG 日本法人 (Japan Subsidiary）",
+    "url": "https://www.halder.com/jp/1/3",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan | Halder EN",
+    "url": "https://www.halder.com/company/associated-companies/roemheld-halder-k.k.-japan",
+    "pass": 1
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan",
+    "url": "https://www.halder.com/company/associated-companies/roemheld-halder-k.k.-japan",
+    "pass": 1
+   },
+   {
+    "quote": "– Roemheld Halder K.K.",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K. — CUSTOMER SUPPORT",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "● YOUR PARTNER IN JAPAN",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "確かな技術と豊富な製品ラインアップで、日本のものづくりをサポートします",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都文京区湯島2-14-8",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "HALDER | ハンマー・斧・標準機械部品・航空関連部品｜ロームヘルド・ハルダー株式会社｜ROEMHELD HALDER K.K.",
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "pass": 3
+   },
+   {
+    "quote": "– Roemheld Halder K.K.",
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "pass": 3
+   },
+   {
+    "quote": "確かな技術と豊富な製品ラインアップで、日本のものづくりをサポートします",
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "pass": 3
+   },
+   {
+    "quote": "東京都文京区湯島2-14-8",
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "エルヴインハルダー社/ ドイツ国内製造メーカー | Halder JP — Erwin Halder KG 信頼されるパートナー 私たちもお客様の会社も、高度のフレキシビリティ・高精度・効率的な生産といった、ダイナミックに変化する複雑なマーケットの要求にさらされています。",
+    "url": "https://www.halder.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "ハルダー（HALDER） | 工具用品専門通販はファクトリーギア【公式】 — ¥ 14,553 1～40 件 （全109件） ハルダー セキューラルハンマー ポリウレタン（イエロー） 頭径30x40mm 3380 ハルダー（HALDER） 3380.040 ¥ 6,980 34%OFF （5）",
+    "url": "https://ec.f-gear.co.jp/category/HALDER/",
+    "pass": 3
+   },
+   {
+    "quote": "Halder | ユサキオートメーション / 日本 | ユサキ・オートメーション... — 当社のウェブサイトで Halder のカタログ、取扱説明書、技術資料をご覧いただけます。 リソースセクションをご確認いただくか、特定のドキュメントが必要な場合は直接お問い合わせください。",
+    "url": "https://www.yusaki-japan.com/halder",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Japan (@Halder_Japan) | nitter — 弊社Roemheld Halderは工作機械見本市JIMTOF2026に出展致します🗼⚙️🇯🇵 最新製品・ソリューションを展示します🇩🇪 会期：2026年10月26日（月）～10月31日（土） 会場：東京ビッグサイト 西2ホール ブース番号：W2003 皆様のご来場を心よりお待ちしております ...",
+    "url": "https://nitter.netbub.com/Halder_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "Home | Halder JP — 標準機械部品、治具ソリューション、ハンドツールと航空機器の幅広い製品ラインアップは、全て標準在庫しています",
+    "url": "https://www.halder.com/jp/2",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Halder KG | Standard Parts, Workholding Systems ... — Halder offers as manufacturer a comprehensive range of Standard Parts, Workholding Systems, Hand Tools and Aviation Products - available from stock",
+    "url": "https://www.halder.com/eng",
+    "pass": 3
+   },
+   {
+    "quote": "ROEMHELD HALDER K.K., Japan | Halder JP — Aug 20, 2026 · Erwin Halder KG 日本法人（Japan Subsidiary） https://www.roemheld-halder.co.jp/",
+    "url": "https://www.halder.com/jp/1/3/roemheld-halder-k.k.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "ロームヘルド・ハルダー株式会社 – Roemheld Halder K.K. — SIMPLEX、SECURAL、SUPERCRAFTなど、 HALDERのハンマーと工具を用途に合わせて組み合わせたプロモーションボックス。 作業に適した製品を便利なセットでお選びいただけます。",
+    "url": "https://www.roemheld-halder.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Japan (@Halder_Japan) / X — Oct 30, 2023 · ドイツDIN規格の機械要素部品メーカー、ハルダーです🇩🇪アイデアに溢れた製品がたくさんあり〼 球面ワッシャー、円錐シート、リフティングピン、ボールロックピン、スプリングプランジャーなどに強みがあります🔩創業製品のハンマーは工具好きの皆様に大人気です🔨. 【隠れた名作】 ハルダー製手持ち用リフティングピン🇩🇪 天井クレーンを使うまでもない重さなのだけど、手で持ちづらい形状なものを運ぶのにお困りではありませんか？ ネジ穴があれば2点吊りなどで持ち運びできます☝️ #ハルダー #ドイツ halder.com/jp/PM/Standard…",
+    "url": "https://x.com/Halder_Japan",
+    "pass": 3
+   },
+   {
+    "quote": "HALDER | ハンマー・斧・標準機械部品・航空関連部品｜ロームヘルド・... — HALDER（ハルダー）は、ドイツ発の高品質なハンマー・作業工具・標準機械部品を提供するメーカーです。 SUPERCRAFT、SIMPLEX、BASEPLEXなどの人気ハンマーをはじめ、製造現場の作業効率と品質向上を支える幅広い製品をご紹介。",
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Halder achieves rapid ERP rollout and streamlined ... — Halder (Wholesale) partnered with Abas ERP (Computer Software) to solve key challenges. \"Halder - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/abas-erp/case-study/halder-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How Halder Uses Software & Services — Explore case studies featuring Halder as the customer — learn how vendors and partners helped Halder solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/halder",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Halder KG | Standard Parts, Workholding Systems ... — More than 85 years of experience, around 220 employees worldwide, sophisticated machinery as well as a wide range of products are the essential prerequisites enabling us to rapidly and reliably fulfill the most diverse needs of our customers.",
+    "url": "https://www.halder.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Halder KG - a competent partner — From a trading company for products of the Halder Group to a full-service provider in the field of water and laser cutting. For more than 85 years we have been a reliable and competent partner for industry and trade.",
+    "url": "https://www.halder.com/company/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "Case study | Halder Slovenija - LinkedIn — August Wenzler Maschinenbau GmbH, renowned for its 5-axis machining centers, embarked on this journey to bolster stability and productivity in automotive manufacturing.",
+    "url": "https://www.linkedin.com/posts/halder-slovenija_case-study-activity-7133346685744766976-ORfl",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Revenue, Funding & Valuation - prospeo.io — What are the revenues of Halder? Halder generates an estimated annual revenue of $1,112,215. This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/halder-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Venture — Company Profile | The Company Check — Halder Venture was founded in 1924 in Kolkata, India, where rice and oil brands are managed within the food processing sector. Operations focus on the production, branding, and distribution of these staple commodities across domestic markets.",
+    "url": "https://www.thecompanycheck.com/company/b/halder-venture/470q50quhd949axm5",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Venture (BOM:539854) Revenue - Stock Analysis — 3 days ago · In the fiscal year ending March 31, 2026, Halder Venture had annual revenue of 6.46B, down 23.48%. That makes Halder Venture the 23,204th largest company in the world by revenue and 1,437th in India.",
+    "url": "https://stockanalysis.com/quote/bom/539854/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Venture - 2026 Company Profile & Team - Tracxn — Apr 4, 2026 · Halder Venture's funding and investors Halder Venture has not raised any funding rounds yet.",
+    "url": "https://tracxn.com/d/companies/halderventure/__-WNvsBgoFRuIyKDkBwWifBMprQuisYTQ7TpLHZxs4hM",
+    "pass": 3
+   },
+   {
+    "quote": "Halder Venture - 2025 Company Profile & Team - Tracxn — Nov 18, 2025 · Halder Venture - About the company Halder Venture is a public company based in Kolkata (India), founded in 1924 by Brindaban Chandra Halder. It operates as a Brand of rice and oil. The company has 946 active competitors, including 23 funded and 57 that have exited.",
+    "url": "https://tracxn.com/d/companies/halder-venture/__-WNvsBgoFRuIyKDkBwWifBMprQuisYTQ7TpLHZxs4hM",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "halder (@JoyHald18) / X halder @JoyHald18 7h I Think Its GTD!🤍🖤 Grateful to @IThinkItsArt for making this journey special. ️🔥",
+    "url": "https://x.com/joyhald18",
+    "pass": 3
+   },
+   {
+    "quote": "Ben Halder (@CoachHalder) / X Paige Halder won the pentathlon in a personal-best 3,481 points. Sophia Truscott claimed second in a career-best 3,469 points.",
+    "url": "https://x.com/CoachHalder",
+    "pass": 3
+   },
+   {
+    "quote": "Alaka Halder (@HalderAlaka) / X Alaka Halder @HalderAlaka Hosting conversations with writers, economists & technologists • Healthcare researcher • Head of Data @ joinarlo • Previously @ PrincetonEcon, @ getgarner Austin / NYC alakahalder.xyz",
+    "url": "https://x.com/HalderAlaka",
+    "pass": 3
+   },
+   {
+    "quote": "saheli halder (@halder_saheli) / X 42 followers · 66 following. New Delhi, India. Joined Sep 2015. See the latest conversations with @halder_saheli",
+    "url": "https://x.com/halder_saheli",
+    "pass": 3
+   },
+   {
+    "quote": "halder (@halder) / X 83 followers · 36 following. Joined Mar 2008. See the latest conversations with @halder",
+    "url": "https://x.com/halder",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Halder, Inc. - LinkedIn Due to our high quality standards and our target-oriented thinking aimed at ensuring an optimal utilization of our products, Halder is firmly established as a competent partner helping to meet ...",
+    "url": "https://www.linkedin.com/company/halder-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "halder - LinkedIn halder | 2,618 followers on LinkedIn. Halder GmbH - Unique businesses deserve a unique investment partner | We’ve been a trusted partner for Mittelstand companies in the DACH region since...",
+    "url": "https://www.linkedin.com/company/halder-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Arobindo Halder - Head of Product & Business Growth | UPI ...Alok Halder - Perennation Computer Solutions Global Private ...Taanusha Halder - Department of Justice QLD | LinkedInMike Halder - CEO at Halder Group | Helping Businesses Launch ...Halder Slovenija | LinkedIn Arobindo Halder Head of Product & Business Growth | UPI, Cards, Digital Payments, SEPA/BACS/CHAPS/SWIFT | 20M+ User Platform Buil",
+    "url": "https://in.linkedin.com/in/arobindohalder",
+    "pass": 3
+   },
+   {
+    "quote": "Alok Halder - Perennation Computer Solutions Global Private ...Taanusha Halder - Department of Justice QLD | LinkedInMike Halder - CEO at Halder Group | Helping Businesses Launch ...Halder Slovenija | LinkedIn Alok Halder Bengaluru, Karnataka, India 37K followers 500+ connections See your mutual connections A highly experienced Information Technology (IT) professional with an extensive… · Experien",
+    "url": "https://in.linkedin.com/in/alok-halder-765274b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Halder Inc. - FacebookErwin Halder KG - Handwerkzeuge - FacebookMike Halder - FacebookSt. Patrick Parish - Halder | Mosinee WISt. Patrick's Fish Fry | Mosinee WI - FacebookHalder Community Club's Ballpark Events - FacebookMichelle Halder - Facebook Oct 7, 2025 · With the Halder Simplex line, you can customize your mallet with your needs in mind. With several sizes and insert material options to ch",
+    "url": "https://www.facebook.com/HalderInc/",
+    "pass": 3
+   },
+   {
+    "quote": "Erwin Halder KG - Handwerkzeuge - FacebookMike Halder - FacebookSt. Patrick Parish - Halder | Mosinee WISt. Patrick's Fish Fry | Mosinee WI - FacebookHalder Community Club's Ballpark Events - FacebookMichelle Halder - Facebook Nov 6, 2026 · Erwin Halder KG - Handwerkzeuge. 8,102 followers · 339 talking about this. 💥🔨IMPACT FOR ANY INDUSTRY🔨💥 Soft-Face & Dead-Blow Hammers | Forestry Tools... Jul 7,",
+    "url": "https://www.facebook.com/Haldertools/",
+    "pass": 3
+   },
+   {
+    "quote": "Mike Halder - FacebookSt. Patrick Parish - Halder | Mosinee WISt. Patrick's Fish Fry | Mosinee WI - FacebookHalder Community Club's Ballpark Events - FacebookMichelle Halder - Facebook Jul 7, 2026 · Mike Halder. 2,018 followers. Mike Halder, Weltmeister Iame X30 Schaltkartklasse 2013 und Dritter der Rookie Wertung im Porsche Ca Nov 22, 2026 · St. Patrick Parish - Halder, Mosinee. 372 followers · 2",
+    "url": "https://www.facebook.com/MikeHalderOfficial/",
+    "pass": 3
+   },
+   {
+    "quote": "St. Patrick Parish - Halder | Mosinee WISt. Patrick's Fish Fry | Mosinee WI - FacebookHalder Community Club's Ballpark Events - FacebookMichelle Halder - Facebook Nov 22, 2026 · St. Patrick Parish - Halder, Mosinee. 372 followers · 21 talking about this · 119 were here. MASS SCHEDULE: Monday@ 8:00 AM Tuesday @ 6:00 PM Thursday @... Feb 16, 2026 · St. Patrick's Fish Fry, Mosinee. 574 followers · 3 ",
+    "url": "https://www.facebook.com/St.PatsHalder/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.halder.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company/benefits",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company/quality-environment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company/sustainability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company/associated-companies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp/1/1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp/1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp/1/benefits",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp/1/4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp/1/2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp/1/6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/jp/1/3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/company/associated-companies/roemheld-halder-k.k.-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/eng/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/ca/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.halder.com/gb/company/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ec.f-gear.co.jp/category/HALDER/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/halder",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nitter.netbub.com/Halder_Japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.roemheld-halder.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Halder_Japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.roemheld-halder.co.jp/pages/halder",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/abas-erp/case-study/halder-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/halder",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/halder-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/halder-venture/470q50quhd949axm5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/bom/539854/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/halderventure/__-WNvsBgoFRuIyKDkBwWifBMprQuisYTQ7TpLHZxs4hM",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/joyhald18",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CoachHalder",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/HalderAlaka",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/halder_saheli",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/halder-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/halder-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/arobindohalder",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/in/alok-halder-765274b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HalderInc/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Haldertools/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MikeHalderOfficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/St.PatsHalder/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/halder",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HALDER",
+   "results": [
+    "https://en.wikipedia.org/wiki/Franz_Halder",
+    "https://grokipedia.com/page/Franz_Halder",
+    "https://www.halder.com/",
+    "https://www.halderusa.com/",
+    "https://www.halder.com/PM/Standard-Parts",
+    "https://katalog.halder.de/EN/",
+    "https://www.halderusa.com/company/about-us-halder-inc",
+    "https://us.misumi-ec.com/vona2/maker/Halder/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "HALDER 日本 導入",
+   "results": [
+    "https://www.halder.com/jp",
+    "https://ec.f-gear.co.jp/category/HALDER/",
+    "https://www.yusaki-japan.com/halder",
+    "https://nitter.netbub.com/Halder_Japan",
+    "https://www.halder.com/jp/2",
+    "https://www.roemheld-halder.co.jp/pages/halder",
+    "https://www.roemheld-halder.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HALDER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.halder.com/eng",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.indexpro.co.jp/distributor/search-maker",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HALDER Japan",
+   "results": [
+    "https://www.halder.com/jp/1/3/roemheld-halder-k.k.-japan",
+    "https://www.roemheld-halder.co.jp/",
+    "https://x.com/Halder_Japan",
+    "https://www.roemheld-halder.co.jp/pages/halder",
+    "https://nitter.netbub.com/Halder_Japan",
+    "https://www.halder.fr/en_fr/company/associated-companies/roemheld-halder-k.k.-japan",
+    "https://www.halder.com/jp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HALDER manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/abas-erp/case-study/halder-customer-case-study",
+    "https://www.casestudies.com/customer/halder",
+    "https://www.halder.com/",
+    "https://www.halder.com/company/about-us",
+    "https://www.linkedin.com/posts/halder-slovenija_case-study-activity-7133346685744766976-ORfl",
+    "https://www.halderusa.com/",
+    "https://www.linkedin.com/posts/halder-slovenija_manufacturing-productivity-transport-activity-7067763807816757248-7o52"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HALDER white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.teachable.com/partners",
+    "https://connect.redhat.com/en/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HALDER founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/halder-revenue",
+    "https://www.thecompanycheck.com/company/b/halder-venture/470q50quhd949axm5",
+    "https://stockanalysis.com/quote/bom/539854/revenue/",
+    "https://tracxn.com/d/companies/halderventure/__-WNvsBgoFRuIyKDkBwWifBMprQuisYTQ7TpLHZxs4hM",
+    "https://tracxn.com/d/companies/halder-venture/__-WNvsBgoFRuIyKDkBwWifBMprQuisYTQ7TpLHZxs4hM",
+    "https://getlatka.com/companies/halter",
+    "https://www.emis.com/php/company-profile/IN/Halder_Venture_Ltd_en_4117918.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com HALDER",
+   "results": [
+    "https://note.com/hirokimiyano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com HALDER",
+   "results": [
+    "https://x.com/joyhald18",
+    "https://x.com/CoachHalder",
+    "https://x.com/HalderAlaka",
+    "https://x.com/halder_saheli",
+    "https://x.com/PiyaBuildsAI/status/2128170492674896029",
+    "https://x.com/PriyankaaHalder",
+    "https://x.com/PiyaBuildsAI/status/2127686388682227801"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com HALDER",
+   "results": [
+    "https://www.linkedin.com/company/halder-inc-",
+    "https://www.linkedin.com/company/halder-gmbh",
+    "https://in.linkedin.com/in/arobindohalder",
+    "https://in.linkedin.com/in/alok-halder-765274b",
+    "https://au.linkedin.com/in/thalder",
+    "https://ca.linkedin.com/in/mike-halder-280923100",
+    "https://si.linkedin.com/company/halder-slovenija"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com HALDER",
+   "results": [
+    "https://www.facebook.com/HalderInc/",
+    "https://www.facebook.com/Haldertools/",
+    "https://www.facebook.com/MikeHalderOfficial/",
+    "https://www.facebook.com/St.PatsHalder/",
+    "https://www.facebook.com/Halderfishfry/",
+    "https://www.facebook.com/HalderCommunityClub/",
+    "https://www.facebook.com/MichelleHalderOfficial/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HALDER note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "HALDER X 投稿",
+   "results": [
+    "https://x.com/halder",
+    "https://www.tiktok.com/@halder.x",
+    "https://www.halder.com/",
+    "https://www.instagram.com/misti_halder_0/",
+    "https://www.youtube.com/@wstrikesxxss",
+    "https://www.tiktok.com/@halder.x/video/7692395367865781522",
+    "https://x.com/hal03neko/status/2126230607726576123"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部32頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部32頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像0件／外部32頁・検索13回）"
+ }
+}

@@ -1,0 +1,284 @@
+{
+ "name": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T08:10:29.772695+00:00",
+ "official_url": "https://classcnc.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Class CNC profesyonel teknik servis ekibi ile; “En yüksek seviyede hizmet kalitesi ve müşteri memnuniyeti” hedefi ve sektörde örnek olarak gösterilen, referans teşkil eden bir şirket olma amacı ile çalışmalarına devam etmektedir.",
+    "url": "https://classcnc.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Makinelerinizin kusursuz şekilde programlanması, kullanımı ve bakımı için son versiyon kontrol üniteleri, 3 boyutlu programlama ve simülasyonları ile kolay, anlaşılabilir ve profesyonel CNC eğitimleri veriyoruz.",
+    "url": "https://classcnc.com.tr/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CLASS CNC MUHENDISLIK MAKINA SANAYI VE TICARET LIMITED ...CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. | Machineerclasscnc | Bursa - FacebookCLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. — Find company research, competitor information, contact details & financial data for CLASS CNC MUHENDISLIK MAKINA SANAYI VE TICARET LIMITED SIRKETI of Bursa. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.class_cnc_muhendislik_makina_sanayi_ve_ticaret_limited_sirketi.e098d67e15a7e5e70e9f21647830b54e.html",
+    "pass": 3
+   },
+   {
+    "quote": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. | Machineer — Oct 13, 2026 · CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. - Takım Tezgahları - Nilüfer, Bursa. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerin...",
+    "url": "https://machineer.com.tr/tr/firmalar/class-cnc-muhendislik-makina",
+    "pass": 3
+   },
+   {
+    "quote": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. — CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/class-cnc-muhendislik-makina-san-ve-tic-a-s",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://classcnc.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.class_cnc_muhendislik_makina_sanayi_ve_ticaret_limited_sirketi.e098d67e15a7e5e70e9f21647830b54e.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/class-cnc-muhendislik-makina",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/classcnc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cimco.com/contact/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/class-cnc-engineering-automation--muhendislik-makina/556213588",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. 日本 導入",
+   "results": [
+    "https://classcnc.com.tr/en/",
+    "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "https://classcnc.com.tr/",
+    "https://www.dnb.com/business-directory/company-profiles.class_cnc_muhendislik_makina_sanayi_ve_ticaret_limited_sirketi.e098d67e15a7e5e70e9f21647830b54e.html",
+    "https://machineer.com.tr/tr/firmalar/class-cnc-muhendislik-makina",
+    "https://www.facebook.com/102428522345795/",
+    "https://maktekkonya.com/en/exhibitor-list/class-cnc-muhendislik-makina-sanve-ticas-163091-3264"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. Japan",
+   "results": [
+    "https://classcnc.com.tr/en/",
+    "https://classcnc.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "https://machineer.com.tr/tr/firmalar/class-cnc-muhendislik-makina",
+    "https://kimuretir.com/en/company/class-cnc-muhendislik-makina-san-ve-tic-a-s",
+    "https://www.maktekfuari.com/en/brand/class-cnc-muhendislik-makina-sanve-ticas",
+    "https://www.tornos.com/en/contacts/turkey"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. manufacturing customer case study",
+   "results": [
+    "https://classcnc.com.tr/en/",
+    "https://classcnc.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "https://tr.linkedin.com/company/classcnc",
+    "https://www.ekonomim.com/sirketler/class-cnc-uretimdeki-katma-degeri-artirmak-icin-calisiyor-haberi-731970",
+    "https://maktekkonya.com/katilimci-listesi/class-cnc-muhendislik-makina-sanve-ticas-163091-3264",
+    "https://www.maktekfuari.com/en/brand/class-cnc-muhendislik-makina-sanve-ticas"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://www.cimco.com/contact/reseller/",
+    "https://support.apple.com/guide/business/manage-device-suppliers-axmef1c47493/web",
+    "https://www.jdpower.com/",
+    "https://marketplace.microsoft.com/en-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "https://www.zoominfo.com/c/class-cnc-engineering-automation--muhendislik-makina/556213588",
+    "https://www.emis.cn/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "https://classcnc.com.tr/en/",
+    "https://www.dnb.com/business-directory/company-profiles.class_cnc_muhendislik_makina_sanayi_ve_ticaret_limited_sirketi.e098d67e15a7e5e70e9f21647830b54e.html",
+    "https://www.linkedin.com/company/classcnc",
+    "https://classcnc.com.tr/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş.",
+   "results": [
+    "https://www.facebook.com/102428522345795/",
+    "https://www.facebook.com/p/classcnc-100083057632430/",
+    "https://www.facebook.com/gulmakotomasyon/",
+    "https://www.facebook.com/celikmakinacnc/",
+    "https://www.facebook.com/mitcnc.makina/",
+    "https://www.facebook.com/MachineryCnc/",
+    "https://www.facebook.com/groups/857485874334312/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. note 社長",
+   "results": [
+    "https://classcnc.com.tr/en/",
+    "https://classcnc.com.tr/",
+    "https://www.linkedin.com/company/classcnc",
+    "https://kimuretir.com/tr/company/class-cnc-muhendislik-makina-san-ve-tic-a-s",
+    "https://www.instagram.com/classcnc/",
+    "https://www.maktekfuari.com/en/brand/class-cnc-muhendislik-makina-sanve-ticas",
+    "https://www.tornos.com/en/contacts/turkey"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CLASS CNC MÜHENDİSLİK MAKİNA SAN.VE TİC.A.Ş. X 投稿",
+   "results": [
+    "https://classcnc.com.tr/en/",
+    "https://classcnc.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Class_Cnc_Muhendislik_Makina_AS_en_16382615.html",
+    "https://machineer.com.tr/tr/firmalar/class-cnc-muhendislik-makina",
+    "https://kimuretir.com/en/company/class-cnc-muhendislik-makina-san-ve-tic-a-s",
+    "https://maktekkonya.com/en/exhibitor-list/class-cnc-muhendislik-makina-sanve-ticas-163091-3264",
+    "https://www.tornos.com/en/contacts/turkey"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）"
+ }
+}

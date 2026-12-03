@@ -3392,11 +3392,21 @@
 - 「』【世界情勢理解】【英語スピーチ】 リスニング 日本語字幕」（https://www.youtube.com/watch?v=XiBgGibcEfI）
 - 「Safran has a global presence, with 92,000 employees and sales of 23.2 billion euros in 2023, and holds, alone or in partnership, world or regional leadership positions in its core markets. Safran undertakes research and development programs to maintain the environmental priorities of its R&T and inn」（https://www.composite-integration.co.uk/case-studies/safran/）
 
+## Kisling AG（https://www.kisling.com/）
+- 「InterSpiN-Projekt Japan」（https://www.composites-united.com/en/welcom-kisling-ag/）
+- 「Composites United e.V. is a network of companies and research institutions that covers the entire value chain for fiber-based high-performance applicationsn in Germany, Austria and Switzerland. There are also international representations in Japan and China.」（https://www.composites-united.com/en/welcom-kisling-ag/）
+
+## Royal3D（https://royal3d.nl/）
+- 「Royal3D社が産業用3Dプリント向け温度監視ツール「Interlayer Control System」を発表 | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2026/d20260401_03.html）
+
 ## Alma（https://almacam.com/）
 - 「Signature of distribution agreements for CAD/CAM software in Japan and Korea.」（https://almacam.com/company/history/）
 - 「New distribution agreement for CAD/CAM software (Vietnam, Japan, New-Zealand, Malaysia, etc.).」（https://almacam.com/company/history/）
 - 「 日本にシステムを通じた図書館コミュニティを作りたい」（https://www.daitoken.com/kyoto/event/pdf/20210110-2.pdf）
 - 「Harry Ritter founded Alma in 2018 and led it as CEO. Alma had 1,282 employees (November 2025, LinkedIn).」（https://getlatka.com/companies/helloalma.com）
+
+## DEEP Manufacturing Ltd.（https://www.deepmanufacturing.com/）
+- 「DEEP Manufacturing社とFortius Metals社が量産規模のマルチマテリアルWAAM（ワイヤアーク積層造形）を目指す | CAD Japan.com（大塚商会）」（https://www.cadjapan.com/news/2026/d20260616_03.html）
 
 ## Polymet Corporation（https://polymet.us/）
 - 「図8: AI時代に求められるスキルの変化 図9: Polymet AI導入による開発サイクルの短縮効果（概念図） Polymetに関するよくある質問（FAQ） AI生成画像 Q1. Polymet AIは日本語に対応していますか？ A1. 2025年11月現在、UIやプロンプトは主に英語での利用が推奨されています」（https://skywork.ai/skypage/ja/polymet-ai-guide/1985188019544858624）
@@ -3405,6 +3415,11 @@
 
 ## Coriolis Composites（https://www.coriolis-composites.com/）
 - 「Extended in relevant countries (Europe, USA, Brazil, China, Japan, Korea…) and six trademarks registered in France and abroad」（https://www.coriolis-composites.com/our-company/）
+
+## xBeam / NVO Chervona Hvylia（https://www.twi-global.com/media-and-events/press-releases/2024/revolutionise-your-additive-manufacturing-with-twi）
+- 「Japan and South Korea」（https://www.twi-global.com/media-and-events/press-releases/2024/revolutionise-your-additive-manufacturing-with-twi）
+- 「Japan and South Korea」（https://www.twi-global.com/careers）
+- 「Japan and South Korea」（https://www.twi-global.com/what-we-do/research-and-technology/technologies/welding-joining-and-cutting/electron-beam-technology/advanced-eb-equipment-and-qa-solutions/beamassure）
 
 ## TARTLER GmbH（https://www.tartler.com/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=Kw4RwVH4zwQ）
@@ -3538,8 +3553,23 @@
 - 「4020-23, Wada, Matsumoto-shi, Nagano, 390-1242, Japan」（https://mmptechnology.com/about-us/）
 - 「BinC Industries has expanded through partnerships in Germany (First Surface), India (Infini Precision), Japan (Infini Japan), and China (Bridge Fine Works). Our joint ventures represent our commitment to global growth and superior products and services for customers.」（https://mmptechnology.com/about-us/）
 
+## VLM SAS（https://www.vlm-robotics.fr/）
+- 「Vision-language model performance on the Japanese Nuclear Medicine Board Examination: high accuracy in text but challenges with image interpretation - PMC」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/）
+- 「Vision-language model performance on the Japanese Nuclear Medicine Board Examination: high accuracy in text but challenges with image interpretation」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/）
+- 「Department of Radiology, Nagoya University Graduate School of Medicine, Nagoya, Aichi Japan」（https://pmc.ncbi.nlm.nih.gov/articles/PMC12559035/）
+
 ## Grenzebach Additive Solutions GmbH（https://www.grenzebach.com）
 - 「Japan Wsew Battery 2016」（https://bbs.fobshanghai.com/company/n1kb78c9658l627.html）
+
+## Shenzhen Jinshi 3D Printing Technology Co., Ltd.（https://www.kings3dprinter.com）
+- 「Over 5,000 Kings 3D printers — including SLA, SLM, SLS, and FGF models — were sold in more than 40 countries worldwide, such as Germany, the UK, France, Italy, Turkey, Japan, South Korea, the US, and Brazil, supporting industries from automotive and aerospace to healthcare, molds, and cultural desig」（https://www.kings3dprinter.com/）
+- 「Over 5,000 Kings 3D printers — including SLA, SLM, SLS, and FGF models — were sold in more than 40 countries worldwide, such as Germany, the UK, France, Italy, Turkey, Japan, South Korea, the US, and Brazil, supporting industries from automotive and aerospace to healthcare, molds, and cultural desig」（https://www.kings3dprinter.com/about-us/）
+
+## rxglobal.com（https://rxglobal.com）
+- 「Since our establishment in 1986, we have contributed to the development of various industries, as well as the revitalisation of the Japanese economy by organising professional tradeshows where exhibitors and visitors conduct serious business discussions.」（https://rxglobal.com/rx-japan）
+- 「By organising valuable international exhibitions, we are fully committed to promoting the business between Japan and the world. Our goal is to expand our role, building on our flagship events and leveraging our capabilities in data and technology to create all year round communities that support bus」（https://rxglobal.com/rx-japan）
+- 「Spotlight on… Ai Momoi, Sales Director, Japan」（https://rxglobal.com/rx-japan）
+- 「完全子会社および合弁会社のネットワークを通じて、中国および新興海外市場において、自動車、電子、スマート製造、医療・製薬・ヘルスケア、ビューティー・化粧品、ライフスタイル、印刷・パッケージング、ギフト・リテール、金属加工・産業素材という9つの主要産業クラスターにわたり、高水準の国際見本市を数多く開催しています」（https://www.rxglobal.com.cn/ja.html）
 
 ## Librestream（https://librestream.com/）
 - 「Librestream Brings its Onsight Augmented Reality Solution to Japan and Establishes Localized Sales and Support Operations」（https://www.media-outreach.com/news/company/8015/librestream/）
@@ -3547,10 +3577,20 @@
 - 「WINNIPEG, MB, June 17, 2021 /PRNewswire/ -- Librestream, the #1-rated provider of augmented reality (AR) and remote collaboration solutions, expands its investment in Japan with an in region office and staff, supporting its growing customer base in the APAC region.」（https://growjo.com/company/Librestream_Technologies）
 - 「In October 2025, Librestream was acquired by N. Harris Computer Corporation. Harris provides mission-critical software to more than 100,000 clients in utilities, the public sector, government and healthcare, with more than 15,000 employees in over 200 business units worldwide.」（https://librestream.com/about/）
 
+## Blaxtair (Arcure)（https://blaxtair.com/）
+- 「BLAXTAIR is taking Japan by storm and setting news standards」（https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan）
+- 「"Blaxtair has just installed its 100th smart camera in Japan in just a single year of marketing. And even better than that, there is now a safety label created to distinguish the sites using it, and it will soon be rolled out on milling machines produced by a national manufacturer."」（https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan）
+- 「Take for example Japan and move forward. Install the smart camera for the security of your employees.」（https://www.groupealltech.com/EN/about-us/news/452-blaxtair-japan）
+
 ## Attention（https://www.attention.com）
 - 「Attention deficit hyperactivity disorder in Japan — Grokipedia」（https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan）
 - 「Attention deficit hyperactivity disorder (ADHD) in Japan」（https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan）
 - 「The conceptualization of attention-related difficulties in Japan traces back to the early 20th century. Psychologist Yujiro Motora developed training methods to address distractibility in schoolchildren, offering the earliest documented recognition of symptoms resembling those of attention deficit h」（https://grokipedia.com/page/Attention_deficit_hyperactivity_disorder_in_Japan）
+
+## Asyntai（https://asyntai.com/）
+- 「AI chat for Japanese BASE shops」（https://asyntai.com/ecommerce-ai-solutions/）
+- 「AI chat for Japanese futureshop stores」（https://asyntai.com/ecommerce-ai-solutions/）
+- 「AI chat for Japanese Welcart shops on WordPress」（https://asyntai.com/ecommerce-ai-solutions/）
 
 ## Astrix（https://astrix.security）
 - 「Astrix Japan - YouTube」（https://www.youtube.com/watch?v=O_esWMqGqsk）
@@ -3646,6 +3686,10 @@
 ## CDT - Coborn Diamond Technology（https://coborn.com/）
 - 「Europe, Japan and Korea」（https://coborn.com/）
 
+## CHANGCHUN RONGDE OPTICS CO.LTD（https://www.roundssencoder.com/）
+- 「EZO SPB-USA Precision Ball Bearings Japan 135225」（https://www.aerospacemanufacturinganddesign.com/article/alpha-listings/）
+- 「Japan Machine Tools Corp. 338980」（https://www.aerospacemanufacturinganddesign.com/article/alpha-listings/）
+
 ## Chia Lern CO. LTD（https://www.chialern.com/）
 - 「We not only supply local buyer, our product sale to all over the world like Northeast Asia (Korea, Japan), Europe (France, Germany, and Netherland,Italy),Middle Asia (Turkey),Australia,Israel,India, Thailand, Singapore, Malaysia.」（https://www.chialern.com/）
 
@@ -3659,6 +3703,11 @@
 - 「Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences」（https://www.3ds.com/insights/customer-stories/asics-personalized-shoes）
 - 「Japanese printing equipment manufacturer ETRIA plans and optimizes its automated assembly lines virtually before implementing them on the factory floor.」（https://www.3ds.com/insights/customer-stories/joby-aviation-air-taxi）
 - 「Dassault Aviation and Dassault Systèmes are two distinct and separate companies. And just like Dassault Aviation, we are part of the Dassault Group.」（https://www.3ds.com/about/company/what-is-dassault-systemes）
+
+## DEX / TE-SHIN Precision Technology CO., LTD（https://www.dexcams.com/en）
+- 「JIMTOF2026 第33回日本国際工作機械見本市」（https://bizexpo.jp/companies/dexcams）
+- 「発売以降、中国、インド、トルコ、韓国、メキシコ、日本、米国などに販売されてきた」（https://bizexpo.jp/companies/dexcams）
+- 「JIMTOF2026 第33回日本国際工作機械見本市に出展した企業」（https://bizexpo.jp/companies/dexcams）
 
 ## E-TECH Machinery Inc（https://www.etechtw.com/）
 - 「Our R&D products resonate with those of Europe, America, and Japan, with a focus on meeting customer and market demands. We closely monitor future industry trends and developments.」（https://www.etechtw.com/company-profile）
@@ -3745,6 +3794,9 @@
 - 「Web販売サービスでは、日本円で決済されます」（https://japanrailpass.net/purchase/price/）
 - 「日本国外の現地通貨における実勢価格は、引換証発行時のBSR(銀行売値)等により換算されます」（https://japanrailpass.net/purchase/price/）
 - 「日本へ来る前に下記の提携オフィスで引換証をお求めください」（https://japanrailpass.net/purchase/overseas/）
+
+## QUASER MACHINE TOOLS（https://www.quaser.com/）
+- 「QUASER MACHINE TOOLS, INC.ON BEHALF(日本) 海关进出口数据 - 贸找找」（https://www.mzhaozhao.com/a/company/58fe19b03d8a5efc6a10f5eae5a838f2）
 
 ## SILMAX（https://www.silmax.it/）
 - 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=WYB7gcEnLUU）

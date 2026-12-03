@@ -1,0 +1,481 @@
+{
+ "name": "Graphenea S.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜MATERIAL_SUPPLY｜返信あり",
+ "researched_at": "2026-12-03T08:06:32.022202+00:00",
+ "official_url": "https://www.graphenea.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "12 graphene devices, with encapsulation on the metal pads to avoid degradation and reduce leakage currents",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "BUY GRAPHENE PRODUCTS",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Graphenea is always aware of the importance of the educational dissemination about the graphene properties and applications",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Buy graphene products",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Graphenea offers Graphene Foundry Services on custom wafers up to 6'' with customized design. This enables fast device prototyping and accelerates the development towards your application.",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Planning your next round of graphene sensing experiments? Until December 20, our full GFET S-Series range is on promotion, with free ship...",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Funded by the European Union with a total budget of €4.92 million, the research and innovation project 2DFIRE has officially started brin...",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Interview with Alba Centeno: Bringing Graphene Closer to Industry T...",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The European 2D-Pilot Line (2D-PL), a Graphene Flagship project, aims to bridge the gap between laboratory research and industrial manufa...",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We started Graphenea with the goal in mind to offer the most affordable, highest quality and reproducible graphene to researchers and companies interested in exploring the potential of graphene",
+    "url": "https://www.graphenea.com/pages/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "In 2013 the company received an investment from Repsol to boost its technological capacity, support its growth as a business and enable it to maintain its international lead within the emerging graphene production sector.",
+    "url": "https://www.graphenea.com/pages/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Graphenea is a partner of the Graphene Flagship. With a budget of €1 billion, the Graphene Flagship represents a new form of joint, coordinated research on an unprecedented scale, forming Europe's biggest ever research initiative.",
+    "url": "https://www.graphenea.com/pages/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Graphenea is also aware of the importance of the educational dissemination about the graphene properties and applications. These are some of our articles published in our blog:",
+    "url": "https://www.graphenea.com/pages/article-graphenea",
+    "pass": 1
+   },
+   {
+    "quote": "Proyecto H2 - H2OPTICS",
+    "url": "https://www.graphenea.com/pages/article-graphenea",
+    "pass": 1
+   },
+   {
+    "quote": "The Properties Of Graphene",
+    "url": "https://www.graphenea.com/pages/article-graphenea",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Graphenea offers custom manufacturing services for graphene-based devices",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The European 2D-Pilot Line (2D-PL), a Graphene Flagship project, aims to bridge the gap between laboratory research and industrial manufa...",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Graphenea acknowledges and thanks the research and development funding received from the following institutions but made possible the development and scale up of the graphene technology for industrial applications.",
+    "url": "https://www.graphenea.com/pages/about-us",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Photoexcitation Cascade And Multiple Hot-Carrier Generation In Graphene",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We've sent you an email with a link to update your password.",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We will send you an email to reset your password.",
+    "url": "https://www.graphenea.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We've sent you an email with a link to update your password.",
+    "url": "https://www.graphenea.com/pages/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We will send you an email to reset your password.",
+    "url": "https://www.graphenea.com/pages/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We've sent you an email with a link to update your password.",
+    "url": "https://www.graphenea.com/pages/article-graphenea",
+    "pass": 1
+   },
+   {
+    "quote": "We will send you an email to reset your password.",
+    "url": "https://www.graphenea.com/pages/article-graphenea",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "グラフェン：株式会社 ニューメタルス エンド ケミカルス コーポレーション",
+    "url": "https://www.newmetals.co.jp/cat07/cat0701/list.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.graphenea.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphenea.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graphenea.com/pages/article-graphenea",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.giance-project.eu/partner/graphenea-s-a/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/graphenea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.newmetals.co.jp/cat07/cat0701/list.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/graphenea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/graphenea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.marketsandmarkets.com/Market-Reports/geography/graphene-market/Japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://graphenemg.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://graphene-flagship.eu/materials/news/quality-control-in-graphene-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://one.oecd.org/document/ENV/CBC/MONO(2026)1/en/pdf",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.looksomething.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/57608-92",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.euacc.ai/company/graphenea-sa-971995582",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Graphenea S.A. 日本 導入",
+   "results": [
+    "https://www.graphenea.com/blogs/graphene-news/48832705-graphenea-active-in-japan?srsltid=AY6E960CUZCQDBp66mrdScJmDfzKB1TOBDEJGLHsmx_kbNxW9WCDdarM",
+    "https://www.giance-project.eu/partner/graphenea-s-a/",
+    "https://jp.linkedin.com/company/graphenea",
+    "https://www.graphenea.com/pages/about-us?srsltid=AY6E9612hQ2u6DvoQ_Wr8YsNs_I4L4SHijxtFc0748DyVmhbHCx2YJgY",
+    "https://www.scientek-co.com/ja/brands/37",
+    "https://www.graphene-info.com/graphenea",
+    "https://www.globenewswire.com/news-release/2022/12/18/2575872/0/ja/%E3%82%B0%E3%83%A9%E3%83%95%E3%82%A7%E3%83%8B%E3%82%A2-graphenea-%E3%81%8C%E7%89%B9%E6%AE%8A%E5%8C%96%E5%AD%A6%E5%93%81%E3%81%AE%E3%82%B9%E3%83%94%E3%83%B3%E3%82%AA%E3%83%95%E4%BC%81%E6%A5%AD%E3%82%AD%E3%83%B4%E3%82%A9%E3%83%AD-kivoro-%E3%82%92%E8%A8%AD%E7%AB%8B.html",
+    "https://www.understandingnano.com/graphenea.html",
+    "https://www.newmetals.co.jp/cat07/cat0701/list.html",
+    "https://www.graphenea.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Graphenea S.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.graphenea.com/?srsltid=AY6E963kx1lGWrLl7RSZHmHwRu1pzSFSHDOoi08nbHiE7VUvrR61IbQO",
+    "https://www.newmetals.co.jp/cat07/cat0701/list.html",
+    "https://www.graphenea.com/pages/about-us?srsltid=AY6E963IJzLWFgHd1aLqhAmCCr4BgaZbNsmEyxUJo6q8LUcXd-Iy9ty_",
+    "https://jp.linkedin.com/company/graphenea",
+    "https://www.graphene-info.com/graphenea",
+    "https://www.scientek-co.com/ja/brands/37",
+    "https://www.graphenea.com/blogs/graphene-news/48832705-graphenea-active-in-japan?srsltid=AY6E963ngxncMYSqKlzGSsYNWlWefxZPTh4ZtWc_vSFYNz-KqhO4V9UT",
+    "https://apmc-mwe.org/mwe2025/kigyo/data/B07801.html",
+    "https://www.gminsights.com/ja/industry-analysis/graphene-market"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Graphenea S.A. Japan",
+   "results": [
+    "https://www.graphenea.com/blogs/graphene-news/48832705-graphenea-active-in-japan?srsltid=AY6E963xa8tZG3ZRXfl3eC_OJMHXOi77EKt9lUA4cwz_VCD7v9o8Fpcw",
+    "https://www.linkedin.com/company/graphenea",
+    "https://www.marketsandmarkets.com/Market-Reports/geography/graphene-market/Japan",
+    "https://www.graphenea.com/?srsltid=AY6E9634euHNDkWlLENsPazXuKOqtUMTv4oxFO8eJ0LsghDvwrcg6cGa",
+    "https://www.graphene-info.com/graphene-platform",
+    "https://www.semi.org/en/resources/member-directory/graphenea-semiconductor-slu",
+    "https://grapheneplatform.com/company/",
+    "https://www.giance-project.eu/partner/graphenea-s-a/",
+    "https://materplat.org/en/capacities/graphenea-2/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Graphenea S.A. manufacturing customer case study",
+   "results": [
+    "https://www.graphenea.com/pages/graphenea-foundry?srsltid=AY6E962raAJyjSsNLVD-Tciywj30rF_SBNbZNfZyiHVxTP_lt1A_miXi",
+    "https://graphenemg.com/case-studies/",
+    "https://graphene-flagship.eu/materials/news/quality-control-in-graphene-manufacturing/",
+    "https://one.oecd.org/document/ENV/CBC/MONO(2026)1/en/pdf",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E960885zYoRxO8rflabTDvgwbq8ktAc5DExmJOJ70Ul0BxqcuzwXG",
+    "https://www.graphene-info.com/graphenea",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.linkedin.com/company/graphenea",
+    "https://www.nunano.com/case-studies",
+    "https://www.academia.edu/74847483/Future_of_manufacturing_Graphenea_Value_chain_case_study"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Graphenea S.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.graphenea.com/pages/about-us?srsltid=AY6E962fA7-tNVy2edR7NQUWc8x0sZ-dMC00jDcdbBAyVQcfeSE0ZZ71",
+    "https://www.looksomething.com/resellers",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://webinone.com/reseller-program",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://www.agentz.ai/partners",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Graphenea S.A. founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/57608-92",
+    "https://www.graphenea.com/blogs/graphene-news/graphenea-announces-financial-figures-for-2022-with-a-strong-34-growth-rate?srsltid=AY6E961ThyJTkVTjs2TlKM55cHoog2R6FaD20o9soKyNS4vLwTqEtGcn",
+    "https://www.euacc.ai/company/graphenea-sa-971995582",
+    "https://www.graphenea.com/pages/about-us?srsltid=AY6E963x28pD27YN1rkHY2cGc8ExyGmIiZTg-GWSP4aJIViUe7HF9ohS",
+    "https://biconsortium.eu/member/graphenea",
+    "https://www.euacc.ai/organisations/graphenea-sa-971995582",
+    "https://uk.finance.yahoo.com/quote/GMG.V/",
+    "https://www.graphenea.com/blogs/graphene-news/31696897-graphenea-secures-2-5-million-to-install-a-new-production-plant?srsltid=AY6E9620Ln5fToWnINlXmfNCXAChbodzfRtrGN2BOycj1kV1LKZg2aRf",
+    "https://www.marketresearchfuture.com/reports/graphene-market-2987"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com Graphenea S.A.",
+   "results": [
+    "https://note.com/amatsuka65homare",
+    "https://note.com/kentabright",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/osirius3150/n/n5105c880ad9c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Graphenea S.A.",
+   "results": [
+    "https://x.com/CarbonWaters?lang=bg",
+    "https://x.com/johnowhitaker",
+    "https://x.com/graphenea",
+    "https://x.com/graphenea/status/1992883599729991956",
+    "https://x.com/graphenea/status/2123728548808569245",
+    "https://x.com/GrapheneEU",
+    "https://x.com/graphenea/status/1760574554223607975",
+    "https://x.com/GrapheneCanada",
+    "https://x.com/graphergia_eu"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com Graphenea S.A.",
+   "results": [
+    "https://www.linkedin.com/company/graphenea",
+    "https://es.linkedin.com/company/graphenea",
+    "https://www.linkedin.com/pulse/top-10-graphene-electronics-companies-tropos-track-tj3wc",
+    "https://www.linkedin.com/in/jesusdelafuente",
+    "https://se.linkedin.com/company/grapheneeu",
+    "https://es.linkedin.com/in/alba-centeno-perez",
+    "https://www.linkedin.com/pulse/graphene-based-materials-water-purification-zwrzf",
+    "https://www.linkedin.com/posts/giance-project_giance-grapheneweek2026-graphene-activity-7510372099408973824-seEo",
+    "https://es.linkedin.com/in/jeremey-shipp",
+    "https://es.linkedin.com/in/amaia-zurutuza-2930264"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com Graphenea S.A.",
+   "results": [
+    "https://www.facebook.com/Statnano/posts/graphenea-launches-specialty-chemical-spin-off-kivoro-graphenea-sa-a-world-leadi/830047675053677/",
+    "https://www.facebook.com/newtothestreet/posts/gmg-earns-verified-graphene-producer-certification-graphene-manufacturing-group/1826795255439475/",
+    "https://www.facebook.com/avadaingraphene/posts/graphene-flakes-an-emerging-megatrend-for-the-21st-century-flakes-are-the-prefer/163735552901073/",
+    "https://www.facebook.com/groups/1464481267692157/posts/2176738659799744/",
+    "https://www.facebook.com/fb-answers/graphene-heating-panel-production-line-suppliers/",
+    "https://www.facebook.com/GrapheneEU/posts/what-does-it-take-for-a-new-material-to-reach-the-marketat-graphene-week-2026-ex/1574919994681672/",
+    "https://www.facebook.com/newtothestreet/posts/driving-sustainable-innovation-graphene-manufacturing-group-ltd-otcqx-gmgmf-is-f/1812398843545783/",
+    "https://www.facebook.com/MaterialScienceconference/posts/graphene-origami-as-a-mechanically-tunable-plasmonic-structure-for-detection-of/768247983556073/",
+    "https://www.facebook.com/ConcreteProductsMagazine/posts/hydrograph-clean-power-has-announced-the-commercial-launch-of-fractal-graphene-p/1461756522662691/",
+    "https://www.facebook.com/grapheneananomaterials/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Graphenea S.A. note 社長",
+   "results": [
+    "https://www.graphenea.com/pages/about-us?srsltid=AY6E960YSIRo5a31Nvp9xGvJgnjhNsdkXclUsNzQYEf7mVuVbzbm9z6v",
+    "https://www.linkedin.com/company/graphenea",
+    "https://www.graphenea.com/pages/team-old?srsltid=AY6E961I7uRnYfNucraY22rzOjLhzfVVYn5AOSMnFfBZpree28D7FMg8",
+    "https://www.giance-project.eu/partner/graphenea-s-a/",
+    "https://www.sigmaaldrich.com/US/en/technical-documents/technical-article/materials-science-and-engineering/bioelectronics/graphene-in-biotechnology?srsltid=AY6E963__qSTuBMSAV_W-XDO-5i4MtHNbVE8rLEqzoklsSlRS5UQPjyZ",
+    "https://www.graphene-info.com/graphenea",
+    "https://www.facebook.com/grapheneananomaterials/",
+    "https://x.com/graphenea",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11802748/",
+    "https://www.graphenea.com/pages/about-us"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Graphenea S.A. X 投稿",
+   "results": [
+    "https://www.graphenea.com/?srsltid=AY6E963rWxZix_M7BLZOOXDmIJAb_fM2p8RZg-xW8dlfIYQVICmi3HZ3",
+    "https://x.com/graphenea",
+    "https://www.linkedin.com/company/graphenea",
+    "https://www.facebook.com/grapheneananomaterials/",
+    "https://www.graphenea.com/pages/about-us?srsltid=AY6E961vw50kIJ0LBG5FbRF9ktSVOnkHd6xfFeOqmDywXx4mvipFOadV",
+    "https://www.giance-project.eu/partner/graphenea-s-a/",
+    "https://www.euacc.ai/company/graphenea-sa-971995582",
+    "https://www.semi.org/en/resources/member-directory/graphenea-semiconductor-slu",
+    "https://www.instagram.com/graphenea/",
+    "https://www.graphenea.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部14頁・検索12回）"
+ }
+}

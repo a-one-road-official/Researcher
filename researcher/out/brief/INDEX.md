@@ -8,89 +8,89 @@
 - 事業の層を混ぜない：①領域＝樹脂以外（決定済み）②やること＝海外の製品を担いで日本で売る、または日本の製品を海外に売る（決定済み）③財布の入り口（消費か投資か）④ビジネスモデル（A1がどうお金を受け取るか）。決まっていないのは③④だけ。
 - 答えに使いたい事実が無かった・薄かった箱は、答えの最後に「掘る対象」として挙げる（次の回でリサーチャーの対象に足す）。
 
-## 更新：2026-12-03 16:31 JST
+## 更新：2026-12-03 18:54 JST
 
 ## この24時間で増えた事実（一部）
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（Facebook・検索結果の抜粋）：「世界初の実物大・超リアルな人型ロボットが登場！このほど中国浙江省... Nov 6, 2026 · 世界初の実物大・超リアルな人型ロボットが登場！ このほど中国浙江省烏鎮で開催された2026年世界インターネット大会烏鎮サミットで、超リアルな」https://www.facebook.com/jinminmou/videos/世界初の実物大超リアルな人型ロボットが登場このほど中国浙江省烏鎮で開催された2026年世界インターネット大会烏鎮サミットで超リアルな人型ロボットが展示された価格/1621309665556678/
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（Facebook・検索結果の抜粋）：「【初の人型ロボット「100メートル走チャンピオン」誕生】17日に北京で...ウサイン・ボルトに迫るスピードの人型ロボットが誕生！浙江大学杭州...人型ロボットを待つか、今あるロボットから始めるか、決めていますか...【ロボットの「恥ずかしそ」https://www.facebook.com/jinminmou/videos/初の人型ロボット100メートル走チャンピオン誕生17日に北京で行われた2025世界人型ロボット競技大会100メートル短距離走決勝で北京人型ロボットイノベーション/1283658783224435/
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（Facebook・検索結果の抜粋）：「ウサイン・ボルトに迫るスピードの人型ロボットが誕生！浙江大学杭州...人型ロボットを待つか、今あるロボットから始めるか、決めていますか...【ロボットの「恥ずかしそうに顔を覆う」走り方が話題に！】8月23日に...人型ロボット研究開発チーム」https://www.facebook.com/jinminmou/videos/ウサインボルトに迫るスピードの人型ロボットが誕生/3114577675404446/
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（LinkedIn・検索結果の抜粋）：「William Griffith - Roboticist and Electrical Engineer ...Will Culligan - Robotics Engineer | LinkedInSuresh Chandrasekar」https://www.linkedin.com/in/william-griffith-267765164
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（LinkedIn・検索結果の抜粋）：「Will Culligan - Robotics Engineer | LinkedInSuresh Chandrasekar - Founder & CEO, Doozy Robotics ...Hyun-kyu Lim 님 - Dire」https://ca.linkedin.com/in/willcullen
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客（金を払う側）：「人手不足倒産225件――人型ロボットは「採用できない1人」を補えるのか」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客（金を払う側）：「政府は2040年までに、国内で1000万台規模のAIロボットを導入する目標を掲げています」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客（金を払う側）：「BMWの米国工場では、Figure AIの人型ロボットが約11カ月間稼働し、9万個を超える部品の投入作業を担当しました」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜社会（人・担い手）：「人手不足倒産225件――人型ロボットは「採用できない1人」を補えるのか」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜社会（人・担い手）：「人材不足によって断っていた仕事を引き受けられるようになれば、ロボットの導入は売上や生産能力の拡大にもつながります」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜社会（人・担い手）：「トロント、ウォータールー、モントリオールの大学におけるロボット工学プログラムが、人材を育成し、研究用の購入を生み出している」https://www.gminsights.com/ja/industry-analysis/humanoid-robot-market
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の顧客（発注元が求めること）：「センサーは自動車のサプライチェーンと重複する部分が多いものの、ロボットは点群密度や耐衝撃性に対する要求が全く異なり、既存の車載グレード製品では要求を満たすには程遠い」https://finance.biggo.jp/news/3ba87d5d809c1a76
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の顧客（発注元が求めること）：「現在、ロボット市場の規模は依然としてスマートフォンや自動車よりも1桁から2桁小さく、サプライヤーは依然として様子見の状態にある」https://finance.biggo.jp/news/3ba87d5d809c1a76
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の顧客（発注元が求めること）：「それは、ロボットの衝撃や振動に対する安定性への要求が、自動車の安全基準さえも上回るということだ」https://finance.biggo.jp/news/3ba87d5d809c1a76
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（X・検索結果の抜粋）：「人型ロボット兵器のマガジン交換をめぐるファン議論 人型ロボット兵器のマガジン交換をめぐるファン議論 Last updated Nov 28, 2026 X上で、人型ロボット兵器の武器デザイン、特にマガジン交換の合理性をめぐり活発な意見交換が」https://x.com/i/trending/2126216842100523420
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（X・検索結果の抜粋）：「中国の人型ロボットデモで相次ぐ失敗、上海科技館とモールで大惨事 中国の技術の脅威は馬鹿にしてはいけない。 しかしこれは…せ、先行者と口に出さずにいられない ↓ 昨日、上海科技館がロボットのデモ中に重大なミスを起こし、機械アームが回転中に人型」https://x.com/i/trending/2031000048310329728
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（X・検索結果の抜粋）：「中国の人型ロボット産業で相次ぐ企業倒産と事業停止 中国の人型ロボット産業で、2025年2月から2026年9月までの19カ月で20社超が破産・清算・事業停止に追い込まれました。 地方政府の偽注文で売上を水増しした自転車操業が露呈し、達闥ロボッ」https://x.com/i/trending/2115636525199434177
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（note・本文）：「2026年、人型ロボット産業は研究開発から商用化フェーズへ本格移行する歴史的転換点を迎えています。本資料（全22ページ）は、世界の主要企業の最新動向と日本企業の戦略を徹底分析した、2026年最新版の包括的レポートです。」https://note.com/phr_qolms/n/nf93bdb793fc0
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜検索結果の抜粋：「人型ロボットは職場に定着するのか──人手不足を補う技術の現実 - Nipp... — Oct 18, 2026 · 職場に定着するかどうかを決めるのは、人間らしい動きの巧みさだけではない。 安全に働き続け、人の手間を含めても負担を減らせるか」https://nippon.jp/humanoid-robots-workplace/
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜検索結果の抜粋：「ヒューマノイドロボットは工場の雇用を奪うのか？製造業の人手不足と... — Jun 3, 2026 · 本記事では、ヒューマノイドロボットが工場の雇用にどのような影響を与えるのかを、製造業の人手不足、人口統計、人件費、ロボット導入の現実、そ」https://www.icom-giken.com/blog/humanoid-robot-factory-employment/
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜検索結果の抜粋：「2026年ロボット主要トレンド –3つの技術トレンドがロボットのAIネイテ... — Jun 29, 2026 · ロボット業界の主要トレンドとして、「フィジカルAI」、「マルチAIエージェント」、「次世代ロボットプラットフォーム」に関する」https://www.deloitte.com/jp/ja/Industries/telecom-media-entertainment/perspectives/making-robots-ai-native.html
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜経済（規模・価格・為替）：「中国UBTECH、日韓から人型ロボット受注 海外契約11億円超」https://36kr.jp/502670/
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜技術（新しい技術・実証）：「人手不足倒産225件――人型ロボットは「採用できない1人」を補えるのか」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜技術（新しい技術・実証）：「こうした経営課題に対する新たな選択肢として、人型ロボットが注目されています」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜技術（新しい技術・実証）：「フィジカルAIとは、周囲の状況を認識し、ロボットなどを通じて実際に作業するAI技術です」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の競合（奪いに来る側）：「BMWの米国工場では、Figure AIの人型ロボットが約11カ月間稼働し、9万個を超える部品の投入作業を担当しました」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の競合（奪いに来る側）：「米国の職場安全規制当局である労働安全衛生局（OSHA）は、1960年代から自動車製造に使われてきたロボットアームのように工場の床に固定されるのではなく、自律的にバランスを保つ移動型ロボットを対象とするISO（国際標準化機構）規格の策定を、ま」https://forbesjapan.com/articles/detail/104327
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の競合（奪いに来る側）：「BBCは、中国の大手ロボットメーカーであるユニツリー（宇樹科技）、UBTECH（ユービーテック、優必選科技）、AGIBOT（アジボット、智元机器人）にそれぞれコメントを求めた」https://www.bbc.com/japanese/articles/czxq0vng4z0o
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜政治（法・予算・規制）：「政府は2040年までに、国内で1000万台規模のAIロボットを導入する目標を掲げています」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜政治（法・予算・規制）：「工場のフロアで人間と並んで動き回るロボットに関して、ルールや安全策を定めた法律を制定した国はまだない」https://forbesjapan.com/articles/detail/104327
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜政治（法・予算・規制）：「米国の職場安全規制当局である労働安全衛生局（OSHA）は、1960年代から自動車製造に使われてきたロボットアームのように工場の床に固定されるのではなく、自律的にバランスを保つ移動型ロボットを対象とするISO（国際標準化機構）規格の策定を、ま」https://forbesjapan.com/articles/detail/104327
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（note・検索結果の抜粋）：「人型ロボットの最前線──“人のように動き、考える”技術はどこまで来て... Nov 3, 2025 · 歩き、会話し、重い荷物を運び、さらには人間の表情を読み取るレベルまで来ています。 本記事では、人型ロボットの最新技術とその裏側をわかりや」https://note.com/grand_avocet8055/n/n0320070b746b
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（note・検索結果の抜粋）：「2025年、人型ロボットが職場と家庭にやってくる——最新AI搭載ロボット... Jun 9, 2025 · この記事では、人型ロボットの最新技術トレンド、活用事例、そして2030年代以降の未来像まで、最も網羅的に解説します。 「ロボットと共」https://note.com/tama583/n/n4e27fc819ac5
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜SNS・note（note・検索結果の抜粋）：「世界の人型ロボット企業動向と日本の取り組み - 2026年最新版 Jan 8, 2026 · 2026年、人型ロボット産業は研究開発から商用化フェーズへ本格移行する歴史的転換点を迎えています。 本資料（全22ページ）は、世界の主要企業の最新」https://note.com/phr_qolms/n/nf93bdb793fc0
-- AI・半導体｜日本→海外（輸出）｜人型ロボット｜痛み・損（深さの印）：「人手不足倒産225件――人型ロボットは「採用できない1人」を補えるのか」https://note.com/legit_sorrel1078/n/n94c28b2d5534
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜自社の競合（商社・代理店・仲介）：「第11章では、販売チャネル（直接チャネル、間接チャネル）、エッジAIチップの販売代理店、および顧客に関する詳細が記載されています」https://www.atpress.ne.jp/news/1035453
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜自社の競合（商社・代理店・仲介）：「こうした産業・医療用途は、長寿命・高耐熱・ファームウェアの現場更新といった要件を伴うため、コンシューマー向けよりも高いマージンを確保でき、市場全体の収益性を底上げする構造となっています」https://blogs.itmedia.co.jp/business20/2026/03/ai2031_1.html
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜検索結果の抜粋：「エッジAIチップ市場、2031年に115億ドル規模へ――半導体の「現場回帰」... — Mar 23, 2026 · Mordor Intelligenceが2026年1月16日に公開したレポートによると、エッジAIチップ市場は2025年の」https://blogs.itmedia.co.jp/business20/2026/03/ai2031_1.html
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜検索結果の抜粋：「エッジAIチップ徹底比較2026──Jetson Thor・Hailo・Axelera・Qualcomm... — Jul 22, 2026 · フィジカルAIの普及とともに、ロボット・スマートカメラ・産業機器のエッジ側でAI推論を担うチッ」https://semi-connect.net/edge-ai-chip-comparison-jetson-hailo-axelera-qualcomm-2026/
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜検索結果の抜粋：「Japan Edge Artificial Intelligence Chips, 2026-2033AI Chip Export Controls: 2026 Semiconductor Map ExplainedUS Semicondu」https://www.grandviewresearch.com/horizon/outlook/edge-artificial-intelligence-chips/japan
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜経済（規模・価格・為替）：「もう一方のMarvellは規模こそBroadcomの4分の1程度だが、AmazonのTrainium、MicrosoftのMaiaといった主要プログラムの設計を押さえ、2026年のAI向けASIC売上を最大110億ドルと見込む」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜経済（規模・価格・為替）：「Anthropicは2025年12月に100億ドル（約1.5兆円）規模のカスタムチップを発注しており、BroadcomはGoogleと2031年まで続く長期のTPU供給契約も結んでいる（2026年4月）」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜経済（規模・価格・為替）：「ASIC型のAIサーバーの出荷比率は2026年に約28%まで上がる見通しで、カスタムチップの売上は2026年に前年比45%増と、GPU出荷の16%増を大きく上回ると予測される（TrendForce）」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の顧客（発注元が求めること）：「さらに、企業導入ではレガシーアーキテクチャが使用されることが多いため、統合テスト、認証、そして長期的なデバイスサポートによって開発サイクルが長期化しています」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の顧客（発注元が求めること）：「一方、Cambricon Technologiesなどの企業は、スマートフォン、サーバー、エッジアプリケーション向けのAIチップの開発をリードしており、これが国内需要の刺激と海外サプライヤーへの依存度の低減につながり、中国を世界のエッジAI」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の顧客（発注元が求めること）：「日本と欧州は産業オートメーション、自動車電子、マシンビジョン、高信頼性組み込みシステムで重要な市場であり、台湾および東南アジアは半導体・ODM/OEM供給網の重要拠点である」https://www.dreamnews.jp/press/0000362391
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜社会（人・担い手）：「Anthropicはこの動きに向けて人材採用を開始し、OpenAIのカスタムチップチームの初期メンバーであるクライブ・チェン氏を引き抜いた」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜社会（人・担い手）：「また、この買収により、Sidusの技術、人材、市場範囲が拡大し、商業、政府、防衛の顧客向けに衛星上で適応性の高いAI処理が可能になります」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（Facebook・検索結果の抜粋）：「Edge AI Box and Edge AI Station - FacebookVVDN テクノロジー - Akida™ Edge AI Box で、BrainChipのAKD1000 ...【StartupGo!Go! The Pit」https://www.facebook.com/EDGEMATRIX.INC/
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（Facebook・検索結果の抜粋）：「COMPUTEX - エッジAIからフィジカルAIへ。AIは製造現場をどう変える？... Nov 6, 2026 · ① エッジAIチップが拓く次世代スマートデバイス ELAN Microelectronics Corp.（義隆電子） 葉 」https://www.facebook.com/ComputexTaipei/posts/-エッジaiからフィジカルaiへaiは製造現場をどう変える1119木横浜edgetech-2026台湾の技術リーダーがaiの次の一手を語る2026-taiwan/1553058680183950/
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（Facebook・検索結果の抜粋）：「エッジAIからフィジカルAIへ。AIは ... - Facebook Nov 9, 2026 · し、AI半導体、ロボティクス、エッジコンピューティング、 企業のAI変革など、最新技術と産業応用の可能性を紹介しま す。 🎤 注目の講演プログ」https://www.facebook.com/ComputexTaipei/photos/1556304699859348/
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（X・検索結果の抜粋）：「ボクが気になってるのは、AIがいまデータセンターから工場の現場に降... でもここで大事なのは、センターと現場では『必要なチップが全然違う』ってことなんだよ。 データセンターのNVIDIAみたいな高性能GPUじゃなくて、現場で動く低消費電力」https://x.com/handoutainews/status/2041259905294962964
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜技術（新しい技術・実証）：「大手クラウド各社が「自前のAIチップ」を掲げる裏で、その設計を実際に担うのはBroadcomとMarvellの2社に集中し、カスタムAI半導体の共同設計市場の約95%を握る」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜技術（新しい技術・実証）：「Google、Amazon、Microsoft、Meta、OpenAIといった巨大クラウド事業者は、いずれも「独自のAIチップを開発している」と発信してきた」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜技術（新しい技術・実証）：「この急拡大は、半導体メーカーが自力で需要を作っているというより、巨大クラウド各社のAI投資がそのまま設計受託に流れ込んでいる結果だ」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客（金を払う側）：「この急拡大は、半導体メーカーが自力で需要を作っているというより、巨大クラウド各社のAI投資がそのまま設計受託に流れ込んでいる結果だ」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客（金を払う側）：「Broadcomが公表したカスタムAIチップの顧客は、Google、Meta、OpenAI、Anthropic、Appleなど6社規模に広がった」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客（金を払う側）：「Anthropicは2025年12月に100億ドル（約1.5兆円）規模のカスタムチップを発注しており、BroadcomはGoogleと2031年まで続く長期のTPU供給契約も結んでいる（2026年4月）」https://note.com/trex_ai/n/n205759772a77
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の競合（奪いに来る側）：「韓国の業界関係者は、「昨年のテスラのAIチップ受注を皮切りに、サムスンファウンドリが受注するAIサーバー向け半導体の受注は急成長段階に入った」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の競合（奪いに来る側）：「一方、米国のAI大手Anthropicも、サムスンの2nmプロセスを用いたカスタムAIチップの開発を評価している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の競合（奪いに来る側）：「6月24日には、競合のOpenAIがブロードコムと共同で、初のカスタムAI推論チップ「Jalapeño」を発表した」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（LinkedIn・検索結果の抜粋）：「Accelerate Edge AI with Microchip’s SAMA7G54 & Edge ImpulseAnthony Chan - EDGE AI | LinkedInNational Edge Artificial Int」https://www.linkedin.com/pulse/spotlight-sama7g54-edge-impulse-driving-ai-innovation-13gsc/
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（LinkedIn・検索結果の抜粋）：「Edge AI: Bringing Intelligence Directly into Chips - LinkedIn Mar 22, 2026 · Edge AI brings intelligence directly into s」https://www.linkedin.com/pulse/edge-ai-bringing-intelligence-directly-chips-prov-logic-abtoc
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（LinkedIn・検索結果の抜粋）：「Edge AI System-on-Chip (SoC) Solutions and Their ... - LinkedIn Nov 4, 2025 · A sleek, futuristic vehicle showcasing int」https://www.linkedin.com/pulse/edge-ai-system-on-chip-soc-solutions-3rurc/
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜痛み・損（深さの印）：「この需給逆転の背景には、AIサーバー向けチップの爆発的な受注増があり、サムスンのファウンドリ事業における中長期の受注残高は約50兆ウォン（約5兆2,700億円）にまで急増している」https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（note・検索結果の抜粋）：「エッジAI史 【AIチップ年表付き】〜エッジAIは今ここまで進んでいる〜日本のAI半導体はここまで来ていた――EdgeCortix「RAIDEN」3.36PFLOPS...低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム」https://note.com/m__sb04/n/n364dcd8c74b8
-- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（note・検索結果の抜粋）：「エッジAI半導体世界市場レポート：主要企業、ランキング、成長予測202... Jul 7, 2026 · 直近6か月では、生成AIのエッジ実装を見据えた半導体開発が世界的に加速している。 AI PC、AIスマートフォン、エッジAIサーバー向」https://note.com/qy_research/n/n576e3026ce5e
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜自社の競合（商社・代理店・仲介）：「WSTSが定義する「半導体市場」とは、半導体メーカーの国籍や生産工場の場所にかかわらず、「半導体製品が半導体メーカーから第三者（電子機器メーカー、EMS、商社など）に販売された地域」を指します」https://www.reri.or.jp/report-and-news/sec-semiconductor-market/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜自社の競合（商社・代理店・仲介）：「is a specialized enterprise supplier that sources, procures, and delivers semiconductor hardware - including AI accelera」https://servchip.com/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜自社の競合（商社・代理店・仲介）：「For enterprises deploying AI training clusters, high-performance computing (HPC) workloads, or large-scale data center o」https://servchip.com/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の顧客（発注元が求めること）：「中長期的には、データセンタ関連需要やAI関連需要が市場を牽引する他、エッジAIの普及による応用分野の拡大や自動車の電動化・高性能化、脱炭素化を背景とした産業・インフラ分野の堅調な需要も、機器1台当たりの半導体搭載金額の増加を通じて、市場の持」https://www.reri.or.jp/report-and-news/sec-semiconductor-market/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の顧客（発注元が求めること）：「founded in 2018 with a simple mission: make semiconductor procurement fast, transparent, and counterfeit-free. Headquart」https://servchip.com/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の顧客（発注元が求めること）：「powered AI infrastructure. From single-chip procurement to full rack-level data center integration, we handle sourcing, 」https://servchip.com/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客（金を払う側）：「次世代半導体CFET、imecのCEO「0.5ナノから」 量産想定36年に後退」https://xtech.nikkei.com/atcl/nxt/column/18/03043/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客（金を払う側）：「日本株市場ではここ数年、「AI関連銘柄」といえば半導体製造装置メーカーが中心でした」https://media.moneyforward.com/articles/10711
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客（金を払う側）：「生成AIブームが本格化した2023年以降、市場の資金は半導体製造装置メーカーに集中しました」https://media.moneyforward.com/articles/10711
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜社会（人・担い手）：「こうした動きを加速させ、メーカーで半導体設計者を“リバイバル（復活）”させる、もしくは、先端半導体設計の世界に飛び込んでもらうきっかけを作ることが、今回の人材育成プログラムの狙いだ」https://eetimes.itmedia.co.jp/ee/articles/2605/28/news004.html
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜社会（人・担い手）：「半導体業界の持続可能な成長を実現するためには、長期的な視点で人材の可能性を最大限に引き出す仕組みづくりが求められています」https://ai-kenkyujo.com/news/handotai-seiseiai/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜社会（人・担い手）：「半導体業界の人材不足については、」https://ai-kenkyujo.com/news/handotai-seiseiai/
-- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜検索結果の抜粋：「【2026】半導体業界の人材不足が止まらない！その原因と対策を徹底解...半導体製造装置メーカーの人手不足はAIで解決できないワケ｜はく@半導...AI時代の開発力を左右する先端半導体 設計人材の「圧倒的不足」解消の...半導体は足りてる？」https://ai-kenkyujo.com/news/handoutai-jinzai/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客（金を払う側）：「中国ユニツリーの1体約200万円という価格帯、BMWの工場で1,250時間以上稼働するフィギュア社のゼロツー、テスラが車の生産ラインを閉じてロボット量産工場に転換する計画」https://rss.com/podcasts/asanorinkaku/2771507/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜政治（法・予算・規制）：「また、国家レベルでの参入規制やリソースの最適化が進められるなど、業界は「量産」と「質」の両立が問われるフェーズに入っています」https://www.senxeed.com/post/ubtech-walkers-130
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜政治（法・予算・規制）：「アクチュエーターからAIコンピューティングまで、規制枠組みから米中の競争まで、各章は技術をビジネス戦略と、そして自動車部品サプライヤーが2025〜2027年に取るべき行動へと結びつけます」https://humanoid.guide/ja/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%8E%E3%82%A4%E3%83%89%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3-2/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜政治（法・予算・規制）：「本レポート(The Humanoid Robot Supply Chain)は、サプライヤーに特化したプレイブックです——サプライチェーン、BOM経済性、部品カテゴリー別の競争環境、規制遵守、そして各サプライヤーが今後12〜36ヶ月で自社の」https://humanoid.guide/ja/%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%8E%E3%82%A4%E3%83%89%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E3%81%AE%E3%82%B5%E3%83%97%E3%83%A9%E3%82%A4%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3-2/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜経済（規模・価格・為替）：「中国ユニツリーの1体約200万円という価格帯、BMWの工場で1,250時間以上稼働するフィギュア社のゼロツー、テスラが車の生産ラインを閉じてロボット量産工場に転換する計画」https://rss.com/podcasts/asanorinkaku/2771507/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜経済（規模・価格・為替）：「中国の人型ロボット（ヒューマノイド）大手「優必選科技（UBTECH Robotics）」はこのほど、日本、韓国、欧州の顧客から相次いで受注し、海外での受注額が5000万元（約11億5000万円）を超えたと発表した」https://36kr.jp/502670/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜経済（規模・価格・為替）：「あわせて、ヒューマノイドロボットの導入コストは大きく下がっており、かつて150万ドル以上かかっていたコストが、比較的手頃な価格帯まで低下してきたことも参入を後押ししています」https://robot-with.com/humanoid/japan-humanoid-companies
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の競合（奪いに来る側）：「中国ユニツリーの1体約200万円という価格帯、BMWの工場で1,250時間以上稼働するフィギュア社のゼロツー、テスラが車の生産ラインを閉じてロボット量産工場に転換する計画」https://rss.com/podcasts/asanorinkaku/2771507/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の競合（奪いに来る側）：「一方で韓国・現代自動車の労組は「1台たりとも労使合意なしに入れない」と宣言し、日本では今年の夏に介護助手ロボットの80法人実証が始まる」https://rss.com/podcasts/asanorinkaku/2771507/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜顧客の競合（奪いに来る側）：「中国各地では、人型ロボットを国家戦略の新興産業と位置づけ、データ収集センターやトレーニング施設の整備を急速に進めています」https://www.senxeed.com/post/ubtech-walkers-130
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜社会（人・担い手）：「人型ロボットの運用コストが時給およそ2ドルまで下がりうるという試算が目を引くが、その背景にあるのは技術革新よりも、先進国で加速する人手不足の構造だった」https://rss.com/podcasts/asanorinkaku/2771507/
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜社会（人・担い手）：「現場技能データを“韓国版ロボット頭脳”に変える新興企業」https://note.com/kagawatomo/n/n6df1c395f973
+- AI・半導体｜日本→海外（輸出）｜人型ロボット｜検索結果の抜粋：「1カ月で受注130 億円 。 人型ロボット が「期待」から「実需 ... — 1カ月で受注130 億円 。 人型ロボット が「期待」から「実需 ... Senxeed Robotics https://www.senxeed.com > p」https://www.senxeed.com/post/ubtech-walkers-130
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜検索結果の抜粋：「エッジ用途向けAIチップ 2026-2036年：技術、市場、予測 — 本調査レポートでは、エッジAIチップの市場、技術、有力企業について解説します。 10年間（～2036年）の詳細予測の他、スマートフォン、ヒューマノイドロボット、自動車とい」https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜検索結果の抜粋：「Top 15 Edge AI Chip Makers with Use Cases — Jun 4, 2026 · What makes specialized AI chips important for edge computing a」https://aimultiple.com/edge-ai-chips
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜検索結果の抜粋：「Edge Artificial Intelligence Chips Market Report 2026Edge Computing AI Chips Market Size & Growth Outlook 2026Edge AI Ma」https://www.researchandmarkets.com/reports/5948722/edge-artificial-intelligence-chips-market-report
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜自社の競合（商社・代理店・仲介）：「Get our team to automate one of your business processes with AI agents, free of charge.」https://aimultiple.com/edge-ai-chips
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜自社の競合（商社・代理店・仲介）：「Cem's work at AIMultiple has been cited by leading global publications including Business Insider, Forbes, Morning Brew,」https://aimultiple.com/edge-ai-chips
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜社会（人・担い手）：「特にベテラン作業者の高齢化に加え、外国人労働者や短時間勤務者の活躍が広がりつつも総労働時間が増えていないことに悩む製造業においては省人化・省力化への取り組みが急務となっており、ロボットやIoTといった技術と並び、AIによる業務効率化に期待す」https://news.mynavi.jp/techplus/kikaku/20260916-4876344/
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜社会（人・担い手）：「人手不足やセキュリティ課題を背景に高まる製造現場のエッジAIへの期待」https://news.mynavi.jp/techplus/kikaku/20260916-4876344/
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜社会（人・担い手）：「「近年の製造現場では、継承すべき技能をマニュアル化・デジタル化することで属人化を解消しようという取り組みが進んでおり、工場内にある制御機器の操作について動画マニュアルを整備するケースがあります」https://news.mynavi.jp/techplus/kikaku/20260916-4876344/
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の競合（奪いに来る側）：「インドのOsmania University、The Hyderabad Public School、で学んだ後、米国のPurdue Universityで電気コンピュータ工学の修士号を取得」https://techblitz.com/startup-interview/blaize/
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の競合（奪いに来る側）：「競合プレーヤーとの違いについてMunagala氏は、Blaizeが他社と比べてよりエッジAIのワークロードに適していることと、プログラマビリティに優れている点だと述べた」https://techblitz.com/startup-interview/blaize/
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（LinkedIn・検索結果の抜粋）：「Accelerate Edge AI with Microchip’s SAMA7G54 & Edge ImpulseNational Edge Artificial Intelligence Hub - LinkedInAnthony C」https://www.linkedin.com/pulse/spotlight-sama7g54-edge-impulse-driving-ai-innovation-13gsc/
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（LinkedIn・検索結果の抜粋）：「United States Edge Artificial Intelligence (Ai) Chip Market ... 1 day ago · United States Edge Artificial Intelligence (」https://www.linkedin.com/pulse/united-states-edge-artificial-intelligence-ai-chip-mk6wf
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（LinkedIn・検索結果の抜粋）：「⚓ Edge Transfer: The Five Anchors Holding The Ground AI ... Without access to the cutting edge chips, how can AI even st」https://vn.linkedin.com/pulse/edge-transfer-five-anchors-holding-ground-ai-cannot-take-rodriguez-jklse?tl=vi
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客（金を払う側）：「川崎重工、次世代航空宇宙・防衛製品にAIチップレット採用 EdgeCortixが開発」https://www.edgecortix.com/ja/news
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客（金を払う側）：「EdgeCortix、フィジカルAI向けAIチップレット「RAIDEN」発表 川崎重工が採用」https://www.edgecortix.com/ja/news
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（note・検索結果の抜粋）：「エッジAI史 【AIチップ年表付き】〜エッジAIは今ここまで進んでいる〜エッジAI チップをもとめて Rockchip RK3566 概要まとめ低消費電力からエッジAIへ：汎用MCU・無線SoC・プラットフォーム企業 Dec 18, 201」https://note.com/m__sb04/n/n364dcd8c74b8
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜技術（新しい技術・実証）：「ソブリンAIの実現には、半導体分野の専門知識、信頼性の高いサプライチェーン、そして重要インフラ全体にわたってインテリジェンスを展開する能力が不可欠です」https://www.edgecortix.com/ja/news
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜技術（新しい技術・実証）：「川崎重工、次世代航空宇宙・防衛製品にAIチップレット採用 EdgeCortixが開発」https://www.edgecortix.com/ja/news
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜技術（新しい技術・実証）：「EdgeCortix（エッジコーティックス）は、ロボティクスや自律システムなどのフィジカルAI向けに設計したAIチップレットプラットフォーム「RAIDEN」を発表した」https://www.edgecortix.com/ja/news
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜政治（法・予算・規制）：「さらに、同記事によると、325億4,000万ドルの補助金と商務省からの最大58億5,000万ドルの融資を含む政府の優遇措置、そして30億ドルのSecure Enclave賞などの専用プログラムにより、重要な部品の国内供給が強化され、上流調達」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜政治（法・予算・規制）：「同時に、政府が支援する研修プログラムやIoTインフラ開発プログラムも、広大な国土におけるIoTの導入と実装を加速させています」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜政治（法・予算・規制）：「この点において、メーカーは世界規模で分散した製造・組立エコシステムに依存しているため、地政学的混乱、輸出規制、物流の遅延、製造ノードの不足といった要因に対して非常に脆弱です」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（Facebook・検索結果の抜粋）：「Edge AI Box and Edge AI Station - Facebook【StartupGo!Go! The Pitch 2026 アーカイブ #06 】 セミファイナル A...COMPUTEX - エッジAIからフィジカルA」https://www.facebook.com/EDGEMATRIX.INC/
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜SNS・note（X・検索結果の抜粋）：「次世代エッジAI半導体研究開発事業 研究開発課題紹介 \ テーマ①高効率... JST（理事長 橋本 和仁）は、文部科学省および経済産業省が策定した研究開発計画を受け、次世代エッジAI半導体研究開発事業における2025年度研究開発提案募集を」https://x.com/JST_mirai/status/2030839655537779088
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜経済（規模・価格・為替）：「エッジ AI ハードウェアの市場規模は、2035 年末までに 1,228 億米ドルに達すると予測されており、予測期間である 2026 年から 2035 年の間に 17.9% の CAGR で拡大します」https://www.researchnester.com/ja/reports/edge-ai-hardware-market/8291
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜経済（規模・価格・為替）：「2026エッジAI推論SoC市場規模マップ：シェア・動向・フレームワーク、年平均成長率（CAGR）18.5%の高成長」https://www.dreamnews.jp/press/0000362391
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜経済（規模・価格・為替）：「、世界のエッジAI推論SoC市場規模は、2025年に約83億米ドル、2026年に約101.5億米ドルとなり、2032年には約281.05億米ドルに達すると予測される」https://www.dreamnews.jp/press/0000362391
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の顧客（発注元が求めること）：「本レポートは、急速に進化する市場をナビゲートする半導体企業、チップ設計者、OEM、システムインテグレーター、投資家、政策立案者向けに実用的な知見を提供する」https://www.dri.co.jp/auto/report/fminc/260223-edge-ai-chips.html
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の顧客（発注元が求めること）：「自動車分野は最も高い成長機会の一つであり、SAEレベル2+からレベル3自動運転への移行により法的責任がドライバーからOEMへ移行するため、大幅に強化されたエッジAI演算能力が必要となる」https://www.dri.co.jp/auto/report/fminc/260223-edge-ai-chips.html
+- AI・半導体｜日本→海外（輸出）｜エッジAIチップ｜顧客の顧客（発注元が求めること）：「AIスマートフォンは数量ベースでエッジAIチップ市場を支配しており、2026年1月時点で主要OEM各社がフラッグシップ端末にAI対応機能を搭載している」https://www.dri.co.jp/auto/report/fminc/260223-edge-ai-chips.html
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の顧客（発注元が求めること）：「Parallel supply chains are expensive. According to industry data, fragmentation adds 25–35% to landed costs for advanced」https://informedclearly.com/en/ai/62559/ai-chip-export-controls-semiconductor-map-2026
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の顧客（発注元が求めること）：「Procurement teams are responding with dual qualification, bill-of-materials audits, and 6–12 month strategic inventory b」https://informedclearly.com/en/ai/62559/ai-chip-export-controls-semiconductor-map-2026
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜検索結果の抜粋：「Top 12 AI Accelerator Chip Manufacturers in 2026 - FourWeekMBA“Riding the AI Demand Boom” TSMC Dominates Global Foundry 」https://fourweekmba.com/chip-companies/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜検索結果の抜粋：「Global AI Accelerator Chip Supply, Demand and Key Producers ... — Oct 27, 2025 · In this report, we will assess the curr」https://www.globalinforesearch.com/reports/3142192/ai-accelerator-chip
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜検索結果の抜粋：「AI Accelerator Chip Market Size, Share & Growth Report, 2025-2035 — Explore the booming AI Accelerator Chip Market. Disc」https://www.market-reports.com/reports/ai-accelerator-chip
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜経済（規模・価格・為替）：「Rapidusは政府支援2.45兆円を背景に、トヨタ・ソニー・NTT・ソフトバンク・キオクシアなどが出資する国を挙げた体制で、IBM・imecと組んで最先端への参入を狙います」https://www.provej.jp/sectors-new/ai-semiconductor/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜政治（法・予算・規制）：「加えて、中国への輸出規制など地政学的要因も市場環境に影響を与えるが、AIを中心とした需要の拡大と製造回帰の流れが相まって、2026年の米国半導体市場は引き続き活況を呈するだろう」https://media.stockmark.co.jp/articles/semiconductor-2026/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜政治（法・予算・規制）：「2026年の中国半導体市場は、米中対立による輸出規制の影響を受けながらも、国内自給率向上とAI分野への巨額投資を背景に成長が見込まれる」https://media.stockmark.co.jp/articles/semiconductor-2026/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜政治（法・予算・規制）：「ただし、米国による対中輸出規制は依然として中国半導体産業の制約要因であり、オランダ企業ネクスペリア（中国資本）をめぐる動きなど、通商問題は長期的な不確実性を生んでいる」https://media.stockmark.co.jp/articles/semiconductor-2026/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客（金を払う側）：「日本企業も、半導体製造装置の分野では依然として高いシェアを持っており、AIを背景にした市場の隆盛の恩恵を得ることになる」https://japan.zdnet.com/article/35204631/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客（金を払う側）：「ソニーグループは5月25日、熊本県に半導体の新工場用地を取得する方針を表明したと報道されている」https://japan.zdnet.com/article/35204631/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客（金を払う側）：「生成AI時代に深まるOSSの危機、企業が見直すべきソフトウェア依存」https://japan.zdnet.com/article/35204631/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の競合（奪いに来る側）：「日本企業も、半導体製造装置の分野では依然として高いシェアを持っており、AIを背景にした市場の隆盛の恩恵を得ることになる」https://japan.zdnet.com/article/35204631/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の競合（奪いに来る側）：「ムーンショットAIはそれまで中国でも無名な企業だったにもかかわらず、Kimi K3の性能は公開時点ではアンソロピックのフェイブル、オープンAIのGPT-5.6に次いで世界3位だったからである（『日本経済新聞』2026年7月19日）」https://sinology-initiative.com/economy/45731/
+- AI・半導体｜日本→海外（輸出）｜生成AI半導体｜顧客の競合（奪いに来る側）：「しかも、その利用料金は競合する生成AIモデルの3分の1だったため、それまでAIブームで急騰していた半導体や電子部品メーカーの株価が急落した」https://sinology-initiative.com/economy/45731/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客の顧客（発注元が求めること）：「演説では具体的な対象には触れていないが、就任前から外国製太陽光パネルが日本市場を席巻している状況に否定的な立場を示していたことを踏まえると、ここでいう「脱炭素電源」とは輸入依存度が高い太陽光パネルを念頭に置いていると見てよいだろう」https://xtech.nikkei.com/atcl/nxt/column/18/02421/062500123/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客の顧客（発注元が求めること）：「総合マーケティングビジネスの株式会社富士経済（東京都中央区日本橋 社長 菊地 弘幸）は、世界各国で再生可能エネルギーへの転換および脱炭素化への移行が積極的に進められる中、再エネの主力電源化を実現する技術として注目が集まる定置用蓄電システムに」https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客の顧客（発注元が求めること）：「 自動車用、定置用の2種類において、用途別に要求される特性（エネ」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/001_05_00.pdf
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜技術（新しい技術・実証）：「デルタ電子、雪国の店舗で蓄電池実証開始」https://www.pveye.jp/special_contents/detail/110/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客（金を払う側）：「太陽光・蓄電池の販売・施工に携わる企業の実に88.2%が、その提案プロセスに重大な課題を抱えていると回答」https://www.enegaeru.com/invisiblelossescausedbysolar-batteryepc
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客（金を払う側）：「2025年3月に発表された「定置用蓄電システム普及拡大検討会」の報告では、系統用蓄電池の普及に向けて、導入目標や課題、政策対応の方向性が整理されました」https://media.e-energy.earth/grid-battery-future/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客（金を払う側）：「この報告では、2030年時点での国内蓄電池導入量を24GWと見込んでおり、現在の導入量からは大きな飛躍が求められています」https://media.e-energy.earth/grid-battery-future/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜政治（法・予算・規制）：「本章では、現在の補助金や制度の状況を整理し、技術的・政策的な展望、そして日本独自のビジネスモデル構築の可能性について掘り下げます」https://media.e-energy.earth/grid-battery-future/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜政治（法・予算・規制）：「現在、日本政府は系統用蓄電池の導入促進のため、複数の補助金制度を用意しています」https://media.e-energy.earth/grid-battery-future/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜政治（法・予算・規制）：「代表的なものに「定置用蓄電池導入促進事業」や「再エネ導入加速化基金」などがあり、設備費や工事費の一部が支援対象となります」https://media.e-energy.earth/grid-battery-future/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜経済（規模・価格・為替）：「だが、日中しか発電しない太陽光発電では夜間の電力需要は賄えないし、太陽光発電が普及したことで電力の需給調整に支障を来たし、卸電力取引の価格差が100円を超える異常事態が発生した」https://www.pveye.jp/special_contents/detail/110/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜経済（規模・価格・為替）：「■定置用蓄電システム向け蓄電池 13兆7,938億円（3.8倍） 系統用が市場をけん引」https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜経済（規模・価格・為替）：「 2020年に世界全体の蓄電池市場規模（20兆円）の5割のシェアを我が国関連企業が獲得すること」https://www.meti.go.jp/shingikai/energy_environment/storage_system/pdf/001_05_00.pdf
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客の競合（奪いに来る側）：「欧州では、高い再エネ導入目標とともに、火力発電所の廃炉や縮小を目標として掲げていることから、電力安定供給のために蓄電池の重要性が高まっており伸びている」https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客の競合（奪いに来る側）：「またレドックスフロー電池は、安全性や長寿命性などが強みであり、中国での導入が盛んであるほか、欧米、米国、豪州でのLiB以外の電池種での公募案件の採用に向けた動きがみられる」https://www.nikkei.com/article/DGXZRSP696639_Q5A910C2000000/
+- デジタル・サイバー｜日本→海外（輸出）｜定置用蓄電池｜顧客の競合（奪いに来る側）：「中国では、系統用蓄電設備の設備容量が2025年末時点で1億3,600万kW、蓄電容量が3億5,100万kWhに達しました」https://www.k-chikudenchi.com/manufacturer_comparison/
+- 防衛｜日本→海外（輸出）｜軍用ドローン｜経済（規模・価格・為替）：「消防用ドローンの開発への約100億ウォン（約10億4000万円）の補助金を皮切りに、消防、農業、建設などの分野で利用される無人機の全ての部」https://www.meti.go.jp/shingikai/mono_info_service/drone_industry/pdf/20251224_1.pdf
+- 防衛｜日本→海外（輸出）｜軍用ドローン｜経済（規模・価格・為替）：「✓ 2021年より、国内製造振興を目的とした売上高の増加額などに応じて補助金を支給する政策「生産連動型奨励策（PLI）」の補助対象としてドロー」https://www.meti.go.jp/shingikai/mono_info_service/drone_industry/pdf/20251224_1.pdf
+- 防衛｜日本→海外（輸出）｜軍用ドローン｜経済（規模・価格・為替）：「23社のドローン関連メーカーに対し、2021年度より3年間にわたり総額約12億ルピー（約20億円）の補助金を提供」https://www.meti.go.jp/shingikai/mono_info_service/drone_industry/pdf/20251224_1.pdf
+- 防衛｜日本→海外（輸出）｜軍用ドローン｜顧客（金を払う側）：「この記事では、世界のドローン市場規模から地域ごとの勢力図、主要メーカー、米国・欧州・中国それぞれの規制と地政学、そして軍事転用や商用ユースケースの広がりまでを一気に整理します」https://goalflag.fun/global-drone-guide/
+- 防衛｜日本→海外（輸出）｜軍用ドローン｜顧客（金を払う側）：「機材調達や海外案件を考えるなら、いま大きい市場（北米）と、これから制度・需要が立ち上がる市場（アジア太平洋・中東）では、求められる機能も価格帯も違います」https://goalflag.fun/global-drone-guide/
+- 防衛｜日本→海外（輸出）｜軍用ドローン｜顧客（金を払う側）：「一方の軍事・防衛では、米国のNorthrop Grumman（グローバルホークなど）やGeneral Atomics（MQ-9リーパーなど）、イスラエルのIsrael Aerospace Industries（IAI）、センサーで強いTel」https://goalflag.fun/global-drone-guide/
 
 ## ファイル
 - 分野_AI_半導体_輸出_dd03fe.md：分野_AI・半導体_輸出
