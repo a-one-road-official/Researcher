@@ -18,3 +18,6 @@
 
 ## 結果の場所
 `researcher/out/<テーマ>/summary.csv`（一覧）と `facts.md`（引用全部）。1件ごとの生データは `out/<テーマ>/companies/*.json`。済んだ件は次の回で飛ばすので、途中で止めても続きから回る。やり直すときはその件のJSONを消す。
+
+## tamra_craft_makers（2026-12-03 追加・手動のみ）
+自社ブランドを持つ町工場の名簿。`.github/workflows/tamra_craft_makers.yml` を手動で実行 → `out/tamra_craft_makers/candidates.csv` と `makers.csv`。第2段の三重確認は control.yaml の `tamra_craft_makers` を `run: true` にしたとき。仕様は `docs/tamra_craft_makers-spec-2026-12-03.md`。

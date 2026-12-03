@@ -1,0 +1,36 @@
+# tamra_craft_makers：自社ブランドを持つ町工場の名簿。
+# 条件の正本：docs/tamra_craft_makers-spec-2026-12-03.md（依頼 2026-12-03）。名簿づくりは build_tamra_craft_makers.py、
+# この yaml は第2段（1社ずつ公式サイトなどで三重確認）。出力列の整形は `python -m researcher.build_tamra_craft_makers export`。
+title: 町工場の自社ブランド名簿
+input: researcher/inputs/tamra_craft_makers.csv
+columns: {name: 社名, url: 公式URL, aliases: 別名, context: 文脈}
+
+profile_keys:
+  所在地: [所在地, 本社, 住所, 工場, 本社所在地]
+  事業内容: [事業内容, 事業概要, 業務内容, 加工, 製造品目]
+  代表者: [代表者, 代表取締役, 社長, 代表]
+  設立: [設立, 創業, 創立]
+  販売会社: [販売会社, 運営会社, 販売元, 発売元, 運営, 販売者]
+
+evidence:
+  ブランド・自社製品: [自社ブランド, 自社製品, オリジナルブランド, ファクトリーブランド, 産地ブランド, ライフスタイルブランド, 脱下請け, 下請けから, OEM, ブランド, 新ブランド]
+  製品名と価格: [円（税込）, 円(税込), 税込, 税抜, 価格, ￥, 円]
+  販路: [公式EC, オンラインストア, オンラインショップ, ショップ, 通販, 取扱店, 取り扱い, ホテル, 催事, 百貨店, 展示会, Makuake, CAMPFIRE, GREEN FUNDING, クラウドファンディング, ふるさと納税, 楽天, Amazon, Yahoo!ショッピング]
+  英語サイト: [English, ENGLISH, EN, 英語, Global, global, International, en/]
+  海外販売: [海外, 輸出, 海外販売, 海外展開, 海外代理店, Distributor, distributor, Worldwide, worldwide shipping, International shipping, 海外発送, Global Kitchen Japan]
+  加工法: [ヘラ絞り, 摩擦圧接, 鍛造, 削り出し, 鎚起, 漆, 研磨, 鋳造, 切削, 彫金, 刃物, 革]
+  連絡先: [メール, メールアドレス, お問い合わせ, 問い合わせ, info@, contact, mail, @]
+
+subpage_keywords: [会社概要, 会社案内, 企業情報, 沿革, ブランド, 製品, 商品, 取扱, ショップ, ストア, 通販, shop, store, ecサイト,
+  お知らせ, ニュース, プレスリリース, English, en, global, about, company, brand, product, contact, お問い合わせ, 特定商取引, 配送, 海外, pdf]
+
+image_keywords: [概要, gaiyo, outline, 製品, product, brand]
+
+external_queries:
+  - "{name} 自社ブランド 製品 価格 税込"
+  - "{name} 公式 オンラインストア"
+  - "{name} 海外 輸出 English"
+  - "{name} PR TIMES"
+  - "{name} 会社概要 所在地 代表"
+
+limits: {pages: 30, subpages: 25, pdfs: 8, images: 12, external_per_query: 3}
