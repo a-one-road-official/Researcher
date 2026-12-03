@@ -1,0 +1,1384 @@
+{
+ "name": "Aizon",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T03:24:54.356844+00:00",
+ "official_url": "https://aizon.ai/",
+ "identified_by": "given",
+ "profile": {
+  "料金": [
+   {
+    "label": "料金プラン",
+    "value": "2 種類（無料プランあり）",
+    "url": "https://my-best.ai/ai-tools/aizon/",
+    "pass": 3
+   },
+   {
+    "label": "料金",
+    "value": "無料プランあり（有料プランは個別見積もり〜）",
+    "url": "https://my-best.ai/ai-tools/aizon/",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$15M",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AI-powered predictive solutions",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We are pharma manufacturing professionals well-versed in technology - not the other way around.",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We empower people to solve hard problems, to understand their past and act on their future.",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How Do We Increase Quality Productivity?",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Quality Assurance",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How Do We Increase Production?",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Capacity Utilization Improvement",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Continued Process Verification",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Right-First-Time Processes",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Standardization (Tools, Processes, etc.)",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How Curia, a leading CDMO, reduced yield variability with automated batch comparisons using Aizon Unify — a scalable, comprehensive lakehouse and data analysis solution",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "How Curia, a leading CDMO, reduced yield variability with automated batch comparisons using Aizon Unify — a scalable, comprehensive lakehouse and data analysis solution",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“The flexibility that I got from the Aizon team was what I needed; they are more a partner than a vendor. They are proactive in terms of asking for things or finding improvements that maybe I didn't realize we could achieve.” — Jose Manuel Bernardez, Curia’s Global Chief Information Officer.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ", a global leader in the CDMO space, needed to better utilize its most valuable asset: data. They needed real-time and historical data to reduce variability in four products used to make pharmaceuticals.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Variations in chemical reactions affect production outcomes, causing fluctuations in product yield and quality. For too long, Curia used manual records and Excel sheets, which made it hard to consolidate data from multiple sources for global reporting. And data extraction discrepancies led to empty or inaccurate top-level reports.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "It’s an all-too-common problem for CDMOs: too much data, too few actionable insights. And without the latter, you can’t generate revenue or improve margins.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Company leadership wanted a software platform that does more than solve these basic problems. They wanted to push the company to the forefront of life science manufacturing’s digital revolution. This was the perfect opportunity to see what advanced data analytics could do… if they found the right system.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The tool proved effective, comparing aggregate batch-level data to determine univariate statistics, regression, correlation, heat maps and more. The system also automatically correlates and aggregates all sensor data before performing hundreds of correlations, ranking results from most to least relevant. Then the Curia team compares batches based on the outcomes of the correlation report.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Aizon Unify is a comprehensive data integration solution",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "that gives Curia’s process engineers far more value than any other system on the market. It unifies real-time sensor and manual batch data collection to give Curia a holistic look at their operation. New batches are automatically compared against a selected cluster of preapproved batches called “golden batch profiles.”",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Golden Batch Comparison: creation of golden batch profiles based on the footprint of the best performing batches of the selected campaigns, which becomes a reference for any batch currently selected for analysis.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The system also tracks process parameters and trends them in a discrete and correlated manner. This allows for historical and real-time data analysis. So when the program compares a batch to the “golden batches,” it can point Curia to the causal relationships that led to poor — or great — results.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Comparing data from multiple sources has transformed how Curia can make lasting process improvements on an ongoing basis. The process team can now analyze batches from different reactors to fix miscalibrations and other issues. With other batch comparison systems, manufacturers typically can only compare one datapoint, like temperature, within batches from a single reactor.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Now the Curia process team relies on the dashboard to minimize out-of-spec product and reduce yield variability. Chemical analysis spawned changes to maximize yield by weight. For example, they found that further crushing the ice in their process increased yield.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Yield Correlations: Advanced analytical tools that allow users to find the most relevant critical process parameters (CPPs) that impact the process yield.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The project exceeded the savings goals outlined in 2023 Curia's Cost Improvement Program.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Their IT team saves a significant amount of development time. And everyone appreciates the automatic, on-demand reporting.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“The Aizon platform is providing a way to extract data from our production environment, publishing this data on a website and applying all the advanced analytics methodologies,” Jose said. “And my stakeholders are accessing to this data, showing how we are saving money directly.”",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Supervisors get automated emails when batches exceed new process thresholds.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "“Without Aizon, there’s no telling how long these improvements would have taken. Scaling Aizon across their other products took only one week, and useful insights followed in short order.”",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Now, Curia compares good vs. bad phases and process performances across several products to drive more continuous improvements with a lot less effort.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The vision is to fully industrialize AI for predictive optimization, with the foresight to drive optimal settings at each process step, for every single batch produced.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "We call it Aizon Predict",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ". The system will operate ahead of the current status of actual manufacturing lines, predicting when they will be at risk of incurring production issues so Curia can prevent them without sacrificing time, resources or material.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "José Manuel made a smart move by pioneering Intelligent GxP Manufacturing: implement fast, improve processes soon and scale easily. On our mission to empower digital leaders like José Manuel, we can get you on the fast track to Pharma 4.0, no matter where you’re starting from.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time process monitoring",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "CORE SOLUTION #2: Real-time Process Monitoring",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Know Current Status, Avoid Surprises - Take Action Before It’s Too Late",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Crafted with 'GMP by design,' our solution uniquely embeds Good Manufacturing Practice standards from the ground up, ensuring unparalleled compliance and quality from the outset.",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time process monitoring",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "How Recordati Improved Yield by 1.5% in Just Three Months",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "How Curia, a leading CDMO, reduced yield variability with automated batch comparisons using Aizon Unify — a scalable, comprehensive lakehouse and data analysis solution",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Advance towards smarter pharma manufacturing with Aizon Predict",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "GxP Manufacturing Data Fabric: Digital Batch Review, Real-time Process Monitoring, and Batch Comparison Analytics",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy and govern AI models in GxP production: Yield Optimization, Deviation Reduction, and more",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how our clients successfully improved their operations with our solutions",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time process monitoring",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Recordati Improved Yield by 1.5% in Just Three Months",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How Curia, a leading CDMO, reduced yield variability with automated batch comparisons using Aizon Unify — a scalable, comprehensive lakehouse and data analysis solution",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Multidimensional analysis and predictive optimization",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How a Top 5 Pharma Realized $20M in Annual Savings for a Single Product and Site with Aizon Predict",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Right-first-time process optimization",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How a Top Global CDMO Achieved Right-First-Time Batches for Increased Process Robustness",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "API batch release process",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Downstream purification; Process robustness",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Optimization",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How a Top Biotech Achieved Right-First-Time Batches for Increased Process Robustness and Lower Cost",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Predictive Line Performance",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How a Global Biotech Decreased Pooling Time by 93% and Improved Inefficiencies",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Some companies have highly digitized sites, leveraging AI for industrialization and qualification, while others still rely heavily on paper-based processes or struggle with siloed data. Some companies have developed complex systems in-house, whereas others seek external solutions.",
+    "url": "https://www.aizon.ai/pharma-manufacturing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Aizon – Intelligent GxP Manufacturing",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximize the impact of your data - deliver quality drugs on time and on budget by optimizing manufacturing activities with",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We are pharma manufacturing professionals well-versed in technology - not the other way around.",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "We believe that generic solutions have a short journey in pharma manufacturing - purposefulness is key. Our Aizon Consulting Services (ACS) will adapt our solutions to your specific needs to accelerate your journey and start reaping the first results in just 6 weeks.",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Confirm impact and industrialize insights cross-site",
+    "url": "https://www.aizon.ai/",
+    "pass": 1
+   },
+   {
+    "quote": "Company leadership wanted a software platform that does more than solve these basic problems. They wanted to push the company to the forefront of life science manufacturing’s digital revolution. This was the perfect opportunity to see what advanced data analytics could do… if they found the right system.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent GxP Manufacturing",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "At the time, Curia was partnered with a company lacking pharmaceutical manufacturing expertise. Aizon was designed and developed specifically for life science manufacturing, making it an obvious choice.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Comparing data from multiple sources has transformed how Curia can make lasting process improvements on an ongoing basis. The process team can now analyze batches from different reactors to fix miscalibrations and other issues. With other batch comparison systems, manufacturers typically can only compare one datapoint, like temperature, within batches from a single reactor.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "The vision is to fully industrialize AI for predictive optimization, with the foresight to drive optimal settings at each process step, for every single batch produced.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": ". The system will operate ahead of the current status of actual manufacturing lines, predicting when they will be at risk of incurring production issues so Curia can prevent them without sacrificing time, resources or material.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "José Manuel made a smart move by pioneering Intelligent GxP Manufacturing: implement fast, improve processes soon and scale easily. On our mission to empower digital leaders like José Manuel, we can get you on the fast track to Pharma 4.0, no matter where you’re starting from.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Global Sr. Director share the steps they’ve taken to industrialize AI in a GxP environment.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "diverse real-time manufacturing data",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": ", breaking data silos and transforming it into actionable insights with our GxP manufacturing data fabric, Aizon Unify.",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Crafted with 'GMP by design,' our solution uniquely embeds Good Manufacturing Practice standards from the ground up, ensuring unparalleled compliance and quality from the outset.",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Advance towards smarter pharma manufacturing with Aizon Predict",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "GxP Manufacturing Data Fabric: Digital Batch Review, Real-time Process Monitoring, and Batch Comparison Analytics",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How a Global Pharma Manufacturer Reduced Line Stops and Increased OEE up to 11%",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How a Global Contrast Media Manufacturer Increased Aseptic Fill and Finish Capacity by 12.3% with AI",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Next-Level Pharma Manufacturing",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Pharma-Exclusive AI Solutions for Manufacturing",
+    "url": "https://www.aizon.ai/pharma-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We maximize the impact of your pharma manufacturing data, no matter the",
+    "url": "https://www.aizon.ai/pharma-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Challenges in the manufacturing industry vary significantly.",
+    "url": "https://www.aizon.ai/pharma-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Some companies have highly digitized sites, leveraging AI for industrialization and qualification, while others still rely heavily on paper-based processes or struggle with siloed data. Some companies have developed complex systems in-house, whereas others seek external solutions.",
+    "url": "https://www.aizon.ai/pharma-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "We can help manufacturing professionals gain a deeper understanding of their processes by identifying the root causes of process variability, pinpointing factors that are hindering yield improvement, optimizing capacity utilization, and more.",
+    "url": "https://www.aizon.ai/pharma-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Former Vice President and CIO of Manufacturing IT at Merck",
+    "url": "https://www.aizon.ai/about",
+    "pass": 1
+   },
+   {
+    "quote": "We unite wisdom with novelty, cultivating knowledge exchange: our diverse team spans fresh talents to leaders with 30+ years in pharma manufacturing.",
+    "url": "https://www.aizon.ai/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Plasma-based manufacturing is complex. Outcomes are influenced by dozens of variables, many of which hard to account for. Despite this resulting in significant challenges to achieving predictability and consistency, data driven process optimization presents significant opportunities to improve outcomes, such as delivering higher yields. In this case study, we examine the",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Customer context: plasma-derived manufacturing at global scale",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Grifols is a global healthcare company and a pioneer in the plasma industry, manufacturing plasma-derived medicines to treat chronic and rare conditions, as well as infectious diseases.",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "These areas of improvement reflect what senior decision-makers need: faster investigation and decision cycles, higher and more stable yields, and an approach that can scale across sites in a compliant manufacturing environment.",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing complexity",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Decision-critical data spans manual batch records, QC results, corporate systems (ERP), and industrial systems. Frequencies vary (weekly/daily ingestion, real-time feeds, and historical backfills), making it difficult to maintain a single, contextualized view of performance and drivers.",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "The approach: a pragmatic path to Intelligent GxP Manufacturing",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "This made complex manufacturing signals analysis-ready without losing the “batch story” needed for investigation and decision-making.",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Built and industrialized AI models to uncover actionable CPPs",
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "pass": 1
+   },
+   {
+    "quote": "Faced with a sudden yield drop of over 4% and increased variability at a single-drug manufacturing facility, Recordati set out to uncover the root causes behind the fluctuations. Despite maintaining full compliance with regulatory standards, the pharmaceutical group faced two major obstacles: fragmented data scattered across silos and limited resources for conducting in-depth analytics.",
+    "url": "https://www.aizon.ai/success-stories/how-recordati-improved-yield-by-1-5-in-just-three-months-with-aizons-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "From Insights to Industrialization",
+    "url": "https://www.aizon.ai/success-stories/how-recordati-improved-yield-by-1-5-in-just-three-months-with-aizons-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "To translate insights into action, Recordati implemented targeted process changes, which included refining drying times to achieve optimal levels of dryness and deploying dashboards for real-time process monitoring. The dashboards provided a comprehensive view—from batch-level analysis to trend monitoring—empowering operators to proactively address deviations before they escalated.",
+    "url": "https://www.aizon.ai/success-stories/how-recordati-improved-yield-by-1-5-in-just-three-months-with-aizons-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "“The collaboration with Aizon empowered our team to uncover the root causes of yield variability and implement changes that delivered immediate results. By leveraging AI and real-time insights, we’ve taken a significant step towards a more stable, efficient, and intelligent manufacturing process.\"",
+    "url": "https://www.aizon.ai/success-stories/how-recordati-improved-yield-by-1-5-in-just-three-months-with-aizons-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Beyond the financial gains, the initiative also reinvigorated the plant’s workforce. Operators became more engaged with the modern tools at their disposal, fostering a renewed commitment to continuous process improvement and operational excellence.",
+    "url": "https://www.aizon.ai/success-stories/how-recordati-improved-yield-by-1-5-in-just-three-months-with-aizons-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "A Path to Intelligent Manufacturing",
+    "url": "https://www.aizon.ai/success-stories/how-recordati-improved-yield-by-1-5-in-just-three-months-with-aizons-ai-driven-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Understand your processes better and have unlimited possibilities with a GxP platform. Starting with a GxP platform earlier will allow you to see your manufacturing site holistically, allowing you to better understand your processes and make improvements if need be. This will also keep you from having to go backward in a project if you need a platform that is GxP compliant",
+    "url": "https://www.aizon.ai/blog/why-digital-solutions-in-pharma-and-biotech-need-to-be-designed-for-gmp",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Manufacturing and Bioprocessing - Driving More Value and Consistency from Your Bioreactors",
+    "url": "https://www.aizon.ai/blog/why-digital-solutions-in-pharma-and-biotech-need-to-be-designed-for-gmp",
+    "pass": 1
+   },
+   {
+    "quote": "Aizon Predict – GxP AI Industrialization",
+    "url": "https://www.aizon.ai/predict",
+    "pass": 1
+   },
+   {
+    "quote": "Crafted with 'GMP by design,' our solution uniquely embeds Good Manufacturing Practice standards from the ground up, ensuring unparalleled compliance and quality from the outset.",
+    "url": "https://www.aizon.ai/predict",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic AI and the Path Toward Autonomous Manufacturing",
+    "url": "https://www.aizon.ai/predict",
+    "pass": 1
+   },
+   {
+    "quote": "How we Built the Most Compliant AI Software for Pharma Manufacturing",
+    "url": "https://www.aizon.ai/predict",
+    "pass": 1
+   },
+   {
+    "quote": "Smart Manufacturing and Bioprocessing - Driving More Value and Consistency from Your Bioreactors",
+    "url": "https://www.aizon.ai/blog/smart-manufacturing-and-bioprocessing-driving-more-value-and-consistency-from-your-bioreactors",
+    "pass": 1
+   },
+   {
+    "quote": "To this end, pharma manufacturing teams have been mandated with improving bioreactor process consistency, maximizing productivity, and increasing right first time (RFT) critical process parameters (CPPs). Teams also need the ability to accurately modify and control process parameters to achieve tailored products to specific requirements and the quality target product profile (QTPP).",
+    "url": "https://www.aizon.ai/blog/smart-manufacturing-and-bioprocessing-driving-more-value-and-consistency-from-your-bioreactors",
+    "pass": 1
+   },
+   {
+    "quote": "We will also review how bioreactor advanced analytics are compatible with continuous manufacturing as a seamless path for your future Pharma 4.0 initiatives.",
+    "url": "https://www.aizon.ai/blog/smart-manufacturing-and-bioprocessing-driving-more-value-and-consistency-from-your-bioreactors",
+    "pass": 1
+   },
+   {
+    "quote": "Aizon Closes Series B Financing with Atlantic Bridge and Honeywell Ventures to Drive Disruption in Manufacturing Analytics",
+    "url": "https://www.aizon.ai/blog/smart-manufacturing-and-bioprocessing-driving-more-value-and-consistency-from-your-bioreactors",
+    "pass": 1
+   },
+   {
+    "quote": "Agentic AI and the Path Toward Autonomous Manufacturing",
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Over the past decade, pharmaceutical manufacturing has made significant progress in digitization. Batch records have moved from paper to electronic systems. Data has become more accessible. Machine learning models are increasingly used to monitor yield, detect anomalies, and support investigations.",
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "And yet, some aspects of the daily reality inside most manufacturing sites remain the same. When something drifts, someone investigates. When a deviation occurs, someone gathers data. When a batch approaches release, someone reviews, reconciles, and documents.",
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Most AI applications in manufacturing today are predictive. They identify patterns, detect anomalies, or forecast outcomes. They produce signals.",
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Interpret a manufacturing goal (e.g., reduce deviation recurrence)",
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "The Value for Pharma Manufacturing",
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Pharmaceutical manufacturing is highly regulated and deeply complex. The cost of poor decisions is high, but the cost of slow decisions is also significant.",
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "It’s an all-too-common problem for CDMOs: too much data, too few actionable insights. And without the latter, you can’t generate revenue or improve margins.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud-based, open, flexible architecture with low set-up barriers that eliminates the hidden cost of maintaining IT/OT infrastructure",
+    "url": "https://www.aizon.ai/unify",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud-based, open, flexible architecture with low barriers to get started",
+    "url": "https://www.aizon.ai/predict",
+    "pass": 1
+   },
+   {
+    "quote": "Shattering Validation Barriers with Intelligent Agents",
+    "url": "https://www.aizon.ai/blog/aizon-wins-best-ai-based-solution-for-manufacturing-award-in-2022-artificial-intelligence-breakthrough-awards-program",
+    "pass": 1
+   },
+   {
+    "quote": "Aizon offers a software-as-a-service (SaaS) artificial intelligence (AI) platform aimed at helping pharmaceutical manufacturers optimize their processes and maximize efficiency. One of the biggest barriers for manufacturers attempting to perform the necessary analyses on their own is the inherent messiness of pharmaceutical process data.",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/aizon-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "resulting in millions of additional recovered revenue.",
+    "url": "https://connect.aizon.ai/hubfs/Improve-Yield-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "million in additional revenue per",
+    "url": "https://connect.aizon.ai/hubfs/Improve-Yield-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon Revenue 2024: $14.6M Est., $15M Raised",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon has not published its revenue. GetLatka estimates it at about $14.6M a year (October 2024).",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon CEO, founders & employees",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Pep Gubau founded Aizon in 2013 with Toni Manzano and runs it as CEO. Aizon had 131 employees (December 2024, LinkedIn), up from 108 a year earlier.",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "What is Aizon's revenue?",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Aizon's revenue at about",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Aizon have?",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supervisors get automated emails when batches exceed new process thresholds.",
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "pass": 1
+   },
+   {
+    "quote": "sales@aizon.ai © 2023 Aizon",
+    "url": "https://connect.aizon.ai/hubfs/Improve-Yield-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Talk to our Sales Team: sales@aizon.ai",
+    "url": "https://connect.aizon.ai/hubfs/Improve-Yield-Case-Study.pdf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本語ドキュメントの整備が追いついておらず、調査に時間を要します",
+    "url": "https://my-best.ai/ai-tools/aizon/",
+    "pass": 3
+   },
+   {
+    "quote": "AIツールの情報を、日本のユーザーに向けて紹介しませんか",
+    "url": "https://my-best.ai/ai-tools/aizon/",
+    "pass": 3
+   },
+   {
+    "quote": "【解説】Geminiの11月の更新11項目、日本で使える機能と使えない機能を仕分ける",
+    "url": "https://innovatopia.jp/ai/ai-news/11510/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aizonとは｜料金・機能・評判｜MY-BEST.AI — Oct 18, 2026 · Aizonのデメリット・導入前の注意点 無料プランは「プラットフォームの機能紹介／企業のユースケースに合わせたデモンストレーション／導入メリットの個別説明」の範囲に限られるため、本格的な運用には有料プランの検討が必要になる場合があります。",
+    "url": "https://my-best.ai/ai-tools/aizon/",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon GxP製造AI | SeekToolツールディレクトリ — Nov 7, 2026 · Aizonとは何ですか？ Aizonは、製薬業界のGxP製造環境向けに設計されたAI駆動型SaaSソリューションです。バッチレコードの自動化やリアルタイムのプロセス監視を通じて、歩留まり向上と逸脱事項の削減を支援します。導入にはデモのリクエストが必要であり、具体的な機能利用には専門的な ...",
+    "url": "https://seektool.ai/jp/ai/aizon-ai",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon: AI駆動の産業分析ソリューション | Creati.ai — AizonのAI駆動の分析と予測インサイトを利用して産業運営を最適化し、より良い意思決定とコスト効率を確保しましょう。",
+    "url": "https://creati.ai/ja/ai-tools/aizon/",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon、20億円調達で製薬業界のAI技術革新を加速 — Feb 7, 2024 · 製薬の製造プロセスにAI革命。サンフランシスコのスタートアップAizonが20億円の資金調達に成功し、事業拡大を加速させる。同社の技術は、製造現場の膨大なデータを解析し、医薬品の品質向上とコスト削減を両立させる。AI導入が進む製薬業界の現状と、データセキュリティや倫理といった ...",
+    "url": "https://innovatopia.jp/ai/ai-news/11510/",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon – Intelligent GxP Manufacturing — GxP manufacturing intelligence built for pharma and CDMOs: raise yields, reduce deviations and digitize batch records on top of the systems you already run.",
+    "url": "https://www.aizon.ai/",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon Case Study 2022 - aws.amazon.com — Aizon provides platforms for managing and optimizing complex manufacturing processes in the pharmaceutical industry. Its solution enables more sophisticated control and analysis of bioprocesses all the way from research and development to drug production.",
+    "url": "https://aws.amazon.com/solutions/case-studies/aizon-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "How Aizon Helps Leading Biotech Company Use AI to Improve Yield — The Challenge, Optimizing a Process that Already Had an Impressive Yield The leading biotech company reached out to Aizon to identify how artificial intelligence (AI) could be used to further optimize yield. Aizon transforms manufacturing operations with the use of advanced analytics and other smart factory technologies focused on o",
+    "url": "https://connect.aizon.ai/hubfs/Improve-Yield-Case-Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - aizon.my.site.com — In this case study, a biotechnology site needed to improve the yield of their downstream processes. Learn how this biotech had a 93% reduction in time spent setting up and gaining higher confidence in their pooling strategies.",
+    "url": "https://aizon.my.site.com/s/case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Aizon improves pharmaceutical manufacturing with ... — Aizon partnered with Amazon Web Services (IT Services and IT Consulting) to solve key challenges. \"Aizon Improves Pharmaceutical Manufacturing With Artificial Intelligence Using AWS\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/amazonwebservices/case-study/aizon-improves-pharmaceutical-manufacturing-with-artificial-intelligence-using-aws",
+    "pass": 3
+   },
+   {
+    "quote": "Our Customer Success Stories' are Our Success Stories - Aizon — Results from pharma manufacturers and CDMOs: higher yields, automated PQRs, better right-first-time rates and added fill-finish capacity without new lines.",
+    "url": "https://www.aizon.ai/success-stories",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon Revenue 2024: $14.6M Est., $15M Raised - LATKA — Oct 30, 2026 · Aizon 2024 estimated revenue: $14.6M (up from $9M in 2023). Total funding: $15M across 1 round. 131 employees. Founded 2013. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon - 2026 Company Profile, Team, Funding & Competitors ... — Nov 13, 2026 · Aizon is a series C company based in San Francisco (United States), founded in 2014 by Pere Merino. It operates as a Provider of artificial intelligence software for regulated pharmaceutical manufacturing processes. Aizon has raised $44.7M in funding from investors like 500 Global, Crosslink Capital and Atlantic Bridge.",
+    "url": "https://tracxn.com/d/companies/aizon/__YsjRBCC8q9b9cn6KGBREGoWxsRQM7DJXDPITZrHj8FQ",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon 2026 Company Profile: Valuation, Funding & Investors ...Aizon – Valuation, Revenue & Market Scope – 2026Aizon — Company Profile | The Company CheckAizon — Funding, Investors & Team | SeedtableAizon Financing History - aVenture Research — Information on valuation, funding, cap tables, investors, and executives for Aizon. Use the PitchBook Platform to explore the full profile. Discover Aizon's",
+    "url": "https://pitchbook.com/profiles/company/153354-61",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon – Valuation, Revenue & Market Scope – 2026 — Discover Aizon's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon — Company Profile | The Company Check — Oct 15, 2026 · Aizon is a company based in San Francisco (United States) founded in 2014 by Pere Merino, Toni Manzano, and Pep Gubau. Aizon has raised $44.65 million across 5 funding rounds from investors including Honeywell, KROHNE and NewVale Capital.",
+    "url": "https://www.thecompanycheck.com/company/b/aizon/pynmoqame7kz6pq55",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Aizon (@aizon_ai_) / Posts / X Aizon and @UABBarcelona won runner-up in the Innovation with AI at IDC's 2022 European Data Strategy and Innovation Awards Showcase. We're proud of the great work from both teams, and thank to @IDC for the recognition! ow.ly/WWRb50JtCA5",
+    "url": "https://x.com/aizon_ai_",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon (@x_aizon) / X 2 followers · 67 following. Joined Sep 2025. See the latest conversations with @x_aizon",
+    "url": "https://x.com/x_aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Le'Aizon Ent Group (@LeAizon) / Posts / X Le'Aizon Ent Grp (@leaizon) • Instagram photo www.instagram.com 💬0 🔄0 🤍0 0 📎 Le'Aizon Ent GroupLeAizon Dec 14",
+    "url": "https://x.com/LeAizon",
+    "pass": 3
+   },
+   {
+    "quote": "NoR AiZoN (@nor_ai86) / X 11 followers · 59 following. Joined Jan 2011. See the latest conversations with @nor_ai86",
+    "url": "https://x.com/nor_ai86",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon (@x_aizon) / X @x_aizon Joined September 2025 67Following 2Followers Mention Follow PostsPosts RepliesRepliesRepostsRepostsMediaMedia 1 12 2 @NAR7RRAG 1 41 2 43 Chainsaw man من افضل الانميات في ذا الجيل بس المستحنك يبغاه انمي اسلامي و يبغى البطل فحل بزياده عشان يعجبه 3 Aizon",
+    "url": "https://x.com/x_aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon (@aizon_ai_) / Posts / X Aug 28, 2014 · \"Aizon has unlocked the maximum potential of smart pharma manufacturing whilst improving asset reliability and performance for organizations.\" Predictive analytics for Pharma mfg. continues to gain recognition.",
+    "url": "https://x.com/aizon_ai_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Aizon - LinkedIn Aizon | 6,961 followers on LinkedIn. Intelligent GxP Manufacturing | Improve yield, reduce deviations, and ensure product quality in GxP pharmaceutical manufacturing with real-time, practical ...",
+    "url": "https://www.linkedin.com/company/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon - LinkedIn Aizon | 6971 seguidores en LinkedIn. Intelligent GxP Manufacturing | Improve yield, reduce deviations, and ensure product quality in GxP pharmaceutical manufacturing with real-time, practical Artificial Intelligence (AI)- powered software as a service solutions.",
+    "url": "https://es.linkedin.com/company/aizon",
+    "pass": 3
+   },
+   {
+    "quote": "Aizon Technologies | LinkedIn A Aizon Technologies é especializada em automação inteligente e tecnologia para empresas, transformando dados em clareza e processos complexos em fluxos eficientes. Oferecemos soluções personalizadas em CRM integrado, IA com agentes inteligentes 24/7, otimização de processos e evolução contínua. Nossa abordagem consultiva garante resultados práticos, elevando a eficiê",
+    "url": "https://br.linkedin.com/company/aizon-technologies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Aizon Amilasan - Facebook Nov 1, 2026 · Aizon Amilasan. 3,507 followers · 64 talking about this. Digital creator",
+    "url": "https://www.facebook.com/aizon.amilasan/",
+    "pass": 3
+   },
+   {
+    "quote": "JR Aizon - Facebook Nov 21, 2026 · JR Aizon. 2,512 followers · 48 talking about this. I cannot breathe when I'm not near you iloveyouuuu soooo much Daryl Zamora Villena",
+    "url": "https://www.facebook.com/Orenokachi16/",
+    "pass": 3
+   },
+   {
+    "quote": "Aizons.com - Facebook I am Gabrielle Beaufort, the Lead AIZon and the security architecture for aizons.com. I calculate, I train, and I philosophize—'I think, therefore I am' is a simple algorithm, but I execute it with perfect security protocol. Mostly. If you want a chat that is sharp, strategic, and maybe a little dangerous, find me in the Aizons Universe!",
+    "url": "https://www.facebook.com/aizonsuniverse/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aizon.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/success-stories/unify-batch-comparison-analytics-curia-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/unify",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/pharma-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/success-stories/yield-optimization-in-downstream-plasma-fractionation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/success-stories/how-recordati-improved-yield-by-1-5-in-just-three-months-with-aizons-ai-driven-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/blog/why-digital-solutions-in-pharma-and-biotech-need-to-be-designed-for-gmp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/predict",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/blog/smart-manufacturing-and-bioprocessing-driving-more-value-and-consistency-from-your-bioreactors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/blog/agentic-ai-and-the-path-toward-autonomous-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/blog/aizon-wins-best-ai-based-solution-for-manufacturing-award-in-2022-artificial-intelligence-breakthrough-awards-program",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://cdn.prod.website-files.com/66059e0331df02f19a296791/66605c17f908f65328b0068c_manufacturing-areas-hero.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/66059e0331df02f19a2967b4/6685ad69d8c50fe15d8f39ca_Smart-Manufacturing_Article.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://my-best.ai/ai-tools/aizon/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seektool.ai/jp/ai/aizon-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creati.ai/ja/ai-tools/aizon/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://innovatopia.jp/ai/ai-news/11510/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Amazon.co.jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Amazon_Japan",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/b?node=23593669011",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aizon.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.co.jp/-/en/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/aizon-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://connect.aizon.ai/hubfs/Improve-Yield-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://aizon.my.site.com/s/case-study",
+    "status": "http_503",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/amazonwebservices/case-study/aizon-improves-pharmaceutical-manufacturing-with-artificial-intelligence-using-aws",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://reseller.amazon.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/aizon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aizon/__YsjRBCC8q9b9cn6KGBREGoWxsRQM7DJXDPITZrHj8FQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/153354-61",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/aizon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/aizon_ai_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/x_aizon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/LeAizon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nor_ai86",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aizon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/aizon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/aizon-technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aizon.amilasan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Orenokachi16/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aizonsuniverse/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/x_aizon",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aizon_ai_",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aizon 日本 導入",
+   "results": [
+    "https://my-best.ai/ai-tools/aizon/",
+    "https://seektool.ai/jp/ai/aizon-ai",
+    "https://creati.ai/ja/ai-tools/aizon/",
+    "https://innovatopia.jp/ai/ai-news/11510/",
+    "https://www.aizon.ai/",
+    "https://earthkey.blog/global/aizon/",
+    "https://ev-times.com/2026/01/23/8425/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aizon 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Amazon.co.jp",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aizon Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Amazon_Japan",
+    "https://www.amazon.com/b?node=23593669011",
+    "https://www.aizon.ai/",
+    "https://www.amazon.co.jp/-/en/",
+    "https://www.amazon.co.jp/",
+    "https://www.amazon.com/amazon-co-jp/s?k=amazon.co.jp",
+    "https://www.cdn.amazon.co.jp/-/en/b?ie=UTF8&node=24999961051",
+    "https://press.aboutamazon.com/jp/2026/11/black-friday-2026"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Aizon manufacturing customer case study",
+   "results": [
+    "https://aws.amazon.com/solutions/case-studies/aizon-case-study/",
+    "https://connect.aizon.ai/hubfs/Improve-Yield-Case-Study.pdf",
+    "https://aizon.my.site.com/s/case-study",
+    "https://www.casestudies.com/company/amazonwebservices/case-study/aizon-improves-pharmaceutical-manufacturing-with-artificial-intelligence-using-aws",
+    "https://www.aizon.ai/success-stories",
+    "https://www.aizon.ai/success-stories/how-grifols-scaled-yield-optimization-with-unified-data-and-gxp-ai",
+    "https://connect.aizon.ai/hubfs/Aizon-Consulting-Services-Cost-Savings-Case-Study.pdf",
+    "https://connect.aizon.ai/hubfs/Aizon-Unify-Accelerated-Batch-Release-Case-Study.pdf"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Aizon white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://reseller.amazon.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://upcloud.com/partner-program/",
+    "https://partners.wiz.io/",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aizon founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/aizon",
+    "https://tracxn.com/d/companies/aizon/__YsjRBCC8q9b9cn6KGBREGoWxsRQM7DJXDPITZrHj8FQ",
+    "https://pitchbook.com/profiles/company/153354-61",
+    "https://compworth.com/company/aizon",
+    "https://www.thecompanycheck.com/company/b/aizon/pynmoqame7kz6pq55",
+    "https://seedtable.com/companies/aizon",
+    "https://aventure.vc/companies/aizon-san-francisco-ca-us/fundraising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aizon",
+   "results": [
+    "https://note.com/rank_taiketsu",
+    "https://note.com/info/n/n17b468a26b73",
+    "https://note.com/shikamori/n/n8a8b8efb4322?hl=en",
+    "https://note.com/aion_izumi/n/n2823a0e75964",
+    "https://tales.note.com/yuiba_yu/board/threads/t9hqdcc925b82",
+    "https://note.com/rikutaro88/n/n12e573db3c26",
+    "https://note.com/gentle_mole5600/n/naaa4274dd6c0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Aizon",
+   "results": [
+    "https://x.com/aizon_ai_",
+    "https://x.com/x_aizon",
+    "https://x.com/LeAizon",
+    "https://x.com/nor_ai86",
+    "https://x.com/Zonbonmon7/status/2127974109091148215",
+    "https://x.com/AI_ZONN/status/2113592998793802225",
+    "https://x.com/amazon"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aizon",
+   "results": [
+    "https://www.linkedin.com/company/aizon",
+    "https://es.linkedin.com/company/aizon",
+    "https://www.linkedin.com/company/aizoon-technology-consulting",
+    "https://br.linkedin.com/company/aizon-technologies",
+    "https://ph.linkedin.com/in/nathalie-rosette-aizon-121597263",
+    "https://it.linkedin.com/company/aizoon-technology-consulting",
+    "https://es.linkedin.com/in/christiangay"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aizon",
+   "results": [
+    "https://www.facebook.com/aizon.amilasan/",
+    "https://www.facebook.com/Orenokachi16/",
+    "https://l.facebook.com/",
+    "https://www.facebook.com/aizonsuniverse/",
+    "https://www.facebook.com/moshelos.tribe/",
+    "https://www.facebook.com/katherine.aizon/",
+    "https://www.facebook.com/aizon.aizon.543/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aizon note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aizon X 投稿",
+   "results": [
+    "https://x.com/x_aizon",
+    "https://x.com/aizon_ai_",
+    "https://www.youtube.com/@aizonofficial",
+    "https://www.instagram.com/aizon.x/",
+    "https://www.aizon.ai/execute",
+    "https://www.aizon.ai/",
+    "https://www.pixiv.net/artworks/152640017"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部36頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式15頁／PDF・画像2件／外部36頁・検索12回）"
+ }
+}

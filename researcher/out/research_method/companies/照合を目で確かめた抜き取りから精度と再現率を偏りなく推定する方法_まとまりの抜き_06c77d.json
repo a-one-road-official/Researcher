@@ -8,7 +8,7 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-01T12:02:05.804966+00:00",
+ "researched_at": "2026-12-03T02:56:42.604583+00:00",
  "evidence": {
   "突き合わせ・推定": [
    {
@@ -462,416 +462,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially",
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "estimators that account for sampling biases. Our approach is simple, practical and principled – key",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "leads to misleading and highly biased performance metrics as shown in section 1.1. This is concerning given",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Example 1 (Bias of precision computed on benchmark datasets). To exemplify the problem with the trivial",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "bias = 0.467",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "bias = -0.001",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "proposed precision estimator which is nearly unbiased. Both precision estimators rely on exactly the same",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "discussed in section 1.1, are nearly unbiased, and are easy to use in practice.",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Furthermore, our approach is novel. To our knowledge, we are the ﬁrst to propose unbiased performance",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "estimators based on cluster and block samples. Past work either ignored biases when computing precision",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Note that our data collection methodology is biased toward PantentsView’s current disambiguation.",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "readability, we present here a generic formula for an approximately unbiased estimator of the ratio of means",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "and then specify the needed quantities for each representation below. The estimator applies a ﬁrst order bias",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "assuming the corrected estimator has a small bias (S¨ arndal et al., 2003; Fuller, 2011). The generic formula",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "100 times in order to provide the distribution of the estimators and metrics such as bias and root mean",
-    "url": "https://arxiv.org/pdf/2210.01230",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "unbiased sample of labelled data. This makes standard unbiased sampling impractical in",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "biased sampling [Fu+12 ; Rah+14 ], however the resulting performance estimates may",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "be misleading due to statistical bias. It is also common to avoid evaluation altogether",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "upon the eﬃciency of unbiased sampling methods, while ensuring that the performance",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "estimates remain unbiased. This problem has received little attention in the ER literature",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "results. However, standard unbiased methods require an impractically large quantity of",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "signi/f_icant bias. It is clear that alternative methods are required to produce accurate",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "biased, adaptive sampling policy. We prove that the estimates produced by our framework",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "does not bias the results.",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "model [CH90 ]. The model was observed to achieve lower bias for various parameters",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "quality control when relying on crowdsourcing—e.g. due to worker biases, lack of eﬀort",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "cluster reassignments, through a user-speci/f_ied biased distribution on the product space",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of cluster items. However, the biased distribution must be designed so that random item",
-    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is below",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The empirical bias is always smaller than",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
-    "url": "https://arxiv.org/html/2404.05622",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "(Bias of precision computed on benchmark datasets)",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "shows our proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared error (rmse) are reported in each figure.",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "shows the distribution of our proposed precision estimator which is nearly unbiased. Both precision estimators rely on exactly the same data. They only differ in how they account for the underlying sampling process and the extrapolation from small benchmark datasets to the full data.",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ", are nearly unbiased, and are easy to use in practice.",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Furthermore, our approach is novel. To our knowledge, we are the first to propose unbiased performance estimators based on cluster and block samples. Past work either ignored biases when computing precision and recall from benchmark datasets",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "times in order to provide the distribution of the estimators and metrics such as bias and root mean squared error (rmse).",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ") with the bias adjustment given in (",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ") and with the bias adjustment given in (",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "introduces a bias in some cases.",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "should be preferred as a pairwise precision estimator. The bias and rmse of the precision estimators are reported in table",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Bias and root mean squared error (rmse) of precision estimators for the simulation study described in section",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "). The bias and rmse of the recall estimators are reported in table",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Bias and root mean squared error of recall estimators for the simulation study described in section",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Bias of Precision Computed on Benchmark Datasets",
-    "url": "https://arxiv.org/html/2210.01230v2",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "実例": [
    {
     "quote": "numerous yet small. For example, entity resolution is used for the identification of unique inventors listed",
@@ -1307,6 +897,416 @@
    },
    {
     "quote": "is a special case that does not require ratio-of-means estimation. We propose to use a simple unbiased estimator:",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "the true precision for the entire data set may be much lower. When combining biased precision estimates",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "adapting the performance bias module of the Deepchecks Python package (Chorev et al., 2023) to include",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "reduce bias in the ratio estimator and its variance estimator using the approach described in Binette et al.",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ground truth for the RLData10000 data set, we can compute the bias and root mean square error (RMSE)",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Figure 9 summarizes the results of 1,000 runs. The empirical bias is always smaller than 0 .4% and always",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "less than 0 .2% when going up to samples of size at least 400. This validates the near unbiasedness of the",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "In terms of bias, uniform sampling weights are unreliable for estimating pairwise precision in this simu-",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "cluster sizes with many errors may not be observed frequently in the sample. On the other hand, the bias",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Ventura, S. L., R. Nugent, and E. R. Fuchs (2015). Seeing the non-stars: (Some) sources of bias in past",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "precision and 97% pairwise recall. Note that bias is below 0.4% in all cases.",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "of the algorithm, specifically, 91% pairwise precision and 94% pairwise recall. Note that bias is essentially",
+    "url": "https://arxiv.org/pdf/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "estimators that account for sampling biases. Our approach is simple, practical and principled – key",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "leads to misleading and highly biased performance metrics as shown in section 1.1. This is concerning given",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Example 1 (Bias of precision computed on benchmark datasets). To exemplify the problem with the trivial",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bias = 0.467",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bias = -0.001",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "proposed precision estimator which is nearly unbiased. Both precision estimators rely on exactly the same",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "discussed in section 1.1, are nearly unbiased, and are easy to use in practice.",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Furthermore, our approach is novel. To our knowledge, we are the ﬁrst to propose unbiased performance",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "estimators based on cluster and block samples. Past work either ignored biases when computing precision",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Note that our data collection methodology is biased toward PantentsView’s current disambiguation.",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "readability, we present here a generic formula for an approximately unbiased estimator of the ratio of means",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "and then specify the needed quantities for each representation below. The estimator applies a ﬁrst order bias",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "assuming the corrected estimator has a small bias (S¨ arndal et al., 2003; Fuller, 2011). The generic formula",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "100 times in order to provide the distribution of the estimators and metrics such as bias and root mean",
+    "url": "https://arxiv.org/pdf/2210.01230",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "unbiased sample of labelled data. This makes standard unbiased sampling impractical in",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "biased sampling [Fu+12 ; Rah+14 ], however the resulting performance estimates may",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "be misleading due to statistical bias. It is also common to avoid evaluation altogether",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "upon the eﬃciency of unbiased sampling methods, while ensuring that the performance",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "estimates remain unbiased. This problem has received little attention in the ER literature",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "results. However, standard unbiased methods require an impractically large quantity of",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "signi/f_icant bias. It is clear that alternative methods are required to produce accurate",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "biased, adaptive sampling policy. We prove that the estimates produced by our framework",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "does not bias the results.",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "model [CH90 ]. The model was observed to achieve lower bias for various parameters",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "quality control when relying on crowdsourcing—e.g. due to worker biases, lack of eﬀort",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "cluster reassignments, through a user-speci/f_ied biased distribution on the product space",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of cluster items. However, the biased distribution must be designed so that random item",
+    "url": "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ", even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ", we also can use the bias-adjusted estimator and variance estimator described in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ") within subgroups. We visualize the results by adapting the performance bias module of the Deepchecks Python package",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ". We make further adjustments to reduce bias in the ratio estimator and its variance estimator using the approach described in",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is below",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The empirical bias is always smaller than",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "when going up to samples of size at least 400. This validates the near unbiasedness of the estimators.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pairwise recall. Note that bias is essentially zero when sampling with probability proportional to cluster size (the default approach), and only substantial for pairwise precision estimates when sampling clusters with uniform probabilities.",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
+    "url": "https://arxiv.org/html/2404.05622",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "(Bias of precision computed on benchmark datasets)",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "shows our proposed precision estimates which accounts for the sampling mechanism. Sample bias and root mean squared error (rmse) are reported in each figure.",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "shows the distribution of our proposed precision estimator which is nearly unbiased. Both precision estimators rely on exactly the same data. They only differ in how they account for the underlying sampling process and the extrapolation from small benchmark datasets to the full data.",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ", are nearly unbiased, and are easy to use in practice.",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Furthermore, our approach is novel. To our knowledge, we are the first to propose unbiased performance estimators based on cluster and block samples. Past work either ignored biases when computing precision and recall from benchmark datasets",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "times in order to provide the distribution of the estimators and metrics such as bias and root mean squared error (rmse).",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ") with the bias adjustment given in (",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ") and with the bias adjustment given in (",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "introduces a bias in some cases.",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "should be preferred as a pairwise precision estimator. The bias and rmse of the precision estimators are reported in table",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bias and root mean squared error (rmse) of precision estimators for the simulation study described in section",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "). The bias and rmse of the recall estimators are reported in table",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bias and root mean squared error of recall estimators for the simulation study described in section",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Seeing the non-stars: (Some) sources of bias in past disambiguation",
+    "url": "https://arxiv.org/html/2210.01230v2",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bias of Precision Computed on Benchmark Datasets",
     "url": "https://arxiv.org/html/2210.01230v2",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -1762,12 +1762,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jack4manastalk/n/n7fb41d9abf56",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/zenkok/n/n5ffc34269a5f",
+    "url": "https://note.com/kawaidesign/n/n79109f3ac938",
     "status": "ok",
     "method": "http"
    },
@@ -1777,17 +1772,22 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jack4manastalk/n/nf93aed11e4b9",
+    "url": "https://note.com/jack4manastalk/n/n7fb41d9abf56",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/educator/n/n0b9d9fd32217",
+    "url": "https://note.com/good_dill292/n/n93c0053a3deb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E962O07Cj4PyYTC096BuT8Zs4-qcl8iiqSxC8zW4dyzcVrUei3k-z",
+    "url": "https://note.com/zenkok/n/n5ffc34269a5f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E9638OPeYwPpOH-FTitVQc9kVByPKmMxHYzNsJ-gr4Sfzx0Omrtrq",
     "status": "ok",
     "method": "http"
    },
@@ -1827,27 +1827,12 @@
     "method": "pdf"
    },
    {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E963N0wTfc86V1WGVS6dmpN-Xxqfn-MjMxhmJ0JeWdcX3hYakP4KF",
+    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E96076-srozCRPhGSmM-YMOASzFL_gmdGscszgjJVnH_zZkmrQki3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.support.uncountable.com/knowledge-base/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92%E6%A9%9F%E8%83%BD/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961JNS9bO5cJxI7OTAXg_9IZuYKpYaQGKGeRDuf7O7ZsndO5LfFX",
+    "url": "https://www.chowagiken.co.jp/future-studio/precision_recall/",
     "status": "ok",
     "method": "http"
    },
@@ -1857,12 +1842,22 @@
     "method": "http"
    },
    {
+    "url": "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E9619Km1msixxy9eSB4qHIr9DGXX1cEYUqNue3HUgSx2bI6ou5OL6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://milab.mi-6.co.jp/article/t0017",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kikaben/n/nc457443773b7",
+    "url": "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
     "status": "ok",
     "method": "http"
    },
@@ -1872,7 +1867,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.microsoft.com/en-us/",
+    "url": "https://since2020.jp/media/f1-precision-recall/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp",
     "status": "ok",
     "method": "http"
    },
@@ -1892,19 +1892,19 @@
     "method": "pdf"
    },
    {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.researchgate.net/publication/369275063_Estimating_the_Performance_of_Entity_Resolution_Algorithms_Lessons_Learned_Through_PatentsVieworg",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2026.1736939/pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://arxiv.org/pdf/2404.05622",
-    "status": "ok",
-    "method": "pdf"
+    "url": "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
+    "status": "http_403",
+    "method": "http"
    }
   ]
  },
@@ -1913,86 +1913,81 @@
    "query": "照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量） site:note.com",
    "results": [
     "https://note.com/198619891990/n/nfa4d064945bb",
-    "https://note.com/jack4manastalk/n/n7fb41d9abf56",
-    "https://note.com/zenkok/n/n5ffc34269a5f",
+    "https://note.com/kawaidesign/n/n79109f3ac938",
     "https://note.com/door13/n/nb61e017dabb7",
-    "https://note.com/jack4manastalk/n/nf93aed11e4b9",
-    "https://note.com/educator/n/n0b9d9fd32217",
-    "https://note.com/8_log/n/n8096f220ca77",
+    "https://note.com/jack4manastalk/n/n7fb41d9abf56",
     "https://note.com/good_dill292/n/n93c0053a3deb",
-    "https://note.com/bunkichi_kujo/n/nfbb4dce6af62",
-    "https://note.com/good_dill292/n/nf656a0cf5213"
+    "https://note.com/zenkok/n/n5ffc34269a5f",
+    "https://note.com/educator/n/n0b9d9fd32217",
+    "https://note.com/humble_crane7701/n/n78735b859e11",
+    "https://note.com/jack4manastalk/n/nf93aed11e4b9",
+    "https://note.com/nyano_vr/n/neda209bdfc8a"
    ],
    "engines": [
     "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 40
+   "n_hits": 17
   },
   {
    "query": "照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量） note",
    "results": [
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E962O07Cj4PyYTC096BuT8Zs4-qcl8iiqSxC8zW4dyzcVrUei3k-z",
+    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E9638OPeYwPpOH-FTitVQc9kVByPKmMxHYzNsJ-gr4Sfzx0Omrtrq",
     "https://note.com/trust_dx/n/n2d67406648ed",
     "https://www.reddit.com/r/datascience/comments/1ajo3a4/best_mnemonic_device_to_remember_confusion_matrix/?tl=ja",
     "https://note.com/a7_data/n/n9a0ff4e6a643",
     "https://note.com/nakano683/n/n892a6e99e9d2",
     "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://qiita.com/mrmrmr/items/5db3ca86039c3f39daf6",
     "https://www.brainpad.co.jp/doors/contents/01_tech_2017-08-25-140000/",
-    "https://www.my-moments.com/",
-    "https://customweather.com/"
+    "https://qiita.com/mrmrmr/items/5db3ca86039c3f39daf6",
+    "https://www.tmcsystem.co.jp/column/fa/aql-sampling-inspection",
+    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp"
    ],
    "engines": [
-    "ddgs:bing",
     "ddgs:google",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 35
+   "n_hits": 15
   },
   {
    "query": "照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量） やり方",
    "results": [
     "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://www.youtube.com/watch?v=cmQ78JyIn2Y",
     "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E963N0wTfc86V1WGVS6dmpN-Xxqfn-MjMxhmJ0JeWdcX3hYakP4KF",
+    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E96076-srozCRPhGSmM-YMOASzFL_gmdGscszgjJVnH_zZkmrQki3",
+    "https://www.chowagiken.co.jp/future-studio/precision_recall/",
+    "https://kobesoft.co.jp/mikata/words/ai-ml/precision-recall/",
     "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://www.support.uncountable.com/knowledge-base/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92%E6%A9%9F%E8%83%BD/",
-    "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
     "https://www.cybernet.co.jp/ncs/column_glossary/glossary/recall/",
-    "https://asanoucla.github.io/R10_inference_1.html",
-    "https://www.express.co.uk/news/royal"
+    "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
+    "https://milab.mi-6.co.jp/article/t0017",
+    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 16
   },
   {
    "query": "照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量） 事例",
    "results": [
     "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
     "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961JNS9bO5cJxI7OTAXg_9IZuYKpYaQGKGeRDuf7O7ZsndO5LfFX",
+    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E9619Km1msixxy9eSB4qHIr9DGXX1cEYUqNue3HUgSx2bI6ou5OL6",
     "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
     "https://kobesoft.co.jp/mikata/words/ai-ml/precision-recall/",
     "https://milab.mi-6.co.jp/article/t0017",
     "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
-    "https://note.com/kikaben/n/nc457443773b7",
     "https://engineering-technology.brexa.com/blog/technavi/aiaccuracy/",
-    "https://www.microsoft.com/en-us/"
+    "https://since2020.jp/media/f1-precision-recall/",
+    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 29
+   "n_hits": 16
   },
   {
    "query": "entity resolution evaluation cluster sampling unbiased precision recall estimator",
@@ -2000,50 +1995,30 @@
     "https://arxiv.org/pdf/2210.01230",
     "https://dl.acm.org/doi/10.1145/3721985",
     "https://www.ngmarchant.net/assets/pdf/phd-thesis.pdf",
-    "https://www.researchgate.net/publication/369275063_Estimating_the_Performance_of_Entity_Resolution_Algorithms_Lessons_Learned_Through_PatentsVieworg",
-    "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2026.1736939/pdf",
-    "https://arxiv.org/pdf/2404.05622",
-    "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636688/",
-    "https://huggingface.co/papers/2404.05622",
-    "https://en.wikipedia.org/wiki/Entity"
+    "https://www.researchgate.net/publication/369275063_Estimating_the_Performance_of_Entity_Resolution_Algorithms_Lessons_Learned_Through_PatentsVieworg",
+    "https://medium.com/data-science/entity-resolution-identifying-real-world-entities-in-noisy-data-3e8c59f4f41c",
+    "https://er-evaluation.readthedocs.io/en/latest/userguide.html",
+    "http://home.cse.ust.hk/~leichen/courses/mscit6000d/notes/entityresolution.pdf",
+    "https://vldb.org/pvldb/vol3/R18.pdf",
+    "https://arxiv.org/html/2404.05622"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 15
   },
   {
    "query": "site:note.com 照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量）",
    "results": [
-    "https://note.com/hiradumi/n/n9fc28ee73acc",
-    "https://note.com/thinking2a/n/nc33f1f679aec",
-    "https://en.m.wikipedia.org/wiki/Lyle_and_Erik_Menendez",
-    "https://people.com/where-are-the-menendez-brothers-today-12025616",
-    "https://www.britannica.com/biography/Lyle-and-Erik-Menendez",
-    "https://www.biography.com/crime/menendez-brothers-murder-case-facts",
-    "https://abcnews.com/US/menendez-brothers-grantedearly-parole-suitability-hearing-march-2027/story?id=136255895",
-    "https://abcnews.com/US/menendez-brothers-timeline-1989-murders-new-fight-freedom/story?id=116243650",
-    "https://allthatsinteresting.com/menendez-brothers",
-    "https://www.tmz.com/categories/menendez-brothers-case/"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 12
-  },
-  {
-   "query": "site:x.com 照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量）",
-   "results": [
-    "https://archive.org/download/barney-1991/Barney+(1991)_text.pdf",
-    "https://zenodo.org/records/18430756/files/WJARR-2026-0047.pdf",
-    "https://reports.weforum.org/docs/WEF_The_Impact_Economy_Turning_Disclosure_into_Demand_2026.pdf",
-    "https://www.sibresearch.org/uploads/3/4/0/9/34097180/riber_b16-033_1-34.pdf",
-    "https://www.mckinsey.org/~/media/mckinsey/business+functions/strategy+and+corporate+finance/our+insights/mckinsey+on+finance+number+76/mof76-rgb-final.pdf",
-    "https://www.ibrc.indiana.edu/ibr/2011/spring/pdfs/spring2011.pdf",
-    "https://bschool.nus.edu.sg/cgs/wp-content/uploads/sites/7/2023/12/INNOVA2.pdf"
+    "https://note.com/namita_ai/n/n66692ac327b6",
+    "https://note.com/tsunobuchi/n/ncb06d525472c",
+    "https://note.com/itso_/n/n796329050730",
+    "https://note.com/it_eng_strtg_mth/n/n33d5ebb21f25",
+    "https://note.com/yuki_magari/n/n7075db224d6a",
+    "https://note.com/davincix/n/n56cb8e192307",
+    "https://note.com/tsunobuchi/n/nbd110dd5513a"
    ],
    "engines": [
     "ddgs:yahoo"
@@ -2051,49 +2026,58 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量）",
+   "query": "site:x.com 照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量）",
    "results": [
-    "https://www.microsoft.com/",
-    "https://myaccount.microsoft.com/ ->",
-    "https://account.microsoft.com/account-checkup",
-    "https://m365.cloud.microsoft/",
-    "https://www.microsoft.com/en-us/",
-    "https://account.microsoft.com/account",
-    "https://support.microsoft.com/en-us/",
-    "https://apps.microsoft.com/",
-    "https://myaccount.microsoft.com/",
-    "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365"
+    "https://x.com/kigyoka_mezase/status/2108860090866626961",
+    "https://x.com/seiseiai_pass/status/2090272659091468755",
+    "https://x.com/kensumi_ai/status/2124106941358330057",
+    "https://x.com/monozukuriexcel/status/2110710447678914815",
+    "https://x.com/masamune_sakaki/status/2111713129906176259",
+    "https://x.com/ai_database/status/2100166253402800265",
+    "https://x.com/i/article/2108120689140240709"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 7
   },
   {
-   "query": "site:facebook.com 照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量）",
+   "query": "site:linkedin.com 照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量）",
    "results": [
-    "https://www.facebook.com/fb-answers/oceanside-estate-sales/",
-    "https://www.facebook.com/estatesalewarehouse/",
-    "https://www.yelp.com/biz/estate-sale-warehouse-oceanside",
-    "https://www.ci.oceanside.ca.us/Home/Components/News/News/494/946",
-    "https://estatesalewarehouse.com/",
-    "https://estatesalewarehouse.com/pages/showroom-hours",
-    "https://www.ebay.com/str/EstateSaleWarehouse/",
-    "https://www.instagram.com/estatesalewarehouse/",
-    "https://www.estatesales.net/CA/Oceanside/92057",
-    "https://estatesales.org/estate-sales/ca/oceanside"
+    "https://jp.linkedin.com/pulse/precision-recall-trade-off-finding-balancing-point-6-javier-rjibf?tl=ja",
+    "https://jp.linkedin.com/pulse/performance-evaluation-metrics-classification-model-muhammad-daniyal?tl=ja",
+    "https://www.linkedin.com/posts/atsushi-nozaki_適合率精度の暴力で再現率を担保する生成ai時代のクリアランス調査ftoを考える-activity-7526852407830654976-ctpG",
+    "https://www.linkedin.com/posts/lyric-technology-corporation-【japan】-269589278_現在ハイエンド製造業は高精度高信頼性高生産能力の実現に向けて急速に進化しています-activity-7517726286426062848-P9_4",
+    "https://jp.linkedin.com/pulse/precision-vs-recall-striking-right-balance-machine-learning-molleti-bu37c?tl=ja",
+    "https://jp.linkedin.com/learning/microsoft-azure-ai-fundamentals-ai-900-machine-learning-fundamentals/4217106",
+    "https://jp.linkedin.com/pulse/understanding-precision-recall-without-any-formulas-rahul-dengra?tl=ja"
    ],
    "engines": [
     "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量）",
+   "results": [
+    "https://www.facebook.com/story.php/?story_fbid=928799332617794&id=100064632072166",
+    "https://www.facebook.com/kamt.jp/posts/287693410177275/",
+    "https://www.facebook.com/necjapan/posts/1813130145376382/",
+    "https://www.facebook.com/NishidaTakeshiLab/videos/産業用ロボットによる対象物操作を目的として対象物のリアルタイム三次元計測システムを開発しましたデータベースに登録されている3次元データと安価な三次元計測センサi/2326992890994509/",
+    "https://www.facebook.com/qcfantasie/photos/oc曲線製品抜き取り検査の際-ロットの不良率とそのロットの合格率の関係を表す図であるqc検定qckenteioc曲線/398315923082097/",
+    "https://www.facebook.com/onosokki/posts/faqより指示精度と分解能って何が違うのリニアゲージセンサに関して指示精度と分解能って何が違うのとよく聞かれますこれはリニアゲージセンサに限ったことではなく計測/3805920176152142/",
+    "https://www.facebook.com/FujifilmJapan/posts/報道発表薬剤を高精度に自動照合する一包化監査支援システムを発売私たちのグループ会社富士フイルムメディカルは調剤薬局や病院などでの薬剤師の監査業務患者に薬剤を渡す/1516413903863797/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量） note 社長",
    "results": [
+    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E961Kp5m5oRMOGwNWOV-pizRyz9y30GxesevtElAVNqjARridgenD",
     "https://ai-compass.weeybrid.co.jp/algorizm/weighted-f-measure-balancing-precision-and-recall/",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E9619ibJxRz8Dd5b-o25IdntCko8sAksEIqgCHD0a2k7-WfjjZjnd",
     "https://kobesoft.co.jp/mikata/words/ai-ml/precision-recall/",
     "https://note.com/kenichiro/n/n73cdd7349e00",
     "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
@@ -2101,7 +2085,7 @@
     "https://otsumu.co.jp/knowledge/glossary/terms/precision-recall.html",
     "https://since2020.jp/media/f1-precision-recall/",
     "https://note.com/ohara_designer/n/n9d0d2cc27b36",
-    "https://en.wikipedia.org/wiki/McDonald's"
+    "https://www.keyence.co.jp/ss/products/measure-sys/measurement-selection/process/sampling-inspection.jsp"
    ],
    "engines": [
     "ddgs:google",
@@ -2112,22 +2096,20 @@
   {
    "query": "照合を目で確かめた抜き取りから精度と再現率を偏りなく推定する方法（まとまりの抜き取り・抜かれやすさの重み・比の推定量） X 投稿",
    "results": [
-    "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall?hl=ja",
-    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E960Gs8qFVYQBygmy4gbGMQvDLuloXJdbip0Gn3oBdsjK6qHBQEKK",
-    "https://www.chowagiken.co.jp/future-studio/precision_recall/",
+    "https://repos.env.go.jp/web/dat/report/r03-01/r03-01_chpt3_Part2.pdf",
+    "https://zero2one.jp/ai-word/accuracy-precision-recall-f-measure/?srsltid=AY6E962yTUUmKM7Whknpa3IeYsA2EQFGAdpXTbIaZug9qFw-F1bPsZQw",
     "https://qiita.com/FukuharaYohei/items/be89a99c53586fa4e2e4",
-    "https://cryptul.co.jp/insights/articles/236-precision-recall-threshold-design",
+    "https://www.chowagiken.co.jp/future-studio/precision_recall/",
+    "https://kobesoft.co.jp/mikata/words/ai-ml/precision-recall/",
+    "https://www.ultralytics.com/ja/blog/accuracy-precision-recall",
     "https://school.aiworkstyle.net/glossary/recall/",
-    "https://blog.qualiteg.com/pii-recall-honest-evaluation/",
     "https://since2020.jp/media/f1-precision-recall/",
-    "https://otsumu.co.jp/knowledge/glossary/terms/precision-recall.html",
-    "https://www.incometax.gov.in/iec/foportal/"
+    "https://metricgate.com/docs/ja/precision-recall-auc/"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 19
+   "n_hits": 9
   },
   {
    "query": "entity resolution evaluation cluster sampling unbiased precision recall estimator site:linkedin.com",
@@ -2137,23 +2119,23 @@
     "https://no.linkedin.com/in/dkimpara",
     "https://www.linkedin.com/in/nafisneehal",
     "https://www.linkedin.com/in/angelpizarro",
+    "https://www.linkedin.com/in/sankar-raghuthaman",
     "https://ca.linkedin.com/in/heitorrapela",
     "https://www.linkedin.com/in/dr-soumik-dey-ab8549a1",
     "https://www.linkedin.com/in/gerard-shu-fuhnwi-phd-b3975b165",
-    "https://uk.linkedin.com/in/jayaram-gokulan",
-    "https://content.linkedin.com/content/dam/help/tns/legal/01-LinkedIn-DSA-2025-SRA-Report-August-2025.pdf"
+    "https://uk.linkedin.com/in/jayaram-gokulan"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 20
+   "n_hits": 17
   }
  ],
  "missing": {
   "一次情報の探し方": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 15,
+ "runs": 16,
  "first_researched_at": "2026-11-06T08:01:19.777193+00:00"
 }

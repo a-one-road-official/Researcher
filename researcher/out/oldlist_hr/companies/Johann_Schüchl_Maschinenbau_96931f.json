@@ -1,0 +1,596 @@
+{
+ "name": "Johann Schüchl, Maschinenbau",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T02:46:46.245677+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Imprint - Specifications in accordance with § 6 teleservice law:",
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "pass": 3
+   },
+   {
+    "quote": "In spite of careful contents-related check we do not take over any liability for the contents of external links.",
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "pass": 3
+   },
+   {
+    "quote": "For the content of the linked websides network operators are responsible.",
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Diese Maschinen und Anlagen werden zur Herstellung von Prototypen und Kleinserien genutzt.",
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "pass": 3
+   },
+   {
+    "quote": "In unserer Produktpalette finden sie verschiedenste Varianten und Größen von Vakuumgießanlagen.",
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "pass": 3
+   },
+   {
+    "quote": "These machines and systems are used for the production of prototypes and small series.",
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "pass": 3
+   },
+   {
+    "quote": "used to protect the highly sensitive components from dirt or external violence without bubbles.",
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "pass": 3
+   },
+   {
+    "quote": "In our product range you will find the most diverse variants and sizes of vacuum casting systems.",
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "For the content of the linked websides network operators are responsible.",
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "pass": 3
+   },
+   {
+    "quote": "We are manufacturers of vacuum casting machines, vacuum stirring machines and special machines from Bavaria",
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "E-Mail: info@schuechl.de",
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "pass": 3
+   },
+   {
+    "quote": "Take a look around and do not hesitate to contact us if you have any questions about the vacuumcasting machines.",
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.jetro.go.jp/en/invest/newsroom/2025/4bbc1637910edc7d.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maschinenbau-schuechl.de/index-a.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3688",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.shf-communication.com/contact/shf_japan_corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schuechl.de/start-de.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anylogic.com/resources/case-studies/?industry=manufacturing",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stc-smc.com/manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/software-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.schuechl.de/Impressum-en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/white-label-software-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88175301",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schunk-group.com/en/press/news/schunk-starts-off-on-the-right-foot~n31054",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seat11a.com/industrials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Schaeffler",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Johann Schüchl, Maschinenbau",
+   "results": [
+    "https://www.schuechl.de/",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://maschinenbau-schuechl.de/index-a.htm",
+    "http://www.schuchl.de/",
+    "https://de.industryarena.com/j-schuechl/impressum",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://maschinenbau-schuechl.de/",
+    "https://www.maschinenbau-schuechl.de/kontakt.htm",
+    "https://de.linkedin.com/in/johann-schüchl-b68b17203",
+    "https://en.industryarena.com/j-schuechl"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社Johann Schüchl, Maschinenbau",
+   "results": [
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://maschinenbau-schuechl.de/",
+    "https://groupschumacher.com/",
+    "https://www.scholz-autoclaves.com/en/",
+    "https://www.schmalz.com/",
+    "https://www.shm-gmbh.com/en/company/history.html",
+    "https://schuy.com/en/imprint",
+    "http://www.schuchl.de/",
+    "https://www.maschinenbau-schuechl.de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau 株式会社",
+   "results": [
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://schuhl.de/en/unternehmen/",
+    "https://schechtl.de/en/company/",
+    "http://www.schuchl.de/",
+    "https://www.scheuchl.de/en",
+    "https://www.schuechl.de/",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://maschinenbau-schuechl.de/",
+    "https://en.industryarena.com/j-schuechl",
+    "https://www.maschinenbau-schuechl.de/kontakt.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Ｊｏｈａｎｎ　Ｓｃｈüｃｈｌ，　Ｍａｓｃｈｉｎｅｎｂａｕ",
+   "results": [
+    "https://www.schuechl.de/",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://maschinenbau-schuechl.de/index-a.htm",
+    "http://www.schuchl.de/",
+    "https://de.industryarena.com/j-schuechl/impressum",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://maschinenbau-schuechl.de/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "JohannSchüchl,Maschinenbau",
+   "results": [
+    "https://www.schuechl.de/",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://maschinenbau-schuechl.de/index-a.htm",
+    "http://www.schuchl.de/",
+    "https://de.industryarena.com/j-schuechl/impressum",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://maschinenbau-schuechl.de/",
+    "https://en.industryarena.com/j-schuechl",
+    "https://www.maschinenbau-schuechl.de/",
+    "https://de.industryarena.com/j-schuechl"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau Japan",
+   "results": [
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://www.schuechl.de/start-de.html",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://maschinenbau-schuechl.de/",
+    "http://www.schuchl.de/",
+    "https://www.schuechl.de/Impressum-de.html",
+    "https://www.schuechl.de/",
+    "http://www.schuechl.de/Prodaus-de.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau 日本",
+   "results": [
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://www.schneeberger.com/en/jp/industries/machine-tool-industry/mechanical-engineering-/-machine-tool-building/",
+    "https://www.jetro.go.jp/invest/newsroom/2025/fca1d733e609eceb.html",
+    "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "https://www.schaeffler.co.jp/en/products-and-solutions/special-machinery/",
+    "https://www.schmalz.co.jp/en-jp/career-company/company/about-us",
+    "https://schunkjapan.jp/",
+    "http://www.schuchl.de/",
+    "https://www.maschinenbau-schuechl.de/kontakt.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau K.K.",
+   "results": [
+    "https://www.schuechl.de/start-de.html",
+    "https://maschinenbau-schuechl.de/index-a.htm",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "http://www.schuechl.de/Impressum-en.html",
+    "http://www.schuchl.de/",
+    "https://maschinenbau-schuechl.de/",
+    "https://www.schuechl.de/",
+    "https://rapid3dservice.de/2019/05/12/unser-neuzugang-uhg-500-easy-vakuumgiessanlage/",
+    "https://www.maschinenbau-schuechl.de/kontakt.htm",
+    "https://en.industryarena.com/j-schuechl"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau 日本 導入",
+   "results": [
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://www.jetro.go.jp/en/invest/newsroom/2025/4bbc1637910edc7d.html",
+    "https://maschinenbau-schuechl.de/index-a.htm",
+    "https://www.schneeberger.com/it/jp/news/news/details/positioning-and-motion-systems-according-to-custom-requirements/",
+    "http://www.schuchl.de/",
+    "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "https://www.schaeffler.co.jp/en/products-and-solutions/special-machinery/",
+    "https://www.schuechl.de/",
+    "https://www.maschinenbau-schuechl.de/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3688",
+    "https://www.shf-communication.com/contact/shf_japan_corporation/",
+    "https://www.jmc.asia/import/",
+    "https://www.sk-japan.co.jp/company/archives/1083/feed",
+    "https://careerforum.net/en/company_list/1445/company_detail/",
+    "https://www.gosho.jp/reason.html",
+    "https://metoree.com/companies/3470/distributors/",
+    "https://www.zoominfo.com/c/johann-schuchl-maschinenbau/1294375075"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau Japan",
+   "results": [
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://www.schuechl.de/start-de.html",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://maschinenbau-schuechl.de/",
+    "http://www.schuchl.de/",
+    "https://www.schuechl.de/Impressum-de.html",
+    "https://www.schuechl.de/",
+    "http://www.schuechl.de/Prodaus-de.html",
+    "https://www.maschinenbau-schuechl.de/kontakt.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau manufacturing customer case study",
+   "results": [
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.anylogic.com/resources/case-studies/?industry=manufacturing",
+    "https://www.stc-smc.com/manufacturing-case-studies",
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://www.econstor.eu/bitstream/10419/188412/1/v03-i01-p011_156-694-1-PB.pdf",
+    "https://www.simplified-solutions.de/en/case-studies/",
+    "https://eingenetzt.net/en/case-studies/",
+    "https://www.homag.com/en/company/news/case-studies",
+    "https://www.raumtaenzer.com/en/reference-case-study/",
+    "https://downloads.coresystems.ch/marketing/Case+Studies/Customer/Johann+Schild_EN.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau white label OR reseller OR partner program",
+   "results": [
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://maschinenbau-schuechl.de/index-a.htm",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://newsim.de/en/produkte/white-label-reseller",
+    "https://www.sprecherschuh.com/where-to-buy/partners.html",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau founded funding employees revenue",
+   "results": [
+    "https://www.schaeffler.com/en/media/press-releases/press-releases-detail.jsp?id=88175301",
+    "https://www.schunk-group.com/en/press/news/schunk-starts-off-on-the-right-foot~n31054",
+    "https://seat11a.com/industrials/",
+    "https://growjo.com/company/Schaeffler",
+    "https://www.hannovermesse.de/en/news/record-capital-with-a-skew",
+    "https://finance.biggo.com/news/7d971d48-7cff-4020-b1e6-fe1e1e454914",
+    "https://www.horvath-partners.com/en/press/detail/growth-without-jobs-german-industry-is-cutting-jobs-and-investing-abroad",
+    "https://finance.yahoo.com/economy/policy/articles/schaeffler-plans-3-460-european-112523897.html",
+    "https://www.trendingtopics.eu/schaeffler-job-cuts-robotics/",
+    "https://www.zoominfo.com/c/johann-schuchl-maschinenbau/1294375075"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Johann Schüchl, Maschinenbau",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/fond_clam2634/n/n04b1078053f6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Johann Schüchl, Maschinenbau",
+   "results": [
+    "https://x.com/gregauman/status/2119847086204010558",
+    "https://x.com/financialjuice/status/2113734294715650299",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/Emzyl_/status/2119735910480613715",
+    "https://x.com/Joelsherman1/status/2127227921693852129",
+    "https://x.com/hashtag/陸軍楷模"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Johann Schüchl, Maschinenbau",
+   "results": [
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://de.linkedin.com/company/schuechl-maschinenbau",
+    "https://de.linkedin.com/in/georgpoppe",
+    "https://de.linkedin.com/in/johann-schüchl-b68b17203",
+    "https://www.linkedin.com/company/schuechl-maschinenbau",
+    "https://de.linkedin.com/in/johann-schüchl-624203174",
+    "https://www.linkedin.com/posts/johann-schüchl-b68b17203_activity-7049459811767205888-Kp02",
+    "https://www.linkedin.com/pub/dir/+/Scheuchl",
+    "https://de.linkedin.com/posts/johann-schüchl-b68b17203_vakuumkammer-etwas-größer-gefällig-heute-activity-7209611114991562752--Mkt",
+    "https://www.linkedin.com/feed/update/urn:li:activity:6451041218368454656"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:facebook.com Johann Schüchl, Maschinenbau",
+   "results": [
+    "https://www.facebook.com/schuechl/",
+    "https://www.facebook.com/public/Johannes-Schüchl/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/johannes.schuchl/",
+    "https://www.facebook.com/schildhydraulik/photos/hydraulik-hydraulic-hydraulics-hydraulikzylinder-hydrauliccylindermanufacturing-/593529849429652/",
+    "https://www.facebook.com/schildhydraulik/photos/hydraulik-hydrauliccylindermanufacturing-hydraulic-hydraulicsystem-hydraulics-hy/621701823279121/",
+    "https://www.facebook.com/schildhydraulik/photos/sizebig-hydraulik-hydraulica-hydraulic-hydraulics-hydraulikzylinder-hydraulikzyl/574240921358545/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau note 社長",
+   "results": [
+    "http://www.schuechl.de/Impressum-en.html",
+    "https://note.com/sintech",
+    "https://de.linkedin.com/in/johann-sch%C3%BCchl-b68b17203",
+    "https://www.stcn.com/article/detail/925305.html",
+    "https://www.britannica.com/biography/Johann-Schoffer",
+    "https://en.wikipedia.org/wiki/Johann_Samuel_Schroeter",
+    "https://worldwide.espacenet.com/patent/search/publication/JP2016168634?q=JP2016168634%20A",
+    "https://www.youtube.com/watch?v=RkVVqN40fiM",
+    "https://www.jung-machines.com/en/jung/news-topics/in-the-press/",
+    "http://www.schuchl.de/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Johann Schüchl, Maschinenbau X 投稿",
+   "results": [
+    "https://x.com/rockfish31/status/2117255605257929194",
+    "http://www.schuchl.de/",
+    "https://de.linkedin.com/in/johann-schüchl-b68b17203",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/johann-schuechl-maschinenbau/mf_6_0011019846_3477366_10000133202301.html",
+    "http://www.schuechl.de/",
+    "https://www.maschinenbau-schuechl.de/",
+    "https://schuechl.de/start-de.html",
+    "https://www.maschinenbau-schuechl.de/index-a.htm"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

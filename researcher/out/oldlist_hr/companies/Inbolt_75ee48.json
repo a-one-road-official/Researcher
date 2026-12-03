@@ -1,0 +1,1459 @@
+{
+ "name": "Inbolt",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T02:58:37.909581+00:00",
+ "official_url": "https://www.inbolt.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "A digital twin-trained generalist vision model that understands the environment. No datasets. No labelling. Upload CAD, go to production.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "02 ROBOT PROGRAMMING",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See CAD-based programming",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-time robot control that adapts as production happens. Inbolt provides adaptive robot motion control to FANUC, ABB, KUKA, Yaskawa, UR, and Comau, so the robot reacts to reality, not to yesterday’s program.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform your current robots into vision-guided problem-solvers. Inbolt installs quickly, trains from a CAD model, and runs in minutes, reducing downtime, improving cycle time and extending the life of automation assets.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every new robot can start smarter with Inbolt pre-installed. Our hardware-agnostic system integrates seamlessly, enabling real-time adaptability to scale automation across your factory from day one.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven impact, measurable results",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt is a 3D vision robotics software platform that gives industrial robots the ability to locate parts and adapt their trajectories in real time. A robot-mounted 3D camera and a CAD-trained AI vision model identify the exact position and orientation of any part in under 80 milliseconds. No datasets, no labeling, no reprogramming.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From picking to fastening, Inbolt adapts to diverse manufacturing processes — static or moving — with unmatched precision.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accurately detect and locate parts for fast bin picking and depalletization. Reduce cycle times while maintaining precise handling, even with unstructured parts.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate part removal from racks and precise placement to streamline assembly lines. Eliminate manual handling, improve safety, and keep workflows moving without interruption.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver exact torque and angle control in critical assemblies. Automate fastening to improve product quality, consistency, and production throughput.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate adhesive application for consistent, high-quality bonding and sealing. Maintain precision across complex geometries and variable surfaces.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Technical and Production Lead, thyssenkrupp",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Streamlining our engine tightening process meant fewer adjustments, and more consistent results on the station.”",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Retrofitting the line with vision turned a high-risk, high-maintenance station into a reliable cell, no mechanical re-engineering needed. We’re now scaling the project to similar cells across the plant.”",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Automating this process was impossible without Inbolt. Irregular bins and varying crankshaft sizes posed challenges, but Inbolt’s advanced vision-guidance overcame them seamlessly.”",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Native to FANUC, ABB, KUKA, Yaskawa, Universal Robots and Comau. Approve it once, deploy it across every plant running a mixed fleet.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Training and inference run entirely on premise. No cloud, no dataset upload, no vendor in the loop for routine part changes.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven impact, measurable results",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Systems in production",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Why robot deployment slows every product launch",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Every new product means new robot programs, and today that work happens on the line: engineers teach points by hand, then re-teach after every design revision. Offline programming should remove that work, but a simulated program assumes the part sits exactly where the CAD says, so it needs a fixture to hold it there.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "A fixture is a mechanical answer to an information problem. That works when a part lasts for years. It fails when a server generation lasts 12 to 18 months, and each one changes geometry, fasteners and connector positions. Every revision means new fixtures to design, build and validate, and new weeks of commissioning.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt inverts that. The program exists as soon as the CAD does, and vision corrects it to the real part every cycle. New variant, new CAD file, not new fixtures. For NPI teams judged on time from design freeze to a qualified line, that’s the difference between a first batch that ships and one that’s scrapped.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Step 1 – Program offline",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Generate the robot program from the CAD model in Inbolt Robot Programming, in minutes and away from the line.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Precise positioning into threaded holes on chassis, racks and enclosures.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Low-volume, high-complexity sub-assembly for semicap and precision equipment.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Program a robot in minutes with Inbolt Studio",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Ask what actually failed — usually it’s the hardware surviving the environment, or a dependency on the vendor for every change. Inbolt trains on your own machine, on premise, in about five minutes, and generates Python your engineers can read and change.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, on parts down to roughly 1 cm, guided to sub-millimetre precision. Below that — PCB placement, die attach, wafer handling — you’re in placement-machine territory, and we’ll tell you so.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "No. Training and inference both run on premise. Nothing leaves your network unless you choose to give us remote access.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "How long does it take to program a new part?",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Minutes, not weeks. Engineers build the robot program directly from the CAD model in Inbolt Studio, without a teach pendant and away from the line. Training the vision system on the same CAD takes under five minutes. On the line, Inbolt locates the real part and the robot runs the planned path, so the iterative commissioning that usually takes weeks happens in one pass.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Which offline programming tools does Inbolt work with?",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring your next program to volume without the fixture lead time.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Tell us what’s on your “cannot be automated” list. We’ll tell you honestly whether precision is the blocker.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Product Brochures & Ebooks",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt Product Brochure",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt Launches Vision-Enabled Robot Programming, Closing the Loop from CAD to Factory Floor",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "With Inbolt Robot Programming, weeks of iterative commissioning can now be done in one shot: engin…",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt is proud to be part of the NVIDIA Inception program, unlocking access to cutting-edge AI resources to fuel our mission of making every robot intelligent. Our technology runs AI vision on the NVIDIA Jetson AGX Orin and uses NVIDIA Isaac libraries for perception and motion planning — closing the loop from CAD models to factory-floor execution.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Tap into shared go-to-market programs, joint marketing, and ecosystem visibility to scale together.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A trusted partner in Japan, Toyota Yuki specializes in delivering innovative, turnkey automation solutions to top manufacturers. Together with Inbolt, they enable advanced, AI-driven robot guidance that adapts to complex production environments with precision.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "One of the first UR distributors worldwide, RARUK Automation is a UK leader in cobots and automation systems. Their off-the-shelf and custom solutions bring efficiency, precision, and flexibility to industry — now powered by Inbolt’s real-time vision guidance.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Known for its deep roots in industrial automation, Chuo Koki provides engineering excellence and end-to-end integration services in Japan. By teaming up with Inbolt, Chuo Koki helps manufacturers implement cutting-edge robot guidance that drives higher efficiency and reliability.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“Automating this process was impossible without Inbolt. Irregular bins and varying crankshaft sizes posed challenges, but Inbolt’s advanced vision-guidance overcame them seamlessly.”",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "See how we’re leading the way in vision-guided robotics with product launches, partnerships, and success stories.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt Joins the French Tech 2030 Program, Shaping the Future of European Industry",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and flexibility for every stage of production",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Handle misaligned panels and racks with ease. Inbolt’s real-time guidance keeps welding, de-racking, and panel placement precise, cutting downtime and avoiding costly rework.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automate part picking, placement, and fastening with CAD-trained AI. Achieve consistent torque and alignment, improving quality and reducing manual touch-ups.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Material-agnostic vision detects shiny, dark, or coated parts. Maintain precision placement before and after paint, avoiding defects and keeping production flowing.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven results in real factories",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "We solve real-world production challenges. We boost uptime, quality, and ROI across automotive plants.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy in days, not weeks, with CAD-based training and minimal reprogramming.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "One solution scales from pilot cells to enterprise-wide deployments.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything stays on premise",
+    "url": "https://www.inbolt.com/industries/data-centers/",
+    "pass": 1
+   },
+   {
+    "quote": "Both training and inference run locally on Inbolt’s onboard hardware. Zero cloud dependencies, zero external network requirement. Fully tailored for air-gapped and high-security facilities.",
+    "url": "https://www.inbolt.com/industries/data-centers/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Inbolt | Intelligence for Industrial Robots",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Build a digital twin of the station, validate paths for reach and cycle time, and deploy to the shop floor, without ever touching the physical cell.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every new robot can start smarter with Inbolt pre-installed. Our hardware-agnostic system integrates seamlessly, enabling real-time adaptability to scale automation across your factory from day one.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Factories using Inbolt",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt is a 3D vision robotics software platform that gives industrial robots the ability to locate parts and adapt their trajectories in real time. A robot-mounted 3D camera and a CAD-trained AI vision model identify the exact position and orientation of any part in under 80 milliseconds. No datasets, no labeling, no reprogramming.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt’s robot guidance system then streams corrected motion to the robot controller, so FANUC, ABB, KUKA, Yaskawa, Universal Robots and Comau robots can pick, place, fasten and dispense on parts that move or vary. Manufacturers use Inbolt to retrofit existing robot stations and commission new ones in days instead of months, on stationary or moving lines.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vision-guided robotics with Inbolt runs in more than 100 factories worldwide, powering over 40 million robot cycles a year for manufacturers including Stellantis, Ford, thyssenkrupp and Beko.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From picking to fastening, Inbolt adapts to diverse manufacturing processes — static or moving — with unmatched precision.",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by the world’s top manufacturers",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Inbolt’s 3D vision solution gave us the answer we needed. We’ve taken the strain off our operators and we’re below 1% non-compliant tightening.”",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Engineer, Stellantis",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Retrofitting the line with vision turned a high-risk, high-maintenance station into a reliable cell, no mechanical re-engineering needed. We’re now scaling the project to similar cells across the plant.”",
+    "url": "https://www.inbolt.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fixtureless Electronics Manufacturing Automation | Inbolt",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "One vision system that mounts to the robot, learns from CAD and stays inside your plant.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Native to FANUC, ABB, KUKA, Yaskawa, Universal Robots and Comau. Approve it once, deploy it across every plant running a mixed fleet.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Answers to common questions about Inbolt’s electronics manufacturing solution.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt Launches Vision-Enabled Robot Programming, Closing the Loop from CAD to Factory Floor",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The New York Times reported from a Stellantis plant in Detroit on how Inbolt’s 3D vision turned a bo…",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt is proud to be part of the NVIDIA Inception program, unlocking access to cutting-edge AI resources to fuel our mission of making every robot intelligent. Our technology runs AI vision on the NVIDIA Jetson AGX Orin and uses NVIDIA Isaac libraries for perception and motion planning — closing the loop from CAD models to factory-floor execution.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Collaborate on next-gen AI and automation solutions, tailored to solve real-world manufacturing challenges.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading systems integrators worldwide",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A pioneer in French cobotics, Sysaxes has been with Inbolt since the very beginning. With deep expertise in UR cobots, Sysaxes is a trusted partner helping manufacturers deploy flexible, intelligent automation with speed and confidence.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A trusted partner in Japan, Toyota Yuki specializes in delivering innovative, turnkey automation solutions to top manufacturers. Together with Inbolt, they enable advanced, AI-driven robot guidance that adapts to complex production environments with precision.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "As a major Japanese automation distributor, Ryoden combines technical expertise with a broad network to deliver intelligent manufacturing solutions. Partnering with Inbolt allows Ryoden to offer next-gen vision-guided robotics to customers looking for scalable, future-ready automation.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Known for its deep roots in industrial automation, Chuo Koki provides engineering excellence and end-to-end integration services in Japan. By teaming up with Inbolt, Chuo Koki helps manufacturers implement cutting-edge robot guidance that drives higher efficiency and reliability.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Industries - Automotive - Inbolt",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven results in real factories",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Non-conformity rate on tightening below 1% and operators relieved of physical tasks.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Why automotive leaders choose Inbolt",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "We solve real-world production challenges. We boost uptime, quality, and ROI across automotive plants.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to our automotive experts about retrofitting robots or automating new stations. We’ll help you cut downtime, speed commissioning, and achieve ROI in months.",
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt Launches Vision-Enabled Robot Programming, Closing the Loop from CAD to Factory Floor",
+    "url": "https://www.inbolt.com/industries/data-centers/",
+    "pass": 1
+   },
+   {
+    "quote": "The New York Times reported from a Stellantis plant in Detroit on how Inbolt’s 3D vision turned a bo…",
+    "url": "https://www.inbolt.com/industries/data-centers/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven results in real factories",
+    "url": "https://www.inbolt.com/industries/home-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "30% Cycle Time Reduction in Automotive Pick & Place",
+    "url": "https://www.inbolt.com/industries/home-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "Talk to our team about how Inbolt can help retrofit your robots or power new stations to keep your production lines efficient, adaptable, and ready for tomorrow’s demand.",
+    "url": "https://www.inbolt.com/industries/home-goods/",
+    "pass": 1
+   },
+   {
+    "quote": "See how leading manufacturers like Stellantis, Ford, and Beko use Inbolt’s AI-powered vision to boost uptime, cut costs, and automate the most challenging tasks — from bin picking to fastening — with speed and precision.",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "30% Cycle Time Reduction in Automotive Pick & Place",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Stellantis Reduces Tightening Rejects by 91% with Inbolt’s Vision-Guidance at their Trenton Plant",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Stellantis reduced bolt tightening rejects by 90.5% at their Trenton plant using Inbolt’s vision-gui…",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Stellantis reduced bolt tightening rejects by 90.5% at their Trenton plant using Inbolt’s vision-guided robotics,…",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Stellantis cut downtime by 97% at its Detroit plant by retrofitting a FANUC cell with…",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "The Stellantis plant in Verrone, Italy has automated the pick & place of hydraulic clutch…",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "The Stellantis plant in Skoczow, Poland automated a line with wide variety of molds references…",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Shaping smart factories across the globe",
+    "url": "https://www.inbolt.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "With offices in France, the US, and Japan — and deployments on three continents — Inbolt keeps production running for the world’s top manufacturers.",
+    "url": "https://www.inbolt.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "We thrive at the intersection of robotics, AI, and real-world manufacturing.",
+    "url": "https://www.inbolt.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions are built for real-world production lines, not just labs.",
+    "url": "https://www.inbolt.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt started with a simple idea: robots should see, think, and adapt like humans. What began as a vision-guided robotics project has grown into a mission to transform manufacturing automation. Today, our technology is deployed in 70+ factories worldwide, powering everything from bin picking to moving-line automation — and we’re just getting started.",
+    "url": "https://www.inbolt.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt Raises €11M to Bring Sight and Intelligence to Industrial Robots, From Stellantis and Toyota to Data Centers",
+    "url": "https://www.inbolt.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "The Rise of Vision-Based Robotics in Automotive Manufacturing - Inbolt",
+    "url": "https://www.inbolt.com/resources/product-brochures-ebooks/ebook-the-rise-of-vision-based-robotics-in-automotive-manufacturing-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "The Rise of Vision-Based Robotics in Automotive Manufacturing",
+    "url": "https://www.inbolt.com/resources/product-brochures-ebooks/ebook-the-rise-of-vision-based-robotics-in-automotive-manufacturing-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Download now to learn how Inbolt’s approach helps manufacturers deploy faster, cut costs, and future-proof their production lines.",
+    "url": "https://www.inbolt.com/resources/product-brochures-ebooks/ebook-the-rise-of-vision-based-robotics-in-automotive-manufacturing-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial robots repeat to ±0.02 mm, yet robotic stations still fail. Parts drift, racks wear and...",
+    "url": "https://www.inbolt.com/resources/product-brochures-ebooks/ebook-the-rise-of-vision-based-robotics-in-automotive-manufacturing-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how intelligent 3D vision is reshaping bin picking in modern manufacturing. This da...",
+    "url": "https://www.inbolt.com/resources/product-brochures-ebooks/ebook-the-rise-of-vision-based-robotics-in-automotive-manufacturing-2025/",
+    "pass": 1
+   },
+   {
+    "quote": "The task required applying pressure along a complex path across the vehicle body while the car moves down the production line. This created several technical constraints:",
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "pass": 1
+   },
+   {
+    "quote": "Ford implemented two Universal Robots cobots equipped with Inbolt’s robot-mounted 3D cameras, deployed by NUTAI, a systems integrator specialized in the design and installation of industrial automation systems.",
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "pass": 1
+   },
+   {
+    "quote": "Following the success of the project, Ford is now exploring additional applications enabled by real-time vision guidance, including tightening operations performed directly on the moving production line without adding new automation cells.",
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Tray, kit and carrier handling. Bin-picking of components and hardware. De-racking and depalletizing of enclosures, panels and sheet metal.",
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt is proud to be part of the NVIDIA Inception program, unlocking access to cutting-edge AI resources to fuel our mission of making every robot intelligent. Our technology runs AI vision on the NVIDIA Jetson AGX Orin and uses NVIDIA Isaac libraries for perception and motion planning — closing the loop from CAD models to factory-floor execution.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A data center’s revenue is directly tied to its uptime. Unscheduled downtime impacts the bottom line, making fast, zero-error maintenance critical to preserving operational continuity.",
+    "url": "https://www.inbolt.com/industries/data-centers/",
+    "pass": 1
+   },
+   {
+    "quote": "The vehicles are carried on hanging carriers that are mechanically independent.",
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "pass": 1
+   },
+   {
+    "quote": "Because the carriers are not mechanically synchronized, traditional encoder-based automation could not reliably track vehicle movement.",
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "pass": 1
+   },
+   {
+    "quote": "At Stellantis’ Detroit Assembly Complex – Jefferson (Body Shop), one station was dedicated to material handling of the liftgate. Robots were tasked with picking the liftgate part of a car body, but the existing method relied on a laser scanner to slowly search and align the part before each pick. This process was time-consuming, caused delays, and required operators to constantly monitor uptime.",
+    "url": "https://www.inbolt.com/resources/customer-stories/30-cycle-time-reduction-in-automotive-pick-place/",
+    "pass": 1
+   },
+   {
+    "quote": "The screw-tightening operation itself was previously carried out manually with a powered screwdriver. Operators worked with their arms raised and shoulders held up for long periods — a posture that became physically demanding shift after shift. thyssenkrupp wanted to remove that strain, but only if automation could keep up with a moving, swinging, multi-variant load.",
+    "url": "https://www.inbolt.com/resources/customer-stories/a-first-of-its-kind-deployment-how-thyssenkrupp-automated-a-non-stop-mercedes-engine-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt Revenue 2025: $11.8M Est.",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt has not published its revenue. Growjo puts it at about $11.8M a year (September 2025).",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt CEO & employees",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "Leslie Chong is CEO of Inbolt. Inbolt has 34 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "What is Inbolt's revenue?",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "Growjo estimates Inbolt's revenue at about",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Inbolt have?",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "A trusted partner in Japan, Toyota Yuki specializes in delivering innovative, turnkey automation solutions to top manufacturers. Together with Inbolt, they enable advanced, AI-driven robot guidance that adapts to complex production environments with precision.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "As a major Japanese automation distributor, Ryoden combines technical expertise with a broad network to deliver intelligent manufacturing solutions. Partnering with Inbolt allows Ryoden to offer next-gen vision-guided robotics to customers looking for scalable, future-ready automation.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Known for its deep roots in industrial automation, Chuo Koki provides engineering excellence and end-to-end integration services in Japan. By teaming up with Inbolt, Chuo Koki helps manufacturers implement cutting-edge robot guidance that drives higher efficiency and reliability.",
+    "url": "https://www.inbolt.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "With offices in France, the US, and Japan — and deployments on three continents — Inbolt keeps production running for the world’s top manufacturers.",
+    "url": "https://www.inbolt.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Inbolt| 工場自動化（FA）・ロボット導入支援｜中央工機株式会社",
+    "url": "https://robots.chuo-koki.co.jp/maker/inbolt",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt Takes 3D Vision AI Robotics Global with US, Japan Launch",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "パリを拠点とするリアルタイム・ロボット・ガイダンス・ソリューションのパイオニア、インボルト社は、米国と日本への進出を発表しました",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "「私たちは米国と日本に進出し、3DビジョンとAIを活用したシステムの戦略的優位性を認識しているメーカーと提携しています",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "米国と日本市場への参入は、パリを拠点とする新興企業が世界展開を加速させ、デロイトによると、今後2年間で世界の製造業者の46%が戦略的優先事項のトップにランクされている自動化需要の拡大に参入する戦略を反映したものです",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "インボルトは、2024年に実施した$1700万ドルのシリーズA資金調達ラウンドに支えられ、米国と日本で現地チームを立ち上げ、次の成長段階をサポートするためにロボティクス・アプリケーション・エンジニアの採用活動を開始します",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、東京では",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "AIとオートメーション技術の最先端を行くという日本の意欲に合致しているためです",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "現在、日本の研究開発費は世界第3位であり、自動車や家電市場を追求する新興企業にとって絶好の市場となっています",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ラクース、宅配便の問い合わせAIサービスを開始",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "カイアとマイナウォレット、ステーブルコインに関する覚書を締結 日本の自治体への支払い獲得を目指す",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "R&AC株式会社は、関西みらい銀行とビジネスマッチング契約を締結し、……",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "日本およびAPAC地域の最新B2Bテックニュース、イノベーション、トレンド、スタートアップの洞察",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo/Minato-ku/3-1-6 Motoazabu",
+    "url": "https://www.ipros.com/en/company/detail/2117843/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo/ Minato-ku/ 3-1-6 Motoazabu",
+    "url": "https://www.ipros.com/en/company/detail/2117843/",
+    "pass": 3
+   },
+   {
+    "quote": "【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan",
+    "url": "https://www.youtube.com/watch?v=MW6DK9rEymg",
+    "pass": 3
+   },
+   {
+    "quote": "ファナックは1956年創業の日本企業で、世界最大級の産業用ロボットメーカーとして、すでに4,000万台以上の製品を供給",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "提携の起点は2016年10月のGTC Japan",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/30-cycle-time-reduction-in-automotive-pick-place/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/a-first-of-its-kind-deployment-how-thyssenkrupp-automated-a-non-stop-mercedes-engine-line/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/stellantis-enhances-bodyshop-efficiency-by-97-with-inbolts-vision-guided-de-racking-solution/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive OEM enhances automation performance by leveraging Inbolt’s intelligent vision and organizational capabilities",
+    "url": "https://www.inbolt.com/resources/customer-stories/beko-automates-stones-picking-from-bin-precise-placing/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Inbolt | フィジカルAIを工場へ — Inboltは3DビジョンとフィジカルAIにより、既存・新規ロボットをリアルタイム制御し、生産ラインを自動化。世界70以上の工場で高速導入とコスト削減を実現。",
+    "url": "https://www.inbolt.com/home-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt| 工場自動化（FA）・ロボット導入支援｜中央工機株式会社 — inbolt トレーニング時間15分以内｜検出→動作の更新時間 最速80m/s｜世界での導入数200台以上",
+    "url": "https://robots.chuo-koki.co.jp/maker/inbolt",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt | Intelligence for Industrial Robots — Inbolt brings AI and 3D vision to industrial robots so they see, adapt and work on any part. Retrofit existing or new stations, deploy in days and cut downtime.",
+    "url": "https://www.inbolt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt Takes 3D Vision AI Robotics Global with US, Japan Launch — Jun 24, 2025 · Inbolt, a leader in real-time robot guidance, expands to US and Japan, bringing its AI-driven solutions used by top European manufacturers.",
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "pass": 3
+   },
+   {
+    "quote": "ユニバーサルロボットがワークのずれに自動追従するAIロボなど、NVIDI... — Feb 6, 2025 · 同システムはフランスのソフト会社inboltが、ユニバーサルロボットによる周辺機器開発支援・認証の枠組み「UR＋」に沿って開発した。3Dビジョンのデータからワークの位置と向きを特定するアルゴリズムにAIを応用しており、inboltは「既存のシステムより100倍速い」としている。新たな品目のCAD ...",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/10220/",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt Intelligent Vision-Guidance - Universal Robots — Inbolt is the leader in Dynamic Vision-Guidance Systems for Robots. Trusted by brands like Stellantis, Toyota, Beko and Ford, our system combines real-time 3D vision and AI to give robots the intelligence to adapt to their environment on the fly, whether it be moving lines, or cluttered pallets. Inbolt delivers guidance that’s faster, more fl",
+    "url": "https://www.universal-robots.com/marketplace/products/01tP40000071NUqIAM/",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt | Company information | IPROSInbolt| 工場自動化（FA）・ロボット導入支援｜中央工機株式会社Inbolt | LinkedInInbolt Takes 3D Vision AI Robotics Global with US, Japan LaunchUR INBOLT リアルタイム3Dビジョントラッキング RTJ2024 - YouTube — Introducing Inbolt's corporate information, products and services, and related catalogs. Faster and easier automation of robots with vision tracking! IPROS offers a wealth of B2B information for Infor",
+    "url": "https://www.ipros.com/en/company/detail/2117843/",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt | LinkedIn — Inbolt | LinkedInのフォロワー数11,030人。Real-time 3D vision and intelligence that lets robots see, think, and adapt to any manufacturing process. | Inbolt is on a mission to make vision-guided robotics the norm, not the exception, on the shop floor. Automation is no longer optional in manufacturing, but traditional solutions are costly due to the need for rigid infrastructure like ...",
+    "url": "https://jp.linkedin.com/company/inbolt",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Stories - Inbolt — How Stellantis, Ford, thyssenkrupp, Beko and others automate tightening, bin picking, de-racking and more with Inbolt AI vision. Results and ROI.",
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt: Deep Tech Made Legible | Webflow Case Study | Ansot — Inbolt's site explains how its vision system fits into a factory. We organized the Webflow site around manufacturing use cases, with technical detail alongside the product story.",
+    "url": "https://ansot.com/case-studies/inbolt",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt: Giving Robots Eyes on the Factory Floor - RealSense — Inbolt’s vision-guided robotics platform is deployed in more than 70 factories worldwide, using RealSense D435 depth cameras with AI-driven software. The system enables robots that continuously adapt to changing conditions on the factory floor, rather than executing pre-programmed motions.",
+    "url": "https://www.realsenseai.com/case-studies/inbolt-giving-robots-eyes-on-the-factory-floor/",
+    "pass": 3
+   },
+   {
+    "quote": "How Ford Automated a Moving EV Assembly Line with Vision ...Infor Customer Reviews & Success StoriesA French Start-Up, Inbolt, Makes Robots See, and Work, Better ... — Mar 4, 2026 · How Ford Automated a Moving EV Assembly Line with Vision-Guided Robots | Inbolt Case Study Inbolt 527 subscribers 11 2K views 8mo ago Explore customer reviews and success stories – and see how companies are using our i",
+    "url": "https://www.youtube.com/watch?v=MW6DK9rEymg",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt 2026 Company Profile: Valuation, Funding & Investors ...inbolt – Overview – Funding, Revenue & Growth – 2026 – ParisInbolt Revenue 2025: $11.8M Est. - getlatka.comInbolt - 2026 Company Profile, Team, Funding & Competitors ...Inbolt — Company Profile | The Company CheckInbolt funding rounds: $12.49M (2026), investorsInbolt Valuation & Funding History | Caplight — Inbolt FAQs When was Inbolt ",
+    "url": "https://pitchbook.com/profiles/company/437404-51",
+    "pass": 3
+   },
+   {
+    "quote": "inbolt – Overview – Funding, Revenue & Growth – 2026 – Paris — Strong fundamentals at inbolt include estimated revenue of $11.8M, team of around 30+ employees, Paris-based, paving the way for long-term sustainability.",
+    "url": "https://compworth.com/company/inbolt",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt Revenue 2025: $11.8M Est. - getlatka.com — Oct 30, 2026 · Inbolt 2025 estimated revenue: $11.8M. 34 employees. Industry: Robotics & Drones. Founded 2019. HQ: France. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt - 2026 Company Profile, Team, Funding & Competitors ...Inbolt — Company Profile | The Company CheckInbolt funding rounds: $12.49M (2026), investorsInbolt Valuation & Funding History | Caplight — Oct 11, 2026 · Inbolt is a series A company based in Paris (France), founded in 2019 by Rudy Cohen. It operates as a Vision system for industrial robots enabling real-time decision-making based on A",
+    "url": "https://tracxn.com/d/companies/inbolt/__dIRbQlmMRhpdI0SKc5gVNVdIL_HJnPpHiu_MeuHUxg4",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt — Company Profile | The Company Check — Inbolt is a company based in Paris (France) founded in 2019 by Rudy Cohen, Louis Dumas, and Albane Dersy. Inbolt has raised $19.98 million across 3 funding rounds from investors including Bpifrance, Exor and MIG Capital.",
+    "url": "https://www.thecompanycheck.com/company/b/inbolt/9k7u2zfr4avy2fmyo",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We improve operational rates and productivity, reduce costs, and accelerate the transition to autonomous factories. Please feel free to contact us when you need our services.",
+    "url": "https://www.ipros.com/en/company/detail/2117843/",
+    "pass": 3
+   },
+   {
+    "quote": "Business Email Address",
+    "url": "https://www.realsenseai.com/case-studies/inbolt-giving-robots-eyes-on-the-factory-floor/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "フィジカルAIの未来を切り開く：ファナックとNVIDIAの提携がもたらす... Oct 14, 2025 · これらはPreferred Networksとの共同開発で2015年から進化し、2025年現在、Inbolt社とのコラボでリアルタイム3D視覚搭載ロボットを発表。 CRXシリーズの協働ロボットは、食品・電子部品業界での無人化を推進しています。",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "フィジカルAIの未来を切り開く：ファナックとNVIDIAの提携がもたらす可能性｜開眼",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAIの未来を切り開く：ファナックとNVIDIAの提携がもたらす可能性",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。AIの進化が急速に進む中、デジタル領域を超えた「フィジカルAI」が注目を集めています。特に、産業用ロボットのリーダーであるファナック（FANUC）と、AI技術の巨人NVIDIAの提携は、この分野の革新を象徴するものです。今回は、これまでの議論を振り返りつつ、両社のパートナーシップを中心に、フィジカルAIの現状とファナックの将来性を真剣に考察してみたいと思います。製造業や投資に興味のある方にとって、参考になれば幸いです。",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAIとは何か、そしてファナックの役割",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "フィジカルAIとは、AIが物理世界で自律的に行動する技術を指します。NVIDIAのジェンスン・フアンCEOが2025年のCESで指摘したように、これは生成AIの次のステージとして、製造業や物流を根本的に変革する可能性を秘めています。ファナックは1956年創業の日本企業で、世界最大級の産業用ロボットメーカーとして、すでに4,000万台以上の製品を供給。AI統合により、「止まらない工場」を実現しています。",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "ファナックの強みは、AIサーボモニタ（異常予測で加工精度40%向上）、AI良否判定機能（画像認識による部品検査）、AI熱変位補正（温度変化対応）などの技術です。これらはPreferred Networksとの共同開発で2015年から進化し、2025年現在、Inbolt社とのコラボでリアルタイム3D視覚搭載ロボットを発表。CRXシリーズの協働ロボットは、食品・電子部品業界での無人化を推進しています。市場規模は2030年までに230億ドル超と予測され、ファナックはEVや電子機器分野で優位性を発揮。労働力不足（2030年までに9,000万人規模）の解決やエネルギー効率向上という社会課題にも寄与します。",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、課題もあります。シミュレーションと現実のギャップ（ドメインシフト）、競合（Tesla、ABB、中国メーカー）の台頭、導入コストの高さ（ロボット1台あたり4万〜40万ドル）です。これらを克服するための鍵が、NVIDIAとの提携なのです。",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   },
+   {
+    "quote": "NVIDIAとの提携詳細：2016年から続く戦略的パートナーシップ",
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "France Robotics Startup Map 2026 France has one of Europe’s ... Inbolt, AI Verse, AnotherBrain and Mistral AI connect perception, synthetic data, robot intelligence and foundation models. France is building robotics from research to components to field deployment.",
+    "url": "https://x.com/techniahq/status/2071178707138449587",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Maker on X: \"Inbolt Integrates 3D AI Vision Guidance ... Inbolt Integrates 3D AI Vision Guidance Software into Universal Robots??? Inbolt and Universal Robots, have announced the native integration of Inbolt???s 3D AI vision guidance software. Read the full article on",
+    "url": "https://x.com/themachinemaker/status/2125808805846065393",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Inbolt - LinkedIn Inbolt | 11,024 followers on LinkedIn. Real-time 3D vision and intelligence that lets robots see, think, and adapt to any manufacturing process. | Inbolt is on a mission to make vision-guided ...",
+    "url": "https://www.linkedin.com/company/inbolt",
+    "pass": 3
+   },
+   {
+    "quote": "Inbolt Jobs in United States (7,000+ Open Roles) | LinkedIn Today’s top 7,000+ Inbolt jobs in United States. Leverage your professional network, and get hired. New Inbolt jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/inbolt-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Eduardo Aguilera - Inbolt | LinkedInGabriel Cimon - Inbolt | LinkedInGenevieve Pellerin - Inbolt | LinkedInTakaki Sakaguchi - Inbolt K.K. - Head of Sales APAC / Real ...Carl Standertskjold-Nordenstam - Head of Marketing at Inbolt ... Experiencia: Inbolt · Educación: Tecnológico de Monterrey · Ubicación: Ciudad de México · Más de 500 contactos en LinkedIn. Ver el perfil de Eduardo Aguilera en Linke",
+    "url": "https://mx.linkedin.com/in/eaguileraolivier",
+    "pass": 3
+   },
+   {
+    "quote": "Gabriel Cimon - Inbolt | LinkedInGenevieve Pellerin - Inbolt | LinkedInTakaki Sakaguchi - Inbolt K.K. - Head of Sales APAC / Real ...Carl Standertskjold-Nordenstam - Head of Marketing at Inbolt ... Operations and manufacturing leader with a background in electrical engineering and 10+… · Experience: Inbolt · Education: Université du Québec - Ecole de Technologie supérieure · Location: Greater Mont",
+    "url": "https://ca.linkedin.com/in/gabriel-cimon-720a476a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Real-time perception in ANY work environment This is what ...Tightening bolts on the move With inbolt ... - FacebookFacebook - log in or sign up#Inbolt aims to bridge the gap between robot simulation and ...Inbolt - FacebookInbolt, whose co-founder, Albane Dersy, claimed our 2024 # ...Universal Robots and Inbolt announced native Gen 7 vision ... Feb 17, 2025 · This solution from inbolt is able to ",
+    "url": "https://www.facebook.com/UniversalRobots/videos/real-time-perception-in-any-work-environment-this-is-what-you-get-when-you-combi/950492580573950/",
+    "pass": 3
+   },
+   {
+    "quote": "Tightening bolts on the move With inbolt ... - FacebookFacebook - log in or sign up#Inbolt aims to bridge the gap between robot simulation and ...Inbolt - FacebookInbolt, whose co-founder, Albane Dersy, claimed our 2024 # ...Universal Robots and Inbolt announced native Gen 7 vision ... Nov 25, 2024 · Tightening bolts on the move 🔩💨 With inbolt’s AI-powered solution, a 3D camera on the robot tracks",
+    "url": "https://www.facebook.com/UniversalRobots/videos/tightening-bolts-on-the-move-/1300265950972508/",
+    "pass": 3
+   },
+   {
+    "quote": "#Inbolt aims to bridge the gap between robot simulation and ... Sep 24, 2026 · #Inbolt aims to bridge the gap between robot simulation and production with runtime vision that adapts #CAD-derived trajectories in real time. RoboDK, by contrast, focuses on streamlining programming...",
+    "url": "https://www.facebook.com/MachineDesignMagazine/videos/inbolt-and-robodk-tackle-different-stages-of-the-automation-workflow/2574992926286815/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.inbolt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/industries/electronics-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/industries/data-centers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/industries/home-goods/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/resources/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/resources/product-brochures-ebooks/ebook-the-rise-of-vision-based-robotics-in-automotive-manufacturing-2025/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/resources/customer-stories/ford-automates-water-shield-installation-on-a-moving-ev-assembly-line-with-inbolt/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/resources/customer-stories/30-cycle-time-reduction-in-automotive-pick-place/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/resources/customer-stories/a-first-of-its-kind-deployment-how-thyssenkrupp-automated-a-non-stop-mercedes-engine-line/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/resources/customer-stories/stellantis-enhances-bodyshop-efficiency-by-97-with-inbolts-vision-guided-de-racking-solution/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inbolt.com/resources/customer-stories/beko-automates-stones-picking-from-bin-precise-placing/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://robots.chuo-koki.co.jp/maker/inbolt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/en/company/detail/2117843/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://robots.chuo-koki.co.jp/maker/inbolt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ansot.com/case-studies/inbolt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.realsenseai.com/case-studies/inbolt-giving-robots-eyes-on-the-factory-floor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MW6DK9rEymg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/437404-51",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/inbolt",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/inbolt.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/inbolt/__dIRbQlmMRhpdI0SKc5gVNVdIL_HJnPpHiu_MeuHUxg4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/techniahq/status/2071178707138449587",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/inbolt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/inbolt-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/in/eaguileraolivier",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/gabriel-cimon-720a476a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/UniversalRobots/videos/real-time-perception-in-any-work-environment-this-is-what-you-get-when-you-combi/950492580573950/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/UniversalRobots/videos/tightening-bolts-on-the-move-/1300265950972508/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MachineDesignMagazine/videos/inbolt-and-robodk-tackle-different-stages-of-the-automation-workflow/2574992926286815/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/themachinemaker/status/2125808805846065393",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Inbolt 日本 導入",
+   "results": [
+    "https://www.inbolt.com/home-ja/",
+    "https://robots.chuo-koki.co.jp/maker/inbolt",
+    "https://www.inbolt.com/",
+    "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00001/10220/",
+    "https://www.wantedly.com/projects/2640510",
+    "https://robotstart.info/article/2024/07/22/356528.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inbolt 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.inbolt.com/home-ja/",
+    "https://www.inbolt.com/",
+    "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "https://www.universal-robots.com/marketplace/products/01tP40000071NUqIAM/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://mect-japan.com/2025/visitor/Information/index/charge_no=313"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inbolt Japan",
+   "results": [
+    "https://www.inbolt.com/home-ja/",
+    "https://www.inbolt.com/",
+    "https://www.ipros.com/en/company/detail/2117843/",
+    "https://robots.chuo-koki.co.jp/maker/inbolt",
+    "https://jp.linkedin.com/company/inbolt",
+    "https://itbusinesstoday.com/ja/tech/ai/inbolt-expands-3d-vision-ai-robotics-into-us-and-japan/",
+    "https://www.youtube.com/watch?v=fG8nVHSkn50"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inbolt manufacturing customer case study",
+   "results": [
+    "https://www.inbolt.com/resources/customer-stories/",
+    "https://ansot.com/case-studies/inbolt",
+    "https://www.realsenseai.com/case-studies/inbolt-giving-robots-eyes-on-the-factory-floor/",
+    "https://www.youtube.com/watch?v=MW6DK9rEymg",
+    "https://www.infor.com/customer-stories",
+    "https://www.nytimes.com/2026/08/17/business/robots-stellantis-inbolt.html",
+    "https://www.inbolt.com/resources/customer-stories/automotive-oem-reduces-automation-costs-by-up-to-90-using-inbolts-intelligent-vision-and-internal-capabilities/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inbolt white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inbolt founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/437404-51",
+    "https://compworth.com/company/inbolt",
+    "https://getlatka.com/companies/inbolt.com",
+    "https://tracxn.com/d/companies/inbolt/__dIRbQlmMRhpdI0SKc5gVNVdIL_HJnPpHiu_MeuHUxg4",
+    "https://www.thecompanycheck.com/company/b/inbolt/9k7u2zfr4avy2fmyo",
+    "https://recentfunding.com/companies/inbolt/",
+    "https://www.caplight.com/company/inbolt"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Inbolt",
+   "results": [
+    "https://note.com/ckk_marketing/n/n2a09a1458fc0",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/kaigan2020/n/nb4b4fc38d85d",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/glossy_pipit3645/n/n1a55f06dd968?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Inbolt",
+   "results": [
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://x.com/techniahq/status/2071178707138449587",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/bolt",
+    "https://business.x.com/en/advertising"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Inbolt",
+   "results": [
+    "https://www.linkedin.com/company/inbolt",
+    "https://www.linkedin.com/jobs/inbolt-jobs",
+    "https://mx.linkedin.com/in/eaguileraolivier",
+    "https://ca.linkedin.com/in/gabriel-cimon-720a476a",
+    "https://ca.linkedin.com/in/pelleringenevieve/en",
+    "https://jp.linkedin.com/in/takaki-sakaguchi-a23994137",
+    "https://fr.linkedin.com/in/carlstandertskjold"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Inbolt",
+   "results": [
+    "https://www.facebook.com/UniversalRobots/videos/real-time-perception-in-any-work-environment-this-is-what-you-get-when-you-combi/950492580573950/",
+    "https://www.facebook.com/UniversalRobots/videos/tightening-bolts-on-the-move-/1300265950972508/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/MachineDesignMagazine/videos/inbolt-and-robodk-tackle-different-stages-of-the-automation-workflow/2574992926286815/",
+    "https://www.facebook.com/inbolt1/",
+    "https://www.facebook.com/vivatechnologyparis/videos/inbolt-whose-co-founder-albane-dersy-claimed-our-2024-femalefounderchallenge-rai/1827174017817947/",
+    "https://www.facebook.com/xydpcb/videos/universal-robots-and-inbolt-announced-native-gen-7-vision-guidance-on-november-2/1898990141544272/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inbolt note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.inbolt.com/",
+    "https://www.inbolt.com/newsroom/",
+    "https://rocketreach.co/inbolt-management_b45e207ffc76af6b",
+    "https://compalyze.co.jp/company/1010401191452",
+    "https://fundediq.co/inbolt-inbolt-com-funding/",
+    "https://ifr.org/post/portrait-of-albane-dersey"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Inbolt X 投稿",
+   "results": [
+    "https://www.inbolt.com/",
+    "https://x.com/themachinemaker/status/2125808805846065393",
+    "https://www.inbolt.com/home-ja/",
+    "https://www.youtube.com/@inbolt",
+    "https://www.youtube.com/watch?v=mIDy1t51xXU",
+    "https://jp.linkedin.com/company/inbolt",
+    "https://x.com/bolt_inc0623/status/1908426606705844506"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部27頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部27頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部27頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式14頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

@@ -1,0 +1,1035 @@
+{
+ "name": "Autogenai",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜リマイン1",
+ "researched_at": "2026-12-03T03:08:38.503274+00:00",
+ "official_url": "https://autogenai.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$8,000",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$61,700,000",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Manhattan, New York, United States",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "label": "HQ",
+    "value": "London, United Kingdom",
+    "url": "https://startupintros.com/orgs/autogenai",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2022",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：2022",
+    "url": "https://startupintros.com/orgs/autogenai",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AutogenAI | AI Proposal Writing Solutions for Businesses",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Complete Proposal Solution",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven impact. Proven advantage.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Try It for Yourself. Discover how you can start winning more proposals, faster.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "There are no prizes for second place in bidding – it’s winner takes all.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience the unmatched capability of AutogenAI for proposal writing, grant writing, and RFP management.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AutogenAI was developed by world-class AI engineers, award-winning proposal and grant writers, and industry defining linguistic experts. We’ve been in your shoes and we understand exactly what it takes to succeed. With AutogenAI, you gain more than just the ultimate tool for writing winning words; you forge a partnership with experts dedicated to your success.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our enterprise solution is designed with scalability and security in mind, ensuring that it can be adapted to fit the needs of your business as it grows.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our nonprofit solution taps into new funding opportunities to fuel growth and innovation, all while ensuring utmost security.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Proposal Strategy",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kyndryl | Vice President",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "80% Faster Start to Bid Prep",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ve focused on building an AI tool to write the world’s most competitive proposals – so you don’t have to.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unique to AutogenAI, we select the linguistic elements needed to write the world’s most compelling proposals.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our team has invested 100,000+ hours into building proposal writing software that wins more business and saves more time.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "No downtime to organize your data. Effortlessly retrieve, locate, and adapt your content for winning RFP responses.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed for Proposal Teams",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Insights and Tools for Proposal and Grant Writers",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How to Create On-Brand PowerPoint Proposal Decks with AutogenAI",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At a Glance: You can now turn RFP content into an on-brand PowerPoint deck by asking the …",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AutogenAI vs Loopio (2026): Best for US Proposal Teams",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At a glance: Loopio is a strong content library for high-volume questionnaires; AutogenAI…",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "”The first of our 'Impact Pilots' aimed at enabling innovation in public services through our partnership with AutogenAI has already seen us use its functionality more than 6,000 times, generating significant knowledge content.”",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "”Having implemented AutogenAI, it is clear that this is a game changer; significantly increasing the productivity of bid teams.”",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "These aren’t just principles we print and forget – they’re how we work, how we treat each other, and how we deliver for our customers. They shape the company we are, and the one we aspire to become.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "Titles don’t solve problems – people do. We own challenges, break the rules when it’s necessary, and focus on what matters.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "AutogenAI is at the forefront of transforming how organizations craft complex written content – such as bids, proposals, and tenders – by harnessing the power of generative AI. Our cutting-edge technology streamlines the proposal-writing process, enabling businesses to produce high-quality, persuasive documents more efficiently and effectively.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "Since our inception in 2022 we’ve experienced rapid growth, expanding our global footprint with offices in the UK, US, and Australia. Our diverse team comprises experts in AI, linguistics, Engineering and GTM, all committed to transforming competitive communication for our customers.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re seeking ambitious individuals who are passionate about shaping the future of AI-driven business solutions. Opportunities are available across various departments, including sales, implementation consulting, customer support, customer success, marketing, and product development.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": ": Work on projects that make a difference across continents.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "Win Every Time with the Leading Proposal and RFP Software",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "Utilize augmented intelligence to create top-notch bid, proposal, and tender writing in minutes, not days.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "Application Privacy Notice",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "New York digital marketing agency",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "”The first of our 'Impact Pilots' aimed at enabling innovation in public services through our partnership with AutogenAI has already seen us use its functionality more than 6,000 times, generating significant knowledge content.”",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "”Having implemented AutogenAI, it is clear that this is a game changer; significantly increasing the productivity of bid teams.”",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "80% Faster Start to Bid Prep",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Transforming Proposal Strategy",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Kyndryl | Vice President",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Careium revolutionized its proposal process with AutogenAI, enabling teams to produce faster, higher-quality drafts while reducing manual workload",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "A leading construction company streamlined its proposal process using AutogenAI — saving hundreds of hours monthly and improving bid quality.",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Leading Enterprise Beats Proposal-Winning Target by 241% with AutogenAI",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "As reported in The Times, read how a leading enterprise increased its win rates by 241% with AutogenAI.",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Seetec leveraged AutogenAI to write bids more efficiently, increase team output, and improve success rates, all while reducing writer fatigue.",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional Services Firm Increases Output by 60% with AutogenAI",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling Proposal Capacity for an Aerospace and Defense Organization",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How A Mental Health Provider is Using AutogenAI to Scale Their Proposal Writing",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhancing Proposal Accuracy and Efficiency with AI-Powered Proposal Writing",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Win Every Time with the Leading Proposal and RFP Software",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Utilize augmented intelligence to create top-notch bid, proposal, and tender writing in minutes, not days.",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Application Privacy Notice",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "New York digital marketing agency",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionizing Proposal Writing with AI Tech | AutogenAI",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "”The first of our 'Impact Pilots' aimed at enabling innovation in public services through our partnership with AutogenAI has already seen us use its functionality more than 6,000 times, generating significant knowledge content.”",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "”Having implemented AutogenAI, it is clear that this is a game changer; significantly increasing the productivity of bid teams.”",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our employees bring a wealth of experience and proven success in bid and proposal management and writing. Steering the team are seasoned professionals who have collectively secured over $15 billion in lifetime wins. Their combined expertise, honed over years of navigating complex capture and proposal processes across various sectors, offers an unparalleled advantage to our clients.",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Product Officer",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Evolution as a Leader in AI-Powered Proposal Software",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Recipients of the prestigious AI Grant",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "AutogenAI is proud to be backed by some of the world’s leading investors, including Blossom Capital, Spark Capital, and Salesforce Ventures.",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Trusted by 270+ companies, including:",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Scaling Proposal Capacity for an Aerospace and Defense Organization",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "We build your company its very own custom language engine, equipped with your brand’s tone of voice.",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Arriva Group | Group Commerical Director",
+    "url": "https://autogenai.com/",
+    "pass": 1
+   },
+   {
+    "quote": ": Be part of a team that’s redefining industry standards through AI.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "If you’re ready to contribute to a company that’s changing the landscape of business communication, explore our current openings and become a part of AutogenAI’s exciting journey.",
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "pass": 1
+   },
+   {
+    "quote": "Arriva Group | Group Commerical Director",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "How Serco Increased Efficiency by 85% and Global Revenue by 5%",
+    "url": "https://autogenai.com/customers/",
+    "pass": 1
+   },
+   {
+    "quote": "Our employees bring a wealth of experience and proven success in bid and proposal management and writing. Steering the team are seasoned professionals who have collectively secured over $15 billion in lifetime wins. Their combined expertise, honed over years of navigating complex capture and proposal processes across various sectors, offers an unparalleled advantage to our clients.",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Chief Revenue Officer",
+    "url": "https://autogenai.com/about/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "£2 billion and a workforce of more than 3,000 employees. The company's Services",
+    "url": "https://autogenai.com/wp-content/uploads/2025/07/Construction-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "increase their revenue through",
+    "url": "https://autogenai.com/wp-content/uploads/2025/07/Construction-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "revenue in 2023.",
+    "url": "https://autogenai.com/wp-content/uploads/2025/07/Construction-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "AutogenAl is now an integral part of the Service bid",
+    "url": "https://autogenai.com/wp-content/uploads/2025/07/Construction-Case-Study.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "AutogenAI Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At AutogenAI",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of AutogenAI?",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does AutogenAI have?",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us directly at",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/autogenai.autogenai",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us directly at",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/autogenai.autogenai?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AutogenAI | AI Proposal Writing Solutions for Businesses — Write winning proposals faster with AutogenAI, AI-driven solutions to boost your success rate with proposal writing software.",
+    "url": "https://autogenai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Proposal Writing Platform | AutogenAI — AutogenAI’s features streamline the way proposal teams work, helping you create compelling, compliant submissions seamlessly.",
+    "url": "https://autogenai.com/product-overview/",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI | Microsoft Marketplace — AutogenAI’s generative AI platform is revolutionizing the way businesses approach RFP creation and proposal management. By addressing the challenges inherent in bid processes, AutogenAI eliminates time-consuming manual tasks, automating research and writing into a streamlined, end-to-end proposal management experience.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/autogenai.autogenai",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI - marketplace.microsoft.com — AutogenAI’s generative AI platform is revolutionizing the way businesses approach RFP creation and proposal management. By addressing the challenges inherent in bid processes, AutogenAI eliminates time-consuming manual tasks, automating research and writing into a streamlined, end-to-end proposal management experience.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/saas/autogenai.autogenai?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI - 2026 Company Profile, Team, Funding, Competitors ...AutogenAI 2026 Company Profile: Valuation, Funding ...AutogenAI Revenue, Funding & Valuation - prospeo.ioAutogenAI: Funding, Team & Investors | Startup IntrosAutogenAI Revenue 2025: $36.1M Est. - getlatka.comAutogenAI – Growth Analysis & Alternative Companies – 2026AutogenAI: funding rounds, valuation, investors and revenue — Jun 17, ",
+    "url": "https://tracxn.com/d/companies/autogenai/__nYyOzHe_S8HxlZsb1TMySX7AzIEdDiQM8Rh7SbCqRTo",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI 2026 Company Profile: Valuation, Funding ...AutogenAI Revenue, Funding & Valuation - prospeo.ioAutogenAI: Funding, Team & Investors | Startup IntrosAutogenAI Revenue 2025: $36.1M Est. - getlatka.comAutogenAI – Growth Analysis & Alternative Companies – 2026AutogenAI: funding rounds, valuation, investors and revenue — Information on valuation, funding, cap tables, investors, and executives",
+    "url": "https://pitchbook.com/profiles/company/523222-66",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI Revenue, Funding & Valuation - prospeo.io — AutogenAI has revenue of $1,400,000, estimated valuation of $4,500,000, $61,700,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · AutogenAI: Enterprise generative AI software company automating high-quality bid, proposal, and tender writing for global organizations.",
+    "url": "https://startupintros.com/orgs/autogenai",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI Revenue 2025: $36.1M Est. - getlatka.com — Oct 30, 2026 · AutogenAI 2025 estimated revenue: $36.1M. 194 employees. Industry: RFP Software. Founded 2022. HQ: United States. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/autogenai.com",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "AutogenAIが2.3億ドルを確保！ビジネス提案の強化を目指す！！！ Jul 27, 2023 · 新世代AIツール、その名はAutogenAI！ ビジネスは、提案の強さで勝利も敗北も分かれます。ロンドンに拠点を置くスタートアップ、AutogenAIは、ビジネスがより効果的な提案を作成し、成功率を上げるために支援すると主張する生成型AIに基づいたツールを開発しました。この新しい取り組みが既に ...",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "AutogenAIが2.3億ドルを確保！ビジネス提案の強化を目指す！！！｜okihebi",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAIが2.3億ドルを確保！ビジネス提案の強化を目指す！！！",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   },
+   {
+    "quote": "新世代AIツール、その名はAutogenAI！",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   },
+   {
+    "quote": "ビジネスは、提案の強さで勝利も敗北も分かれます。",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   },
+   {
+    "quote": "は、ビジネスがより効果的な提案を作成し、成功率を上げるために支援すると主張する生成型AIに基づいたツールを開発しました。この新しい取り組みが既に効果を上げており、",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAIの評価は“何億ドルもの価値がある”と言われています。",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   },
+   {
+    "quote": "しました。これがAutogenAIの成功の証明です！",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、顧客たちは、取引を勝ち取るための秘密のレシピや、AIツールを利用することに対する戸惑いから、AutogenAIの実際の顧客名を公開していません。CEOのショーン・ウィリアムズ氏は、「",
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#AutogenAI\" - Results on X | Live Posts & Updates Results for \"#AutogenAI\" on X (Twitter). Find the latest posts, discussions, and updates about #AutogenAI. 20 results found.",
+    "url": "https://x.com/hashtag/AutogenAI",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI (@AutogenAI) / X Language technology will transform the world over the next decade. We help organisations successfully navigate that change.",
+    "url": "https://x.com/AutogenAI",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AutogenAI - LinkedIn AutogenAI is an end-to-end AI platform for RFP and proposal development. From opportunity discovery and qualification through to drafting, reviewing, and submission, it supports every stage of the ...",
+    "url": "https://www.linkedin.com/company/autogenai",
+    "pass": 3
+   },
+   {
+    "quote": "AutogenAI - LinkedIn AutogenAI | Discover the future of bid and proposal writing with AutogenAI. AutogenAI is a cutting-edge generative AI solution revolutionizing the bid and proposal process globally. By leveraging ...",
+    "url": "https://www.linkedin.com/products/autogenai/",
+    "pass": 3
+   },
+   {
+    "quote": "Rory Miller - AutogenAI | LinkedIn Currently in the commercial team at AutogenAI who have created a game changing, market… · Experience: AutogenAI · Education: University of Brighton · Location: Australia · 500+ connections on LinkedIn. View Rory Miller’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://au.linkedin.com/in/rory-miller-2246bb130",
+    "pass": 3
+   },
+   {
+    "quote": "Daniel Whitston - AutogenAI | LinkedInMelanie Duroux - AutogenAI | LinkedInAngus McNicol - GM APAC @AutogenAI | We help organisations ...AutogenAI: Jobs | LinkedIn Founding CTO at AutogenAI, where I was employee number one. I built the world's first and… · Experience: AutogenAI · Education: Birkbeck, University of London · Location: London · 500+ connections on LinkedIn. View Daniel Whitston’s pro",
+    "url": "https://uk.linkedin.com/in/danielwhitston",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "AutogenAI | London - Facebook Aug 6, 2024 · AutogenAI, London. 14 likes · 1 was here. Language technology will transform the world over the next decade. We help organisations to navigate.",
+    "url": "https://www.facebook.com/AutogenAI/",
+    "pass": 3
+   },
+   {
+    "quote": "Autogenai - Facebook Autogenai - Facebook ... Autogenai",
+    "url": "https://www.facebook.com/Autogenai-108078295617326/",
+    "pass": 3
+   },
+   {
+    "quote": "AutoGenAi Website launch | \"A powerful brand starts with a ... brand’s first impression. For AutoGenAI, we crafted a sleek, high-performing site that speaks to their innovation and expertise. 🚀",
+    "url": "https://www.facebook.com/watch/?v=574095595623255",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://autogenai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autogenai.com/about/join-our-innovative-ai-team-careers-at-autogenai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autogenai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autogenai.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autogenai.com/customers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://autogenai.com/about/about-us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://autogenai.com/wp-content/uploads/2025/07/Construction-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://autogenai.com/wp-content/uploads/2025/07/Seetec-AutogenAI-Case-Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://aikurabe.com/stats/ai-adoption-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://media.meliorra.co/articles/genai-adoption-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ai-souken.com/article/ai-adoption-japan-status",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webtiger.jp/jichitai-genai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/contract/basic/8378/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/autogenai.autogenai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/autogenai.autogenai?tab=overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/autogenai/__nYyOzHe_S8HxlZsb1TMySX7AzIEdDiQM8Rh7SbCqRTo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/523222-66",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/autogenai-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://startupintros.com/orgs/autogenai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/AutogenAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AutogenAI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/autogenai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/products/autogenai/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://au.linkedin.com/in/rory-miller-2246bb130",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/danielwhitston",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AutogenAI/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Autogenai-108078295617326/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watch/?v=574095595623255",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/AutogenAI",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Autogenai 日本 導入",
+   "results": [
+    "https://aikurabe.com/stats/ai-adoption-japan/",
+    "https://media.meliorra.co/articles/genai-adoption-japan/",
+    "https://www.ai-souken.com/article/ai-adoption-japan-status",
+    "https://webtiger.jp/jichitai-genai/",
+    "https://www.pwc.com/jp/ja/knowledge/thoughtleadership/generative-ai-survey2026.html",
+    "https://www.generativeai.tokyo/media/ai-adoption-survey-2026-sme/",
+    "https://ai-japan-index.com/ai-policy-tracker/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autogenai 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://biz.moneyforward.com/contract/basic/8378/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://www.jetro.go.jp/invest/setting_up/section1/page1.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autogenai Japan",
+   "results": [
+    "https://autogenai.com/",
+    "https://autogenai.com/product-overview/",
+    "https://marketplace.microsoft.com/ja-jp/product/autogenai.autogenai",
+    "https://marketplace.microsoft.com/ja-jp/product/saas/autogenai.autogenai?tab=overview",
+    "https://autocj.co.jp/",
+    "https://japan-ai.co.jp/",
+    "https://ai-market.jp/technology/what-autogen/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autogenai manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Autogenai white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.canva.com/partners/reseller/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autogenai founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/autogenai/__nYyOzHe_S8HxlZsb1TMySX7AzIEdDiQM8Rh7SbCqRTo",
+    "https://pitchbook.com/profiles/company/523222-66",
+    "https://prospeo.io/c/autogenai-revenue",
+    "https://startupintros.com/orgs/autogenai",
+    "https://getlatka.com/companies/autogenai.com",
+    "https://compworth.com/company/autogenai",
+    "https://ai.lounge.ai/companies/autogenai"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Autogenai",
+   "results": [
+    "https://note.com/okihebi/n/nfaa8fb52ae55",
+    "https://note.com/daka1/n/n3cc6739a387f?hl=en",
+    "https://note.com/mauve_0210/n/n4ecbc1f971d1",
+    "https://note.com/daka1/n/n3cc6739a387f",
+    "https://note.com/hiroshikinoshita/n/n218cc3e850bc",
+    "https://note.com/life_to_ai/n/n91a99fd84f7b",
+    "https://note.com/unikoukokun/n/n7a84c1d37058"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Autogenai",
+   "results": [
+    "https://x.com/hashtag/AutogenAI",
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/AutogenAI",
+    "https://x.com/lizlukas",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Autogenai",
+   "results": [
+    "https://www.linkedin.com/company/autogenai",
+    "https://www.linkedin.com/products/autogenai/",
+    "https://au.linkedin.com/in/rory-miller-2246bb130",
+    "https://uk.linkedin.com/in/danielwhitston",
+    "https://uk.linkedin.com/in/melaniedrx",
+    "https://au.linkedin.com/in/angusmcnicol",
+    "https://www.linkedin.com/company/autogenai/jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Autogenai",
+   "results": [
+    "https://www.facebook.com/AutogenAI/",
+    "https://www.facebook.com/Autogenai-108078295617326/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/watch/?v=574095595623255",
+    "https://www.facebook.com/garligroup/photos/proud-to-partner-with-autogenai-as-garli-group-embraces-ai-to-drive-growth-and-s/122176517756521410/",
+    "https://www.facebook.com/SCLAAUS/posts/were-delighted-to-announce-our-new-platinum-national-partner-autogenai-at-autoge/680134997928102/",
+    "https://www.facebook.com/superyacht.australia/photos/the-australian-superyacht-conference-will-spotlight-the-game-changing-impact-of-/1080711110748880/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autogenai note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://x.com/ai_ceo_note",
+    "https://autogenai.com/",
+    "https://x.com/jin_ai_shacho/status/2127249987960782930",
+    "https://note.com/ai_jidouka_note",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Autogenai X 投稿",
+   "results": [
+    "https://autogenai.com/",
+    "https://x.com/AutogenAI",
+    "https://xpostgen.com/",
+    "https://x.com/x_auto_post",
+    "https://d-cubed-lab.com/how-to-auto-post-tweets",
+    "https://cg-method.com/ai/muse-x-auto-post/",
+    "https://note.com/aishikumi_lab/n/n7f85f36e302b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部29頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部29頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像2件／外部29頁・検索12回）"
+ }
+}

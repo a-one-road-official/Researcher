@@ -1,0 +1,1504 @@
+{
+ "name": "Braincube",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T03:03:58.983782+00:00",
+ "official_url": "https://www.braincube.com/",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Total raised",
+    "value": "$14.6M",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$480,000",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "77, Route de Saint-Germain-Lembron, Issoire, Auvergne-Rhône-Alpes 63500, FR",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2007",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Braincube | Real-Time Process Optimization",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial AI for Real-Time Process Optimization",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuously adapt operations to changing production conditions to reduce variability and protect margin across every plant, line, and shift.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Conditions Never Stand Still",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your process isn’t stable.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Lines Continuously Optimized",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production conditions constantly change. Keep the KPIs that matter most performing at their best instead of drifting as conditions evolve.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most plants run conservatively because the right operating point changes constantly. Braincube continuously keeps your process running at the optimal conditions you have right now.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous Gains, Not Projects",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional optimization delivers temporary gains. Make improvements continuous, not one-time.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "REAL-TIME PROCESS OPTIMIZATION",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Problem With The Golden Batch: Why Yesterday’s Best Run Might Not Work Today",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EXPLORE PROVEN RESULTS",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By registering, you confirm that you agree to the processing of your personal data by Braincube as described in our",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Follow Braincube on social media for industry insights, product updates, and more.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Best for Frontline Teams",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how Norske Skog Golbey turned daily production disruptions into stable performance by running the process in alignment with current conditions.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Norske Skog Golbey needed a way to eliminate a persistent source of instability — not just reduce it temporarily, but run the process in a way that holds under changing conditions.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "By changing how the process is run during production, they turned chronic disruption into stable, predictable performance — unlocking both production and financial gains.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "12% increase in production speed",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "More stable and predictable production cycles",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "A Problem That Wouldn’t Go Away",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "At Norske Skog Golbey, one of France’s largest newsprint producers, performance was constrained by a persistent issue.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Frequent sheet breaks disrupted production multiple times per day — each break stopping the line, creating waste, and costing hours of downtime.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "For years, teams worked to reduce the problem.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Adjustments were made across the process. Equipment was upgraded. Operating practices were refined.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "“We had sensors across the production line measuring temperature, pressure, speed, and more, but no way to understand how they interacted,” said Fabrice Deladiennée, Industrial Director at Norske Skog Golbey.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "The process wasn’t running consistently — it was being constantly corrected.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Despite years of effort, there was no reliable way to run the process without disruption.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Running the Process Under Current Conditions",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "To address this, Norske Skog Golbey introduced a new way of running the process — one that stays aligned with current conditions as production runs.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Instead of reacting to symptoms, the process began running in a way that reflected how conditions were evolving.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Among thousands of parameters, a small number proved critical.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "By changing how pulp was managed, the process could run more consistently — reducing the conditions that led to breaks in the first place.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "And once stability held, performance improvements followed.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "“We moved from constantly reacting to understanding how the process should run.”",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "By keeping the process aligned with current conditions using Real-Time Process Optimization, Norske Skog Golbey translated stability into measurable production and financial impact:",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Fewer interruptions increased available production time and reduced material waste, improving overall line efficiency",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Stabilizing the process unlocked immediate cost savings and sustained financial impact across operations",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "More precise operating conditions lowered input costs while maintaining product quality",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "This approach is now embedded across Norske Skog Golbey’s operations, providing a consistent way to run the process as conditions change.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Boost Productivity in Pulp, Paper & Packaging | Braincube",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "REAL-TIME PROCESS OPTIMIZATION",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Pulp, Paper & Packaging sector faces real challenges in balancing manufacturing and strategic performance. The variability of raw materials, the complexity of multi-stage processes, and stringent environmental regulations all demand constant control and optimization.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "“Braincube shifted our productivity paradigm and gave us a smarter way to use all our production data.”",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube’s Industrial AI for Real-Time Process Optimization continuously adjusts process settings so paper and packaging manufacturers can run closer to their true potential and get more from their existing equipment.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform Pulping, Papermaking, and Converting Processes",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Enhance key paper processes by optimizing variables like fiber quality, sheet consistency, and machine speed to maximize efficiency and throughput.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Eliminate Waste in Paper Production",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify and reduce hidden waste in processes such as trimming, moisture control, and fiber utilization. Improve raw material usage and reduce off-spec production, driving cost savings and resource optimization.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Support your environmental and sustainability objectives by optimizing energy consumption, reducing waste in the pulp and paper production processes, and improving the use of recycled fibers.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Best for Frontline Teams",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "REAL-TIME PROCESS OPTIMIZATION",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "From cement and concrete to roofing and insulation, Real-Time Process Optimization helps manufacturers run closer to their true potential by continuously optimizing process settings.",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "The Building Materials industry deals with complex, multi-stage production processes, variable raw materials, and stringent quality and environmental standards. Multiple SKUs and the effects of seasonality make time-to market crucial. Traditional methods leave hidden inefficiencies and missed opportunities.",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Plant Production Manager",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "“With Braincube, the lift was immediate. It revealed where our production potential was in just a few clicks.”",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time Process Optimization continuously prescribes optimal settings for mixing, curing, and forming, helping manufacturers run at their best under changing production conditions.",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial AI for Real-Time Process Optimization",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuously adapt operations to changing production conditions to reduce variability and protect margin across every plant, line, and shift.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Production Lines Continuously Optimized",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Operators Guided by Braincube",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most plants run conservatively because the right operating point is always changing. Operate at the best conditions available right now, not yesterday’s setpoints.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most plants run conservatively because the right operating point changes constantly. Braincube continuously keeps your process running at the optimal conditions you have right now.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Advanced Manufacturing",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“Every plant has its own challenges but Braincube finds solutions that work everywhere”",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Webinar Recap: Run Better, Deliver More: Closing the Gap Between Plant Performance and Business Results",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/",
+    "pass": 1
+   },
+   {
+    "quote": "“We had sensors across the production line measuring temperature, pressure, speed, and more, but no way to understand how they interacted,” said Fabrice Deladiennée, Industrial Director at Norske Skog Golbey.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn how woodfibre leader Sappi is unlocking a culture of data-driven manufacturing excellence and accelerating sustainable practices worldwide with Braincube.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Norske Skog Golbey transformed their paper manufacturing process with Braincube, reducing sheet breaks, saving millions, and creating a culture of continuous improvement.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Global Tire Manufacturer: Scaling Continuous Performance to Deliver $1M in Annual Savings Across 60+ Plants",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "See how a global tire manufacturer uses Real-Time Process Optimization to adapt operations in real time, reduce waste, and scale consistent performance across 60+ plants.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "pass": 1
+   },
+   {
+    "quote": "The Pulp, Paper & Packaging sector faces real challenges in balancing manufacturing and strategic performance. The variability of raw materials, the complexity of multi-stage processes, and stringent environmental regulations all demand constant control and optimization.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube’s Industrial AI for Real-Time Process Optimization continuously adjusts process settings so paper and packaging manufacturers can run closer to their true potential and get more from their existing equipment.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Transform Your Pulp & Paper Manufacturing?",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Boost Building Materials manufacturing performance | Braincube",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "From cement and concrete to roofing and insulation, Real-Time Process Optimization helps manufacturers run closer to their true potential by continuously optimizing process settings.",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Plant Production Manager",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time Process Optimization continuously prescribes optimal settings for mixing, curing, and forming, helping manufacturers run at their best under changing production conditions.",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Transform Your Building Materials Manufacturing?",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Boost Tire and Elastomer manufacturing performance | Braincube",
+    "url": "https://braincube.com/industries/tires-elastomers-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "“Braincube is boosting our manufacturing efficiency with AI. We're excited about the potential for global scale.”",
+    "url": "https://braincube.com/industries/tires-elastomers-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time Process Optimization continuously adapts compounding, molding, and curing processes so manufacturers can run at their best under changing production conditions.",
+    "url": "https://braincube.com/industries/tires-elastomers-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Pump up Your Tire Manufacturing Performance?",
+    "url": "https://braincube.com/industries/tires-elastomers-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/industries/tires-elastomers-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Revolutionize Food & Beverage Manufacturing with Productivity | Braincube",
+    "url": "https://braincube.com/industries/food-beverage-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time Process Optimization continuously prescribes optimal settings for mixing, forming, and cooking, helping manufacturers maximize performance while maintaining product consistency and safety.",
+    "url": "https://braincube.com/industries/food-beverage-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/industries/food-beverage-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize Metals Manufacturing with AI | Braincube",
+    "url": "https://braincube.com/industries/mining-metals-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Managing fluctuating raw material quality, ensuring consistent product integrity, and meeting strict safety standards are key challenges in the metals industry. Traditional methods often fail to uncover hidden inefficiencies and underutilize the full potential of manufacturing processes.",
+    "url": "https://braincube.com/industries/mining-metals-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Real-Time Process Optimization helps metals manufacturers continuously adjust smelting, forming, and finishing to reduce material waste, run closer to optimal performance, and ensure consistent product quality",
+    "url": "https://braincube.com/industries/mining-metals-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Transform Your Metals Manufacturing?",
+    "url": "https://braincube.com/industries/mining-metals-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/industries/mining-metals-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Drive Your Strategic Manufacturing Outcomes",
+    "url": "https://braincube.com/solutions/manufacturing-leadership/",
+    "pass": 1
+   },
+   {
+    "quote": "Gain the visibility, insights, and agility you need to drive breakthrough performance at every level of your manufacturing business. Optimize operational efficiency and align your teams to achieve your most critical strategic objectives.",
+    "url": "https://braincube.com/solutions/manufacturing-leadership/",
+    "pass": 1
+   },
+   {
+    "quote": "Helping Leaders Drive Manufacturing Excellence",
+    "url": "https://braincube.com/solutions/manufacturing-leadership/",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to Transform Your Manufacturing Performance?",
+    "url": "https://braincube.com/solutions/manufacturing-leadership/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/solutions/manufacturing-leadership/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube | Best for IT teams in Manufacturing",
+    "url": "https://braincube.com/solutions/it-teams-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Transform Manufacturing Performance with Data",
+    "url": "https://braincube.com/solutions/it-teams-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Empower your organization's digital transformation Designed for IT/OT integration, Braincube simplifies data management, ensures security, and drives agility to support your manufacturing goals.",
+    "url": "https://braincube.com/solutions/it-teams-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "IT leaders in manufacturing face the complex task of integrating diverse systems, ensuring security and scalability, and managing digital transformation initiatives—all while bridging the gap between shop floor operations and executive decision-making.",
+    "url": "https://braincube.com/solutions/it-teams-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Solve your Biggest Factory Data Challenges",
+    "url": "https://braincube.com/solutions/it-teams-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/solutions/it-teams-manufacturing/",
+    "pass": 1
+   },
+   {
+    "quote": "Join a network dedicated to revolutionizing manufacturing with productivity management.",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Tap into growing demand for Industrial AI.",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Position yourself as a leader in delivering solutions that respond to manufacturers’ most pressing operational and transformational needs.",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Let’s drive PRODUCTIVITY in manufacturing—together.",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Braincube enables over 250 manufacturers worldwide to unlock breakthrough productivity with Real-Time Process Optimization.",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Story | Braincube: Redefining Manufacturing Performance",
+    "url": "https://braincube.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Redefining Manufacturing Performance",
+    "url": "https://braincube.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Frustrated by the limits of traditional optimization methods, we knew manufacturing needed more. Braincube is the solution we wished we’d had: intuitive, powerful, and designed from the ground up to deliver breakthrough productivity.",
+    "url": "https://braincube.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Born on the Factory Floor, Built for Transformation",
+    "url": "https://braincube.com/about-us/",
+    "pass": 1
+   },
+   {
+    "quote": "Our journey began at global manufacturing leaders like Valeo and Safran, where we faced the daily struggle of process optimization and continuous improvement. Conventional tools promised progress but ultimately delivered diminishing returns. True manufacturing potential was there—hidden, untapped—and we set out to unlock it.",
+    "url": "https://braincube.com/about-us/",
+    "pass": 1
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Braincube Global Partner Program: Drive Growth Through Collaboration",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "About the Partner Program",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Local resellers providing tailored services and deep regional insights.",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Value-Added Resellers",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Apply to Become a Partner",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Unlock New Revenue Streams",
+    "url": "https://braincube.com/partner-program/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore career opportunities at Braincube, a growing global manufacturing technology company. Join our dynamic team in operations, sales, marketing, finance, and HR. Apply now to be part of our journey to go beyond optimization.",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Of employees proud to work at Braincube",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "At Braincube, our culture is as unique as our global presence. With offices in Portland, Maine, Versailles and Issoire, France, and Las Campinas, Brazil, we bring together diverse perspectives from around the world. Join us and be part of a collaborative, innovative team driving change across industries.",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "In accordance with the law on the freedom to choose one’s professional future, companies with more than 50 employees must publish their professional equality index.",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Highlight the internal mobility paths available at Braincube and support all employees in their career aspirations and development.",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Indicator: Number of employees of the under-represented gender among the 10 highest earners",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Equality between women and men is a subject that involves the whole company, from employees to the management team.",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "As such, Braincube has trained and appointed a gender equality officer. Her role is to raise awareness among employees and advise on issues linked to gender equality, as well as to support the company in implementing equitable and inclusive policies and practices.",
+    "url": "https://braincube.com/careers/",
+    "pass": 1
+   },
+   {
+    "quote": "Teams were already working to improve performance within their plants. But those improvements didn’t always carry over from one site to another — and they didn’t always hold over time.",
+    "url": "https://braincube.com/customer-stories/saint-gobain-weber-manufacturing-excellence/",
+    "pass": 1
+   },
+   {
+    "quote": "Teams began running each process based on current conditions vs. fixed rules or assumptions carried over from past runs.",
+    "url": "https://braincube.com/customer-stories/aubert-duval-redefining-manufacturing-productivity/",
+    "pass": 1
+   },
+   {
+    "quote": "“Braincube became part of how we operate,” said the Head of Digital Transformation. “We’re no longer reacting to variability. We’re adjusting to it as it happens.”",
+    "url": "https://braincube.com/customer-stories/aubert-duval-redefining-manufacturing-productivity/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Braincube became part of how we operate. It is allowing us to anticipate, optimize, and accelerate performance at every level.\"",
+    "url": "https://braincube.com/customer-stories/aubert-duval-redefining-manufacturing-productivity/",
+    "pass": 1
+   },
+   {
+    "quote": "What were once isolated improvements became part of a shared, repeatable operating model. This allowed Sappi to run closer to optimal performance across its entire network, not just individual mills.",
+    "url": "https://braincube.com/customer-stories/sappi-woodfibre-breaking-data-silos/",
+    "pass": 1
+   },
+   {
+    "quote": "was part of a team tasked with digitization efforts.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/CS___Oil_and_Gas___EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Empower Your Employees",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/CS___Oil_and_Gas___EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube Revenue 2024: $22.5M Est., $14.6M Raised",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube has not published its revenue. GetLatka estimates it at about $22.5M a year (October 2024).",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "All 3 revenue readings, with sources",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube CEO, founders & employees",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Laurent Laporte founded Braincube in 2007 and runs it as CEO. Braincube had 200 employees (December 2024, LinkedIn), down from 214 a year earlier.",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "What is Braincube's revenue?",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Braincube's revenue at about",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Braincube have?",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "employees in December 2024, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Braincube",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Braincube?",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Braincube have?",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Braincube（Braincube）の特徴・用途・日本での提供状況 | MFG-AI",
+    "url": "https://mfg-ai.com/vendors/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "本社所在地の詳細と日本での提供体制は公表資料で確認できない",
+    "url": "https://mfg-ai.com/vendors/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "（東芝デジタルソリューションズ株式会社／日本）",
+    "url": "https://mfg-ai.com/vendors/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サオスの実務者が、貴社の現場とデータに合わせた進め方をご提案します",
+    "url": "https://mfg-ai.com/vendors/braincube",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Braincube（Braincube）の特徴・用途・日本での提供状況 | MFG-AI — Braincube（Braincube／フランス）は品質・プロセス分析に分類される製造業向けAIの製品・サービスです。用途、提供形態、対応業種、価格の公開状況、日本での提供体制を一次情報にもとづき整理しました。",
+    "url": "https://mfg-ai.com/vendors/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube | Real-Time Process Optimization — Capture hidden margin with Real-Time Process Optimization. Braincube helps you continuously improve performance as conditions change.",
+    "url": "https://braincube.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube IIoT Platform — The Braincube IIoT Platform is a flexible infrastructure that allows you to collect, integrate, and structure your real-time and historical industrial data from multiple IT and OT systems, and get real-time visibility into your production conditions. Export raw and added-value data to your software ecosystem with the API.",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/web-apps/braincube.iiot_platform",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube IIoT PlatformBraincube | 实时工业AI流程优化平台 - 官网入口導入事例 - 株式会社ブイキューブJSTプロジェクトデータベース — グリーンで信頼されるAIを支えるシリ... — The Braincube IIoT Platform is a flexible infrastructure that allows you to collect, integrate, and structure your real-time and historical industrial data from multiple IT and OT systems, and get real-time visibility into your production conditions. Export raw and added-value data to y",
+    "url": "https://marketplace.microsoft.com/ja-jp/product/saas/braincube.iiot_platform?tab=overview",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube | 实时工业AI流程优化平台 - 官网入口 — Braincube是一款专注于实时流程优化的工业AI平台，帮助制造企业持续适应变化的生产条件，将波动转化为利润。通过实时数据分析与智能优化算法，平台指导操作员在最优条件下运行，持续保护并提升关键绩效指标。适用于制造企业、工厂运营团队及先进制造部门。",
+    "url": "https://www.cxgn.cn/ja/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube | Careers: Join Our Global Team — Explore career opportunities at Braincube, a growing global manufacturing technology company. Join our dynamic team in operations, sales, marketing, finance, and HR. Apply now to be part of our journey to go beyond optimization.",
+    "url": "https://braincube.com/careers/",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube | LinkedIn — Braincube delivers Real-Time Process Optimization for manufacturers. We continuously adapt operations to changing production conditions so plants capture the performance hidden in variability and turn it into profit.",
+    "url": "https://jp.linkedin.com/company/braincubefr",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube — Braincube ... Braincube",
+    "url": "https://europe.mybraincube.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Resource Center | Expert Insights & Success Stories | Braincube — Explore Braincube's Resource Center for expert insights, case studies, and practical guides. Discover how Industrial AI can transform manufacturing performance and drive breakthrough productivity.",
+    "url": "https://braincube.com/resources/",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube B2B Case Studies & Customer Successes — Braincube is the global innovator in AI data software and analysis for manufacturing. Over the past decade, they've partnered with more than 250 manufacturers to transform their data into usable information. Their proprietary algorithms utilize AI and machine learning to help companies implement continuous improvement. And with a Digital Twin of yo",
+    "url": "https://www.casestudies.com/company/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: a global CPG company boosts OEE by 30% with Braincube — OEE - Customer Case Study A global CPG company was struggling with frequent unplanned downtime that was increasing production costs and reducing its Overall Equipment Effectiveness (OEE). Without centralized data, teams could not perform effective root cause analysis, leading to employee burnout. Their goal was to improve OEE by m",
+    "url": "https://www.casestudies.com/company/braincube/case-study/oee-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Oil and Gas Case Study — *The following case study has been anonymized to protect proprietary information. All details are from a current Braincube customer.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/CS___Oil_and_Gas___EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Food and beverage manufacturer increases ... — Aug 29, 2022 · Case Study: Food and beverage manufacturer increases throughput, yield by implementing smart IIoT platform As part of its digital transformation journey, ofi brought in Braincube to help gain a clearer picture of its manufacturing process.",
+    "url": "https://www.processingmagazine.com/process-control-automation/article/21277277/braincube-case-study-food-and-beverage-increases-throughput-yield-by-implementing-smart-iot-platform",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube – Company Insights & Financial Strength – 2026 — About This Data Revenue, valuation, and funding figures for Braincube are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods. Employee counts are derived from professional networks and company disclosures. Data Accuracy: While ",
+    "url": "https://compworth.com/company/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube Revenue 2024: $22.5M Est., $14.6M Raised — Oct 30, 2026 · Braincube 2024 estimated revenue: $22.5M (up from $12.9M in 2023). Total funding: $14.6M across 1 round. 200 employees. Founded 2007. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube Revenue, Funding & Valuation - prospeo.ioBraincube - $42 M Revenue, Employees & Growth | Kona EquityBrainCube - 2026 Company Profile, Team & Financials | The ...BrainCube 2026 Company Profile: Valuation, Funding ...Braincube (Business/Productivity Software) 2026 Company ... — Braincube has revenue of $85,400,000, estimated valuation of $273,300,000. Find contacts and company information ",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube - $42 M Revenue, Employees & Growth | Kona Equity — Braincube has an estimated annual revenue of $42 M, 200 employees, headquartered in Issoire, Wallis and Futuna, founded in 2008. Explore Braincube revenue history, growth rate, competitors, and more in the Software company industry.",
+    "url": "https://www.konaequity.com/company/braincube-10401028626/",
+    "pass": 3
+   },
+   {
+    "quote": "BrainCube - 2026 Company Profile, Team & Financials | The ... — Oct 19, 2026 · BrainCube is a Technology company based in Kochi (India) founded in 2012. Cloud, networking, IT audit, and infrastructure services are provided. Its Indian entity Braincube Enterprise Solutions Private Limited reported revenue of ₹1.63 Cr. BrainCube offers products and services including Cloud Services, Managed IT Servi",
+    "url": "https://www.thecompanycheck.com/company/b/braincube/pyhsyjwu4spp4d5z0",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Braincube - LinkedIn Braincube delivers Real-Time Process Optimization for manufacturers. We continuously adapt operations to changing production conditions so plants capture the performance hidden in variability and ...",
+    "url": "https://www.linkedin.com/company/braincubefr",
+    "pass": 3
+   },
+   {
+    "quote": "Braincube | LinkedIn Braincube | 16,931 followers on LinkedIn. Turn Variability Into Margin with Real-Time Process Optimization | Braincube delivers Real-Time Process Optimization for manufacturers. We continuously adapt operations to changing production conditions so plants capture the performance hidden in variability and turn it into profit.",
+    "url": "https://in.linkedin.com/company/braincubefr",
+    "pass": 3
+   },
+   {
+    "quote": "BrainCube - LinkedIn BrainCube | 133 followers on LinkedIn. B3 is a small company of web-developers from Russia. We offer smart solutions for the web: create plain, clean, minimal-styled websites. We offer a large ...",
+    "url": "https://www.linkedin.com/company/braincube",
+    "pass": 3
+   },
+   {
+    "quote": "BrainCube Enterprise Solutions Pvt. Ltd. | LinkedIn BrainCube Solutions started its journey in the year 2012. We provide IT solutions offering the best service and support available anytime, anywhere. We are into Web development, Domain hosting, E-commerce solutions, IT infrastructure solutions, Software’s and more. Technology’s sole purpose is to help achieve organizational goals. The business ca",
+    "url": "https://in.linkedin.com/company/braincube-solutions-pvt-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Braincube - FacebookBrain Cube Aeromodels LED's - FacebookFacebook - log in or sign upBrainCube | Burbank CA - FacebookBrain-Cube Inc - FacebookBrainCube Enterprise Solutions Pvt Ltd | Kochi - FacebookBrainCube Services Pvt. Ltd. | Ghaziabad - Facebook Mar 21, 2024 · Braincube is proud to join other industrials at the fla... Improve data accuracy, automate data preparation, and perform Industrial ",
+    "url": "https://www.facebook.com/braincube.manufacturing.intelligence/",
+    "pass": 3
+   },
+   {
+    "quote": "Brain Cube Aeromodels LED's - FacebookFacebook - log in or sign upBrainCube | Burbank CA - FacebookBrain-Cube Inc - FacebookBrainCube Enterprise Solutions Pvt Ltd | Kochi - FacebookBrainCube Services Pvt. Ltd. | Ghaziabad - Facebook Oct 14, 2015 · Brain Cube Aeromodels LED's. 180 likes. All BrainCube Aeromodels products are manufactured in the UK. 1W+ LED modules and controllers specifically engin",
+    "url": "https://www.facebook.com/braincubeamericas/",
+    "pass": 3
+   },
+   {
+    "quote": "BrainCube | Burbank CA - Facebook BrainCube , Burbank. 2,074 followers · 6,827 talking about this. Thank you for watching",
+    "url": "https://www.facebook.com/profile.php/?id=61594887835961",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://braincube.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/customer-stories/norske-skog-golbey-paper-manufacturing-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/industries/pulp-paper-packaging-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/industries/building-materials-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/industries/tires-elastomers-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/industries/food-beverage-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/industries/mining-metals-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/solutions/manufacturing-leadership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/solutions/it-teams-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/solutions/process-engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/solutions/frontline-teams/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/customer-stories/saint-gobain-weber-manufacturing-excellence/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/customer-stories/tire-manufacturer-total-productivity/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/customer-stories/avril-food-manufacturing-data-empowerment-customer-story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/customer-stories/aubert-duval-redefining-manufacturing-productivity/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/customer-stories/sappi-woodfibre-breaking-data-silos/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/customer-stories/international-paper-productivity-gains/",
+    "status": "http_404",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://braincube.com/wp-content/uploads/2025/02/Logo-Partners-1.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://braincube.com/wp-content/uploads/2025/02/Logo-Partners-9.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://braincube.com/wp-content/uploads/2025/02/Logo-Partners-2.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://braincube.com/wp-content/uploads/2025/02/Logo-Partners-3.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://mfg-ai.com/vendors/braincube",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/braincube.iiot_platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketplace.microsoft.com/ja-jp/product/braincube.iiot_platform?tab=overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://globalbrains.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ssyglobal.com/registered-offices",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brain-market.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://braincube.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mfg-ai.com/vendors/braincube",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/careers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/braincubefr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://braincube.com/resources/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/braincube",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/braincube/case-study/oee-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/CS___Oil_and_Gas___EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://braincube.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/braincube",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/braincube",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/braincube-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/braincube-10401028626/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/braincubefr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/braincubefr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/braincube",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/braincube-solutions-pvt-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/braincube.manufacturing.intelligence/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/braincubeamericas/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61594887835961",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Braincube 日本 導入",
+   "results": [
+    "https://mfg-ai.com/vendors/braincube",
+    "https://braincube.com/",
+    "https://marketplace.microsoft.com/ja-jp/product/web-apps/braincube.iiot_platform",
+    "https://marketplace.microsoft.com/ja-jp/product/saas/braincube.iiot_platform?tab=overview",
+    "https://www.cxgn.cn/ja/braincube",
+    "https://jp.vcube.com/case",
+    "https://projectdb.jst.go.jp/grant/JST-PROJECT-24036198/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Braincube 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://globalbrains.com/en/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.ssyglobal.com/registered-offices",
+    "https://brain-market.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.soniacube.co.jp/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Braincube Japan",
+   "results": [
+    "https://braincube.com/",
+    "https://mfg-ai.com/vendors/braincube",
+    "https://braincube.com/careers/",
+    "https://jp.linkedin.com/company/braincubefr",
+    "https://europe.mybraincube.com/",
+    "https://careers.braincube.com/",
+    "https://www.braincubeinfotech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Braincube manufacturing customer case study",
+   "results": [
+    "https://braincube.com/resources/",
+    "https://www.casestudies.com/company/braincube",
+    "https://www.casestudies.com/company/braincube/case-study/oee-customer-case-study",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/CS___Oil_and_Gas___EN.pdf",
+    "https://www.processingmagazine.com/process-control-automation/article/21277277/braincube-case-study-food-and-beverage-increases-throughput-yield-by-implementing-smart-iot-platform",
+    "https://www.featuredcustomers.com/vendor/braincube/case-studies",
+    "https://braincube.com/customer-stories/sappi-woodfibre-breaking-data-silos/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Braincube white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://braincube.com/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Braincube founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/braincube",
+    "https://getlatka.com/companies/braincube",
+    "https://prospeo.io/c/braincube-revenue",
+    "https://www.konaequity.com/company/braincube-10401028626/",
+    "https://www.thecompanycheck.com/company/b/braincube/pyhsyjwu4spp4d5z0",
+    "https://pitchbook.com/profiles/company/741977-65",
+    "https://pitchbook.com/profiles/company/230590-81"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Braincube",
+   "results": [
+    "https://note.com/plenrobotics/n/n820880ba4014",
+    "https://note.com/flat9_yuki",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/watasei/n/nf30c5a3cd82d",
+    "https://note.com/daikidomon/n/n238268ba8967"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Braincube",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Braincube",
+   "results": [
+    "https://www.linkedin.com/company/braincubefr",
+    "https://in.linkedin.com/company/braincubefr",
+    "https://www.linkedin.com/company/braincube",
+    "https://in.linkedin.com/company/braincube-solutions-pvt-ltd",
+    "https://cy.linkedin.com/company/brain-cube-communications",
+    "https://fr.linkedin.com/in/laurentlaporte/en",
+    "https://fr.linkedin.com/in/laurentlaporte"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Braincube",
+   "results": [
+    "https://www.facebook.com/braincube.manufacturing.intelligence/",
+    "https://www.facebook.com/braincubeamericas/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/profile.php/?id=61594887835961",
+    "https://www.facebook.com/braincubeinc/",
+    "https://www.facebook.com/braincubesoluions/",
+    "https://www.facebook.com/BrainCubeServices/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Braincube note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://braincube.com/",
+    "https://www.cbinsights.com/company/ip-leanware/people",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/claudeceo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Braincube X 投稿",
+   "results": [
+    "https://braincube.com/",
+    "https://braincubefederation.federation.mybraincube.com/",
+    "https://help.mybraincube.com/hc/en-us/articles/46963731330193-MANUAL-UPLOADING",
+    "https://www.cxgn.cn/braincube",
+    "https://help.mybraincube.com/hc/en-us/articles/46963675178513-MANUAL-UPLOADING",
+    "https://us.mybraincube.com/",
+    "https://zhuanlan.zhihu.com/p/616282358"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部31頁・検索12回）"
+ }
+}

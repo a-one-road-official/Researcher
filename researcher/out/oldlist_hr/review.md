@@ -3211,6 +3211,14 @@
 - 「Zeon starts building bio-butadiene demo plant in Japan」（https://www.yushengmax.com/carboscreen-sensor-monitoring-for-complex-carbon-fibre-production.html）
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/news/carboscreen-project-to-develop-multimodal-sensor-based-monitoring-of-carbon-fiber-production-process）
 
+## CET KOMPOZIT（）
+- 「【日本人だけがハマる】コレ知らないと英語は聞こえないまま...英会話教室は教えないリスニングの仕組み」（https://www.youtube.com/watch?v=cSFCsTRP7Gs）
+
+## COMPOSITEC（https://www.compositec.net/）
+- 「Japan Composite Co., Ltd.」（https://www.j-comp.co.jp/en/）
+- 「Japan Composite's products are used for」（https://www.j-comp.co.jp/en/）
+- 「Japan Composite Co., Ltd. – Japan Composite Co., Ltd. – Japan composites…」（https://matdatabase.com/suppliers/japan-composite-co-ltd/）
+
 ## COMPOSYST GMBH（https://www.composyst.com/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=RRCTf5jTu_c）
 
@@ -3232,6 +3240,9 @@
 
 ## EMIL FREI（https://www.emilfrei.com/）
 - 「Japan New Energy and Industrial Technology Development Organizat ion」（https://windenergy.co.jp/ieawindseminar/12th_slide/Task46_%E7%94%B0%E4%B8%AD%E6%A7%98.pdf）
+
+## EURO-COMPOSITES（https://www.euro-composites.com/）
+- 「Japanese: ハニカム・コア（ユーロ・コンポジッツ）」（https://www.irisu.jp/%E3%83%8F%E3%83%8B%E3%82%AB%E3%83%A0%E3%82%B3%E3%82%A2%E3%83%A6%E3%83%BC%E3%83%AD%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%84）
 
 ## FIBRECOAT（https://www.fibrecoat.com/）
 - 「When partnering with international startups, the biggest challenge is rarely discovering new technologies. The real challenge is determining whether both the technology and the company behind it are the right fit for the Japanese market—before your competitors do.」（https://www.start2.group/customer-stories/fibrecoat-accelerating-market-entry-into-japan-how-early-access-reduced-risk-and-accelerated-market-entry）
@@ -3542,6 +3553,11 @@
 - 「Alex Kerr (born June 16, 1952) is an American Japanologist, author, and cultural preservationist focused on traditional」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
 - 「, he pursued studies in Japanese at」（https://grokipedia.com/page/Alex_Kerr_(Japanologist)）
 
+## Aizon（https://aizon.ai/）
+- 「日本語ドキュメントの整備が追いついておらず、調査に時間を要します」（https://my-best.ai/ai-tools/aizon/）
+- 「AIツールの情報を、日本のユーザーに向けて紹介しませんか」（https://my-best.ai/ai-tools/aizon/）
+- 「【解説】Geminiの11月の更新11項目、日本で使える機能と使えない機能を仕分ける」（https://innovatopia.jp/ai/ai-news/11510/）
+
 ## 1Mind（https://www.1mind.com）
 - 「Annie traveled further than a website widget, too. Birdsall has taken her on the road, presenting her in Japanese at Alteryx on Tour: Tokyo, and Adam appeared live on-site at Alteryx Inspire, answering attendee questions in front of customers.」（https://www.1mind.com/case-study/alteryx）
 - 「なんと、マーケティングテック業界でその名を轟かせた6senseの創業者、アマンダ・カーロー（Amanda Kahlow）氏が、全く新しいAIスタートアップ「1mind（ワンマインド）」を立ち上げ、その資金調達で3000万ドル（日本円で約45億円！）という巨額の資金を集めたことが発表されました」（https://note.com/2wd/n/ndc6af0813280）
@@ -3588,6 +3604,11 @@
 
 ## Chia Lern CO. LTD（https://www.chialern.com/）
 - 「We not only supply local buyer, our product sale to all over the world like Northeast Asia (Korea, Japan), Europe (France, Germany, and Netherland,Italy),Middle Asia (Turkey),Australia,Israel,India, Thailand, Singapore, Malaysia.」（https://www.chialern.com/）
+
+## CMZ（https://my.cmz.com/）
+- 「静脈内注射に際しては、本剤1g（力価）当たり、日本薬局方注射用水、日本薬局方生理食塩液または日本薬局方ブドウ糖注射液10mLに溶解し、緩徐に投与する」（https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059989）
+- 「1g（力価）キット×10［溶解液：日本薬局方 生理食塩液100mL、プラスチックバッグ］」（https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059989）
+- 「2g（力価）キット×10［溶解液：日本薬局方 生理食塩液100mL、プラスチックバッグ］」（https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059989）
 
 ## Dassault Systèmes SolidWorks Corporation（https://www.3ds.com/）
 - 「Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences Perfect Consumer Product and Perfect Product Staging. The 3DEXPERIENCE platform on the cloud allows ASICS to showcase less visible parts of its products to consumers so 」（https://www.3ds.com/）
@@ -3643,6 +3664,11 @@
 ## IMAO CLAMP（）
 - 「(Japan). IMAO’s Quarter Turn Fasteners are used on assembly fixtures for motor actuators.」（https://romheld.com.au/imao-quick-release-fastener-case-studies/）
 
+## KIRA（https://www.kira-learning.com/）
+- 「長島・大野・常松法律事務所（「NO&T」）は、本年1月より、Kira Systemsが提供するAI文書解析プラットフォームであるKiraを日本の大手法律事務所として初めて導入し、英文関連業務における利用を開始しましたので、以下のとおりお知らせいたします」（https://www.nagashima.com/topics/topic21760/）
+- 「日本アンチ・ドーピング規律パネルにおける規律パネル決定が公開されました（山内貴博弁護士）」（https://www.nagashima.com/topics/topic21760/）
+- 「しかしながら、日本語の契約書に対するネイティブレベルの対応は現時点では限定的と言わざるを得ません」（https://sparkpedia.net/tools/kira-systems）
+
 ## KISSsoft AG（https://www.kisssoft.com/）
 - 「グリーソンは、米国、ブラジル、ドイツ、スイス、インド、中国、日本に製造拠点を持ち、南北アメリカ、ヨーロッパ、アジア太平洋地域に販売およびサービス拠点を持っています」（https://www.gleason.com/jp/facts-and-news/news-room/kisssoft-launches-new-website）
 
@@ -3651,6 +3677,9 @@
 - 「kitagawa 上海北川铁社贸易有限公司 日本 卡盘 数控分度盘」（https://www.kitagawa.com.cn/）
 - 「Fuchu, Hiroshima, Japan」（https://www.kitagawa.com.cn/）
 
+## L.K. MACHINERY（https://lkmachinery.co.in/）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=S8crtwvW6UQ）
+
 ## LX Cutting Machine（）
 - 「Case Study: Elevating Japanese Tube Processing Precision with the LX-GL70-5 Laser Tube Cutting Machine」（https://www.lxcuttingmachine.com/industrial-equipment/case-study:-elevating-japanese-tube-processing-precision-with-the-lx-gl70-5-laser-tube-cutting-machine.html）
 - 「In the highly competitive metal processing industry, Japanese manufacturers are globally renowned for their strict adherence to quality, precision, and efficiency. When a leading Japanese tube processing company needed to upgrade their manufacturing line to meet rigorous production standards, they t」（https://www.lxcuttingmachine.com/industrial-equipment/case-study:-elevating-japanese-tube-processing-precision-with-the-lx-gl70-5-laser-tube-cutting-machine.html）
@@ -3658,6 +3687,11 @@
 
 ## LZK CNC MACHINE TOOL(ANHUI) MANUFACTURING CO.,LTD.（https://www.lzkchina.com/）
 - 「North America, South America, Europe, Southeast Asia/ Mideast, Africa, East Asia(Japan/ South Korea), Australia, Domestic, South Asia」（https://shearing-machine.en.made-in-china.com/company-LZK-CNC-Machine-Tool-Anhui-Manufacturing-Co-Ltd-.html）
+
+## PASS（https://pass.securly.com/）
+- 「Web販売サービスでは、日本円で決済されます」（https://japanrailpass.net/purchase/price/）
+- 「日本国外の現地通貨における実勢価格は、引換証発行時のBSR(銀行売値)等により換算されます」（https://japanrailpass.net/purchase/price/）
+- 「日本へ来る前に下記の提携オフィスで引換証をお求めください」（https://japanrailpass.net/purchase/overseas/）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

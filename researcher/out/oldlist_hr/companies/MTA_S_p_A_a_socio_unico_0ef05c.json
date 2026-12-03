@@ -1,0 +1,450 @@
+{
+ "name": "MTA S.p.A. a socio unico",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T03:32:06.012711+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "MTA S.p.A. a socio unico Temsilci Firma — Company Profile — MTA S.p.A. a socio unico Temsilci Firma in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/mta-s-p-a-a-socio-unico-temsilci-firma",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mta.it/en/home",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mta-it.com/eng/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mta-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mta-it.com/spa/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%BF%E3%82%BF%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B7%E3%82%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Visa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mta-it.com/eng/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mta.it/en/about-mta",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/mta-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mta-it.com/spa/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mta-mea.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mta-it.com/eng/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dedicated.world/case-study-cloud-edi-il-caso-mta-spa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mta.it/en/about-mta",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-partners?view=o365-worldwide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/microsoft-partner-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/mta-spa-profile_b5cc1ff8f42e0a40",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/mta-spa/347927929",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mta.it/en/about-mta",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/mta-spa-profile_b5c885f7f42e3582",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MTA S.p.A. a socio unico",
+   "results": [
+    "https://www.mta-it.com/eng/",
+    "https://www.mta-it.com/spa/",
+    "https://www.ufficiocamerale.it/5166/mta-spa",
+    "https://kimuretir.com/en/company/mta-s-p-a-a-socio-unico-temsilci-firma",
+    "https://www.aziende.it/mta-s-p-a",
+    "https://www.mta.it/en/home",
+    "https://www.maktekfuari.com/en/brand/mta-spa-a-socio-unico"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MTA S.p.A. a socio unico",
+   "results": [
+    "https://www.mta-it.com/spa/",
+    "https://www.mta-it.com/eng/",
+    "https://www.mta.it/en/about-mta",
+    "https://italy.globaldatabase.com/company/mta-s-p-a",
+    "https://www.mta.it/en/home",
+    "https://www.verif.com/en/company/MTA-SPA-68d9c8eb1299230338a06831/",
+    "https://italy.globaldatabase.com/company/m-t-a-societa-per-azioni-in-sigla-m-t-a-s-p-a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico 株式会社",
+   "results": [
+    "https://www.mta.it/en/about-mta",
+    "https://www.mta.it/en/home",
+    "https://www.mta-it.com/eng/",
+    "https://www.mta-it.com/eng/azienda_qualita.php",
+    "https://kimuretir.com/en/company/mta-s-p-a-a-socio-unico-temsilci-firma",
+    "https://jp.linkedin.com/company/mta-s-p-a-",
+    "https://mta-corp.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＴＡ　Ｓ．ｐ．Ａ．　ａ　ｓｏｃｉｏ　ｕｎｉｃｏ",
+   "results": [
+    "https://www.mta-it.com/eng/",
+    "https://www.mta-it.com/spa/",
+    "https://www.mta.it/en/home",
+    "https://www.mta.it/home",
+    "https://www.verif.com/en/company/MTA-SPA-68d9c8eb1299230338a06831/",
+    "https://www.directindustry.com/soc/mta-spa-16200.html",
+    "https://www.ufficiocamerale.it/5166/mta-spa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTAS.p.A.asociounico",
+   "results": [
+    "https://mtarp.es/",
+    "https://www.mta.it/catalogo",
+    "https://lmaspa.com/who-we-are/",
+    "https://multitheftauto.com/",
+    "https://www.mta.it/about-mta",
+    "https://www.mta-it.com/ita/",
+    "https://mtasa.com/download/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MTA S.p.A. a socio unico 日本",
+   "results": [
+    "https://www.mta-it.com/spa/",
+    "https://www.mta-it.com/eng/",
+    "https://www.mta.it/en/home",
+    "https://jp.linkedin.com/company/mta-s-p-a-",
+    "https://www.mta.it/en/about-mta",
+    "https://www.linkedin.com/company/mta-s-p-a-/?originalSubdomain=it",
+    "https://www.maktekfuari.com/en/brand/mta-spa-a-socio-unico"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico K.K.",
+   "results": [
+    "https://www.mta-it.com/eng/",
+    "https://www.mta-it.com/spa/",
+    "https://www.mta.it/en/home",
+    "https://www.mta.it/en/about-mta",
+    "https://www.ufficiocamerale.it/5166/mta-spa",
+    "https://kimuretir.com/en/company/mta-s-p-a-a-socio-unico-temsilci-firma",
+    "https://www.maktekfuari.com/en/brand/mta-spa-a-socio-unico"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico 日本 導入",
+   "results": [
+    "https://www.mta.it/en/home",
+    "https://www.mta-it.com/eng/",
+    "https://jp.linkedin.com/company/mta-s-p-a-",
+    "https://www.mta-it.com/spa/",
+    "https://www.mta.it/en/about-mta",
+    "https://mta-tokyo.jp/corporation/",
+    "https://www.linkedin.com/company/mta-s-p-a-"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/Visa",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.houjin-bangou.nta.go.jp/en/setsumei/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.mckinsey.com/jp/our-people"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico Japan",
+   "results": [
+    "https://www.mta-it.com/eng/",
+    "https://www.mta.it/en/about-mta",
+    "https://jp.linkedin.com/company/mta-s-p-a-",
+    "https://www.mta-it.com/spa/",
+    "https://kimuretir.com/en/company/mta-s-p-a-a-socio-unico-temsilci-firma",
+    "http://mtstce.com/en/company/mta_about_us.html",
+    "https://www.mta.it/en/home"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico manufacturing customer case study",
+   "results": [
+    "https://mta-mea.com/case-studies/",
+    "https://www.mta-it.com/eng/",
+    "https://www.dedicated.world/case-study-cloud-edi-il-caso-mta-spa/",
+    "https://www.mta.it/en/about-mta",
+    "https://www.mta-it.com/spa/",
+    "https://www.linkedin.com/posts/tommaso-rancati-29197bb6_case-study-mta-activity-6859397617281982464-4J_K",
+    "https://www.mta.it/en/home"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico white label OR reseller OR partner program",
+   "results": [
+    "https://learn.microsoft.com/en-us/microsoft-365/commerce/manage-partners?view=o365-worldwide",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/microsoft-partner-agreement",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.google.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/mta-spa-profile_b5cc1ff8f42e0a40",
+    "https://www.zoominfo.com/c/mta-spa/347927929",
+    "https://www.mta.it/en/about-mta",
+    "https://rocketreach.co/mta-spa-profile_b5c885f7f42e3582",
+    "https://compworth.com/company/mta-itcom",
+    "https://pitchbook.com/profiles/company/299349-64",
+    "https://www.thecompanycheck.com/company/b/mta/u9rczjv4kqj1zia63"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MTA S.p.A. a socio unico",
+   "results": [
+    "https://note.com/truly_marc/all",
+    "https://note.com/tag/オーストラリア旅行",
+    "https://note.com/antlers_official/n/n0468d93d6eb5",
+    "https://note.com/semi_shigure_60/n/na7017fe2f73a",
+    "https://note.com/dprk_football/n/n02259182d2d2",
+    "https://note.com/suthio/n/ne71102b2cb7f",
+    "https://note.com/npaka/n/n99672f845acb"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MTA S.p.A. a socio unico",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com MTA S.p.A. a socio unico",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com MTA S.p.A. a socio unico",
+   "results": [
+    "https://www.facebook.com/ilsociounicopage/",
+    "https://www.facebook.com/MTA-SpA-605552879467326/",
+    "https://www.facebook.com/MTA-SpA-518855858208181/",
+    "https://www.facebook.com/MTA-spa-103424166110814/",
+    "https://www.facebook.com/MTA.GROUP/",
+    "https://www.facebook.com/MTA-Spa-108884827249368/",
+    "https://business.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico note 社長",
+   "results": [
+    "https://rocketreach.co/mta-spa-management_b5cc1ff8f42e0a40",
+    "https://www.mta.it/en/about-mta",
+    "https://www.mta.it/en/home",
+    "https://www.mta-it.com/spa/",
+    "https://craft.co/mta-s-p-a/executives",
+    "https://www.verif.com/en/company/MTA-SPA-68d9c8eb1299230338a06831/",
+    "https://www.mta-it.com/eng/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MTA S.p.A. a socio unico X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Multi_Theft_Auto",
+    "https://www.mta-it.com/eng/",
+    "https://www.mta.it/en/home",
+    "https://www.mta.it/en/press-release",
+    "https://www.linkedin.com/company/mta-s-p-a-",
+    "https://www.mta-it.com/eng/azienda_qualita.php",
+    "https://www.maktekfuari.com/en/brand/mta-spa-a-socio-unico"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

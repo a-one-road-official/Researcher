@@ -8,9 +8,275 @@
  ],
  "context": "失敗・落とし穴",
  "kind": "market",
- "researched_at": "2026-12-01T11:14:38.463560+00:00",
+ "researched_at": "2026-12-03T02:49:47.500467+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "See the ARM guidance paper “Addressing Nonresponse and Nonresponse Bias Issues In",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "See the ARM guidance paper Addressing Nonresponse and Nonresponse Bias Issues in",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "guideline requires a nonresponse bias analysis be conducted for surveys with a URR of",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "percent) and still produce biased estimates (Peytcheva and Groves, 2009) , particularly if",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Where RNˆ is the unbiased estimate of the frame population obtained from R respondents",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "used in the URR and Nˆ is an unbiased estimate of the frame population siz e during the",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "where RXˆ is the unbiased estimate obtained from units that responded to the survey with",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates.",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Risk of Nonresponse Bias. Public Opinion Quarterly, 76 (3), pp. 555-575.",
+    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Miriam Rosenthal, and Justin Z. Smith in the cited nonresponse bias studies. This report is released to inform",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "collection, data review), or of the potential level of nonresponse bias (Peytcheva and",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Both numerator and denominator cases are weighted by “unbiased” weights, which",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "extracted from a larger cited nonresponse bias analysis study. Both studies were mandated",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "context of a nonresponse bias analysis study.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Many programs will also conduct nonresponse bias analyses, which at a minimum",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates. Journal",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Rosenthal, M. and Davie, J. (2008). Nonresponse Bias Analysis for the Quarterly Services",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Smith, J.Z. and Thompson, K.J. (2009). Nonresponse Bias Study for the Annual Capital",
+    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "突き合わせ・推定": [
+   {
+    "quote": "The total quantity response rate (TQRR) is defined as the percentage of the estimated",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "item-level indicator of the “quality” of each estimate. In contrast to the URR, these weighted",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the TQRR for a particular estimate, it is necessary to determine the source of the final tabulated",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "An estimate with a coefficient of variation (CV) greater than 30 percent, with a total quantity",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "suppressed from publication, unless the estimate has consistently been published for prior",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "years and the CV and TQRR are acceptably close to the thresholds. A suppressed estimate and",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "quantity response rate or the total quantity response rate for surveys that primarily estimate dollar",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "estimate the response rate and the size of the survey population.1 Job team analysts and staff",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "1 On the basis of such information, the estimate of the population size and nonresponse may then be adjusted",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "E = estimated proportion of cases of unknown eligibility that are eligible",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "noncontacts may provide a satisfactory estimate of the percentage of out-of-scope elements.",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "of elements that can be expected to be out of scope. The basis for the estimate should be",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "explicitly stated and detailed. It may consist of either separate estimates for the subcomponents",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "basis of all estimates should be indicated.",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the estimates the survey makes.7 For example, if the survey is to estimate the total dollar",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "large dollar volume of such loans is more important to the quality of the estimate than",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A Quantity Response Rate (QRR) for a survey item t reflects the proportion of the estimated",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "uses special studies that follow-up the unknown cases to estimate eligibility status in similar studies. A",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "The total quantity response rate (TQRR) is defined as the percentage of the estimated",
     "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
@@ -386,6 +652,54 @@
   ],
   "手順・やり方": [
    {
+    "quote": "staff members must consult with an appropriate staff member in Applied Research and Methods",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "for which data are not collected from every item surveyed. The paper discusses how to calculate",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "with staff from Applied Research and Methods (ARM) or other specialists to consider potential",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "from ARM typically consider the options and their implications and jointly decide how to define",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and identify out-of-scope elements. Steps such as the following are typically taken to identify the",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "cases this information might be included in the report’s objectives, scope, and methodology",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The report should describe the steps that were taken to evaluate the response rate and the risk of",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
     "quote": "demonstrate how to use these metrics to understand and monitor the response process via",
     "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
     "pass": 3,
@@ -662,116 +976,6 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "失敗・落とし穴": [
-   {
-    "quote": "guideline requires a nonresponse bias analysis be conducted for surveys with a URR of",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "percent) and still produce biased estimates (Peytcheva and Groves, 2009) , particularly if",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Where RNˆ is the unbiased estimate of the frame population obtained from R respondents",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "used in the URR and Nˆ is an unbiased estimate of the frame population siz e during the",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "where RXˆ is the unbiased estimate obtained from units that responded to the survey with",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates.",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Risk of Nonresponse Bias. Public Opinion Quarterly, 76 (3), pp. 555-575.",
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Miriam Rosenthal, and Justin Z. Smith in the cited nonresponse bias studies. This report is released to inform",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "collection, data review), or of the potential level of nonresponse bias (Peytcheva and",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Both numerator and denominator cases are weighted by “unbiased” weights, which",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "extracted from a larger cited nonresponse bias analysis study. Both studies were mandated",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "context of a nonresponse bias analysis study.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Many programs will also conduct nonresponse bias analyses, which at a minimum",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Demographic Subgroups as Evidence of Nonresponse Bias in Survey Estimates. Journal",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Rosenthal, M. and Davie, J. (2008). Nonresponse Bias Analysis for the Quarterly Services",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Smith, J.Z. and Thompson, K.J. (2009). Nonresponse Bias Study for the Annual Capital",
-    "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "times of the year , which makes them less likely to respond . Other factors such as filing",
@@ -805,6 +1009,126 @@
    }
   ],
   "実例": [
+   {
+    "quote": "constructed units. Examples of survey units for different economic programs include",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "or other entity type. For example, a large, diverse company in a company-based collection may",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A tabulation unit houses the data used for estimation (or tabulation, in the case of a census).",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "reporting unit operates. In this case, the tabulation unit represents a portion of a survey unit.",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For example, an annual program might collect data on the prior year’s business activity; the",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "acceptability, and reporting and documenting response rates. Examples are provided for Tables",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A “usable response” may mean different things in different survey applications. For example,",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "only partially completed questionnaires. For example, criteria might be: more than half of all",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The survey process itself can also help identify out-of-scope elements. For example, we may",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "example, if membership in the survey population depends on the operation of a business at a",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "cases this information might be included in the report’s objectives, scope, and methodology",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "example, response rates could be reported by strata in separate columns if they differ",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For calculating survey response rates, survey cases can be divided into four main groups:",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2. eligible cases that are not interviewed (nonrespondents),",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3. cases of unknown eligibility, and",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "4. cases that are not eligible.",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "E = estimated proportion of cases of unknown eligibility that are eligible",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "(refusal and break-off plus noncontacts plus others) plus all cases of unknown eligibility",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "share of eligible cases that make up the unknown cases, and one should not select a proportion",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "constructed units. Examples of survey units for different economic programs include",
     "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
@@ -1141,79 +1465,124 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kento_kuroha/n/n8dbc403601d5",
+    "url": "https://note.com/humble_crane7701/n/n917c11401561",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/yuru_business/n/n66bb9ee0b867",
+    "url": "https://note.com/uchita_success/n/nfc53d1ef5f81",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/mmchari_ikihsoy1/n/n088a736dd60c",
+    "url": "https://note.com/reading_monkey/n/n4ceeb562d9dd",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/momoen_de/n/n5cf5f4bcf9fd",
+    "url": "https://note.com/kagawatomo/n/n509e3f985875",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/dynatajp/n/n0f5b20f7fcea",
+    "url": "https://note.com/super_camel626/n/n86233583bb09",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kamokita/n/n53f133d1e585",
+    "url": "https://note.com/kagawatomo/n/ndd5d58104076",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0102.pdf",
+    "url": "https://www.soumu.go.jp/main_content/000626568.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000837057.pdf",
+    "url": "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/qiqumo/n/nbd0bd5fb4f54",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medallia.com/ja/blog/how-to-boost-survey-response-rates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://eclect.co.jp/service/surveypal/function_list/questionnaire/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/content/12200000/000525973.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://formlova.com/ja/blog/survey-response-rate-guide",
+    "url": "https://www.synergy-marketing.co.jp/blog/research/survey-return-rate/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.dm-insight.jp/column/survey4/",
+    "url": "https://www.intage.co.jp/gallery/research-kotsu-4/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://omtl.sec.tsukuba.ac.jp/content/uploads/2024/12/stakeholder-company-r5.pdf",
+    "url": "https://www.marketing-literacy.org/blog/key-points-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sairu.co.jp/method/17428/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tayori.com/blog/how-to-make-survey/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zenkyo.or.jp/chosa/docs/houkoku_2021-3.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://freeasy24.research-plus.net/blog/survey-response-rate",
+    "url": "https://www.bousai.go.jp/kyoiku/kigyou/pdf/chosa_240424.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://lifestyle.assist-all.co.jp/survey-analysis-visualization-report-guide/",
+    "url": "https://www.meti.go.jp/policy/economy/keiei_innovation/keizaihousei/corporategovernance/R5_itakuhoukokusho.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
-    "url": "https://www.questionpro.com/blog/ja/%E3%82%A2%E3%83%B3%E3%82%B1%E3%83%BC%E3%83%88%E3%81%AE%E5%9B%9E%E7%AD%94%E7%8E%87%EF%BC%9A%E3%82%A2%E3%83%B3%E3%82%B1%E3%83%BC%E3%83%88%E5%9B%9E%E7%AD%94%E7%8E%87%E3%81%A8%E3%81%AF%E4%BD%95%E3%81%8B/",
+    "url": "https://www.maff.go.jp/j/shokusan/ryutu/attach/pdf/R2kekka-17.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.super.or.jp/wp/wp-content/uploads/2018/02/hakusho2018-0304.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/dstart/case/pdf/r5/r5_case.pdf",
+    "status": "ok",
+    "method": "pdf"
    },
    {
     "url": "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
@@ -1221,29 +1590,29 @@
     "method": "pdf"
    },
    {
-    "url": "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www2.census.gov/programs-surveys/arts/technical-documentation/methodology/2019/arts_response_rates.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/289815340_Response_Rates_in_Business_Surveys_Going_Beyond_the_Usual_Performance_Measure",
+    "url": "https://www.bls.gov/osmr/response-rates/",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.census.gov/fedcasic/fc2015/ppt/20_fink.pdf",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://unstats.un.org/unsd/methods/statorg/Workshops/Yangon/Session4_Surveys_Cornish_Paper.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://aapor.org/response-rates/",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -1251,269 +1620,579 @@
   {
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） site:note.com",
    "results": [
-    "https://note.com/kento_kuroha/n/n8dbc403601d5",
-    "https://note.com/yuru_business/n/n66bb9ee0b867",
-    "https://note.com/mmchari_ikihsoy1/n/n088a736dd60c",
-    "https://note.com/momoen_de/n/n5cf5f4bcf9fd",
-    "https://note.com/dynatajp/n/n0f5b20f7fcea",
-    "https://note.com/kamokita/n/n53f133d1e585",
-    "https://note.com/qiqumo/n/nd35414838fc1"
+    "https://note.com/humble_crane7701/n/n917c11401561",
+    "https://note.com/uchita_success/n/nfc53d1ef5f81",
+    "https://note.com/reading_monkey/n/n4ceeb562d9dd",
+    "https://note.com/kagawatomo/n/n509e3f985875",
+    "https://note.com/super_camel626/n/n86233583bb09",
+    "https://note.com/kagawatomo/n/ndd5d58104076",
+    "https://note.com/watasato_11oq/n/na39391b8ecbe",
+    "https://note.com/kagawatomo/n/n6b59f02f6c38",
+    "https://note.com/bizgram/n/n9a587c22ec50",
+    "https://note.com/kagawatomo/n/nab03732233e5"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） note",
    "results": [
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0102.pdf",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://formlova.com/ja/blog/survey-response-rate-guide",
-    "https://www.dm-insight.jp/column/survey4/",
-    "https://omtl.sec.tsukuba.ac.jp/content/uploads/2024/12/stakeholder-company-r5.pdf",
-    "https://www.questionpro.com/blog/ja/アンケートの回答率：アンケート回答率とは何か/"
+    "https://www.soumu.go.jp/main_content/000626568.pdf",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://note.com/qiqumo/n/nbd0bd5fb4f54",
+    "https://www.medallia.com/ja/blog/how-to-boost-survey-response-rates/",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://eclect.co.jp/service/surveypal/function_list/questionnaire/",
+    "https://tayori.com/blog/survey-rate-tips/",
+    "https://www.synergy-marketing.co.jp/blog/research/survey-response-rate-point/",
+    "https://www.nier.go.jp/jissen/chosa/h23_handbook03_06.pdf",
+    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） やり方",
    "results": [
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0102.pdf",
-    "https://freeasy24.research-plus.net/blog/survey-response-rate",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://formlova.com/ja/blog/survey-response-rate-guide",
-    "https://www.dm-insight.jp/column/survey4/",
-    "https://lifestyle.assist-all.co.jp/survey-analysis-visualization-report-guide/"
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://www.mhlw.go.jp/content/12200000/000525973.pdf",
+    "https://www.synergy-marketing.co.jp/blog/research/survey-return-rate/",
+    "https://www.intage.co.jp/gallery/research-kotsu-4/",
+    "https://www.marketing-literacy.org/blog/key-points-research/",
+    "https://sairu.co.jp/method/17428/",
+    "https://insight.rakuten.co.jp/knowledge/column/column029/",
+    "https://tayori.com/blog/how-to-make-survey/",
+    "https://www.rinya.maff.go.jp/j/sanson/attach/pdf/tamenteki_kako-65.pdf",
+    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） 事例",
    "results": [
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0102.pdf",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://formlova.com/ja/blog/survey-response-rate-guide",
-    "https://www.dm-insight.jp/column/survey4/",
-    "https://omtl.sec.tsukuba.ac.jp/content/uploads/2024/12/stakeholder-company-r5.pdf",
-    "https://www.questionpro.com/blog/ja/アンケートの回答率：アンケート回答率とは何か/"
+    "https://www.soumu.go.jp/main_content/000626568.pdf",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://www.mhlw.go.jp/content/12200000/000525973.pdf",
+    "https://www.zenkyo.or.jp/chosa/docs/houkoku_2021-3.pdf",
+    "https://www.bousai.go.jp/kyoiku/kigyou/pdf/chosa_240424.pdf",
+    "https://www.meti.go.jp/policy/economy/keiei_innovation/keizaihousei/corporategovernance/R5_itakuhoukokusho.pdf",
+    "https://www.maff.go.jp/j/shokusan/ryutu/attach/pdf/R2kekka-17.pdf",
+    "https://www.super.or.jp/wp/wp-content/uploads/2018/02/hakusho2018-0304.pdf",
+    "https://www.stat.go.jp/dstart/case/pdf/r5/r5_case.pdf",
+    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "business survey unit response rate vs quantity response rate imputation share large units",
    "results": [
     "https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf",
-    "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf",
-    "https://www2.census.gov/programs-surveys/arts/technical-documentation/methodology/2019/arts_response_rates.pdf",
-    "https://www.researchgate.net/publication/289815340_Response_Rates_in_Business_Surveys_Going_Beyond_the_Usual_Performance_Measure",
-    "https://www.census.gov/fedcasic/fc2015/ppt/20_fink.pdf",
-    "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
-    "https://www.census.gov/about/policies/quality/standards/appendixd3b.html"
+    "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
+    "https://www.bls.gov/osmr/response-rates/",
+    "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "https://unstats.un.org/unsd/methods/statorg/Workshops/Yangon/Session4_Surveys_Cornish_Paper.pdf",
+    "https://aapor.org/response-rates/",
+    "https://aspe.hhs.gov/sites/default/files/private/pdf/255531/Decliningresponserates.pdf",
+    "https://statspolicy.gov/assets/fcsm/files/docs/FCSM%20NRBA%20Report%20062623.pdf",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2384218/",
+    "https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:note.com 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）",
    "results": [
-    "https://note.com/kento_kuroha/n/n8dbc403601d5",
-    "https://note.com/momoen_de/n/n5cf5f4bcf9fd",
-    "https://note.com/mmchari_ikihsoy1/n/n088a736dd60c",
-    "https://note.com/yuru_business/n/n66bb9ee0b867",
-    "https://note.com/dynatajp/n/n0f5b20f7fcea",
-    "https://note.com/jolly_yucca1286/n/n381dfe9335ab",
-    "https://note.com/kaigo_mitsuketa/n/ndf6112693014"
+    "https://note.com/humble_crane7701/n/n917c11401561",
+    "https://note.com/aerotanz/n/n74b477a2a733",
+    "https://note.com/epolicy_actvst/n/nca89858e3caf",
+    "https://note.com/hirokimiyano/n/ndaf6aa1f25ec",
+    "https://note.com/chusanren_000/n/nff876fabbd66",
+    "https://note.com/aoyamacpa/n/n61ae30204e43",
+    "https://note.com/quick_koala7217/n/nb6a4b64883ae",
+    "https://note.com/yajirushi_works/n/n93360ad7b5b2",
+    "https://note.com/iqoys/n/n2eba1c790118",
+    "https://note.com/kabuya66/n/ndf57038ee494"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）",
    "results": [
-    "https://jf.x.com/images/media-preview/2088354974979756417",
-    "https://x.com/medical_assets_/article/2091192993516806192",
-    "https://x.com/Yomiuri_Online/status/2090724995693679075",
-    "https://x.com/prc_thinktank/article/2112372304302989385",
-    "https://x.com/Katsu_Kan/status/2093579070177268045",
-    "https://x.com/Sales_Onomatsu/status/2085886215220588561",
-    "https://x.com/maacchaan/status/2112306440492982673"
+    "https://x.com/dancehakase/article/2062140638658011472",
+    "https://x.com/TSR_NEWS/status/2125053045264502877",
+    "https://x.com/WorldBankTokyo",
+    "https://x.com/zakiryo1533/status/2082474221050232846",
+    "https://x.com/okayokay0214/status/2090236763600207922",
+    "https://x.com/2okutameo/status/2126515844822028674",
+    "https://x.com/luigi_jpn/article/2091082601054523816",
+    "https://x.com/kitaku_tokyo",
+    "https://x.com/speeda_ub",
+    "https://x.com/bluebank_inc"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）",
    "results": [
-    "https://jp.linkedin.com/pulse/boosting-response-rates-online-b2b-surveys-practical-nhffe?tl=ja",
-    "https://jp.linkedin.com/pulse/quality-over-quantity-rethinking-employee-survey-response-mark-bewick-xbzfe?tl=ja",
-    "https://www.linkedin.com/pulse/analysis-surge-patent-filings-potential-daisuke-muramatsu-idbdc",
-    "https://www.linkedin.com/jobs/senior-configuration-manager-jobs",
-    "https://jp.linkedin.com/pulse/how-design-online-survey-better-response-9qp7c?tl=ja",
-    "https://jp.linkedin.com/pulse/what-typical-employee-survey-response-rate-how-do-i-increase-bye?tl=ja",
-    "https://jp.linkedin.com/pulse/10-proven-tactics-increase-your-survey-response-rates-firstopinion-qplxc?tl=ja"
+    "https://www.linkedin.com/showcase/cdh-japan/",
+    "https://jp.linkedin.com/pulse/evolve-capital-partners-attends-iti-heres-what-we-saw-evolvecapital-zjnvc?tl=ja",
+    "https://www.linkedin.com/posts/raquel-villaca%C3%B1a-b229056_futureofwork-workrelationshipindex-aiunlocksourhumanpotential-activity-7515991131344711680--TMe",
+    "https://www.linkedin.com/in/takuya-katayama-35b04614",
+    "https://jp.linkedin.com/pulse/sustainable-procurement-scope-3-emissions-strategic-data-driven-jhmzf?tl=ja",
+    "https://jp.linkedin.com/pulse/ode-restraint-lessons-from-tim-cook-legacy-apple-aswath-damodaran-mz8bc?tl=ja",
+    "https://www.linkedin.com/posts/yuta-inada-73b6a8317_decarbontokyo2026-japancdrcoalition-cdr-activity-7528020787987959808-gCPQ",
+    "https://jp.linkedin.com/pulse/vc-jargon-technical-terms-chris-harvey?tl=ja",
+    "https://jp.linkedin.com/pulse/from-winged-pink-unicorns-exits-2021-banner-year-silvia-mah-phd-mba?tl=ja",
+    "https://jp.linkedin.com/in/takenori-miyamoto-836a758"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）",
    "results": [
-    "https://www.facebook.com/tochokoho/posts/回答はお済みですか令和8年経済センサス活動調査全国すべての事業所企業が対象ですご協力いただいた事業所の皆様ありがとうございました回答がお済みでない事業所は回答を/1344329904547037/",
-    "https://www.facebook.com/city.omura/photos/経済センサス-活動調査にご協力ください総務省経済産業省による全産業分野の経済活動を網羅的に把握するための調査です調査結果は行政の政策立案や民間企業の出店計画など/1373768644780240/",
-    "https://www.facebook.com/city.koka/posts/事業者向け令和８年経済センサス-活動調査の回答はお済みですか現在全国すべての事業所企業を対象とした令和８年経済センサス活動調査を実施していますまだ回答がお済みで/1310701484494869/",
-    "https://www.facebook.com/ginowancity.official/posts/重要経済センサス活動調査への回答はお済ですか現在全国のすべての企業事業所を対象に経済センサス活動調査を実施しています-̗̀まだ回答がお済みでない場合は下記回答期/1415415797299466/",
-    "https://www.facebook.com/mhlw.japan/posts/介護事業実態調査介護事業経営実態調査にご協力お願いしますこの調査は各サービス施設事業所の経営状況を把握するとともに次期介護保険制度の改正や介護報酬改定のための基/1400522838777772/",
-    "https://www.facebook.com/ginowancity.official/posts/重要経済センサス活動調査への回答はお済ですか現在全国のすべての企業事業所を対象に経済センサス活動調査を実施しています-̗̀まだ回答がお済みでない場合は下記回答期/1421085440065835/",
-    "https://www.facebook.com/AomoriPref.koho/posts/令和8年経済センサス活動調査がはじまります統計分析課昨年は国勢調査にご協力いただきありがとうございましたところで経済の国勢調査とも呼ばれている経済センサス活動調/1233720375615010/"
+    "https://www.facebook.com/tokyocci/videos/%EF%BC%92%E6%9C%88%E5%88%86%E6%97%A9%E6%9C%9F%E6%99%AF%E6%B0%97%E8%A6%B3%E6%B8%AC%E8%AA%BF%E6%9F%BBlobo%E8%AA%BF%E6%9F%BB%E5%85%AC%E8%A1%A8%E6%A5%AD%E6%B3%81di%E3%81%AF%E5%89%8D%E6%9C%88%E3%81%8B%E3%82%8911%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%AE168%E3%81%A8%E8%A8%AD%E5%82%99%E6%8A%95%E8%B3%87%E9%9C%80%E8%A6%81%E3%81%8C%E3%81%91%E3%82%93%E5%BC%95%E3%81%973%E3%81%8B%E6%9C%88%E3%81%B6%E3%82%8A%E3%81%AB%E6%94%B9%E5%96%84%E5%85%88%E8%A1%8C%E3%81%8D%E3%81%AF%E4%BB%8A%E6%9C%88%E3%81%8B%E3%82%8932%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E8%A6%8B%E8%BE%BC%E3%81%BF%E3%81%AE136%E3%81%A8/1974030980131262/",
+    "https://www.facebook.com/camarajaponesapy/posts/%E3%83%91%E3%83%A9%E3%82%B0%E3%82%A2%E3%82%A4%E3%81%A7%E4%BC%9A%E7%A4%BE%E8%A8%AD%E7%AB%8B%E3%81%8C%E6%80%A5%E5%A2%971%E6%97%A5%E5%B9%B3%E5%9D%8738%E7%A4%BE%E3%81%AB19%E6%9C%88%E3%81%AE%E8%A8%AD%E7%AB%8B%E4%BB%B6%E6%95%B0%E3%81%AF1%E4%B8%87356%E7%A4%BE%E5%89%8D%E5%B9%B4%E6%AF%9441%E5%A2%97abc-%E3%82%B3%E3%83%AD%E3%83%BC%E3%83%AB%E7%B4%99%E6%8A%84%E8%A8%B3-%E5%9B%BD%E5%AE%B6%E7%A8%8E%E5%8B%99%E6%AD%B3%E5%85%A5%E5%BA%81dnit%E3%81%AB%E3%82%88%E3%82%8B%E3%81%A82026%E5%B9%B41%E6%9C%88%E3%81%8B%E3%82%899%E6%9C%88/1585716950250068/",
+    "https://www.facebook.com/JBIC.Japan/posts/%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E3%81%AE%E6%B4%8B%E4%B8%8A%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB%E4%BA%8B%E6%A5%AD2%E4%BB%B6%E3%81%AB%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%B3%E3%82%B9-%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E6%94%BF%E5%BA%9C%E3%81%AF2030%E5%B9%B4%E3%81%AE%E7%B7%8F%E7%99%BA%E9%9B%BB%E9%9B%BB%E5%8A%9B%E9%87%8F%E3%81%AB%E5%8D%A0%E3%82%81%E3%82%8B%E5%86%8D%E7%94%9F%E5%8F%AF%E8%83%BD%E3%82%A8%E3%83%8D%E3%83%AB%E3%82%AE%E3%83%BC%E3%81%AE%E5%89%B2%E5%90%88%E3%82%92%E5%B0%91%E3%81%AA%E3%81%8F%E3%81%A8%E3%82%8240%E3%81%BE%E3%81%A7/701021492067282/",
+    "https://www.facebook.com/japan.marketing.academy/posts/%E7%AC%AC1%E5%9B%9E%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E4%BC%9A%E6%9D%B1%E4%BA%AC%E3%81%AE%E5%8F%82%E5%8A%A0%E5%8B%9F%E9%9B%86%E3%83%86%E3%83%BC%E3%83%9E%E6%97%A5%E6%9C%AC%E3%81%AE%E7%B9%8A%E7%B6%AD%E5%B7%A5%E6%A5%AD%E4%BC%81%E6%A5%AD%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%96%B0%E8%A3%BD%E5%93%81%E9%96%8B%E7%99%BA%E3%81%A8%E6%96%B0%E5%B8%82%E5%A0%B4%E9%96%8B%E6%8B%93%E3%81%AB%E8%A6%8B%E3%82%8B%E6%88%90%E9%95%B7%E6%88%A6%E7%95%A5-%E3%82%B3%E3%83%BC%E3%83%AB%E5%A4%A9%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B9%E3%83%91%E3%83%B3%E4%B9%85%E7%95%99%E7%B1%B3%E7%B5%A3%E3%82%92%E4%BE%8B%E3%81%AB/741981951290587/?locale=bs_BA",
+    "https://www.facebook.com/groups/634327701659823/posts/1678644783894771/",
+    "https://www.facebook.com/toshihito.kumagai/posts/%E4%BB%A4%E5%92%8C3%E5%B9%B4%E5%BA%A6%E4%BA%88%E7%AE%97%E6%A1%88%E3%81%AE%E6%A6%82%E8%AA%AC%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E6%96%B0%E5%B9%B4%E5%BA%A6%E4%BA%88%E7%AE%97%E6%A1%88%E3%82%92%E7%B7%A8%E6%88%90%E3%81%97%E3%81%A6%E3%81%AE%E8%B2%A1%E6%94%BF%E7%8A%B6%E6%B3%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%BE%E3%81%99%E6%A6%82%E8%A6%81%E3%81%A7%E3%82%82%E7%94%B3%E3%81%97%E4%B8%8A%E3%81%92%E3%81%9F%E3%81%A8%E3%81%8A%E3%82%8A%E3%82%B3%E3%83%AD%E3%83%8A%E7%A6%8D%E3%81%AB%E3%82%88%E3%82%8A%E7%A8%8E%E5%8F%8E%E3%81%8C%E5%A4%A7%E5%B9%85%E3%81%AB%E6%B8%9B%E5%B0%91%E3%81%97%E3%81%A9%E3%81%AE%E8%87%AA/3785726131496867/",
+    "https://www.facebook.com/ymogi/posts/%E5%A4%A7%E7%B5%B1%E9%A0%98%E3%81%8C21%E6%99%82%E9%96%93%E3%81%AE%E3%82%A8%E3%82%B3%E3%83%8E%E3%83%9F%E3%83%BC%E3%82%AF%E3%83%A9%E3%82%B9-%E5%9B%BD%E6%B0%91%E3%81%8C%E8%B2%A7%E3%81%97%E3%81%84%E3%81%AE%E3%81%AB%E6%94%BF%E5%BA%9C%E3%81%8C%E8%A3%95%E7%A6%8F%E3%81%A7%E3%81%82%E3%81%A3%E3%81%A6%E3%81%AF%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84/10247349776983985/",
+    "https://www.facebook.com/masaaki.kikuchi/",
+    "https://www.facebook.com/photo.php?fbid=1506260971644161&set=a.303466415256962&type=3",
+    "https://www.facebook.com/ymogi/posts/%E9%80%9F%E5%A0%B1%E3%82%A2%E3%83%A1%E3%83%AA%E3%82%AB%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B8%E3%83%BC%E5%B7%9E%E3%81%A7387kg853lb%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%9E%E3%82%B0%E3%83%AD%E3%81%8C%E9%87%A3%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E3%83%95%E3%82%A1%E3%82%A4%E3%83%88%E3%82%BF%E3%82%A4%E3%83%A050%E5%88%86%E3%83%AD%E3%83%83%E3%83%89%E3%81%AFmogi%E3%82%B9%E3%83%9A%E3%82%B7%E3%83%A3%E3%83%AB%E3%81%AEmonstertuna71%E3%81%A7%E3%81%99/10247372271266328/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） note 社長",
    "results": [
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0102.pdf",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.dm-insight.jp/column/survey4/",
-    "https://formlova.com/ja/blog/survey-response-rate-guide",
-    "https://omtl.sec.tsukuba.ac.jp/content/uploads/2024/12/stakeholder-company-r5.pdf",
-    "https://freeasy24.research-plus.net/blog/survey-response-rate"
+    "https://www.soumu.go.jp/main_content/000626568.pdf",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://note.com/dynatajp/n/n0f5b20f7fcea",
+    "https://tayori.com/blog/survey-rate-tips/",
+    "https://eclect.co.jp/service/surveypal/function_list/questionnaire/",
+    "https://www.tokyo-cci.or.jp/file.jsp?id=1204926",
+    "https://blog.hubspot.jp/service/questionnaire-collection-rate",
+    "https://www.nttcoms.com/service/mobileweb/column/20211117/",
+    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合） X 投稿",
    "results": [
-    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html",
-    "https://www.stat.go.jp/info/kenkyu/e-census/katsuken/pdf/2026kk0102.pdf",
-    "https://formlova.com/ja/blog/survey-response-rate-guide",
-    "https://www.soumu.go.jp/main_content/000837057.pdf",
-    "https://www.dm-insight.jp/column/survey4/",
-    "https://omtl.sec.tsukuba.ac.jp/content/uploads/2024/12/stakeholder-company-r5.pdf",
-    "https://lifestyle.assist-all.co.jp/survey-analysis-visualization-report-guide/"
+    "https://corp.neo-m.jp/column/marketing-research_151_enquete-response-rate-up",
+    "https://surveroid.jp/mr-journal/survey_design/nWDvw",
+    "https://webtan.impress.co.jp/e/2008/05/16/3080",
+    "https://www.nttcoms.com/service/mobileweb/column/20211117/",
+    "https://jp.surveymonkey.com/curiosity/how-many-people-do-i-need-to-take-my-survey/",
+    "https://tayori.com/blog/survey-rate-tips/",
+    "https://www.macromill.com/service/column/entry-080/",
+    "https://cc.cyber-u.ac.jp/column/10276/",
+    "https://www.jipdec.or.jp/archives/publications/J0004120.pdf",
+    "https://www.stat.go.jp/data/jigyou/gaiyou/1.html"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "business survey unit response rate vs quantity response rate imputation share large units site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/quality-over-quantity-rethinking-employee-survey-response-mark-bewick-xbzfe",
-    "https://www.linkedin.com/pulse/truth-survey-response-rates-robert-warpas-bxfzc/",
-    "https://www.linkedin.com/advice/0/what-best-way-calculate-response-rates-mail-surveys-skills-research-vsbpe",
-    "https://www.linkedin.com/pulse/nps-14-customer-survey-response-rates-statistical-14th-fitzgerald",
-    "https://www.linkedin.com/pulse/response-rates-key-successful-survey-project-aidan-stead-1f",
-    "https://www.linkedin.com/advice/0/how-can-you-calculate-response-rate-questionnaire",
-    "https://business.linkedin.com/sales-solutions/resources/improve-inmail-response-rates"
+    "https://www.linkedin.com/pulse/data-science-approaches-quality-from-raw-dataset-yair-rajwan-ms-dsc",
+    "https://www.linkedin.com/in/chen-yang-nyu",
+    "https://www.linkedin.com/in/ianwkennedy",
+    "https://www.linkedin.com/in/17s-sonnynguyen",
+    "https://www.linkedin.com/in/seth-carter-a84695146",
+    "https://www.linkedin.com/in/isabella-jiang-45a3b0283",
+    "https://www.linkedin.com/in/chamodh-kaveen-perera-2018159a",
+    "https://www.linkedin.com/in/hammed-olayinka-254886158",
+    "https://www.linkedin.com/in/harshal-amin",
+    "https://www.linkedin.com/in/alex-farach"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "See the ARM guidance paper “Addressing Nonresponse and Nonresponse Bias Issues In",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "See the ARM guidance paper Addressing Nonresponse and Nonresponse Bias Issues in",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "The total quantity response rate (TQRR) is defined as the percentage of the estimated",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "item-level indicator of the “quality” of each estimate. In contrast to the URR, these weighted",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "the TQRR for a particular estimate, it is necessary to determine the source of the final tabulated",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "An estimate with a coefficient of variation (CV) greater than 30 percent, with a total quantity",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "suppressed from publication, unless the estimate has consistently been published for prior",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "years and the CV and TQRR are acceptably close to the thresholds. A suppressed estimate and",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "response rates is that they can lead to biased estimates if survey respondents and nonrespondents",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "quantity response rate or the total quantity response rate for surveys that primarily estimate dollar",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "estimate the response rate and the size of the survey population.1 Job team analysts and staff",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "1 On the basis of such information, the estimate of the population size and nonresponse may then be adjusted",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "E = estimated proportion of cases of unknown eligibility that are eligible",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "noncontacts may provide a satisfactory estimate of the percentage of out-of-scope elements.",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "of elements that can be expected to be out of scope. The basis for the estimate should be",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "explicitly stated and detailed. It may consist of either separate estimates for the subcomponents",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "basis of all estimates should be indicated.",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "the estimates the survey makes.7 For example, if the survey is to estimate the total dollar",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "large dollar volume of such loans is more important to the quality of the estimate than",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A Quantity Response Rate (QRR) for a survey item t reflects the proportion of the estimated",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "uses special studies that follow-up the unknown cases to estimate eligibility status in similar studies. A",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "staff members must consult with an appropriate staff member in Applied Research and Methods",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "for which data are not collected from every item surveyed. The paper discusses how to calculate",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "with staff from Applied Research and Methods (ARM) or other specialists to consider potential",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "from ARM typically consider the options and their implications and jointly decide how to define",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "and identify out-of-scope elements. Steps such as the following are typically taken to identify the",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "cases this information might be included in the report’s objectives, scope, and methodology",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The report should describe the steps that were taken to evaluate the response rate and the risk of",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Surveys” for more information on how to report the results of nonresponse bias analyses and",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ],
   "実例": [
    {
     "quote": "constructed units. Examples of survey units for different economic programs include",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "or other entity type. For example, a large, diverse company in a company-based collection may",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "A tabulation unit houses the data used for estimation (or tabulation, in the case of a census).",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "reporting unit operates. In this case, the tabulation unit represents a portion of a survey unit.",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
    },
    {
     "quote": "For example, an annual program might collect data on the prior year’s business activity; the",
-    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf",
+    "url": "https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "acceptability, and reporting and documenting response rates. Examples are provided for Tables",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A “usable response” may mean different things in different survey applications. For example,",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "only partially completed questionnaires. For example, criteria might be: more than half of all",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The survey process itself can also help identify out-of-scope elements. For example, we may",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "example, if membership in the survey population depends on the operation of a business at a",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "cases this information might be included in the report’s objectives, scope, and methodology",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "example, response rates could be reported by strata in separate columns if they differ",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For calculating survey response rates, survey cases can be divided into four main groups:",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "2. eligible cases that are not interviewed (nonrespondents),",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "3. cases of unknown eligibility, and",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "4. cases that are not eligible.",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "E = estimated proportion of cases of unknown eligibility that are eligible",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "(refusal and break-off plus noncontacts plus others) plus all cases of unknown eligibility",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "share of eligible cases that make up the unknown cases, and one should not select a proportion",
+    "url": "https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-07T22:04:20.743611+00:00"
 }

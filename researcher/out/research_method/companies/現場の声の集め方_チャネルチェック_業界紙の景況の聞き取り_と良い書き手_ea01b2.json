@@ -8,8 +8,96 @@
  ],
  "context": "探し先・書き手",
  "kind": "market",
- "researched_at": "2026-12-01T12:04:30.635254+00:00",
+ "researched_at": "2026-12-03T03:00:04.301897+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "Finally, teams tie validated data back to their original research objective, for example: “65% of surveyed retailers report the target company’s new product is selling 22% faster than forecast, so we are adjusting our Q4 revenue estimate upward by 9%.”",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "interview is close to zero; it needs to be cross-checked",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "with other interviews or data streams ( “triangulation,”",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "provides “an estimate of how many respondents believe",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "External and Internal Triangulation",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2020). The precondition for this triangulation is that the",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In addition to the established triangulation of di ﬀerent",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "triangulation”—meaning the organized cross-checking of",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Semi-structured interviews typically last between 30 and 90 minutes. The key is balancing enough time for participants to elaborate while avoiding fatigue. If you have many questions, consider piloting the interview first to estimate timing.",
+    "url": "https://www.maxqda.com/research-guides/semi-structured-interviews",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Absolutely. MAXQDA allows integration of semi-structured interview data with other data, such as focus groups, open-ended survey responses, and field notes. Combining data sources enhances triangulation and deepens interpretation.",
+    "url": "https://www.maxqda.com/research-guides/semi-structured-interviews",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Advantages Primary source, direct participants ’/",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "chy levels (primary sources), in addition to outside experts",
+    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The remaining edge in fundamental equity research is increasingly a human one. Not the ability to build a better model, but the ability to have better conversations — with the people who sit one or two steps away from the company being analyzed and who have a ground-level view of what is actually happening that no quarterly filing captures.",
+    "url": "https://rosettistarr.com/case-studie/the-channel-check-framework-what-suppliers-know-that-analysts-dont/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Human intelligence from channel sources is most powerful when it can be reconciled against quantitative data that provides independent corroboration or challenge. Trade data — customs records, shipping databases, and import/export filings across relevant jurisdictions — provides exactly that corroboration for companies with significant physical product flows.",
+    "url": "https://rosettistarr.com/case-studie/the-channel-check-framework-what-suppliers-know-that-analysts-dont/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "puts forward concrete advice addressing this technique ’s inherent challenges of selecting experts, experts ’ personal biases, and the",
@@ -164,6 +252,48 @@
   ],
   "実例": [
    {
+    "quote": "Key Use Cases for Channel Checks",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Real-World Channel Check Example",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": Analysts use channel check data to adjust revenue and earnings forecasts for listed companies. For example, if 70% of a consumer goods brand’s retail partners report falling demand for its core product, analysts may revise their earnings per share (EPS) forecast downward ahead of the company’s official earnings release.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": Channel checks can reveal discrepancies between reported performance and actual business activity. For example, if a company reports 30% year-over-year sales growth but 80% of its distributors report flat or falling order volumes, it may be a red flag for accounting fraud.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Finally, teams tie validated data back to their original research objective, for example: “65% of surveyed retailers report the target company’s new product is selling 22% faster than forecast, so we are adjusting our Q4 revenue estimate upward by 9%.”",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": A small or unrepresentative sample of stakeholders can lead to incorrect conclusions. For example, interviewing only 2 distributors in a single region will not reflect national performance for a national brand.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": Stakeholders may have incentives to misrepresent data: for example, a distributor may underreport demand to negotiate lower wholesale prices, or overreport performance to appear more successful to their own leadership.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
     "quote": "cases where the number of observations is low. Experts can",
     "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
     "pass": 3,
@@ -309,6 +439,24 @@
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "Step-by-Step Channel Check Process",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Per standard industry protocols and regulatory guidance, the channel check process follows 5 structured steps:",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The Channel Check Framework: What Suppliers Know That Analysts Don't",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "“outside” experts, meaning those that make and those that analyze political decisions, into an integrated analytical framework. It",
     "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
@@ -555,241 +703,104 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "interview is close to zero; it needs to be cross-checked",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "with other interviews or data streams ( “triangulation,”",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "provides “an estimate of how many respondents believe",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "External and Internal Triangulation",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2020). The precondition for this triangulation is that the",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In addition to the established triangulation of di ﬀerent",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "triangulation”—meaning the organized cross-checking of",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Semi-structured interviews typically last between 30 and 90 minutes. The key is balancing enough time for participants to elaborate while avoiding fatigue. If you have many questions, consider piloting the interview first to estimate timing.",
-    "url": "https://www.maxqda.com/research-guides/semi-structured-interviews",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Absolutely. MAXQDA allows integration of semi-structured interview data with other data, such as focus groups, open-ended survey responses, and field notes. Combining data sources enhances triangulation and deepens interpretation.",
-    "url": "https://www.maxqda.com/research-guides/semi-structured-interviews",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Advantages Primary source, direct participants ’/",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "chy levels (primary sources), in addition to outside experts",
-    "url": "https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The remaining edge in fundamental equity research is increasingly a human one. Not the ability to build a better model, but the ability to have better conversations — with the people who sit one or two steps away from the company being analyzed and who have a ground-level view of what is actually happening that no quarterly filing captures.",
-    "url": "https://rosettistarr.com/case-studie/the-channel-check-framework-what-suppliers-know-that-analysts-dont/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Human intelligence from channel sources is most powerful when it can be reconciled against quantitative data that provides independent corroboration or challenge. Trade data — customs records, shipping databases, and import/export filings across relevant jurisdictions — provides exactly that corroboration for companies with significant physical product flows.",
-    "url": "https://rosettistarr.com/case-studie/the-channel-check-framework-what-suppliers-know-that-analysts-dont/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/writer_pr/n/n92273b287632",
+    "url": "https://note.com/ichihashi_log/n/nd3bb2b3ebabb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/bizgram/n/n5bde4d5402d1",
+    "url": "https://note.com/rapid_bee2314/n/nab24c27d099f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/yoshi_bpwire/n/n0e088f804db6",
+    "url": "https://note.com/ichihashi_log/n/n756f282dee08",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tck/n/n95812964bcbb",
+    "url": "https://note.com/takesato126/n/ne07de1c17597",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/konkon4192/n/nc04b0ed3a10f",
+    "url": "https://note.com/logi_navi/n/n7fbbc3ccacca",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://comemo.nikkei.com/n/na17ba34bcfb6?gs=0d4a3e7938ea00e684c6f3490e16f6f2",
+    "url": "https://note.com/startday0/n/nd35924ef93ea",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/engauge/n/n66bcbe9ff0e3",
+    "url": "https://biz.tunag.jp/article/55649",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://biz.moneyforward.com/work-efficiency/basic/1925/",
+    "url": "https://www.tonome.jp/blog/voice-of-employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://writing-interview.com/manufacturing-case-study-field-voice-writing-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://flares.jp/ja/columns/field-feedback-loop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.consulnote.com/articles/communication/organizational-listening/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ennea_kaizen/n/n1263ab78a20d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shoplworks.com/ja/blog-insight/field-voice-retail-operations-jun",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Channel_check",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ryanoconnellfinance.com/channel-checks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.formpl.us/blog/what-channel-bias-is-and-why-it-matters-in-surveys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1323316/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.investopedia.com/terms/c/channelcheck.asp",
     "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yassango2/n/n118c3762972c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.jp/n/n829b75337c24?cdr=1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kotobashira/n/nbae959782e98",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/r_kusakabe/n/n1ba39071d9e4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.toshibatec.co.jp/useful/rt/202304-dstopics01.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.kwm.co.jp/blog/customer-voice/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://biz.nikkan.co.jp/service/enq2.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://squareup.com/jp/ja/townsquare/how-to-collect-user-voice",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://architecture.co.jp/service/contents/customer-voice-collecting/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://spice-factory.co.jp/tips/voc-about/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.v-pr.net/prlab/know-how/btob-pr-cases/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pickupon.io/posts/text-mining-case-studies",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://manabe-lab.co.jp/executive-information-gathering/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.wowcom.co.jp/blog/datamarketing/how-to-get-customer-voice/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://yellba.co.jp/employee-voice/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ct-net.co.jp/cases/text-mining/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.manatal.com/blog/interviewer-bias",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.beapplied.com/blog/structured-interviews-how-to-data-proof-and-de-bias-interviewing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553626/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.kantar.com/inspiration/research-services/survey-bias-examples-pf",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.weareams.com/knowledge-base/deib/bias-in-recruitment/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.koji.so/docs/avoiding-bias-in-interviews",
-    "status": "ok",
     "method": "http"
    }
   ]
@@ -798,245 +809,271 @@
   {
    "query": "現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手 site:note.com",
    "results": [
-    "https://note.com/writer_pr/n/n92273b287632",
-    "https://note.com/bizgram/n/n5bde4d5402d1",
-    "https://note.com/yoshi_bpwire/n/n0e088f804db6",
-    "https://note.com/tck/n/n95812964bcbb",
-    "https://note.com/konkon4192/n/nc04b0ed3a10f",
-    "https://note.com/keisuke36/n/na17ba34bcfb6",
-    "https://note.com/lovebeer73/n/n5e4db3af73dd",
-    "https://biz.note.com/magazines",
-    "https://note.com/akyun/n/na053cc30ea33",
-    "https://note.com/kataokadesign/n/n6e055cc58efc"
+    "https://note.com/ichihashi_log/n/nd3bb2b3ebabb",
+    "https://note.com/rapid_bee2314/n/nab24c27d099f",
+    "https://note.com/ichihashi_log/n/n756f282dee08",
+    "https://note.com/takesato126/n/ne07de1c17597",
+    "https://note.com/logi_navi/n/n7fbbc3ccacca",
+    "https://note.com/startday0/n/nd35924ef93ea",
+    "https://note.com/gonchan_kanri/n/nc82c8fdcb93c"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手 note",
    "results": [
-    "https://note.com/engauge/n/n66bcbe9ff0e3",
-    "https://biz.moneyforward.com/work-efficiency/basic/1925/",
-    "https://note.com/yassango2/n/n118c3762972c",
-    "https://note.jp/n/n829b75337c24",
-    "https://note.com/kotobashira/n/nbae959782e98",
-    "https://note.com/r_kusakabe/n/n1ba39071d9e4",
-    "https://www.youtube.com/watch?v=1P75E9N-DOc",
-    "https://note.shiftinc.jp/n/n322f9a1e4e71",
-    "https://colaboad.jp/article/337/",
-    "https://www.whitepages.com/name/Elizabeth-S-Delk/Enigma-GA/Pg3b4N0xXY9"
+    "https://note.com/ichihashi_log/n/n756f282dee08",
+    "https://note.com/rapid_bee2314/n/nab24c27d099f",
+    "https://biz.tunag.jp/article/55649",
+    "https://www.tonome.jp/blog/voice-of-employees",
+    "https://writing-interview.com/manufacturing-case-study-field-voice-writing-guide/",
+    "https://flares.jp/columns/field-feedback-loop/",
+    "https://www.consulnote.com/articles/communication/organizational-listening/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手 やり方",
    "results": [
-    "https://www.toshibatec.co.jp/useful/rt/202304-dstopics01.html",
-    "https://www.kwm.co.jp/blog/customer-voice/",
-    "https://biz.moneyforward.com/work-efficiency/basic/1925/",
-    "https://biz.nikkan.co.jp/service/enq2.html",
-    "https://www.youtube.com/watch?v=tOLoisDAsA4",
-    "https://squareup.com/jp/ja/townsquare/how-to-collect-user-voice",
-    "https://architecture.co.jp/service/contents/customer-voice-collecting/",
-    "https://spice-factory.co.jp/tips/voc-about/",
-    "https://kyodonewsprwire.jp/corp/shioj/12539/",
-    "https://xhamster.com/"
+    "https://biz.tunag.jp/article/55649",
+    "https://www.tonome.jp/blog/voice-of-employees",
+    "https://flares.jp/columns/field-feedback-loop/",
+    "https://writing-interview.com/manufacturing-case-study-field-voice-writing-guide/",
+    "https://note.com/rapid_bee2314/n/nab24c27d099f",
+    "https://note.com/takesato126/n/ne07de1c17597",
+    "https://www.consulnote.com/articles/communication/organizational-listening/"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 18
+   "n_hits": 7
   },
   {
    "query": "現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手 事例",
    "results": [
-    "https://www.toshibatec.co.jp/useful/rt/202304-dstopics01.html",
-    "https://squareup.com/jp/ja/townsquare/how-to-collect-user-voice",
-    "https://www.v-pr.net/prlab/know-how/btob-pr-cases/",
-    "https://www.kwm.co.jp/blog/customer-voice/",
-    "https://pickupon.io/posts/text-mining-case-studies",
-    "https://manabe-lab.co.jp/executive-information-gathering/",
-    "https://www.wowcom.co.jp/blog/datamarketing/how-to-get-customer-voice/",
-    "https://yellba.co.jp/employee-voice/",
-    "https://www.ct-net.co.jp/cases/text-mining/",
-    "https://play.amazinggamesnetwork.com/amazingspider/?mssdk=true&msstart_sdk_init=eyJwYXJlbnRPcmlnaW4iOiJodHRwczovL3d3dy5tc24uY29tIiwiY2xpZW50SWQiOiIwM0M3OTNGRTA2OUI2RjJGMjU3RTg2QjUwNzMxNkVBQSIsImxvY2FsZSI6ImVuLXVzIiwiZW50cnlQb2ludElkIjoiIn0"
+    "https://biz.tunag.jp/article/55649",
+    "https://writing-interview.com/manufacturing-case-study-field-voice-writing-guide/",
+    "https://flares.jp/columns/field-feedback-loop/",
+    "https://www.tonome.jp/blog/voice-of-employees",
+    "https://note.com/rapid_bee2314/n/nab24c27d099f",
+    "https://note.com/ennea_kaizen/n/n1263ab78a20d",
+    "https://www.shoplworks.com/ja/blog-insight/field-voice-retail-operations-jun"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 33
+   "n_hits": 7
   },
   {
    "query": "channel checks methodology expert interviews structured questionnaire bias",
    "results": [
-    "https://www.manatal.com/blog/interviewer-bias",
-    "https://www.beapplied.com/blog/structured-interviews-how-to-data-proof-and-de-bias-interviewing",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553626/",
-    "https://www.kantar.com/inspiration/research-services/survey-bias-examples-pf",
-    "https://www.weareams.com/knowledge-base/deib/bias-in-recruitment/",
-    "https://www.koji.so/docs/avoiding-bias-in-interviews",
-    "https://glg.com/articles/how-to-effectively-interview-a-subject-matter-expert",
-    "https://www.enago.com/academy/research-interviews/",
-    "https://casrai.org/guides/interviewer-bias",
-    "https://en.wikipedia.org/wiki/YouTube_(YouTube_channel)"
+    "https://en.wikipedia.org/wiki/Channel_check",
+    "https://ryanoconnellfinance.com/channel-checks/",
+    "https://www.formpl.us/blog/what-channel-bias-is-and-why-it-matters-in-surveys",
+    "https://www.marketopia.org/blog/channel-check/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1323316/",
+    "https://www.investopedia.com/terms/c/channelcheck.asp",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553626/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 19
+   "n_hits": 7
   },
   {
    "query": "site:note.com 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手",
    "results": [
-    "https://m.timesofindia.com/sports/cricket/icc-cricket-world-cup-2019/teams/india",
-    "https://m.timesofindia.com/videos/chennai",
-    "https://m.timesofindia.com/videos/celebs",
-    "https://m.timesofindia.com/videos/movies/hindi",
-    "https://m.timesofindia.com/",
-    "https://m.timesofindia.com/city/bangalore",
-    "https://m.timesofindia.com/world/middle-east",
-    "https://m.timesofindia.com/business",
-    "https://m.timesofindia.com/world",
-    "https://m.timesofindia.com/india"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google"
-   ],
-   "n_hits": 20
-  },
-  {
-   "query": "site:x.com 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手",
-   "results": [
-    "https://es.aliexpress.com/w/wholesale-backpack-45x35x20.html",
-    "https://inbusiness.aliexpress.com/wholesale/50L-large-capacity-man-arymy-tactical-backpack-military-assault-bags-Outdoor-explorer-club-store.html",
-    "https://vi.aliexpress.com/item/1005013182982894.html",
-    "https://pt.aliexpress.com/w/wholesale-climbing-backpack-for-rope.html",
-    "https://inbusiness.aliexpress.com/easysale/en/backpack",
-    "https://www.aliexpress.com/w/wholesale-BACKPACK.html",
-    "https://www.aliexpress.com/category/200010058/Backpacks.html",
-    "https://vi.aliexpress.com/item/1005009270775484.html",
-    "https://es.aliexpress.com/w/wholesale-travel-backpack-for-women-.html",
-    "https://ar.aliexpress.com/w/wholesale-travel-backpack-Bag-with-hook-patch.html"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google"
-   ],
-   "n_hits": 20
-  },
-  {
-   "query": "site:linkedin.com 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手",
-   "results": [
-    "https://www.speedtest.net/",
-    "https://www.reddit.com/r/opnsense/comments/x07vqk/isp_speed_monitoring/",
-    "https://www.reddit.com/r/techsupport/comments/n7wp5w/isp_is_giving_full_speedunlimited_internet_to/",
-    "https://www.digitalocean.com/community/questions/how-to-test-digitalocean-speed-and-ping-now",
-    "https://www.digitalocean.com/resources/articles/object-storage-solutions-cloud-data",
-    "https://www.reddit.com/r/techsupport/comments/18kpvi2/speedtest_shows_full_internet_speed_but_no/",
-    "https://www.reddit.com/r/meraki/comments/119y583/test_wan_throughput_from_dashboard/",
-    "https://www.reddit.com/r/selfhosted/comments/vugmef/openspeedtest_new_features/",
-    "https://www.reddit.com/r/PFSENSE/comments/1crn4sz/installing_ookla_speedtest_on_modern_supported/",
-    "https://www.reddit.com/r/HomeNetworking/comments/sq5o8x/speedtestnet_difference_between_app_and_web/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "ddgs:google"
-   ],
-   "n_hits": 20
-  },
-  {
-   "query": "site:facebook.com 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手",
-   "results": [
-    "https://www.zhihu.com/question/22067442",
-    "https://www.zhihu.com/question/24280578",
-    "https://www.zhihu.com/question/21686897",
-    "https://www.zhihu.com/question/60430640",
-    "https://www.zhihu.com/question/270277831",
-    "https://www.zhihu.com/question/19860864",
-    "https://www.zhihu.com/question/418963672",
-    "https://www.zhihu.com/question/55198306",
-    "https://www.zhihu.com/question/374980317",
-    "https://www.zhihu.com/question/19565645"
+    "https://note.com/ichihashi_log/n/nd3bb2b3ebabb",
+    "https://note.com/rapid_bee2314/n/nab24c27d099f",
+    "https://note.com/ichihashi_log/n/n756f282dee08",
+    "https://note.com/takesato126/n/ne07de1c17597",
+    "https://note.com/startday0/n/nd35924ef93ea",
+    "https://note.com/gonchan_kanri/n/nc82c8fdcb93c",
+    "https://note.com/logi_navi/n/n7fbbc3ccacca"
    ],
    "engines": [
     "ddgs:yahoo"
    ],
-   "n_hits": 10
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手",
+   "results": [
+    "https://x.com/genbanokoe_jpn",
+    "https://x.com/ShioseGoku",
+    "https://x.com/hashtag/現場の声",
+    "https://x.com/_ai_fukugyou_01/status/2126647796824420612",
+    "https://x.com/takeuchi_shacho/status/2035114660492456417",
+    "https://x.com/GWqfc06/status/2064981528707485818",
+    "https://x.com/yasashii_kaigo/status/2106664772934730042"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手",
+   "results": [
+    "https://www.linkedin.com/pulse/現場の声を経営に活かす方法-嵩真-福田-ycp9c",
+    "https://jp.linkedin.com/posts/innovationshk_経営判断における現場の声の扱い方-経営者として現場の声をどのように扱うかは非常-activity-7426380560744345600-KEPU",
+    "https://jp.linkedin.com/pulse/listening-isnt-just-channel-its-capability-mindset-ia-ko-phd-rixke?tl=ja",
+    "https://www.linkedin.com/posts/洋平-勝藤-71032b25a_arr30億円を突破したチャネルトークの成長に貢献した3つの戦略その業界の-activity-7143622505553932289-gzkv",
+    "https://pe.linkedin.com/posts/卓-伊佐-494837229_当社のmaコンサルタントはチャネルに属し求められる働き方や役割が大きく異なります-activity-7196372191121178625-x4mZ",
+    "https://jp.linkedin.com/pulse/how-review-your-internal-communication-channels-joanna-parsons-duoje?tl=ja",
+    "https://jp.linkedin.com/posts/ntt-data-institute-of-management-consulting-inc-_保険会社における顧客の声を活用したcx向上の要諦-経営研レポート-ntt-activity-7420386114718445568-uHqt"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手",
+   "results": [
+    "https://www.facebook.com/hashtag/現場の声/",
+    "https://www.facebook.com/kangorenmei/posts/日本看護連盟の常設会員アンケート現場の声をお聞かせくださいをリニューアルしました会員のみなさんがいまどんなことで困っているのかどんなことに関心があるのか是非お聞/427438412738104/",
+    "https://www.facebook.com/kagawa.doyukai/photos/出すだけで終わらせないあなたの1票が同友会の知恵になり自社の未来を照らすデータになる景況調査は単なる統計集計ではありません地域経営者のリアルな声を集めて可視化す/1444048134422091/",
+    "https://www.facebook.com/Japan.RIETI/posts/特別コラムコロナ禍での中小企業の声を聴く地域業種分析編-中小企業景況調査の活用小西-葉子上席研究員大竹-悦朗-中小企業基盤整備機構谷井-悦子-中小企業基盤整備機/4260406644051161/",
+    "https://www.facebook.com/kagawa.doyukai/photos/-景況調査登録-会員さんへ依頼-政策提言の根拠補助金税制規制緩和などの改善要求の裏付け資料中小企業の声としてメディアや政府機関への発信材料中小企業の実態把握中小/1123286799831561/",
+    "https://www.facebook.com/smrjpr/posts/コロナ禍での中小企業の声を聴く地域業種分析編-中小企業景況調査の活用rieti独立行政法人経済産業研究所のコラムにて当機構の中小企業景況調査を用いた小規模企業サ/4507443402638974/",
+    "https://www.facebook.com/doyunakakawachi/photos/景況調査アンケート結果から読み解く経営者のためのデータ分析力向上セミナー自社の次の一手を決める数字の読み方活かし方大阪府中小企業家同友会では四半期ごとに会員企業/1040705675285198/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手 note 社長",
    "results": [
-    "https://note.com/yururadi_ceo/n/naf4fe6e68b45",
-    "https://www.nikkei.com/article/DGXZQOUD294KY0Z21C26A0000000/",
-    "https://note.com/engauge/n/n66bcbe9ff0e3",
-    "https://biz.note.com/n/nc7a7d0c422c4",
-    "https://note.jp/n/n829b75337c24",
+    "https://note.com/ichihashi_log/n/n756f282dee08",
     "https://biz.tunag.jp/article/55649",
-    "https://substack.com/@snakajima1/p-214431027",
-    "https://media.funaisoken.co.jp/blogs/column/shachobunsho",
-    "https://note.com/7_chart/n/n5eb410c1a291",
-    "https://maint.mcmpay.com/site_under_maintenance.html"
+    "https://note.com/rapid_bee2314/n/nab24c27d099f",
+    "https://www.tonome.jp/blog/voice-of-employees",
+    "https://flares.jp/columns/field-feedback-loop/",
+    "https://www.consulnote.com/articles/communication/organizational-listening/",
+    "https://writing-interview.com/manufacturing-case-study-field-voice-writing-guide/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 11
+   "n_hits": 7
   },
   {
    "query": "現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手 X 投稿",
    "results": [
-    "https://baigie.me/officialblog/2023/02/20/owned-media/",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://media-radar.jp/ad_list_amp56_amm_amb_agp_agm_pc_tc_ic_p1.html",
-    "https://prtimes.com/magazine/attract-customers-ideas/",
-    "https://open.spotify.com/show/4zNkZ95mJFlCzgfuUvJAMZ",
-    "https://note.techtouch.jp/magazines",
-    "https://strarts-event.com/column/7429/",
-    "https://note.helpfeel.com/magazines",
-    "https://note.coincheck.com/magazines"
+    "https://biz.tunag.jp/article/55649",
+    "https://note.com/rapid_bee2314/n/nab24c27d099f",
+    "https://flares.jp/columns/field-feedback-loop/",
+    "https://writing-interview.com/manufacturing-case-study-field-voice-writing-guide/",
+    "https://note.com/ichihashi_log/n/n756f282dee08",
+    "https://x.com/ningenryoku_ch/status/2127515002072662042",
+    "https://www.volocile.com/column/従業員の声を活用して、現場のリアルな雰囲気を/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "channel checks methodology expert interviews structured questionnaire bias site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/nacke_research-phd-bias-activity-7366437766940745728-9rkI",
-    "https://www.linkedin.com/top-content/recruitment-hr/interview-techniques-for-recruiters/challenges-of-traditional-interview-methods/",
-    "https://www.linkedin.com/top-content/communication/guidelines-for-effective-surveys/key-elements-of-a-well-structured-survey/",
-    "https://www.linkedin.com/pulse/evidence-based-guide-hiring-interviews-cosmin-gabriel-sofron",
-    "https://www.linkedin.com/top-content/consulting/conducting-market-research-for-clients/best-practices-for-client-interviews-in-research/",
-    "https://www.linkedin.com/top-content/science/scientific-integrity-and-ethics/research-bias-prevention-strategies/",
-    "https://www.linkedin.com/top-content/sales/client-needs-analysis/qualitative-data-gathering-methods/",
-    "https://uk.linkedin.com/in/tarek-baghal",
-    "https://www.linkedin.com/in/rebecca-goldring-b6a63711",
-    "https://www.linkedin.com/top-content/communication/guidelines-for-effective-surveys/tips-for-designing-surveys-with-clear-outcomes/"
+    "https://www.linkedin.com/pulse/how-alphasense-changing-channel-checks-ai-sachin-patel-1ffvf",
+    "https://www.linkedin.com/advice/0/how-can-you-use-structured-interview-process",
+    "https://pe.linkedin.com/advice/3/whats-your-process-addressing-unconscious-bias-interviews",
+    "https://ng.linkedin.com/company/the-channel-checkers",
+    "https://business.linkedin.com/hire/resources/interviewing-talent/reference-check",
+    "https://dk.linkedin.com/pulse/llm-papers-reading-notes-december-2024-jean-david-ruvini-xiiqc?tl=da",
+    "https://business.linkedin.com/hire/resources/interviewing-talent/behavioral-interview-questions-important-soft-skills"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 20
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 24,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "Finally, teams tie validated data back to their original research objective, for example: “65% of surveyed retailers report the target company’s new product is selling 22% faster than forecast, so we are adjusting our Q4 revenue estimate upward by 9%.”",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Key Use Cases for Channel Checks",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Real-World Channel Check Example",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": Analysts use channel check data to adjust revenue and earnings forecasts for listed companies. For example, if 70% of a consumer goods brand’s retail partners report falling demand for its core product, analysts may revise their earnings per share (EPS) forecast downward ahead of the company’s official earnings release.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": Channel checks can reveal discrepancies between reported performance and actual business activity. For example, if a company reports 30% year-over-year sales growth but 80% of its distributors report flat or falling order volumes, it may be a red flag for accounting fraud.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Finally, teams tie validated data back to their original research objective, for example: “65% of surveyed retailers report the target company’s new product is selling 22% faster than forecast, so we are adjusting our Q4 revenue estimate upward by 9%.”",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": A small or unrepresentative sample of stakeholders can lead to incorrect conclusions. For example, interviewing only 2 distributors in a single region will not reflect national performance for a national brand.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": ": Stakeholders may have incentives to misrepresent data: for example, a distributor may underreport demand to negotiate lower wholesale prices, or overreport performance to appear more successful to their own leadership.",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "Step-by-Step Channel Check Process",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Per standard industry protocols and regulatory guidance, the channel check process follows 5 structured steps:",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The Channel Check Framework: What Suppliers Know That Analysts Don't",
+    "url": "https://www.marketopia.org/blog/channel-check/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 25,
  "first_researched_at": "2026-11-05T07:49:18.721290+00:00"
 }

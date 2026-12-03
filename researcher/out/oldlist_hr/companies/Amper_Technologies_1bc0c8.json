@@ -1,0 +1,911 @@
+{
+ "name": "Amper Technologies",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T03:18:04.507848+00:00",
+ "official_url": "https://www.amper.co/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Production Monitoring Software - Real-Time Manufacturing Data",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Business Management and ERP Products",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Job and machine shop management software for improved shop floor control and business insights.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "All-in-one, comprehensive ERP solution for batch and process manufacturers to streamline operations.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Job shop software offering real-time job costing and production insights (for existing customers).",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP for manufacturers to centralize processes (for existing customers).",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Payment processing software.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Production monitoring and intelligence platform designed for manufacturers",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Connected workflows for more profitable operations.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Clearer crew coordination and project management.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Project and scheduling platform that streamlines trade workflows.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP system that unifies production and operations for builders.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "CRM platform that captures and nurtures homebuyer leads.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Platform that improves the homebuyer experience and builder reputation.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud-based ERP software built specifically to handle the needs of project-based dealerships.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud-based ERP software to manage orders, inventory, and billing for office products dealers.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Cloud-based CRM and sales intelligence that tracks customer trends, leads, and margin gaps.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing tool that builds custom pricing matrices from your item costs to protect gross profit.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated card and ACH payment processing that posts to your ERP and speeds up cash flow.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile proof-of-delivery software that captures signatures and tracks drivers in real time.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile barcode scanning software that improves inventory accuracy from receiving to shipping.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "eCommerce integration tool that lets buyers shop your catalog from their procurement system.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B eCommerce platform integrated with Prima ERP to help office products dealers sell online.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "BI reporting and dashboard software that turns Prima ERP data into business insights.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "CRM software to track leads, manage sales pipelines, and run campaigns with Prima ERP.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Marketing and social media tools",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Production Monitoring Software - Real-Time Manufacturing Data",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Job and machine shop management software for improved shop floor control and business insights.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP software for discrete manufacturers offering functionality to manage the entire business.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "All-in-one, comprehensive ERP solution for batch and process manufacturers to streamline operations.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP for small to medium-sized manufacturers and distributors (for existing customers).",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP for manufacturers to centralize processes (for existing customers).",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "ERP for small to mid-sized custom manufacturers (for existing customers).",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing execution system (MES) software for manufacturers.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced planning and scheduling (APS) for manufacturers.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Production monitoring and intelligence platform designed for manufacturers",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "B2B eCommerce platform for distributors, manufacturers, and wholesalers.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Reduce errors, accelerate service, boost productivity, and connect operations from back office to warehouse to field.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Build trust and exceed customer expectations with self-service portals, automated service agreements, and connected field technicians.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Simplify claims management by reducing manual entry and status updates between manufacturers, service agents, and customers.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty claims software for equipment manufacturers and service agents that automates processing and eliminates duplicate entry.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Medical Device Manufacturers",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial, Safety, & MRO",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your front office and shop floor by linking jobs, parts, and production standards directly to machine signals.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect ERP work orders to live shop floor data. Auto-generate accurate forecasts and adjust schedules with drag-and-drop.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Identify root causes, reduce rework, and power a culture of continuous improvement from the operator to the plant manager.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Top manufacturers across industries are finding hidden capacity with Amper",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "— a snapshot of your factory’s performance for the day, showing how output compared to potential, what drove the gaps, what changed, and where to focus next.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your entire plant in minutes, not months. Non-invasive sensors, aggregators, PLC integrations, and hardware-free linked assets pull data from any machine, person, or process—regardless of type, age, or vintage. Get to 100% visibility and run reality-based operations from day one.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Director of Manufacturing Ops, Rough Country",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Execution System (MES) Software",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies is a Manufacturing Execution System (MES) Software company based in Chicago, founded in 2016.",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Manufacturing Execution System (MES) Software",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "All Manufacturing Execution System (MES) Software companies, ranked",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Execution System (MES) Software",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies is a Manufacturing Execution System (MES) Software company based in Chicago, founded in 2016.",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Browse Manufacturing Execution System (MES) Software",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "All Manufacturing Execution System (MES) Software companies, ranked",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Amper is a production monitoring and intelligence platform designed for manufacturers — including job shops, OEMs, and contract manufacturers. It provides real-time visibility into machines, operators, and jobs to find hidden capacity and fix inefficiencies.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Customer Care & Warranty",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty management solution that speeds homeowner issue resolution.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Streamline invoices, maximize margins, automate parts reordering, optimize inventory management, and easily track warranty information.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Warranty claims software for equipment manufacturers and service agents that automates processing and eliminates duplicate entry.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our Strategic Alliance program or discover which vendors are part of it.",
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "pass": 1
+   },
+   {
+    "quote": "Amper Technologies Revenue 2025: $5.3M Est.",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies revenue",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies has not published its revenue. GetLatka estimates it at about $5.3M a year (September 2025).",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies employees",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies has 48 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "What is Amper Technologies' revenue?",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Amper Technologies' revenue at about",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Amper Technologies have?",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies Revenue 2025: $5.3M Est.",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies revenue",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies has not published its revenue. GetLatka estimates it at about $5.3M a year (September 2025).",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies employees",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies has 48 employees (September 2025, LinkedIn).",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "What is Amper Technologies' revenue?",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "GetLatka estimates Amper Technologies' revenue at about",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Amper Technologies have?",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "employees as of September 2025, according to LinkedIn.",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ECI Software Solutions Acquires Amper Technologies ... — Dec 9, 2025 · News ECI Software Solutions Acquires Amper Technologies, Increasing AI-Driven Operational Efficiency for Manufacturers Acquisition expands ECI’s ability to deliver real-time, AI-enhanced shop floor visibility and connected, end-to-end production workflows for manufacturers.",
+    "url": "https://www.ecisolutions.com/news/eci-software-solutions-acquires-amper-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies Revenue 2025: $5.3M Est. ARR — Aug 10, 2026 · Amper Technologies 2025 estimated revenue: $5.3M. 48 employees. Industry: IoT Operating Systems. Founded 2016. HQ: United States. Updated Aug 10, 2026.",
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies – Business Snapshot & Rival Analysis – 2026 — Amper Technologies continues to expand with estimated revenue of $19.7M, team of around 60+ employees, currently in Chicago, staying relevant in changing times.",
+    "url": "https://compworth.com/company/amper-technologies",
+    "pass": 3
+   },
+   {
+    "quote": "How Amper Technologies hit $5.3M revenue with a 48 person ... — Amper Technologies Valuation, Funding Rounds Explore the complete funding history and valuation milestones for this company. Below you'll find detailed information about each funding round, including investment amounts, lead investors, and key financial metrics that have shaped the company's growth trajectory.",
+    "url": "https://getlatka.com/companies/amper.xyz/funding",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies Revenue, Growth & Competitor Profile — (Annual sales and employees) Amper Technologies's annual revenues are $10 - $100 million (see exact revenue data) Amper Technologies's annual revenues are $10 - $100 million (see exact revenue data) What industry is the company in? Amper Technologies is classified as operating in the Computer Systems Design Services industry, NAICS Code 541",
+    "url": "https://incfact.com/company/ampertechnologies-chicago-il/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Amper Technologies - LinkedIn Amper Technologies Software Development Chicago, Illinois 3,273 followers Your journey to smooth operations starts with Amper.",
+    "url": "https://www.linkedin.com/company/amper-technologies-inc",
+    "pass": 3
+   },
+   {
+    "quote": "2 \"Amper Technologies\" profiles | LinkedIn View the profiles of professionals named \"Amper Technologies\" on LinkedIn. There are 2 professionals named \"Amper Technologies\", who use LinkedIn to exchange information, ideas ...",
+    "url": "https://www.linkedin.com/pub/dir/Amper/Technologies",
+    "pass": 3
+   },
+   {
+    "quote": "Ampera | LinkedIn Ampera Technologies is an AI-first data and cloud engineering company focused on helping enterprises transform how they operate, decide, and innovate. We specialize in building production-grade AI/ML systems, Generative AI solutions, intelligent data platforms, and scalable cloud architectures. Our core strength lies in combining deep technical expertise with practical business u",
+    "url": "https://in.linkedin.com/company/ampera-technologies-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Akshat Thirani - Building the FactoryOS to run Operations on ...Family Dinner Recap: Akshat Thirani of Amper TechnologiesAmper Technologies Funding & Investors - Convertible Note ...Amper - 2026 Company Profile, Funding & Investors | The ...Amper Technologies - ForbesAmper Technologies CEO, Founder, Key Executive Team, Board of ...Amper Technologies - LinkedIn Building the FactoryOS to run Operati",
+    "url": "https://www.linkedin.com/in/akshatthirani",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Amper | Chicago IL - FacebookAmper Technologies - FacebookAmper Technologies - FacebookAmper Technology - FacebookAMP Technologies | San Ramon CA - FacebookAmper Technologies updated their... - Amper Technologies ...Facebook Dec 18, 2025 · Amper, Chicago. 264 followers · 1 was here. Amper enables manufacturers to always meet production targets and level-up operations using real-time visibility. Wi",
+    "url": "https://www.facebook.com/amper.xyz/",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies - Facebook Amper Technologies offers reliable and high-quality CCTV installation and security solutions to safeguard your home, office, and commercial spaces. With years of expertise, we provide tailored surveillance systems with advanced technology for optimal security. Serving all areas of Kochi, we ensure efficient and affordable",
+    "url": "https://www.facebook.com/100082123120523/",
+    "pass": 3
+   },
+   {
+    "quote": "Amper Technologies - Facebook Amper Technologies",
+    "url": "https://www.facebook.com/Amper-Technologies-113737168333315/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://assets.ecisolutions.com/production/icons/Industry-Manufacturing.svg?dm=1791549753",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://ecisolutions.imgix.net/images/Manufacturing/Amper/amper-hardware-connectivity-options.webp?auto=compress%2Cformat&crop=focalpoint&cs=tinysrgb&dpr=1&fit=crop&fp-x=0.5&fp-y=0.5&fp-z=1&h=596&q=90&w=748&s=a79028be88a50c35b07475d0f907f16e",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%83%97%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyodo.co.jp/pr/2026-11-20_4050615/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fitgap.com/jp/products/amper-ai-bouhan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amperatech.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.amper.xyz/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.amperauto.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlbattery.com/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.catl.com/jp/about/profile/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amperatech.ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amper.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ampere.co.jp/en/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecisolutions.com/products/amper/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/explainly/case-study/amper-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ecisolutions.com/resources/case-study/?product=amper",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecisolutions.com/products/amper/case-studies-fusion/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/amper.xyz",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/amper-technologies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/amper/sxdts8ur2z5hlyve2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/amper.xyz#funding",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/amper-technologies-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/Amper/Technologies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/ampera-technologies-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amper.xyz/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100082123120523/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Amper-Technologies-113737168333315/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/akshatthirani",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Amper Technologies 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アンプレックステクノロジー",
+    "https://www.kyodo.co.jp/pr/2026-11-20_4050615/",
+    "https://fitgap.com/jp/products/amper-ai-bouhan",
+    "https://amperatech.ai/",
+    "https://www.ecisolutions.com/news/eci-software-solutions-acquires-amper-technologies/",
+    "https://amper.jp/",
+    "https://www.ecisolutions.com/products/amper/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amper Technologies 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://app.amper.xyz/",
+    "https://www.amperauto.com/",
+    "https://www.atlbattery.com/en/index.html",
+    "https://www.catl.com/jp/about/profile/",
+    "https://amkor.com/jp/amkor-overview/",
+    "https://ammper.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.mouser.jp/ja/manufacturer/api-technologies/",
+    "https://distymap.com/distributors",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Amper Technologies Japan",
+   "results": [
+    "https://amperatech.ai/",
+    "https://amper.jp/",
+    "https://www.ampere.co.jp/en/company/",
+    "https://www.ecisolutions.com/products/amper/",
+    "https://amkor.com/jp/amkor-overview/",
+    "https://amkor.com/jp/",
+    "https://amprius.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amper Technologies manufacturing customer case study",
+   "results": [
+    "https://www.amper.xyz/customers/customer-case-studies?439c2943_page=2",
+    "https://www.casestudies.com/company/explainly/case-study/amper-customer-case-study",
+    "https://www.ecisolutions.com/resources/case-study/?product=amper",
+    "https://www.ecisolutions.com/products/amper/case-studies-fusion/",
+    "https://www.amper.xyz/case-studies/gmd-case-study",
+    "https://www.casestudies.com/customer/amper2",
+    "https://install.amper.xyz/case-studies/gleason-case-study"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amper Technologies white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.sap.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.databricks.com/partners/partner-program",
+    "https://portal.reseller.flixbus.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amper Technologies founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/amper.xyz",
+    "https://compworth.com/company/amper-technologies",
+    "https://www.thecompanycheck.com/company/b/amper/sxdts8ur2z5hlyve2",
+    "https://getlatka.com/companies/amper.xyz/funding",
+    "https://incfact.com/company/ampertechnologies-chicago-il/",
+    "https://www.konaequity.com/company/amper-technologies-4869810475/",
+    "https://growjo.com/company/Amper_Technologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Amper Technologies",
+   "results": [
+    "https://money.note.com/",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/dashboard",
+    "https://note.com/kentabright",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/takachaneru/n/na8659b0e10f4?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Amper Technologies",
+   "results": [
+    "https://x.com/ampermusic",
+    "https://x.com/AmperAgent",
+    "https://about.x.com/en",
+    "https://x.com/Amper",
+    "https://x.com/amp_technology",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Amper Technologies",
+   "results": [
+    "https://www.linkedin.com/company/amper-technologies-inc",
+    "https://www.linkedin.com/pub/dir/Amper/Technologies",
+    "https://in.linkedin.com/company/amp-technologies",
+    "https://in.linkedin.com/company/ampera-technologies-inc",
+    "https://www.linkedin.com/jobs/amper-technologies-jobs",
+    "https://www.linkedin.com/company/ampt-inc",
+    "https://www.linkedin.com/company/amp-technologies"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Amper Technologies",
+   "results": [
+    "https://www.facebook.com/amper.xyz/",
+    "https://www.facebook.com/100082123120523/",
+    "https://www.facebook.com/Amper-Technologies-113737168333315/",
+    "https://www.facebook.com/ampertechnology/",
+    "https://www.facebook.com/AMPTechnologies/",
+    "https://www.facebook.com/permalink.php/?story_fbid=6092676324133231&id=100082123120523",
+    "https://www.facebook.com/amptechnologiesllc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amper Technologies note 社長",
+   "results": [
+    "https://www.linkedin.com/in/akshatthirani",
+    "https://www.thegarage.northwestern.edu/news/family-dinner-recap-akshat-thirani-of-amper-technologies",
+    "https://www.vcbacked.co/company/amper-technologies",
+    "https://www.thecompanycheck.com/company/b/amper/sxdts8ur2z5hlyve2",
+    "https://www.forbes.com/profile/amper-technologies/",
+    "https://www.cbinsights.com/company/amper-technologies/people",
+    "https://www.linkedin.com/company/amper-technologies-inc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Amper Technologies X 投稿",
+   "results": [
+    "https://www.ecisolutions.com/news/eci-software-solutions-acquires-amper-technologies/",
+    "https://www.ampxtechnologies.com/",
+    "https://www.amperaglobal.com/",
+    "https://www.instagram.com/amper.technologies/",
+    "https://www.linkedin.com/company/amper-technologies-inc",
+    "https://app.amper.xyz/",
+    "https://www.ecisolutions.com/products/amper/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部31頁・検索12回）"
+ }
+}

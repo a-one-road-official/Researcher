@@ -930,9 +930,9 @@
   - 製造業向け展示会・商談会の企画運営
 - 延べ・二重計上・重複に触れた引用のある品目：0件（延べの数を実数・頭数の欄に入れない。合計と内訳を同じ欄で足さない）
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：9件／数字のある品目 10件（90%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
-  - web-kanji.com と www.conmark.jp：品目の重なり 2/2（100%）
+  - www.conmark.jp と web-kanji.com：品目の重なり 2/2（100%）
   - www.neo-career.co.jp と marugotoinc.jp：品目の重なり 3/4（75%）
-  - cone-c-slide.com と www.conmark.jp：品目の重なり 1/3（33%）
+  - www.conmark.jp と cone-c-slide.com：品目の重なり 1/3（33%）
   - cone-c-slide.com と web-kanji.com：品目の重なり 1/3（33%）
   - marugotoinc.jp と www.conmark.jp：品目の重なり 1/4（25%）
 

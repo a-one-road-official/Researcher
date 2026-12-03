@@ -1,0 +1,348 @@
+{
+ "name": "NanTong Jinyuan IMT Metal Powders",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-03T03:19:18.889974+00:00",
+ "official_url": "https://www.jyznjs.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "NanTong Jinyuan IMT Metal Powders | Exhibitor Formnext 2026 — Nantong Intelligence Manufacturing Technology Co., Ltd. (Nantong IMT) is a high-tech enterprise focusing on the production of high-quality 3D printing metal powder. Founded in 2015, the Company has passed ISO 9001:2008 quality management system certification, GJB9001B-2009 GJB quality management system certification, and ISO-13485 medic",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.jyznjs.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jyznjs.com/about01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jyznjs.com/about01/show.php?id=94",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jyznjs.com/about02/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jyznjs.com/about02/show.php?id=99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jyznjs.com/about01/%20",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jyznjs.com/about01/show.php?id=83",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jyznjs.com/about02/show.php?id=84",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/南通金源智能技术有限公司",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/IMT-Metal-Powder-61558182341491/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://online.gefera.ru/eng/info/RM26/catalog/c26c21e8-4bf2-bedf-f266-39be2c34d2cb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/p/IMT-Metal-Powder-61558182341491/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61558182341491/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.powdersight.com/suppliers/29",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://online.tctasia.cn/en/showroom-2026/products/a93iin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.powdersight.com/suppliers/29",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imtpowder.com/about01/show.php?id=190&lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/南通金源智能技术有限公司",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://online.gefera.ru/eng/info/RM26/catalog/c26c21e8-4bf2-bedf-f266-39be2c34d2cb/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/imt-nantong/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://acquirezy.com/organization/jinyuan-intelligent-technology",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/imt-nantong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/companies/jinyuan_intelligent_technology",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "https://www.linkedin.com/company/南通金源智能技术有限公司",
+    "https://www.facebook.com/p/IMT-Metal-Powder-61558182341491/",
+    "https://online.gefera.ru/eng/info/RM26/catalog/c26c21e8-4bf2-bedf-f266-39be2c34d2cb/",
+    "https://online.tctasia.cn/en/showroom-2026/products/a93iin",
+    "https://www.imtpowder.com/index.php?lang=en",
+    "https://www.imtpowder.com/about01/show.php?id=190&lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders Japan",
+   "results": [
+    "https://www.facebook.com/p/IMT-Metal-Powder-61558182341491/",
+    "https://www.facebook.com/61558182341491/",
+    "https://en.powdersight.com/suppliers/29",
+    "https://online.tctasia.cn/en/showroom-2026/products/a93iin",
+    "https://www.imtpowder.com/index.php?lang=en",
+    "https://www.imtpowder.com/about01/show.php?id=190&lang=en",
+    "https://www.jyznjs.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders manufacturing customer case study",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "https://www.jyznjs.com/index.php?lang=en",
+    "https://en.powdersight.com/suppliers/29",
+    "https://www.imtpowder.com/about01/show.php?id=190&lang=en",
+    "https://www.panda3dp.com/3dprintnews-6243-1.html",
+    "https://www.linkedin.com/company/南通金源智能技术有限公司",
+    "https://www.jyznjs.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders white label OR reseller OR partner program",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "https://www.linkedin.com/company/南通金源智能技术有限公司",
+    "https://online.gefera.ru/eng/info/RM26/catalog/c26c21e8-4bf2-bedf-f266-39be2c34d2cb/",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.reseller.co.nz/",
+    "https://www.imtpowder.com/about01/show.php?id=190&lang=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders founded funding employees revenue",
+   "results": [
+    "https://www.cbinsights.com/company/imt-nantong/financials",
+    "https://acquirezy.com/organization/jinyuan-intelligent-technology",
+    "https://www.cbinsights.com/company/imt-nantong",
+    "https://app.dealroom.co/companies/jinyuan_intelligent_technology",
+    "https://pitchbook.com/profiles/company/1615639-42",
+    "https://www.linkedin.com/company/南通金源智能技术有限公司",
+    "https://www.qcc.com/firm/6054b686753bbea44a3c48be54c7118a.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NanTong Jinyuan IMT Metal Powders",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com NanTong Jinyuan IMT Metal Powders",
+   "results": [
+    "https://x.com/powdersmetal",
+    "https://x.com/InvestNantong",
+    "https://x.com/HaimenNantong/status/2097521123118207110",
+    "https://help.x.com/zh-cn/using-x",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/tokkianami",
+    "https://x.com/Prefet72/status/2126279622010474669"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NanTong Jinyuan IMT Metal Powders",
+   "results": [
+    "https://www.linkedin.com/company/南通金源智能技术有限公司",
+    "https://hk.linkedin.com/in/cherry-he-227683112",
+    "https://www.linkedin.com/posts/南通金源智能技术有限公司_imt-metalpowder-mimpowder-activity-7480867899193053184-kAD6",
+    "https://cn.linkedin.com/in/chase-hu-529136155/zh-cn",
+    "https://in.linkedin.com/company/international-metal-&-steel-trading-co.-ltd.-imt-",
+    "https://ca.linkedin.com/company/imt-group",
+    "https://cn.linkedin.com/jobs/view/金属材料工程师-at-imt-nantong-南通金源智能技术有限公司-4423452810"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NanTong Jinyuan IMT Metal Powders",
+   "results": [
+    "https://www.facebook.com/p/IMT-Metal-Powder-61558182341491/",
+    "https://www.facebook.com/61558182341491/",
+    "https://www.facebook.com/profile.php/?id=61559199104811",
+    "https://www.facebook.com/61559199104811/posts/meet-imt-at-booth-1f13the-3d-tec-exhibition-is-officially-underway-and-we-are-re/122226019268306636/",
+    "https://www.facebook.com/61559199104811/posts/-idex-istanbul-2026-is-on-were-at-hall-2-e08115th18th-apr2026explore-premium-den/122217707384306636/",
+    "https://www.facebook.com/61559199104811/posts/welcome-to-aeedc-2026-visit-booth-sak05-a-for-the-latest-innovationscheck-more-d/122209072658306636/",
+    "https://www.facebook.com/Nantong-Jinyuan-Intelligence-Technology-Manufacturing-101108641500825/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders note 社長",
+   "results": [
+    "https://hk.linkedin.com/in/cherry-he-227683112",
+    "https://www.facebook.com/p/IMT-Metal-Powder-61558182341491/",
+    "https://www.jyznjs.com/index.php?lang=en",
+    "https://imtpowder.com/about01/",
+    "https://imtpowder.com/",
+    "https://www.qcc.com/firm/6054b686753bbea44a3c48be54c7118a.html",
+    "https://aiqicha.baidu.com/company_detail_21943632824618"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NanTong Jinyuan IMT Metal Powders X 投稿",
+   "results": [
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nantong-jinyuan-intelligence-manufacturing-technology-co-ltd.html",
+    "https://www.facebook.com/p/IMT-Metal-Powder-61558182341491/",
+    "https://www.facebook.com/61558182341491/",
+    "https://online.tctasia.cn/en/showroom-2026/products/a93iin",
+    "https://www.instagram.com/imt_nantong/",
+    "https://www.jyznjs.com/index.php?lang=en",
+    "https://imtpowder.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部19頁・検索12回）"
+ }
+}

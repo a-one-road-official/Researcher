@@ -1,0 +1,817 @@
+{
+ "name": "Kemmer Hartmetallwerkzeuge GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-03T03:26:28.680643+00:00",
+ "official_url": "https://www.kemmerhmw.de/",
+ "identified_by": "search:ddgs:yahoo:Kemmer Hartmetallwerkzeuge GmbH",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Neues Video zum MULTICUT 4 System zeigt die vielfältigen Anwendungen des Multizerspanungswerkzeugs.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "VoP ist ein Echtzeit-Identitätsprüfsystem, das im Bankwesen eingesetzt wird, um sicherzustellen, dass der Name des Zahlungsempfängers mit den Kontodaten (z. B. IBAN) übereinstimmt, bevor eine Zahlung ausgeführt wird. Diese Empfängerüberprüfung soll die Sicherheit im SEPA-Zahlungsverkehr erhöhen und den Schutz vor betrügerischen oder fehlgeleiteten Zahlungen verbessern.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "NEU | Promo Select MULTICUT 4 mit HiPIMS Beschichtung",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Ergreifen Sie die günstige Gelegenheit und überzeugen Sie sich von unseren neuen HiPIMS Beschichtungen INOXA SX1 und CARBO SX2 auf unserem MULTICUT 4 System. Die vielen Vorteile dieses Systems kombinieren wir mit den Vorteilen der Hochleistungs-Beschichtungen zu einem Top-Vorzugspreis. Details zum Angebot erhalten sie in unserem Prospekt.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Die neue INOXA SX1 HiPIMS Beschichtung ist auf Erfolgskurs. Dank ihrer herausragenden Eigenschaften im rostfreien Stahl, hochlegiertem Stahl und Titan, hält sie jetzt Einzug in fast allen GripLock Systemen. Weitere Produktneuheiten sind z.B. die MULTICUT 4 Axialradiusstechplatten und Haltern mit Innenkühlung für das Präzisions- und Formprofilsystem.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "CBN - für die Bearbeitung anspruchvollster Eisenwerkstoffe",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Neues Anwendungsvideo für Innen- und Außenzirkularbearbeitung",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "TAILORMADE steht für maßgeschneiderte Präzision und Expertise bei der Zerspanung ihrer Bauteile.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Ende September waren wir beim Projekt Biwaq der Stadt Suhl vor Ort und stellten Ausbildungs- und Karrieremöglichkeiten in der Zerspanung vor.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Bildung, Wirtschaft, Arbeit im Quartier (BIWAQ) - Projekte - Suhl integriert",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Über dieses tolle Ergebnis freuen wir uns und gratulieren zur bestandenen Prüfung.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Kataloge Flyer Downloads",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "Kataloge Flyer Downloads",
+    "url": "https://www.kemmerhmw.de/services/partner-in-ihrer-naehe",
+    "pass": 1
+   },
+   {
+    "quote": "Über die Postleitzahlensuche finden Sie Ihren Ansprechpartner für unsere Produkte in Deutschland.",
+    "url": "https://www.kemmerhmw.de/services/partner-in-ihrer-naehe",
+    "pass": 1
+   },
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - Asprova: Production Scheduling System",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "“We used to have push production; today we operate with pull production. As a result, lead times have been reduced from seven weeks down to two weeks.”",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "“We’ve reduced total material inventory by 22 % and active product inventories by 50 % within one year.”",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "-Mike Peter, Production Planner",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemmer Carbide Tools was founded in 1973 in Wildberg, Schwarzwald (Black Forest) and specializes in the production and trade of specially coated cutting tools, including catalog products and innovative custom solutions, for the metal processing industry. Second production facility has been built for production of toolings, milling tools, and holders in 1993.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "50 % Catalog Products",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "35 % Ordered Products",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "The process chain cannot be scheduled consistently using the ERP system, because of varying production start and end times.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Planning with an ERP system involves additional Excel lists to function properly. However, multip-step processing and production with multiple machines creates problems that cannot be addressed with manual planning methods.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Unrealistically scheduled production start times cause push production, which results in large inventory stock levels. Yet, delivery dates are still being missed.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "In fear of such delays, overproduction is put on the agenda regularly.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "CAM programming for new products is not scheduled.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Many parts are picked up on fixed week days for external processing. A timely provision is not scheduled.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Process synchronization is impossible.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Solution with Asprova.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Tact and timing of the entire production is determined by the bottleneck process.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Process times and buffer times are considered.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Asprova is linked to the ERP system and ABAS, creating a complete planning solution.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing orders and work schedules are managed in ABAS before export to Asprova. Processes and planning restrictions are parameterized in Asprova.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Asprova calculates delivery dates and work instruction sequences.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "The schedule is updated every day. Delays caused by disturbances in the production process are considered at all times.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Asprova produces detailed sequence diagrams for all resources.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Capabilities of individual processing machines and alternative routes are mapped, too.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "The CAM-operation is part of the production process. Availability and capacity of CAM-workers is considered. Production may not start without machine programs.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "50 % reduction in inventory of active products",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Reference - Kemmer Hartmetallwerkzeuge GmbH | Asprova GmbH",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Unrealistic production start and end times",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "No process synchronization",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Production lead time: 6-8 weeks",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Realistic production start and end times",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Push processes are eliminated through effective bottleneck scheduling",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Production lead time is cut by over 60 %",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Orders can be prioritized as needed",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Before implementing Asprova",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": ", Kemmer now runs a pull-based, bottleneck-driven system that aligns production schedules with actual capacity. Asprova integrates with their ERP (ABAS), importing production orders and routings, while setting up critical process and scheduling constraints beyond ERP capabilities. Scheduling now accounts for finite resources like machine and personnel availability, process times, and buffers.",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Mike Peter, Production Scheduler",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Project Team (left to right): Mike Peter (Production Scheduler), Raimund Kemmer (Managing Director), Thomas Engelhaupt (Project Staff)",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Asprova Workshop (left to right): F. Weiß, G. Körtvélyessy & V. Lübke (Asprova), M. Peter & T. Engelhaupt (Kemmer)",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "On-Site Asprova Workshop",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - Asprova Inc.",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Unrealistic production start and end times",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "No process synchronization",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Production lead time: 6-8 weeks",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Realistic production start and end times",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Push processes are eliminated through effective bottleneck scheduling",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Production lead time is cut by over 60 %",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Ende September waren wir beim Projekt Biwaq der Stadt Suhl vor Ort und stellten Ausbildungs- und Karrieremöglichkeiten in der Zerspanung vor.",
+    "url": "https://www.kemmerhmw.de/start",
+    "pass": 1
+   },
+   {
+    "quote": "The CAM-operation is part of the production process. Availability and capacity of CAM-workers is considered. Production may not start without machine programs.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "In this company's full profile: revenue estimate, multi-year financial figures, representation rules, 7 more similar companies, and 1 more. A free account opens 20 full profiles to start with and 5 every month.",
+    "url": "https://app.implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg--DEU1UVFO7Z27",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result, equity and the multi-year history are in the full profile.",
+    "url": "https://app.implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg--DEU1UVFO7Z27",
+    "pass": 3
+   },
+   {
+    "quote": "A revenue estimate is on file for this company, in the full profile.",
+    "url": "https://app.implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg--DEU1UVFO7Z27",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, result and equity across every available year",
+    "url": "https://app.implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg--DEU1UVFO7Z27",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Start- KEMMER Hartmetallwerkzeuge GmbH — 06.10.2025 VoP (Verification of Payee): Kemmer Hartmetallwerkzeuge GmbH Statement on business paper. VoP is a real-time identity verification system used in banking to ensure that the payee's name matches their account details (e.g., IBAN) before a payment is executed. This recipient verification is intended to increase security in SEPA payments and improve",
+    "url": "https://www.kemmerhmw.de/en/start/",
+    "pass": 3
+   },
+   {
+    "quote": "Products- KEMMER Hartmetallwerkzeuge GmbH — Kemmer Hartmetallwerkzeuge GmbH The product range GripLock consists of high-quality tools for parting off, grooving, cutting and turning, face grooving, precision grooving, threading, hard material machining and mould machining. This product line also includes several systems of one-edge up to four-edge or modular systems as well as tailor made solutions",
+    "url": "https://www.kemmerhmw.de/en/products/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - LinkedIn 日本 — Kemmer Hartmetallwerkzeuge GmbH | LinkedInのフォロワー数156人。Perfektion im Stechdrehen | Perfection in parting off and grooving | Wir sind ein zertifizierter Werkzeughersteller, der mit dem Sortiment der Produktmarke GripLock Werkzeuge zum Abstechen, Einstechen, Stechdrehen, Planstechen, Päzisionsstechen, Gewindeschneiden, Hartstechen und Formstechen anbiet",
+    "url": "https://jp.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Reference - Kemmer Hartmetallwerkzeuge GmbH | Asprova GmbH — Kemmer Hartmetallwerkzeuge Founded in 1974 in Wildberg, Germany, Kemmer Hartmetallwerkzeuge specializes in the production of specially coated cutting tools. In 1993, a production facility was established in Zella-Mehlis, where all turning and milling tools, as well as necessary tool holders, are manufactured. Offering a wide range of cat",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Start- KEMMER Hartmetallwerkzeuge GmbH — Kemmer Hartmetallwerkzeuge GmbH 06.10.2025 VoP (Verification of Payee): Kemmer Hartmetallwerkzeuge GmbH Angabe auf Geschäftspapier. VoP ist ein Echtzeit-Identitätsprüfsystem, das im Bankwesen eingesetzt wird, um sicherzustellen, dass der Name des Zahlungsempfängers mit den Kontodaten (z. B. IBAN) übereinstimmt, bevor eine Zahlung ausgeführt wird. Diese Empf",
+    "url": "https://www.kemmerhmw.de/start/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - Kemmer Hartmetallwerkzeuge — About Kemmer Hartmetallwerkzeuge Since almost 40 years Kemmer Hartmetallwerkzeuge GmbH is guided as a family-owned business. The team consists of employees from Baden-Württemberg and Thuringia, under the guidance of Klaus Kemmer and Dipl.-Ing. Raimund Kemmer. We are specialized in the development and production of high-performance cutting and turning tools as a ",
+    "url": "https://en.industryarena.com/kemmer",
+    "pass": 3
+   },
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - Asprova: Production ... — Kemmer Carbide Tools was founded in 1973 in Wildberg, Schwarzwald (Black Forest) and specializes in the production and trade of specially coated cutting tools, including catalog products and innovative custom solutions, for the metal processing industry.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Reference - Kemmer Hartmetallwerkzeuge GmbH | Asprova GmbH — ABOUT THE CUSTOMER Kemmer Hartmetallwerkzeuge Founded in 1974 in Wildberg, Germany, Kemmer Hartmetallwerkzeuge specializes in the production of specially coated cutting tools. In 1993, a production facility was established in Zella-Mehlis, where all turning and milling tools, as well as necessary tool holders, are manufactured.",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - Asprova Inc. — ABOUT THE CUSTOMER Kemmer Hartmetallwerkzeuge Founded in 1974 in Wildberg, Germany, Kemmer Hartmetallwerkzeuge specializes in the production of specially coated cutting tools. In 1993, a production facility was established in Zella-Mehlis, where all turning and milling tools, as well as necessary tool holders, are manufactured.",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Hard material machining- KEMMER Hartmetallwerkzeuge GmbH — Kemmer Hartmetallwerkzeuge GmbH Inserts with efficient chip breakers and special coating for: machining hardened materials hard materials exotic and tempered materials",
+    "url": "https://www.kemmerhmw.de/en/products/hard-material-machining/",
+    "pass": 3
+   },
+   {
+    "quote": "Company- KEMMER Hartmetallwerkzeuge GmbH — Kemmer Hartmetallwerkzeuge GmbH Kemmer Hartmetallwerkzeuge GmbH has been a family-owned business for over 45 years. The team consists of employees from Baden-Württemberg and Thuringia and is now managed by Raimund Kemmer in the second generation. The development and manufacture of high-performance cutting and turning tools as a standard or even as special",
+    "url": "https://www.kemmerhmw.de/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH, Lorch, Germany - North Data — Cash on hand Cost of materials Earnings Earnings CAGR Employee number Equity Equity ratio Liabilities Number of public fundings per year Patents per year Pension provisions Real estate Receivables Return on equity Return on sales Revenue Revenue CAGR Revenue per employee Taxes Tax ratio Total assets Total public funding per year Tradem",
+    "url": "https://www.northdata.com/Kemmer+Hartmetallwerkzeuge+GmbH,+Lorch/Amtsgericht+Ulm+HRB+701037",
+    "pass": 3
+   },
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements. The last published balance sheet total of the Kemmer Hartmetallwerkzeuge GmbH is 2023 at 6 M €. The difference compared to the previous year is +0.0%. See all 6 entries",
+    "url": "https://implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg-DEU1UVFO7Z27",
+    "pass": 3
+   },
+   {
+    "quote": "KEMMER Hartmetallwerkzeuge - Crunchbase Company Profile & FundingKennametal (KMT) Revenue 2005-2026 - Stock AnalysisKemmer Hartmetallwerkzeuge GmbH: Handelsregister & Bilanz ...Annual Revenue, Growth & Competitor Analysis Report for Kemin ... — Kemmer Hartmetallwerkzeuge GmbH manufactures carbide tools, including turning and milling tools, and offers custom solutions. 6 hours ago · Current and his",
+    "url": "https://www.crunchbase.com/organization/kemmer-hartmetallwerkzeuge",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing orders and work schedules are managed in ABAS before export to Asprova. Processes and planning restrictions are parameterized in Asprova.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "The schedule is updated every day. Delays caused by disturbances in the production process are considered at all times.",
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine and Plant Manufacturing",
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine and Plant Manufacturing",
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "UK standard industrial classification of economic activities (",
+    "url": "https://www.northdata.com/Kemmer+Hartmetallwerkzeuge+GmbH,+Lorch/Amtsgericht+Ulm+HRB+701037",
+    "pass": 3
+   },
+   {
+    "quote": "International Standard Industrial Classification (United Nations industry classification system) (",
+    "url": "https://www.northdata.com/Kemmer+Hartmetallwerkzeuge+GmbH,+Lorch/Amtsgericht+Ulm+HRB+701037",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/Kemmer+Hartmetallwerkzeuge+GmbH,+Lorch/Amtsgericht+Ulm+HRB+701037",
+    "pass": 3
+   },
+   {
+    "quote": "AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.",
+    "url": "https://app.implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg--DEU1UVFO7Z27",
+    "pass": 3
+   },
+   {
+    "quote": "The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.",
+    "url": "https://app.implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg--DEU1UVFO7Z27",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - LinkedIn Kemmer Hartmetallwerkzeuge GmbH | 151 followers on LinkedIn. Perfektion im Stechdrehen | Perfection in parting off and grooving | Wir sind ein zertifizierter Werkzeughersteller, der mit dem ...",
+    "url": "https://www.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Raimund Kemmer – Geschäftsführer | Wir verwandeln Präzision ... Geschäftsführer | Wir verwandeln Präzision in Produktivität – mit innovativen Hartmetallwerkzeugen und maßgeschneiderten Zerspanungslösungen. · Berufserfahrung: Kemmer Hartmetallwerkzeuge GmbH · Ausbildung: Hochschule Albstadt-Sigmaringen · Standort: 72218 · 134 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Raimund Kemmer auf L",
+    "url": "https://de.linkedin.com/in/raimund-kemmer-53b0b0423",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kemmer Hartmetallwerkzeuge GmbH - Facebook Kemmer Hartmetallwerkzeuge GmbH",
+    "url": "https://www.facebook.com/Kemmer-Hartmetallwerkzeuge-GmbH-100983148183714/",
+    "pass": 3
+   },
+   {
+    "quote": "Die Firma Kemmer Hartmetallwerkzeuge... - Stadt Zella-Mehlis Nov 2, 2023 · Die Firma Kemmer Hartmetallwerkzeuge GmbH gibt es bereits seit 30 Jahren in Zella-Mehlis. Das Unternehmen, das bereits seit 1974 in Wildberg bei Stuttgart tätig ist, startete 1993 am Kohlenmagazin in der ehemaligen STP-Gewindewerkzeuge-Fabrik mit der eigenen Werkzeugfertigung. 2004 erfolgte der Umzug ins neu errichtete Firm",
+    "url": "https://www.facebook.com/StadtZellaMehlis/posts/die-firma-kemmer-hartmetallwerkzeuge-gmbh-gibt-es-bereits-seit-30-jahren-in-zell/727909002706811/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kemmerhmw.de/start",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemmerhmw.de/fileadmin/_processed_/2/5/csm_EFREplakat2021_136181bd96.jpg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.kemmerhmw.de/services/partner-in-ihrer-naehe",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://kemmer.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://kemmer.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kemmer-praezision.com/en/home/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Kemmer+Hartmetallwerkzeuge+GmbH,+Lorch/Amtsgericht+Ulm+HRB+701037",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg--DEU1UVFO7Z27",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/kemmer-hartmetallwerkzeuge",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/raimund-kemmer-53b0b0423",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Kemmer-Hartmetallwerkzeuge-GmbH-100983148183714/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/StadtZellaMehlis/posts/die-firma-kemmer-hartmetallwerkzeuge-gmbh-gibt-es-bereits-seit-30-jahren-in-zell/727909002706811/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH",
+   "results": [
+    "https://www.kemmerhmw.de/en/start/",
+    "https://www.kemmerhmw.de/start/",
+    "https://www.kemmer-praezision.com/en/home/",
+    "https://www.lemorn.eu/kemmer/",
+    "https://www.kemmer-praezision.com/",
+    "https://en.industryarena.com/kemmer",
+    "https://hartmetallwerkzeuge.kemmer-praezision.com/?language=de"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH 日本 導入",
+   "results": [
+    "http://kemmer.co.jp/",
+    "https://www.kemmerhmw.de/en/start/",
+    "https://www.kemmerhmw.de/en/products/",
+    "https://jp.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "https://en.industryarena.com/kemmer",
+    "https://kemmer.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH Japan",
+   "results": [
+    "https://www.kemmerhmw.de/en/start/",
+    "https://www.kemmerhmw.de/start/",
+    "http://kemmer.co.jp/",
+    "https://www.kemmer-praezision.com/en/home/",
+    "https://en.industryarena.com/kemmer",
+    "https://www.lemorn.eu/kemmer/",
+    "https://kemmer.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH manufacturing customer case study",
+   "results": [
+    "https://asprova.gr/el/case-studies/kemmer-hartmetallwerkzeuge-gmbh/",
+    "https://www.asprova.eu/en/references/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "https://www.kemmerhmw.de/en/start/",
+    "https://asprova.us/referenzen/cs-kemmer-hartmetallwerkzeuge-gmbh/",
+    "https://www.kemmerhmw.de/en/products/hard-material-machining/",
+    "https://www.kemmer-praezision.com/en/home/",
+    "https://lemorn.pro/kemmer"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partners.adobe.com/digitalexperience/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH founded funding employees revenue",
+   "results": [
+    "https://www.kemmerhmw.de/en/company/",
+    "https://www.northdata.com/Kemmer+Hartmetallwerkzeuge+GmbH,+Lorch/Amtsgericht+Ulm+HRB+701037",
+    "https://implisense.com/en/companies/kemmer-hartmetallwerkzeuge-gmbh-wildberg-DEU1UVFO7Z27",
+    "https://www.crunchbase.com/organization/kemmer-hartmetallwerkzeuge",
+    "https://stockanalysis.com/stocks/kmt/revenue/",
+    "https://firmendata.com/de/unternehmen/stuttgart/HRB340469/kemmer-hartmetallwerkzeuge-gmbh",
+    "https://incfact.com/company/keminindustries-desmoines-ia/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Kemmer Hartmetallwerkzeuge GmbH",
+   "results": [
+    "https://note.com/bardotnesan",
+    "https://note.com/haruyoi39hanano",
+    "https://note.com/topic/language_learning",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kemmer Hartmetallwerkzeuge GmbH",
+   "results": [
+    "https://x.com/SamKemmer5",
+    "https://x.com/kemmerPrazision",
+    "https://x.com/humilliatedTina",
+    "https://x.com/TDavenport_NFL/status/2123151312934084792",
+    "https://x.com/factsaccountt/status/2120143699623436349",
+    "https://x.com/Adams_Steve/status/2117335268311101763",
+    "https://x.com/thejoeydavis/status/2113047546105147797"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Kemmer Hartmetallwerkzeuge GmbH",
+   "results": [
+    "https://www.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "https://de.linkedin.com/in/raimund-kemmer-53b0b0423",
+    "https://www.linkedin.com/company/kemmer-gmbh-industriebedarf",
+    "https://de.linkedin.com/company/kemmerpraezision",
+    "https://de.linkedin.com/company/mpk-kemmer-gmbh-pcb-tools",
+    "https://de.linkedin.com/posts/kemmer-hartmetallwerkzeuge-gmbh_kemmerhartmetallwerkzeuge-activity-7505232564702466048-q5me",
+    "https://de.linkedin.com/posts/kemmer-hartmetallwerkzeuge-gmbh_kemmerhartmetallwerkzeuge-activity-7417899337902571522-xORt"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Kemmer Hartmetallwerkzeuge GmbH",
+   "results": [
+    "https://www.facebook.com/Kemmer-Hartmetallwerkzeuge-GmbH-100983148183714/",
+    "https://www.facebook.com/StadtZellaMehlis/posts/die-firma-kemmer-hartmetallwerkzeuge-gmbh-gibt-es-bereits-seit-30-jahren-in-zell/727909002706811/",
+    "https://www.facebook.com/kemmerpraezision/",
+    "https://www.facebook.com/kemmerpraezision/videos/from-design-to-execution-every-detail-in-each-of-kemmer-präzisions-tools-reflect/758925393683497/",
+    "https://www.facebook.com/schlosserei.kemmer/",
+    "https://www.facebook.com/people/Auto-Kemmer-GmbH/100054360737875/",
+    "https://www.facebook.com/kemmerpraezision/videos/precision-in-metal-machining-is-defined-by-geometry-control-and-consistency-at-k/1226489299414953/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH note 社長",
+   "results": [
+    "https://www.kemmerhmw.de/en/start/",
+    "https://www.kemmerhmw.de/en/company/",
+    "https://www.linkedin.com/company/kemmer-hartmetallwerkzeuge-gmbh",
+    "https://www.bloomberg.com/profile/company/9397125Z:GR",
+    "https://www.dnb.com/business-directory/company-profiles.kemmer_hartmetallwerkzeuge_gmbh.98ebcb85308dd4eb70c098c2397cac85.html",
+    "https://firmendata.com/de/unternehmen/stuttgart/HRB340469/kemmer-hartmetallwerkzeuge-gmbh",
+    "https://www.northdata.com/Kemmer+Hartmetallwerkzeuge+GmbH,+Lorch/Amtsgericht+Ulm+HRB+701037"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kemmer Hartmetallwerkzeuge GmbH X 投稿",
+   "results": [
+    "https://www.kemmerhmw.de/en/start/",
+    "https://www.kemmerhmw.de/start/",
+    "https://www.kemmer-praezision.com/",
+    "https://hartmetallwerkzeuge.kemmer-praezision.com/de/Downloads",
+    "https://www.lemorn.eu/kemmer/",
+    "https://en.industryarena.com/kemmer",
+    "https://hartmetallwerkzeuge.kemmer-praezision.com/?language=de"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部19頁・検索13回）"
+ }
+}

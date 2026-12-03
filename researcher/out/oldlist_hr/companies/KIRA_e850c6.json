@@ -1,0 +1,1396 @@
+{
+ "name": "KIRA",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AUMS不適合",
+ "researched_at": "2026-12-03T03:31:38.125310+00:00",
+ "official_url": "https://www.kira-learning.com/",
+ "identified_by": "search:ddgs:google:KIRA",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：2022",
+    "url": "https://startupintros.com/orgs/kira",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Palo Alto, CA, USA",
+    "url": "https://startupintros.com/orgs/kira",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Kira runs instruction, assessment, and intervention as one connected system, replacing the tool sprawl that keeps educators from focusing on what actually works.",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Preview Kira 2.0",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Kira adapts to how schools actually operate, all without the need for separate tools, products, or workflows.",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deliver rigorous instruction that adapts to each learner’s language proficiency and unique needs, without lowering expectations.",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Career and workforce pathways",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Open doors to modern CTE and AI pathways that prepare students for the world they’re actually entering.",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Keep learning moving forward across virtual programs, credit recovery, and staffing gaps, so students never lose momentum.",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Teachers review and control all instructional content",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Security and privacy you can trust",
+    "url": "https://www.kira-learning.com/",
+    "pass": 1
+   },
+   {
+    "quote": "GDPR、CCPA、LGPD等のデータプライバシー関連条項、経済制裁法対応条項、腐敗防止法関連条項の有無と内容を効率的にスクリーニングし、グローバルコンプライアンスの強化と漏れのない対応を実現します",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": ": Litera/Kiraの公式サイト（litera.com/products/kira）でプロダクト概要、業界別導入事例、ホワイトペーパー、ウェビナー動画を確認し、自社のニーズとの適合性を初期評価します",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": ") is a Japanese exclamatory expression and onomatopoeic sound effect meaning \"sparkle!\" or \"shine!\", derived from the repetitive onomatopoeia",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "(kirakira), which represents glittering, twinkling, or sparkling brightly.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "In anime, manga, and video games,",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "is commonly used to convey sparkling effects—such as gleaming eyes, radiant smiles, or magical shine—while expressing enthusiasm, excitement, or cuteness in expressive contexts. Variants like",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The exclamatory expression \"kira!\" (キラ！) derives from the mimetic word \"kirakira\" (キラキラ), the standard reduplicated form representing continuous glittering, twinkling, or sparkling brightly.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The shortened single form \"kira\" serves as an emphatic or punctual variant, often employed as an exclamation to capture a sudden shine or dazzling effect, particularly in expressive, cute, or excited contexts such as anime and manga.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "In contrast, きらっと (kiratto) or きらっ (kirat) represents an even briefer, instantaneous sparkle, emphasizing a short-duration effect rather than sustained glittering.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Forms like キラン (kiran) and キラーン (kira-n) appear in manga and anime sound effects to convey a more dramatic or prolonged shine, sometimes with elongation for emphasis in visual depictions of dazzling or excited moments.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "These variations allow precise nuance in expressive contexts: a quick きらり for a subtle eye-catch in cute or surprised expressions, while longer or emphatic forms suit intensified sparkle effects in action or magical scenes.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Pronunciation and orthography",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese script and pronunciation",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The exclamatory expression is written as キラ！ in katakana, with the exclamation mark used to denote emphasis and excitement in expressive contexts such as manga, anime, and casual speech.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Pronounced as ki-ra!, the word features short vowels: the high front vowel /i/ in \"ki\" and the alveolar flap /ɾ/ (a quick tap of the tongue) in \"ra\".",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese expression \"キラ\" (or often \"キラ！\" in emphatic contexts) is romanized as",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "This follows the conventional mapping of katakana characters: \"ki\" for キ and \"ra\" for ラ. The exclamation mark, when present in original Japanese text (e.g., in manga SFX), may be retained in translations to convey emphasis or exclamatory tone, though it is not part of the core romanization.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "It aligns with aspects of kawaii culture, where glittering or shimmering qualities appear in cute aesthetics, expressing adorability, visual appeal, and gentle emotional warmth through sparkling elements in fashion, media, and expressions.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The expression often relates to bright or sparkling eyes, associated with excitement or joy in visual depictions, and contributes to emotional richness in contexts of celebration, romance, or aesthetic appreciation.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "As an exclamatory expression",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Kira kira!\" (キラキラ！) functions as an exclamatory expression in Japanese, derived from the onomatopoeia \"kirakira\" (キラキラ), meaning glitter or twinkle. It is used to convey sparkling or dazzling brilliance, often in spoken dialogue to express excitement, joy, or admiration for something glittering or enchanting.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "While the shortened form \"kira!\" primarily appears as a sound effect for a single glint or flash (see related sections on sound effects), exclamatory uses tend toward repetitive or extended forms like \"kira kira!\" for expressive emphasis in dialogue.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": ", and related variants serve as sound effects (SFX) and visual indicators to represent sparkling, twinkling, glinting, or shining effects.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "In anime and manga, the exclamatory \"kira!\" (often extended as \"kira kira!\" or variants like \"kirari\") serves as a versatile onomatopoeic expression to depict sparkling, glittering, or twinkling effects. It frequently appears as a sound effect (SFX) in manga panels or as spoken dialogue to highlight visual elements such as shining eyes, magical sparkles, or dazzling auras.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The term is especially prevalent in contexts emphasizing cuteness, excitement, or emotional intensity, where \"kira!\" or \"kira kira!\" conveys shiny eyes reflecting newfound motivation, delight, or admiration. This usage enhances character expressiveness, often accompanying close-up shots of twinkling pupils or glittering highlights in character designs.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "These expressions contribute significantly to the visual flair of genres featuring cute or energetic characters, reinforcing themes of dazzle and enthusiasm through both auditory and pictorial means.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "A prominent example occurs in the",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "In early October 2008 the Virtual Kira Institute made its debut in Japan when Piet Hut made a presentation at a bar called “Bar Tube” in Tokyo in a large crowd of heavy SL users, IT journalists, and metaverse planners. Weekly Japanese bar talks at the Kira Cafe in Second Life started soon afterward and now has typically 10 or more regular participants.",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": "Focused on driving great customer experiences, Kira Systems excels at predicting what customers need and they take that same approach to the software tools and processes used internally. The new normal for modern business is self-service. Customers want to engage with you on their terms, when and how they want.",
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Phenomenal growth creates new opportunities and one of the most important to Kira Systems was how they support subscribers. The team had a clear mandate: automate, empower, and provide customers with self-service options wherever possible.",
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "After implementing a Magentrix customer portal, Kira experienced a 39% decrease in issues per customer. This year-over-year comparison stands on its own as a worthy success metric. The icing on the cake is during the same period their customers grew 71%. All these numbers speak to the power of customer transformation by removing barriers and providing self-service capabilities.",
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "review processes reached their limits,",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "certain key provisions in 360 contracts in",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the process was working. In fact, for most M&A",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "inconsistencies in how contractual provisions",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "reliable insights within compressed timelines, and",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "several platforms and found the same problem",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "without asking the legal team to compromise",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "3. Provide easy to use exports with",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "privacy and security, Kira worked with Cvent’s",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The support Kira provided throughout the evaluation",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "certain provisions for customer contracts recently",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Litera is the legal AI platform provider that best unifies the practice and business of law, built on 30 years",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the legal profession worldwide. With AI solutions spanning legal drafting, document comparison, contract",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "time - reducing context-switching so lawyers can practice law, not manage tools, while winning more",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "planning, and risk profile. Contract data that once",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Kira 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "Developer of a fintech infrastructure platform designed to launch embedded financial products.",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "長島・大野・常松法律事務所（「NO&T」）は、本年1月より、Kira Systemsが提供するAI文書解析プラットフォームであるKiraを日本の大手法律事務所として初めて導入し、英文関連業務における利用を開始しましたので、以下のとおりお知らせいたします",
+    "url": "https://www.nagashima.com/topics/topic21760/",
+    "pass": 3
+   },
+   {
+    "quote": "日本アンチ・ドーピング規律パネルにおける規律パネル決定が公開されました（山内貴博弁護士）",
+    "url": "https://www.nagashima.com/topics/topic21760/",
+    "pass": 3
+   },
+   {
+    "quote": "しかしながら、日本語の契約書に対するネイティブレベルの対応は現時点では限定的と言わざるを得ません",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "日本語の契約書をアップロードして分析すること自体は技術的に可能ですが、1,400以上のプリビルトフィールドの大部分は英米法圏の法律慣行に基づいて設計・最適化されており、日本法特有の条項構造（例：甲乙形式の当事者表記、独特の条文番号体系、日本的な賠償責任条項の記載パターンなど）への対応は十分とは言い難い状況です",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、カスタムモデル構築機能を戦略的に活用することで、日本語契約書特有の条項パターンを学習させ、独自の抽出モデルを構築することは十分に実現可能です",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "UIおよびヘルプドキュメントは基本的に英語ベースですが、Literaによる買収後はアジア太平洋地域への事業展開も強化されつつあり、中長期的には日本語対応の充実が期待されます",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "日本の法律事務所や企業法務部門が導入を検討する場合は、必ず日本語契約書サンプルを用いたPoCを実施し、実際の抽出精度と業務適合性を十分に検証した上で判断されることを強くお勧めします",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "2. 日本語契約書への最適化が発展途上",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "日本語の契約書を技術的に処理することは可能ですが、プリビルトフィールドが英米法圏向けに設計・最適化されているため、日本法特有の条項パターンや契約書の構造的特徴への対応は限定的です",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": ": Litera/Kiraの公式サイト（litera.com/products/kira）でプロダクト概要、業界別導入事例、ホワイトペーパー、ウェビナー動画を確認し、自社のニーズとの適合性を初期評価します",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "日本語契約書のみを取り扱い、英語ベースのツールを業務に導入することに組織的な抵抗がある法務部門",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "日本市場における日本語ネイティブ対応の充実は今後の重要な課題ですが、グローバルな契約書レビューを大規模に行う法律事務所や企業法務部門にとっては、投資に十分見合う価値を提供してくれる最高水準のプラットフォームです",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Kira (Japanese exclamation) — Grokipedia",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": ") is a Japanese exclamatory expression and onomatopoeic sound effect meaning \"sparkle!\" or \"shine!\", derived from the repetitive onomatopoeia",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "In Japanese, mimetic words (gitaigo) and onomatopoeia commonly use reduplication, repeating a base syllable or pair to convey ongoing, repetitive, or intensified states; \"kirakira\" exemplifies this pattern by duplicating the syllable \"kira\" (キラ).",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese script and pronunciation",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese expression \"キラ\" (or often \"キラ！\" in emphatic contexts) is romanized as",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "in Hepburn romanization, the standard system commonly used for Japanese terms in English-language anime, manga, and related media.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "This follows the conventional mapping of katakana characters: \"ki\" for キ and \"ra\" for ラ. The exclamation mark, when present in original Japanese text (e.g., in manga SFX), may be retained in translations to convey emphasis or exclamatory tone, though it is not part of the core romanization.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "The Japanese exclamation",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "\"Kira kira!\" (キラキラ！) functions as an exclamatory expression in Japanese, derived from the onomatopoeia \"kirakira\" (キラキラ), meaning glitter or twinkle. It is used to convey sparkling or dazzling brilliance, often in spoken dialogue to express excitement, joy, or admiration for something glittering or enchanting.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "In contemporary online spaces, the exclamatory \"kira!\" and its extended form \"kirakira\" appear frequently in social media posts, fan content, and digital communication, particularly within anime-influenced and kawaii communities. Japanese users commonly pair \"kira kira\" with glittery emojis and hashtags to convey positivity, beauty, and a sense of sparkling joy.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Modern adaptations sometimes involve ironic or stylistic applications, particularly in Western online contexts where the emoji adds decorative or sarcastic flair, diverging from its traditionally positive Japanese connotations.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "(キラキラ) is a Japanese mimetic word and onomatopoeia that describes sustained glittering, sparkling, glistening, or twinkling.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "As a repetitive form typical of Japanese mimetics, it conveys ongoing or repeated shimmering of light, often applied to visual phenomena like reflections or bright surfaces.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": ", Japanese employs several distinct onomatopoeic terms to express variations in shining, glittering, or sparkling effects, each conveying different nuances in intensity, texture, or emotional tone.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "These terms highlight the precision of Japanese mimetic words in capturing subtle distinctions in visual phenomena, with",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Define kira kira | キラキラ | きらきら - Japanese-to-English SFX Sound Effects Translations ...",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "76 Must-Know Japanese Onomatopoeia Words for Manga and Anime",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "japanesepod101.com",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Onomatopoeia: Common Sound Words & Their Meanings",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Sound effects in Manga and what they mean - Muri",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese game and manga text sound effect (SFX) database",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Define kirari | キラリ | きらり - Japanese-to-English SFX Sound Effects Translations @ The JADED Network",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "japanese.stackexchange.com/questions/1479/how-are-the-giongo-gitaigo-double-form-and-tto-form-related-%E3%81%8D%E3%82%89%E3%81%8D%E3%82%89-vs-%E3%81%8D%E3%82%89%E3%81%A3%E3%81%A8",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "What Does Kira Kira Mean? Learn the Japanese Expression | Wakoku",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "【オノマトペ】キラキラの意味と例文 - 日本語NET",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Japan - The Kira Institute",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": "In early October 2008 the Virtual Kira Institute made its debut in Japan when Piet Hut made a presentation at a bar called “Bar Tube” in Tokyo in a large crowd of heavy SL users, IT journalists, and metaverse planners. Weekly Japanese bar talks at the Kira Cafe in Second Life started soon afterward and now has typically 10 or more regular participants.",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": "The Kira Japan website, thanks to the efforts of Yuko Wada and Rina Yamada, is available",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": "http://www.kirajapan.org/",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": ". For news clippings on Kira Japan",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Japan In the News",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": "This picture was taken courtesy of of the Educational Center, Uchidayoko in Tokyo, Japan. The photo was taken by Hiroto Takahashi. Pictured here from the left are Sumiko Wada of Uchidayoku and members of Kira Japan: Eiko Ikegami, Yuko Wada, and Piet Hut standing next to Eiko and Piet's Second Life avatars (Kiremimi Tigerpaw and Pema Pera).",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "AmLaw 100やChambers Band 1にランクインする世界トップクラスの法律事務所、Big Fourの会計事務所、Fortune 500企業の法務部門など、世界中の一流組織が導入しており、リーガルAI分野において確固たる地位を確立しています",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "This follows the conventional mapping of katakana characters: \"ki\" for キ and \"ra\" for ラ. The exclamation mark, when present in original Japanese text (e.g., in manga SFX), may be retained in translations to convey emphasis or exclamatory tone, though it is not part of the core romanization.",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": ") denotes a harsh, intense glare or dazzling brightness, typically evoking overwhelming or uncomfortable light such as blazing sunlight or ostentatious flashiness, carrying connotations of excess or aggression. Unlike the elegant shimmer of",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "After implementing a Magentrix customer portal, Kira experienced a 39% decrease in issues per customer. This year-over-year comparison stands on its own as a worthy success metric. The icing on the cake is during the same period their customers grew 71%. All these numbers speak to the power of customer transformation by removing barriers and providing self-service capabilities.",
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "On top of customer self-service, Kira had another main requirement - integration into their LMS system. Being built in parallel, they wanted as seamless of an experience as possible. Magentrix facilitates consolidation of multiple software platforms into a single web portal making the transition between tools as barrier-free as possible.",
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "“With the help of a Magentrix customer portal, Kira Systems is delivering on our vision of customer transformation. Removing barriers and offering 24/7, worldwide self-service where our customers can help themselves has dramatically reduced internal costs. Moreover it’s adding value to the already amazing award winning experience our customers enjoy.”",
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "a highly active mergers and acquisitions",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "acquisition in 2024 that brought deal",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Most acquired companies came with relatively",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "That changed with a significant acquisition in",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "to perform during active acquisitions, deliver",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1. Perform during active acquisitions",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "new acquisition from day one. It aligned with the",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "was a meaningful part of the decision. Cvent’s",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "team during a live acquisition. Just hours before",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "making during a live acquisition",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "with confidence during a critical acquisition.",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Kira has 42 total employees.",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "What is Kira’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Kira is",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "\u0001Kira is part of the growing legal tech trend leveraging AI to improve efficiency and reduce risk in contract management. Its success reflects increasing acceptance of AI in professional services and digital transformation in law firms[6].",
+    "url": "https://startupintros.com/orgs/kira",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AIによる文書解析プラットフォームであるKiraの利用を開始しました。 ... — May 6, 2021 · 長島・大野・常松法律事務所（「NO&T」）は、本年1月より、Kira Systemsが提供するAI文書解析プラットフォームであるKiraを日本の大手法律事務所として初めて導入し、英文関連業務における利用を開始しましたので、以下のとおりお知らせいたします。",
+    "url": "https://www.nagashima.com/topics/topic21760/",
+    "pass": 3
+   },
+   {
+    "quote": "Kira — 分かち合いたくなる喜びをつくろう — 分かち合いたくなる喜びをつくろう。Kira は、画像や短い動画を作成・編集できる AI クリエイティブアプリです。",
+    "url": "https://kira.art/ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Systemsの評価・料金・使い方 | Sparkpedia — Kira Systemsは、機械学習とNLPを活用した契約書分析・データ抽出プラットフォーム。1,400以上の契約条項を自動認識し、40以上の法務分野をカバー。100以上の言語に対応し、50以上の契約書タイプを識別可能。AmLaw 100やBig Fourの多くが採用する業界標準のソリューション。",
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Talentとは？ | 機能や料金、導入事例をご紹介【キャプテラ】 — Kira Talentを実際に使用したユーザーのレビューから、製品の機能や価格、メリットデメリットをご覧いただけます。類似製品との比較も簡単、ぴったりのSaaSが見つかるはず！",
+    "url": "https://www.capterra.jp/software/135343/kira-talent",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Systems - AI駆動の効率性で契約管理を革新する - Aitoolnet — Kira Systemsが開発し、最近Literaに買収されたKiraは、強力な機械学習技術を活用して、トップ組織の契約処理と管理方法を革新します。Kiraは、法的戦略に不可欠な条項の識別と抽出を自動化することで、効率性と精度を最適化します。この高度なソリューションは、徹底的な調査を通じて ...",
+    "url": "https://www.aitoolnet.com/ja/kira-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Kira (Japanese exclamation) — \"キラ！\" (pronounced \"kira!\") is a Japanese exclamatory expression meaning \"Sparkle!\" or \"Shine!\". It is derived from \"kirakira\" (キラキラ), the onomatopoeia representing glittering, twinkling, or sparkling brightly. Commonly used in anime, m…",
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "pass": 3
+   },
+   {
+    "quote": "Kira, Aichi - Wikipedia — Kira (吉良町, Kira-chō) was a town located in Hazu District, Aichi Prefecture, Japan. As of May 1, 2004, the town had an estimated population of 22,280 and a population density of 619.2 persons per km 2.",
+    "url": "https://en.wikipedia.org/wiki/Kira,_Aichi",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Japan - The Kira Institute — Kira Japan, as a branch of the Kira Institute, has a unique role in the current landscape of SL Japan, to demonstrate effective uses of the virtual world for enriching our cultural life through events organized by grassroots networks, as well as to potentially bridge the gap between Japanese and English language users.",
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "pass": 3
+   },
+   {
+    "quote": "KIRA | Official Website – Official Website of KIRA — Japanese ... — KIRAがニューアルバム「12」を提げて、待望のツアー開催。 ここからまた、新しいストーリーが始まる。 This is where it begins again. その一瞬を、見逃すな。 ︎ Gallery CRANE presents KIRA LIVE TOUR 2026 “12” 2026.09.06 TOKYO — Star Lounge OPEN 17:30 / START 18:00 2026.10.12 NAGOYA — ell ...",
+    "url": "https://kiranomahou.sakura.ne.jp/web/",
+    "pass": 3
+   },
+   {
+    "quote": "Kira - Customer Case Study — Kira partnered with Catalyst Agents to solve key challenges. \"Kira - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/catalyst-agents/case-study/kira-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Systems: 39% Decrease in Issues Per Customer — The icing on the cake is during the same period their customers grew 71%. All these numbers speak to the power of customer transformation by removing barriers and providing self-service capabilities. Kira Systems Customer Portal Service is the most popular capability among their approximately two-thousand users per quarter.",
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "MLA Canada Case Study: Kira – Kira - Customer Case Study ... — Kira partnered with MLA Canada (Real Estate) to solve key challenges. \"Kira - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/mla-canada/case-study/kira-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "How Cvent Reviewed 360 Contracts in Minutes Using Kira — THE RESULTS 360 contracts in minutes Kira delivered immediate impact for Cvent's legal team during a live acquisition. Just hours before a meeting between the leadership of Cvent and the target company, they needed detailed data on certain provisions for customer contracts recently uploaded to the data room.",
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Litera Kira Case Studies & Customer Success | Cuspera22 Litera Kira Case Studies, Success Stories, & Customer ...How Kira Hug helped Business By Design drive almost $500,000 ... — Stay updated on Litera Kira’s latest product launches, partnerships, and funding news. Curated by Cuspera. Litera Kira has a 4.8/5 star rating. Learn what their customers think, get 22 free case studies and more. Kira co",
+    "url": "https://www.cuspera.com/products/litera-kira-x-8763/customer-story",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Learning – Revenue, Valuation & Top Competitors – 2026 — Discover Kira Learning's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/kira-learning",
+    "pass": 3
+   },
+   {
+    "quote": "Kira 2026 Company Profile: Valuation, Funding & Investors ... — Kira was founded in 2024. Where is Kira headquartered? Kira is headquartered in Miami, FL. What is the size of Kira? Kira has 42 total employees. What industry is Kira in? Kira’s primary industry is Financial Software. Is Kira a private or public company? Kira is a Private company. What is Kira’s current revenue? The current revenue f",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   },
+   {
+    "quote": "Kira: Funding, Team & Investors | Startup Intros — Jul 13, 2026 · The company has generated over $2.5 million in revenue year-to-date, with notable investors including NEA and Andrew Ng’s AI Fund. Ng also serves as Chairman, and Kira Learning was founded in 2021 by Andrea Pasinetti and Jagriti Agrawal.",
+    "url": "https://startupintros.com/orgs/kira",
+    "pass": 3
+   },
+   {
+    "quote": "Kira - 2026 Company Profile, Team, Funding & Competitors - Tracxn — Oct 29, 2026 · Kira is a seed company based in Miami (United States), founded in 2025 by Edrizio De La Cruz, Camilo Jimenez Fuentes, Leonardo Alves and Jose Alberto Diaz Garcia. It operates as a Provider of infrastructure for launching embedded fintech products with AI. Kira has raised $8.7M in funding. The company has 2366 active",
+    "url": "https://tracxn.com/d/companies/kira/__q5uKSO-LziwY1VhhVHgXjEKF9YYGh4N5c2-DkXj5yRU",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Learning Revenue 2025: $8.1M Est. - getlatka.com — Oct 30, 2026 · Kira Learning 2025 estimated revenue: $8.1M. 64 employees. Industry: Education Software. Founded 2022. HQ: United States. Updated Oct 30, 2026.",
+    "url": "https://getlatka.com/companies/kira-learning.com",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "\u0001Kira by Litera is an AI-powered contract review platform widely used by top global law firms. It uses machine learning to identify, extract, and analyze contract clauses and data points, streamlining legal due diligence and contract analysis processes[6].",
+    "url": "https://startupintros.com/orgs/kira",
+    "pass": 3
+   },
+   {
+    "quote": "\u0001- Patented machine learning with high accuracy in clause extraction\u0001- Predictive and generative AI enabling natural language queries\u0001- Trusted by 80% of top 25 M&A law firms and major global legal players\u0001- Battle-tested workflows tailored for legal teams[6]",
+    "url": "https://startupintros.com/orgs/kira",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "\u0001- Embedded AI agents managing compliance, fraud, and treasury autonomously\u0001- Stablecoin-native rails enabling programmable wallets and cross-border payments\u0001- White-labeled, AI-driven universal payment gateway supporting multiple payment types\u0001- Focus on underbanked regions with localized payment collection and payout options\u0001- Scalable, compliant fintech infrastructure with global reach[2][4]",
+    "url": "https://startupintros.com/orgs/kira",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Why is Kira Yamato disliked? What I realized after rewatching ... Aug 31, 2026 · \"Kira will win anyway,\" and feel that the tension of the battles has faded. Especially in \"SEED DESTINY,\" Kira enters the center of the story again while there is a character of protagonist caliber named Shinn Asuka. Therefore, it is no wonder that there were viewers who felt that \"Kira stole Shinn's story.\" 2. Kira's",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "kira｜note kira 毎日を頑張りすぎてしまうあなたへ。 大きく変わらなくてもいい。 自分を取り戻すために、暮らしを整えていく記録。 暮らし、子育て、旅。 小さな気づきをエッセイにしています。 ときどき小説。",
+    "url": "https://note.com/kira_restart",
+    "pass": 3
+   },
+   {
+    "quote": "Not About Beauty Today, but Caring for My Beloved Dog ... Hello, this is Soyokaze. I usually write about beauty for those around their sixties, but today I'd like to write about another pillar of my life: caring for my beloved dog. Our dog is a 13-year-old White Swiss Shepherd named KIRA. He's a large male dog, and lately, he spends much more time sleeping than he used to.",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Why is Kira Yamato disliked? What I realized after rewatching SEED over 20 years later｜シン.ヤマト",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Why is Kira Yamato disliked? What I realized after rewatching SEED over 20 years later",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you have ever watched \"Mobile Suit Gundam SEED,\" I think you have probably come across opinions like these at least once.",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"I don't like Kira Yamato.\"",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"I can't bring myself to like him, even though he's the protagonist.\"",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"He's too strong, so it's not interesting.\"",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On the other hand, there are also people who say,",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Kira is my favorite.\"",
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "子どもと車旅を楽しむ！印刷して遊べる旅ビンゴ＆ミッション",
+    "url": "https://note.com/kira_restart",
+    "pass": 3
+   },
+   {
+    "quote": "ハッピーライティングマラソン#70｜戻ることを考えていた私が、その先を考えはじめた",
+    "url": "https://note.com/kira_restart",
+    "pass": 3
+   },
+   {
+    "quote": "ハッピライティングマラソン#69｜偶然に見えた出会いが、最後にひとつにつながるサスペンス",
+    "url": "https://note.com/kira_restart",
+    "pass": 3
+   },
+   {
+    "quote": "ハッピーライティングマラソン#68｜娘に買った『モモ』を、今度は私が読み直す",
+    "url": "https://note.com/kira_restart",
+    "pass": 3
+   },
+   {
+    "quote": "Not About Beauty Today, but Caring for My Beloved Dog | Getting an Air Mattress for KIRA as He Spends More Time Sleeping｜そよかぜ/アラ還世代の美容と暮らし",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Not About Beauty Today, but Caring for My Beloved Dog | Getting an Air Mattress for KIRA as He Spends More Time Sleeping",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Today isn't about beauty, but about caring for my beloved dog.",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is Soyokaze.",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I usually write about beauty for those around their sixties, but today I'd like to write about another pillar of my life:",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "caring for my beloved dog.",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Our dog is a 13-year-old White Swiss Shepherd named",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "He's a large male dog, and lately, he spends much more time sleeping than he used to.",
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "KIRA (@kira_prod) / X KIRA @kira_prod music🐥maker || work/inquiry📧→ contact@kira.productions Music Producer Germany Born April 2",
+    "url": "https://x.com/kira_prod",
+    "pass": 3
+   },
+   {
+    "quote": "kira (@kiraandfriends) / X Follow PostsPosts Replies Reposts Media Pinned kira @kiraandfriends Sep 7 I made a Youtube channel 🙂 starting with a casual video about my journey drawing backgrounds so far, please check it out! 🔗 bit.ly/3SRQeV1 planning to upload drawing processes later on too thank you 🫶",
+    "url": "https://x.com/kiraandfriends",
+    "pass": 3
+   },
+   {
+    "quote": "Kira (@Kiradavis) / X Kira @Kiradavis Wife, mom, Californian, salty Christian, blurry, Author :Drawing Lines Linktree linktr.ee/kiradavis host @ orangereportoc Media Personality",
+    "url": "https://x.com/kiradavis",
+    "pass": 3
+   },
+   {
+    "quote": "kira. holmat (@kirayhf) / X kira. 🔜 holmat @kirayhf 2h the best part about reading shaman king (or a lot of other manga) is when they draw a 35 year old man and try to convince you that this is a minor",
+    "url": "https://x.com/kirayhf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kira - LinkedIn Kira | 16,745 followers on LinkedIn. The only AI-native platform where curriculum, intervention, and assessment work together as one. | One platform for personalized, instructional coherence ...",
+    "url": "https://www.linkedin.com/company/kira-learning",
+    "pass": 3
+   },
+   {
+    "quote": "Kira - LinkedIn Kira | 7,703 followers on LinkedIn. AI-Powered, DeFi Infrastructure for Global Enterprises | Kira is building the first AI banking infra for cross border payments. We provide modern banking ...",
+    "url": "https://www.linkedin.com/company/kirafinai",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Systems - LinkedIn Kira Systems | 16,527 followers on LinkedIn. Kira enlightens the world’s enterprises by enabling them to truly know what’s in their contracts & documents. | Kira Systems helps enterprises uncover relevant information from their contracts. Our easy-to-use machine learning software requires no consulting engagement and no technical expertise to get started. About Kira Kira is",
+    "url": "https://ca.linkedin.com/company/kirasystems",
+    "pass": 3
+   },
+   {
+    "quote": "KIRA - Lab Grown Diamonds | LinkedIn KIRA is the world’s largest growers of lab-grown diamonds, operating 4,000+ advanced growing machines and producing at unmatched scale. With over 250,000+ certified diamonds, 7,300+ skilled professionals, and a 75 MW solar-powered infrastructure, we combine technology, precision, and responsibility to deliver consistent, high-quality CVD diamonds to global reta",
+    "url": "https://in.linkedin.com/company/kiradiamonds",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kira Kosarin - FacebookKira Outdoors | Los Angeles CA - FacebookLava lamp - Car Interior Parts - Stockbridge, Georgia ...Kiraキラ - FacebookKira - FacebookKira Noir - FacebookKira Profiles - Facebook 2 days ago · Kira Kosarin. 1,189,869 followers · 7,518 talking about this. Actor, musician, internet girlie, Phoebe Thunderman Feb 17, 2025 · Kira Outdoors, Los Angeles. 122,126 followers · 25 talking a",
+    "url": "https://www.facebook.com/kirakosarinofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "Kira Outdoors | Los Angeles CA - Facebook Feb 17, 2025 · Kira Outdoors, Los Angeles. 122,126 followers · 25 talking about this. Adventurer and lover of the outdoors. Showing the realities of being out in the bush.",
+    "url": "https://www.facebook.com/kiratWilderness/",
+    "pass": 3
+   },
+   {
+    "quote": "Kiraキラ - FacebookKira - FacebookKira Noir - FacebookKira Profiles - Facebook Oct 28, 2026 · Kiraキラ. 925,431 followers · 10,911 talking about this. Entertainment website Oct 15, 2026 · What’s KIRA AI? KIRA is an innovative AI-powered tool designed to help educators streamline planning, personalize instruction, and bring fresh, creative ideas into the classroom faster than ever. Our Magnet team spen",
+    "url": "https://www.facebook.com/kiiraph/",
+    "pass": 3
+   },
+   {
+    "quote": "Kira - FacebookKira Noir - FacebookKira Profiles - Facebook Oct 15, 2026 · What’s KIRA AI? KIRA is an innovative AI-powered tool designed to help educators streamline planning, personalize instruction, and bring fresh, creative ideas into the classroom faster than ever. Our Magnet team spent the day exploring its cool features and finding smart, innovative ways to boost learning across all our uni",
+    "url": "https://www.facebook.com/KiraLearningCSandAI/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kira-learning.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nagashima.com/topics/topic21760/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kira.art/ja-JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sparkpedia.net/tools/kira-systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.capterra.jp/software/135343/kira-talent",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/KISS_JAPAN_DANCING_DYNA-MIX_TM_NETWORK_ARENA_TOUR",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Kira,_Aichi",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/catalyst-agents/case-study/kira-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/mla-canada/case-study/kira-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sap.com/partners/partner-program.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://partners.adobe.com/digitalexperience/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/kira-learning",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/894548-98",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://startupintros.com/orgs/kira",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kira/__q5uKSO-LziwY1VhhVHgXjEKF9YYGh4N5c2-DkXj5yRU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kira_restart",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kira_prod",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kiraandfriends",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kiradavis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kirayhf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kira-learning",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kirafinai",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/kirasystems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/kiradiamonds",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kirakosarinofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kiratWilderness/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kiiraph/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KiraLearningCSandAI/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KIRA",
+   "results": [
+    "https://grokipedia.com/page/Kira_Hilliker",
+    "https://www.kira-learning.com/",
+    "https://kira.art/explore",
+    "https://kira.art/",
+    "https://www.kiratalent.com/",
+    "https://kira-restaurant.com/",
+    "https://deathnote.fandom.com/wiki/Kira",
+    "https://www.tiktok.com/@kira",
+    "https://ja.wikipedia.org/wiki/KIRA"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KIRA 日本 導入",
+   "results": [
+    "https://www.nagashima.com/topics/topic21760/",
+    "https://kira.art/ja-JP",
+    "https://sparkpedia.net/tools/kira-systems",
+    "https://www.capterra.jp/software/135343/kira-talent",
+    "https://www.aitoolnet.com/ja/kira-systems",
+    "https://www.re-products.co.jp/news/karcher-kira-first/",
+    "https://www.kiracorp.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KIRA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://metoree.com/companies/15431/distributors/osaka/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.kiracs.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KIRA Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/KISS_JAPAN_DANCING_DYNA-MIX_TM_NETWORK_ARENA_TOUR",
+    "https://grokipedia.com/page/Kira_Japanese_exclamation",
+    "https://en.wikipedia.org/wiki/Kira,_Aichi",
+    "http://kira.org/index.php?option=com_content&task=view&id=90&Itemid=120",
+    "https://kiranomahou.sakura.ne.jp/web/",
+    "https://www.kiranola.com/",
+    "https://www.youtube.com/watch?v=qpcz3-iDUP8",
+    "https://www.kiracorp.co.jp/en/",
+    "https://www.kiracorp.co.jp/en/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KIRA manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/catalyst-agents/case-study/kira-customer-case-study",
+    "https://www.magentrix.com/case-studies/kira-systems-case-study",
+    "https://www.casestudies.com/company/mla-canada/case-study/kira-customer-case-study",
+    "https://www.litera.com/sites/default/files/file/2026-06/Kira_CVENT_Case_Study.pdf",
+    "https://www.cuspera.com/products/litera-kira-x-8763/customer-story",
+    "https://www.featuredcustomers.com/vendor/litera-kira/case-studies",
+    "https://kirahug.com/wp-content/uploads/2017/08/Kira-Hug-Case-Study-Full.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KIRA white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.autodesk.com/support/partners",
+    "https://www.sap.com/partners/partner-program.html",
+    "https://partners.adobe.com/digitalexperience/",
+    "https://www.seoreseller.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.t-mobile.com/business/partner-recruitment"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KIRA founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/kira-learning",
+    "https://pitchbook.com/profiles/company/894548-98",
+    "https://startupintros.com/orgs/kira",
+    "https://tracxn.com/d/companies/kira/__q5uKSO-LziwY1VhhVHgXjEKF9YYGh4N5c2-DkXj5yRU",
+    "https://getlatka.com/companies/kira-learning.com",
+    "https://pitchbook.com/profiles/company/490683-61",
+    "https://prospeo.io/c/kira-revenue"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KIRA",
+   "results": [
+    "https://note.com/open_fowl1666/n/n52d3155dc686?hl=en",
+    "https://note.com/kira_restart",
+    "https://note.com/kira_se",
+    "https://note.com/kira_sora/n/n2b73c3f44379?hl=en",
+    "https://note.com/hiro_mimosa/n/n6adee850dd4c?hl=en",
+    "https://tales.note.com/kirakiraspino/wha6d2vidyvkm/episodes/esaxo4ky1tbdw",
+    "https://tales.note.com/kirakiranahito/wpn36q0ymgz8v"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KIRA",
+   "results": [
+    "https://x.com/kira_prod",
+    "https://x.com/kiraandfriends",
+    "https://x.com/kiradavis",
+    "https://x.com/kirayhf",
+    "https://x.com/kiraagentsxyz",
+    "https://x.com/KIRARHY",
+    "https://x.com/Stylish_Kira"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KIRA",
+   "results": [
+    "https://www.linkedin.com/company/kira-learning",
+    "https://www.linkedin.com/company/kirafinai",
+    "https://ca.linkedin.com/company/kirasystems",
+    "https://in.linkedin.com/company/kiradiamonds",
+    "https://in.linkedin.com/company/kira-diamtech-pvt-ltd-magob",
+    "https://mx.linkedin.com/in/kira-i-a1b6b533",
+    "https://ca.linkedin.com/in/kira01allen"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KIRA",
+   "results": [
+    "https://www.facebook.com/kirakosarinofficial/",
+    "https://www.facebook.com/kiratWilderness/",
+    "https://www.facebook.com/kiiraph/",
+    "https://www.facebook.com/KiraLearningCSandAI/",
+    "https://www.facebook.com/p/Kira-Noir-61577043212966/",
+    "https://www.facebook.com/public/Kira/",
+    "https://l.facebook.com/marketplace/item/1797788161511025/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KIRA note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://en.wikipedia.org/wiki/Light_Yagami",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.instagram.com/kira___note/",
+    "https://note.com/pome_kira",
+    "https://note.com/koh_kira/n/nc6b384271dbd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KIRA X 投稿",
+   "results": [
+    "https://search.yahoo.co.jp/realtime/search/kira/",
+    "https://www.pixiv.net/artworks/123413654",
+    "https://fantia.jp/fanclubs/542471/posts",
+    "https://www.instagram.com/kirax404/",
+    "https://x.com/KiraKira3988/status/2085653692376903748",
+    "https://kira0679.fanbox.cc/posts",
+    "https://x.com/kira7kr/status/2128114449731211500"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索13回）"
+ }
+}

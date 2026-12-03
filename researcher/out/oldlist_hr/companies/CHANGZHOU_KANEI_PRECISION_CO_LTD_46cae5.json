@@ -1,0 +1,477 @@
+{
+ "name": "CHANGZHOU KANEI PRECISION CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T02:45:11.505546+00:00",
+ "official_url": "http://www.czkanei.cn/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "No. 10 Shuangyong Road, Xixiashu Town, Xinbei District, Changzhou City, Jiangsu Province",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "label": "Address",
+    "value": "No. 10 Shuangyong Road, Xixiashu Town, Xinbei District, Changzhou City, Jiangsu Province",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "chenxinhai1975@163.com",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "label": "Email",
+    "value": "chenxinhai1975@163.com",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Our factory is a specialized production enterprise that produces solid hard alloy and alloy inlaid cutting tools, with strong technical strength and advanced testing methods.",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "In promoting the process of modern enterprises, we will continue to pursue the purpose of high performance, high quality, and high efficiency,",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Attention Changzhou Kane Precision Tools Co., Ltd., learn more information",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Address: No. 10 Shuangyong Road, Xixiashu Town, Xinbei District, Changzhou City, Jiangsu Province",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Website construction: Changzhou SEO powered by Chinese enterprise",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Changzhou Kane Precision Tools Co., Ltd. is located at No. 8 Taihang Mountain Road, Xixiashu Town, Xinbei District, Changzhou.",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   },
+   {
+    "quote": "Our factory is a specialized production enterprise that produces solid hard alloy and alloy inlaid cutting tools, with strong technical strength and advanced testing methods. Welcome new and old customers to visit.",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   },
+   {
+    "quote": "In promoting the process of modern enterprises, we will continue to pursue the purpose of high performance, high quality, and high efficiency, in order to meet the needs of users for technological transformation and various supporting cutting tools. Sincerely looking forward to working with you and providing us with support and guidance.",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   },
+   {
+    "quote": "Address: No. 10 Shuangyong Road, Xixiashu Town, Xinbei District, Changzhou City, Jiangsu Province",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   },
+   {
+    "quote": "Website construction: Changzhou SEO powered by Chinese enterprise",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Our factory is a specialized production enterprise that produces solid hard alloy and alloy inlaid cutting tools, with strong technical strength and advanced testing methods.",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Our factory is a specialized production enterprise that produces solid hard alloy and alloy inlaid cutting tools, with strong technical strength and advanced testing methods. Welcome new and old customers to visit.",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email: chenxinhai1975@163.com",
+    "url": "http://www.czkanei.cn/",
+    "pass": 1
+   },
+   {
+    "quote": "Email: chenxinhai1975@163.com",
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.czkanei.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.czkanei.cn/About.html?introId=2",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.kntools.com/wap_index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.carbideend-mill.com/aboutus.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanouprecision.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cantypowertools.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8494",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.forward-corp.co.jp/parts/relay-corp.html",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://kurodaprecision.com/jp/products/support/distributor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kankyo-group.com/footer_component.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.kntools.com/wap_index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.okmtools.com/news1_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yrnendmill.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.czjoomei.cn/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E960AuH_P1yPDz_M5IBHyf21tKG_7Q2aDkNAZHSZMXMyL2ZDUJ8ML",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.grinding.com/en/news-media/media-library/case-studies/je-precision-tool-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://topcraftprecision.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuma.co.jp/english/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kntools.com/wap_index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbacarbidetool.com/contact/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.okmtools.com/index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kntools.com/wap_index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.konaequity.com/company/small-precision-tools-4869656612/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://growjo.com/company/KYOCERA_SGS_Precision_Tools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://en.czjoomei.cn/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. 日本 導入",
+   "results": [
+    "http://www.kntools.com/wap_index_en.html",
+    "https://www.carbideend-mill.com/aboutus.html",
+    "https://www.kanouprecision.com/",
+    "https://www.cantypowertools.com/",
+    "http://www.czkanei.cn/",
+    "https://baike.baidu.com/ja/item/Changzhou%20Hangxin%20Precision%20Technology%20Co.%2C%20Ltd./8215011",
+    "https://www.yycncmachining.com/top-8-precision-cnc-machining-companies-in-japan/",
+    "https://www.sekiguchi-mfg.co.jp/factory/",
+    "https://www.kanougroup.co.jp/download/images/KANOUPRECISION(VER180611).pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8494",
+    "https://www.forward-corp.co.jp/parts/relay-corp.html",
+    "https://kurodaprecision.com/jp/products/support/distributor/",
+    "https://www.kankyo-group.com/footer_component.html",
+    "https://kanei.tokyo/contact",
+    "https://www.konustools.com/rn/BusinessProfile/info.html",
+    "https://www.kanougroup.co.jp/",
+    "https://www.kanei-trading.com/",
+    "https://www.hashiudo-denshi.jp/maker/",
+    "https://czknjmgj.en.alibaba.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. Japan",
+   "results": [
+    "http://www.kntools.com/wap_index_en.html",
+    "http://www.okmtools.com/news1_en.html",
+    "https://yrnendmill.en.alibaba.com/",
+    "http://en.czjoomei.cn/",
+    "https://www.cbacarbidetool.com/contact/",
+    "https://www.carbideend-mill.com/aboutus.html",
+    "http://www.udetool.com/Product-115.html",
+    "http://www.cz-master.com/en/",
+    "https://ky-tools.com/?srsltid=AY6E963VyNjIQdsjOpmlQX52tuAGg5fqJy7VvBEw-K80BnUIQPtP_C3B",
+    "https://www.maktekfuari.com/en/brand/changzhou-kanei-precision-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/precision-manufacturing-case-studies--39176?srsltid=AY6E960AuH_P1yPDz_M5IBHyf21tKG_7Q2aDkNAZHSZMXMyL2ZDUJ8ML",
+    "https://www.grinding.com/en/news-media/media-library/case-studies/je-precision-tool-case-study/",
+    "https://topcraftprecision.com/case-studies/",
+    "https://www.okuma.co.jp/english/case/",
+    "https://www.pekoprecision.com/resources/casestudies/",
+    "https://jotsjournal.org/articles/10.21061/jots.v27i2.a.3",
+    "https://kle-inc.com/capabilities/case-study/",
+    "https://www.gompc.net/about/case-studies-precision-machining",
+    "https://www.cmc-usa.com/case-studies.html",
+    "https://www.maktekfuari.com/en/brand/changzhou-kanei-precision-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "http://www.kntools.com/wap_index_en.html",
+    "https://www.cbacarbidetool.com/contact/",
+    "http://www.okmtools.com/index_en.html",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://cylontools.com/become-a-distributor/",
+    "https://webinone.com/reseller-program",
+    "https://www.whitelabelcomm.com/white-label-partner-program/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://ky-tools.com/contact.html?srsltid=AY6E9605rsrPI1tQbCoB8aLtL9TV0Hs2PRO8L1YG95x7EEAcT-IzZ8sz",
+    "https://icatalog.expocentr.ru/en/exhibitions/f33d045e-98f8-11ef-80ce-a0d3c1fab97f/exhibitors/382436"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. founded funding employees revenue",
+   "results": [
+    "http://www.kntools.com/wap_index_en.html",
+    "https://www.konaequity.com/company/small-precision-tools-4869656612/",
+    "https://growjo.com/company/KYOCERA_SGS_Precision_Tools",
+    "http://en.czjoomei.cn/",
+    "http://www.okmtools.com/news1_en.html",
+    "https://www.cbacarbidetool.com/contact/",
+    "https://ky-tools.com/contact.html?srsltid=AY6E9622aB1FrKLezP0P3xKz0x7VpHOzGMojgD5DTmethNsVLdYSCTDI",
+    "http://www.cz-master.com/en/about/",
+    "https://finance.yahoo.com/quote/6829.TWO/profile/",
+    "https://discovery.patsnap.com/company/changzhou-kanai-precision-tools/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com CHANGZHOU KANEI PRECISION CO., LTD.",
+   "results": [
+    "https://note.com/chouzan/n/n7e15eb993c17?hl=en",
+    "https://note.com/kanei725/n/nf5f65050ffe9?hl=en",
+    "https://note.com/kohei_benkyo/n/n6d2868d9d05d?hl=en",
+    "https://note.com/_saku_love_/n/n3e0352a23ba0?hl=en",
+    "https://note.com/kanei_trade",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/tmofficebamba/n/n09efd9c323b8?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CHANGZHOU KANEI PRECISION CO., LTD.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2125534072269427022",
+    "https://jf.x.com/images/media-preview/2124449069321929067",
+    "https://x.com/camilo4221kanei",
+    "https://x.com/AKA_Kanei/status/2126856806622433677",
+    "https://x.com/KeiN307",
+    "https://x.com/KANEI2609",
+    "https://x.com/CIMT2025"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CHANGZHOU KANEI PRECISION CO., LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com CHANGZHOU KANEI PRECISION CO., LTD.",
+   "results": [
+    "https://www.facebook.com/CIMT2025/posts/emo2025-companies-from-chinazhejiang-jinfulong-machine-tool-accessories-co-ltdha/1100073882341740/",
+    "https://www.facebook.com/czprecision/",
+    "https://www.facebook.com/CIMT2025/posts/emo2025-companies-from-chinazhejiang-meiri-intelligent-machinery-coltdhall-11-st/1106608685021593/",
+    "https://www.facebook.com/CIMT2025/posts/emo2025-companies-from-chinayantai-fullove-cutting-tools-coltdhall-3-stand-e01ww/1106570711692057/",
+    "https://www.facebook.com/CIMT2025/posts/emo2025-companies-from-chinachengdu-yinpu-technology-co-ltdhall-5-stand-f51/1100070492342079/",
+    "https://www.facebook.com/CIMT2025/posts/emo2025-companies-from-chinamasterlink-intelligent-technology-coltdhall-6-stand-/1100860512263077/",
+    "https://www.facebook.com/p/Changzhou-AMG-Precision-Tools-Co-Ltd-61576927543688/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. note 社長",
+   "results": [
+    "https://www.kanouprecision.com/help/about.html",
+    "https://bestool-kanon.co.jp/english/corporate/index.html",
+    "https://www.nskmicro.co.jp/english/company/company01.html",
+    "https://note.com/info/m/m9d9015b8e27a",
+    "https://www.youtube.com/watch?v=UNywhKF75tA",
+    "https://note.com/kaonavi",
+    "https://ir.note.jp/en/aboutus",
+    "https://www.konustools.com/rn/BusinessProfile/info.html",
+    "https://ir.npt-cn.com/pressreleases/detail/eaa291cb-6e85-4202-b196-9c85f08b3eb9",
+    "https://www.maktekfuari.com/en/brand/changzhou-kanei-precision-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CHANGZHOU KANEI PRECISION CO., LTD. X 投稿",
+   "results": [
+    "http://www.czkanei.cn/",
+    "https://x.com/ni_mo1028",
+    "https://www.reddit.com/r/handtools/comments/1d475h4/cross_post_to_my_first_3d_printed_hand_plane/?tl=ja",
+    "https://www.keidanren.or.jp/journal/times/2018/0405_08.html",
+    "http://www.czkanei.cn/About.html?introId=2",
+    "https://note.com/kikakusya/n/n5ffb5361c7a3",
+    "https://www.meti.go.jp/meti_lib/report/2022FY/000632.pdf",
+    "https://dmd.nihs.go.jp/jisedai/3Dimplant/H26_report.pdf",
+    "https://x.com/i/trending/2012465583049281688",
+    "https://en.industryarena.com/czkanei"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

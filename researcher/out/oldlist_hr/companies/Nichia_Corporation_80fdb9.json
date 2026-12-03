@@ -1,0 +1,1274 @@
+{
+ "name": "Nichia Corporation",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-03T03:14:56.947399+00:00",
+ "official_url": "https://www.nichia.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "48561 Alpha Drive, Suite 100, Wixom, Michigan 30096, US",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Nichia will Exhibit and Present at JMAG User Conference 2026 in Tokyo, Japan",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Newly Listed Products (2026.11.17)",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Nichia Expands Content on Its Magnetic Materials Page",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Intellectual property: Nichia and ams OSRAM sign broad patent cross-license agreement",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 1
+   },
+   {
+    "quote": "“Insulation and Protection”™",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "NICHIAS contributes to the conservation of the global environment by supporting various industries with its five businesses based on its “Insulation and Protection”™ technologies that consist of the likes of sealing, insulation, soundproofing, fireproofing, corrosion-resistance, and clean-tech.",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Products Business",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Products Business",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Search by Product Category",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "SNI Certification Obtained for Indonesia-made Rock Wool Products",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "[Warning] Please be aware of fraudulent e-mails pretending to be from our company",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Exploring and providing various themes such as 'the realization of a mercury-free society,' 'the quality of light,' and more.",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Natural and clear white color visibility improves the joy in life due to better sight",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "emissions, improve driving safety, and achieve compact and lightweight lighting fixtures. Nichia will continue to explore how LED light sources can contribute to future vehicles.",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia pursues high brightness, low power consumption, high image quality, and high visibility, in order to provide people with information, fun, and safety.",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia's small and high-brightness LEDs achieve high reliability and a wide color gamut according to the demands of display devices, contributing to high-quality video representation.",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia's laser diodes (LD) cover a wide range of colors from UV to blue, green, and red. Nichia strives to provide the world's best quality, a diverse product lineup, and stable supply to meet various needs.",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Newly Listed Products (2026.11.17)",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Product offerings ranging from UV to red wavelengths",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "LDs for projection with diverse optical outputs, wavelengths, and packages, supporting various applications from large-scale events to portable devices.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Blue-violet LD with high beam quality required for high-density optical data storage and high reliability backed by extensive production experience.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "A high-luminance white color LD for automotive headlights and an RGB LD for a wide variety of automotive projection applications.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Stable Production System",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia's laser diodes deliver world-class quality and optical output power. With stable emission performance and exceptional durability, they offer high reliability even in demanding industrial, medical, and automotive environments. The world-class brightness and high efficacy of Nichia's blue lasers enable high-speed material processing and open up new possibilities across a wide range of fields.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia has also been developing packages, focusing on miniaturization, high density, and lower costs. These efforts enable new solutions for a wide range of applications, including projection, lighting, industrial, automotive, and medical. Additionally, Nichia continues to drive innovation by exploring new possibilities, such as",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Projectors Equipped with Nichia Laser Diodes Installed in All Eight Screens at Cinema Sunshine Kitajima",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Opened a laser processing solution laboratory in Kariya City, Aichi Prefecture",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia starts in-house production and sales of high-power red laser diodes in addition to its long-standing production of blue and green",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia's contribution to a realization of a mercury-free society:Vol.8 Alternative Technologies to High-pressure Mercury Short Arc Lamps for Photolithography of Printed Circuit Boards (PCBs)",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia's contribution to a realization of a mercury-free society:Vol.5 Alternative Technologies to Ultra-High-Pressure Mercury Lamps for Projector Applications",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Journal of Japan Laser Processing Society, Vol. 25, No. 3, pp. 145-148",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Applied Physics Express, 2, 062201",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Conference Presentations",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Exceeding 3 kW high-power and high-brightness blue laser light source for laser processing using wavelength beam combining technology",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Blue and Green Laser Diodes for Cinema Projectors",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "kW-class High-power and High-brightness Blue Laser for Laser Processing using Wavelength Beam Combining Technology",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "The 9th International Congress on Laser Advanced Materials Processing(LAMP)",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Recent Progress of Green and Blue GaN-based Vertical-Cavity Surface-Emitting Lasers",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Recent Improvement in Nitride Lasers",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Three Primary Color LD Module",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "2013 Conference on Lasers and Electro-Optics Pacific Rim (CLEOPR)",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Recent Progress of High-Power GaN-Based Laser Diodes",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "The latest achievements of GaN-based laser diodes are summarized, focused on two topics: watt-class high-power edge-emitting lasers and milliwatt-class vertical-cavity surface-emitting lasers. These light sources have high efficiency and high reliability, which are suitable for various display applications such as laser projectors and/or ARIVR displays.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "• Cutting for the production engineering group",
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Main processing criteria:",
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "lies in its inclusion of free support and the capability for us to achieve automation independently. To promote our internal digital transformation (DX) initiative, we’ve established a team dedicated to utilizing RK and are actively working on automating various tasks.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Steel Works, founded in 1908, is a secondary processing manufacturer of steel. We are involved in the manufacturing, processing, and sales of a wide range of products, including highly corrosion-resistant galvanized wires used in fences around towns, special wires used in automobiles and electrical wiring, and high-tension bolts used in buildings and steel towers.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Among these products, our galvanized wires, achieve top sales in the industry due to their outstanding performance. This has allowed our company to become a trusted partner in the industry.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "We primarily use RK to automate tasks such as \"creating trend management charts for product testing\" and \"simplifying internal ordering procedures.\"",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "The \"trend management chart creation\" automatically generates line graphs from numerical data collected during product testing. This allows us to quickly identify anomalies and eliminates human input errors.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "The \"simplification of internal ordering procedures\" enables us to complete internal ordering tasks using only Excel, without directly accessing the core system. This implementation has eased the workload at the operational level by eliminating the need to interact directly with the core system.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Additionally, RK automates tasks like arranging and pasting over 100 photos taken for investigations into Excel and renaming PDF file names received from customers according to our company's best practices. Using RK to automate these processes has significantly reduced the effort and time spent on routine tasks.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "We learned about RK through a promotional email from KEYENCE. At that time, there was increasing momentum within our company to promote DX. This prompted us to inquire further and learn more details about RK.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "We were drawn to RK because it seemed easy to implement. The selling point of \"simplicity\" and the presence of a \"navigation feature\" for straightforward operation were appealing. While we were aware of",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "RPA (Robotic Process Automation)",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Tasks such as \"creating trend management charts\" and \"simplifying order procedures\" that were mentioned previously were also included in this list.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "It took us some time to grasp the concept of RPA and business automation, as it was our first tool of its kind. However, by utilizing the free accompanying support and making inquiries via email, we managed to make progress through the teamwork of the RK Utilization Team.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "With RK, we can automate our own processes with basic computer knowledge without the need for specialized professionals. This eliminates the need for coordination with other departments or external companies, reduces development time, and doesn't require an additional budget. It allows for easy creation and fine-tuning of automations.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Acts as a Business Process Manual:",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Created scenarios are detailed with specific actions like \"launch Excel\" and \"write to this cell,\" allowing them to serve as detailed operational manuals. This transparency allows anyone to understand and follow the procedures without the automation becoming a black box.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nichia will Exhibit and Present at JMAG User Conference 2026 in Tokyo, Japan",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Journal of Japan Laser Processing Society, Vol. 25, No. 3, pp. 145-148",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Journal of Applied Physics, 45, L749-L751",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Journal of Applied Physics, 45, L1223-L1225",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Journal of Applied Physics, 42, L1318-L1320",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Journal of Applied Physics, 39(7A), L647-L650",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Encouragement Award for the 16th Laser Society of Japan Industry Awards",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "The Excellence Award for the 12th Laser Society of Japan Industry Awards",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Society Award of the Phosphor Research Society, the Electrochemical Society of Japan (Blue-Violet Nitride Semiconductor Laser Diodes)",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia, Japan",
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia is a Japanese chemical engineering and",
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation is the US subsidiary of the world’s leading manufacturer of optical semiconductors, Nichia Corporation of Japan. Nichia Corporation has 20 locations worldwide including 3 offices in the US to provide convenient and reliable customer support to thousands of customers across the globe.",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichias had revenue of 73.94B JPY in the quarter ending September 30, 2026, with 21.81% growth. This brings the company's total for the last twelve months to 275.06B, up 8.89% year-over-year. In the fiscal year ending March 31, 2026, Nichias had annual revenue of 251.91B, down 1.79%. That makes Nichias the 5,542nd largest company in the world by revenue and 574th in Japan.",
+    "url": "https://stockanalysis.com/quote/tyo/5393/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "• Connection to the Indo-Pacific Strategy: In the supply chain strengthening in the Indo-Pacific region promoted by the Japanese government, it is expected that Nichia's products will contribute to infrastructure development and the introduction of energy-saving technologies.",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Corporation is not merely an LED manufacturer, but an entity directly linked to Japan's industrial strategy and geopolitical positioning from the perspectives of:",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Newly Listed Products (2026.11.17)",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 1
+   },
+   {
+    "quote": "当社グループは、当社、子会社14社及び持分法適用関連会社1社により構成されており、正極材料、LEDとその応用製品を主とした光半導体、その他の3部門に関係する事業を主として行っています",
+    "url": "https://irbank.net/E02098",
+    "pass": 3
+   },
+   {
+    "quote": "連結子会社14社",
+    "url": "https://irbank.net/E02098",
+    "pass": 3
+   },
+   {
+    "quote": "Newly Listed Products (2026.11.17)",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Additionally, RK automates tasks like arranging and pasting over 100 photos taken for investigations into Excel and renaming PDF file names received from customers according to our company's best practices. Using RK to automate these processes has significantly reduced the effort and time spent on routine tasks.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "To effectively implement RK, we formed a team of six members to utilize RK and build automations. This team works continuously on automating various tasks through regular meetings. The first step taken by this team was to identify tasks for automation. We listed areas where current tasks are time-consuming or labor-intensive and could potentially be automated.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "As digital skills grow internally, ideally, employees from various departments will begin to consider automating their own tasks. This fosters a culture where everyone sees opportunities for automation.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation Revenue",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Nichia America Corporation",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation is the US subsidiary of the world’s leading manufacturer of optical semiconductors, Nichia Corporation of Japan. Nichia Corporation has 20 locations worldwide including 3 offices in the US to provide convenient and reliable customer support to thousands of customers across the globe.",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Nichia America Corporation?",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Nichia America Corporation have?",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichias (TYO:5393) Revenue",
+    "url": "https://stockanalysis.com/quote/tyo/5393/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichias had revenue of 73.94B JPY in the quarter ending September 30, 2026, with 21.81% growth. This brings the company's total for the last twelve months to 275.06B, up 8.89% year-over-year. In the fiscal year ending March 31, 2026, Nichias had annual revenue of 251.91B, down 1.79%. That makes Nichias the 5,542nd largest company in the world by revenue and 574th in Japan.",
+    "url": "https://stockanalysis.com/quote/tyo/5393/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/tyo/5393/revenue/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial Plants Business",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Products Business",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "We planted mangroves with the team from the factory in Indonesia",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Green Day Activity at the Factory in Haiphong, Vietnam – Building a Green Campus Towards Biodiversit",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive RGB Laser Diode",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Freely decorate automobiles with Nichia's automotive RGB laser diode",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "Highly reliable and small LEDs to support flexible designs for automotive applications (IATF16949 certification)",
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "pass": 3
+   },
+   {
+    "quote": "For use in a wide range of applications, including industrial, consumer, automotive, and many more",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive RGB Laser Diode",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Freely decorate automobiles with Nichia's automotive RGB laser diode",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia has LDs with a wide range of wavelengths (ultraviolet to blue, green, and red) and optical outputs. The LDs contribute to the high definition and throughput required for medical and industrial equipment.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "A high-luminance white color LD for automotive headlights and an RGB LD for a wide variety of automotive projection applications.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia's laser diodes deliver world-class quality and optical output power. With stable emission performance and exceptional durability, they offer high reliability even in demanding industrial, medical, and automotive environments. The world-class brightness and high efficacy of Nichia's blue lasers enable high-speed material processing and open up new possibilities across a wide range of fields.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia has also been developing packages, focusing on miniaturization, high density, and lower costs. These efforts enable new solutions for a wide range of applications, including projection, lighting, industrial, automotive, and medical. Additionally, Nichia continues to drive innovation by exploring new possibilities, such as",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing company. It specializes in the",
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing of light-emitting diodes, laser diodes,",
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Steel Works, founded in 1908, is a secondary processing manufacturer of steel. We are involved in the manufacturing, processing, and sales of a wide range of products, including highly corrosion-resistant galvanized wires used in fences around towns, special wires used in automobiles and electrical wiring, and high-tension bolts used in buildings and steel towers.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor Manufacturing",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation is the US subsidiary of the world’s leading manufacturer of optical semiconductors, Nichia Corporation of Japan. Nichia Corporation has 20 locations worldwide including 3 offices in the US to provide convenient and reliable customer support to thousands of customers across the globe.",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Corporation is not merely an LED manufacturer, but an entity directly linked to Japan's industrial strategy and geopolitical positioning from the perspectives of:",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "[Warning] Please be aware of fraudulent e-mails pretending to be from our company",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "For any questions or inquiries regarding Nichia Laser Diodes, feel free to contact us.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "We learned about RK through a promotional email from KEYENCE. At that time, there was increasing momentum within our company to promote DX. This prompted us to inquire further and learn more details about RK.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "It took us some time to grasp the concept of RPA and business automation, as it was our first tool of its kind. However, by utilizing the free accompanying support and making inquiries via email, we managed to make progress through the teamwork of the RK Utilization Team.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "The accessible pricing made it easier for us to adopt RK. After receiving the promotional email, we saw that the licensing options available suited our needs perfectly and allowed us to place an order within a month.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "I'm very satisfied with the support system. They offer a \"customer success\" service that assists with operation for free, and it's reassuring knowing I can consult them about any issues I encounter. The response time is excellent; when I email questions to the support team, I receive clear explanations either the same day or the next day.",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nichia - Wikipedia — Nichia Corporation (日亜化学工業株式会社, Nichia Kagaku Kōgyō Kabushiki-gaisha) is a Japanese chemical engineering and manufacturing company headquartered in Anan, Japan with global subsidiaries.",
+    "url": "https://en.wikipedia.org/wiki/Nichia",
+    "pass": 3
+   },
+   {
+    "quote": "NICHIA CORPORATION — Products View All Events View All 2026-12-02 Event Nichia will Exhibit and Present at JMAG User Conference 2026 in Tokyo, Japan 2026-11-17 Products Newly Listed Products (2026.11.17) 2026-11-02 Event Nichia will Exhibit at Formnext 2026 in Frankfurt, Germany 2026-10-29 Event Nichia will Exhibit at IES Street and Area Lighting Conference 2026 in ...",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichias Corporation — Nichias Corporation’s gaskets, packing, insulation, fluoropolymer products, autoparts (automotive parts), building materials, and installation work",
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "LED | NICHIA CORPORATION — Nichia's small and high-brightness LEDs achieve high reliability and a wide color gamut according to the demands of display devices, contributing to high-quality video representation.",
+    "url": "https://led-ld.nichia.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia - Wikipedia — Nichia Corporation (日亜化学工業株式会社, Nichia Kagaku Kōgyō Kabushiki-gaisha) is a Japanese chemical engineering and manufacturing company headquartered in Anan, Japan with global subsidiaries. It specializes in the manufacturing and distribution of phosphors, including light-emitting diodes (LEDs), laser diodes, battery materials, and calcium chloride. [3] 2014 Nobel Prize in ...",
+    "url": "https://en.wikipedia.org/wiki/Nichia",
+    "pass": 3
+   },
+   {
+    "quote": "LED | NICHIA CORPORATION — Nichia's laser diodes (LD) cover a wide range of colors from UV to blue, green, and red. Nichia strives to provide the world's best quality, a diverse product lineup, and stable supply to meet various needs.",
+    "url": "https://led-ld.nichia.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "LD | NICHIA CORPORATION — Nichia's laser diodes deliver world-class quality and optical output power. With stable emission performance and exceptional durability, they offer high reliability even in demanding industrial, medical, and automotive environments.",
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "Nichias Corporation — Nichias Corporation’s gaskets, packing, insulation, fluoropolymer products, autoparts (automotive parts), building materials, and installation work",
+    "url": "https://www.nichias.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "SEM12_Case Study Nichia_Cutting LED Chips_v2 - synova.ch — LED Nichia is a Japanese chemical engineering and manufacturing company. It specializes in the manufacturing of light-emitting diodes, laser diodes, and other electronic components. Since the introduction of the Blue LED in 1993, Nichia developed the first white LED, followed by the development of blue-violet semiconductor laser.",
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "NICHIA STEEL WORKS, LTD. | AI Navigation RPA | KEYENCE America — Nichia Steel Works, founded in 1908, is a secondary processing manufacturer of steel. We are involved in the manufacturing, processing, and sales of a wide range of products, including highly corrosion-resistant galvanized wires used in fences around towns, special wires used in automobiles and electrical wiring, and high-tension bol",
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "NICHIA CORPORATION — Technology / R & D Corporate Information Notice Regarding Websites Impersonating Nichia",
+    "url": "https://www.nichia.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "A case study of Nichia Corporationʼs intellectual property ... — Nov 26, 2025 · Article Light-emitting diodes (LEDs) are a semiconductor technology with rapidly growing applications in generalpurpose lighting and significant potential for energy savings. Nichia Corp is a renowned manufacturer in the global LED industry. Since its successful development of the worldʼs first high-luminous blue LED, ",
+    "url": "https://cir.nii.ac.jp/crid/1390302613510651648?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia’s Competitors, Revenue, Number of Employees, Funding ... — Nichia’s Profile, Revenue and Employees. Nichia is a Japan-based multinational company that owns and operates businesses in chemical engineering and optoelectronic product manufacturing. Nichia’s primary competitors include Murata, Lumileds, IBIDEN Co., Ltd. and 13 more.",
+    "url": "https://www.owler.com/company/nichia",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation Revenue, Funding & Valuation — Nichia America Corporation has revenue of $5,475,520, estimated valuation of $17,600,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Nichias (TYO:5393) Revenue - Stock Analysis — 1 day ago · Current and historical revenue information for Nichias Corporation (TYO:5393) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/tyo/5393/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Highlights | Nichias Corporation — This page contains information on investor relations relating to Nichias Corporation.",
+    "url": "https://www.nichias.co.jp/en/ir/highlight/index.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Nichia Corporation and Its Geopolitical Significance Sep 29, 2025 · Nichia Corporation is a chemical manufacturer headquartered in Anan City, Tokushima Prefecture, and is a company that has led the world, particularly in LED (light-emitting diode) technology. It is widely known for its success in the commercialization of blue LEDs and its close association with the ...",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Nichia Corporation and Its Geopolitical Significance｜Tech & Geopolitics Lab",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Corporation and Its Geopolitical Significance",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tech & Geopolitics Lab",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Overview and Strengths of the Company",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Corporation is a chemical manufacturer headquartered in Anan City, Tokushima Prefecture, and is a company that has led the world, particularly in LED (light-emitting diode) technology. It is widely known for its success in the commercialization of blue LEDs and its close association with the 2014 Nobel Prize in Physics (Isamu Akasaki, Hiroshi Amano, and Shuji Nakamura). The company has expa",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "2. Positioning from a Geopolitical Perspective",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(1) Relationship with Resource and Energy Security",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "LED lighting and power semiconductors are directly linked to reducing power consumption and improving energy efficiency. For Japan, which has a low energy self-sufficiency rate, Nichia's technology contributes to \"reducing dependence on resource imports through energy conservation,\" which holds strategic significance for the nation. Furthermore, as countries around the world advance decarbonizatio",
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Nichia (@divanichia) / X A beautiful mess, #designer and #creator. 2X #omble winner #canva addict. One half of @wearesocialhub Visit our site https://t.co/4l8m5qwg8Z",
+    "url": "https://x.com/divanichia",
+    "pass": 3
+   },
+   {
+    "quote": ". (@nichiag) / X 0 followers · 1 following. Joined May 2024. See the latest conversations with @nichiag",
+    "url": "https://x.com/nichiag",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Gakuin (@NichiaGakuin) / Posts / X Instituto Privado Argentino Japonés (Nichia Gakuin) Compañía: BBox Benri Box es un organizador de escritorio, en donde se pueden guardar utensilios ...",
+    "url": "https://x.com/NichiaGakuin",
+    "pass": 3
+   },
+   {
+    "quote": "#NICHIA519A3000K - Search / X See posts about #NICHIA519A3000K on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/NICHIA519A3000K",
+    "pass": 3
+   },
+   {
+    "quote": "@nichiani_koho | X The latest posts from @nichiani_koho",
+    "url": "https://x.com/nichiani_koho/status/1741625298276512214",
+    "pass": 3
+   },
+   {
+    "quote": "日本アニメーション広報【公式】 (@nichiani_koho) / X #プレゼントキャンペーン開催📢 #ラスカルひんやりまくらを抽選で2名様にプレゼント このアカウント（@nichiani_koho）をフォロー＆この投稿をリポストで応募完了です📮 キャンペーンは8月25日(火)の22時まで！ 冷感生地×",
+    "url": "https://x.com/nichiani_koho",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nichia Corporation - LinkedIn Nichia Corporation | 8,352 followers on LinkedIn. Ever Researching for a brighter world | Having \"Ever Researching for a Brighter World\" as our motto, Nichia has grown in the field of ...",
+    "url": "https://www.linkedin.com/company/nichia-corporation/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia America Corporation - LinkedIn Nichia America Corporation is the US subsidiary of the world’s leading manufacturer of optical semiconductors, Nichia Corporation of Japan. Nichia Corporation has 20 locations worldwide ...",
+    "url": "https://www.linkedin.com/company/nichia-america-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Chemical India Pvt Ltd. - LinkedIn \"Nichia Chemical (India) Pvt. Ltd. is a 100% subsidiary of Nichia Corporation, Japan, the global leader in LEDs and Laser Diodes, and is responsible for sales and marketing in India, Sri Lanka, Bangladesh and Nepal.",
+    "url": "https://in.linkedin.com/company/nichiaindia",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Roque, CPA - Manager at Metrix Group LLP | LinkedIn40+ \"Nichia\" profiles | LinkedInNichia Europe GmbH - LinkedInErik Swenson - Nichia America Corporation | LinkedIn Manager at Metrix Group LLP · Hi! My name is Nichia. I’m a CPA and Accounting Manager specializing in audit and assurance engagements for not‑for‑profit organizations and municipal entities. I graduated from the University of Al",
+    "url": "https://ca.linkedin.com/in/nichia-roque",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nichia Ackerman (@maralyn.ackerman) - Facebook Nichia Ackerman is on Facebook. Join Facebook to connect with Nichia Ackerman and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/maralyn.ackerman/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Johnson Tanis - Facebook Jun 9, 2026 · Nichia Johnson Tanis. 783 followers · 2 talking about this. god and my kids",
+    "url": "https://www.facebook.com/nichiaj1/",
+    "pass": 3
+   },
+   {
+    "quote": "Nichia Alyse (@nichia.alyse) • Facebook, Connect with friends Nichia Alyse is on Facebook. Join Facebook to connect with Nichia Alyse and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/nichia.alyse/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nichia.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Nichia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E4%BA%9C%E5%8C%96%E5%AD%A6%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nichia.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nichias.co.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1624",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://irbank.net/E02098",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nichia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nichia.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://led-ld.nichia.co.jp/en/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nice.com/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nichia.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Nichia",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/nichia",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tyo/5393/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/divanichia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nichiag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NichiaGakuin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/NICHIA519A3000K",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nichia-corporation/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/nichia-america-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/nichiaindia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/nichia-roque",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/maralyn.ackerman/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nichiaj1/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nichia.alyse/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nichiani_koho/status/1741625298276512214",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nichiani_koho",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nichia 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nichia",
+    "https://ja.wikipedia.org/wiki/日亜化学工業",
+    "https://www.nichia.co.jp/en/",
+    "https://www.nichias.co.jp/en/index.html",
+    "https://led-ld.nichia.co.jp/en/",
+    "http://nichia.co.jp/",
+    "https://www.furukawaelectric.com/platform/36blue-laser-module-with-nichia.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nichia 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=1624",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://irbank.net/E02098",
+    "https://www.nichias.co.jp/company/group/index.html",
+    "https://jpmktg.winbond.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nichia Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nichia",
+    "https://www.nichia.co.jp/en/",
+    "https://led-ld.nichia.co.jp/en/",
+    "https://led-ld.nichia.co.jp/en/product/ld_top.html",
+    "https://www.nichias.co.jp/en",
+    "https://www.nichiha.co.jp/global/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "Nichia manufacturing customer case study",
+   "results": [
+    "https://www.synova.ch/wp-content/uploads/2025/05/SEM12_Case_Study_-_Cutting_LED_Chips.pdf",
+    "https://www.nice.com/customer-stories",
+    "https://www.keyence.com/ss/products/software/rk/resources/case-studies/nichiasteel.jsp",
+    "https://www.nichia.co.jp/en/",
+    "https://cir.nii.ac.jp/crid/1390302613510651648?lang=en",
+    "https://www.nichia.co.jp/en/about_nichia/system.html",
+    "https://led-ld.nichia.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nichia white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nichia founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Nichia",
+    "https://www.owler.com/company/nichia",
+    "https://prospeo.io/c/nichia-america-corporation-revenue",
+    "https://stockanalysis.com/quote/tyo/5393/revenue/",
+    "https://www.nichias.co.jp/en/ir/highlight/index.html",
+    "https://www.zippia.com/nichia-america-careers-154157/revenue/",
+    "https://tracxn.com/d/companies/nichiacorporation/__2141Y87gZPdYtdhCmVtpibAKjo4EhJIFLgtjbpqMKf4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nichia",
+   "results": [
+    "https://note.com/shigeru0127/n/nc9eec0fcc4e4?hl=en",
+    "https://note.com/nichiani_koho/membership",
+    "https://note.com/nichiani_koho",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/reika1021/n/n70c185f6b647",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/nichiani_koho/n/n9e9a887a57a2?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nichia",
+   "results": [
+    "https://x.com/divanichia",
+    "https://x.com/nichiag",
+    "https://x.com/NichiaGakuin",
+    "https://x.com/hashtag/NICHIA519A3000K",
+    "https://x.com/nichiaka722/status/2116800447784845661",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nichia",
+   "results": [
+    "https://www.linkedin.com/company/nichia-corporation/",
+    "https://www.linkedin.com/company/nichia-america-corporation",
+    "https://in.linkedin.com/company/nichiaindia",
+    "https://ca.linkedin.com/in/nichia-roque",
+    "https://www.linkedin.com/pub/dir/Nichia/+",
+    "https://www.linkedin.com/company/nichiaeurope",
+    "https://www.linkedin.com/in/erik-swenson-6827531"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nichia",
+   "results": [
+    "https://www.facebook.com/maralyn.ackerman/",
+    "https://www.facebook.com/nichiaj1/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/nichia.alyse/",
+    "https://www.facebook.com/NichiaMalaysia/",
+    "https://www.facebook.com/nichia.terciario/",
+    "https://www.facebook.com/p/Nichia-Gakuin-100063719402822/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nichia note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://x.com/note_corp/status/2074734197949034502",
+    "https://www.nichias.co.jp/company/officer_list.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nichia X 投稿",
+   "results": [
+    "https://x.com/nichiani_koho/status/1741625298276512214",
+    "https://x.com/nichiani_koho",
+    "https://led-ld.nichia.co.jp/en/mpls/",
+    "http://nichia.co.jp/",
+    "https://www.xvideos.com/tags/素人-投稿",
+    "https://www.xvideos.com/?k=素人投稿",
+    "https://xfolio.jp/portfolio/official/fan_community/49770"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

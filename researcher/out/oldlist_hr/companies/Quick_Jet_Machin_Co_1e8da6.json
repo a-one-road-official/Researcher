@@ -1,0 +1,528 @@
+{
+ "name": "Quick Jet Machin Co.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T03:28:21.297888+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Quick Jet Machin Co. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "QUICK JET MACHINE CO.,LTD - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/QUICK-JET-MACHINE-COLTD-167509150529514/",
+    "pass": 3
+   },
+   {
+    "quote": "Quick jet Machine Co. Ltd - Facebook Quick jet Machine Co. Ltd",
+    "url": "https://www.facebook.com/Quick-jet-Machine-Co-Ltd-457559921025270/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.quickjet.com.tw/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://quickjet.com.tw/en/strength",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://quicktech-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://landing.quicktron.com/ja_JP/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kingjetprinter.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fast-jet.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://denjet.com/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-jet.biz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quickjet.com.tw/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.quickjet.com.tw/en/products",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.machinetools.com/en/companies/128342-quick-jet-machine-co-dot-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://moldjet.net/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quickjet.com.tw/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://quickmanufacturing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.quickjet.com.tw/en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/jet-machinery-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/flexjet",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/jet-machine",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/QUICK-JET-MACHINE-COLTD-167509150529514/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Quick-jet-Machine-Co-Ltd-457559921025270/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Quick Jet Machin Co.",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.quickjet.com.tw/en/products",
+    "https://www.linkedin.com/company/quickjet-machine",
+    "https://www.ezb2b.com/eng/c3802-quick-jet-machine-co-ltd",
+    "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "https://www.emis.com/php/company-profile/TW/Quick_Jet_Machine_Co_Ltd__快捷机械股份有限公司___快捷机械股份有限公司__Quick_Jet_Machine_Co_Ltd___en_3569482.html",
+    "https://jetmachine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社Quick Jet Machin Co.",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.quickjet.com.tw/en/products",
+    "https://www.ezb2b.com/eng/c3802-quick-jet-machine-co-ltd",
+    "https://www.machinecenter.com.tw/Pd_List.asp?MidNo=M0002723",
+    "https://www.emis.com/php/company-profile/TW/Quick_Jet_Machine_Co_Ltd__快捷机械股份有限公司___快捷机械股份有限公司__Quick_Jet_Machine_Co_Ltd___en_3569482.html",
+    "https://www.linkedin.com/company/quickjet-machine",
+    "https://www.findcompany.com.tw/en/快捷機械股份有限公司"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. 株式会社",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.quickjet.com.tw/en/products",
+    "https://www.emis.com/php/company-profile/TW/Quick_Jet_Machine_Co_Ltd__快捷机械股份有限公司___快捷机械股份有限公司__Quick_Jet_Machine_Co_Ltd___en_3569482.html",
+    "https://www.machinecenter.com.tw/Pd_List.asp?MidNo=M0002723",
+    "https://www.ezb2b.com/eng/c3802-quick-jet-machine-co-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.quick_jet_machine_co_ltd.ac3214f78e0a6a39c9a37c6bc2d9e349.html",
+    "https://www.findcompany.com.tw/en/快捷機械股份有限公司"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ｑｕｉｃｋ　Ｊｅｔ　Ｍａｃｈｉｎ　Ｃｏ．",
+   "results": [
+    "https://www.ezb2b.com/eng/c3802-quick-jet-machine-co-ltd",
+    "https://www.quickjet.com.tw/",
+    "https://www.mtb2b.tw/en/exhibitors/2071/catalog",
+    "https://www.findcompany.com.tw/en/快捷機械股份有限公司",
+    "https://www.dnb.com/business-directory/company-profiles.quick_jet_machine_co_ltd.ac3214f78e0a6a39c9a37c6bc2d9e349.html",
+    "https://www.ezb2b.com/tch/c3802-快捷機械股份有限公司",
+    "https://www.machinetools.com/en/companies/128342-quick-jet-machine-co-dot-ltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QuickJetMachinCo.",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.ezb2b.com/eng/c3802-quick-jet-machine-co-ltd",
+    "https://quickjet.com.tw/en/contactus",
+    "https://www.findcompany.com.tw/en/快捷機械股份有限公司",
+    "https://www.quick-jet.com/",
+    "https://www.jetmachineworks.com/",
+    "https://www.linkedin.com/company/quickjet-machine"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. Japan",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.quickjet.com.tw/en/products",
+    "https://www.machinetools.com/en/companies/128342-quick-jet-machine-co-dot-ltd",
+    "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "https://www.dnb.com/business-directory/company-profiles.quick_jet_machine_co_ltd.ac3214f78e0a6a39c9a37c6bc2d9e349.html",
+    "https://www.machinetools.com/en/brands/quick-jet",
+    "https://www.linkedin.com/company/quickjet-machine"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. 日本",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.quickjet.com.tw/en/products",
+    "https://www.machinetools.com/en/companies/128342-quick-jet-machine-co-dot-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.quick_jet_machine_co_ltd.ac3214f78e0a6a39c9a37c6bc2d9e349.html",
+    "https://www.machinetools.com/en/brands/quick-jet",
+    "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "https://www.linkedin.com/company/quickjet-machine"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. K.K.",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.quickjet.com.tw/en/products",
+    "https://www.ezb2b.com/eng/c3802-quick-jet-machine-co-ltd",
+    "https://www.linkedin.com/company/quickjet-machine",
+    "https://www.dnb.com/business-directory/company-profiles.quick_jet_machine_co_ltd.ac3214f78e0a6a39c9a37c6bc2d9e349.html",
+    "https://www.emis.com/php/company-profile/TW/Quick_Jet_Machine_Co_Ltd__快捷机械股份有限公司___快捷机械股份有限公司__Quick_Jet_Machine_Co_Ltd___en_3569482.html",
+    "https://www.machinecenter.com.tw/Pd_List.asp?MidNo=M0002723"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. 日本 導入",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://quickjet.com.tw/en/strength",
+    "https://quicktech-japan.com/",
+    "https://landing.quicktron.com/ja_JP/",
+    "https://www.spray.com/ja-jp/製品/ブランド/quickjet-クイックジェット",
+    "https://www.timtos.com.tw/en/exhibitor/00A3B1034527D5EB8C1B4D8A72774119/info.html?vt=company-name&cr=2&cate=Q",
+    "https://www.timtos.com.tw/en/exhibitor/00A3B1034527D5EBF7B7CE5D72DAD2EB7E2C60E7F2CA960E/info.html?vt=company-name&cr=2&cate=Q"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://kingjetprinter.com/",
+    "https://www.fast-jet.com/en/",
+    "https://denjet.com/locations",
+    "https://k-jet.biz/",
+    "https://combijet.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.jetsystem.co.jp:9443/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. Japan",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.quickjet.com.tw/en/products",
+    "https://www.machinetools.com/en/companies/128342-quick-jet-machine-co-dot-ltd",
+    "https://www.maktekfuari.com/en/brand/quick-jet-machin-co",
+    "https://www.dnb.com/business-directory/company-profiles.quick_jet_machine_co_ltd.ac3214f78e0a6a39c9a37c6bc2d9e349.html",
+    "https://www.machinetools.com/en/brands/quick-jet",
+    "https://www.linkedin.com/company/quickjet-machine"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. manufacturing customer case study",
+   "results": [
+    "https://moldjet.net/case-studies/",
+    "https://www.quickjet.com.tw/en",
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "https://quickmanufacturing.com/",
+    "https://quickjet.com.tw/en/strength",
+    "https://www.scribd.com/document/231969954/QJet-M-General",
+    "https://jetmachine.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://mapptrap.com/resources/guides/authorized-reseller-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. founded funding employees revenue",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://prospeo.io/c/jet-machinery-revenue",
+    "https://compworth.com/company/flexjet",
+    "https://www.crunchbase.com/organization/jet-machine",
+    "https://www.dnb.com/business-directory/company-profiles.quick_jet_machine_co_ltd.ac3214f78e0a6a39c9a37c6bc2d9e349.html",
+    "https://compworth.com/company/jet",
+    "https://www.owler.com/company/jet-machine"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Quick Jet Machin Co.",
+   "results": [
+    "https://note.com/3n7no_tech_pr/n/n44bb8aab49c6?hl=en",
+    "https://note.com/dashboard",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Quick Jet Machin Co.",
+   "results": [
+    "https://x.com/jetmotorcompany",
+    "https://x.com/jet_pufnstuf",
+    "https://jf.x.com/images/media-preview/2094860947571839124",
+    "https://about.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/BraniffIntl/status/2122517029760483618"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Quick Jet Machin Co.",
+   "results": [
+    "https://www.linkedin.com/company/quickjet-machine",
+    "https://www.linkedin.com/company/jet-machine",
+    "https://sg.linkedin.com/company/jet-machine-llc",
+    "https://tw.linkedin.com/in/肅威-林-4a5136307",
+    "https://tw.linkedin.com/in/aaron-liang-99b929163",
+    "https://www.linkedin.com/posts/quickjet-machine_quickjetmachine-3dmachining-precisionmachining-activity-7526204465025089536-ma0n",
+    "https://www.linkedin.com/showcase/quickjet/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Quick Jet Machin Co.",
+   "results": [
+    "https://www.facebook.com/Quick-jet-machine-co-104113362263709/",
+    "https://www.facebook.com/QUICK-JET-MACHINE-COLTD-167509150529514/",
+    "https://www.facebook.com/Quick-Jet-machine-110779417769860/",
+    "https://www.facebook.com/Quick-jet-Machine-Co-Ltd-457559921025270/",
+    "https://www.facebook.com/Quickjets/",
+    "https://www.facebook.com/p/JET-Mechanical-Inc-100057039416682/",
+    "https://www.facebook.com/jetcomachine/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. note 社長",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.twincn.com/item.aspx?no=23248638",
+    "https://www.findcompany.com.tw/en/快捷機械股份有限公司",
+    "https://www.chanchao.com.tw/magazine/parts/ch/page.asp?id=55843",
+    "https://www.findcompany.com.tw/快捷機械股份有限公司",
+    "https://alltwcompany.com/nd-C-23248638-快捷機械股份有限公司.html",
+    "https://www.qcc.com/firm/t7aba83888800d550c97872a4630e1a4.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Quick Jet Machin Co. X 投稿",
+   "results": [
+    "https://www.quickjet.com.tw/en",
+    "https://www.mtb2b.tw/en/exhibitors/2071/catalog",
+    "https://www.timtos.com.tw/en/exhibitor/00A3B1034527D5EBF7B7CE5D72DAD2EB7E2C60E7F2CA960E/info.html",
+    "https://www.youtube.com/@QuickJetco/videos",
+    "https://www.timtos.com.tw/en/exhibitor/00A3B1034527D5EB8C1B4D8A72774119/info.html?vt=company-name&cr=2&cate=Q",
+    "https://www.youtube.com/watch?v=4XIN10gZa7I",
+    "https://www.quickjet.com.tw/eng"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

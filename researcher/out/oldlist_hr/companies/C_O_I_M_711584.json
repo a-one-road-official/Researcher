@@ -1,0 +1,545 @@
+{
+ "name": "C.O.I.M.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-03T02:45:30.043801+00:00",
+ "official_url": "https://www.coim-srl.it/",
+ "identified_by": "search:ddgs:google:Ｃ．Ｏ．Ｉ．Ｍ．",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Impianti Industriali - Voghera - Provincia di Pavia | C.O.I.M. SRL",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Progettazione Impianti Industriali",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "raccoglie e sviluppa circa quarant’anni di esperienza professionale e offre soluzioni tempestive, sicure e innovative nel settore degli",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": ", apparecchiature varie a pressione e non (quali",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Impianti Industriali - Voghera - Provincia di Pavia | C.O.I.M. SRL",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Progettazione Impianti Industriali",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Realizzazione Impianti industriali",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Manutenzione Impianti Industriali",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Equipped for the future – Impianti Industriali",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   },
+   {
+    "quote": "realizzazione impianti industriali",
+    "url": "https://www.coim-srl.it/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "C.O.I.M. グループの監査変革：TeamMateの成功事例 — C.O.I.M. グループの監査変革：TeamMateの成功事例 Wolters Kluwer https://www.wolterskluwer.com > teammate-coim-group",
+    "url": "https://www.wolterskluwer.com/ja-jp/expert-insights/teammate-coim-group",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.coim-srl.it/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.coim-srl.it/wp-content/uploads/2022/12/company-profile.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.coim-srl.it/wp-content/uploads/2022/12/company-profile-eng.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.coim.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wolterskluwer.com/ja-jp/expert-insights/teammate-coim-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/coim_toku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ubun.co.jp/case_coim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lancers.jp/profile/iwami_coim?srsltid=AY6E963KwUCITnMVmOrxaHq2C4aQebLA4OvqeGkwrrPVFBCO7dxb0Upd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8795",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sg.coimgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ccim-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/coim-usa-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.patproducts.com/partners/coim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stratai.io/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mconnecti4.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnsbycomodo.com/resellers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bcg.com/publications/2018/why-women-owned-startups-are-better-bet",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/inc5000",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.coimgroup.com/our-story",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "C.O.I.M.",
+   "results": [
+    "https://www.us.coimgroup.com/",
+    "https://www.coimgroup.com/",
+    "https://www.linkedin.com/company/coim-usa-inc.",
+    "https://www.facebook.com/coimusa/",
+    "https://www.indeed.com/cmp/Coim-USA",
+    "https://www.us.coimgroup.com/about/who-we-are/",
+    "https://www.instagram.com/coimgroup/",
+    "https://www.flexpack.org/sponsors/coim-usa-inc",
+    "https://www.epa.gov/newsreleases/epa-fines-coim-usa-inaccurate-reporting-hazardous-chemical",
+    "https://ja.wikipedia.org/wiki/C.O.S.A."
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "株式会社C.O.I.M.",
+   "results": [
+    "https://corp.tokium.jp/",
+    "https://www.keihi.com/",
+    "https://www.keihi.com/expense/",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000rSXsE",
+    "https://x.com/TOKIUM1",
+    "https://ja.wikipedia.org/wiki/コーミ",
+    "https://www.coimgroup.com/",
+    "https://www.coum.co.jp/",
+    "https://www.us.coimgroup.com/about/",
+    "https://www.komi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "C.O.I.M. 株式会社",
+   "results": [
+    "https://corp.tokium.jp/",
+    "https://www.keihi.com/",
+    "https://leisure-ist.com/company/14893",
+    "https://www.linkedin.com/company/beartail/",
+    "https://speakerdeck.com/tokium/tokium-hui-she-shao-jie-zi-liao",
+    "https://www.komi.co.jp/",
+    "https://www.c-com.ne.jp/",
+    "https://www.coum.co.jp/",
+    "http://www.com-corp.net/",
+    "https://www.coimgroup.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Ｃ．Ｏ．Ｉ．Ｍ．",
+   "results": [
+    "https://www.intercom.com/",
+    "https://www.cnn.com/",
+    "https://www.marketwatch.com/",
+    "https://www.cdc.gov/carbon-monoxide/about/index.html",
+    "https://en.wikipedia.org/wiki/Carbon_monoxide",
+    "https://www.cameo.com/?srsltid=AY6E962uO-pxFrZaFRdFp8Lvtr161itx5ovxvLdss7heid4MelYtp_2c",
+    "https://music.apple.com/us/new",
+    "https://capitalizemytitle.com/wordfinder/contains/coim/length/5/",
+    "https://www.ibm.com/",
+    "https://ja.wikipedia.org/wiki/C.O.S.A."
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "C.O.I.M. 日本 導入",
+   "results": [
+    "https://www.coim.co.jp/",
+    "https://www.wolterskluwer.com/ja-jp/expert-insights/teammate-coim-group",
+    "https://x.com/coim_toku",
+    "https://www.ubun.co.jp/case_coim",
+    "https://division.nagase.co.jp/pu-portal/4742/",
+    "https://www.prnewswire.com/jp/news-releases/cohereai-302938590.html",
+    "https://compalyze.co.jp/company/4011001150812",
+    "https://doda.jp/DodaFront/View/JobSearchDetail/j_jid__3016474999/",
+    "https://www.lancers.jp/profile/iwami_coim?srsltid=AY6E963JwBy5U-vErUU3JZJdGBcuS0-XAU3LE_CTVtVln7OaLBTDj_rP",
+    "https://ja.wikipedia.org/wiki/日本の命名権導入施設一覧"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "C.O.I.M. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/",
+    "https://dairitenboshu.com/",
+    "https://www.lancers.jp/profile/iwami_coim?srsltid=AY6E963KwUCITnMVmOrxaHq2C4aQebLA4OvqeGkwrrPVFBCO7dxb0Upd",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8795",
+    "https://advertising.amazon.com/ja-jp/partners/directory/details/amzn1.ads1.ma1.81nfz2k4irb0i9y2bsvcx5lh9/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BECOIM",
+    "https://hoken.kakaku.com/faq/q14/",
+    "https://www.coim.co.jp/",
+    "https://jp.acrobiosystems.com/distributors",
+    "https://www.viavisolutions.com/ja-jp/how-buy/locate-partner"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "C.O.I.M. Japan",
+   "results": [
+    "https://www.sg.coimgroup.com/",
+    "https://ccim-japan.com/",
+    "https://www.linkedin.com/company/coim-usa-inc.",
+    "https://www.patproducts.com/partners/coim",
+    "https://www.coim.co.jp/p",
+    "https://www.prosource.org/company/coim-usa-inc",
+    "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/guide-to-the-markets/",
+    "https://www.facebook.com/coimusa/",
+    "https://www.mcgc.com/english/",
+    "https://en.wikipedia.org/wiki/Japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "C.O.I.M. manufacturing customer case study",
+   "results": [
+    "https://stratai.io/case-studies",
+    "https://mconnecti4.com/case-studies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://c3.ai/customers",
+    "https://emersit.com/casestudies",
+    "https://www.katomaran.com/case-studies",
+    "https://www.smartmfgindia.com/case-studies",
+    "https://www.linkedin.com/posts/vasant-sridhar-44b9202b_ofbusiness-oxyzo-makeinindia-activity-7505892404328214528-T74h",
+    "https://ausindcasestudies.newlandglobal.com/case-studies",
+    "https://en.wikipedia.org/wiki/Computer-integrated_manufacturing"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "C.O.I.M. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "http://www.dnsbycomodo.com/resellers/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.goodbarber.com/blog/7-best-app-builders-for-resellers-and-agencies-a1590/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://www.reddit.com/r/SaaS/comments/1izbwih/whitelabel_saas_options_for_reselling/",
+    "https://dataimpulse.com/blog/best-proxy-reseller-programs/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "C.O.I.M. founded funding employees revenue",
+   "results": [
+    "https://www.bcg.com/publications/2018/why-women-owned-startups-are-better-bet",
+    "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+    "https://www.inc.com/inc5000",
+    "https://www.coimgroup.com/our-story",
+    "https://rocketreach.co/coim-usa-inc-profile_b5d970a8f42e5e3e",
+    "https://www.crunchbase.com/",
+    "https://stripe.com/",
+    "https://pitchbook.com/profiles/company/95126-95",
+    "https://bullfincher.io/",
+    "https://en.wikipedia.org/wiki/Cursor_(company)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com C.O.I.M.",
+   "results": [
+    "https://note.com/coim_toku/n/n3dc94b9fb36a",
+    "https://note.com/coim_toku/all",
+    "https://note.com/coim_toku/n/n40575f60f974",
+    "https://note.com/asashiba_hideto/n/na5263c143626",
+    "https://note.com/uts1_19_math/n/n33207dedb773",
+    "https://note.com/snehal_biraje879/n/n1b063836c0bd",
+    "https://note.com/tag/%E5%85%A8%E7%A4%BE%E5%90%88%E5%AE%BF",
+    "https://note.com/tag/%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%AD%E3%83%BC%E3%83%B3%E3%83%81",
+    "https://note.com/motokimurai/n/nb350f06193bb",
+    "https://note.com/morinococoro"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com C.O.I.M.",
+   "results": [
+    "https://x.com/coim",
+    "https://x.com/coim_toku",
+    "https://x.com/drbrowncares",
+    "https://x.com/coim_toku/status/1828782444356800950",
+    "https://x.com/kanicama_/status/2076670201035399559",
+    "https://x.com/dravidasishu/status/2127044410638483465",
+    "https://x.com/coim_toku/status/1972655969042866565",
+    "https://x.com/coim_toku/status/1970312624513646727",
+    "https://x.com/GMSRailway/status/2087451432819798518",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com C.O.I.M.",
+   "results": [
+    "https://www.linkedin.com/company/coim-usa-inc.",
+    "https://www.linkedin.com/company/coimgroup",
+    "https://sg.linkedin.com/company/coim-asia-pacific-pte",
+    "https://www.linkedin.com/posts/coimgroup_wearecoim-coimusa-sustainability-activity-7365660515068559360-YBLM",
+    "https://www.linkedin.com/posts/coimgroup_wearecoim-natureischemistry-castelastomers-activity-7396520137270648832-BEUR",
+    "https://sg.linkedin.com/jobs/view/safety-health-environment-quality-officer-at-coim-asia-pacific-pte-ltd-3638273152",
+    "https://www.linkedin.com/posts/coimgroup_passion-innovation-research-activity-7350779557441871872-QzHv",
+    "https://www.linkedin.com/in/michelangelo-cavallo-87b0909",
+    "https://jp.linkedin.com/company/coimgroup?trk=similar-companies_org_title",
+    "https://www.linkedin.com/in/dustin-carreon-8b932511"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com C.O.I.M.",
+   "results": [
+    "https://www.facebook.com/coimusa/",
+    "https://www.facebook.com/coimusa/videos/coim-usa-is-happy-to-present-a-look-inside-what-being-part-of-a-growing-company-/1180662872113148/",
+    "https://www.facebook.com/texamericascenter/posts/followers-update-these-positions-are-offered-through-coim-not-texamericas-center/1417990703688646/",
+    "https://www.facebook.com/p/COIM-GROUP-SAS-61574112249792/",
+    "https://www.facebook.com/p/Coros-y-Orquestas-Infantiles-de-Mexico-COIM-100059272931815/",
+    "https://www.facebook.com/sparkarhub/",
+    "https://www.facebook.com/p/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BECOIM-100089135990871/",
+    "https://work.facebook.com/device",
+    "https://www.facebook.com/wtf.coim/",
+    "https://www.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "C.O.I.M. note 社長",
+   "results": [
+    "https://note.tokium.jp/",
+    "https://note.com/ken1kurosaki",
+    "https://note.com/tokium_nishihira",
+    "https://note.com/tokium_nishihira/n/nebc90deb233e",
+    "https://prtimes.jp/main/html/rd/p/000000443.000009888.html",
+    "https://x.com/96kurox",
+    "https://note.com/ken1kurosaki/n/nb05c91ae4d2e",
+    "https://note.box-hr.co.jp/n/n3523cdd4bfed",
+    "https://www.youtube.com/watch?v=SZ00xJPmjuw"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "C.O.I.M. X 投稿",
+   "results": [
+    "https://x.com/?lang=ja",
+    "https://www.facebook.com/coimusa/?locale=ja_JP",
+    "https://qiita.com/sawayamakouji/items/4a1c7046f8e7dbae5067",
+    "https://publish.x.com/",
+    "https://www.youtube.com/watch?v=TpuJkS-feHA",
+    "https://www.reddit.com/r/SeriousConversation/comments/1qq2lgn/concern_about_xtwitter_failing_to_remove_illegal/",
+    "https://www.youtube.com/watch?v=YfRt5N1I-rQ&vl=ja",
+    "https://help-creator.ci-en.net/hc/ja/articles/8564348283033-X%E3%81%A7%E8%A8%98%E4%BA%8B%E6%8A%95%E7%A8%BF%E3%82%92%E8%87%AA%E5%8B%95%E3%83%9D%E3%82%B9%E3%83%88%E3%81%97%E3%81%9F%E3%81%84",
+    "https://poke-log.com/make-buffer-x-auto-post/",
+    "https://x.com/kojima_morimori/status/2127551466932240415"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像2件／外部24頁・検索16回）"
+ }
+}

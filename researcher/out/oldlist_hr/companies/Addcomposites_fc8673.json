@@ -1,0 +1,848 @@
+{
+ "name": "Addcomposites",
+ "aliases": [],
+ "context": "旧営業リスト｜thermoset・thermoplastic・dry fibre。炭素繊維を含む複合材 × 自動繊維配置、機種・構成により印刷／巻付け｜未接触",
+ "researched_at": "2026-12-03T02:52:34.756631+00:00",
+ "official_url": "https://www.addcomposites.com/products",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Products — Addcomposites",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the shortest route from prototype to scale-up",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Start with software, a configurable process system or a complete production cell. Every route connects industrial process knowledge with AI-assisted path planning, adaptive control and closed-loop quality.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "3 · Receive a real proposal",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Process scope, integration path and RFQ",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Prototype to production",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "The configurable AFP workhorse for first trials, low-rate production and repeatable industrial output. Choose material handling, heating, sensing and control around the part you need to make.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "The production system for large, complex structures where throughput justifies a dedicated integration programme. Configure tow count, heating, materials, sensing and process control.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Best for teams with defined AFP production requirements and operating experience.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Placement · printing · winding",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Turn CAD and process knowledge into manufacturable paths, coordinated motion and production-ready programmes. Simulate the cell before equipment moves and connect planning to process and quality data.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Produce consolidated thermoplastic pressure structures with coordinated robot and positioner motion. Configure laser or humm3 heating for hoop, helical, geodesic and non-geodesic winding.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Bring the vessel geometry, material and production target; we will scope the cell.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Combine large-format polymer extrusion with selective continuous-fibre reinforcement for thermally stable production tooling and full-scale structural prototypes.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "06 — Complete production system",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "A production cell engineered around one component and its rate—not a loose collection of equipment. AddCell integrates the robot, external axes, tooling, safety, material flow, software and quality loop.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Send the part, production rate and site constraints to start a real RFQ.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "COST PER PART PRODUCTION",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "From the 2026 company presentation.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Parts flying, driving and holding pressure",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Installed systems · identities private",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "A global production network.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Each orange point is an installation region. Customer names stay private; the geographic reach does not.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "FUSELAGE PANELS, BULKHEADS, KEEL BEAMS, DOOR FRAMES",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "“The AFP-XS is a smart and compact AFP process tool. IRMA has clearly found it useful for composite prototyping and custom production of material testing. AddPath offers a user-friendly interface for programming and simulating lay-up.”",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "From difficult prototype to scale-up production.",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Addcomposites connects product engineering, manufacturing software, AFP,",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "production system built around the part.",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "“Addcomposites aims to become the go-to provider of advanced",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing solutions that enable widespread adoption of composites.”",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "We design reliable and user-friendly advanced manufacturing systems that provide",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "opportunities to integrate composites into your production.",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Built with customers, proven on the shop floor",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Systems are configured around real components, tested with production materials in the Application Center, and commissioned with research and industrial partners.",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Composite process demonstration",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Exploring new ways of thinking, processes, and approaches to solving daily challenges.",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Giving freedom to work in the most comfortable manner to be more productive.",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Get support for your R&D work on running new material, production strategies, applications.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing can be an energy consuming and can have high CO2 footprint. Performing LCA analysis to optimise the energy usage during production.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "We work with universities providing rentals for the duration of a semester or a student project.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Composites now forms 70% of modern aircrafts body. In the study we take spar cap as one of the example part and showcase the manufacturing process with resource estimation.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "EU-funded project will be published here soon.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "​​We are an experienced Finnish consortium partner to work in EU funded advanced manufacturing projects.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites is an industrial manufacturing company that provides automated fiber placement (AFP) systems, software, and robotic cell solutions for composite material production.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Robotics, Smart Manufacturing, Advanced Materials, 3D Printing",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Historical view of private secondary pricing and transaction trends.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Caplight clients see full MarketPrice™ history and secondary transactions.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Proprietary index based on bid/ask volume and sentiment.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites launches four free online video courses on composite-part design and manufacturing in Finland on Oct 12th '26, with 179 simulation-based video lessons available without an account.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites filings preview — column headings only; records require access",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Common questions about Addcomposites's valuation, share price, and market status.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Is Addcomposites a public or private company?",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites is a private company.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "What is the share price of Addcomposites?",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites is a private company, so its shares have no public market price. Caplight tracks Addcomposites's secondary market activity and provides MarketPrice™ estimates of its share price to Caplight users.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Join leading institutional investors using Caplight to access private market data, discover pricing, and execute secondary block trades.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Start with software, a configurable process system or a complete production cell. Every route connects industrial process knowledge with AI-assisted path planning, adaptive control and closed-loop quality.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "The configurable AFP workhorse for first trials, low-rate production and repeatable industrial output. Choose material handling, heating, sensing and control around the part you need to make.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Addcomposites connects product engineering, manufacturing software, AFP,",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing solutions that enable widespread adoption of composites.”",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "We design reliable and user-friendly advanced manufacturing systems that provide",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Built with customers, proven on the shop floor",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Systems are configured around real components, tested with production materials in the Application Center, and commissioned with research and industrial partners.",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing can be an energy consuming and can have high CO2 footprint. Performing LCA analysis to optimise the energy usage during production.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Less material used during the manufacturing not only saves material cost but also impacts the recycling cost. material saving study on different shapes, tape widths and planning strategies.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Composites now forms 70% of modern aircrafts body. In the study we take spar cap as one of the example part and showcase the manufacturing process with resource estimation.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "​​We are an experienced Finnish consortium partner to work in EU funded advanced manufacturing projects.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Frontier & Industrial Tech",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites operates in Frontier & Industrial Tech and is based in Espoo. It has raised $480,000.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites is an industrial manufacturing company that provides automated fiber placement (AFP) systems, software, and robotic cell solutions for composite material production.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Robotics, Smart Manufacturing, Advanced Materials, 3D Printing",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites launches four free online video courses on composite-part design and manufacturing in Finland on Oct 12th '26, with 179 simulation-based video lessons available without an account.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "REVENUE INTO INTERNAL R&D",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 1
+   },
+   {
+    "quote": "Will Addcomposites IPO soon?",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "No public IPO plans have been announced for Addcomposites.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@addcomposites.com",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 1
+   },
+   {
+    "quote": "For institutional investors. Book with your work email.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Addcomposites — From prototype to scale-up production — Addcomposites takes composite hardware from prototype to scale-up production with industrial process expertise, AI-assisted path planning, process control and closed-loop quality.",
+    "url": "https://www.addcomposites.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Company — Addcomposites — Our company From difficult prototype to scale-up production. Addcomposites connects product engineering, manufacturing software, AFP, filament winding, AddX LFAM, forming, molding, robotics and closed-loop quality into a production system built around the part. Customer and research integration Our mission “Addcomposites aims to become the go-to provider of advanced m",
+    "url": "https://www.addcomposites.com/our-company",
+    "pass": 3
+   },
+   {
+    "quote": "Products — Addcomposites — Addcomposites platform: AddPath software, AFP-XS, AFP-X, ATL, filament winding, AddX LFAM and integrated AddCell composite production systems.",
+    "url": "https://www.addcomposites.com/products",
+    "pass": 3
+   },
+   {
+    "quote": "AddX — Addcomposites — AddX — AddX combines large-format polymer extrusion with selective continuous-fiber reinforcement on one robotic platform for thermally stable production tooling and full-scale structural prototypes.",
+    "url": "https://www.addcomposites.com/products/addx",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites Introduction — Who we are: robotic composites automation, the software that drives it, and where we are today.",
+    "url": "https://published.addcomposites.com/company-introduction/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies | Addcomposites — Less material used during the manufacturing not only saves material cost but also impacts the recycling cost. material saving study on different shapes, tape widths and planning strategies.",
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Applications — Addcomposites — Integrated composite production systems for aerospace, hydrogen, space, defence, automotive and marine—from design and software to AFP, winding, AddX LFAM, forming and quality.",
+    "url": "https://www.addcomposites.com/applications",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites 2026 Company Profile: Valuation, Funding ...Addcomposites — Company Profile | The Company CheckAddcomposites Valuation & Funding History | CaplightAddcomposites - Crunchbase Company Profile & FundingAddcomposites - Overview, News & Similar companies | ZoomInfo.comAddcomposites Oy, Espoo, Finland - North DataOur Company — Addcomposites — Addcomposites FAQs When was Addcomposites found",
+    "url": "https://pitchbook.com/profiles/company/435087-73",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites — Company Profile | The Company Check — Report Incorrect Data Annual revenue-Latest available Total funding-Funding intelligence Employees-Tracked headcount Investors-Known backers Products2Services tracked Competitors-Brand Intelligence Profile About Products & Services 2Financials Funding Insights Investments & Acquisitions Financials Market Comparisons Competitors 0 News 0More FAQ",
+    "url": "https://www.thecompanycheck.com/company/b/addcomposites/umefnd4z0g3dukmuc",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites Valuation & Funding History | Caplight — Addcomposites has raised $480,000. Based in Espoo. Founded in 2018. Sector: Frontier & Industrial Tech. Funding history on Caplight.",
+    "url": "https://www.caplight.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites - Crunchbase Company Profile & FundingAddcomposites - Overview, News & Similar companies | ZoomInfo.comAddcomposites Oy, Espoo, Finland - North DataOur Company — Addcomposites — Addcomposites started as a research project at Aalto University, and have now grown as a company currently based in the European Space Agency - Business Incubation Center of Finland. After two years of R&D an",
+    "url": "https://www.crunchbase.com/organization/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites - Overview, News & Similar companies | ZoomInfo.com — View Addcomposites (www.addcomposites.com) location in Uusimaa, Finland , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/addcomposites/418682751",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Hand Layup Meets RTM – Modern composites in action Hybrid ... Addcomposites (@addcomposites). 43 views. 🎥 Hand Layup Meets RTM – Modern composites in action Hybrid process shows industry getting smarter: 📌 Laser-guided placement 📌 Manual stacking + vacuum bagging 📌 RTM resin injection Legacy methods evolving with precision.",
+    "url": "https://x.com/addcomposites/status/1947903306040287651",
+    "pass": 3
+   },
+   {
+    "quote": "Nayak Satya on X: \"Did you know ? Finnish technology company ... Finnish technology company Addcomposites has launched four free online courses covering composite design and manufacturing. The courses offer 179 video lessons aimed at engineers, technicians, and students.",
+    "url": "https://x.com/NayakSatya_SG/status/2118334542863908922",
+    "pass": 3
+   },
+   {
+    "quote": "@addcomposites | X The latest posts from @addcomposites",
+    "url": "https://x.com/addcomposites",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Addcomposites - LinkedIn Addcomposites | 15,006 followers on LinkedIn. Advanced Continuous Fiber Placement (AFP) and Printing (SFC3D) Revolutionizing Composites Manufacturer's Capability | We are the go-to provider of ...",
+    "url": "https://www.linkedin.com/company/addcomposites",
+    "pass": 3
+   },
+   {
+    "quote": "James Kuligoski - Co-Founder at Addcomposites | Pioneering ...Addcomposites on LinkedIn: The Automated Fiber Placement ...Aditya Verma - Graphic Designer, Photoshop Artist - Head of ...Talha Waqar - Mechanical Engineer at Addcomposites | LinkedIn#composites #resininfusion #engineering #addcomposites # ... Co-Founder at Addcomposites | Pioneering Structural Additive Manufacturing Solutions · Experi",
+    "url": "https://fi.linkedin.com/in/james-kuligoski",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites on LinkedIn: The Automated Fiber Placement ... Today, automated fiber placement (AFP) is widely used in various industries for the production of composite parts with improved mechanical properties, fatigue life, and fracture toughness. The article aims to provide a comprehensive overview of the AFP process, including its history, benefits, and potential applications. Message Pravin L",
+    "url": "https://in.linkedin.com/posts/addcomposites_the-automated-fiber-placement-process-design-activity-7020767369379663872-nLos",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Addcomposites | Espoo - FacebookAddcomposites - I'm super excited to share our latest ...Facebook - log in or sign upAddcomposites - 𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲𝘀 𝗶𝗻 𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲 𝗠𝗮...Addcomposites - 𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲𝘀 𝟰.𝟬: 𝗧𝗮𝗶𝗹𝗼𝗿𝗶𝗻𝗴 𝗜...Addcomposites - 𝗗𝗶𝗴𝗶𝘁𝗮𝗹 𝗧𝗿𝗮𝗻𝘀𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻: 𝗥𝗲...Addcomposites - 𝗖𝗢𝗠𝗣𝗢𝗦𝗜𝗧𝗘 𝗠𝗔𝗧𝗘𝗥𝗜𝗔𝗟𝗦: 𝗧𝗛𝗘 𝗙... Oct 31, 2024 · Addcomposites, Espoo. 508 likes · 2 were here. Addcomposites is the provider of advanc",
+    "url": "https://www.facebook.com/addcomposites/",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites - 𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲𝘀 𝗶𝗻 𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲 𝗠𝗮... Aug 9, 2024 · Addcomposites Aug 9, 2024 𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲𝘀 𝗶𝗻 𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲 𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁 𝗮𝗻𝗱 𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻 🔬 Composite materials offer incredible potential, but their",
+    "url": "https://www.facebook.com/addcomposites/posts/𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲𝘀-𝗶𝗻-𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲-𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹-𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁-𝗮𝗻𝗱-𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻-composite-materials/810040744447149/",
+    "pass": 3
+   },
+   {
+    "quote": "Addcomposites - 𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲𝘀 𝟰.𝟬: 𝗧𝗮𝗶𝗹𝗼𝗿𝗶𝗻𝗴 𝗜... Aug 22, 2024 · 헖헼헺헽헼혀헶혁헲혀 ퟰ.ퟬ: 헧헮헶헹헼헿헶헻헴 헜헻헱혂혀혁헿혆 ퟰ.ퟬ 헳헼헿 헔헱혃헮헻헰헲헱 헠헮혁헲헿헶헮헹혀 Discover how Composites 4.0 is revolutionizing advanced materials manufacturing by applying Industry 4.0 principles to unique...",
+    "url": "https://www.facebook.com/addcomposites/posts/𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲𝘀-𝟰𝟬-𝗧𝗮𝗶𝗹𝗼𝗿𝗶𝗻𝗴-𝗜𝗻𝗱𝘂𝘀𝘁𝗿𝘆-𝟰𝟬-𝗳𝗼𝗿-𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱-𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹𝘀-discover-how-composit/817743403676883/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.addcomposites.com/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addcomposites.com/our-company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.tenkazai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adeka.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.admatechs.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.addmangroup.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://amalgacomposites.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/435087-73",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/addcomposites/umefnd4z0g3dukmuc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.caplight.com/company/addcomposites",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/addcomposites",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/addcomposites/status/1947903306040287651",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NayakSatya_SG/status/2118334542863908922",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/addcomposites",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fi.linkedin.com/in/james-kuligoski",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/posts/addcomposites_the-automated-fiber-placement-process-design-activity-7020767369379663872-nLos",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addcomposites/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addcomposites/posts/𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲𝘀-𝗶𝗻-𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲-𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹-𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁-𝗮𝗻𝗱-𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻-composite-materials/810040744447149/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/addcomposites/posts/𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲𝘀-𝟰𝟬-𝗧𝗮𝗶𝗹𝗼𝗿𝗶𝗻𝗴-𝗜𝗻𝗱𝘂𝘀𝘁𝗿𝘆-𝟰𝟬-𝗳𝗼𝗿-𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱-𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹𝘀-discover-how-composit/817743403676883/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/addcomposites",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Addcomposites 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Addcomposites 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tenkazai.com/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.adeka.co.jp/en/",
+    "https://www.admatechs.co.jp/en/",
+    "https://www.syensqo.com/ja/japan/syensqo-japan-ltd",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addcomposites Japan",
+   "results": [
+    "https://www.addcomposites.com/",
+    "https://www.addcomposites.com/our-company",
+    "https://www.addcomposites.com/products",
+    "https://www.addcomposites.com/products/addx",
+    "https://published.addcomposites.com/company-introduction/",
+    "https://www.addcomposites.com/applications",
+    "https://advance-composite.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addcomposites manufacturing customer case study",
+   "results": [
+    "https://pravinluthada.wixsite.com/addcomposites/case-studies",
+    "https://www.addcomposites.com/",
+    "https://www.addmangroup.com/category/case-studies/",
+    "https://amalgacomposites.com/case-studies/",
+    "https://www.addcomposites.com/applications",
+    "https://blog.addcomposites.com/blogs/carbon/",
+    "https://blog.addcomposites.com/blogs/automotive-composites-2026-from-bmws-flax-fiber-m-cars-to-mass-production-ev-battery-housings/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addcomposites white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://partners.target.com/",
+    "https://www.thenationalcouncil.org/get-involved/partner-with-us/partnership-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addcomposites founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/435087-73",
+    "https://www.thecompanycheck.com/company/b/addcomposites/umefnd4z0g3dukmuc",
+    "https://www.caplight.com/company/addcomposites",
+    "https://www.crunchbase.com/organization/addcomposites",
+    "https://www.zoominfo.com/c/addcomposites/418682751",
+    "https://www.northdata.com/Addcomposites+Oy,+Espoo/PRH+2856298-8",
+    "https://www.addcomposites.com/our-company"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Addcomposites",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/biliotech_note/n/n3ebbe15480f4?hl=en",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/nyanneco/n/n6724b91c9644?hl=en",
+    "https://note.com/glossy_pika3109/n/n85e1eafab62a",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Addcomposites",
+   "results": [
+    "https://x.com/addcomposites/status/1947903306040287651",
+    "https://x.com/NayakSatya_SG/status/2118334542863908922",
+    "https://about.x.com/en",
+    "https://x.com/TorayTAC",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Addcomposites",
+   "results": [
+    "https://www.linkedin.com/company/addcomposites",
+    "https://www.linkedin.com/company/addcomp-automation",
+    "https://fi.linkedin.com/in/james-kuligoski",
+    "https://in.linkedin.com/posts/addcomposites_the-automated-fiber-placement-process-design-activity-7020767369379663872-nLos",
+    "https://in.linkedin.com/in/aditya-verma-graphic-designer-photoshop-artist-90139028b",
+    "https://fi.linkedin.com/in/talhawaqar270198",
+    "https://pe.linkedin.com/posts/addcomposites_composites-resininfusion-engineering-activity-7333385984820039680-DecG"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Addcomposites",
+   "results": [
+    "https://www.facebook.com/addcomposites/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/addcomposites/posts/𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲𝘀-𝗶𝗻-𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲-𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹-𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁-𝗮𝗻𝗱-𝗔𝗽𝗽𝗹𝗶𝗰𝗮𝘁𝗶𝗼𝗻-composite-materials/810040744447149/",
+    "https://www.facebook.com/addcomposites/posts/𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲𝘀-𝟰𝟬-𝗧𝗮𝗶𝗹𝗼𝗿𝗶𝗻𝗴-𝗜𝗻𝗱𝘂𝘀𝘁𝗿𝘆-𝟰𝟬-𝗳𝗼𝗿-𝗔𝗱𝘃𝗮𝗻𝗰𝗲𝗱-𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹𝘀-discover-how-composit/817743403676883/",
+    "https://www.facebook.com/addcomposites/posts/𝗗𝗶𝗴𝗶𝘁𝗮𝗹-𝗧𝗿𝗮𝗻𝘀𝗳𝗼𝗿𝗺𝗮𝘁𝗶𝗼𝗻-𝗥𝗲𝘃𝗼𝗹𝘂𝘁𝗶𝗼𝗻𝗶𝘇𝗶𝗻𝗴-𝗖𝗼𝘀𝘁-𝗦𝗮𝘃𝗶𝗻𝗴𝘀-𝗶𝗻-𝗖𝗼𝗺𝗽𝗼𝘀𝗶𝘁𝗲-𝗠𝗮𝗻𝘂𝗳𝗮𝗰𝘁𝘂𝗿𝗶𝗻𝗴-d/812918917492665/",
+    "https://www.facebook.com/addcomposites/posts/-𝗖𝗢𝗠𝗣𝗢𝗦𝗜𝗧𝗘-𝗠𝗔𝗧𝗘𝗥𝗜𝗔𝗟𝗦-𝗧𝗛𝗘-𝗙𝗨𝗧𝗨𝗥𝗘-𝗢𝗙-𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥𝗜𝗡𝗚-ever-wondered-how-ancient-egyptia/813533460764544/",
+    "https://www.facebook.com/addcomposites/posts/577286057722620/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addcomposites note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.addcomposites.com/",
+    "https://www.addcomposites.com/our-company",
+    "https://www.crunchbase.com/person/pravin-luthada",
+    "https://www.cbinsights.com/company/addcomposites/people",
+    "https://published.addcomposites.com/presentation/",
+    "https://published.addcomposites.com/company-introduction/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Addcomposites X 投稿",
+   "results": [
+    "https://x.com/addcomposites",
+    "https://www.addcomposites.com/",
+    "https://published.addcomposites.com/",
+    "https://published.addcomposites.com/presentation/",
+    "https://addcomposites.bit.ai/",
+    "https://addwind.addcomposites.com/",
+    "https://www.addcomposites.com/products/addx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

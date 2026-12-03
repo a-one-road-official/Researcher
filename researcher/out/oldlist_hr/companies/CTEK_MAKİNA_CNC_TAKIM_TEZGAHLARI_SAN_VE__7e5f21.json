@@ -1,0 +1,259 @@
+{
+ "name": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T02:55:52.209515+00:00",
+ "official_url": "https://www.ctek.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "OR-S0600Pro CNC Fiber Lazer Kesme Makinesi",
+    "url": "https://www.ctek.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Profesyonel otomasyon uygulama durumları.",
+    "url": "https://www.ctek.com.tr/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. — CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. was included in the global trader database of NBD Trade Data on2023-05-18. It is the first time for CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. to appear in the customs data of theCHINA and at present, NBD Customs Data system has included 1 customs import and export records",
+    "url": "https://en.nbd.ltd/trader/info/NBDX2H178621072",
+    "pass": 3
+   },
+   {
+    "quote": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. — Firmamız CNC Takım tezgahları için Özel takım lar ve Canlı takımların satışını yapmaktadır.",
+    "url": "https://www.maktekfuari.com/brand/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. — It is the first time for CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. to appear in the customs data of the CHINA，and at present, NBD Customs Data system has included 1 customs import and export records related to it, and among the trade partners of CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN.",
+    "url": "https://en.nbd.ltd/trader/info/NBDX2H178621072",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ctek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ctek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nbd.ltd/trader/info/NBDX2H178621072",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Form_Makine_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_3348333.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ctek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/ctek-makyna-cnc/91689329564e9827bf93b29f1d3436f9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nbd.ltd/trader/info/NBDX2H178621072",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ctek.com.tr/",
+    "https://www.ctek.com.tr/contact-us",
+    "https://en.nbd.ltd/trader/info/NBDX2H178621072",
+    "https://www.emis.com/php/company-profile/TR/Form_Makine_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_3348333.html",
+    "https://www.emis.com/php/company-profile/TR/Bimaksan_Cnc_Takim_Tezgahlari_San_Ve_Tic_Ltd_Sti_en_4134534.html",
+    "https://www.maktekfuari.com/brand/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://ctek.com.tr/",
+    "https://www.ctek.com.tr/contact-us",
+    "https://www.maktekfuari.com/brand/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.marketinsidedata.com/en/company/ctek-makyna-cnc/91689329564e9827bf93b29f1d3436f9",
+    "https://en.nbd.ltd/trader/info/NBDX2H178621072",
+    "https://kimuretir.com/tr/company/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.nbd.ltd/trader/info/NBDX2H178621072",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.microsoft.com/",
+    "https://www.maktekfuari.com/en/brand/ctek-makina-cnc-takim-tezgahlari-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/pure_shrew6292/n/n99578aaae1ed",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/joho_no_todai/n/n5afce42629e5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/MGMAKNA",
+    "https://x.com/MGMAKNA/with_replies",
+    "https://jf.x.com/images/media-preview/2099974206788366712",
+    "https://x.com/Makinatakim",
+    "https://x.com/",
+    "https://x.com/tezpa78",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/best-cnc-takim-tezgahlari",
+    "https://www.linkedin.com/company/geskomakine",
+    "https://tr.linkedin.com/in/ozgurasut-vanmakina",
+    "https://tr.linkedin.com/company/akinci-takim-tezgahlari-san-ve-ti̇c-ltd-şti̇",
+    "https://ae.linkedin.com/in/ibrahim-dost-48261a226",
+    "https://hr.linkedin.com/company/cms-cnc-maki̇ne-sanayi̇-ve-ti̇caret-ltd-şti̇",
+    "https://jo.linkedin.com/in/zain-aldeen-saleh-850b5b290"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/p/CTM-CNC-Takım-Tezgahları-100063903576211/",
+    "https://www.facebook.com/people/CTM-CNC-Takım-Tezgahları/100063903576211/",
+    "https://www.facebook.com/100065599235144/",
+    "https://www.facebook.com/HAKAN-MAKİNA-TAKIM-TEZGAHLARI-SAN-TİC-LTD-ŞTİ-849759711768984/",
+    "https://www.facebook.com/kitigawagroup/",
+    "https://www.facebook.com/pages/HAKAN-MAKİNA-TAKIM-TEZGAHLARI-SAN-TİC-LTD-ŞTİ/849759711768984/",
+    "https://www.facebook.com/people/Tezmak-Pazarlama-Makina-TAKIM-Tezgahlari-SAN-ve-TİC-LTD-STI/100070338874466/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "CTEK MAKİNA CNC TAKIM TEZGAHLARI SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部10頁・検索12回）"
+ }
+}

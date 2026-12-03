@@ -1,0 +1,308 @@
+{
+ "name": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T03:23:23.085162+00:00",
+ "official_url": "https://www.durmazlar.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. | Machineer — Oct 13, 2026 · DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. - Metal İşleme Makineleri - Nilüfer, Bursa. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerini...",
+    "url": "https://machineer.com.tr/tr/firmalar/durmazlar-makina",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.durmazlar.com.tr/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/durmazlar-mak-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/durmazlar-makina-san-ve-tic-a-s",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://turkish-manufacturers.com/companies/durmazlar-makina-as_9643.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.komachine.com/en/companies/durmazlar-makina-san-ve-tic-a-s",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://local.turkeyturism.com/en/durmazlar-makina-san-ve-tic-as-90-224-219-18-00.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Durmazlar_Makina_AS_en_3313909.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.milesight.com/press/casestudy-durmazlar-factory-residence-in-turkey",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/durmazlar-mak-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Durmazlar_Makina_AS_en_3313909.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/durmazlar-profile_b5df217af42e4fc1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/durmazlar-makina-as/372831462",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/6110927Z:TI",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. 日本 導入",
+   "results": [
+    "https://www.durmazlar.com.tr/en/",
+    "https://www.sahaistanbul.org.tr/en/firma/durmazlar-mak-san-tic-a-s",
+    "https://www.komachine.com/en/companies/durmazlar-makina-san-ve-tic-a-s",
+    "https://turkish-manufacturers.com/companies/durmazlar-makina-as_9643.html",
+    "https://machineer.com.tr/tr/firmalar/durmazlar-makina",
+    "https://www.machinetools.com/en/companies/44947-durma-durmazlar-makina-sanayi-ve-tic-as",
+    "https://www.durmazlar.com.tr/en/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. Japan",
+   "results": [
+    "https://www.komachine.com/en/companies/durmazlar-makina-san-ve-tic-a-s",
+    "https://local.turkeyturism.com/en/durmazlar-makina-san-ve-tic-as-90-224-219-18-00.html",
+    "https://www.emis.com/php/company-profile/TR/Durmazlar_Makina_AS_en_3313909.html",
+    "https://www.durmazlar.com.tr/en/",
+    "https://www.durmazlar.com.tr/",
+    "https://turkish-manufacturers.com/companies/durmazlar-makina-as_9643.html",
+    "https://www.durmaray.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. manufacturing customer case study",
+   "results": [
+    "https://www.milesight.com/press/casestudy-durmazlar-factory-residence-in-turkey",
+    "https://www.durmazlar.com.tr/en/",
+    "https://www.sahaistanbul.org.tr/en/firma/durmazlar-mak-san-tic-a-s",
+    "https://www.durmazlar.com.tr/en/corporate/about-us/",
+    "https://www.komachine.com/en/companies/durmazlar-makina-san-ve-tic-a-s",
+    "https://www.emis.com/php/company-profile/TR/Durmazlar_Makina_AS_en_3313909.html",
+    "https://tubitak.gov.tr/tubitak_content_files//BTYPD/btyk/20/20btyk_DURMAZLAR.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.teachable.com/partners",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Durmazlar_Makina_AS_en_3313909.html",
+    "https://rocketreach.co/durmazlar-profile_b5df217af42e4fc1",
+    "https://www.zoominfo.com/c/durmazlar-makina-as/372831462",
+    "https://www.bloomberg.com/profile/company/6110927Z:TI",
+    "https://www.crunchbase.com/organization/durmazlar",
+    "https://www.datanyze.com/companies/durmazlar/372831462",
+    "https://www.similarweb.com/company/durmazlar.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DURMAZLAR MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/hirotokawabata/n/na55fe2ffc4a8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DURMAZLAR MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://x.com/Durmazlar4",
+    "https://x.com/durmazlar23",
+    "https://x.com/durmaint/status/1574261700567646208",
+    "https://x.com/durmaint/status/1607745427939491840",
+    "https://x.com/kabusaas",
+    "https://x.com/yilmak_makina",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DURMAZLAR MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/durmazlar",
+    "https://www.linkedin.com/company/durma",
+    "https://tr.linkedin.com/in/durmazlar-makine-91ab84136",
+    "https://www.linkedin.com/jobs/durmazlar-makina-san.-ve-tic.-a.ş-jobs",
+    "https://tr.linkedin.com/in/esra-özdemir-428282163",
+    "https://tr.linkedin.com/in/smmm-nalan-şen-019b3749",
+    "https://tr.linkedin.com/in/durmazlar-a-ş-a30a7ab3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DURMAZLAR MAKİNA SAN. VE TİC. A. Ş.",
+   "results": [
+    "https://www.facebook.com/durmazlarmakina/",
+    "https://www.facebook.com/durmazlar.makine.37/",
+    "https://www.facebook.com/groups/Durmazlar/",
+    "https://www.facebook.com/DURMAZLAR-Makina-Sanayii-ve-Ticaret-AŞ-628044520580564/",
+    "https://www.facebook.com/DURMAZLARRRR/",
+    "https://www.facebook.com/durmazlar-makina-607358429314337/",
+    "https://www.facebook.com/metalmakinacom/posts/durmazlar-makina-san-ve-tic-aş-yüksek-performans-sac-işleme-makineleri-üreticisi/1857741267616000/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. note 社長",
+   "results": [
+    "https://www.durmazlar.com.tr/en/",
+    "https://www.durmazlar.com.tr/en/products/",
+    "https://www.emis.com/php/company-profile/TR/Durmazlar_Makina_AS_en_3313909.html",
+    "https://contact.durmazlar.com.tr/",
+    "https://www.komachine.com/en/companies/durmazlar-makina-san-ve-tic-a-s",
+    "https://turkish-manufacturers.com/companies/durmazlar-makina-as_9643.html",
+    "https://www.durmaray.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DURMAZLAR MAKİNA SAN. VE TİC. A. Ş. X 投稿",
+   "results": [
+    "https://www.durmazlar.com.tr/en/",
+    "https://local.turkeyturism.com/en/durmazlar-makina-san-ve-tic-as-90-224-219-18-00.html",
+    "https://www.komachine.com/companies/durmazlar-makina-san-ve-tic-a-s",
+    "https://machineer.com.tr/tr/firmalar/durmazlar-makina",
+    "https://turkish-manufacturers.com/companies/durmazlar-makina-as_9643.html",
+    "https://www.emis.com/php/company-profile/TR/Durmazlar_Makina_AS_en_3313909.html",
+    "https://www.durmazlar.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部16頁・検索12回）"
+ }
+}

@@ -2314,6 +2314,13 @@
 ## 非上場企業の売上の調べ方（イノベーション総研・調査会社のナレッジ）（how to find private company revenue Japan consulting knowledge base）
 - 文脈：探し先
 - 手順・やり方：
+  - 「実在の支援事例ではなく、調査前の仮説から結果の使い方までをつなぐための記入例です」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「対象の条件：業種、地域、工場の規模、現在の記録方法、確認する担当者」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「利用者へ、最近探した記録と、そのときの手順・時間を聞く」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「今の方法で十分なら、機能追加より対象の見直しを考える」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「自社で記録を整理する、既存ソフトを使う、担当者の経験で対応する、当面は何も変えないといった方法も比較対象になります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「点検記録サービスなら、似たクラウドサービスの機能だけでなく、現在のExcel管理にかかる作業、紙の記録を探す手間、今の方法を続ける理由を調べます」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「「競合より機能が多い」より、「顧客が今の方法から変える理由があるか」の方が、初期の判断に直結する場合があります」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
   - 「売上に対する比率を見る場合は同じ範囲の売上を分母にし、他社と集計方法が違う項目を同じ費用として並べないようにします」（https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/）
   - 「非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレッジ｜イノベーション総合研究所」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「TeamPro Leaders｜判断の型・実践・1on1伴走で育てる」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
@@ -2322,14 +2329,11 @@
   - 「新規事業の進め方や実践事例を、専門家・実務家から学ぶ」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「本記事では、無料で探す5ステップ、有料サービスの選び方、売上が不明なときの推定方法を解説します」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「イノベーション総研の888名調査と実務向けの記録例も使い、調べた数字を参入判断や次の顧客検証へつなげる方法まで整理します」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「市場・競合など6テーマのプロンプトと、AIの出力を事実・推論・仮定・未確認に分ける手順を収録」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「非上場企業の売上の調べ方は、無料の情報を探す5ステップから」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「非上場かどうかだけで、同じ開示方法になるとは限りません」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「03 実行体制：情報を集める担当と手順が曖昧」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「無料の5ステップを見る →」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「次は、計算方法を説明するための架空例です」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
 - 突き合わせ・推定：
+  - 「市場規模の調べ方｜公開統計とフェルミ推定の6ステップ」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「フェルミ推定で市場規模を計算する方法｜具体例と仮定の確かめ方」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「イノベーション総研の支援事例｜市場の反応から検証する用途を選んだ例」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「市場調査を次の判断へつなげるには、調べた件数に加え、どの仮説を選び、次に何を試したかを残します」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
   - 「Plan｜会議の指摘を具体的な仕事に変え、AIとプロ人材で調査・検証へつなぐ」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「TeamPro Pilots｜新規事業の検証と実行を、経験者と進める」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「Plan｜AIとプロ人材で、調査・検証から次の判断まで支援する」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
@@ -2341,10 +2345,6 @@
   - 「推定の幅が意思決定を変える場合だけ、追加調査する」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「調べた売上を、新規事業の参入判断と次の顧客検証につなげる」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「公告が見つかったら、対象会社と決算期を照合し、損益計算書に売上高の記載があるかを読みます」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「対象企業が多い、事業別の売上まで整理したい、情報同士の矛盾を調べる必要がある場合は、調査会社への依頼も選択肢です」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「06 撤退の規律：調べ続けて検証へ進めない」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「競合調査の先にある、顧客検証を進める」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「イノベーション総研が、顧客仮説の整理から検証計画、事業立ち上げまで支援します」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
 - 一次情報の探し方：
   - 「非上場企業の売上は、公式サイトの会社概要・採用資料、親会社の開示資料、決算公告、企業資料などから調べられます」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「ただし、決算公告があっても、売上高まで載っているとは限りません」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
@@ -2371,6 +2371,8 @@
   - 「新規事業の失敗・撤退（4）」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
   - 「新規事業の失敗要因を6つの軸で診断」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
 - 実例：
+  - 「「もう少し顧客に聞く」ではなく、「予算を持つ人へ、試行結果を示して検討条件を確認する」と具体化してください」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
+  - 「担当者、費用・作業時間の上限、結果を判断する日を一緒に決め、上限に達したら自動延長しません」（https://iri-group.jp/knowledge/knowhow/plan/shinki-jigyo-shijo-chosa-yarikata/）
   - 「新規事業の進め方や実践事例を、専門家・実務家から学ぶ」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「検索結果の短い説明文だけでは採用せず、元ページやPDFを開いて数字の前後を読みます」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「例えば、単位が「百万円」の表にある「1,200」は、1,200万円ではなく12億円です」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
@@ -2384,8 +2386,6 @@
   - 「調査結果はそろっているのに参入や検証の判断が進まない場合は、」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「調査結果を報告する際に迷いやすい、非公開情報・AIの利用・数字の不一致について答えます」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「調査結果を、次の事業判断に使える形へ」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「業種別・企業事例（6）」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
-  - 「例えば会社が買収の影響を説明しているなら、売上増加をそのまま既存事業の顧客獲得力と捉えないようにします」（https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/）
 - 検索結果の抜粋：
   - 「非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 非上場企業の売上の調べ方を、無料の5ステップと有料データベースで解説。 決算公告に売上がない理由、単体・連結の違い、推定の計算例も紹介します。 888名の独自調査を踏まえ、競合の売上を新規事業の判断に使う記録例まで整理しました。」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「非上場企業の売上の調べ方｜無料の確認先と数字を見極めるコツ｜ナレ... — 本記事では、無料で探す5ステップ、有料サービスの選び方、売上が不明なときの推定方法を解説します。 イノベーション総研の888名調査と実務向けの記録例も使い、調べた数字を参入判断や次の顧客検証へつなげる方法まで整理します。」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
@@ -3406,6 +3406,9 @@
 ## 現場の声の集め方（チャネルチェック・業界紙の景況の聞き取り）と良い書き手（channel checks methodology expert interviews structured questionnaire bias）
 - 文脈：探し先・書き手
 - 手順・やり方：
+  - 「Step-by-Step Channel Check Process」（https://www.marketopia.org/blog/channel-check/）
+  - 「Per standard industry protocols and regulatory guidance, the channel check process follows 5 structured steps:」（https://www.marketopia.org/blog/channel-check/）
+  - 「The Channel Check Framework: What Suppliers Know That Analysts Don't」（https://www.marketopia.org/blog/channel-check/）
   - 「“outside” experts, meaning those that make and those that analyze political decisions, into an integrated analytical framework. It」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「systematic capturing of evidence. Finally, the article suggests that the combination of expert interviews, experimental methods, and」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「2016) have dominated the methodological debate in the」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
@@ -3418,10 +3421,8 @@
   - 「integrated framework. Second, I propose concrete measures」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「interviews with other methods such as list experiments and」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「mixed-method designs (for instance to situate ﬁndings」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「ical basis for the process tracing method (Beach and」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「prediction vis-à-vis other methods, in particular data-」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「Finally, expert interviews may serve as a method of」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
 - 突き合わせ・推定：
+  - 「Finally, teams tie validated data back to their original research objective, for example: “65% of surveyed retailers report the target company’s new product is selling 22% faster than forecast, so we are adjusting our Q4 revenue estimate upward by 9%.”」（https://www.marketopia.org/blog/channel-check/）
   - 「interview is close to zero; it needs to be cross-checked」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「with other interviews or data streams ( “triangulation,”」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「provides “an estimate of how many respondents believe」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
@@ -3453,6 +3454,13 @@
   - 「accepted that to elicit informed and unbiased insights,」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「for diﬀerent potential biases).」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
 - 実例：
+  - 「Key Use Cases for Channel Checks」（https://www.marketopia.org/blog/channel-check/）
+  - 「Real-World Channel Check Example」（https://www.marketopia.org/blog/channel-check/）
+  - 「: Analysts use channel check data to adjust revenue and earnings forecasts for listed companies. For example, if 70% of a consumer goods brand’s retail partners report falling demand for its core product, analysts may revise their earnings per share (EPS) forecast downward ahead of the company’s official earnings release.」（https://www.marketopia.org/blog/channel-check/）
+  - 「: Channel checks can reveal discrepancies between reported performance and actual business activity. For example, if a company reports 30% year-over-year sales growth but 80% of its distributors report flat or falling order volumes, it may be a red flag for accounting fraud.」（https://www.marketopia.org/blog/channel-check/）
+  - 「Finally, teams tie validated data back to their original research objective, for example: “65% of surveyed retailers report the target company’s new product is selling 22% faster than forecast, so we are adjusting our Q4 revenue estimate upward by 9%.”」（https://www.marketopia.org/blog/channel-check/）
+  - 「: A small or unrepresentative sample of stakeholders can lead to incorrect conclusions. For example, interviewing only 2 distributors in a single region will not reflect national performance for a national brand.」（https://www.marketopia.org/blog/channel-check/）
+  - 「: Stakeholders may have incentives to misrepresent data: for example, a distributor may underreport demand to negotiate lower wholesale prices, or overreport performance to appear more successful to their own leadership.」（https://www.marketopia.org/blog/channel-check/）
   - 「cases where the number of observations is low. Experts can」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「interventions into the tax administration; and b) examples」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「about the political process or event of interest. In this case,」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
@@ -3461,13 +3469,6 @@
   - 「The case for mid- and low-level insiders: Oftentimes,」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「level civil servants. For example, to investigate political」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
   - 「managers in these cases was ‘don’t go to this man, this」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「scholars reject the method in di ﬃcult cases.」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「analysis (von Soest 2009; for another example, Lundgren」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「Mavourneen G. Casey, and Michael Lawless. 2019.」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「“Case Study Research: Putting the Quant into the」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「George, Alexander L., and Andrew Bennett. 2005. Case」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「Gerring, John. 2017. Case Study Research: Principles and」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
-  - 「Neopatrimonialism Aﬀect the African State? The Case」（https://www.maastrichtuniversity.nl/sites/default/files/2023-11/why-do-we-speak-to-experts-reviving-the-strength-of-the-expert-interview-method.pdf）
 
 ## 出どころと情報の2軸の格付けの実例（Admiralty Code・NATO・F6の扱い・格上げの条件）（Admiralty code source reliability information credibility grading OSINT practice examples）
 - 文脈：突き合わせ・推定
@@ -8065,42 +8066,45 @@
 ## トライアンギュレーションの型（データ・調べ手・理論・方法）と、食い違ったときの解釈の手順（Denzin・混合研究法）（Denzin triangulation types between-method within-method divergent findings interpretation）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「Triangulation in Research: Multi-Method Validation Guide (2026) | Koji」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Triangulation is the practice of using more than one data source, method, researcher, or theoretical lens to study the same phenomenon — and then comparing what each approach reveals. When the findings converge, your confidence in the result rises sharply. When they diverge, you have learned something important about the limits of any single method.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Every research method has a built-in blind spot. Surveys capture attitudes but not behavior. Interviews capture stories but not scale. Analytics capture behavior but not motivation. Triangulation closes those gaps by deliberately stacking complementary methods so the weakness of one is offset by the strength of another.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「"Diversifying user research methods ensures more reliable, valid results by considering multiple ways of collecting and interpreting data. Using triangulation helps tell a consistent and cohesive story with multiple sources of data, to avoid stakeholder temptation to cherry-pick data that supports preexisting assumptions." — Nielsen Norman Group,」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Triangulation: Get Better Research Results by Using Multiple UX Methods」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「The most widely cited framework comes from sociologist Norman Denzin, who introduced four basic types in 1978. They remain the backbone of how researchers reason about validity today.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「4. Methodological triangulation」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Combining multiple research methods. This is the most common and intuitive form, and it splits into two flavors:」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「: multiple variants of the same kind of method (e.g., two different survey instruments measuring the same construct).」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「: methods of different kinds (e.g., qualitative interviews + quantitative survey + behavioral analytics).」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Between-method triangulation is what most practitioners mean when they say "triangulation" without qualifying.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「The phenomenon is invisible to a single method.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Programmatic research benefits compound when methods reinforce each other across studies. Combining whole studies over time, rather than methods within one question, is」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「heavy triangulation for quick directional checks, internal stakeholder alignment exercises, or methodologies you have already validated in past triangulated studies.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「When you triangulate, the methods can produce three patterns — and all three are useful.」（https://www.koji.so/docs/triangulation-in-research-guide）
+  - 「データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「どちらもノーマン・デンジンのオリジナルの類型論に由来しており、どちらにもほとんどのガイドブックが言及しないサブタイプが存在します」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「ここでは、その決定方法を説明します」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「Jenni helps you draft methods sections that say exactly what you did and why」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「「これはデータの収集方法による人為的な結果（アーティファクト）なのではないか」」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「なぜなら、共通する手法が収集するすべてのデータに対して依然として独自の方法論的限界を課すからです」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「異種手法間（Between-method）」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「これがより強力な形式である理由は、まさにそれぞれの方法が互いに関連のない形で限界を持つためです」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「手配が最も簡単な方法から始めるのではなく、最も懸念している脅威から逆算して進めましょう」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「自分自身のフレームワークをデータに押し付けている可能性があること」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「メソッド（方法論）セクションにどちらかを記述する方法」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「「この研究では三角測量を用いた」ではなく、「3つの参加者グループを用いた、人の枠組みにおけるデータの三角測量」または「半構造化インタビュー、非参加型観察、および文書分析を組み合わせた異種手法間の三角測量」と記述します」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「つまり、「間違った人々に聞いてしまったこと」を心配しているのか、それとも「間違った方法で聞いてしまったこと」を心配しているのか、ということです」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
 - 突き合わせ・推定：
-  - 「Triangulation in Research: Multi-Method Validation Guide (2026) | Koji」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「What is triangulation in research?」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Triangulation is the practice of using more than one data source, method, researcher, or theoretical lens to study the same phenomenon — and then comparing what each approach reveals. When the findings converge, your confidence in the result rises sharply. When they diverge, you have learned something important about the limits of any single method.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Why triangulation matters (the BLUF)」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Every research method has a built-in blind spot. Surveys capture attitudes but not behavior. Interviews capture stories but not scale. Analytics capture behavior but not motivation. Triangulation closes those gaps by deliberately stacking complementary methods so the weakness of one is offset by the strength of another.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「"Diversifying user research methods ensures more reliable, valid results by considering multiple ways of collecting and interpreting data. Using triangulation helps tell a consistent and cohesive story with multiple sources of data, to avoid stakeholder temptation to cherry-pick data that supports preexisting assumptions." — Nielsen Norman Group,」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Triangulation: Get Better Research Results by Using Multiple UX Methods」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「The cost of skipping triangulation shows up later: a stakeholder asks "but does this match what we see in the product data?" and you cannot answer. Triangulation builds that answer into the design of the study.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Denzin's four types of triangulation」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「1. Data triangulation」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「2. Investigator (researcher) triangulation」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「3. Theory triangulation」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Theory triangulation is the rarest in industry research but the most useful when stakeholders are stuck arguing past each other — different theories often map to different team functions.」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「4. Methodological triangulation」（https://www.koji.so/docs/triangulation-in-research-guide）
-  - 「Between-method triangulation is what most practitioners mean when they say "triangulation" without qualifying.」（https://www.koji.so/docs/triangulation-in-research-guide）
+  - 「データ・トライアンギュレーション（データの三角測量）と方法論的トライアンギュレーションの違いを解説」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「データの三角測量（トライアンギュレーション）は、データのソースである」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「手法の三角測量は、データを収集する」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「手法を一定に保ちソースを変化させるのが「データの三角測量」です」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「ソースを一定に保ち手法を変化させるのが「手法の三角測量」です」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「データの三角測量は、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「手法の三角測量は、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「デンジンはデータの三角測量を3つのサブタイプに分類しました」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「使用したサブタイプを具体的に命名することで、曖昧な主張を検証可能な主張へと変えることができます」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「』の2018年のレビューには、データの三角測量には、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「それは、手法の三角測量には、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「手法の三角測量は「混合研究法（ミックスメソッド）」と同じではありません」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「手法の三角測量はより狭いアプローチであり、完全に質的研究の内部だけで完結させることができます」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
 - 一次情報の探し方：
   - 「terim_guidelines_15may2007_en.pdf」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「三角測量によって結果の妥当性が確立されたと書く場合、あなたは「確認」としての解釈を採用したことになり、構成主義の試験官から「検証されるべき単一の固定された説明が存在するという前提」を擁護するよう求められるかもしれません」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
   - 「PDF (2.2 MB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/）
 - 失敗・落とし穴：
+  - 「また、よくある誤解として注意すべき点ですが、」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「ここにある2つのいずれも、分析者のバイアスには対処できないため」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「よくある失敗パターンは、3つの異なるデータを収集し、それぞれを別々に分析し、互いに全く対話のない3つの連続したセクションで報告する研究です」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
   - 「cies and biases that come from any single method. In other words,」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「important for decreasing bias in gathering, reporting and/or analys-」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「their approaches, biases and findings to be directly compared and」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
@@ -8113,10 +8117,11 @@
   - 「What are the biases in the data? Bias is common in data sets of」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「all types. However, it is important to understand the bias before us-」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「ing data in triangulation. There are several different types of bias,」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
-  - 「but observer, confounding and selection bias are three of the most」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
-  - 「• Observer bias is when the investigator’s subjective perspective」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
-  - 「• Confounding bias occurs when the dependent variable of inter-」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
 - 実例：
+  - 「「これはデータの収集方法による人為的な結果（アーティファクト）なのではないか」」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「もしある結果が1つの施設でのみ見られた場合、それは現象そのものではなく、その施設に関する何かを学んだことになります」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「例えば、同じインタビューガイドの中で2つの異なる質問形式を用いたり、クローズド質問とオープンエンドの自由記述の両方を含むアンケートを実施したりすることです」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
+  - 「これを適切に行うということは、調査結果を「一致」、「部分的一致」、「沈黙（一方にしか現れない）」、そして「不協和（不一致）」に分類することを意味し、これは最後に書く数行のパラグラフではなく、真に分析的な作業です」（https://jenni.ai/ja/blog/research/research-methods/data-triangulation-vs-methodological-triangulation）
   - 「specifically in the analysis of data. In this case, several different」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「— for example, data analysis triangulation (i.e. the combination」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「example, the core activities involved in monitoring and evaluating the」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
@@ -8128,10 +8133,6 @@
   - 「methodology; for example, an investigator is most adept at either」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「it can be a weakness as well. For example, different investigators」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
   - 「valid conclusion. However, in these cases it is important to consider」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
-  - 「on an achievable goal or goals. For example, a goal of data trian-」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
-  - 「data for use in triangulation. For example, in some cases there are」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
-  - 「example, it is important to identify the type and format of the data」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
-  - 「for example, prioritizing the findings most relevant to the goal(s) of」（https://www.unaids.org/sites/default/files/sub_landing/files/10_4-Intro-to-triangulation-MEF.pdf）
 
 ## 統計表を落としたあとの照合（全国の合計を結果の概要と突き合わせる・除いた行の定義・表を移したときの件数とキーと値の照合）（reconcile downloaded statistical tables with official summary totals data validation）
 - 文脈：統計
@@ -13213,6 +13214,14 @@
 ## 事業所・企業の調査で件数の回答率と量で見た回答率を分ける（大きな先が総額を占める・補完の割合）（business survey unit response rate vs quantity response rate imputation share large units）
 - 文脈：失敗・落とし穴
 - 手順・やり方：
+  - 「staff members must consult with an appropriate staff member in Applied Research and Methods」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「for which data are not collected from every item surveyed. The paper discusses how to calculate」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「with staff from Applied Research and Methods (ARM) or other specialists to consider potential」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「from ARM typically consider the options and their implications and jointly decide how to define」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「and identify out-of-scope elements. Steps such as the following are typically taken to identify the」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「cases this information might be included in the report’s objectives, scope, and methodology」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「The report should describe the steps that were taken to evaluate the response rate and the risk of」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「Surveys” for more information on how to report the results of nonresponse bias analyses and」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
   - 「demonstrate how to use these metrics to understand and monitor the response process via」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「statistical process control methods adapted for usage with complex survey data.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「discussion of work in progress. Any views expressed on statistical, methodological, or operational」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
@@ -13220,30 +13229,22 @@
   - 「The statistical process control framework generally assumes a large number of」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「Section 4 presents two case studies that demonstrate how to analyze the different」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「(Methodology and Statistics Council, 2012) defines a respondent as an eligible unit for」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「3. Response Rates within a Statistical Process Control Framework」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「3 When one survey unit corresponds to more than one reporting unit, the survey methodologists」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「next (Pierchala and Surti, 2009). These stairstep control limits reflect the variability in the」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「therefore followed the authors’ suggestion and produced 5-sigma limit stairstep control」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「the MRTS estimates and methodology.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「System (StEPS). We developed our own GVF parameters for the TQRR control charts by」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「the key survey items. Figure 3 presents the modified p-chart with stairstep limits of the」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「increasingly wider stairstep limits.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
 - 突き合わせ・推定：
-  - 「The total quantity response rate (TQRR) is defined as the percentage of the estimated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「item-level indicator of the “quality” of each estimate. In contrast to the URR, these weighted」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「the TQRR for a particular estimate, it is necessary to determine the source of the final tabulated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「An estimate with a coefficient of variation (CV) greater than 30 percent, with a total quantity」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「suppressed from publication, unless the estimate has consistently been published for prior」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「years and the CV and TQRR are acceptably close to the thresholds. A suppressed estimate and」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「proportions of estimates obtained from reported or equivalent quality data . Surveys may」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「quantity response rate (TQRR), defined as the weighted proportion of a key estimate that」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「program-level URR and one or more program -level TQRRs (one per key estimate) are」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「the estimated totals. Consequently, the majority of the economic surveys administered at」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「account for the unit’s relative importance in the estimates (Tucker et al. 2007), such as」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「percent) and still produce biased estimates (Peytcheva and Groves, 2009) , particularly if」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「estimate but tracking the TQRR over time using a p-chart presents unique challenges」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「contribute more to the estimates of total for the characteristic(s) of interest than others do.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「and the denominator. The WVRR estimates t he proportion of the population that」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
+  - 「The total quantity response rate (TQRR) is defined as the percentage of the estimated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「item-level indicator of the “quality” of each estimate. In contrast to the URR, these weighted」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「the TQRR for a particular estimate, it is necessary to determine the source of the final tabulated」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「An estimate with a coefficient of variation (CV) greater than 30 percent, with a total quantity」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「suppressed from publication, unless the estimate has consistently been published for prior」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「years and the CV and TQRR are acceptably close to the thresholds. A suppressed estimate and」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「response rates is that they can lead to biased estimates if survey respondents and nonrespondents」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「quantity response rate or the total quantity response rate for surveys that primarily estimate dollar」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「estimate the response rate and the size of the survey population.1 Job team analysts and staff」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「1 On the basis of such information, the estimate of the population size and nonresponse may then be adjusted」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「E = estimated proportion of cases of unknown eligibility that are eligible」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「Response Rate 3 (RR3) estimates the proportion of cases of unknown eligibility that are actually」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「noncontacts may provide a satisfactory estimate of the percentage of out-of-scope elements.」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「of elements that can be expected to be out of scope. The basis for the estimate should be」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
 - 一次情報の探し方：
   - 「times of the year , which makes them less likely to respond . Other factors such as filing」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「requirements (e.g., tax filings) may also contribute to the lower response. Although this」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
@@ -13251,6 +13252,11 @@
   - 「Administrative data is the primary source of alternative source data for the Economic」（https://ww2.amstat.org/meetings/proceedings/2020/data/assets/pdf/1505446.pdf）
   - 「gov/indicator/qss/qsstecdoc.pdf.」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
 - 失敗・落とし穴：
+  - 「response rates is that they can lead to biased estimates if survey respondents and nonrespondents」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「See the ARM guidance paper “Addressing Nonresponse and Nonresponse Bias Issues In」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「nonresponse bias, and any caveats on the acceptable use of survey estimates, based on the」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「See the ARM guidance paper Addressing Nonresponse and Nonresponse Bias Issues in」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「Surveys” for more information on how to report the results of nonresponse bias analyses and」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
   - 「guideline requires a nonresponse bias analysis be conducted for surveys with a URR of」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「percent) and still produce biased estimates (Peytcheva and Groves, 2009) , particularly if」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
   - 「Where RNˆ is the unbiased estimate of the frame population obtained from R respondents」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
@@ -13261,27 +13267,22 @@
   - 「Miriam Rosenthal, and Justin Z. Smith in the cited nonresponse bias studies. This report is released to inform」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
   - 「collection, data review), or of the potential level of nonresponse bias (Peytcheva and」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
   - 「Both numerator and denominator cases are weighted by “unbiased” weights, which」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
-  - 「extracted from a larger cited nonresponse bias analysis study. Both studies were mandated」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
-  - 「context of a nonresponse bias analysis study.」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
-  - 「Many programs will also conduct nonresponse bias analyses, which at a minimum」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
-  - 「selected programs on a case-by-case basis usually as a part of a nonresponse bias analysis.」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
-  - 「Lineback, J.F. and Thompson, K.J. (2010). Conducting Nonresponse Bias Analysis for」（https://www.scb.se/contentassets/ca21efb41fee47d293bbee5bf7be7fb3/response-rates-in-business-surveys-going-beyond-the-usual-performance-measure.pdf）
 - 実例：
-  - 「constructed units. Examples of survey units for different economic programs include」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「or other entity type. For example, a large, diverse company in a company-based collection may」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「A tabulation unit houses the data used for estimation (or tabulation, in the case of a census).」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「reporting unit operates. In this case, the tabulation unit represents a portion of a survey unit.」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「For example, an annual program might collect data on the prior year’s business activity; the」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2021/arts/arts_response_rates.pdf）
-  - 「importance of the certainty or larger sampled cases, making the URR an inconsistent」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「and variation that is unusual , and in many cases unexpected. Control charts are also」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「Section 4 presents two case studies that demonstrate how to analyze the different」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「estimation. For example, a firm (company) can comprise several establishments and can」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「units whose eligibility could not be determined -- for example, an undeliverable -as-」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「correlated with the MOS, for example, real valued characteristics such as income.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「example, t o ease respondent burden, the Census Bureau allows sampled businesses to」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「from one statistical period to the next. We found this to be the case with the TQRRs and」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「4. Case Studies」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
-  - 「response measures; however, for our case study, we did not have access to these revised files.」（https://ww2.amstat.org/meetings/proceedings/2014/data/assets/pdf/310863_86263.pdf）
+  - 「constructed units. Examples of survey units for different economic programs include」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「or other entity type. For example, a large, diverse company in a company-based collection may」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「A tabulation unit houses the data used for estimation (or tabulation, in the case of a census).」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「reporting unit operates. In this case, the tabulation unit represents a portion of a survey unit.」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「For example, an annual program might collect data on the prior year’s business activity; the」（https://www2.census.gov/programs-surveys/retail/technical-documentation/methodology/2022/arts/arts_response_rates.pdf）
+  - 「acceptability, and reporting and documenting response rates. Examples are provided for Tables」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「A “usable response” may mean different things in different survey applications. For example,」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「only partially completed questionnaires. For example, criteria might be: more than half of all」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「The survey process itself can also help identify out-of-scope elements. For example, we may」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「example, if membership in the survey population depends on the operation of a business at a」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「cases this information might be included in the report’s objectives, scope, and methodology」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「example, response rates could be reported by strata in separate columns if they differ」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「For calculating survey response rates, survey cases can be divided into four main groups:」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「2. eligible cases that are not interviewed (nonrespondents),」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
+  - 「3. cases of unknown eligibility, and」（https://www.ignet.gov/sites/default/files/files/09_Calculating_and_Reporting_Survey_Response_Rates.pdf）
 
 ## 統計の速報から確報への直しを最初の値の大きさと並べて読む（相対の平均絶対改訂・時点ごとの版の比較・調査報道の書き手）（relative mean absolute revision first estimate vintage comparison statistics journalism）
 - 文脈：失敗・落とし穴
@@ -16365,11 +16366,11 @@
 
 ## 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）（CJR The Audit reporting estimates private company numbers attribution）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ28頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
-- 実例：記載なし（読んだ28頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## 毎月勤労統計の標本交替・ベンチマーク更新の断層の読み方（1月分の段差・ギャップの要因の分け方・統計委員会の評価・4-120）（Monthly Labour Survey Japan sample rotation benchmark revision gap）
 - 文脈：統計の版

@@ -8,48 +8,8 @@
  ],
  "context": "手法・統計",
  "kind": "market",
- "researched_at": "2026-12-01T12:05:28.867150+00:00",
+ "researched_at": "2026-12-03T02:56:35.755020+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "出典：香川の農林業(農林業センサス結果報告書）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "出典：香川の農林業（2015年農林業センサス結果報告書）、平成27年2月1日現在",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "決して一極集中型のコンパクトシティをめざすのではなく、地域の特性や一人ひと",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "田植機 バインダー 自脱型コンバイン 米麦用乾燥機",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "区 分 総 数 小型縦びき ひき回し船びき網 ひき寄せ船びき網 板びき網 その他船びき網 小型底引き網 船びき網 地引き網",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "区 分 その他の刺し網 その他の敷網 大型定置網 小型定置網 その他網漁業 遠洋まぐろ その他のはえ縄 その他の釣 その他の漁業",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "ものについてはこの限りではありませんので、利用にあたっては特に注意してく",
@@ -91,6 +51,32 @@
    },
    {
     "quote": "資料：国立社会保障・人口問題研究所HP「日本の地域別将来推計人口（平成25年3月推計）」、総務省統計局HP「平成22年、27年国勢調査(確定値)」（各年10月1日）",
+    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "決して一極集中型のコンパクトシティをめざすのではなく、地域の特性や一人ひと",
+    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "田植機 バインダー 自脱型コンバイン 米麦用乾燥機",
+    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "区 分 総 数 小型縦びき ひき回し船びき網 ひき寄せ船びき網 板びき網 その他船びき網 小型底引き網 船びき網 地引き網",
+    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "区 分 その他の刺し網 その他の敷網 大型定置網 小型定置網 その他網漁業 遠洋まぐろ その他のはえ縄 その他の釣 その他の漁業",
     "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
     "pass": 3,
     "first_seen": "2026-12-01"
@@ -187,6 +173,20 @@
     "pass": 3,
     "first_seen": "2026-12-01"
    }
+  ],
+  "実例": [
+   {
+    "quote": "出典：香川の農林業(農林業センサス結果報告書）",
+    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "出典：香川の農林業（2015年農林業センサス結果報告書）、平成27年2月1日現在",
+    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   }
   ]
  },
  "figures": {},
@@ -238,39 +238,19 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.mext.go.jp/a_menu/shotou/kyoukasho/kentei/260508/kyoukasho-055.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://hgsj.org/wp-content/uploads/2026/10/abstracts_all.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0267pdf/ks0267.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mlit.go.jp/common/001242643.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/279/202403toshimp_02.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/browse/ajg/2026s/0/_contents/-char/ja?from=5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.MNF.OTHR.ZS.UN",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://stat.unido.org/portal/storage/file/publications/yb/2025/UNIDO_IndustrialStatistics_Yearbook_2025.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stats.gov.cn/sj/ndsj/2025/indexeh.htm",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://www.census.gov/manufacturing/m3/index.html",
@@ -281,16 +261,6 @@
     "url": "https://mvplogistics.com/blog/manufacturing-industry-statistics/",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://stat.unido.org/portal/storage/file/publications/yb/2025/UNIDO_IndustrialStatistics_Yearbook_2025.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.stats.gov.cn/sj/ndsj/2025/indexeh.htm",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-49.pdf",
@@ -340,14 +310,14 @@
    "query": "県・市の統計年鑑の用語の説明（製造品出荷額等・付加価値額の規模の境目・従業者の定義・凡例の無い x と -・市町村別と産業別の合計の照合） やり方",
    "results": [
     "https://www.esri.cao.go.jp/jp/sna/data/data_list/kenmin/files/contents/pdf/guideline/guide_220204.pdf",
+    "https://www.city.kishiwada.lg.jp/uploaded/attachment/150469.pdf",
+    "https://www.env.go.jp/policy/keizai_portal/B_industry/b_houkoku3.pdf",
+    "https://www.city.shobara.hiroshima.jp/main/2026/07/622f1933d68b7e7bcbd1c01b80e1a2cd_1.pdf",
     "https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/069/621/5keikakuan.pdf",
-    "https://www.mext.go.jp/a_menu/shotou/kyoukasho/kentei/260508/kyoukasho-055.pdf",
-    "https://hgsj.org/wp-content/uploads/2026/10/abstracts_all.pdf",
-    "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0267pdf/ks0267.pdf",
-    "https://www.mlit.go.jp/common/001242643.pdf",
-    "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/279/202403toshimp_02.pdf",
-    "https://www.jstage.jst.go.jp/browse/ajg/2026s/0/_contents/-char/ja?from=5",
-    "https://www.env.go.jp/policy/keizai_portal/B_industry/b_houkoku3.pdf"
+    "https://www.town.yoshimi.saitama.jp/material/files/group/10/yoshimimachitoshikeikakumasterplan.pdf",
+    "https://www.town.saitama-miyoshi.lg.jp/town/keikaku/documents/6sougoukeikaku_zenki.pdf",
+    "https://www.city.kitsuki.lg.jp/material/files/group/38/tosimasu.pdf",
+    "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -376,15 +346,15 @@
    "query": "prefectural statistical yearbook definitions manufacturing shipments value added size threshold",
    "results": [
     "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NV.MNF.OTHR.ZS.UN",
-    "https://www.census.gov/manufacturing/m3",
-    "https://mvplogistics.com/blog/manufacturing-industry-statistics/",
     "https://stat.unido.org/portal/storage/file/publications/yb/2025/UNIDO_IndustrialStatistics_Yearbook_2025.pdf",
     "https://www.stats.gov.cn/sj/ndsj/2025/indexeh.htm",
+    "https://www.census.gov/manufacturing/m3",
+    "https://mvplogistics.com/blog/manufacturing-industry-statistics/",
     "https://nvlpubs.nist.gov/nistpubs/ams/NIST.AMS.100-49.pdf",
-    "https://www.nber.org/system/files/working_papers/t0205/t0205.pdf",
+    "https://www.federalreserve.gov/releases/g17/current/g17.pdf",
+    "https://www.statcan.gc.ca/en/statistical-programs/document/2101_D3_T2_V15-eng.pdf",
     "https://www.usitc.gov/publications/332/EC201104A.pdf",
-    "https://www.stat.go.jp/english/data/handbook/pdf/2025all.pdf",
-    "https://www.census.gov/manufacturing/m3/definitions/index.html"
+    "https://d-infra.ier.hit-u.ac.jp/English/govstat-database/statistical-yb/"
    ],
    "engines": [
     "ddgs:google",
@@ -456,204 +426,25 @@
    "query": "prefectural statistical yearbook definitions manufacturing shipments value added size threshold site:linkedin.com",
    "results": [
     "https://www.linkedin.com/in/ria-jain-b10456269",
-    "https://www.linkedin.com/pulse/japanese-energy-market-overview-bisonenergygroup-lzegf",
+    "https://hk.linkedin.com/in/dennis-hangzhao",
     "https://jp.linkedin.com/in/takao-moriki-204792",
-    "https://ma.linkedin.com/in/krafessothman",
-    "https://www.linkedin.com/in/aaron-yoshida",
-    "https://www.linkedin.com/in/shefik",
-    "https://th.linkedin.com/in/vatit-simakupt",
+    "https://www.linkedin.com/in/tdboyer",
+    "https://www.linkedin.com/in/blaine-connor-97034273",
+    "https://ma.linkedin.com/in/isma%C3%ABl-megzari/en",
     "https://www.linkedin.com/in/jonathanrelosreyes",
-    "https://ca.linkedin.com/in/kenta-tanabe-65aa17267",
-    "https://jp.linkedin.com/in/hirofumi-ichisaka-71833a377"
+    "https://www.linkedin.com/in/momo-kihara-at-ucsd",
+    "https://tg.linkedin.com/in/sassou-damessi-akollor-a314461a5",
+    "https://jp.linkedin.com/in/%E6%88%90%E4%BF%A1-%E8%97%A4%E6%96%B0-b202b4100"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
  "missing": {},
- "new_this_run": {
-  "実例": [
-   {
-    "quote": "出典：香川の農林業(農林業センサス結果報告書）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "出典：香川の農林業（2015年農林業センサス結果報告書）、平成27年2月1日現在",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "決して一極集中型のコンパクトシティをめざすのではなく、地域の特性や一人ひと",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "田植機 バインダー 自脱型コンバイン 米麦用乾燥機",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "区 分 総 数 小型縦びき ひき回し船びき網 ひき寄せ船びき網 板びき網 その他船びき網 小型底引き網 船びき網 地引き網",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "区 分 その他の刺し網 その他の敷網 大型定置網 小型定置網 その他網漁業 遠洋まぐろ その他のはえ縄 その他の釣 その他の漁業",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "ものについてはこの限りではありませんので、利用にあたっては特に注意してく",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "※ 財田川の内、 本川 財田川、１支 帰来川については三豊市内分推定延長（市建設港湾課）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "※２ 標）は写真測量によって求められた標高点を、地）は地形図を等高線から推定した高さを、その他小",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "出典：環境省HP、部門別CO 排出量の現況推計より",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "※人口一人当たり排出量は各年10月1日現在の推計人口を総人口として算出",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "資料：総務省統計局HP「平成22・27年国勢調査」、国立社会保障・人口問題研究所HP「日本の地域別将来推計人口（平成30年3月推計）」（各年10月1日）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "資料：国立社会保障・人口問題研究所HP「日本の地域別将来推計人口（平成25年3月推計）」、総務省統計局HP「平成22年、27年国勢調査(確定値)」（各年10月1日）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "化などの広い分野にわたる基礎的な統計データを",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "本書は、三豊市の市勢全般にわたる基本的な統計資料を収録したものです",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（１２） 国民健康保険事業特別会計決算状況 ・・・・・・・・・・・・・・・・・・ 90",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（９） 母子衛生統計 ・・・・・・・・・・・・・・・・・・ 103",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（１） 会計別決算の状況 ・・・・・・・・・・・・・・・・・・ 140",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（２） 普通会計の決算状況（歳入） ・・・・・・・・・・・・・・・・・・ 141",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（３） 普通会計の決算状況（歳出・性質別） ・・・・・・・・・・・・・・・・・・ 142",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（４） 普通会計の決算状況（歳出・目的別） ・・・・・・・・・・・・・・・・・・ 142",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "（６） 市税の決算状況 ・・・・・・・・・・・・・・・・・・ 144",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "出典：香川県統計年鑑（平成30年刊行）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "出典：香川県統計年鑑（平成31年刊行）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "資料：総務省統計局HP「平成17、22、27年国勢調査」、香川県統計調査課HP「人口移動調査」（各年10月1日現在）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "資料：総務省統計局HP「平成22、27年国勢調査」",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "資料：総務省統計局HP「平成17年、22年、27年国勢調査」、香川県統計調査課HP「人口移動調査」(各年10月1日現在）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "資料：総務省統計局HP「平成27年国勢調査」（平成27年10月1日現在）",
-    "url": "https://www.city.mitoyo.lg.jp/material/files/group/10/mino_r2.pdf",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   }
-  ]
- },
- "runs": 5,
+ "new_this_run": {},
+ "runs": 6,
  "first_researched_at": "2026-11-08T12:01:54.910817+00:00"
 }

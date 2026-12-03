@@ -1,0 +1,705 @@
+{
+ "name": "RAS International Corp.",
+ "aliases": [],
+ "context": "旧営業リスト｜INDUSTRIAL_SLA_SERVICE｜未接触",
+ "researched_at": "2026-12-03T02:47:41.654955+00:00",
+ "official_url": "https://www.ras.com.tw/en",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "1F, No. 1, Lane 442, Zhongzheng Road, Zhonghe District, New Taipei City",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Contact",
+    "value": "+886-2-2245-0135",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "label": "E-mail",
+    "value": "services.ras3d@gmail.com",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Professional 3D Solutions Under One Roof",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Ras 3D Technology Co., Ltd. owns several high-end industrial-grade 3D printers, offering comprehensive industrial-grade printing services. Over the years, we have continually refined our expertise in the 3D printing industry, establishing extensive brand recognition and influence in the field, ensuring that we provide our customers with the highest standard of printing solutions.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printers",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade photopolymer 3D printers support design models up to 600 x 600 x 400 mm. They can automatically set process parameters for higher accuracy and can rapidly produce single or small-batch products.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 3D printing services dedicated to custom design and manufacturing. No matter what product or prototype you need, we can meet your requirements with high precision and innovative services.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Somos® resin is a low-viscosity liquid photopolymer resin developed by DSM in the Netherlands, capable of producing sturdy, hard, and waterproof functional parts.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "of Professional 3D Printing Experience",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "With twelve years of industry experience, we are committed to providing top-notch 3D printing solutions. Whether it's prototype production or batch manufacturing, our professional team meets customer needs with high efficiency and precision.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "What services does Ras 3D Technology Co., Ltd. provide?",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Ras 3D Technology Co., Ltd. provides the following services:",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade SLA 3D printing",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "RP proofing post-production",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "What are the model limitations of Ras 3D printing?",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "What is layer thickness? What are the currently available print layer thicknesses?",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Layer thickness refers to the thickness of the model as it grows each time it is printed. The smaller the layer thickness, the higher the quality of the model's details. However, if the model has a lot of overhanging parts, it is recommended to choose a larger layer thickness to achieve better surface quality.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Currently, we offer a standard print layer thickness of 0.2mm, which is the best balance between detail and print time. If you need to adjust the layer thickness, please contact us directly.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "How much does 3D printing cost?",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "The time and cost of 3D printing is usually calculated based on the weight of the object. To get an accurate quote, please upload the 3D image (STL format) to our official Line account @ras3d.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "For normal sized items, we will take approximately 24 hours to process. If you have any special needs, please feel free to contact us directly by phone or email!",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "focuses on business development for non-profit trade associations. We offer a full suite of services from operational and fiscal management, membership growth, sponsorship sales to organizing live events from large scale trade shows to high-level leadership retreats and everything in between.",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   },
+   {
+    "quote": "We excel in finding new revenue growth opportunities and putting action plans in place. We don’t just advise our association clients, we do the heaving lifting for them! We offer a turnkey management program unlike any other in the non-profit world, that’s because our leaders are “deeply rooted” in relationship building.",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   },
+   {
+    "quote": "We work hand-in-hand with our non-profit volunteers. But we’re different in that we DO the work, rather than consult ABOUT the work. We have exceptionally talented and seasoned sales and marketing professionals who expect to dig in and create, then execute, and ultimately manage the processes of your digital and live event programs.",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   },
+   {
+    "quote": "business model is designed to take the pressure off of your shoulders.",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   },
+   {
+    "quote": "RAS International brings almost 30 years of association management, along with event and sponsorship experience to the table. We chose to specialize in helping non-profits because we are passionate about supporting organizations who are doing good things for others.",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   },
+   {
+    "quote": "Our expertise is helping non-profits raise membership, and capital needed to advocate on issues properly. We excel at value creation through association enhancements such as media centers, live events, digital networking directories, and improved association branding.",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Ras 3D Technology Co., Ltd. owns several high-end industrial-grade 3D printers, offering comprehensive industrial-grade printing services. Over the years, we have continually refined our expertise in the 3D printing industry, establishing extensive brand recognition and influence in the field, ensuring that we provide our customers with the highest standard of printing solutions.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade photopolymer 3D printers support design models up to 600 x 600 x 400 mm. They can automatically set process parameters for higher accuracy and can rapidly produce single or small-batch products.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 3D printing services dedicated to custom design and manufacturing. No matter what product or prototype you need, we can meet your requirements with high precision and innovative services.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "With twelve years of industry experience, we are committed to providing top-notch 3D printing solutions. Whether it's prototype production or batch manufacturing, our professional team meets customer needs with high efficiency and precision.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial-grade SLA 3D printing",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Currently, we offer a standard print layer thickness of 0.2mm, which is the best balance between detail and print time. If you need to adjust the layer thickness, please contact us directly.",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "For normal sized items, we will take approximately 24 hours to process. If you have any special needs, please feel free to contact us directly by phone or email!",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail: services.ras3d@gmail.com",
+    "url": "https://www.ras.com.tw/en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We excel in finding new revenue growth opportunities and putting action plans in place. We don’t just advise our association clients, we do the heaving lifting for them! We offer a turnkey management program unlike any other in the non-profit world, that’s because our leaders are “deeply rooted” in relationship building.",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社RASインターナショナルシステムズ – こどもたちの安全を守る",
+    "url": "https://rascorp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社RASインターナショナルシステムズ",
+    "url": "https://rascorp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "２０２６年 株式会社に組織変更し社名を変更",
+    "url": "https://rascorp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "このたび、合資会社アール・エー・エスの事業を承継し、さらなるサービス向上と事業の発展を目的として、2026年11月1日付けにて株式会社RASインターナショナルシステムズを …",
+    "url": "https://rascorp.co.jp/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "RAS International — RAS International RAS International https://www.ras-int.org",
+    "url": "https://www.ras-int.org/",
+    "pass": 3
+   },
+   {
+    "quote": "RAS International - LinkedIn — RAS International - LinkedIn LinkedIn https://www.linkedin.com > ras-i",
+    "url": "https://www.linkedin.com/company/ras-i",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "RAS International - LinkedIn RAS International - LinkedIn LinkedIn https://www.linkedin.com > ras-i",
+    "url": "https://www.linkedin.com/company/ras-i",
+    "pass": 3
+   },
+   {
+    "quote": "RAS International (Fixed Assets & Inventory Solutions) | LinkedIn RAS International (Fixed Assets & Inventory Solutions) | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/rasinternational",
+    "pass": 3
+   },
+   {
+    "quote": "sara eastwood-richardson - President at RAS International sara eastwood-richardson - President at RAS International LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/sara-eastwood-richardson-61a20710",
+    "pass": 3
+   },
+   {
+    "quote": "RAS International Corporation - LinkedIn RAS International Corporation - LinkedIn LinkedIn Pakistan https://pk.linkedin.com > company",
+    "url": "https://pk.linkedin.com/company/ras-international-corporation",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "RAS International Corporation | Lahore - Facebook RAS International Corporation | Lahore - Facebook Facebook https://www.facebook.com > ... > Agricultural Cooperative",
+    "url": "https://www.facebook.com/RASintcropcare/",
+    "pass": 3
+   },
+   {
+    "quote": "Ras International Trading WLL | Doha - Facebook Ras International Trading WLL | Doha - Facebook Facebook https://www.facebook.com > rasqatar",
+    "url": "https://www.facebook.com/rasqatar/",
+    "pass": 3
+   },
+   {
+    "quote": "RAS International Corporation (@RASintcropcare) - Photos RAS International Corporation (@RASintcropcare) - Photos Facebook https://www.facebook.com > RASintcropcare > photos",
+    "url": "https://www.facebook.com/RASintcropcare/photos/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ras.com.tw/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://note.com/pharma_insight/n/ndfa9c8a8ca99?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallels.com/jp/products/ras/use-cases/financial-services-it-solutions/?srsltid=AY6E961xixsPM19EWVwv6znpPDk26QRla9yMVY7m3ETqTmM-8UC1TXXJ",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://frd-j.com/en/projects-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://precisionclinic.jp/ras-inhibitor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ras-int.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.parallels.com/jp/about/legal/reseller/?srsltid=AY6E962VHoec63qtTfOD82qkPfiabkFuEq1BMJLhSFOFN-zKz7eAb2Ec",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rascorp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lawplayer.com/jp/company/3020001117796",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ieee.ras/posts/are-you-a-science-communicator-attending-the-2026-robosoft-in-kanazawa-japan-wer/943675504656762/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ieee-ras.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rasj.com/company_e.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ukras-steps.org/news-events/news-blogs/uk-ras-steps-announces-fully-funded-international-visit-to-tokyo/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961Cqsrd6VnJyeDYgT4A9vELKK8kgA_dBFi-a2L4EDoleUj7dJnt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Dx1u4hsp2EVQ&q=EgQDKp1xGJ-xw9gGIjC9h7QnZpIPc-BnZFHpGAkbT3TR80uKnX7jvluTXYKF7BsMURb5A_Dainp9pjw-L90yAnJSWgFDYIHd_JCqrcTX7QE",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/ras/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/risk-administration-services-inc/243220882",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.saasmag.com/revenue-per-employee-saas-org-design-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/inc42_news-inc42-skincare-activity-7434516708280758272-uiLR",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ras-i",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rasinternational",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/sara-eastwood-richardson-61a20710",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pk.linkedin.com/company/ras-international-corporation",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RASintcropcare/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/rasqatar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RASintcropcare/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ras-i",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RAS International 日本 導入",
+   "results": [
+    "https://note.com/pharma_insight/n/ndfa9c8a8ca99?hl=en",
+    "https://www.parallels.com/jp/products/ras/use-cases/financial-services-it-solutions/?srsltid=AY6E961xixsPM19EWVwv6znpPDk26QRla9yMVY7m3ETqTmM-8UC1TXXJ",
+    "https://frd-j.com/en/projects-en/",
+    "https://precisionclinic.jp/ras-inhibitor/",
+    "https://www.ncc.go.jp/jp/information/pr_release/2015/0223/index.html",
+    "https://www.rasj.com/company_e.html",
+    "https://y-naika-clinic.com/2026/09/14/pancreatic-cancer-daraxonrasi/",
+    "https://www.jba.or.jp/event/rasdaraxonrasib/",
+    "https://its.ntia.gov/research/5g/iors/202512-iors",
+    "https://ras-international.jp/service"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "RAS International 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.ras-int.org/",
+    "https://www.parallels.com/jp/about/legal/reseller/?srsltid=AY6E962VHoec63qtTfOD82qkPfiabkFuEq1BMJLhSFOFN-zKz7eAb2Ec",
+    "https://rascorp.co.jp/",
+    "https://lawplayer.com/jp/company/3020001117796",
+    "https://alpc.tokyo/pages/business-d2c",
+    "https://www.christiesrealestate.com/jp/real-estate-agents/christies-international-real-estate-ras-al-khaimah/34122/",
+    "https://www.rej.jp/news/1522/",
+    "https://j-ras.com/",
+    "https://amereller.com/ja/lawyer/%E3%83%A8%E3%83%98%E3%83%B3%E3%83%BB%E3%83%A0%E3%83%BC%E3%83%A9%E3%83%83%E3%83%8F-dr",
+    "https://dairitenboshu.com/column/detail/soudairiten"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "RAS International Japan",
+   "results": [
+    "https://www.facebook.com/ieee.ras/posts/are-you-a-science-communicator-attending-the-2026-robosoft-in-kanazawa-japan-wer/943675504656762/",
+    "https://www.ieee-ras.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-japan/",
+    "https://www.rasj.com/company_e.html",
+    "https://www.ukras-steps.org/news-events/news-blogs/uk-ras-steps-announces-fully-funded-international-visit-to-tokyo/",
+    "https://www.linkedin.com/company/ras-i",
+    "https://www.ieee-jp.org/section/tokyo/chapter/RA-24/",
+    "https://resourcecenter.ieee-ras.org/conferences/iros-videos/rasirosvid0120",
+    "https://icras.org/",
+    "https://webapps.ilo.org/DevelopmentCooperationDashboard/p/project/110037",
+    "https://www.ras-int.org/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "RAS International manufacturing customer case study",
+   "results": [
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E961Cqsrd6VnJyeDYgT4A9vELKK8kgA_dBFi-a2L4EDoleUj7dJnt",
+    "https://www.infosys.com/industries/industrial-manufacturing/case-studies.html",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.automate.org/ai/industry-insights/ai-in-the-real-world-4-case-studies-of-success-in-industrial-manufacturing",
+    "https://www.sciencedirect.com/science/article/pii/S0278612526001202",
+    "https://www.youtube.com/watch?v=9YYsRu0fR1A",
+    "https://www.parallelsras.com/doc/cases/RAS_Casestudy_CCLDesign_EN_A4.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "RAS International white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://webinone.com/reseller-program",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://getreditus.com/resources/glossary/white-label-saas",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "RAS International founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/ras/employees",
+    "https://www.zoominfo.com/c/risk-administration-services-inc/243220882",
+    "https://www.saasmag.com/revenue-per-employee-saas-org-design-2026/",
+    "https://www.linkedin.com/posts/inc42_news-inc42-skincare-activity-7434516708280758272-uiLR",
+    "https://bullfincher.io/",
+    "https://www.facebook.com/brandzmagazine/posts/ras-luxury-skincare-raises-75m-in-series-b-funding-d2c-beauty-brand-ras-luxury-s/1482568887214687/",
+    "https://ca.finance.yahoo.com/news/ai-native-firms-lead-revenue-123243205.html",
+    "https://tracxn.com/d/companies/ras-luxury-oils/__M85tkHboX0lR_JjlYflyZ8uTf3DIiL7UVaYYwLPDGko",
+    "https://www.thesaascfo.com/arr-per-employee-benchmarks/",
+    "https://prospeo.io/c/ras-inc-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com RAS International",
+   "results": [
+    "https://note.com/pharma_insight/n/ndfa9c8a8ca99?hl=en",
+    "https://note.com/province/n/n382828de86a0?hl=en",
+    "https://note.com/earthbrain_eng/n/n2c63aa1b1c33?hl=en",
+    "https://note.com/xplane/n/nb1833ef200fc?hl=en",
+    "https://note.com/tansuisensei/n/n25b88f30052e?hl=en",
+    "https://note.com/tansuisensei/n/nd76cce2d32d4?hl=en",
+    "https://note.com/tansuisensei/n/n4ec88a6fc7cd?hl=en",
+    "https://note.com/biostat_lab/n/n87a73044559a?hl=en",
+    "https://note.com/tansuisensei/n/n77f4c1382d49?hl=en",
+    "https://note.com/jazzy_llama5993/n/ne8f5d3f8b01a?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com RAS International",
+   "results": [
+    "https://x.com/HumanoidsConf",
+    "https://x.com/ieeeras",
+    "https://x.com/RAS_Journals",
+    "https://x.com/RAS_Journals/status/1891460839208518068",
+    "https://x.com/propertynews_i/status/2127341872423354793",
+    "https://x.com/rakairportuae",
+    "https://x.com/MOI_QatarEn/status/2068888198147703014",
+    "https://x.com/RAS_Journals/status/1897983317615509657",
+    "https://x.com/CentralParkWMD/status/2093016756419981729",
+    "https://x.com/myrakez/status/2122972947082358895"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com RAS International",
+   "results": [
+    "https://www.linkedin.com/company/ras-i",
+    "https://www.linkedin.com/company/rasinternational",
+    "https://www.linkedin.com/in/sara-eastwood-richardson-61a20710",
+    "https://pk.linkedin.com/company/ras-international-corporation",
+    "https://www.linkedin.com/in/ray-sutton-364957123",
+    "https://www.linkedin.com/in/michael-ras-330238bb",
+    "https://uk.linkedin.com/company/ras-cargo-international",
+    "https://www.linkedin.com/posts/andrakeay_im-on-the-organizing-committee-for-the-25th-activity-7526049496988901376-EAQR",
+    "https://www.linkedin.com/in/sharissa-ras-888b7713b",
+    "https://pk.linkedin.com/company/rasinternational"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com RAS International",
+   "results": [
+    "https://www.facebook.com/RASintcropcare/",
+    "https://www.facebook.com/rasqatar/",
+    "https://www.facebook.com/rasluxuryoilsintl/",
+    "https://www.facebook.com/RASintcropcare/photos/",
+    "https://www.facebook.com/humanoids2019/",
+    "https://www.facebook.com/www.rasint.com.mx/",
+    "https://www.facebook.com/p/RAS-Ambition-International-Contracting-Company-100066543618016/",
+    "https://www.facebook.com/daffodiluniversity.ae/",
+    "https://www.facebook.com/rasinternationalbps/",
+    "https://www.facebook.com/blackslateuk/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "RAS International note 社長",
+   "results": [
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.ras-int.org/",
+    "https://www.dnb.com/business-directory/company-profiles.ras_international.522768d61ee7680e2a4c99a25822e53a.html",
+    "https://www.ras-int.org/our-team",
+    "https://ras-international.jp/access",
+    "https://rascorp.co.jp/会社概要/",
+    "https://www.rasinternationalbd.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "RAS International X 投稿",
+   "results": [
+    "https://x.com/ieeeras",
+    "https://www.ieee-ras.org/",
+    "https://www.linkedin.com/company/ras-i",
+    "https://2026.ieee-iros.org/attend/ras-member-support/",
+    "https://www.ras.ac.uk/journals/editorial-policies",
+    "https://frederick.cancer.gov/node/5342",
+    "https://rasint.com.au/contact-us/",
+    "https://x.com/RAS_Journals",
+    "https://www.ras-int.org/",
+    "https://x.com/rasintl"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

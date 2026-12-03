@@ -1,0 +1,1569 @@
+{
+ "name": "DASSAULT SYSTEM",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T03:00:09.712669+00:00",
+ "official_url": "https://www.3ds.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1981 ; 45 years ago ( 1981 )",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Vélizy-Villacoublay , France",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "2-1-1 Osaki, Shinagawa-ku, Tokyo-to, ThinkPark Tower 20F/21F, 141-6020, Tokyo, Japan",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "€ 6.24 billion (2025) [ 1 ]",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "With virtual twin-powered strategies, businesses can protect biodiversity while unlocking new revenue streams.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "New: 3DEXPERIENCE PLM Express for SMBs",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our business is innovation. Through virtual universes, we help business and people create sustainable products and services to shape a better future.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes Virtual Worlds Help You Improve Real Life",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Whether it’s developing smarter products that improve daily life, transforming cities to be greener or refocusing medicine on prevention,",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Bring together all aspects of your business in a single platform to increase collaboration, improve execution and accelerate innovation.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform empowers organizations to invent, learn, produce, and trade in entirely new ways.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how Dassault Systèmes has helped companies in your industry to improve their products, boost their efficiency, and reduce costs.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences Perfect Consumer Product and Perfect Product Staging. The 3DEXPERIENCE platform on the cloud allows ASICS to showcase less visible parts of its products to consumers so that they can make informed purchase decisions.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Converting classic Mercedes-Benz into 100% electric cars, Monceau Automobiles leveraged the Efficient Multi-Energy Platform industry solution experience to gain 3D design precision and manage its complex repository of product data.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrolux Group's story is one of continuous improvement and strategic foresight. By leveraging DELMIA Apriso, Dassault Systèmes’ Manufacturing Execution System (MES) solution, it stands ready to meet the challenges of tomorrow while remaining committed to its mission of shaping living for the better.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our portfolio comprises all stages of production, from design to delivery.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We provide 3D modeling and simulating applications.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are experts in creating virtual twins of products and supply chains.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "To foster greater synergy between its two subsidiaries, Korean construction machinery company HD Hyundai XiteSolution needed to create a common global product development management system to integrate their design, product lifecycle and bill of materials management capabilities.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Training Services & Certification",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the best training to upskill and reskill.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Search our knowledge base and engage with our communities to learn about products, services, and find the help you need.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes helps improve real life with virtual worlds.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Through our science-based solutions, we bring virtual twin experiences to everyone - including you! We’re proud to be a sustainable company that helps people and businesses transform value creation into human progress to shape the generative economy.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes began in 1981 with 20 engineers developing CATIA for the aerospace industry. Today, the company employs more than 25,000 people worldwide and provides science-based technologies that help organizations improve products, processes and human experiences.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "The virtual world can help us improve the real one. In the virtual world, we can simulate and evaluate the impact of our actions before making them real. This offers innovators the flexibility to explore their ideas freely while keeping people and the environment top of mind from the very start.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Here’s our pitch to you: If you’ve got an idea for absolutely anything, from a prosthetic leg to your dream motorbike to a way to make your city more sustainable, you can work with Dassault Systèmes solutions to design it, model it, simulate it, test it, manufacture it and even market it. Our solutions can help you bring your vision to life!",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes believes the virtual world can extend and improve the real world – a vision reflected in its conviction that",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "The Only Progress is Human",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform, the company enables individuals and organizations to design sustainable products, services and experiences that address major global challenges.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "By placing people and human experience at the center of innovation, Dassault Systèmes aims to support collective progress and help create a world that harmonizes product, nature and life.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "We like to say that our products touch nearly everything in your life. One way to learn more about the breadth of our activities is to keep up with",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": ", which is comprised of products from our",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "The virtual worlds we develop are the digital twins of the real world. Our virtual twins are rooted firmly in science, and possess the same properties you’ll find in the physical world.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "We're More Than a Software Provider",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "is the backbone of a company’s product development.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform offers a holistic approach to",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "by connecting R&D, engineering, production, marketing and end users. This knowledge and know‑how platform allows every actor of an innovation project – from research labs to factories to end consumers – to interact and collaborate seamlessly.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "It also introduces an innovative business model, creating direct connections between sellers and buyers, subscribers and subcontractors, service providers and end customers.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": ", provides organizations with a",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "world’s largest enterprises",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "sustainable practices",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes provides our customers with a portfolio of experiences, including cloud services or Software as a Service, the",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform offers a holistic approach to innovation by connecting R&D, engineering, production, marketing and end users to allow every actor of an innovation project to interact and collaborate seamlessly. It also introduces an innovative business model, creating direct connections between sellers and buyers, subscribers and subcontractors, service providers and end customers.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes enables sustainable economic and social innovation that helps improve the world. Guided by the belief that",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": ", the company connects virtual and real worlds to advance human-centered progress:",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "For each challenge, we respond with an act. Each act symbolizes and highlights our commitment to meet these ten challenges, and to inspire others to act in their own spheres. Though no one solution is sufficient on its own, when innovations are made by people, for people, they can lead to real progress, and change the world.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Virtual twin technology, which harnesses simulations and digital data to create powerful virtual models, represents an important lever for reducing carbon emissions by 2030. The ambition of our",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform is to provide the digital collaborative environment —at once an innovation and operations platform, as well as a marketplace—necessary for the emergence and development of the sustainable value networks of the future.",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainable urban development has entered a new era, impacted by demographic and regulatory pressures, as well as climate-related issues. Today, citizens expect a better life in more resilient, digital and attractive urban ecosystems.",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about how our Industry Solutions can help you achieve your professional ambitions and business objectives.",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your product development process from design through manufacturing and delivery.",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "The Dassault Systèmes worldwide partner network provides our customers with the best industry solution experiences and products to address their digital transformation.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners are trusted and experienced solution and service providers. They bring best-in-class expertise to meet your specific business and industry needs.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Partners extend our solutions by offering complementary products and services with high added value.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Their industry and business expertise allows partners to precisely overcome your transformation challenges.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "A Value Partner providing",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Reselling, Implementation & Training",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "and committed to growing talents in education institutions and training organizations.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "or peripheral technology approved by Dassault Systèmes",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "I need to outsource a part of my project...",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Imagine and spread Virtual Experiences",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "I could advise and provide value to clients by…",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "from reselling them, to providing implementation and training services",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Set a Challenge. See Industrial AI at Work.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Industrial AI",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore how Virtual Companions bring Industrial AI into everyday workflows and discover hundreds of enhancements across the",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinventing manufacturing in the experience economy.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Electrolux Group's story is one of continuous improvement and strategic foresight. By leveraging DELMIA Apriso, Dassault Systèmes’ Manufacturing Execution System (MES) solution, it stands ready to meet the challenges of tomorrow while remaining committed to its mission of shaping living for the better.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes began in 1981 with 20 engineers developing CATIA for the aerospace industry. Today, the company employs more than 25,000 people worldwide and provides science-based technologies that help organizations improve products, processes and human experiences.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "From life sciences and healthcare, to cities and infrastructure, to manufacturing and beyond,",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "by connecting R&D, engineering, production, marketing and end users. This knowledge and know‑how platform allows every actor of an innovation project – from research labs to factories to end consumers – to interact and collaborate seamlessly.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "We transform MANUFACTURING BUSINESSES",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "The manufacturing industry needs to embrace new, more sustainable approaches, materials and business models to meet the demands of today and create a better tomorrow.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Watch the video: Manufacturing in the Age of Experience",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "From life sciences and healthcare, to cities and infrastructure, to manufacturing and beyond, Dassault Systèmes is there with you.",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Industries",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "As the world’s population grows, we gain awareness of the vital role the manufacturing sector plays in serving the global community.",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "Discover 15 manufacturing industrial trends",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "Learn more about the virtual twin experiences in manufacturing industries",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your product development process from design through manufacturing and delivery.",
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing services",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Join our ambition to transform 3 major sectors of the economy: Manufacturing Industries, Life Sciences & Healthcare, and Infrastructure & Cities.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how our strategic alliances bring together virtual twins, industrial expertise and complementary technologies to advance innovation across industries.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "OMRON and Dassault Systèmes Partner to Revolutionize Manufacturing with Virtual and Real Integration",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes and NVIDIA Partner to Build Industrial AI Platform Powering Virtual Twins",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes and KUKA Partner to Boost Robotics and Automation Efficiency for Manufacturers",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "“Montreal is one of the world’s leading aerospace hubs and it has a strong Dassault Systèmes user base, so having the",
+    "url": "https://www.3ds.com/insights/customer-stories/evio-hybrid-electric-aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform that would support us if we want to go bigger and start manufacturing the EVIO-810,” he said. “We’re not there yet, but we know that in the long run, we can keep using this platform to get to first flight faster and get a better aircraft into the hands of regional airlines sooner.”",
+    "url": "https://www.3ds.com/insights/customer-stories/evio-hybrid-electric-aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "Airbus has deployed Dassault Systèmes’ (3DS) applications to drive a global collaborative solution throughout the value chain from engineering to manufacturing...",
+    "url": "https://www.3ds.com/insights/customer-stories/evio-hybrid-electric-aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "Plant commissioning in a virtual environment to keep an automated fuselage assembly on track.",
+    "url": "https://www.3ds.com/insights/customer-stories/evio-hybrid-electric-aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "The 3DEXPERIENCE platform supports the India-based company in engineering over 100 unique intellectual property breakthroughs across robotics, aerospace and advanced materials.",
+    "url": "https://www.3ds.com/insights/customer-stories/evio-hybrid-electric-aircraft",
+    "pass": 1
+   },
+   {
+    "quote": "Home & Lifestyle - Digital Solutions for Consumer Goods Manufacturers",
+    "url": "https://www.3ds.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Digitalize manufacturing to deliver made-to-order innovation.",
+    "url": "https://www.3ds.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Circular Economy: From Manufacturing Waste to Resource Materials",
+    "url": "https://www.3ds.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "With optimized manufacturing waste management, Industrial Equipment manufacturers can better achieve their goals for sustainability and a circular economy.",
+    "url": "https://www.3ds.com/industries",
+    "pass": 1
+   },
+   {
+    "quote": "Lead Researcher, Green Manufacturing Research Team, Future Creation Dept., ASICS Institute of Sport Science",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "Genki Hatano, Lead Researcher, Green Manufacturing Research Team, Future Creation Dept, ASICS ISS:",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "Home & Lifestyle - Digital Solutions for Consumer Goods Manufacturers",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "Eterna needed a powerful software solution to fully benefit from the capabilities on their new 3-axis CNC milling machines for watch manufacturing.",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "Sanitary product manufacturer Geberit leverages the 3DEXPERIENCE platform for handling mechanical engineering, design management and collaboration.",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "We don’t only do restoration; we also do manufacturing. We work with third parties; we have a lot of in-house. And it was very difficult to collect all of that under one framework or tool. And we were already working with CATIA on",
+    "url": "https://www.3ds.com/insights/customer-stories/monceau-automobiles-electric-cars",
+    "pass": 1
+   },
+   {
+    "quote": "Electrolux Group's story is one of continuous improvement and strategic foresight. By leveraging DELMIA Apriso, Dassault Systèmes’ Manufacturing Execution System (MES) solution, it stands ready to meet the challenges of tomorrow while remaining committed to its mission of shaping living for the better.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "Our mission is clear—to deliver unmatched quality and efficiency while prioritizing sustainability. With the integration of EluxMES, we've optimized manufacturing processes, reduced quality issues, and lowered work-in-progress inventory levels.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "“We are the most sustainable company in the segment,” said Plinio José Amann, Electrolux Group’s global head of digital manufacturing solutions. “We have real commitments to sustainability and we focus on manufacturing our products with zero waste, using renewable energy and in a way that will positively affect the environment and the communities around us.”",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "How does a company like Electrolux Group – which has 36 factories worldwide – achieve this level of success with its sustainability initiatives? According to Ramez Chamma, the company’s chief operating officer for its Latin America operations, one reason is its ability to optimize its manufacturing processes.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "“When you produce right the first time, you are using fewer resources,” Chamma said. “And this is what DELMIA Apriso helps us to do.” Dassault Systèmes manufacturing solution DELMIA Apriso will help Electrolux Group transform global production operations.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": ", Electrolux Group managed most of its manufacturing operations manually – a gargantuan task when you consider that its Curitiba, Brazil, plant alone produces over two million products using more than 2,000 different molds.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "“We had difficulties in mapping out where a product was at any moment in time,” said Gabriel Leal, a production operator at Electrolux Group’s Curitiba plant. “We lost a lot of time searching through paperwork and manually tracking products.”",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "With limited access to information about what was happening on the factory floor, Electrolux Group’s staff would only know if something went wrong if they were physically there to witness it. Communication between employees also was challenging and decision-making was often difficult.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "“To produce smart products, we need to also have a smart manufacturing process that can be flexible, reactive and tailor-made to our customers’ needs,” Amann said. “We recognized that we needed to replace our analog way of working with a digital solution.”",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "manufacturing execution system (MES)",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "This approach paid off. Following its test implementation at Sao Carlos, Electrolux established a structured approach that it could follow for future rollouts. As a result, the rollout at Curitiba was completed in just 12 months. Since then, three more factories fully implemented the solution, and two more are currently in the process of implementation.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "With DELMIA Apriso now providing Electrolux employees with real-time access to critical manufacturing data, decision-making is more informed, productivity increased and quality improved.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "The introduction of EluxMES has revolutionized operations. Operators benefit from digitalized processes, with greater control and the ability to track production in real-time.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "Global Head of Digital Manufacturing Solutions, Electrolux Group",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "Plinio José Amann, Global Head of Digital Manufacturing Solutions, Electrolux Group:",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "DELMIA Apriso is helping us in sustainability. They provide us with real-time data on what's happening in the factory, in the processes, so we can see if there is a waste and we can really act on it preventively.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "José Machado, Plant Operations Director, Electrolux Group:",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "Apriso will be our basis in order to transform our factory.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "If we implement this in all the plants, we have lots of benefits in terms of scalability because we can have one team supporting one solution for all sites.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "We have confidence in the system. It does everything we need it to do. It’s at the heart of our largest factories.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "High Tech Smart Factory",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing & Operations",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences Perfect Consumer Product and Perfect Product Staging. The 3DEXPERIENCE platform on the cloud allows ASICS to showcase less visible parts of its products to consumers so that they can make informed purchase decisions.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese sportswear brand ASICS is building the foundation for its personalization services upon the industry solution experiences",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "As part of its research and development efforts, ASICS is collaborating with Dassault Systèmes to create new personalization services. In 2021, ASICS introduced a concept for creating personalized shoe lasts at ASICS EXPERIENCE TOKYO, a temporary experiential facility in Harajuku. It used CATIA on the",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "In Tokyo, we held an event where children could make their own personalized shoes.",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese printing equipment manufacturer ETRIA plans and optimizes its automated assembly lines virtually before implementing them on the factory floor.",
+    "url": "https://www.3ds.com/insights/customer-stories/joby-aviation-air-taxi",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese printing equipment manufacturer ETRIA plans and optimizes its automated assembly lines virtually before implementing them on the factory floor.",
+    "url": "https://www.3ds.com/insights/customer-stories/hd-hyundai-xitesolution",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese printing equipment manufacturer ETRIA plans and optimizes its automated assembly lines virtually before implementing them on the factory floor.",
+    "url": "https://www.3ds.com/virtual-twin/manufacturing-industries",
+    "pass": 1
+   },
+   {
+    "quote": "DASSAULT SYSTEMS K.K.｜Exhibitor List｜JA2024 - JAPAN INTERNATIONAL AEROSPACE EXHIBITION 2024",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "pass": 3
+   },
+   {
+    "quote": "DASSAULT SYSTEMS K.K.",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "pass": 3
+   },
+   {
+    "quote": "2-1-1 Osaki, Shinagawa-ku, Tokyo-to, ThinkPark Tower 20F/21F, 141-6020, Tokyo, Japan",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With virtual twin-powered strategies, businesses can protect biodiversity while unlocking new revenue streams.",
+    "url": "https://www.3ds.com/",
+    "pass": 1
+   },
+   {
+    "quote": "we’re part of every second of your life",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Aviation and Dassault Systèmes are two distinct and separate companies. And just like Dassault Aviation, we are part of the Dassault Group.",
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "I need to outsource a part of my project...",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "I could carry out specific activities on behalf of clients by…",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "As part of its research and development efforts, ASICS is collaborating with Dassault Systèmes to create new personalization services. In 2021, ASICS introduced a concept for creating personalized shoe lasts at ASICS EXPERIENCE TOKYO, a temporary experiential facility in Harajuku. It used CATIA on the",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform community,” Takashima said. “We carried out reviews with the team in Boston and could keep track of all modifications with a full version history. The",
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "pass": 1
+   },
+   {
+    "quote": "Now that all Monceau employees work in the same software environment and can access a single source of truth, internal",
+    "url": "https://www.3ds.com/insights/customer-stories/monceau-automobiles-electric-cars",
+    "pass": 1
+   },
+   {
+    "quote": "Confident that the most up-to-date version of a design is accessible by everyone, the risk of errors is significantly reduced. And because the platform is hosted on the cloud, employees can securely access files from anywhere with a Wi-Fi connection.",
+    "url": "https://www.3ds.com/insights/customer-stories/monceau-automobiles-electric-cars",
+    "pass": 1
+   },
+   {
+    "quote": "will enable Monceau to bring together internal and external component data into a single comprehensive parts catalog. This will avoid to duplicate information and will allow employees to quickly source parts.",
+    "url": "https://www.3ds.com/insights/customer-stories/monceau-automobiles-electric-cars",
+    "pass": 1
+   },
+   {
+    "quote": "With limited access to information about what was happening on the factory floor, Electrolux Group’s staff would only know if something went wrong if they were physically there to witness it. Communication between employees also was challenging and decision-making was often difficult.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "With DELMIA Apriso now providing Electrolux employees with real-time access to critical manufacturing data, decision-making is more informed, productivity increased and quality improved.",
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "pass": 1
+   },
+   {
+    "quote": "This is a true partnership. Dassault Systèmes’ simulation experts are very much part of the PEUGEOT design team and are directly involved in the daily development of the 9X8. Bringing their experience and expertise to the table, they helped to guide the car’s aerodynamic design, set the wind tunnel sessions and define the car’s future development plan.",
+    "url": "https://www.3ds.com/insights/customer-stories/peugeot-sport-hybrid-hypercar",
+    "pass": 1
+   },
+   {
+    "quote": "“We want everyone to feel invested in the design of the car, so to be able to consider their ideas and comments is really important,” Le Fur said. “It helps different teams understand how we arrived at certain design decisions and why.”",
+    "url": "https://www.3ds.com/insights/customer-stories/peugeot-sport-hybrid-hypercar",
+    "pass": 1
+   },
+   {
+    "quote": "EXPERIENCE platform as a collaborative environment, through which it carries out a range of activities such as composite design,",
+    "url": "https://www.3ds.com/insights/customer-stories/joby-aviation-air-taxi",
+    "pass": 1
+   },
+   {
+    "quote": "Construcciones y Auxiliar de Ferrocarriles",
+    "url": "https://www.3ds.com/insights/customer-stories/joby-aviation-air-taxi",
+    "pass": 1
+   },
+   {
+    "quote": "equipment remotely controlled from homes or offices, autonomous construction machinery or vehicles carrying out tasks based on the results of simulation and entire operations driven by virtual twin technology. This is the vision of Korea-based manufacturer of",
+    "url": "https://www.3ds.com/insights/customer-stories/hd-hyundai-xitesolution",
+    "pass": 1
+   },
+   {
+    "quote": "Without having to install design software, non-designers can leverage the 3DPlay widget to work with 3D data and make necessary checks. “Authorized employees from any department can be involved in the design review process – helping to identify issues earlier in the product development lifecycle, improving quality assurance and reducing the likelihood of errors,” Park said.",
+    "url": "https://www.3ds.com/insights/customer-stories/hd-hyundai-xitesolution",
+    "pass": 1
+   },
+   {
+    "quote": "Autonomous equipment can be robots or heavy equipment such as dozers, excavators or load carriers.",
+    "url": "https://www.3ds.com/insights/customer-stories/hd-hyundai-xitesolution",
+    "pass": 1
+   },
+   {
+    "quote": "Construcciones y Auxiliar de Ferrocarriles",
+    "url": "https://www.3ds.com/insights/customer-stories/hd-hyundai-xitesolution",
+    "pass": 1
+   },
+   {
+    "quote": "Dassault Systèmes Paris Campus serves as the company’s global headquarters, functioning as a dynamic hub for collaboration and source of innovation for our 25,000 global employees. With 6 buildings across 7 acres, the facilities are purpose-built to operate in harmony with the environment, a clear embodiment of our mission to harmonize product, nature and life.",
+    "url": "https://www.3ds.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "The Foxconn Building is the first LEED Platinum certified high-rise business office building in Shanghai. It's an innovative and intelligent building, with a river view and convenient transportation. The internal design and layout are flexible, providing a comfortable working environment for employees.",
+    "url": "https://www.3ds.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of the future of our workforce – check out internship and job opportunities.",
+    "url": "https://www.3ds.com/careers",
+    "pass": 1
+   },
+   {
+    "quote": "To unleash the full potential of each individual, Dassault Systèmes offers optimal conditions and personal development opportunities throughout our employees’ journey.",
+    "url": "https://www.3ds.com/careers/life-dassault-systemes",
+    "pass": 1
+   },
+   {
+    "quote": "How to apply to be part of 3DEXPERIENCE Make ecosystem?",
+    "url": "https://www.3ds.com/make",
+    "pass": 1
+   },
+   {
+    "quote": ", France, and has 25,000 employees across 184 global offices.",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Systèmes (also known as 3DS) grew out of the aerospace industry's search for more sophisticated drafting tools to streamline the development process and aid in the increasing complexity of aviation design. Dassault Systèmes spun out in 1981 (as part of",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Systèmes launched an initial public offering (IPO) on both the",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Following its success, the next year, the company acquired",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "and Deneb Robotics, which later became part of the",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "brand, and additional software to build toward product lifecycle management (PLM). The SolidWorks acquisition strengthened Dassault Systèmes' 2D drafting capacity and provided entry into the",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "market, while other acquisitions added digital manufacturing software to the product lineup. These acquisitions paved the way for Dassault Systèmes to introduce a total manufacturing system with their subsidiary brand, DELMIA, in 1998. The new offering enabled access to data across the spectrum of manufacturing processes, while remaining independent of the CAD environment.",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Then they acquired Virtools, software that enables companies to create 3D applications.",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "The following year, the company extended its market reach into high-tech, consumer products, and medical devices through the acquisition of MatrixOne, which would be linked with ENOVIA.",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "To expand their capabilities and industries served through the 3DEXPERIENCE platform, Dassault Systèmes completed additional acquisitions, including:",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "To expand the capabilities served through the 3DEXPERIENCE platform, Dassault Systèmes completed additional acquisitions, including:",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Systèmes has 25,000 employees worldwide.",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Dassault Systemes counts on Abaqus acquisition\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Dassault Systèmes completes acquisition of Realtime Technology\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Accelrys Acquired By French Software Firm\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Quintiq Acquisition Named Deal of the Year\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Dassault Systèmes Completes CST Acquisition\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Exclusive - IQMS' CEO on why IQMS was acquired by Dassault Systèmes - and what's next\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Medidata acquired by Dassault Systèmes for $5.8 billion\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Dassault Systèmes Revitalizes 3DEXPERIENCE Platform With Acquisition Of Proxem\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "\"Acquisitions by Dassault Systems\"",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Companies listed on Euronext Paris",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Companies formerly listed on the Nasdaq",
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Whether you need a partner to support your digital transformation or you would like to join our ecosystem, check out our wide range of partner programs and apply to the ones that fit you.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Holger Müller, VP of Operations at Bertrandt, shares insights on using virtual twins to support auto OEMs and its suppliers.",
+    "url": "https://www.3ds.com/insights/customer-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Car and Light Truck OEMs",
+    "url": "https://www.3ds.com/insights/customer-stories/peugeot-sport-hybrid-hypercar",
+    "pass": 1
+   },
+   {
+    "quote": "How to become a partner?",
+    "url": "https://www.3ds.com/make",
+    "pass": 1
+   },
+   {
+    "quote": "Software add-on Partner Program | Dassault Systèmes",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "The Complementary Software partner program allows",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "What is our Complementary Software partner program?",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "All our Brands are involved in the Complementary Software partner program:",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "Why join our Complementary Software partner program?",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "How do I become a partner and start delivering complementary software applications?",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "Which partner program should I apply to?",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "Ready to become a Partner?",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "The Compatible Hardware partner program gathers all IT Infrastructure providers that collaborate with Dassault Systèmes to deliver compatible cutting-edge solutions and provide the ultimate user experience to our joint clients.",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "The Content partner program allows 3D content providers as well as Manufacturers of hardware technology, equipment, and machines to provide Dassault Systèmes users with best-in-class 3D models that they can insert within their design and simulation environments.",
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "pass": 1
+   },
+   {
+    "quote": "Entertainment, Research agencies",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "pass": 3
+   },
+   {
+    "quote": "As systems are designed, built, and serviced with even greater complexity, OEMs and suppliers need to become more production agile by accelerating innovation, increasing efficiency, and moving to futuristic production systems. To do this, products must be conceived, designed, manufactured, and simulated in new ways, and conformance to requirements must be ensured/maintained.",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Grow your business by becoming a Dassault Systèmes partner. Discover all our collaboration opportunities and contact us to identify how we can best serve clients together.",
+    "url": "https://www.3ds.com/partners/",
+    "pass": 1
+   },
+   {
+    "quote": ". That’s because there’s no longer any time spent emailing back and forth and none of the complexities that come with managing a file-based system. For example, a collaborator’s task can directly be linked to the design file from another, which makes it easier to work together.",
+    "url": "https://www.3ds.com/insights/customer-stories/monceau-automobiles-electric-cars",
+    "pass": 1
+   },
+   {
+    "quote": "- By email: marketplace.make@3ds.com",
+    "url": "https://www.3ds.com/make",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Our Offices - Japan | About - Dassault Systèmes私たちは3DEXPERIENCEカンパニーです | ダッソー・システムズDassault Systèmes - Wikipediaダッソー・システムズ - WikipediaDASSAULT SYSTEMS K.K.｜Exhibitor List｜JA2024 - JAPAN ...3DEXPERIENCE CONFERENCE JAPAN 2026 | Dassault SystèmesDassault Systèmes - LinkedIn — Dassault Systèmes office locations can be found on most continents, symbolizing our global presence. We have offices in Japan ",
+    "url": "https://www.3ds.com/about/company/office-locations/japan",
+    "pass": 3
+   },
+   {
+    "quote": "DASSAULT SYSTEMS K.K.｜Exhibitor List｜JA2024 - JAPAN ... — In the aerospace and defense industry of the future, building sustainable innovation while continuing to contain costs, from accelerating decarbonization and managing production ramp-up to developing cyber security systems, will be key to success.",
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "pass": 3
+   },
+   {
+    "quote": "See Our Solutions in Action | Dassault SystèmesCloud Customer Success Stories - Dassault SystèmesCase Study: Airbus achieves faster production ramp‑up and ...Dassault Systemes Case Study646 Dassault Systemes Case Studies, Success Stories ...Case Study: Spirit AeroSystems improves aerospace ...Dassault Systèmes Case Study | Babson College — Explore our customer stories and discover how Dassault Sys",
+    "url": "https://www.3ds.com/insights/customer-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Airbus achieves faster production ramp‑up and ... — Airbus (Aviation and Aerospace Component Manufacturing) partnered with Dassault Systemes (Software Development) to solve key challenges. \"Airbus - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/airbus-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Systemes Case Study — Dassault Systèmes provides the functional generative design and physics-backed manufacturing simulations which are a key part of the metal 3D printing process chain.",
+    "url": "https://www.scribd.com/document/413926166/Dassault-Systemes-Case-Study",
+    "pass": 3
+   },
+   {
+    "quote": "646 Dassault Systemes Case Studies, Success Stories ...Case Study: Spirit AeroSystems improves aerospace ...Dassault Systèmes Case Study | Babson College — Discover how other companies use Dassault Systemes, get inspired, and find ways to improve your business. The solution from Dassault Systèmes significantly reduced assembly defects, improved worker efficiency by an estimated 20%, and boosted cu",
+    "url": "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Systems - 2026 Company Profile, Funding | The ... — Oct 19, 2026 · Company details Founded in 1981 in Vélizy-Villacoublay, France, Dassault Systèmes operates in the construction sector with SaaS-based BIM and 3D modeling tools. Modules encompass CAD design, simulation, space planning, mining management, data visualization, and related software.",
+    "url": "https://www.thecompanycheck.com/company/b/dassault-systems/1ag35y0rlc9vfzi42",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Systems - 2026 Company Profile, Team, Funding ... — Feb 11, 2026 · Dassault Systems - About the company Dassault Systems is a public company based in Velizy Villacoublay (France), founded in 1981 by Francis Bernard. It operates as a Provider of 3D experience platform for virtual twin experiences. Dassault Systems has raised an undisclosed amount in funding.",
+    "url": "https://tracxn.com/d/companies/dassaultsystems/__AYquHCfuDOCoGbtqeN6J5sIAm38b7t36PLMZhJfoJQ4",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dassault Systèmes NA (@3DSNorthAmerica) / Posts / X Sep 5, 2014 · Insights from Dassault Systemes EDU leadership, discussing how partnerships between businesses and higher education can address a growing skills gap and equip students for the jobs of tomorrow, via @FortuneMagazine:",
+    "url": "https://x.com/3DSNorthAmerica",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault System (@DassaultSystem) / X 24 followers · 0 following. Joined May 2010. See the latest conversations with @DassaultSystem",
+    "url": "https://x.com/dassaultsystem",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dassault Systemes Global Services (DSGS) - LinkedIn We're a leading, diversified, and well-established 3DS Services value centric-Hub committed to providing top-quality, scalable services to customers and partners of DASSAULT SYSTEMES.",
+    "url": "https://www.linkedin.com/company/dassault-systemes-global-services/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Dassault Systèmes | Vélizy-Villacoublay - FacebookDassault System - FacebookDassault System - FacebookOne collaborative foundation across engineering, project ...Learn how industrial organizations manage product complexity ...Dassault Systèmes - FacebookDassault Systèmes Careers | Paris - Facebook Nov 5, 2026 · In a recent interview with Moneycontrol, Deepak NG, Managing Director, India, Dassault ",
+    "url": "https://www.facebook.com/DassaultSystemes/",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault System - Facebook Dec 23, 2020 · Les presento mi nuevo track. Es un cover del tema que se utiliza en unas de las películas más icónicas del cine de los años 80. Esta es mi versión de ese tema realizado con toda la serie de sintetizadores Korg Volca, Arturia Drumbrute y Korg R3. Que lo disfruten! YOUTUBE.COM Dassault System - Bad decision",
+    "url": "https://www.facebook.com/DassaultSystem/",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault System - Facebook Oct 21, 2024 · Dassault System, Buenos Aires. 7 followers. Producer of the Synthwave/Techno, Soundtracks for movies and games ,advertising music and more",
+    "url": "https://www.facebook.com/dassaultsystemok/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.3ds.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/about/company/what-is-dassault-systemes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/about/company/dassault-systemes-in-peoples-lives",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/evio-hybrid-electric-aircraft",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/asics-personalized-shoes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/monceau-automobiles-electric-cars",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/electrolux-group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/peugeot-sport-hybrid-hypercar",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/joby-aviation-air-taxi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/insights/customer-stories/hd-hyundai-xitesolution",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/newsroom/press-releases/medidata-named-idc-marketscapetm-leader-worldwide-life-sciences-rd-rwd/rwe-data-platforms-technology-solutions-and-consulting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/careers/life-dassault-systemes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/virtual-twin/manufacturing-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/make",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/partners/programs/complementary-software",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.3ds.com/assets/invest/styles/banner/public/2022-09/partners-network-herobanner-v2.jpg.webp?itok=h9dWLsS_",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.3ds.com/assets/invest/styles/card/public/2025-02/corporate-logo-2025.png.webp?itok=b8dbsM9t",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.3ds.com/assets/invest/styles/card/public/2023-06/ie-waste-management-circular-economy-hero-banner-1920x900.jpg.webp?itok=ksq7D85m",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.3ds.com/assets/invest/styles/card/public/2023-02/delmia-collaborative-operations-1920x696.jpg.webp?itok=vhyYQWGH",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%BF%E3%82%BF%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B7%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dassault_Syst%C3%A8mes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%83%E3%82%BD%E3%83%BC%E3%83%BB%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japanaerospace.jp/en/exhibitor/114",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/airbus-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.scribd.com/document/413926166/Dassault-Systemes-Case-Study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://investor.3ds.com/earnings-reports/annual-report/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2026/03/2025.12_Rapport_Annuel_v11.03.26_EN.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/dassault-systems/1ag35y0rlc9vfzi42",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/dassaultsystems/__AYquHCfuDOCoGbtqeN6J5sIAm38b7t36PLMZhJfoJQ4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/3DSNorthAmerica",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dassaultsystem",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dassault-systemes-global-services/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DassaultSystemes/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/DassaultSystem/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dassaultsystemok/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DASSAULT SYSTEM 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DASSAULT SYSTEM 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DASSAULT SYSTEM Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Dassault_Systèmes",
+    "https://ja.wikipedia.org/wiki/ダッソー・システムズ",
+    "https://www.3ds.com/about/company/office-locations/japan",
+    "https://www.japanaerospace.jp/en/exhibitor/114",
+    "https://myevents.3ds.com/ja/3dexperience-conference-japan-2026",
+    "https://www.linkedin.com/company/dassaultsystemes/?originalSubdomain=jp",
+    "https://www.3ds.com/ja/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DASSAULT SYSTEM manufacturing customer case study",
+   "results": [
+    "https://www.3ds.com/insights/customer-stories/",
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/airbus-customer-case-study",
+    "https://www.scribd.com/document/413926166/Dassault-Systemes-Case-Study",
+    "https://www.featuredcustomers.com/vendor/dassault-systemes-iqms/case-studies",
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/spirit-aerosystems-leverages-augmented-reality",
+    "https://www.babson.edu/professional/organizations/custom-programs/dassault-systemes-case-study/",
+    "https://www.3ds.com/cloud/customer-success-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DASSAULT SYSTEM white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.databricks.com/partners",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://nextcloud.com/channel-partner-program/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DASSAULT SYSTEM founded funding employees revenue",
+   "results": [
+    "https://investor.3ds.com/earnings-reports/annual-report/",
+    "https://www.dassault-aviation.com/wp-content/blogs.dir/2/files/2026/03/2025.12_Rapport_Annuel_v11.03.26_EN.pdf",
+    "https://www.thecompanycheck.com/company/b/dassault-systems/1ag35y0rlc9vfzi42",
+    "https://tracxn.com/d/companies/dassaultsystems/__AYquHCfuDOCoGbtqeN6J5sIAm38b7t36PLMZhJfoJQ4",
+    "https://investor.3ds.com/earnings-reports/earnings/home/",
+    "https://www.3ds.com/about/company/facts-and-faqs",
+    "https://tracxn.com/d/companies/dassault-systems/__AYquHCfuDOCoGbtqeN6J5sIAm38b7t36PLMZhJfoJQ4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DASSAULT SYSTEM",
+   "results": [
+    "https://note.com/urui_gimbo/n/n2f7ae89d7236?hl=en",
+    "https://note.com/daiki_aiwork/n/nfd034203db21?hl=en",
+    "https://note.com/ronjii/n/n89dbe04f70ba",
+    "https://note.com/gates/n/nba4e08027723",
+    "https://note.com/atltwd332/n/n63c1f61a6f44?hl=en",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DASSAULT SYSTEM",
+   "results": [
+    "https://x.com/Dassault3DS",
+    "https://x.com/3DSNorthAmerica",
+    "https://x.com/dassaultsystem",
+    "https://x.com/3DSCareers",
+    "https://x.com/3DSAPSouth",
+    "https://x.com/3DSfrance",
+    "https://x.com/3DSIndia/status/2127753886710522016"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DASSAULT SYSTEM",
+   "results": [
+    "https://www.linkedin.com/company/dassaultsystemes",
+    "https://in.linkedin.com/company/dassaultsystemes",
+    "https://www.linkedin.com/company/dassault-systemes-global-services/",
+    "https://br.linkedin.com/company/dassaultsystemes",
+    "https://in.linkedin.com/jobs/dassault-systèmes-jobs-pune",
+    "https://br.linkedin.com/company/dassaultsystemes/jobs",
+    "https://fr.linkedin.com/company/dassaultsystemes/life"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DASSAULT SYSTEM",
+   "results": [
+    "https://www.facebook.com/DassaultSystemes/",
+    "https://www.facebook.com/DassaultSystem/",
+    "https://www.facebook.com/dassaultsystemok/",
+    "https://www.facebook.com/DassaultSystemes/videos/discover-a-platform-for-industrial-teams/2252622595578482/",
+    "https://www.facebook.com/dassaultsystemesfrance/",
+    "https://www.facebook.com/3DSCareers/",
+    "https://www.facebook.com/DassaultSystemes/videos/start-today-scale-tomorrow/2569909023490460/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DASSAULT SYSTEM note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Charles_Edelstenne",
+    "https://en.wikipedia.org/wiki/Dassault_Systèmes",
+    "https://www.3ds.com/about/company/leadership",
+    "https://www.3ds.com/ja/about/company/leadership/pascal-daloz",
+    "https://www.forbes.com/profile/charles-edelstenne/",
+    "https://note.com/equity2050/n/n6c034c15479a",
+    "https://monoist.itmedia.co.jp/mn/articles/2411/15/news050.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DASSAULT SYSTEM X 投稿",
+   "results": [
+    "https://zh.wikipedia.org/zh-tw/达索系统",
+    "https://x.com/Dassault3DS",
+    "https://www.3ds.com/",
+    "https://www.3ds.com/ja/",
+    "https://blog.csdn.net/zkyf2022/article/details/158387086",
+    "https://blog.csdn.net/WangUnionpub/article/details/131165951",
+    "https://zhuanlan.zhihu.com/p/1985423368267261642"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部24頁・検索12回）"
+ }
+}

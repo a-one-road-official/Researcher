@@ -1,0 +1,938 @@
+{
+ "name": "Millstar",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T03:09:52.317732+00:00",
+ "official_url": "https://www.millstar.com/",
+ "identified_by": "search:ddgs:google:Millstar",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Millstar Profile Milling Tools",
+    "url": "https://www.millstar.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Download the complete Millstar product catalog",
+    "url": "https://www.millstar.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Profile & Copy Milling",
+    "url": "https://www.millstar.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Download Profile & Copy Milling section of the Millstar catalog",
+    "url": "https://www.millstar.com/",
+    "pass": 1
+   },
+   {
+    "quote": "combines Side Milling, Trichoidal Milling, High Feed Milling and Variable Plunge Milling. This approached is used to rapidly remove metal, pocket machine or side wall finishing. The QFM geometry and machining process reduces harmonics and tool deflection often associated with these processes.",
+    "url": "http://mymillstar.com/Product8/QFM/QFM_Product_Page.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Quad Force Machining Video",
+    "url": "http://mymillstar.com/Product8/QFM/QFM_Product_Page.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Void Property Repairs",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Window replacement& external decorations The project was delivered in time and on budget. We believe the window product is of the highest standard produced currently in this sector for RSLs and customer satisfaction evidence kept in our KPI Performance...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Kitchen and bathroom replacement Various Kitchen and Bathroom replacement programme completed in time and withing budget. Completed in 2017. Client Contract Location Depaul UK £85,000...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Residentialrailing replacements We have developed an extremely good working relationship with our client and have maintained a very firm hand on quality, cost and integrity enabling us to bring this project in on-time and on budget this has, in turn,...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Residential structural and internal repairs Structural repairs to various residential blocks and associated internal repairs for Genesis Housing Association properties. Completed in 2017. Client Contract Location Genesis Housing Association £25,000...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "MillStar and FloatStar advanced process control system at",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "product quality within desired specifications.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in conjunction with the Solids Feed Controller. The Robust Nonlinear Model Predictive",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the mill discharge sump level and the primary cyclone feed density, to produce a more",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "performance was optimised. The overall benefit of th e Advanced Process Control (APC)",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "system was observed by the improvements in Ag recovery.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "maintaining the cyclone feed flowrate and pressure within its contraints.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "within its limits and calculates the appropriate level and air setpoints.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "calculates the appropriate air and level setpoints.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "plant control, as compared to Mintek control, which affects the primary classification, leading",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 3 illustrates the metallurgical performance improvement provided by the Mintek",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "APC. A recovery improvement of 0.8% was reported since the evaluation of the APC",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "project. The economic benefit as illustrated below by return -on-investment (ROI) i llustrates",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 4: Silver (Ag) recovery improvement",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Ag recovery improvement (%)",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "After Automation Project",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The milling control system showed a measurable improvement in cyclone feed density",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Silver (Ag) recovery improvement of 0.8% over a 6 month evaluation period.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The full paper will be presented at:",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Heat is a big concern when machining metal. Heat buildup can destroy the workpiece, create dimensional problems, and shorten the life of the cutting tool, which is why machining operations generally use some type of cooling fluid during the process.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "There are many components to the mold manufacturing process, but from a cost benefit approach to productivity, tooling technology is going to yield the biggest return, and coating technology is key.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "Button cutters still offer a competitive edge in many manufacturing processes, despite claims they are being phased out.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "These tips from an experienced pro will help shops take some of the mystery out of the process of high speed machining.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "To deliver finished molds and dies in less time, mold and die shops are adopting high speed machining to eliminate steps and shorten the production cycle.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "Indexable Cutters Prove Versatile Choice For Contoured Surfaces.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "A new machine may not be needed - just changes in the process.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "Machining a mold in the upright position departs from tradition, but the advantages are considerable–especially if a shop takes a systems approach.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "Profile & Copy Milling",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar Group Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Valuations are submitted by companies, mined from state filings or news, provided by VentureSource, or based on a comparables valuation model.",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Liquidation Preferences",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "【今秋、日本にアングルヘッド付の特注機が上陸】重量加工物も安定した状態で加工可能！オーソドックスで堅牢な構造のマシニングセンター",
+    "url": "https://mono.ipros.com/product/detail/2000654088/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Millstar Profile Milling Tools — Millstar die and mold profile tools are designed for conventional profile machining as well as high speed and hard milling with modern machine tools and methods.",
+    "url": "https://www.millstar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MILLSTARモデル、販売、オークション、探し求める、販売店、販売代理... — ブランド MILLSTAR 会社 JIUH-YEH Precision Machinery Co., Ltd. 場所 No.195, Rd. 11, Ta-Li Industrial Park, Ta-Li City, Taichung Hsien, Taiwan R.O.C. Taichung Hsien 401 台湾 向こうのローカル時間 この場所を地図で見る お問い合わせ担当販売員 お問い合わせ担当販売員 新機械モデル1 ノー長く ...",
+    "url": "https://www.machinetools.com/ja/brands/millstar",
+    "pass": 3
+   },
+   {
+    "quote": "MILLSTAR『BMV縦型マシニングセンター』※テスト加工可能 ザブテック |... — Aug 21, 2023 · ザブテックのMILLSTAR『BMV縦型マシニングセンター』※テスト加工可能の技術や価格情報などをご紹介。 【今秋、日本にアングルヘッド付の特注機が上陸】重量加工物も安定した状態で加工可能！",
+    "url": "https://mono.ipros.com/product/detail/2000654088/",
+    "pass": 3
+   },
+   {
+    "quote": "縦型5軸マシニングセンタ MILLSTAR JLU620 | 株式会社ザブテック | 製... — Apr 16, 2024 · 「MILLSTAR」には縦型3軸、横型などのバリエーションが有り、それぞれ機種により角ガイド仕様とリニアガイド仕様を用意しており、加工用途に応じて選ぶことができる。 また、3軸仕様機にもNC装置の選択が可能。",
+    "url": "https://www.incom.co.jp/products/detail.php?company_id=13930&product_id=104688",
+    "pass": 3
+   },
+   {
+    "quote": "MILLSTARの全国中古販売一覧 | 中古機械情報百貨店 | COLE TOOLING SY... — MILLSTARの中古機械リストです。価格・仕様などのご質問は各商品の中古機械販売店にお問い合わせください。",
+    "url": "https://www.jp.usedmachinery.bz/manufacturers/list/18159",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar Featured Products — Millstar's EIV5 Series is revitalizing conventional practices for the modern machine shop. The EIV5 provides a unique combination of radial grind, variable helix, variable pitch and radius preparation for maximum versatility and surgical precision.",
+    "url": "https://www.millstar.com/millstar_products_featured_products.php",
+    "pass": 3
+   },
+   {
+    "quote": "MyMillstar.com — MyMillstar.com HOME Calculators Parameters Catalogs Forms Page",
+    "url": "http://mymillstar.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MyMillstar.com — For users without tooling measuring systems, MILLSTAR provides a computer aided manufacturing radius (CAM R). The CAM R will allow programmers and machinist a theoretical radius for programming purposes. Depending on diameter, the CAM R will leave the workpiece in a +0.0003 to +0.0005 plus stock condition.",
+    "url": "http://mymillstar.com/Product8/QFM/QFM_Product_Page.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "JY-16 Knee Type Milling Machine Manufacturer | Millstar — Boost your machining capabilities with the Millstar JY-16 knee-type milling machine. Up to 4560 RPM, hardened slideways, and versatile options. Contact us for a custom quote!",
+    "url": "https://www.jiuhyeh.com/jy-16.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Millstar Construction — We believe the window product is of the highest standard produced currently in this sector for RSLs and customer satisfaction evidence kept in our KPI Performance...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "MillStar and FloatStar advanced process control system at a ... — In 2013, the commissioning of the MillStar Stabilisation and FloatStar Stabilisation and Optimisation controllers were completed at one of the base metal concentrators in Chile.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar | Tech Articles — There are many components to the mold manufacturing process, but from a cost benefit approach to productivity, tooling technology is going to yield the biggest return, and coating technology is key.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar - Overview, News & Similar companies | ZoomInfo.com — View Millstar (www.millstar.com) location in Michigan, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/millstar-llc/25068092",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar Group Stock Price, Funding, Valuation, Revenue ... — See Millstar Group funding rounds, investors, investments, exits and more. Evaluate their financials based on Millstar Group's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar Group - Crunchbase Company Profile & FundingRamp (company) - WikipediaMill Stock Price, Funding, Valuation, Revenue & Financial ...About Form W-9, Request for Taxpayer Identification Number ...Figure AI Funding 2025: $1.9B Raised - getlatka.com — Millstar Group is a manufacturing company that uses the latest advances of both profile and contour milling technology. The company is headquart",
+    "url": "https://www.crunchbase.com/organization/millstar-group",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Computer Aided Manufacturing Radius (CAM R)",
+    "url": "http://mymillstar.com/Product8/QFM/QFM_Product_Page.aspx",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Millstar Construction",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Window Replacement and External Decorations – Case Study 8",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Window replacement& external decorations The project was delivered in time and on budget. We believe the window product is of the highest standard produced currently in this sector for RSLs and customer satisfaction evidence kept in our KPI Performance...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Roof Renewal and Refurbishment – Case Study 7",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Roof renewal andrefurbishment Complete replacement of roof structure including a new tiled roof with lead valleys and refurbishment of 4 flats with new services. A good example of Millstar working closely with the client to ensure delivery on time – 12...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Rebuilding of Retaining Wall – Case Study 6",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Rebuilding of retaining wall Rebuilding Boundary walls with extremely limited site access – completed 2 weeks early to the great satisfaction of the residents. Close tenant liaison and high standards of workmanship resulted in a very satisfied Client....",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Kitchen and Bathroom Replacement – Case Study 5",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Kitchen and bathroom replacement Various Kitchen and Bathroom replacement programme completed in time and withing budget. Completed in 2017. Client Contract Location Depaul UK £85,000...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Railing Replacements – Case Study 4",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Residentialrailing replacements We have developed an extremely good working relationship with our client and have maintained a very firm hand on quality, cost and integrity enabling us to bring this project in on-time and on budget this has, in turn,...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Residential Repairs – Case Study 3",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Residential structural and internal repairs Structural repairs to various residential blocks and associated internal repairs for Genesis Housing Association properties. Completed in 2017. Client Contract Location Genesis Housing Association £25,000...",
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "shutdowns) on the cyclone feed density whilst under Mintek control and plant PID c ontrol.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "plant control, as compared to Mintek control, which affects the primary classification, leading",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Figure 1: Cyclone feed density for MillStar and plant PID control",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Scavengers and Cleaners could not be calculated under plant control due to the plant only",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Cleaners under Plant Control and Flow Optimiser. The flow optimiser was able to",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "when compared to Plant Control.",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Table 1: Concentrate flow variability (standard deviation) under Flow Optimiser and Plant Control (2",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Control 3.57 4.01 2.35",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "control system. The plant analysed Ag concentrate grade and recovery data (based on metal",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "commenced. In addition to this, a 1% Ag recovery was derived from the plant automation",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "stability compared to the plant controller. The FSFO has demonstrated adequate stability on",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "this controller on the Rougher will be conducted when the plant is satisfied with the Blue",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Cube calibration on this section. Plant personnel reported that the APC system indicated a",
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Why purchase redundant tooling and risk losing control of your manufacturing costs? Hybrid cutting tool geometries allow you to perform multiple machining applications with one tool.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "All manufacturers in the metal machining industry face the same cutting tool dilemma.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "There are many components to the mold manufacturing process, but from a cost benefit approach to productivity, tooling technology is going to yield the biggest return, and coating technology is key.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   },
+   {
+    "quote": "Button cutters still offer a competitive edge in many manufacturing processes, despite claims they are being phased out.",
+    "url": "https://millstar.com/articles.php",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Millstar Group Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Acquired funding round",
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Millstar - A Cole Tooling System (@MyMillstar) / Posts / X Millstar - A Cole Tooling System (@MyMillstar) - Posts - Millstar is an American cutting tool manufacturer that provides high performance machining solutions... | X (formerly Twitter)",
+    "url": "https://x.com/MyMillstar",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar (@MillstarYT) / X 69 followers · 22 following. Joined Dec 2021. See the latest conversations with @MillstarYT",
+    "url": "https://x.com/MillstarYT",
+    "pass": 3
+   },
+   {
+    "quote": "\"#Millstar\" - Results on X | Live Posts & Updates Results for \"#Millstar\" on X (Twitter). Find the latest posts, discussions, and updates about #Millstar. 5 results found.",
+    "url": "https://x.com/hashtag/Millstar",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar (@MillstarYT) / X @MillstarYT Jan 17, 2022 Last chance will be posting winner in half hour Millstar @MillstarYT Jan 15, 2022 ~New giveaway~ 100 robux -follow me -like -retweet -comment your favourite colour",
+    "url": "https://x.com/MillstarYT",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar - A Cole Tooling System (@MyMillstar) / Posts / X Millstar is an American cutting tool manufacturer that provides high performance machining solutions.",
+    "url": "https://x.com/MyMillstar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Millstar Plant - LinkedIn Operated road sweeper hire across Essex and the East of England. Millstar Plant runs a modern fleet of DAF and Bucher truck-mounted sweepers plus a highways-spec beam sweeper for a \"back to black ...",
+    "url": "https://www.linkedin.com/company/millstar-plant/",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar Technology - Millstar Technology Sdn. Bhd | LinkedIn Pengalaman: Millstar Technology Sdn. Bhd · Lokasi: Johor · 1 kenalan di LinkedIn. Lihat profil Millstar Technology di LinkedIn, komuniti profesional dengan seramai 1 bilion ahli.",
+    "url": "https://my.linkedin.com/in/millstar-technology-71b4b8209",
+    "pass": 3
+   },
+   {
+    "quote": "Rob Watson - Head Of Commercial Operations at Millstar Plant ...#throughput #millingoptimisation #miningtechnology #millstar ...John N Mushayakarara - Founder and CEO Millstar Capital ...Tando Mushayakarara - Millstar Consolidated Resources | LinkedIn Head Of Commercial Operations at Millstar Plant Ltd · Experience: Currently Seeking new opportunities and looking for the new adventure · Education:",
+    "url": "https://uk.linkedin.com/in/rob-watson-82407182",
+    "pass": 3
+   },
+   {
+    "quote": "#throughput #millingoptimisation #miningtechnology #millstar ... MillStar by Mintek, part of our Milling Solution, is a comprehensive control system designed to address the complex challenges that conventional systems often can't manage. With MillStar, issues like long process response times, multivariable interactions, and non-linear system dynamics are efficiently handled, enabling a stable and ",
+    "url": "https://pe.linkedin.com/posts/molycop_throughput-millingoptimisation-miningtechnology-activity-7246312853371027456-aGJc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Millstar Acres - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Millstar-Acres-185677911622684/",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar - Facebook Jun 7, 2022 · Millstar. 5 likes. Hello! Thanks for tuning in to my page . We offer several series on our channel to keep people entertained, such as GTA 5 stealing luxury vehicles, GTA 5 online parkour races with...",
+    "url": "https://www.facebook.com/MillstargamingGTA5/",
+    "pass": 3
+   },
+   {
+    "quote": "Millstar Foundation Incorporated - Facebook The Millstar Foundation has been created to provide patients seeking alternative, natural therapies. This will be a first for Western Australia. The alternative treatments that the clinic will offer are only provided in a small selection of countries and our family was inspired to open one close to home after having to travel miles and raise thousands to",
+    "url": "https://www.facebook.com/groups/2378778672391405/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.millstar.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.machinetools.com/ja/brands/millstar",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000654088/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.incom.co.jp/products/detail.php?company_id=13930&product_id=104688",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.moonstar.co.jp/shop/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://millstokyo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://milldist.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://mymillstar.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://mymillstar.com/Product8/QFM/QFM_Product_Page.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.millstarconstruction.co.uk/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://millstar.com/articles.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/millstar-llc/25068092",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/millstar-group/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/millstar-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/MyMillstar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MillstarYT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Millstar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/millstar-plant/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.linkedin.com/in/millstar-technology-71b4b8209",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/rob-watson-82407182",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pe.linkedin.com/posts/molycop_throughput-millingoptimisation-miningtechnology-activity-7246312853371027456-aGJc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Millstar-Acres-185677911622684/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MillstargamingGTA5/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/2378778672391405/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MillstarYT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MyMillstar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Millstar",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Millstar",
+   "results": [
+    "https://www.millstar.com/",
+    "https://www.millstar.com/millstar_products_featured_products.php",
+    "https://millstar.com/millstar_products_inserts.php",
+    "http://mymillstar.com/",
+    "https://www.millstar.com/millstar_products_solid_carbide_end_mills.php",
+    "https://www.millstar.com/MillstarCatalog/Millstar_full_catalog.pdf",
+    "http://mymillstar.com/Product8/QFM/QFM_Product_Page.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Millstar 日本 導入",
+   "results": [
+    "https://www.millstar.com/",
+    "https://www.machinetools.com/ja/brands/millstar",
+    "https://mono.ipros.com/product/detail/2000654088/",
+    "https://www.incom.co.jp/products/detail.php?company_id=13930&product_id=104688",
+    "https://www.jp.usedmachinery.bz/manufacturers/list/18159",
+    "https://www.milsta.jp/",
+    "https://sakusakuec.com/shop/pages/brand_millstar.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Millstar 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.moonstar.co.jp/shop/",
+    "https://millstokyo.com/",
+    "https://milldist.com/",
+    "https://marine-star.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.ssyglobal.com/registered-offices"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Millstar Japan",
+   "results": [
+    "https://www.millstar.com/",
+    "https://www.millstar.com/millstar_products_featured_products.php",
+    "http://mymillstar.com/",
+    "http://mymillstar.com/Product8/QFM/QFM_Product_Page.aspx",
+    "https://www.jiuhyeh.com/jy-16.html",
+    "https://www.machinetools.com/ja/brands/millstar",
+    "https://www.milsta.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Millstar manufacturing customer case study",
+   "results": [
+    "https://www.millstarconstruction.co.uk/category/case-study/",
+    "https://www.millstar.com/",
+    "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/cerro-bayo-millstar-floatstar-white-paper.pdf.pdf",
+    "https://millstar.com/articles.php",
+    "http://mymillstar.com/",
+    "https://www.millstarconstruction.co.uk/case-study-5/",
+    "https://mintek.co.za/clusters/miningmaterialsautomation/measurement-and-control/mac-casestudies/millstar-mill-load-control-case-study.pdf.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Millstar white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.autodesk.com/support/partners",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.canva.com/partners/reseller/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Millstar founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Ramp_(company)",
+    "https://www.zoominfo.com/c/millstar-llc/25068092",
+    "https://www.cbinsights.com/company/millstar-group/financials",
+    "https://www.crunchbase.com/organization/millstar-group",
+    "https://www.cbinsights.com/company/mill/financials",
+    "https://getlatka.com/companies/figure-ai",
+    "https://www.irs.gov/forms-pubs/about-form-w-9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Millstar",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/hirokimiyano",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Millstar",
+   "results": [
+    "https://x.com/MyMillstar",
+    "https://x.com/MillstarYT",
+    "https://jf.x.com/images/media-preview/2124516945773076764",
+    "https://x.com/hashtag/Millstar",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Millstar",
+   "results": [
+    "https://www.linkedin.com/company/millstar-plant/",
+    "https://my.linkedin.com/in/millstar-technology-71b4b8209",
+    "https://uk.linkedin.com/in/rob-watson-82407182",
+    "https://pe.linkedin.com/posts/molycop_throughput-millingoptimisation-miningtechnology-activity-7246312853371027456-aGJc",
+    "https://zw.linkedin.com/in/john-n-mushayakarara-5369b1177",
+    "https://zw.linkedin.com/in/tando-mushayakarara-23646542",
+    "https://www.linkedin.com/jobs/millstar-mex-distributors-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Millstar",
+   "results": [
+    "https://www.facebook.com/Millstar-Acres-185677911622684/",
+    "https://www.facebook.com/MillstargamingGTA5/",
+    "https://secure.facebook.com/",
+    "https://www.facebook.com/groups/2378778672391405/",
+    "https://www.facebook.com/millstarcreative/",
+    "https://business.facebook.com/",
+    "https://www.facebook.com/millstar100/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Millstar note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Millstar X 投稿",
+   "results": [
+    "https://x.com/MillstarYT",
+    "https://x.com/MyMillstar",
+    "https://x.com/hashtag/Millstar",
+    "https://www.instagram.com/_millstarr_/",
+    "https://www.millstar.com/",
+    "https://www.youtube.com/@millstar"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 6
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索13回）"
+ }
+}

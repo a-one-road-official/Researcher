@@ -8,33 +8,63 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-01T11:13:55.321754+00:00",
+ "researched_at": "2026-12-03T02:54:05.129660+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/royal_minnow1665/n/n49ad17c2b405",
+    "url": "https://note.com/gay_coyote1350/n/n39ba03c869df",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/takuya_salesdata/n/n68471f30dc35",
+    "url": "https://note.com/miraisyakai/n/nda4dcb206e94",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kimatta_kotae/n/n2cdb8416843a",
+    "url": "https://note.com/miraisyakai/n/n24eee68d0930",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/nicchukansoku/n/ne9d378398611",
+    "url": "https://note.com/miraisyakai/n/n7089ac704a58",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sebaschans/n/nc482feb0e62a",
+    "url": "https://note.com/yomi_tokyo_saiyo/n/n14b01d51c786",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zephel01/n/n7720853d7342",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXNASDZ2601W_W4A620C1H56A00/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/keisemi/m/m8b8a1ff638b5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fresh_nerine9897/n/nb5ffd1a566bb",
     "status": "ok",
     "method": "http"
    },
@@ -44,112 +74,92 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/8ru3zu/n/n9da2b80a2c1b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://report.prism-ai.jp/report-numerical-notation-guide/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ideatech.jp/column/1o7bvptr/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://leadtofuture.com/1642.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://roneo.claudelab.jp/guides/survey-report",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.nhk.or.jp/bunken/summary/kotoba/yougo/pdf/039.pdf",
+    "url": "https://www.e-census2026.go.jp/document/pdf/howto_12.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
     "url": "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
-    "status": "http_202",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/johotsusintokei/statistics/gaiyo/HICT2013G.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/data/e-census/2021/shiken/pdf/shikata1.pdf",
+    "url": "https://www.stat.go.jp/data/e-census/2026/shiken/ichiran.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://frontier-pr.jp/6236.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://senkyo.harefull.co.jp/blog/tv-survey-on-current-affairs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uss-ueda.co.jp/blog/sasurepo-shutten-chushaku/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN10086101-20260915-0185.pdf?file_id=202323",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/data/kkj/form.html",
+    "url": "https://malna.co.jp/blog/newspaper-ai-adoption/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://adeptwrite.com/ja/guides/numbers-in-writing/",
+    "url": "https://www.v-pr.net/prlab/know-how/press-release-template/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.spready.co.jp/how-to-write-research-report/",
+    "url": "https://j-ba.or.jp/news/files/b22263a5f20926a155063d06dbeff76435110305.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.cjr.org/the_audit/the_opening_bell_4.php",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://writers-hub.co.jp/blog/survey-report-writing",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.marke-media.net/whitepaper/marke-079/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://freeasy24.research-plus.net/blog/c123",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://crexgroup.com/ja/data/column/data-ops/research-report-writing-guide-3/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cjr.org/the_audit",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.cjr.org/the_audit/audit_notes_reporting_numbers.php",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://stage.us.knavcpa.com/insights/auditing-accounting-estimates-strengthening-judgment-and-methodology-in-high-risk-areas/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2501",
+    "url": "https://pcaobus.org/oversight/standards/pir/auditor-reporting",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://onlinelibrary.wiley.com/doi/10.1111/acfi.70186",
-    "status": "http_403",
+    "url": "https://www.journalofaccountancy.com/news/2019/dec/how-critical-audit-matters-relate-to-critical-accounting-estimates/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.cpajournal.com/2019/03/07/auditing-accounting-estimates/",
+    "url": "https://www.cms.gov/initiatives/innovation-center/about/innovation-insight-final-cjr-evaluation-report-shows-180m-savings-ahead-nationwide-expansion",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecaq.org/audit-committee-insights-may-june-2024",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cpajournal.com/2023/03/22/critical-audit-matter-reporting/",
     "status": "ok",
     "method": "http"
    }
@@ -159,204 +169,251 @@
   {
    "query": "調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120） site:note.com",
    "results": [
-    "https://note.com/royal_minnow1665/n/n49ad17c2b405",
-    "https://note.com/takuya_salesdata/n/n68471f30dc35",
-    "https://note.com/kimatta_kotae/n/n2cdb8416843a",
-    "https://note.com/nicchukansoku/n/ne9d378398611",
-    "https://note.com/sebaschans/n/nc482feb0e62a",
-    "https://note.com/lc_kouhou/n/n2ecb8532f09d",
-    "https://note.com/8ru3zu/n/n9da2b80a2c1b"
+    "https://note.com/gay_coyote1350/n/n39ba03c869df",
+    "https://note.com/miraisyakai/n/nda4dcb206e94",
+    "https://note.com/miraisyakai/n/n24eee68d0930",
+    "https://note.com/miraisyakai/n/n7089ac704a58",
+    "https://note.com/yomi_tokyo_saiyo/n/n14b01d51c786",
+    "https://note.com/zephel01/n/n7720853d7342",
+    "https://note.com/hirokimiyano/n/nd76b85055514",
+    "https://note.com/hirokimiyano/n/n2fd302d6c025",
+    "https://note.com/nec_iise/n/n2f0063d74431",
+    "https://note.com/nhk_pr/n/n4be65b98f588"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120） note",
    "results": [
+    "https://note.com/gay_coyote1350/n/n39ba03c869df",
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://note.com/miraisyakai/n/nda4dcb206e94",
+    "https://www.nikkei.com/article/DGXNASDZ2601W_W4A620C1H56A00/",
+    "https://note.com/keisemi/m/m8b8a1ff638b5",
+    "https://note.com/miraisyakai/n/n24eee68d0930",
+    "https://note.com/fresh_nerine9897/n/nb5ffd1a566bb",
     "https://note.com/lc_kouhou/n/n2ecb8532f09d",
-    "https://note.com/8ru3zu/n/n9da2b80a2c1b",
-    "https://report.prism-ai.jp/report-numerical-notation-guide/",
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://leadtofuture.com/1642.html",
-    "https://roneo.claudelab.jp/guides/survey-report",
-    "https://www.nhk.or.jp/bunken/summary/kotoba/yougo/pdf/039.pdf"
+    "https://report.prism-ai.jp/report-numerical-notation-guide/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120） やり方",
    "results": [
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://www.nikkei.com/article/DGXNASDZ2601W_W4A620C1H56A00/",
+    "https://www.e-census2026.go.jp/document/pdf/howto_12.pdf",
     "https://www.meti.go.jp/statistics/tyo/kikatu/2026jissi/assets/pdf/26honsya_howto.pdf",
-    "https://report.prism-ai.jp/report-numerical-notation-guide/",
-    "https://www.soumu.go.jp/johotsusintokei/statistics/gaiyo/HICT2013G.pdf",
-    "https://leadtofuture.com/1642.html",
-    "https://www.stat.go.jp/data/e-census/2021/shiken/pdf/shikata1.pdf",
-    "https://www.stat.go.jp/data/kkj/form.html",
-    "https://adeptwrite.com/ja/guides/numbers-in-writing/"
+    "https://www.stat.go.jp/data/e-census/2026/shiken/ichiran.html",
+    "https://frontier-pr.jp/6236.html",
+    "https://www.esri.cao.go.jp/jp/sna/data/reference1/sakusei_top.html",
+    "https://senkyo.harefull.co.jp/blog/tv-survey-on-current-affairs",
+    "https://www.keio.ac.jp/ja/about/public-relations/mita-hyoron/features/06-1-2/",
+    "https://report.prism-ai.jp/report-numerical-notation-guide/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120） 事例",
    "results": [
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://media.spready.co.jp/how-to-write-research-report/",
-    "https://writers-hub.co.jp/blog/survey-report-writing",
-    "https://www.marke-media.net/whitepaper/marke-079/",
-    "https://report.prism-ai.jp/report-numerical-notation-guide/",
-    "https://freeasy24.research-plus.net/blog/c123",
-    "https://crexgroup.com/ja/data/column/data-ops/research-report-writing-guide-3/"
+    "https://www.uss-ueda.co.jp/blog/sasurepo-shutten-chushaku/",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://note.com/lc_kouhou/n/n2ecb8532f09d",
+    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN10086101-20260915-0185.pdf?file_id=202323",
+    "https://malna.co.jp/blog/newspaper-ai-adoption/",
+    "https://www.v-pr.net/prlab/know-how/press-release-template/",
+    "https://j-ba.or.jp/news/files/b22263a5f20926a155063d06dbeff76435110305.pdf",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://gaaaon.jp/blog/c69",
+    "https://writers-hub.co.jp/blog/survey-report-writing"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "CJR The Audit reporting estimates private company numbers attribution",
    "results": [
-    "https://www.cjr.org/the_audit",
-    "https://www.cjr.org/the_audit/audit_notes_reporting_numbers.php",
-    "https://stage.us.knavcpa.com/insights/auditing-accounting-estimates-strengthening-judgment-and-methodology-in-high-risk-areas/",
-    "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2501",
-    "https://onlinelibrary.wiley.com/doi/10.1111/acfi.70186",
-    "https://www.cpajournal.com/2019/03/07/auditing-accounting-estimates/",
-    "https://www.bizapedia.com/ny/cjr-reporting-inc.html"
+    "https://www.cjr.org/the_audit/the_opening_bell_4.php",
+    "https://pcaobus.org/oversight/standards/pir/auditor-reporting",
+    "https://www.journalofaccountancy.com/news/2019/dec/how-critical-audit-matters-relate-to-critical-accounting-estimates/",
+    "https://www.cms.gov/initiatives/innovation-center/about/innovation-insight-final-cjr-evaluation-report-shows-180m-savings-ahead-nationwide-expansion",
+    "https://www.thecaq.org/audit-committee-insights-may-june-2024",
+    "https://www.cpajournal.com/2023/03/22/critical-audit-matter-reporting/",
+    "https://d-nb.info/1266395202/34",
+    "https://www.auditupdate.com/post/most-audit-reports-contain-a-cam-but-only-one",
+    "https://francinemckenna.com/2010/05/01/re-the-auditors-mentioned-in-the-columbia-journalism-review/",
+    "https://en.wikipedia.org/wiki/Columbia_Journalism_Review"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）",
    "results": [
-    "https://note.com/royal_minnow1665/n/n49ad17c2b405",
-    "https://note.com/kimatta_kotae/n/n2cdb8416843a",
-    "https://note.com/nicchukansoku/n/ne9d378398611",
-    "https://note.com/takuya_salesdata/n/n68471f30dc35",
-    "https://note.com/sebaschans/n/nc482feb0e62a",
-    "https://note.com/lc_kouhou/n/n2ecb8532f09d",
-    "https://note.com/gentle_moose5877/n/n54866ada8d88"
+    "https://note.com/gay_coyote1350/n/n39ba03c869df",
+    "https://note.com/miraisyakai/n/nda4dcb206e94",
+    "https://note.com/zephel01/n/n7720853d7342",
+    "https://note.com/quirky_slug9760/n/nd182b959d8cc",
+    "https://note.com/hirokimiyano/n/n85533f708371",
+    "https://note.com/tolove/n/n0280a290c1e4",
+    "https://note.com/hirokimiyano/n/nb15d29f95df9",
+    "https://note.com/hirokimiyano/n/n86e8f56303fe",
+    "https://note.com/formulation_co/n/n1f31a16b27c0",
+    "https://note.com/kagawatomo/n/n9a8eca09645f"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）",
    "results": [
-    "https://x.com/nkinvestigation",
-    "https://x.com/i/trending/2089499692262420988",
-    "https://x.com/i/trending/2048702810812776583",
-    "https://x.com/grok/status/2099719213891850582",
-    "https://x.com/i/trending/2060743904883028029",
-    "https://x.com/tane_haruyo/status/2105556866830909766",
-    "https://x.com/TAKAHIRO3IURA/status/1727159905566810391"
+    "https://x.com/hayasan_jp",
+    "https://x.com/__SatoshiSsSs__/article/2112485303923737004",
+    "https://x.com/rickey_blog",
+    "https://x.com/daifukujinji/article/2112650114447909168",
+    "https://x.com/KagawaTomo/status/2087282346286632987",
+    "https://x.com/daifukujinji/article/2110838214328283567",
+    "https://x.com/daifukujinji/status/2108663894743175417",
+    "https://x.com/santaro_mnp/article/2096388827464290373",
+    "https://x.com/sonosukeS",
+    "https://x.com/KagawaTomo/status/2086383286264484032"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）",
    "results": [
+    "https://jp.linkedin.com/in/hidetoshitakano",
+    "https://jp.linkedin.com/in/bambootakemura",
     "https://jp.linkedin.com/in/敬之-古瀬-7a9081151",
-    "https://jp.linkedin.com/in/伸-大野-38ab8126a",
     "https://www.linkedin.com/in/tomoyashimura/ja",
-    "https://uk.linkedin.com/in/hallymk1",
     "https://ca.linkedin.com/in/comfortafriyieregisteredpracticalnurse",
-    "https://lk.linkedin.com/company/baiscopelk",
-    "https://www.linkedin.com/posts/takehirosato-tsp_数字の向こう側を気にしながらデータを読み解く-分析レポートなどを拝見する時は-activity-6950367160900677632-K5j3"
+    "https://jp.linkedin.com/posts/祐太-惠良-恵良祐太331b_市場規模の数字を作るたびに推計の但し書きが増えていませんか-調査会社のレポート-activity-7522492645907193856-B69A",
+    "https://www.linkedin.com/posts/takehirosato-tsp_数字の向こう側を気にしながらデータを読み解く-分析レポートなどを拝見する時は-activity-6950367160900677632-K5j3",
+    "https://jp.linkedin.com/in/伸-大野-38ab8126a",
+    "https://jp.linkedin.com/in/祥太-佐藤-58709b372"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "site:facebook.com 調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120）",
    "results": [
+    "https://www.facebook.com/groups/713390697225371/",
+    "https://www.facebook.com/groups/1217034904987817/",
+    "https://www.facebook.com/groups/601644924341869/",
     "https://www.facebook.com/onojunzo/photos/福島民報この新聞の世論調査報道っていつも同じパターンです福島民報社はたぶん憲法改正反対で自民党内閣のことは批判したい見出しでそれに合う数字を抜き出すというやり方/26387382194260901/",
-    "https://www.facebook.com/groups/291660530948299/",
-    "https://www.facebook.com/nikkei/posts/伝えたいことを整理し序論本論結論の順に書き誤字脱字を確認大学生になるとリポートを提出することが増えます池上彰さんが書く力の鍛え方を解説します会員向け記事です登録/4185304834865516/",
+    "https://www.facebook.com/groups/945178319379030/",
     "https://www.facebook.com/soliton.s/posts/日本経済新聞の日経プラス1くらしの数字考にてソリトンの調査内容が紹介されましたパスワード理想は何文字以上-破られにくくするには長さが重要httpswwwnikk/1447857897344274/",
+    "https://www.facebook.com/nikkei/posts/伝えたいことを整理し序論本論結論の順に書き誤字脱字を確認大学生になるとリポートを提出することが増えます池上彰さんが書く力の鍛え方を解説します会員向け記事です登録/4185304834865516/",
     "https://www.facebook.com/PRCDofficial.jp/posts/調査prとはリリースの書き方と成功事例を詳しく解説調査prとは自社で行った調査結果をニュース性のあるコンテンツとして発信する広報pr手法です単なるデータの羅列で/977153854210407/",
     "https://www.facebook.com/wipjapan/posts/世界の表記文化はこれだけ違う数字の書き方元々日本の数の単位といえば十百千万億兆ですが一旦脇に置いて世界各国の数字の表記方法に目を向けてみましょう国によって数字の/1017686370362475/",
     "https://www.facebook.com/g.masazumi/photos/全国紙読売新聞は事実に基づき取材報道現場で取材しデータを分析し公平公正な記事を書くことは新聞倫理綱領新聞の憲法に沿ったもの地元紙は最近若い記者がよく辞めているよ/5412879628936520/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120） note 社長",
    "results": [
-    "https://note.com/royal_minnow1665/n/n49ad17c2b405",
-    "https://note.com/saborikeiri/n/n054ceaf4d698",
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://www.dentsuprc.co.jp/magazine/c153/",
-    "https://leadtofuture.com/1642.html",
-    "https://debono.co.jp/media/jishu-chosa-pr-kotei/",
-    "https://kotoba-note.net/list/business-kigo-kakikata-list/"
+    "https://note.com/fresh_nerine9897/n/nb5ffd1a566bb",
+    "https://note.com/lc_kouhou/n/n2ecb8532f09d",
+    "https://note.com/note_suke/n/n5186d3c27928",
+    "https://note.com/yu_ai_company/n/n0f83d557af76",
+    "https://note.com/sosonokasu_bank/n/n99fe60add385",
+    "https://www.nhk.or.jp/bunken/d/_data/research/domestic/BUNA0000040540000006/files/006.pdf",
+    "https://note.com/suits_ceo/n/n2755a2f47485",
+    "https://www.nikkei.com/article/DGXNASDZ2601W_W4A620C1H56A00/",
+    "https://note.com/light_prawn6343/n/nb25605686f02",
+    "https://note.com/saborikeiri/n/n054ceaf4d698"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "調査報道・経済報道の数字の書き方の欄（CJR The Audit・推計の出どころの名指し・非公開の数字の扱い・4-120） X 投稿",
    "results": [
-    "https://ideatech.jp/column/1o7bvptr/",
-    "https://note.com/royal_minnow1665/n/n49ad17c2b405",
-    "https://x.com/i/trending/2089499692262420988",
-    "https://note.com/lc_kouhou/n/n2ecb8532f09d",
-    "https://sns-unyo-note.jp/articles/data-suji-toukou-misekata/",
-    "https://report.prism-ai.jp/report-numerical-notation-guide/",
-    "https://leadtofuture.com/1642.html"
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://news.web.nhk/newsweb/na/na-k10015023391000",
+    "https://www.nikkei.com/article/DGXNASDZ2601W_W4A620C1H56A00/",
+    "https://galante.co.jp/guide/x-pr-post",
+    "https://x.com/esumii/status/2119184720936525841",
+    "https://www.bbc.com/japanese/66956681",
+    "https://slownews.com/n/nded781886683",
+    "https://www.asahi.com/articles/ASV763VZJV76ULFA01RM.html",
+    "https://www.pressnet.or.jp/news/headline/250612_15910.html",
+    "https://report.prism-ai.jp/report-numerical-notation-guide/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "CJR The Audit reporting estimates private company numbers attribution site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/company/attribution",
-    "https://www.linkedin.com/pulse/state-b2b-attribution-2026-what-linkedin-data-actually-margub-alam-nmpyc",
-    "https://na.linkedin.com/company/cloudattribution",
-    "https://uk.linkedin.com/in/chrisjanescjr",
-    "https://sg.linkedin.com/in/ben-chen-cipm-b48a7b313",
-    "https://www.linkedin.com/posts/srimadhan-varadarajan_fractionalcfo-strategicfinance-businessadvisory-activity-7504928615273398272-Pbtd",
-    "https://www.linkedin.com/top-content/marketing/marketing-attribution-models/consolidated-reporting-and-attribution/"
+    "https://www.linkedin.com/in/lindsayconley",
+    "https://www.linkedin.com/in/cole-ritchie-a0b382203",
+    "https://www.linkedin.com/in/connie-cagle-6187664",
+    "https://www.linkedin.com/in/janetsimms",
+    "https://www.linkedin.com/in/heqingcharlieyuan",
+    "https://www.linkedin.com/in/pshivery",
+    "https://www.linkedin.com/in/amber-popek-cpa",
+    "https://www.linkedin.com/in/andrewjgray",
+    "https://www.linkedin.com/in/eric-rosow",
+    "https://www.linkedin.com/in/ling-zhang-0b726828"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ28頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ28頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ28頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ28頁・検索12回）",
-  "実例": "記載なし（読んだ28頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T05:16:41.847008+00:00"
 }

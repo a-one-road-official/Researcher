@@ -1,0 +1,502 @@
+{
+ "name": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Materials / Process Technology｜未接触",
+ "researched_at": "2026-12-03T03:19:00.579624+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": ". It was additional to spare parts production. We rapidly increased our model quantity and now we are the leading",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Karmetal was founded in 1975 for manufacturing special purpose machines. During 1980's, Karmetal started to manufacture spare parts for automotive factories. In 1997 we manufactured our first",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ — Karmetal was founded in 1975 for manufacturing special purpose machines. During 1980's, Karmetal started to manufacture spare parts for automotive factories. In 1997 we manufactured our first band saw machine. It was additional to spare parts production. We rapidly increased our model quantity and now we are the leading band saw machine manufactu",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ — Karmetal, 1975 yılında özel amaçlı makine imalatı olarak kurulmuştur. 1980li yıllarda otomotiv sanayisinde yedek parça imalatına başladı.1997 yılında, yedek parça üretimine ek olarak şerit testere makinesi imalatına da başlandı. Ürettiğimiz makinemizin modellerini hızla artırdık ve şu an Türkiye şerit testere makinesi sektöründe lider konumundayı",
+    "url": "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ — KARMETAL regards its quality policy as; to be competitive in prices with highquality products and after sales customer satisfaction with following the technologicdevelopments, targeting to be a World brand with a prosperous and extendingorganization. Karmetal has increased its production volume by modernizing its machinery inventory.",
+    "url": "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "KAR METAL SANAYI VE TICARET LIMITED SIRKETIBaykar - WikipediaKAPKAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ — Find company research, competitor information, contact details & financial data for KAR METAL SANAYI VE TICARET LIMITED SIRKETI of Sakarya, Sakarya. Get the latest business insights from Dun & Bradstreet. Baykar is a portmanteau of the words Bayraktar Kardeşler (Bayraktar Brothers). ",
+    "url": "https://www.dnb.com/business-directory/company-profiles.kar_metal_sanayi_ve_ticaret_limited_sirketi.fe28636d7ffa2e3922f52d69d1d6b7ee.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.karmetal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.karmetal.net.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.karmetal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.karmetal.com.tr/iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.karmetal.net.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.karmetal.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.karmetal.net.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Baykar",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/karmetal",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Kar-met_Metal_Endustri_Madd_Insaat_Makina_Tekstil_Ith_Ihr_San_Ve_Tic_Ltd_Sti_en_16392773.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.karmetal.net.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.europages.com.tr/tr/company/kar-metal-maki̇ne-sanayi̇-ve-ti̇caret-anoni̇m-şi̇rketi̇-22400619",
+    "https://www.makinaturkiye.com/en/karmetal"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ 株式会社",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.net.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html",
+    "https://kimuretir.com/en/company/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.kar-tes.com.tr/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＫＡＲ　ＭＥＴＡＬ　ＭＡＫİＮＥ　ＳＡＮＡＹİ　ＶＥ　ＴİＣＡＲＥＴ　ＡＮＯＮİＭ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.net.tr/",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/en/brand/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KARMETALMAKİNESANAYİVETİCARETANONİMŞİRKETİ",
+   "results": [
+    "https://tr.investing.com/equities/katmerciler-ekipman",
+    "https://www.google.com/finance/quote/KARTN:IST",
+    "https://www.isyatirim.com.tr/tr-tr/analiz/hisse/Sayfalar/sirket-karti.aspx?hisse=KARTN",
+    "https://www.marketscreener.com/quote/stock/KARTONSAN-KARTON-SANAYI-V-64303364/company/",
+    "https://www.snsinsider.com/reports/carrageenan-market-2693",
+    "https://www.plastikturk.com/en/karmak-makina-kalip-sanayi-ve-ticaret-a-s/",
+    "https://www.mordorintelligence.com/industry-reports/global-carrageenan-market-industry"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ Japan",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.karmetal.net.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.net.tr/corporate",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ 日本",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.karmetal.net.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.net.tr/corporate",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ K.K.",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.karmetal.net.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html",
+    "https://www.karmetal.net.tr/corporate"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ 日本 導入",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.net.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.maktekfuari.com/en/brand/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.karmetal.net.tr/en/corporate"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://kar.ca/",
+    "https://www.karmetal.net.tr/",
+    "https://www.anthropic.com/news/opening-our-tokyo-office"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ Japan",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.karmetal.net.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.net.tr/corporate",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.com.tr/",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.net.tr/",
+    "https://www.maktekfuari.com/en/brand/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.karmetal.net.tr/corporate",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Baykar",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html",
+    "https://www.makinaturkiye.com/en/karmetal",
+    "https://www.emis.com/php/company-profile/TR/Kar-met_Metal_Endustri_Madd_Insaat_Makina_Tekstil_Ith_Ihr_San_Ve_Tic_Ltd_Sti_en_16392773.html",
+    "https://www.dnb.com/business-directory/company-profiles.kar_metal_sanayi_ve_ticaret_limited_sirketi.fe28636d7ffa2e3922f52d69d1d6b7ee.html",
+    "https://kimuretir.com/en/company/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.kap.org.tr/tr/kalem-karsilastirma"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://note.com/tag/我々は宇宙人",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/umakatsu_memo/n/nf543becd0385",
+    "https://note.com/myroom365/n/n4f96a3afbf13",
+    "https://note.com/takenoko_fund/n/nbe592c5b74e6",
+    "https://note.com/onigirrrrri/n/na3948ddfa024",
+    "https://note.com/utashima/n/ndccfa8b9514b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://x.com/karmetalsosyal",
+    "https://x.com/MatriksBilanco/status/2031396561582702617",
+    "https://jf.x.com/images/media-preview/2092432381387157995",
+    "https://x.com/karsainsmak",
+    "https://x.com/karmetalsosyal/status/1696144395693859323",
+    "https://x.com/MatriksBilanco/status/2053857905221201950",
+    "https://x.com/canmetalmakine"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/company/karmetaltechnologies",
+    "https://tr.linkedin.com/company/karmetal",
+    "https://www.linkedin.com/company/özen-metal",
+    "https://www.linkedin.com/company/karel-tr",
+    "https://www.linkedin.com/company/senfe-metal-maki̇ne-sanayi̇-ve-ti̇caret-anoni̇m-şi̇rketi̇",
+    "https://www.linkedin.com/company/metronmaki̇ne",
+    "https://tr.linkedin.com/in/kar-rulman-makine-sanayi-ve-ticaret-limited-şirketi-744698343"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/tsmglobal/",
+    "https://www.facebook.com/torkmakine/",
+    "https://www.facebook.com/karmetaltechnologies/",
+    "https://www.facebook.com/OnderMetalMakina/",
+    "https://www.facebook.com/netmakcomtr/",
+    "https://www.facebook.com/p/Al-kor-Makine-Kalıp-Sanayi-ve-Ticaret-Anonim-Şirketi-61552929140772/",
+    "https://www.facebook.com/kareltel/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ note 社長",
+   "results": [
+    "https://marmarabasin.com/sektorel/kar-metal-46inci-kurulus-yilini-yeni-yatirimlarla-taclandiriyor/183898",
+    "https://www.dnb.com/business-directory/company-profiles.kar_metal_sanayi_ve_ticaret_limited_sirketi.fe28636d7ffa2e3922f52d69d1d6b7ee.html",
+    "https://www.karmetal.net.tr/corporate",
+    "https://www.emis.com/php/company-profile/TR/Kar_Metal_Makine_AS_en_3393504.html",
+    "https://tr.linkedin.com/in/çetin-kar-22a66a192",
+    "https://tr.linkedin.com/company/karmetaltechnologies",
+    "https://marmarasektorel.com/kar-metal-46inci-kurulus-yilini-yeni-yatirimlarla-taclandiriyor/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ X 投稿",
+   "results": [
+    "https://www.karmetal.com.tr/",
+    "https://www.karmetal.com.tr/iletisim",
+    "https://www.karmetal.net.tr/corporate",
+    "https://www.karmetal.net.tr/konumlar",
+    "https://tr.linkedin.com/company/karmetaltechnologies",
+    "https://www.sahaistanbul.org.tr/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi",
+    "https://www.sahaistanbul.org.tr/en/firma/kar-metal-makine-sanayi-ve-ticaret-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

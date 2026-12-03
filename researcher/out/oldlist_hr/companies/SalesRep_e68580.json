@@ -1,0 +1,1546 @@
+{
+ "name": "SalesRep",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-03T02:53:26.272011+00:00",
+ "official_url": "https://salesrep.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "✗ ✓ ✓ ✓ ✓",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "label": "Contact Activities",
+    "value": "✓ ✓ ✓ ✓ ✓",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "label": "Mask Phone & Email i",
+    "value": "✗ ✗ ✗ ✓ ✓",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "SalesRep unifies every customer channel, CRM and AI provider in one team inbox.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Capture leads, automate conversations, broadcast campaigns and close deals faster —",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Every Channel. Every AI Provider. One Platform.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SalesRep unifies every conversation your customers start — WhatsApp chats, WhatsApp Calling, Instagram, email, voice and more — into a single inbox, then lets you plug in any AI model to answer, qualify and sell automatically. Run WhatsApp Marketing Campaigns, connect your store, your CRM and your tools, and let your AI SalesRep work across all of them.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "This is a real conversation handled entirely by SalesRep AI — no human involved. Your AI agent knows your product catalog, answers on WhatsApp and 18 other channels, picks up inbound WhatsApp Calls, and turns questions into quotes in seconds.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sends product offers with photos, prices and live stock in real time",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Re-engages past customers with WhatsApp marketing campaigns and broadcasts",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sells from any catalog: Meta Product Catalog, every e-commerce platform, your own database or custom JSON connectors",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Real conversation — handled 100% by SalesRep AI, from product question to quote.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy ready-made or custom AI Agents to answer FAQs, qualify leads, route enquiries, book appointments and handle support requests around the clock.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Deploy ready-made or custom AI Agents that qualify leads, answer FAQs, recommend products, book appointments and route conversations to the right team -- all across every messaging channel, 24/7.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Multimodal processing: text, images, audio and files",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reach customers wherever they are. SalesRep connects WhatsApp, Instagram, Facebook Messenger, TikTok, Telegram, SMS, Email and more into a single unified experience -- including WhatsApp Calling and WhatsApp marketing campaigns -- no more switching between apps.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "WhatsApp marketing campaigns with flows, templates and analytics",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Targeted broadcasts and promotions",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Product catalogs and in-chat payments",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Send targeted broadcasts and full WhatsApp marketing campaigns across WhatsApp, SMS, Facebook, Instagram, Telegram and Email. Share promotions, product updates and newsletters -- with message templates, flows, audience segments and campaign analytics -- directly to the channels your customers use most.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Multimodal processing",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Agents don't just text -- they send documents and images, process screenshots, audio and files for full context understanding.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "AI Agents collect data, update lifecycle stages, resolve support issues, recommend products, share images and trigger workflows automatically.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Orchestrate teams of micro-agents specialized in tasks like retrieval, routing, escalation and more for precision results at scale.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Proven results from businesses like yours",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how companies across industries use SalesRep — from WhatsApp Calling and WhatsApp marketing campaigns to AI agents — to accelerate sales, reduce response times and deliver exceptional customer experiences.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Thanks to SalesRep, we saw 3x more leads from ads, reduced response time and improved customer experience.\"",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How AirCharter.com cut their sales cycle by 60% with SalesRep's omnichannel inbox for private jet charter bookings",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Let AI Agents handle scheduling, answer service questions and manage follow-ups across WhatsApp, WhatsApp Calling, Instagram and more — and fill open slots with WhatsApp Marketing Campaigns so your team focuses on delivering great service.",
+    "url": "https://salesrep.com/service-booking",
+    "pass": 1
+   },
+   {
+    "quote": "Everything you need to grow your professional services business",
+    "url": "https://salesrep.com/service-booking",
+    "pass": 1
+   },
+   {
+    "quote": "Send automated quotes and follow-ups to keep prospects engaged and move them toward booking faster.",
+    "url": "https://salesrep.com/service-booking",
+    "pass": 1
+   },
+   {
+    "quote": "Join professional services businesses using SalesRep to convert more inquiries into booked appointments.",
+    "url": "https://salesrep.com/service-booking",
+    "pass": 1
+   },
+   {
+    "quote": "Pricing - Affordable Plans for Every Business | SalesRep - Omnichannel Customer Communication Platform",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Choose the plan that fits your team. Scale as you grow with flexible pricing based on Monthly Active Contacts.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "One subscription covers automation, customer messaging and marketing",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Free white-glove onboarding",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "E-commerce: Shopify, WooCommerce, PrestaShop",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Shopify, WooCommerce & PrestaShop Connectors",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Onboarding Program Promo",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Developer Tools: WordPress, Custom User Lookup",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "The complete suite: advanced security, AI marketing and full control.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "AI Video Studio & Avatars",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Website Builder & Content Pages",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing Center & Ad Management",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Project Management: Asana, Trello, ClickUp, Harvest, Basecamp",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Connect your store in minutes: Shopify, WooCommerce, PrestaShop, Magento, BigCommerce, OpenCart, Ecwid, Wix, Squarespace & WordPress — included in every plan, so order and customer data flow straight into your inbox.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "WhatsApp Marketing Campaigns",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "24/7 Priority Support",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "If you exceed your MAC limit, you can purchase on-demand MACs or upgrade to a higher contact tier. Your service will not be interrupted. We will notify you as you approach your limit so you can plan accordingly.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We accept all major credit cards (Visa, Mastercard, American Express) and support payments through Stripe. Enterprise customers can also arrange bank transfers or purchase orders. All transactions are securely processed.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, you can upgrade, downgrade or cancel your plan at any time. Upgrades take effect immediately with prorated billing. Downgrades and cancellations take effect at the end of your current billing period. There are no long-term contracts or cancellation fees.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Yes, volume discounts are available for Enterprise plans and high-volume users. Contact our sales team to discuss custom pricing tailored to your specific needs. Annual billing also provides up to 20% savings across all plans.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "WhatsApp Pricing Calculator 2026 - Estimate Your Meta Messaging Costs | SalesRep - Omnichannel Customer Communication Platform",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "WhatsApp Pricing Calculator 2026",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Estimate your monthly Meta messaging bill for any country — per-country Marketing, Utility, Authentication and Service rates, plus the 1,000 free service messages per number each month. Budget and run your WhatsApp Marketing Campaigns, and answer WhatsApp Calling, right inside SalesRep.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Monthly marketing template messages",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Conversations from click-to-WhatsApp ads (72 h)",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "2. The customer's country sets the price",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "The 24-hour window opens when a customer writes to you; the 72-hour window opens from click-to-WhatsApp ads. They follow different rules.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Click-to-WhatsApp ads and Facebook Page call-to-action buttons qualify; a wa.me link or a QR code alone does not.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "No volume discounts on service messages — tiered pricing applies only to utility and authentication categories.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "\"Marketing inside the 24-hour window becomes free.\"",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing templates are always billable, whatever window is open. Only conversations started from eligible click-to-WhatsApp entry points enjoy the 72-hour exception.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "all from a single platform trusted by 1,000+ businesses worldwide.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Redefining Customer Support Since 2002. Trusted by thousands of customers in more than 30 countries with 24/7/365 global support.",
+    "url": "https://salesrep.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "solution is backed by 24/7/365 global support, and trusted by thousands of customers in more than",
+    "url": "https://salesrep.com/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Customer Case Study - Customer Marketing Software | SlapFive",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Voice Advice: Customer Interview & Case Study Writing",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Study 2.0",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Text-based customer case study written in the 3rd person",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "3 month painful process just to create one case study",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "It’s time to reinvent the classic customer case study and produce customer proof that influences buyers",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Why? Buyers don’t want to read them. The classic customer case study rarely addresses the specific, nagging, questions, fears or doubts that buyers have. And they’re painful and expensive to produce.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Today’s customer case study is created opportunistically. Here’s how it happens in nearly every B2B company in the world:",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "The well-meaning marketer puts out a plea to the sales, services and support teams: “Please, do you have any customers who are willing to do a customer case study?” And of course, there’s always a million reasons why it’s not a good time to ask a customer to take on such a burden.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "The writer assimilates everything he heard, and writes a first draft of the customer case study that doesn’t contain any of the raw emotion or real “story” of the anguish, pain, and eventual success achieved by the customer, instead it is full of the company’s marketing-speak that reinforces the company’s generic benefit points and promises.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Another 3 weeks of back and forth, feedback from the client and edits by the writer, until the completely sanitized version of the customer case study is ready.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Then it’s formatted. And don’t even get me started on the format. Every customer case study in the world (prove me wrong, someone) follows the same format…It’s a 2-4 page PDF, following the “Challenge, Solution, Results” format with the obligatory “happy quote” in the sidebar.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "You’ve got the approval, and the customer case study is posted to the sales portal, and included in the next “marketing newsletter to sales”, and the PDF is published to the website.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "What’s the end result? A PDF customer case study that is so generic, high-level, and full of marketing-speak that it doesn’t help buyers.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "It’s not. The real reason the classic customer case study is not helpful is because buyers have specific questions, fears, and doubts (QFDs) that arise at every point in their journey. They need those QFDs answered before they have the trust to move forward to the next step, where another QFD arises. Now that QFD needs to be answered. And so on.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Factor 8 trains reps, managers, and leaders on B2B and B2C sales teams in software, telecom, logistics, healthcare, manufacturing, hospitality, and more. Every program is built from your team’s real calls, so the results show up where they count: pipeline, conversion, quota attainment, and retention. Here’s what that looks like for our clients.",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Technology",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Supply Distributor",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Safety Products Manufacturer",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Real Estate & Agencies",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, logo and colors",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, logo and colors",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White Label & Custom Branding",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "White Label Reseller Program - Start Your Own SaaS Business | SalesRep - Omnichannel Customer Communication Platform",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "White-label SalesRep for",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "White label SalesRep under your own brand. Offer AI-powered customer engagement, omnichannel messaging and automation to your clients — with your logo, your domain and your pricing.",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "100% White label",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your platform, your revenue",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Get priority onboarding, a dedicated account manager and technical support to help you grow your reseller business.",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Sign up as a reseller",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Apply for the reseller program and get approved. We'll set up your white label environment within 24 hours.",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Add your branding, connect your domain, set up your pricing plans and configure your preferred payment gateway.",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Join our reseller program and start offering AI-powered customer engagement under your own brand. No development needed.",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Customer Referral Programs",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Meta's 2026 WhatsApp Pricing Shake-Up: Token Billing Arrives, Free Service Replies End",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pass-through carrier & WhatsApp costs — no markup",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Join 1,000+ businesses using SalesRep to transform customer conversations into revenue.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pass-through carrier & WhatsApp costs — no markup",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "We accept all major credit cards (Visa, Mastercard, American Express) and support payments through Stripe. Enterprise customers can also arrange bank transfers or purchase orders. All transactions are securely processed.",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "Rates are Meta's indicative October 2026 figures per delivered message and can change at any time — always confirm against Meta's official rate card before budgeting. SalesRep passes Meta and carrier costs through at cost, with no markup.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "The allowance is 1,000 messages per phone number, per month. Numbers do not pool their allowances, and unused messages do not carry over.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Nothing on the messages: Meta and carrier costs are passed through at cost, with no markup. You pay your SalesRep plan — based on active contacts — and Meta's fees separately, each fully itemized.",
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "pass": 1
+   },
+   {
+    "quote": "Your brand, your platform, your revenue",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "Onboard your clients, create their sub-accounts and start generating recurring revenue from day one.",
+    "url": "https://salesrep.com/resellers",
+    "pass": 1
+   },
+   {
+    "quote": "A big portion of Moroccan customer messages arrive as voice notes in Darija. Pushing raw audio through a generic AI pipeline inflates tokens and still misunderstands the dialect.",
+    "url": "https://salesrep.com/blog/whatsapp-ai-pricing-changes-2026",
+    "pass": 1
+   },
+   {
+    "quote": "SalesRep passes carrier and WhatsApp costs through at cost with no markup, and plans are based on active contacts — so your bill scales with real usage, not your team size. Start a free 21-day trial and see your projected costs in the dashboard before you commit.",
+    "url": "https://salesrep.com/blog/whatsapp-business-api-pricing-morocco",
+    "pass": 1
+   },
+   {
+    "quote": "Revenue Influence & Analytics",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "2-4 page long-form narratives",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Our client saw an increase in quota attainment and revenue shortly after training was launched.",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Custom manager training for this HR software company led to major revenue growth.",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Rep and manager training improved performance, exceeded KPIs, and unlocked new revenue.",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "After training was implemented, conversions improved and revenue increased exponentially.",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Stronger sales culture and training drove new account growth and revenue gains.",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "New hire training cut turnover and quickly boosted revenue.",
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Companies with revenue over 50M",
+    "url": "https://getlatka.com/companies/salesrepgpt.ai",
+    "pass": 3
+   },
+   {
+    "quote": "Large teams with 100+ employees",
+    "url": "https://getlatka.com/companies/salesrepgpt.ai",
+    "pass": 3
+   },
+   {
+    "quote": "But to give you the conclusion first, I was able to reach the point of producing national-class results while still carrying that area handicap. Today, I will break down that story as primary information along with the numbers.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "SalesRep unifies every conversation your customers start — WhatsApp chats, WhatsApp Calling, Instagram, email, voice and more — into a single inbox, then lets you plug in any AI model to answer, qualify and sell automatically. Run WhatsApp Marketing Campaigns, connect your store, your CRM and your tools, and let your AI SalesRep work across all of them.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Unify contacts from voice calls, WhatsApp Calling, email, WhatsApp, TikTok, Facebook Messenger, Instagram and more. Every conversation in one thread, every customer in one place.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Chats, calls and emails in one thread",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SalesRep unifies WhatsApp, SMS, Facebook, Instagram, Telegram, TikTok, WeChat, MS Teams, Slack, Email and Voice into a single team inbox. Inbound WhatsApp Calls are answered right inside SalesRep and recorded and transcribed to the customer's timeline. No more silos or juggling multiple platforms; just one reliable record for every customer, no matter the channel.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Reach customers wherever they are. SalesRep connects WhatsApp, Instagram, Facebook Messenger, TikTok, Telegram, SMS, Email and more into a single unified experience -- including WhatsApp Calling and WhatsApp marketing campaigns -- no more switching between apps.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Send targeted broadcasts and full WhatsApp marketing campaigns across WhatsApp, SMS, Facebook, Instagram, Telegram and Email. Share promotions, product updates and newsletters -- with message templates, flows, audience segments and campaign analytics -- directly to the channels your customers use most.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How Maroc Ventes eCommerce handles customer support and sales across WhatsApp, email and live chat from one SalesRep inbox",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "You get full access free for 21 days — no credit card required. Our team helps you connect your channels and launch your first automations, and if you need more time, just contact us and we'll extend your evaluation.",
+    "url": "https://salesrep.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Handle inquiries via voice, chat and email in one unified inbox so nothing falls through the cracks.",
+    "url": "https://salesrep.com/service-booking",
+    "pass": 1
+   },
+   {
+    "quote": "WhatsApp, Instagram, Facebook Messenger, TikTok, Telegram, WeChat, Viber, Line, Discord, X (Twitter), Apple Messages for Business, Slack, MS Teams, Email, SMS & Live Chat",
+    "url": "https://salesrep.com/pricing",
+    "pass": 1
+   },
+   {
+    "quote": "So then the stream of emails starts, trying to coordinate a time for the marketer to talk to the customer to make sure they are on board and can get all the legal and PR approvals.",
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "株式会社Sales Rep【公式】｜経営・営業コンサルタント",
+    "url": "https://sales-rep.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都文京区本郷4-16-6",
+    "url": "https://sales-rep.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Repってどんな会社？代表・花島に聞いてみました！ | 株式会社Sales Rep",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "こうした姿勢を徹底しているからこそ、成果報酬型でありながらも、一般的な営業代理店と比較して高い成果を生み出しています",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "市場調査を行うなかで、AI産業の急速な拡大の背景に、日本が抱えている根本的な課題として「GPU不足」「AIインフラ不足」が存在していることが分かりました",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "現在日本では、推論サーバーを運用する企業が少なく、海外のAIモデルの直接利用やAPIでの開発など、外資系企業の推論環境利用に多くの企業がアクセスしています",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "「お客様の課題を解決するだけではなく、日本の国際競争力向上にも貢献できる企業でありたい",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "営業という仕事を通じて、お客様の企業成長だけでなく、日本社会の発展にも貢献できる存在であり続けたい",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Sales Repでは一緒に働く仲間を募集しています",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Sales Repさんにいいねを伝えよう",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Sales Repさんや会社があなたに興味を持つかも",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "『株式会社Sales Rep』 THE GOLD ONLINE フェス 2026 SUMMER 〜出展社ブース紹介 | ゴールドオンライン",
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Sales Repは、「社会を革新するプロダクトで経営戦略をアップデートする」をミッションに、営業戦略・実行、AI・データ活用、税務戦略構築を通じて、企業の持続的な成長を支援しています",
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "pass": 3
+   },
+   {
+    "quote": "今、日本のAI産業は「静かなる危機」に瀕しています",
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "pass": 3
+   },
+   {
+    "quote": "この状況が続いた場合、日本のAIサービス産業において海外事業者への依存が高まる可能性が指摘されており、推論基盤の整備は重要な課題の一つと考えられています",
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "pass": 3
+   },
+   {
+    "quote": "皆様の事業投資は、日本のAI開発の最前線を支えるという大きな社会的意義を持つと同時に、経済的リターンが期待される事業投資です",
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Sales Repの提案する取り組みは、AI時代に注目されるGPUサーバーを活用し、税制優遇制度と事業投資の両面から検討できる点が特徴です",
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "pass": 3
+   },
+   {
+    "quote": "HOME | 株式会社Sales Rep【公式】",
+    "url": "https://sales-rep.info/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Sales Repの企業情報｜GPUサーバー決算対策商品の代理店募集｜代理店本舗",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "代理店募集、販売代理店募集など副業・起業や独立、開業で商材を探す資料請求サイト",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "紹介代理店、紹介営業",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Sales Repが代理店本舗に掲載している代理店募集は、現在1件です",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Sales Repの代理店募集（1件）",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "法人向けGPUサーバー決算対策商品の代理店募集",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "※SalesRepは本商材の販売代理店です",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "本ページでは販売代理店として商材をご紹介しております",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "事業運営・提供主体はデジタルダイナミック株式会社を中心とする事業スキームです",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "東京都文京区本郷4丁目16-6",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "デジタルダイナミック株式会社を中心とする事業スキーム",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社Sales Repの働き方とストーリー - Wantedly",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "国内外のVIPをもてなしたホテルマン時代から、人材業界、EC物流コンサルティングを経て、現在は株式会社Sales Repで営業組織の土台づくりを担う──",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "お客様に適切なご提案を行うためには、まず私たち自身や代理店の皆様が商品や市場について正しく理解していることが重要です",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "そのためSales Repでは、定期的に代理店向けの勉強会・情報共有セミナーを開催しています",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "先日も代理店向けセミナーを実施し、・GPUサーバー事業の市場背景・現在のAI業界の動向・お客様へのご提案方法などについて、実際の事例も交えながらお話しさせていただきました",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "また今回は、GPU・AI分野で多数の実績を持つ株式会社マクニカのご担当者様にもご参加いただき...",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "大手都市銀行から株式会社Sales Repに転職し、トップセールスとして活躍される飯島さんに、同社の営業職の魅力、独自の組織文化、そして日本の未来を変える挑戦についてお話を伺いました！金融のプロフェッショナルが、Sales Repに飛び込んだ理由――これまでのキャリアについて教えてください",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "日本セールスレップ協会公式サイト | 日本セールスレップ協会",
+    "url": "https://www.jrep.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本セールスレップ協会（ＪＳＲＡ）は、営業研修、営業試験により、営業コンサルティングなどの能力開発を行っている団体です",
+    "url": "https://www.jrep.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本セールスレップ協会のパンフレットが新しくなりました",
+    "url": "https://www.jrep.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Salesrep Association",
+    "url": "https://www.jrep.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "I myself was working in recruitment advertising sales in Hokkaido, the 'area furthest from headquarters.' Even if people didn't say it out loud, there was honestly an atmosphere that 'Hokkaido has a small market, so you can't beat your peers in Tokyo or Osaka.' There was a time when I thought that way myself somewhere deep down.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When I was first assigned to the Hokkaido area, I tried to create numbers only with 'individual sales skills.' However, compared to major cities in Honshu, Hokkaido has a smaller absolute number of markets, and it was clear that even if I competed with my peers in Tokyo with the same approach, I would be structurally disadvantaged due to the difference in the population.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "株式会社 Sales Rep 【公式】｜経営・営業コンサルタント — 株式会社 Sales Rep 【公式】｜経営・営業コンサルタント sales-rep.co.jp https://sales-rep.co.jp",
+    "url": "https://sales-rep.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Sales Rep ってどんな会社？代表・花島に聞いてみました！ — Sales Rep ってどんな会社？代表・花島に聞いてみました！ Wantedly https://www.wantedly.com > ... > ストーリー",
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "pass": 3
+   },
+   {
+    "quote": "『株式会社 Sales Rep 』 THE GOLD ONLINE フェス 2026 ... — 『株式会社 Sales Rep 』 THE GOLD ONLINE フェス 2026 ... ゴールドオンライン https://gentosha-go.com > ... > THE GOLD ONLINE フェス",
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "pass": 3
+   },
+   {
+    "quote": "HOME | 株式会社 Sales Rep 【公式】 — HOME | 株式会社 Sales Rep 【公式】 sales-rep.info https://sales-rep.info",
+    "url": "https://sales-rep.info/",
+    "pass": 3
+   },
+   {
+    "quote": "BID Japan District 3, Instrument Sales Rep （機器セールス） — BID Japan District 3, Instrument Sales Rep （機器セールス） Thermo Fisher Scientific https://jobs.thermofisher.com > global > job",
+    "url": "https://jobs.thermofisher.com/global/en/job/R-01356479/BID-Japan-District-3-Instrument-Sales-Rep%EF%BC%88%E6%A9%9F%E5%99%A8%E3%82%BB%E3%83%BC%E3%83%AB%E3%82%B9%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Sales Rep の企業情報 - 代理店本舗 — 株式会社 Sales Rep の企業情報 - 代理店本舗 代理店本舗 https://dairitenboshu.com > 企業一覧",
+    "url": "https://dairitenboshu.com/company/1868",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 Sales Rep の働き方とストーリー - Wantedly — 株式会社 Sales Rep の働き方とストーリー - Wantedly Wantedly https://www.wantedly.com > ... > 株式会社Sales Rep",
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "pass": 3
+   },
+   {
+    "quote": "「 sales rep 」の意味・使い方・表現 - 英辞郎 on the WEB — 「 sales rep 」の意味・使い方・表現 - 英辞郎 on the WEB 英辞郎 https://eow.alc.co.jp > search",
+    "url": "https://eow.alc.co.jp/search?q=sales+rep",
+    "pass": 3
+   },
+   {
+    "quote": "私たちについて | 株式会社 Sales Rep 【公式】｜経営・営業 ... — 私たちについて | 株式会社 Sales Rep 【公式】｜経営・営業 ... sales-rep.co.jp https://sales-rep.co.jp > about",
+    "url": "https://sales-rep.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "SALESrep .JP | セールスの課題解決 — SALESrep .JP | セールスの課題解決 salesrep.jp https://salesrep.jp",
+    "url": "https://salesrep.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SalesRep.ai 2026 Company Profile: Valuation, Funding ...founded – Overview – Funding, Revenue & Growth – 2026ScaleRep Revenue, Funding & Valuation - prospeo.iosalesrep GPT Revenue, Valuation & Funding (2026)SalesRep - Crunchbase Company Profile & FundingSalesRep Funding History, Valuation and Investors - aVentureHow SalesRep.ai hit $550K revenue with a 5 person team in 2025. — Information on valua",
+    "url": "https://pitchbook.com/profiles/company/221684-32",
+    "pass": 3
+   },
+   {
+    "quote": "salesrep GPT Revenue, Valuation & Funding (2026) — salesrep GPT SaaS company profile on GetLatka — revenue, ARR, valuation, funding rounds, customers, team size, and growth.. HQ: Denmark.",
+    "url": "https://getlatka.com/companies/salesrepgpt.ai",
+    "pass": 3
+   },
+   {
+    "quote": "SalesRep - Crunchbase Company Profile & FundingSalesRep Funding History, Valuation and Investors - aVentureHow SalesRep.ai hit $550K revenue with a 5 person team in 2025. — SalesRep is the Provider of customer engagement software designed to help companies follow up with their leads 10x more effective. Funding rounds, valuation history, and investor coverage across 1 investors for SalesRep. SalesR",
+    "url": "https://www.crunchbase.com/organization/salesrep",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Salesrep.ca (@salesrepca) / Posts / X Salesrep.ca (@salesrepca) - Posts - Sales jobs for B2B and B2C sales representatives in Canada. Hundreds of Canadian sales job listings ... | X (formerly Twitter)",
+    "url": "https://x.com/salesrepca",
+    "pass": 3
+   },
+   {
+    "quote": "\"#salesrep\" - Results on X | Live Posts & Updates Results for \"#salesrep\" on X (Twitter). Find the latest posts, discussions, and updates about #salesrep. 20 results found.",
+    "url": "https://x.com/hashtag/salesrep",
+    "pass": 3
+   },
+   {
+    "quote": "SalesRep-CRM (@salesrep_crm) / Posts / X salesrep_crm Joined: Jul 31, 2017 1 6 2 SalesRep-CRMsalesrep_crm Jul 31 New version of Salesrep-CRM is out! play.google.com/store/apps/det… #salesrep -crm 💬0 🔄0 🤍1 0 📎",
+    "url": "https://x.com/salesrep_crm",
+    "pass": 3
+   },
+   {
+    "quote": "#MedSalesRep - Search / X See posts about #MedSalesRep on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/MedSalesRep",
+    "pass": 3
+   },
+   {
+    "quote": "SalesRep-CRM (@salesrep_crm) / Posts / X - x.com salesrep_crm Joined: Jul 31, 2017 1 6 2 SalesRep-CRMsalesrep_crm Jul 31 New version of Salesrep-CRM is out! play.google.com/store/apps/det… #salesrep -crm 💬0 🔄0 🤍1 0 📎",
+    "url": "https://x.com/salesrep_crm",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SalesRep | LinkedIn SalesRep | MAM SalesRep is a feature-rich tablet app that empowers your field-based sales representatives to strengthen customer relationships and improve productivity. It communicates directly with your MAM business management (MAM BMS) solution Autopart via WiFi or 3G/4G, enabling your staff to access account information, customer notes and transaction history. They can check",
+    "url": "https://ph.linkedin.com/products/mam-software-salesrep/",
+    "pass": 3
+   },
+   {
+    "quote": "Salesrep.ca - LinkedIn Salesrep.ca | 47 followers on LinkedIn. Dedicated sales and business development job site for specific skill set, expert advice, and exciting career paths. | Since 2004, Salesrep.ca has specialized in publishing jobs in sales and business development. A member of the Jobs.ca Canadian network of specialized websites, Salesrep.ca posts hundreds of job offers across the country",
+    "url": "https://ca.linkedin.com/company/salesrep.ca",
+    "pass": 3
+   },
+   {
+    "quote": "SalesReps - LinkedIn SalesReps | 109 ακόλουθοι στο LinkedIn. SalesReps is a Greek company with the purpose of representing Food & Beverage companies for the Greek and International markets. Our company is focused on sourcing companies that are distinguished for producing tasteful and highly nutritional products. SalesReps is pinpointing specific retailers,wholesalers,distributors and buyers from .",
+    "url": "https://gr.linkedin.com/company/salesreps",
+    "pass": 3
+   },
+   {
+    "quote": "SalesRep - LinkedIn SalesRep | 47 abonnés sur LinkedIn. Votre Agent Commercial Externalisé | SalesRep accompagne les start-ups, PME et SaaS dans leur développement commercial B2B. Dans un environnement de plus en plus concurrentiel, où la prospection est à la fois chronophage et complexe, SalesRep aide les équipes dirigeantes et commerciales à générer des opportunités qualifiées de manière réguliè",
+    "url": "https://fr.linkedin.com/company/salesrep-france",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Salesrep - FacebookTOP REP Sales Training | Kettering OH - FacebookGuazi Used Cars: Facebook ads case study | Meta for BusinessFind Sales Rep Now - FacebookSalesRep.Academy - FacebookSalesrep - FacebookAutomotive Salesrep - Facebook Salesrep. 1,678 followers · 1 talking about this. Hiszünk az általunk forgalmazott termékek minőségében, és a hozzáadott értékeikben. Kiemelten szem előtt tartjuk a kö",
+    "url": "https://www.facebook.com/Salesrepkft/",
+    "pass": 3
+   },
+   {
+    "quote": "TOP REP Sales Training | Kettering OH - FacebookGuazi Used Cars: Facebook ads case study | Meta for BusinessFind Sales Rep Now - FacebookSalesRep.Academy - FacebookSalesrep - FacebookAutomotive Salesrep - Facebook TOP REP Sales Training. 61,867 followers · 81 talking about this. Top Rep is the premier sales training for home improvement contractors, with events held nationwide. Top Rep Myrtle Beac",
+    "url": "https://www.facebook.com/topreptraining/",
+    "pass": 3
+   },
+   {
+    "quote": "Find Sales Rep Now - Facebook Nov 9, 2026 · Find Sales Rep Now. 317 followers. The directory built to get independent sales reps found. Buyers and growing companies discover real reps by location and product — no algorithm, no middleman.",
+    "url": "https://www.facebook.com/FindSalesRepNOW/",
+    "pass": 3
+   },
+   {
+    "quote": "SalesRep.Academy - Facebook Mar 4, 2026 · SalesRep.Academy. 21 likes. Helping Sales People In The Vacation Club Industry, Find Your Winning Presentation, Learn and Connect With Top Producers",
+    "url": "https://www.facebook.com/SalesRep.Academy/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "How a Local Sales Rep Created the 'Model' to Become Number ... Sep 8, 2026 · How a Local Sales Rep Created the 'Model' to Become Number One in a 3 Trillion Yen Company: 3 Steps from Semi-MVP to National Q-MVP to Company-wide Knowledge Selection 3 北の社長 2026年9月8日 19:18",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "How a Local Sales Rep Created the 'Model' to Become Number One in a 3 Trillion Yen Company: 3 Steps from Semi-MVP to National Q-MVP to Company-wide Knowledge Selection｜北の社長",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How a Local Sales Rep Created the 'Model' to Become Number One in a 3 Trillion Yen Company: 3 Steps from Semi-MVP to National Q-MVP to Company-wide Knowledge Selection",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "'I can't compete with big companies,' or 'If I'm at a big company, I'm just a cog in the machine'—I think there are actually quite a few people who think this way and aren't giving their all in their current environment.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I myself was working in recruitment advertising sales in Hokkaido, the 'area furthest from headquarters.' Even if people didn't say it out loud, there was honestly an atmosphere that 'Hokkaido has a small market, so you can't beat your peers in Tokyo or Osaka.' There was a time when I thought that way myself somewhere deep down.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "But to give you the conclusion first, I was able to reach the point of producing national-class results while still carrying that area handicap. Today, I will break down that story as primary information along with the numbers.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First, let me talk about a sense of crisis and hope.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Let's start with the sense of crisis. Making excuses like 'the area is small' or 'the company is so big that my individual power is just a rounding error' is actually the most comfortable excuse for the person making it. Honestly, there were many times when I almost escaped into those excuses myself.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "But there is also hope. In large corporate sales organizations, there are actually more workplaces where the 'model' has not been verbalized. It relies on individual sense and grit, and the 'winning pattern' is not shared in anyone's head. That is precisely why I feel that even a local sales representative has room to step into the ring if they can create a model.",
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://salesrep.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.com/service-booking",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.com/pricing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.com/whatsapp-pricing-calculator",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.com/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.com/blog/whatsapp-ai-pricing-changes-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.com/blog/whatsapp-business-api-pricing-morocco",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sales-rep.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gentosha-go.com/articles/-/79191",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sales-rep.info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sales-rep.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/company/1868",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wantedly.com/companies/company_1530053/stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eow.alc.co.jp/search?q=sales+rep",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sales-rep.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sales-rep.info/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://salesrep.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jrep.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.slapfive.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/customer-stories/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://factor8.com/sales-training-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://inspeerity.com/blog/after-sales-service-in-manufacturing-a-porsche-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.salesforce.com/pdx/s/learn/article/salesforce-partner-program-overview-MC5ULFJBAXXJACJH7WACWT7UQ2EI?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/221684-32",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/scalerep-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/salesrepgpt.ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/salesrepca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/salesrep",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/salesrep_crm",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/MedSalesRep",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/products/mam-software-salesrep/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/salesrep.ca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gr.linkedin.com/company/salesreps",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr.linkedin.com/company/salesrep-france",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Salesrepkft/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/topreptraining/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FindSalesRepNOW/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SalesRep.Academy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/salesrepca",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/salesrep_crm",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SalesRep 日本 導入",
+   "results": [
+    "https://sales-rep.co.jp/",
+    "https://www.wantedly.com/companies/company_1530053/post_articles/1076571",
+    "https://gentosha-go.com/articles/-/79191",
+    "https://sales-rep.info/",
+    "https://jobs.thermofisher.com/global/en/job/R-01356479/BID-Japan-District-3-Instrument-Sales-Rep%EF%BC%88%E6%A9%9F%E5%99%A8%E3%82%BB%E3%83%BC%E3%83%AB%E3%82%B9%EF%BC%89",
+    "https://zoll.wd5.myworkdayjobs.com/ja-JP/ZOLLMedicalCorp/job/-LifeVest-Sales-Rep-_R20212",
+    "https://prtimes.jp/main/html/rd/p/000000003.000159304.html",
+    "https://www.jrep.jp/",
+    "https://mil.movie/sales-rep/",
+    "https://aitrovex.com/ja/tool/salesrep"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SalesRep 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://sales-rep.co.jp/",
+    "https://dairitenboshu.com/company/1868",
+    "https://www.wantedly.com/companies/company_1530053/stories",
+    "https://eow.alc.co.jp/search?q=sales+rep",
+    "https://sales-rep.co.jp/about/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/159304",
+    "https://www.kwbs-jp.com/sales-rep-business/",
+    "https://x.com/nadegata55/status/1919009139050873292",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SalesRep Japan",
+   "results": [
+    "https://sales-rep.co.jp/",
+    "https://sales-rep.info/",
+    "https://salesrep.jp/",
+    "https://www.jrep.jp/",
+    "https://www.e-rep.jp/",
+    "https://www.wantedly.com/companies/company_1530053",
+    "https://sales-rep.co.jp/company/",
+    "https://prtimes.jp/main/html/searchrlp/company_id/159304",
+    "https://career.shachomeshi.com/company/CBPs0oZDOR",
+    "https://jp.linkedin.com/jobs/sales-representative-japan-jobs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SalesRep manufacturing customer case study",
+   "results": [
+    "https://www.slapfive.com/customer-case-studies",
+    "https://www.salesforce.com/customer-stories/",
+    "https://factor8.com/sales-training-case-studies/",
+    "https://inspeerity.com/blog/after-sales-service-in-manufacturing-a-porsche-case-study/",
+    "https://digitalj2.com/2026/02/17/how-a-manufacturing-leader-built-a-direct-revenue-engine-using-hubspot-case-study/",
+    "https://www.siro.ai/customers",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://663810.fs1.hubspotusercontent-na1.net/hubfs/663810/2022%20-%20CLEVR%20Success%20Stories%20EBooks/CLEVR%20Success%20Stories%20-%20Manufacturing%20-%20ENG.pdf",
+    "https://www.pf1.ai/blogs/case-study-examples",
+    "https://salesxceleration.com/case-study/manufacturing/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SalesRep white label OR reseller OR partner program",
+   "results": [
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://partner.vw.com/",
+    "https://partners.salesforce.com/pdx/s/learn/article/salesforce-partner-program-overview-MC5ULFJBAXXJACJH7WACWT7UQ2EI?language=en_US",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SalesRep founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/221684-32",
+    "https://compworth.com/company/founded",
+    "https://prospeo.io/c/scalerep-revenue",
+    "https://getlatka.com/companies/salesrepgpt.ai",
+    "https://www.crunchbase.com/organization/salesrep",
+    "https://aventure.vc/companies/salesrep-newport-beach-ca-us/fundraising",
+    "https://getlatka.com/companies/salesrep.ai/funding"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SalesRep",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SalesRep",
+   "results": [
+    "https://x.com/salesrepca",
+    "https://x.com/hashtag/salesrep",
+    "https://x.com/salesrep_crm",
+    "https://x.com/hashtag/MedSalesRep",
+    "https://x.com/m1_salesrep",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SalesRep",
+   "results": [
+    "https://ph.linkedin.com/products/mam-software-salesrep/",
+    "https://ca.linkedin.com/company/salesrep.ca",
+    "https://gr.linkedin.com/company/salesreps",
+    "https://fr.linkedin.com/company/salesrep-france",
+    "https://br.linkedin.com/company/salesrep-br",
+    "https://www.linkedin.com/jobs/sales-rep-jobs",
+    "https://www.linkedin.com/jobs/sales-representative-jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SalesRep",
+   "results": [
+    "https://www.facebook.com/Salesrepkft/",
+    "https://www.facebook.com/topreptraining/",
+    "https://www.facebook.com/FindSalesRepNOW/",
+    "https://www.facebook.com/SalesRep.Academy/",
+    "https://www.facebook.com/Salesrep.br/",
+    "https://www.facebook.com/AutomotiveSalesRep/",
+    "https://business.facebook.com/business/success/guazi-used-cars-bm-success-story/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SalesRep note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/masuda_advalue/n/nbe91e5997a2f?hl=en",
+    "https://www.tokyo-cci.or.jp/shachonet/profile/2543.html",
+    "https://prtimes.jp/main/html/rd/p/000000004.000159304.html",
+    "https://sales-rep.co.jp/company/officer/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SalesRep X 投稿",
+   "results": [
+    "https://x.com/salesrepca",
+    "https://x.com/salesrep_crm",
+    "https://salesrep.com/",
+    "https://sr.salesrep.com/adminaccount/login",
+    "https://sales-rep.info/",
+    "https://addness.co.jp/media/x-publishing-post/",
+    "https://zhuanlan.zhihu.com/p/2101573484107380346"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部39頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式8頁／PDF・画像0件／外部39頁・検索12回）"
+ }
+}
