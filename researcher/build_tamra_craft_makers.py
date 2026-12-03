@@ -272,8 +272,11 @@ def _summarize() -> int:
 
 
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-EXPORT_COLS = ["会社名（製造）", "販売会社名（別会社なら）", "ブランド名", "所在地", "公式URL", "EC・ショップURL", "製品名と日本の定価（税込）", "販路",
-               "英語サイトの有無", "海外販売・海外代理店の有無", "メールアドレス", "一次情報の出典URL", "判定", "要確認の理由", "確認の回数と見た件数"]
+EXPORT_COLS = ["会社名（製造）", "販売会社名（別会社なら）", "ブランド名", "代表製品と日本の定価（税込）", "所在地", "都府県", "公式URL", "EC・ショップURL",
+               "問い合わせメール", "創業年", "株主構成", "従業員数", "販路",
+               "英語の公式サイト", "海外向けEC", "海外クラファン実績", "海外代理店・海外展示会", "世界判定", "世界判定の根拠URL",
+               "一次情報の出典URL", "判定", "要確認の理由", "確認の回数と見た件数"]
+WORLD_KEYS = [("英語の公式サイト", "英語サイト"), ("海外向けEC", "海外向けEC"), ("海外クラファン実績", "海外クラファン"), ("海外代理店・海外展示会", "海外代理店・展示会")]
 
 
 def _first(rec: dict, section: str, key: str) -> dict:
@@ -323,11 +326,17 @@ def _export() -> int:
         quotes_brand = _quotes(rec, "ブランド・自社製品")
         quotes_price = _quotes(rec, "製品名と価格", 4)
         quotes_route = _quotes(rec, "販路", 4)
-        quotes_en = _quotes(rec, "英語サイト", 2)
-        quotes_ov = _quotes(rec, "海外販売", 3)
         mails = sorted({m for q in _quotes(rec, "連絡先", 25) for m in EMAIL.findall(q.get("quote", ""))})
         shop = next((q["url"] for q in quotes_route if re.search(r"shop|store|ec|stores\.jp|base\.shop|thebase|shopify", q["url"], re.I)), "")
         official = rec.get("official_url", "")
+        world, world_urls = {}, []
+        for col, key in WORLD_KEYS:
+            qs = _quotes(rec, key, 3)
+            world[col] = ("あり（" + qs[0]["quote"][:50] + "）") if qs else none.replace("記載なし", "なし")
+            world_urls += [q["url"] for q in qs]
+        has_world = any(v.startswith("あり") for v in world.values())
+        unchecked = n_pass < 3 and not has_world
+        wj = "あり" if has_world else ("未確認" if unchecked else "なし")
         reasons = []
         if not loc:
             reasons.append("所在地の引用なし")
@@ -337,25 +346,36 @@ def _export() -> int:
             reasons.append(f"公式URLは検索で推定（{rec.get('identified_by')}）。同名の別会社でないか法人番号・所在地・代表者で照合が必要")
         if not mails:
             reasons.append("メール記載なし" if n_pass >= 3 else "メール未確認")
-        verdict = "要確認" if reasons else "確認済み"
         rows.append({
             "会社名（製造）": rec.get("name", ""), "販売会社名（別会社なら）": seller.get("value", "") or none,
             "ブランド名": "; ".join(q["quote"][:60] for q in quotes_brand[:1]) or none,
-            "所在地": loc.get("value", "") or none, "公式URL": official,
-            "EC・ショップURL": shop or none,
-            "製品名と日本の定価（税込）": " / ".join(q["quote"][:80] for q in quotes_price[:2]) or none,
+            "代表製品と日本の定価（税込）": " / ".join(q["quote"][:80] for q in quotes_price[:2]) or none,
+            "所在地": loc.get("value", "") or none, "都府県": _region_of(loc.get("value", "")) or "不明",
+            "公式URL": official, "EC・ショップURL": shop or none, "問い合わせメール": "; ".join(mails) or none,
+            "創業年": _first(rec, "profile", "創業年").get("value", "") or none,
+            "株主構成": _first(rec, "profile", "株主構成").get("value", "") or none,
+            "従業員数": _first(rec, "profile", "従業員数").get("value", "") or none,
             "販路": " / ".join(q["quote"][:60] for q in quotes_route[:2]) or none,
-            "英語サイトの有無": ("あり: " + quotes_en[0]["url"]) if quotes_en else none,
-            "海外販売・海外代理店の有無": ("海外販路あり: " + quotes_ov[0]["quote"][:80]) if quotes_ov else none,
-            "メールアドレス": "; ".join(mails) or none,
+            **world, "世界判定": wj, "世界判定の根拠URL": " ".join(dict.fromkeys(world_urls)),
             "一次情報の出典URL": " ".join(dict.fromkeys(q["url"] for q in quotes_brand + quotes_price + quotes_route)),
-            "判定": verdict, "要確認の理由": " / ".join(reasons), "確認の回数と見た件数": f"{n_pass}回・{n_seen}件",
+            "判定": "要確認" if reasons else "確認済み", "要確認の理由": " / ".join(reasons), "確認の回数と見た件数": f"{n_pass}回・{n_seen}件",
         })
     OUT.mkdir(parents=True, exist_ok=True)
-    with MAKERS.open("w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=EXPORT_COLS)
-        w.writeheader()
-        w.writerows(rows)
+    honmei = [r for r in rows if r["世界判定"] != "あり"]   # 本命（世界なし。未確認も本命側に残し、判定列で分かる）
+    world = [r for r in rows if r["世界判定"] == "あり"]     # 既に世界あり（消さない）
+    for path, rs in ((OUT / "makers_honmei.csv", honmei), (OUT / "makers_world.csv", world), (MAKERS, rows)):
+        with path.open("w", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=EXPORT_COLS)
+            w.writeheader()
+            w.writerows(rs)
+    from collections import Counter
+    cnt = Counter((r["都府県"], r["世界判定"]) for r in rows)
+    lines = ["# 件数（都府県別 × 世界判定）", "", "| 都府県 | なし | 未確認 | あり | 計 |", "|---|---|---|---|---|"]
+    for reg in list(REGIONS) + ["不明"]:
+        a, b2, c = cnt[(reg, "なし")], cnt[(reg, "未確認")], cnt[(reg, "あり")]
+        lines.append(f"| {reg} | {a} | {b2} | {c} | {a + b2 + c} |")
+    lines.append(f"| 計 | {sum(v for (_, k2), v in cnt.items() if k2 == 'なし')} | {sum(v for (_, k2), v in cnt.items() if k2 == '未確認')} | {sum(v for (_, k2), v in cnt.items() if k2 == 'あり')} | {len(rows)} |")
+    (OUT / "counts.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"makers.csv: {len(rows)}", flush=True)
     return 0
 

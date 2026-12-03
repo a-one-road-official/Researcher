@@ -9,15 +9,19 @@ profile_keys:
   所在地: [所在地, 本社, 住所, 工場, 本社所在地]
   事業内容: [事業内容, 事業概要, 業務内容, 加工, 製造品目]
   代表者: [代表者, 代表取締役, 社長, 代表]
-  設立: [設立, 創業, 創立]
+  創業年: [創業, 設立, 創立]
+  株主構成: [株主, 出資, 資本金]
+  従業員数: [従業員, 社員数, 従業者]
   販売会社: [販売会社, 運営会社, 販売元, 発売元, 運営, 販売者]
 
 evidence:
   ブランド・自社製品: [自社ブランド, 自社製品, オリジナルブランド, ファクトリーブランド, 産地ブランド, ライフスタイルブランド, 脱下請け, 下請けから, OEM, ブランド, 新ブランド]
   製品名と価格: [円（税込）, 円(税込), 税込, 税抜, 価格, ￥, 円]
   販路: [公式EC, オンラインストア, オンラインショップ, ショップ, 通販, 取扱店, 取り扱い, ホテル, 催事, 百貨店, 展示会, Makuake, CAMPFIRE, GREEN FUNDING, クラウドファンディング, ふるさと納税, 楽天, Amazon, Yahoo!ショッピング]
-  英語サイト: [English, ENGLISH, EN, 英語, Global, global, International, en/]
-  海外販売: [海外, 輸出, 海外販売, 海外展開, 海外代理店, Distributor, distributor, Worldwide, worldwide shipping, International shipping, 海外発送, Global Kitchen Japan]
+  英語サイト: [English, ENGLISH, "/en/", "/en", EN, 英語, Global, International]
+  海外向けEC: [Shopify, Amazon.com, Amazon US, Etsy, Ships worldwide, Worldwide shipping, International shipping, 海外発送, 海外配送, 国際配送, Buyee]
+  海外クラファン: [Kickstarter, Indiegogo, Wadiz, ワディズ, キックスターター]
+  海外代理店・展示会: [Distributor, distributor, Dealer, 海外代理店, 海外販売代理店, 代理店, Ambiente, アンビエンテ, Maison&Objet, メゾン・エ・オブジェ, Tokyo Interior, 海外展示会, 海外出展, JETRO, ジェトロ, 輸出]
   加工法: [ヘラ絞り, 摩擦圧接, 鍛造, 削り出し, 鎚起, 漆, 研磨, 鋳造, 切削, 彫金, 刃物, 革]
   連絡先: [メール, メールアドレス, お問い合わせ, 問い合わせ, info@, contact, mail, @]
 
