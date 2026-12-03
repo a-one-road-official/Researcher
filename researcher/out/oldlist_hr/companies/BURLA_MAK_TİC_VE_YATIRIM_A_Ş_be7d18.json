@@ -1,0 +1,289 @@
+{
+ "name": "BURLA MAK. TİC. VE YATIRIM A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:28:48.058108+00:00",
+ "official_url": "https://burla.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Reklam, kampanya ve promosyon süreçlerinin yürütülmesi,",
+    "url": "https://burla.com/",
+    "pass": 1
+   },
+   {
+    "quote": "It was founded in 1911 mainly for the sales and distribution of electrical goods. Turkish people to refrigerators, transistor radios and many similar products and signed important firsts. Growing rapidly since it founding it quickly became one of Turkey’s most important companies.",
+    "url": "https://www.maktekfuari.com/en/brand/burla-mak-tic-ve-yatirim-as",
+    "pass": 3
+   },
+   {
+    "quote": "Today the machinery department is the Turkish distributor of more than 20 world famous brands mainly for elektromechanical products.",
+    "url": "https://www.maktekfuari.com/en/brand/burla-mak-tic-ve-yatirim-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/burla-mak-tic-ve-yatirim-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "BURLA MAK. TİC. VE YATIRIM A.Ş. | Machineer — Oct 14, 2026 · BURLA MAK. TİC. VE YATIRIM A.Ş. - Takım Tezgahları - Beyoğlu, İstanbul. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerini kategori...",
+    "url": "https://machineer.com.tr/tr/firmalar/burla-mak-tic-ve-yatirim",
+    "pass": 3
+   },
+   {
+    "quote": "BURLA MAK. TİC. VE YATIRIM A.Ş. - maktekfuari.com — The Burla group consists of Burla Makina and Teknika. Our group employs 300 people and distributes 60 brands and thousands of models through 5500 dealers over all Turkey.",
+    "url": "https://www.maktekfuari.com/en/brand/burla-mak-tic-ve-yatirim-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://burla.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Burla_Makina_Ticareti_Ve_Yatirim_AS_en_3312851.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/burla-mak-tic-ve-yatirim",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/burla-mak-tic-ve-yatirim-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/burla/369066263",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Burla_Makina_Ticareti_Ve_Yatirim_AS_en_3312851.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/burla-makina-ticareti-ve-yatirim-as-profile_b44b9a23fcf80f44",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Burla_Makina_Ticareti_Ve_Yatirim_AS_en_3312851.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/burla-makina-ticareti-ve-yatirim-a-s-profile_b44b9a23fcf80f44",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/burla/369066263",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. Japan",
+   "results": [
+    "https://burla.com/",
+    "https://burla.com/en/offices",
+    "https://www.emis.com/php/company-profile/TR/Burla_Makina_Ticareti_Ve_Yatirim_AS_en_3312851.html",
+    "https://machineer.com.tr/tr/firmalar/burla-mak-tic-ve-yatirim",
+    "https://www.burlaticaret.com.tr/",
+    "https://www.maktekfuari.com/en/brand/burla-mak-tic-ve-yatirim-as",
+    "https://www.dnb.com/business-directory/company-profiles.burla_makina_ticareti_ve_yatirim_anonim_sirketi.5176d12f44ea990c7c3346b42f3451b7.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/burla-mak-tic-ve-yatirim-as",
+    "https://burla.com/",
+    "https://www.zoominfo.com/c/burla/369066263",
+    "https://www.emis.com/php/company-profile/TR/Burla_Makina_Ticareti_Ve_Yatirim_AS_en_3312851.html",
+    "https://tr.linkedin.com/company/burla-makina-ticareti-ve-yatirim-a-s-",
+    "https://burla.com/burla",
+    "https://tr.linkedin.com/posts/emircancelik_geçen-hafta-marmara-i̇novasyon-kulübünün-activity-7411649745187762176-Sldn"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://incentiveguide.partner.microsoft.com/en-US/csp-indirect-reseller-incentives/microsoft-365-csp-incentive-indirect-reseller/",
+    "https://www.google.com/",
+    "https://translate.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/burla-makina-ticareti-ve-yatirim-as-profile_b44b9a23fcf80f44",
+    "https://www.emis.com/php/company-profile/TR/Burla_Makina_Ticareti_Ve_Yatirim_AS_en_3312851.html",
+    "https://rocketreach.co/burla-makina-ticareti-ve-yatirim-a-s-profile_b44b9a23fcf80f44",
+    "https://www.zoominfo.com/c/burla/369066263",
+    "https://www.crunchbase.com/organization/burla-3681",
+    "https://www.linkedin.com/company/burla-makina-ticareti-ve-yatirim-a-s-",
+    "https://craft.co/burla"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com BURLA MAK. TİC. VE YATIRIM A.Ş.",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/eminyurumazu",
+    "https://note.com/mshima86/n/ne1f2a1d7607e",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/krichards/n/nc5c3678d1959",
+    "https://note.com/kimurabooks/n/nc0fad94caf54",
+    "https://note.com/meijihatsumeikai/n/n4c15ab31e3f0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BURLA MAK. TİC. VE YATIRIM A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com BURLA MAK. TİC. VE YATIRIM A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/burla-makina-ticareti-ve-yatirim-a-s-",
+    "https://tr.linkedin.com/in/yavuz-sipahi-090a61311",
+    "https://www.linkedin.com/posts/burla-makina-ticareti-ve-yatirim-a-s-_i̇stanbul-hırdavat-fuarında-görüşmek-üzere-activity-6967748109145632769-fi3R",
+    "https://www.linkedin.com/company/burla",
+    "https://in.linkedin.com/in/suman-agarwal-752370168",
+    "https://tr.linkedin.com/in/seda-a-78466449",
+    "https://tr.linkedin.com/in/mehmet-akbalik-99a9ab109"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BURLA MAK. TİC. VE YATIRIM A.Ş.",
+   "results": [
+    "https://www.facebook.com/burlamakina/",
+    "https://www.facebook.com/burlamakinaesenyurt/",
+    "https://www.facebook.com/BURLA-MAKİNE-YATIRIM-AŞ-258773354151478/",
+    "https://www.facebook.com/burla-makina-ticareti-ve-yatırım-aş-453074754806114/",
+    "https://www.facebook.com/burla-makaş-196884953687659/",
+    "https://www.facebook.com/Burla-Makine-Ticve-YatAŞ-1402515023310209/",
+    "https://www.facebook.com/burlamakina/posts/grup-3-ürün-ağımız-ve-markalarımız-detaylı-bilgi-ve-fiyat-kataloğu-için-bizimle-/2249907091753169/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BURLA MAK. TİC. VE YATIRIM A.Ş. X 投稿",
+   "results": [
+    "https://burla.com/",
+    "https://burla.com/en/-2",
+    "https://machineer.com.tr/tr/firmalar/burla-mak-tic-ve-yatirim",
+    "https://www.burlaticaret.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Burla_Makina_Ticareti_Ve_Yatirim_AS_en_3312851.html",
+    "https://rocketreach.co/burla-makina-ticareti-ve-yatirim-as-profile_b44b9a23fcf80f44",
+    "https://www.makinaturkiye.com/burlamakine/hakkimizda"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部13頁・検索12回）"
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "name": "FRATELLİ VERGNANO S.R.L.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T22:20:14.358081+00:00",
+ "official_url": "https://vergnano.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Fratelli Vergnano Srl - Company Profile and News - Bloomberg ...Home - Fratelli VergnanoFRATELLI VERGNANO S.R.L — import/export shipment records ...FRATELLİ VERGNANO S.R.L. - maktekfuari.com — The Company provides wide range of products including taps, end mills, solid hobs, jigs, and fixtures. Fratelli Vergnano serves customers worldwide. In order to guarantee consistent and high quality levels, ",
+    "url": "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "pass": 3
+   },
+   {
+    "quote": "Fratelli Vergnano Srl - Company Profile and News - Bloomberg ...Fratelli Vergnano S.r.l. - LinkedInFRATELLİ VERGNANO S.R.L. - maktekfuari.comFratelli Vergnano S.r.l. full company profile on Creditsafe — Company profile page for Fratelli Vergnano Srl including stock price, company news, executives, board members, and contact information Thanks to a modern structure and continuous investments in Ind",
+    "url": "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://vergnano.com/en/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mzhaozhao.com/a/company/3d6221c534dfddac9f414a894db8ab9b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/vergnano",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tractorbeam/case-study/i-fratelli-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/i-fratelli",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mobile_virtual_network_operator",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/vergnano",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/fratelli-vergnano",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/fratelli-vergnano-s-r-l/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.creditsafe.com/business-index/en-gb/company/fratelli-vergnano-srl-it03995221",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. 日本 導入",
+   "results": [
+    "https://vergnano.com/en/",
+    "https://vergnano.com/",
+    "https://www.mzhaozhao.com/a/company/3d6221c534dfddac9f414a894db8ab9b",
+    "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "https://en.industryarena.com/vergnano",
+    "https://orionmarkets.io/company/?id=4066700",
+    "https://www.maktekfuari.com/en/brand/fratelli-vergnano-srl"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. Japan",
+   "results": [
+    "https://vergnano.com/en/",
+    "https://vergnano.com/",
+    "https://en.industryarena.com/vergnano",
+    "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "https://www.linkedin.com/company/fratelli-vergnano-s-r-l/",
+    "https://www.creditsafe.com/business-index/en-gb/company/fratelli-vergnano-srl-it03995221",
+    "https://www.maktekfuari.com/en/brand/fratelli-vergnano-srl"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/tractorbeam/case-study/i-fratelli-customer-case-study",
+    "https://www.casestudies.com/customer/i-fratelli",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://vergnano.com/",
+    "https://vergnano.com/en/",
+    "https://www.youtube.com/watch?v=DGJnMU_Jpgg",
+    "https://www.verifiedmarketreports.com/product/hss-tools-market/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Mobile_virtual_network_operator",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.godaddy.com/reseller-program",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.google.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/vergnano",
+    "https://www.cbinsights.com/company/fratelli-vergnano",
+    "https://www.linkedin.com/company/fratelli-vergnano-s-r-l/",
+    "https://www.creditsafe.com/business-index/en-gb/company/fratelli-vergnano-srl-it03995221",
+    "https://www.crunchbase.com/organization/caffe-vergnano",
+    "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "https://tracxn.com/d/companies/caffevergnano/__8QlHmX_APY3TYubseN8MiNhNLr0BW0J_ttiGJmnF8kI"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com FRATELLİ VERGNANO S.R.L.",
+   "results": [
+    "https://note.com/veedbingo",
+    "https://note.com/light_coot554",
+    "https://note.com/habitto/n/nebb8d4c7de92",
+    "https://note.com/kazumu/n/n50203cc7ea3d",
+    "https://note.com/iruka_0210/n/nd5b45230feca",
+    "https://note.com/aiillust000/n/n239e76e3d07d",
+    "https://note.com/watarutida/n/nf3bf53aeee9f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FRATELLİ VERGNANO S.R.L.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com FRATELLİ VERGNANO S.R.L.",
+   "results": [
+    "https://it.linkedin.com/company/fratelli-vergnano-s-r-l",
+    "https://it.linkedin.com/in/luigi-santagostino-192b755a",
+    "https://www.linkedin.com/posts/fratelli-vergnano-s-r-l_fratellivergnano-madeinitaly-cuttingtools-activity-7427708680856547328-m9bw",
+    "https://www.linkedin.com/posts/fratelli-vergnano-s-r-l_precisiontools-metalworking-machining-activity-7454442987247255552-A-sC",
+    "https://in.linkedin.com/in/amit-nagaonkar-0b84811a",
+    "https://im.linkedin.com/company/fidivi-tessitura-vergnano/",
+    "https://in.linkedin.com/in/amit-nagaonkar-081592329"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com FRATELLİ VERGNANO S.R.L.",
+   "results": [
+    "https://www.facebook.com/Fratelli-Vergnano-srl-113797695299441/",
+    "https://www.facebook.com/people/Scuola-dellinfanzia-Fratelli-Vergnano/100093188342739/",
+    "https://www.facebook.com/fratelli.industries/",
+    "https://www.facebook.com/mario.crespan/",
+    "https://www.facebook.com/comunedipoirino/posts/società-agricola-fratelli-vergnano-cascina-tetti-caveglio-poirino/119006806465551/",
+    "https://www.facebook.com/aziendaagricolavergnano/",
+    "https://www.facebook.com/groups/1509046889392348/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/5585361Z:IM",
+    "https://rocketreach.co/fratelli-vergnano-srl-management_b700ccd9c4f3e819",
+    "https://vergnano.com/en/company/",
+    "https://www.linkedin.com/company/fratelli-vergnano-s-r-l/",
+    "https://vergnano.com/",
+    "https://rocketreach.co/caffe-vergnano-management_b59a6710f9daa4b5",
+    "https://aziende.money.it/aziende/fratelli-vergnano-srl-00474150018?managers_sort=birth_date&managers_direction=asc"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "FRATELLİ VERGNANO S.R.L. X 投稿",
+   "results": [
+    "https://it.wikipedia.org/wiki/Caffè_Vergnano",
+    "https://vergnano.com/",
+    "https://vergnano.com/en/",
+    "https://www.facebook.com/Fratelli-Vergnano-srl-113797695299441/",
+    "https://rocketreach.co/fratelli-vergnano-srl-management_b700ccd9c4f3e819",
+    "https://www.mzhaozhao.com/a/company/3d6221c534dfddac9f414a894db8ab9b",
+    "https://www.linkedin.com/company/fratelli-vergnano-s-r-l/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部15頁・検索12回）"
+ }
+}

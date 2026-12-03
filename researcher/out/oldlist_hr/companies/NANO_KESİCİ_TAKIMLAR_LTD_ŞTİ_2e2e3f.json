@@ -1,0 +1,469 @@
+{
+ "name": "NANO KESİCİ TAKIMLAR LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T23:08:32.181650+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "NANO Kesici Takımlar Ltd. Şti. is an Ankara-based engineering and industrial supply company providing cutting tools, tool holders, workholding systems, hand tools, and customized hand tool storage solutions for the manufacturing industry.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Serving industries including defense, aerospace, automotive, mold and die, energy, and general manufacturing, NANO brings the products and solutions of leading international brands such as WALTER, LANG TECHNIK, HAIMER, FORKARDT HARDINGE, WIHA, BAHCO, PELI, and WALMAG to the Turkish market.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond product supply, NANO operates as a solution partner, focusing on the right product selection, technical consultancy, application support, and improving efficiency in manufacturing processes.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "NANO Kesici Takımlar Ltd. Şti. is an Ankara-based engineering and industrial supply company providing cutting tools, tool holders, workholding systems, hand tools, and customized hand tool storage solutions for the manufacturing industry.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Serving industries including defense, aerospace, automotive, mold and die, energy, and general manufacturing, NANO brings the products and solutions of leading international brands such as WALTER, LANG TECHNIK, HAIMER, FORKARDT HARDINGE, WIHA, BAHCO, PELI, and WALMAG to the Turkish market.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond product supply, NANO operates as a solution partner, focusing on the right product selection, technical consultancy, application support, and improving efficiency in manufacturing processes.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. - maktekfuari.com — Beyond product supply, NANO operates as a solution partner, focusing on the right product selection, technical consultancy, application support, and improving efficiency in manufacturing processes.",
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. - maktekfuari.com — NANO, yalnızca ürün tedariğine değil; doğru ürün seçimi, teknik danışmanlık, uygulama desteği ve üretim süreçlerinde verimliliğin artırılmasına odaklanan çözüm ortağı yaklaşımıyla hizmet vermektedir.",
+    "url": "https://www.maktekfuari.com/product-detail/brand/nano-kesici-takimlar-ltdsti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nano Kesici Takımlar - WALTER - Talaşlı İmalatta Çözüm ... Jan 1, 2015 · Nano Kesici Takımlar - WALTER - Talaşlı İmalatta Çözüm Ortağınız.. İLETİŞİM NANO KESİCİ TAKIMLAR MAKİNA TEZGAH BİLİŞİM TEKNOLOJİLERİ İTH.İHR.VE TİC.LTD.ŞTİ. TEL : (0312) 438 62 66 MAİL : serhat.erguden@nanokesicitakimlar.com info@nanokesicitakimlar.com ADRES : İVEDİK OSB.",
+    "url": "https://www.facebook.com/762658693776426/photos/walter-talaşlı-imalatta-çözüm-ortağınıziletişimnano-kesici-takimlar-makina-tezga/806496656059296/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nanokesicitakimlar.com/en/about-us",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nanotechtr.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/nano-kesici-takimlar-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nanotechtr.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanokesicitakimlar.com/en/contactus",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://nanotechtr.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mtckesici.com/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.livechat.com/blog/best-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/nano-kesici-tak%C4%B1mlar-ltd-%C5%9Fti",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/nano-kesici-tak%C4%B1mlar/481412967",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanokesicitakimlar.com/en/about-us",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nanokesicitakimlar.com/en/contactus",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/762658693776426/photos/walter-talaşlı-imalatta-çözüm-ortağınıziletişimnano-kesici-takimlar-makina-tezga/806496656059296/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ.",
+   "results": [
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://nanotechtr.com/",
+    "https://www.maktekfuari.com/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.wihaturkiye.com/en/hakkinda",
+    "https://www.kesicitakimlar.com.tr/",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/en",
+    "https://www.nanokesicitakimlar.com/en/about-us",
+    "https://www.maktekfuari.com/product-detail/brand/nano-kesici-takimlar-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "株式会社NANO KESİCİ TAKIMLAR LTD.ŞTİ.",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://maktekkonya.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://nanotechtr.com/",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://www.nanokesicitakimlar.com/en/about-us",
+    "https://nanotechtr.com/",
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://maktekkonya.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＮＡＮＯ　ＫＥＳİＣİ　ＴＡＫＩＭＬＡＲ　ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/",
+    "https://www.wihaturkiye.com/en/hakkinda",
+    "https://www.maktekfuari.com/product-detail/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.kesicitakimlar.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANOKESİCİTAKIMLARLTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.nanokesicitakimlar.com/en/about-us",
+    "https://nanotechtr.com/",
+    "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.maktekfuari.com/product-detail/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. 日本",
+   "results": [
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://nanotechtr.com/",
+    "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.maktekfuari.com/product-detail/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. K.K.",
+   "results": [
+    "https://nanotechtr.com/",
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://www.kesicitakimlar.com.tr/",
+    "https://maktekkonya.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.nanokesicitakimlar.com/en/about-us",
+    "https://nanotechtr.com/",
+    "https://www.maktekfuari.com/en/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.maktekfuari.com/product-detail/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://nanotechtr.com/",
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://nanotechtr.com/en",
+    "https://mtckesici.com/",
+    "https://www.kesicitakimlar.com.tr/",
+    "https://nabakesici.com/",
+    "https://www.nanokesicitakimlar.com/shop"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.namecheap.com/support/knowledgebase/article.aspx/754/63/do-you-have-a-domain-reseller-program/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://startinfinity.com/blog/white-label-reseller-programs",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.google.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/nano-kesici-takımlar-ltd-şti",
+    "https://www.zoominfo.com/c/nano-kesici-takımlar/481412967",
+    "https://www.nanokesicitakimlar.com/en/about-us",
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://www.cbinsights.com/company/nano-kesici-takmlar",
+    "https://rocketreach.co/nano-kesici-takimlar-profile_b78cc622c25494b4",
+    "https://nanotechtr.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NANO KESİCİ TAKIMLAR LTD.ŞTİ.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/akiman/n/n71cff9589662",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/closedalpha/n/n88be599390ae",
+    "https://note.com/topic/language_learning"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com NANO KESİCİ TAKIMLAR LTD.ŞTİ.",
+   "results": [
+    "https://x.com/TEKNKHIRD",
+    "https://x.com/kaankesicikonya",
+    "https://x.com/TEKNKHIRD/status/1235997596835069952",
+    "https://x.com/kesicitakim",
+    "https://x.com/anadolu_kesici",
+    "https://x.com/Nanoless_",
+    "https://x.com/toolszeno"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NANO KESİCİ TAKIMLAR LTD.ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://tr.linkedin.com/in/nano-kesici-a9757717a",
+    "https://www.linkedin.com/company/nanotechkesicitakim/",
+    "https://tr.linkedin.com/in/ozgcvk",
+    "https://www.linkedin.com/posts/nanokesicitakimlar_mengene-5eksen-talaşlıimalat-activity-7289971325656354817-lbFx",
+    "https://tr.linkedin.com/posts/nanokesicitakimlar_üksad-üretimekatmadeğersağlayanlarderneği-activity-7222617238455877632-vJNO",
+    "https://tr.linkedin.com/in/irem-çandir-24a087134"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NANO KESİCİ TAKIMLAR LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/p/Nano-Kesici-Takımlar-100064389261411/",
+    "https://www.facebook.com/nanokesici/",
+    "https://www.facebook.com/Nano-Kesici-Takımlar-762658693776426/",
+    "https://www.facebook.com/762658693776426/photos/walter-talaşlı-imalatta-çözüm-ortağınıziletişimnano-kesici-takimlar-makina-tezga/806496656059296/",
+    "https://www.facebook.com/Nano-Kesici-Takimlar-1838180576428169/",
+    "https://www.facebook.com/nanotechtr/",
+    "https://www.facebook.com/netkesicitakimlar/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. note 社長",
+   "results": [
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://nanotechtr.com/",
+    "https://www.linkedin.com/company/nanokesicitakimlar",
+    "https://www.maktekfuari.com/brand/nano-kesici-takimlar-ltdsti",
+    "https://www.kesicitakimlar.com.tr/",
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NANO KESİCİ TAKIMLAR LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.nanokesicitakimlar.com/shop",
+    "https://nanotechtr.com/",
+    "https://www.nanokesicitakimlar.com/en/contactus",
+    "https://www.kesicitakimlar.com.tr/",
+    "https://www.novakesici.com/",
+    "https://www.nanomakine.com.tr/",
+    "https://nanotechtr.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）"
+ }
+}

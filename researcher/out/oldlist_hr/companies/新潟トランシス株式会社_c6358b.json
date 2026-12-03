@@ -1,0 +1,1074 @@
+{
+ "name": "新潟トランシス株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:37:51.204513+00:00",
+ "official_url": "https://niigata-transys.com",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒957-0101 新潟県北蒲原郡聖籠町東港五丁目2756番地3 電話番号：025-256-3613　　FAX：025-256-3619",
+    "url": "https://niigata-transys.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "東京都千代田区有楽町１－１２－１　新有楽町ビル",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "400名（2026年4月現在）",
+    "url": "https://niigata-transys.com/company.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "340名",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   },
+   {
+    "label": "従業員 規模",
+    "value": "300〜499名",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   },
+   {
+    "label": "従業員 規模",
+    "value": "500〜999名",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：平成15年2月3日（2003年）",
+    "url": "https://niigata-transys.com/company.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "パートナーシップ構築宣言 | 新潟トランシス株式会社",
+    "url": "https://niigata-transys.com/partnership.html",
+    "pass": 1
+   },
+   {
+    "quote": "新潟トランシス株式会社 パートナーシップ構築宣言",
+    "url": "https://niigata-transys.com/partnership.html",
+    "pass": 1
+   },
+   {
+    "quote": "新潟トランシス株式会社／Niigata Transys Co.,Ltd.",
+    "url": "https://niigata-transys.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "事業所 ：東京、大阪",
+    "url": "https://niigata-transys.com/company.html",
+    "pass": 1
+   },
+   {
+    "quote": "カスタマーサービス | 新潟トランシス株式会社",
+    "url": "https://niigata-transys.com/customerservice.html",
+    "pass": 1
+   },
+   {
+    "quote": "Japanese rolling stock manufacturer",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "is a Japanese railway vehicle and equipment manufacturer based in",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "\"Japan rail car builders rolling out next-gen diesel trains\"",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "This article about a Japanese manufacturing company-related topic is a",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies based in Tokyo",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Locomotive manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Rolling stock manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese companies established in 2003",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Electric vehicle manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese manufacturing company stubs",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Articles containing Japanese-language text",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "WD-H16CA (JR西日本)",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "箱型車体に多くの前照灯が装備されているのが特徴で、2015年の北陸新幹線（JR東日本区間）開業時に導入されたのを皮切りに北海道新幹線・東北新幹線・北陸新幹線（JR西日本区間）・東海道新幹線・山陽新幹線・西九州新幹線への導入が確認されている",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "同型式の中で大きく分けて２種類の車体形状があり、JR東日本のパートナー会社が東北新幹線・北陸新幹線で、JR九州が西九州新幹線で導入している前面が前に傾斜しているタイプと、北海道新幹線・東海道新幹線・山陽新幹線・北陸新幹線で導入されている前面が後ろに傾斜しているタイプが存在する",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "北海道新幹線タイプとJR東日本タイプ、JR西日本(北陸)タイプには除雪装置が装着されている",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "4)藤川央玖人『新幹線保守用車の紹介 新幹線用確認車R600 新幹線用電気作業車MKW』,建設機械施工,75巻3号,日本建設機械施工協会,(2023.3)",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "5)『確認車 R600』,新潟トランシス株式会社",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス株式会社のワークフローシステム導入事例 | X-point Cloud",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス株式会社のワークフローシステム導入事例",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区有楽町１－１２－１ 新有楽町ビル",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟事業所，東京本社の他に国内に 4 営業所を擁す",
+    "url": "https://jcmanet.or.jp/jcm/wp-content/uploads/2021/06/fbf4e78ba4549229520ac692f60da313.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス株式会社 is a company headquartered in Niigata, Japan. For FY2026 it reported capital of ¥4 billion, total assets of ¥22.53 billion, net assets of ¥9.01 billion (equity ratio 40.0%). Net assets rose from ¥2.9 billion in FY2025. It has won 38 government contracts. It holds 9 registered patents, designs and trademarks.",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "Source: gBizINFO (METI), retrieved 2026-11-15, compiled from certifications, awards, procurement and subsidy data published by Japanese ministries.",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "Source: gBizINFO (METI), retrieved 2026-11-15, based on Japan Patent Office rights registered up to around early 2024 (filed by end-2023). Check J-PlatPat for later filings and registrations.",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス株式会社は新潟県北蒲原郡聖籠町に本社を置く企業です",
+    "url": "https://firmnavi.com/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "1980（昭和55）年に公布された日本国有鉄道経営再建促進特別措置法（国鉄再建法）に基づき、多くの赤字ローカル線が「特定地方交通線」に指定されました",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Toggle Products subsection",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Please improve this article by adding",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": ", and representative offices in",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": ", a non-profit organization.",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Proudly powered by WordPress",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス: Financials, Revenue & Company Profile | Firmnavi",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "Automated check based on public data from the Official Gazette and the National Tax Agency. Verify primary sources before making credit or business decisions.",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "Source: gBizINFO (METI), retrieved 2026-11-15, compiled from certifications, awards, procurement and subsidy data published by Japanese ministries.",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Japanese rolling stock manufacturer",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Niigata Transys manufacturer's plate on a",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "is a Japanese railway vehicle and equipment manufacturer based in",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "This article about a Japanese manufacturing company-related topic is a",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies based in Tokyo",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Locomotive manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Rail infrastructure manufacturers",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Rolling stock manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Vehicle manufacturing companies established in 2003",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Electric vehicle manufacturers of Japan",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese manufacturing company stubs",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ". The company is a subsidiary of",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "レールスクーター/ARRS(オールラウンドレールスクーター)",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス: Financials, Revenue & Company Profile | Firmnavi",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "IHI、子会社の新潟トランシスを譲渡、ジェイ・ウィル・パートナーズ運営のファンドに｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "IHI、子会社の新潟トランシスを譲渡、ジェイ・ウィル・パートナーズ運営のファンドに",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "は6日、連結子会社である",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "新潟トランシス - Wikipedia — 概要 2001年 （平成13年）に 経営破綻 した 新潟鐵工所 のうち、 新交通システム ・鉄道車両・除雪機械・産業用車両部門の事業を引き継ぐことを目的に 2003年 に設立された企業である [1]。",
+    "url": "https://ja.wikipedia.org/wiki/新潟トランシス",
+    "pass": 3
+   },
+   {
+    "quote": "NDC (鉄道車両) - Wikipedia — JR を含めた多数の 鉄道事業者 に採用されている。 新潟鐵工所の鉄道車両部門を継承した 新潟トランシス はNDCの名称を用いていないが、本項では新潟トランシスが設計・製造した汎用的な軽快気動車を含める。",
+    "url": "https://ja.wikipedia.org/wiki/NDC_(鉄道車両)",
+    "pass": 3
+   },
+   {
+    "quote": "Niigata Transys - Wikipedia — Niigata Transys Co., Ltd. (新潟トランシス株式会社) is a Japanese railway vehicle and equipment manufacturer based in Seirō, Niigata. The company is a subsidiary of IHI Corporation [2] and has a factory in Niigata, and representative offices in Osaka, Sapporo, Sendai, and Niigata.",
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "pass": 3
+   },
+   {
+    "quote": "MCDB | R600 | 新潟トランシスの確認車NDC (鉄道車両) - WikipediaNiigata Transys - Wikipedia — 箱型車体に多くの前照灯が装備されているのが特徴で、2015年の北陸新幹線（JR東日本区間）開業時に導入されたのを皮切りに北海道新幹線・東北新幹線・北陸新幹線（JR西日本区間）・東海道新幹線・山陽新幹線・西九州新幹線への導入が確認されている。 JR を含めた多数の 鉄道事業者 に採用されている。 新潟鐵工所の鉄道車両部門を継承した 新潟トランシス はNDCの名称を用いていないが、本項では新潟トランシスが設計・製造した汎用的な軽快気動車を含める。 Niigata Transys Co., Ltd. (新潟トランシス株式会社) is a Japanese railway vehicle and equipment manufacturer ba",
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "pass": 3
+   },
+   {
+    "quote": "Niigata Transys - 新潟トランシス株式会社 — アルビレックス新潟との「バナーパートナー」契約締結のお知らせ 2026年08月17日 お知らせ 「鉄道業界探求フェア」ご来場の御礼 2026年07月22日 更新情報 2028年度新卒採用情報を更新しました 2026年07月22日 お知らせ 8月7日～9日 鉄道業界探求フェアへ出展いたします",
+    "url": "http://www.niigata-transys.com/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス - Wikipedia — 新潟トランシス ... 新潟トランシス株式会社 （にいがたトランシス、 英: Niigata Transys Co., Ltd.）は、 鉄道車両 ・ 除雪機械 ・産業用車両などの製造・販売、 案内軌条式鉄道 システムの設計・製作および建設を行う会社。",
+    "url": "https://ja.wikipedia.org/wiki/新潟トランシス",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス - Wikiwand — 新潟トランシス株式会社 （にいがたトランシス、 英: Niigata Transys Co., Ltd.）は、 鉄道車両 ・ 除雪機械 ・産業用車両などの製造・販売、 案内軌条式鉄道 システムの設計・製作および建設を行う会社。",
+    "url": "https://www.wikiwand.com/ja/新潟トランシス",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス - Wikipedia — Nov 25, 2025 · 新潟トランシス株式会社 （にいがたトランシス、 英 : Niigata Transys Co., Ltd.）は、 鉄道車両 ・ 除雪機械 ・産業用車両などの製造・販売、 案内軌条式鉄道 システムの設計・製作および建設を行う IHI グループであり株式会社IHIの完全子会社。",
+    "url": "https://gottod.com/ja/wiki/新潟トランシス",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス - newikis.com — 新潟トランシス株式会社 （にいがたトランシス、 英:Niigata Transys Co., Ltd.）は、 鉄道車両 ・ 除雪機械 ・産業用車両などの製造・販売、 案内軌条式鉄道 システムの設計・製作および建設を行う会社。",
+    "url": "https://newikis.com/ja/新潟トランシス",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス株式会社のワークフローシステム導入事例 | X-point Cl... — > エイトレッド製品 > X-point Cloud > 事例・導入実績 > 新潟トランシス株式会社のワークフローシステム導入事例 業種 機械・電気製品 従業員規模 300〜499名 課題 意思決定の迅速化 申請業務の一元管理",
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス㈱ 新潟事業所 工場見学会 — もともとは(株)新潟鐵工所の一事業部門であったが, 2003 年に石川島播磨重工業(株) (現(株) IHI) が新潟鐵工所の交通システム・車両・除雪関連事業を継承, 富士重工業(株) (現(株) SUBARU) の鉄道部門を統合する形で新潟トランシス(株)が設立された。",
+    "url": "https://jcmanet.or.jp/jcm/wp-content/uploads/2021/06/fbf4e78ba4549229520ac692f60da313.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス – HiSoUR – Hi So You Are — 新潟トランシス Niigata_Transys 「新潟トランシス」 – 新潟トランシス株式会社 (新潟トランシス株式会社)は、東京都千代田区に本拠を置く日本の鉄道車両および機器メーカーです。",
+    "url": "https://www.hisour.com/data/niigata_transys/",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス: Financials, Revenue & Company Profile | Firmnavi — 新潟トランシス株式会社 is a company headquartered in Niigata, Japan. For FY2026 it reported capital of ¥4 billion, total assets of ¥22.53 billion, net assets of ¥9.01 billion (equity ratio 40.0%).",
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシスの決算・売上・資本金｜官報決算公告データ | Firmnavi — 新潟トランシス株式会社は新潟県北蒲原郡聖籠町に本社を置く企業です。 2026年度の資本金は40 億円、総資産は225.31 億円、純資産は90.08 億円（自己資本比率40.0%）です。 純資産は2025年度の29.03 億円から増えています。",
+    "url": "https://firmnavi.com/companies/g152-307",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス株式会社 | 決算公告（2026年7月7日掲載） | 開示ワイ... — Jul 7, 2026 · 新潟トランシス株式会社の決算公告（2026年3月期・第24期）。 売上高196億円、純利益1.5億円（前期 4.6億円）、総資産225.3億円、純資産90.1億円。 新潟県・製造業。 出典: 官報（PDL1.0）",
+    "url": "https://kaijiwire.jp/kokoku/019f84c7-e4e0-73b0-a437-9c2360ba1c07",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシス株式会社（新潟県）の会社概要・売上・役員 | Compalyz... — 事業概要 新潟トランシス株式会社は、鉄道車両、案内軌条式鉄道施設（新交通システム）、除雪機械、および保守用車両の設計、製造、改造、保守、販売、サービスを一貫して手掛ける輸送用機器メーカーです。",
+    "url": "https://compalyze.co.jp/company/8010001081675",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "IHI、子会社の新潟トランシスを譲渡、ジェイ・ウィル・パートナーズ運... Aug 6, 2025 · IHIは6日、連結子会社である新潟トランシス（新潟県北蒲原郡聖籠町、2024年度売上高約200億円）の全株式を、ジェイ・ウィル・パートナーズ（JWP）が運営管理するファンドが設立したジェイ・ケイ・エフに譲渡することを発表した。",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "コミケ107で新潟トランシスについての薄い本 (フルカラー94p)を出しま... Dec 20, 2025 · 新潟トランシスという会社は、2001年に新潟鐵工所が経営破綻した際に、鉄道車両・除雪機械部門が石川島播磨重工の傘下で独立してできた会社で、同じ時期に鉄道車両から撤退した富士重工の鉄道車両部門も統合している会社です。",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシスの軽快気動車「NDC」 ローカル線の標準車に成長｜乗り... Feb 25, 2021 · こうした時代背景のなかで登場したのが、富士重工業と新潟鉄工所が製造した「軽快気動車」です。 軽快気動車はワンマンでの運行、そして車体の軽量化、イニシャルコストの削減を目標として開発されました。",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "約11億円のLRT台車、納入時期が判明｜10works Aug 26, 2026 · 契約相手は、LRT車両を製造した新潟トランシスです。 この契約については以前から分かっていましたが、気になっていたのが「いつ納品されるのか」という点でした。 契約時点では具体的な納入時期が分かりませんでした。",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "IHI、子会社の新潟トランシスを譲渡、ジェイ・ウィル・パートナーズ運営のファンドに｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "IHI、子会社の新潟トランシスを譲渡、ジェイ・ウィル・パートナーズ運営のファンドに",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "（新潟県北蒲原郡聖籠町、2024年度売上高約200億円）の全株式を、",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "（JWP）が運営管理するファンドが設立したジェイ・ケイ・エフに譲渡することを発表した。これにより、IHIは新潟トランシスの鉄道車両・除雪機械事業から撤退する。株式譲渡日は2025年12月30日を予定している。",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシスは、旅客車、ライトレール、鉄道用保守車両などの鉄道車両や除雪機械の設計・製造・保守を手掛けており、特に国内の保守車両や除雪機械市場では業界をリードする存在だ。 IHIは、同事業のさらなる成長に向けた戦略的オプションを検討してきた。",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "鉄道車両市場は海外での需要増が、除雪機械市場は北米や中国を中心に需要拡大が見込まれており、新潟トランシスにはこれらに対応する製品開発や海外市場への展開が必要とされていた。",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "IHIは、JWPが持つ中堅・中小企業の成長支援や事業承継に関する豊富な実績と知見を活用することで、新潟トランシスがより一層の競争力強化を図ることが最適であると判断した。JWPの経営支援のもと、新潟トランシスは国内市場での競争力強化に加え、成長が見込まれる海外市場へ展開し、事業の持続的な成長を目指す。",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "・譲渡株式数：20,000株（議決権保有割合100.0%）",
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "pass": 3
+   },
+   {
+    "quote": "コミケ107で新潟トランシスについての薄い本(フルカラー94p)を出します｜massinaの企業分析小ネタ",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "コミケ107で新潟トランシスについての薄い本(フルカラー94p)を出します",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "年に一度はちょっと業務と関係のない本を書こうということで、今年は4年ほど前から構想を温めていた新潟トランシスについての本を書きました。",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシスという会社は、2001年に新潟鐵工所が経営破綻した際に、鉄道車両・除雪機械部門が石川島播磨重工の傘下で独立してできた会社で、同じ時期に鉄道車両から撤退した富士重工の鉄道車両部門も統合している会社です。",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "どんな車両をやっているかというと、JRであれ民鉄であれ、",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "地方の非電化ローカル線の気動車に乗ったらほぼ新潟トランシス(か新潟鐵工所か富士重工)の車両",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "だと思えばだいたいOKです。鉄道旅行の旅情とかなり関係のある会社ですね。",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "あと、高速道路や空港の除雪車両なども結構な割合で新潟トランシスです。その分野は他には川崎重工系の",
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシスの軽快気動車「NDC」 ローカル線の標準車に成長｜乗りものニュースプレミアム note支部",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシスの軽快気動車「NDC」 ローカル線の標準車に成長",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "国鉄ローカル線の経営を引き継いだ第三セクターの多くは、転換にあわせて新型のディーゼルカー（気動車）を導入しました。これら気動車のなかでとくに多いのが、新潟鉄工所（現在の新潟トランシス）の軽快気動車「NDC」です。",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "（この記事は2018年8月に会員限定記事として配信したものです。）",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "1980（昭和55）年に公布された日本国有鉄道経営再建促進特別措置法（国鉄再建法）に基づき、多くの赤字ローカル線が「特定地方交通線」に指定されました。特定地方交通線に指定された路線は、地元と協議したうえでバスに転換するか、あるいは沿線の自治体が出資する第三セクターなどが鉄道の経営を引き継いで再スタートを切ることになったのです。",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "▲国鉄明知線を引き継いだ明知鉄道のアケチ100形。新潟トランシスが製造した最新のNDCだ（2018年7月、鳴海 侑撮影）。",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、元々は国鉄の不採算路線です。第三セクター化によって鉄道の存続を図る場合、経営を成り立たせるためには人件費や運転費などのコスト切り詰めが必要になりました。",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "こうした時代背景のなかで登場したのが、富士重工業と新潟鉄工所が製造した「軽快気動車」です。軽快気動車はワンマンでの運行、そして車体の軽量化、イニシャルコストの削減を目標として開発されました。また、この背景には国鉄からの新しい気動車生産の受注が見込めなかったこともありました。",
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "pass": 3
+   },
+   {
+    "quote": "約11億円のLRT台車、納入時期が判明｜10works",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   },
+   {
+    "quote": "宇都宮LRTでは、利用者の増加による混雑への対応として、車両そのものを追加するのではなく、",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   },
+   {
+    "quote": "「LRT車両用台車製造」10億8735万円",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   },
+   {
+    "quote": "の契約が原案可決されています。契約相手は、LRT車両を製造した",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   },
+   {
+    "quote": "この契約については以前から分かっていましたが、気になっていたのが「いつ納品されるのか」という点でした。契約時点では具体的な納入時期が分かりませんでした。",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   },
+   {
+    "quote": "ところが、本日の下野新聞の記事「利用者増加 想定超え【開業3年 LRTの現在地】（上）」に、その時期が記載されていました。",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   },
+   {
+    "quote": "「2024年度に2編成分を11億円で契約。27年度の納入を待つ。」",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   },
+   {
+    "quote": "つまり、宇都宮LRTの交換・予備用台車は、",
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "官報決算データベース on X: \"新潟トランシス株式会社 第24期決算公告... 新潟トランシス株式会社 第24期決算公告 新潟県北蒲原郡聖籠町 売上高：196億200万円 (前期比 2.11%) 純利益：1億4900万円 (黒字転換) 総資産：225億3100万円 (前期比+13.64%) 新潟トランシス株式会社 第24期決算公告（2026年3月期）・会社情報 | 官報決算データベース",
+    "url": "https://x.com/kessan_db/status/2076267529077670025",
+    "pass": 3
+   },
+   {
+    "quote": "新潟トランシスに保存されている車両と製造されている車両が気になる... 新潟トランシスに保存されている車両と製造されている車両が気になる気になる… くま川鉄道 KT-100 樽見鉄道ハイモ180 三陸鉄道の「さんりく しおかぜ」 かな？ https://t.co/wtaKZvPOMq https://t.co/8cMidSyCSs",
+    "url": "https://x.com/TrainTravelLife/status/2017708702737043489",
+    "pass": 3
+   },
+   {
+    "quote": "課水駆動機 on X: \"新潟トランシス製の超低床車もそろそろ記録しなけ... 新潟トランシス製の超低床車もそろそろ記録しなければならない頃合いとなった 03 Dec 2026 01:09:33",
+    "url": "https://x.com/0298slc59ks/status/2128295542551953787",
+    "pass": 3
+   },
+   {
+    "quote": "にとする on X: \"新潟トランシス、見た目が古い新造車両自体はいすみ3... にとする @0518nitori Show translation 新潟トランシス、見た目が古い新造車両自体はいすみ350以前から普通に作っている 2:05 PM · Jun 5, 2026 · 70.1K Views",
+    "url": "https://x.com/0518nitori/status/2062898543975956893",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "新潟トランシス（株） | LinkedIn 新潟トランシス（株） 鉄道車両・同部分品製造業 千代田区、東京都 15人のフォロワー 概要 ウェブサイト http://www.niigata-transys.com 業種 鉄道車両・同部分品製造業",
+    "url": "https://jp.linkedin.com/company/新潟トランシス（株）",
+    "pass": 3
+   },
+   {
+    "quote": "Yasuhiko Otsuki (大築 康彦) - 代表取締役社長 - 新潟トランシス株式...キャリア採用情報 | 新潟トランシス株式会社 | 飛永 和真Classmethod, Inc. | LinkedIn#新潟トランシス #新潟トランシス #niigatatransys | Yasuhiko Otsuki...種村 次記 - 新潟トランシス（株）のカスタマーサービス | LinkedIn#新潟トランシス #新潟トランシス #新潟トランシス | Yasuhiko Otsuki... 代表取締役社長 - 新潟トランシス株式会社 · 職歴: 新潟トランシス（株） · 学歴: 東京大学 · 場所: 広域東京エリア · LinkedInのつながり500人以上。 交通システムを支えるエッセンシャルカンパニー #新潟トランシス https://lnkd.in/gMGaz2Ag キャリア採用情報 ",
+    "url": "https://jp.linkedin.com/in/yasuhiko-otsuki-大築-康彦-44a778172",
+    "pass": 3
+   },
+   {
+    "quote": "キャリア採用情報 | 新潟トランシス株式会社 | 飛永 和真 交通システムを支えるエッセンシャルカンパニー #新潟トランシス https://lnkd.in/gMGaz2Ag キャリア採用情報 | 新潟トランシス株式会社 niigata-transys.com",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437059236750139392/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "新潟トランシス - Facebook 新潟トランシス",
+    "url": "https://www.facebook.com/pages/新潟トランシス/106015112838176/",
+    "pass": 3
+   },
+   {
+    "quote": "鉄道ファン - 2006年新潟トランシス製のJR西・事業用車キヤ141は2両編... Nov 24, 2026 · 2006年新潟トランシス製のJR西・事業用車キヤ141は2両編成2本。 信号通信系統と軌道系統の検測項目を1編成で測定できる総合試験車で、「ドクターWEST」と呼ばれています。 走行性能はキハ187系と同等、Tzc+Mzc。",
+    "url": "https://www.facebook.com/railwayfan/posts/2006年新潟トランシス製のjr西事業用車キヤ141は2両編成2本信号通信系統と軌道系統の検測項目を1編成で測定できる総合試験車でドクターwestと呼ばれていま/1612712420893625/",
+    "pass": 3
+   },
+   {
+    "quote": "IHI「新潟トランシス売却」地方向け気動車や超低床電車など製造、前身... Aug 8, 2025 · IHI「新潟トランシス売却」地方向け気動車や超低床電車など製造、前身は新潟鉄工 #鉄道ニュース #交通ニュース #鉄道 #新潟トランシス #IHI #ジェイ・ウィル・パートナーズ",
+    "url": "https://www.facebook.com/railwaypress/posts/ihi新潟トランシス売却地方向け気動車や超低床電車など製造前身は新潟鉄工鉄道ニュース-交通ニュース-鉄道-新潟トランシス-ihi-ジェイウィルパートナーズ/1222149399925625/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://niigata-transys.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://niigata-transys.com/partnership.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://niigata-transys.com/company.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://niigata-transys.com/customerservice.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://niigata-transys.com/cms/nts/i/partnership_logo.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/NDC_(%E9%89%84%E9%81%93%E8%BB%8A%E4%B8%A1)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wikiwand.com/ja/%E6%96%B0%E6%BD%9F%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://gottod.com/ja/wiki/%E6%96%B0%E6%BD%9F%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9",
+    "status": "http_522",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%BD%9F%E3%83%88%E3%83%A9%E3%83%B3%E3%82%B7%E3%82%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jcmanet.or.jp/jcm/wp-content/uploads/2021/06/fbf4e78ba4549229520ac692f60da313.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.lantronix.com/i-am-a/partner-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ecwid.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.citrix.com/partner-programs/distributor",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/en/companies/g152-307",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/companies/g152-307",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kaijiwire.jp/kokoku/019f84c7-e4e0-73b0-a437-9c2360ba1c07",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n245926916cbd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/massina/n/n2d61a32bb0e9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/10works/n/n0f67a3ce55de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2076267529077670025",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TrainTravelLife/status/2017708702737043489",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/0298slc59ks/status/2128295542551953787",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/0518nitori/status/2062898543975956893",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/新潟トランシス（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/yasuhiko-otsuki-大築-康彦-44a778172",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7437059236750139392/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/新潟トランシス/106015112838176/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/railwayfan/posts/2006年新潟トランシス製のjr西事業用車キヤ141は2両編成2本信号通信系統と軌道系統の検測項目を1編成で測定できる総合試験車でドクターwestと呼ばれていま/1612712420893625/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/railwaypress/posts/ihi新潟トランシス売却地方向け気動車や超低床電車など製造前身は新潟鉄工鉄道ニュース-交通ニュース-鉄道-新潟トランシス-ihi-ジェイウィルパートナーズ/1222149399925625/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/0298slc59ks/status/2128295542551953787",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新潟トランシス 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/新潟トランシス",
+    "https://ja.wikipedia.org/wiki/NDC_(鉄道車両)",
+    "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "https://mcdb.sub.jp/ct/06_research/nts/r600/",
+    "http://www.niigata-transys.com/",
+    "https://www.niigata-transys.com/products/jr_rs.html",
+    "https://www.wikiwand.com/ja/新潟トランシス"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟トランシス 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "新潟トランシス Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/新潟トランシス",
+    "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "https://www.wikiwand.com/ja/新潟トランシス",
+    "https://gottod.com/ja/wiki/新潟トランシス",
+    "https://newikis.com/ja/新潟トランシス",
+    "http://www.niigata-transys.com/",
+    "https://www.niigata-transys.com/english/company.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟トランシス manufacturing customer case study",
+   "results": [
+    "https://ja.wikipedia.org/wiki/新潟トランシス",
+    "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "https://www.atled.jp/xpoint_cloud/case/niigata-transys/",
+    "https://jcmanet.or.jp/jcm/wp-content/uploads/2021/06/fbf4e78ba4549229520ac692f60da313.pdf",
+    "https://www.hisour.com/data/niigata_transys/",
+    "https://www.niigata-transys.com/",
+    "http://www.niigata-transys.com/products.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟トランシス white label OR reseller OR partner program",
+   "results": [
+    "https://www.lantronix.com/i-am-a/partner-reseller/",
+    "https://www.ecwid.com/partners/",
+    "https://www.citrix.com/partner-programs/distributor.html",
+    "https://www.google.com/",
+    "https://www.nutanix.com/ja/partners/resellers",
+    "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/find-your-partner-or-reseller?view=o365-worldwide",
+    "https://wa.me/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟トランシス founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Niigata_Transys",
+    "https://firmnavi.com/en/companies/g152-307",
+    "https://firmnavi.com/companies/g152-307",
+    "https://kaijiwire.jp/kokoku/019f84c7-e4e0-73b0-a437-9c2360ba1c07",
+    "https://compalyze.co.jp/company/8010001081675",
+    "https://prtimes.com/finance/8010001081675/settlement",
+    "https://catr.jp/companies/e77f7/16678"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新潟トランシス",
+   "results": [
+    "https://note.com/sankituushin/n/n245926916cbd",
+    "https://note.com/massina/n/n2d61a32bb0e9",
+    "https://note.com/norimononews/n/ncbfd99e03d3f",
+    "https://note.com/10works/n/n0f67a3ce55de",
+    "https://note.com/arcmasters/n/n3929cab2aa46",
+    "https://note.com/kiwa_railway/n/n0f1a391e2f24",
+    "https://tales.note.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新潟トランシス",
+   "results": [
+    "https://x.com/kessan_db/status/2076267529077670025",
+    "https://x.com/TrainTravelLife/status/2017708702737043489",
+    "https://x.com/0298slc59ks/status/2128295542551953787",
+    "https://x.com/0518nitori/status/2062898543975956893",
+    "https://x.com/albirex_pr/status/2084459556365914540",
+    "https://x.com/shigurelike0518/status/2116381469149151625",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新潟トランシス",
+   "results": [
+    "https://jp.linkedin.com/company/新潟トランシス（株）",
+    "https://jp.linkedin.com/in/yasuhiko-otsuki-大築-康彦-44a778172",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7437059236750139392/",
+    "https://ss.linkedin.com/company/classmethod",
+    "https://www.linkedin.com/posts/yasuhiko-otsuki-大築-康彦-44a778172_新潟トランシス-新潟トランシス-niigatatransys-activity-7431688838273716224-QwrZ",
+    "https://jp.linkedin.com/in/次記-種村-04bb28228",
+    "https://jp.linkedin.com/posts/yasuhiko-otsuki-大築-康彦-44a778172_新潟トランシス-新潟トランシス-新潟トランシス-activity-7419003522190598144-Z8E4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 新潟トランシス",
+   "results": [
+    "https://www.facebook.com/pages/新潟トランシス/106015112838176/",
+    "https://www.facebook.com/railwayfan/posts/2006年新潟トランシス製のjr西事業用車キヤ141は2両編成2本信号通信系統と軌道系統の検測項目を1編成で測定できる総合試験車でドクターwestと呼ばれていま/1612712420893625/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/railwaypress/posts/ihi新潟トランシス売却地方向け気動車や超低床電車など製造前身は新潟鉄工鉄道ニュース-交通ニュース-鉄道-新潟トランシス-ihi-ジェイウィルパートナーズ/1222149399925625/",
+    "https://www.facebook.com/shougo.shimizu/posts/宇都宮ライトレールが導入した新潟トランシス製の車両が新潟製を導入した各事業者において部品入手困難等で廃車が進むなどの問題を抱えており今後のlrtの低床車両調達が/40062841213360550/",
+    "https://www.facebook.com/kurumanogarasuyasan.hachinohe/posts/とらん丸初めて聞いた見た新潟トランシスさんという会社が製造した常用式小型ロータリー除雪車だと販売終了しているというお話もありまして-見かけたら応援しましょう自動/1461889639279669/",
+    "https://www.facebook.com/p/一般社団法人新潟県ミャンマー人支援協会nmsa-61574555152230/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟トランシス note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/新潟トランシス",
+    "http://www.niigata-transys.com/message.html",
+    "https://www.niigata-transys.com/whats_new/20250806.html",
+    "https://kaijiwire.jp/kokoku/019f84c7-e4e0-73b0-a437-9c2360ba1c07",
+    "https://jp.linkedin.com/in/yasuhiko-otsuki-大築-康彦-44a778172",
+    "https://www.nikkei.com/article/DGXZQODZ00025_W3A310C2000000/",
+    "https://www.ihi.co.jp/technology/techinfo/contents_no/__icsFiles/afieldfile/2023/06/16/bf0bda5f131402c49fe4eda98d352959.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新潟トランシス X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/新潟トランシス",
+    "https://search.yahoo.co.jp/realtime/search/新潟トランシス/",
+    "https://x.com/0298slc59ks/status/2128295542551953787",
+    "https://4gousya.net/forums/post/79538",
+    "https://bakusai.com/thr_res/acode=4/ctgid=104/bid=2991/tid=6950257/",
+    "http://www.niigata-transys.com/",
+    "https://x.com/4gousya_update/status/1332237862432071680"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）"
+ }
+}

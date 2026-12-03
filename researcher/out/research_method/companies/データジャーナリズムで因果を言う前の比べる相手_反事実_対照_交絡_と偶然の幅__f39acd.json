@@ -8,225 +8,35 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T00:54:49.254819+00:00",
+ "researched_at": "2026-12-03T22:25:34.139717+00:00",
  "evidence": {
-  "突き合わせ・推定": [
+  "失敗・落とし穴": [
    {
-    "quote": "You should be skeptical of any headline that says the number of jobs in the United States has changed by fewer than about 105,000 since last month. That’s because the monthly jobs growth estimate has a",
+    "quote": "Consider unemployment again. A survey asks a few questions of many people, so that we can count how many people are unemployed. We can also find patterns of connection between employment status and location, education, age, and so on. To see these patterns truly, without bias, we must either count every single person or take a random sample. That is, a random sample is a",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "It couldn’t have been long before someone thought of counting by letting each of the chosen stand for 10, but millennia passed before anyone was able to estimate the accuracy of this process.",
+    "quote": "The crimes that get reported are always the most serious. Content analysis has shown that coverage is biased toward victims who are young, female, white, and famous, as well as crimes which are particularly gruesome or sexual. Yet these examples are the stuff from which our perceptions are formed. it’s enough to make a media researcher weep:",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "This formula makes it possible to tally the number of ways to get a sample with any particular number of unemployed people. Dividing the number of possible samples for each level of unemployment by the total of 2,118,760 possible samples gives the probability of seeing each possible unemployment estimate.",
+    "quote": "Not only is crime reporting biased in a statistical sense, but the psychological dominance of examples means that readers end up believing almost the opposite of the truth. This is a type of media bias that is seldom discussed or criticized.",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Estimated Unemployment",
+    "quote": "Not everyone is on Twitter, not everyone is Tweeting, and even fewer are speaking on the topic of your story. This data has a bias toward certain types of people, and you don’t really know which kind of people those are. There is surely useful information to be got from social media, but it is not the same kind of information you can get from a random sample.",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": ". Because this interval covers a 40% range, and our best estimate is right in the middle, we say that the estimate has a margin of error of 20%. The",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "And that’s it. We’ve now calculated the margin of error on our unemployment estimate. There many different ways of phrasing our result, which all mean the same thing.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This is how we know the error in our monthly unemployment estimates. The Current Population Survey samples 150,000 people out of 300,000,000. The Bureau of Labor statistics has run the math and worked out that it’ll get within 300,000 of the true unemployment rate 90 percent of the time, which corresponds to 0.2% difference in the national unemployment rate.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Large counts are usually estimates, which differ from the true value by some amount.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "it’s very tempting to interpret something as meaningful when it could just as easily be a coincidence—especially if it makes a good story. But dumb luck is always in the running as an explanation for your data. To try to untangle chance from other factors, we can estimate the probability of sheer coincidence.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "But is it really “extremely improbable?” Nate Silver has estimated the odds:",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "your data. This comes out in the mathematical derivation of the method, which says we need to multiply our Bayes factor of 2.3 to 1 by the prior odds to get a final estimate.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "There is a lot more to say about this method of comparing the likelihood that different models generated your data. The method here only applies to multiple-choice questions, whereas real work often estimates a parameter: how",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Thus, dying in a terrorist attack can seem just as probable as being struck by lightning even though a conservative estimate puts lighting at least ten times more likely. Telling people the actual numbers does not change this perception, because their perception is not based on numbers!",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Lifetime odds of being struck by lightning estimated at 1 in 12,000 by NOAA, based on 2004–2013 averages.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "PDFs and printed copies of this report are available on the",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Denise Schmandt-Besserat, “Tokens and Writing: The Cognitive Development,”SCRIPTA (2009): 145–154, https://sites.utexas.edu/dsb/files/2014/01/TokensWriting_the_Cognitive_Development.pdf.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Brian Gratton and Myron P. Guttman, “Hispanics in the United States 1850–1990,” Historical Methods, 3 (2000), https://www.latinamericanstudies.org/immigration/Hispanics-US-1850-1990.pdf.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "“Sixteenth Decennial Census of the United States, Instructions to Enumerators,Population and Agriculture,” U.S. Census Bureau, 1940, https://www.census.gov/history/pdf/1940instructions.pdf.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Steven Raphael and Jens Ludwig, Evaluating Gun Policy: Effects on Crime and Violence (Chicago: Brookings Institution Press, 2003), 251–277, https://home.uchicago.edu/ludwigj/papers/Exile_chapter_2003.pdf.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Andrew Gelman, “Statistics for Cigarette Sellers,” Chance, 3 (2012), https://www.stat.columbia.edu/~gelman/research/published/ChanceEthics4.pdf.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Bikaramjit Mann and Evan Wood, “Confounding in Observational Studies Explained,” The Open Epidemiology Journal (2012), https://benthamopen.com/contents/pdf/TOEPIJ/TOEPIJ-5-18.pdf.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "This is a book about the principles behind data journalism. Not what visualization software to use and how to scrape a website, but the fundamental ideas that underlie the human use of data. This isn’t “how to use data” but “how data works.”",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Sometimes this is not a simple thing to do. It seems clear enough how to quantify the number of cars sold or the amount of grain exported, where counting has the feel of something objective and definite. But journalists are interested in many other things where the proper relationship between the words, the numbers, and the world is much less clear.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "It’s not clear how census-takers were supposed to determine someone’s ancestry going back generations, or how they applied this rule in practice, or if they even read the instructions—meaning that we don’t know quite how to interpret the racial categories of the early twentieth-century census. If the collection method is obscure, so is the data.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Anyone working with friction has to choose how to quantify it.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Usually there is some end goal, some purpose to collecting data, and you can ask whether any particular quantification method serves that purpose. And you can ask about the end purpose, too, the frame of the entire thing. Different quantification methods serve different stories.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "My goal is to give you the higher-level logic of the whole process of statistical analysis. For any particular problem you will need specific technical tools, but those choices must be guided by a larger framework.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The first step in data analysis is seeing the frame: the assumptions about how the data was collected and what it means.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Second, correlation. The decrease could be related to the earlier closing time without being caused by it. Perhaps the police stepped up patrols to enforce the new law, and it’s this increased presence that is reducing crime, not the new closing time itself.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "There is a completely general method of accounting for chance which forms the basis of modern statistical reasoning.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Instead I’m going to walk through a specific Bayesian method, a general way to answer multiple-choice questions when the answer is obscured by randomness. My purpose is to show the basic logic of the process, and to show that this logic is commonsensical and understandable. Don’t let statistics be mysterious to you!",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "your data. This comes out in the mathematical derivation of the method, which says we need to multiply our Bayes factor of 2.3 to 1 by the prior odds to get a final estimate.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "There is a lot more to say about this method of comparing the likelihood that different models generated your data. The method here only applies to multiple-choice questions, whereas real work often estimates a parameter: how",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "But the fundamental logic of comparing how often different possibilities would produce your observed data carries through to the most complex analyses. I hope this example gives the flavor of how a single unifying framework has been used to solve problems in medicine, cryptography, ballistics, insurance, and just about every other human activity.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Bayesian statistics is something remarkable, and I find its wide success incredible, unlikely, and almost shockingly too good to be true. You can always start from the general framework and work your way toward the details of your problem. This road demands more of the student, but it is the antidote to staring at equations and wondering if they apply.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Any claim of cause is implicitly a claim about data from a world we don’t ever get to see: a world where the cause never happened. it’s worth thinking about how to approximate this world through comparisons or modeling. Just looking for increases or decreases is not enough. As the Project Exile researchers put it:",
+    "quote": "Ruth Hamill, Timothy DeCamp Wilson, and Richard E. Nisbett, “Insensitivity to Sample Bias: Generalizing From Atypical Cases,” Journal of Personality and Social Psychology, 4 (1980).",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -324,33 +134,223 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "失敗・落とし穴": [
+  "一次情報の探し方": [
    {
-    "quote": "Consider unemployment again. A survey asks a few questions of many people, so that we can count how many people are unemployed. We can also find patterns of connection between employment status and location, education, age, and so on. To see these patterns truly, without bias, we must either count every single person or take a random sample. That is, a random sample is a",
+    "quote": "PDFs and printed copies of this report are available on the",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "The crimes that get reported are always the most serious. Content analysis has shown that coverage is biased toward victims who are young, female, white, and famous, as well as crimes which are particularly gruesome or sexual. Yet these examples are the stuff from which our perceptions are formed. it’s enough to make a media researcher weep:",
+    "quote": "Denise Schmandt-Besserat, “Tokens and Writing: The Cognitive Development,”SCRIPTA (2009): 145–154, https://sites.utexas.edu/dsb/files/2014/01/TokensWriting_the_Cognitive_Development.pdf.",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Not only is crime reporting biased in a statistical sense, but the psychological dominance of examples means that readers end up believing almost the opposite of the truth. This is a type of media bias that is seldom discussed or criticized.",
+    "quote": "Brian Gratton and Myron P. Guttman, “Hispanics in the United States 1850–1990,” Historical Methods, 3 (2000), https://www.latinamericanstudies.org/immigration/Hispanics-US-1850-1990.pdf.",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Not everyone is on Twitter, not everyone is Tweeting, and even fewer are speaking on the topic of your story. This data has a bias toward certain types of people, and you don’t really know which kind of people those are. There is surely useful information to be got from social media, but it is not the same kind of information you can get from a random sample.",
+    "quote": "“Sixteenth Decennial Census of the United States, Instructions to Enumerators,Population and Agriculture,” U.S. Census Bureau, 1940, https://www.census.gov/history/pdf/1940instructions.pdf.",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "Ruth Hamill, Timothy DeCamp Wilson, and Richard E. Nisbett, “Insensitivity to Sample Bias: Generalizing From Atypical Cases,” Journal of Personality and Social Psychology, 4 (1980).",
+    "quote": "Steven Raphael and Jens Ludwig, Evaluating Gun Policy: Effects on Crime and Violence (Chicago: Brookings Institution Press, 2003), 251–277, https://home.uchicago.edu/ludwigj/papers/Exile_chapter_2003.pdf.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Andrew Gelman, “Statistics for Cigarette Sellers,” Chance, 3 (2012), https://www.stat.columbia.edu/~gelman/research/published/ChanceEthics4.pdf.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Bikaramjit Mann and Evan Wood, “Confounding in Observational Studies Explained,” The Open Epidemiology Journal (2012), https://benthamopen.com/contents/pdf/TOEPIJ/TOEPIJ-5-18.pdf.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "You should be skeptical of any headline that says the number of jobs in the United States has changed by fewer than about 105,000 since last month. That’s because the monthly jobs growth estimate has a",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "It couldn’t have been long before someone thought of counting by letting each of the chosen stand for 10, but millennia passed before anyone was able to estimate the accuracy of this process.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This formula makes it possible to tally the number of ways to get a sample with any particular number of unemployed people. Dividing the number of possible samples for each level of unemployment by the total of 2,118,760 possible samples gives the probability of seeing each possible unemployment estimate.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Estimated Unemployment",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Because this interval covers a 40% range, and our best estimate is right in the middle, we say that the estimate has a margin of error of 20%. The",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "And that’s it. We’ve now calculated the margin of error on our unemployment estimate. There many different ways of phrasing our result, which all mean the same thing.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This is how we know the error in our monthly unemployment estimates. The Current Population Survey samples 150,000 people out of 300,000,000. The Bureau of Labor statistics has run the math and worked out that it’ll get within 300,000 of the true unemployment rate 90 percent of the time, which corresponds to 0.2% difference in the national unemployment rate.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Large counts are usually estimates, which differ from the true value by some amount.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "it’s very tempting to interpret something as meaningful when it could just as easily be a coincidence—especially if it makes a good story. But dumb luck is always in the running as an explanation for your data. To try to untangle chance from other factors, we can estimate the probability of sheer coincidence.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "But is it really “extremely improbable?” Nate Silver has estimated the odds:",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "your data. This comes out in the mathematical derivation of the method, which says we need to multiply our Bayes factor of 2.3 to 1 by the prior odds to get a final estimate.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "There is a lot more to say about this method of comparing the likelihood that different models generated your data. The method here only applies to multiple-choice questions, whereas real work often estimates a parameter: how",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Thus, dying in a terrorist attack can seem just as probable as being struck by lightning even though a conservative estimate puts lighting at least ten times more likely. Telling people the actual numbers does not change this perception, because their perception is not based on numbers!",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Lifetime odds of being struck by lightning estimated at 1 in 12,000 by NOAA, based on 2004–2013 averages.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "This is a book about the principles behind data journalism. Not what visualization software to use and how to scrape a website, but the fundamental ideas that underlie the human use of data. This isn’t “how to use data” but “how data works.”",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Sometimes this is not a simple thing to do. It seems clear enough how to quantify the number of cars sold or the amount of grain exported, where counting has the feel of something objective and definite. But journalists are interested in many other things where the proper relationship between the words, the numbers, and the world is much less clear.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "It’s not clear how census-takers were supposed to determine someone’s ancestry going back generations, or how they applied this rule in practice, or if they even read the instructions—meaning that we don’t know quite how to interpret the racial categories of the early twentieth-century census. If the collection method is obscure, so is the data.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Anyone working with friction has to choose how to quantify it.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Usually there is some end goal, some purpose to collecting data, and you can ask whether any particular quantification method serves that purpose. And you can ask about the end purpose, too, the frame of the entire thing. Different quantification methods serve different stories.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "My goal is to give you the higher-level logic of the whole process of statistical analysis. For any particular problem you will need specific technical tools, but those choices must be guided by a larger framework.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The first step in data analysis is seeing the frame: the assumptions about how the data was collected and what it means.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Second, correlation. The decrease could be related to the earlier closing time without being caused by it. Perhaps the police stepped up patrols to enforce the new law, and it’s this increased presence that is reducing crime, not the new closing time itself.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "There is a completely general method of accounting for chance which forms the basis of modern statistical reasoning.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Instead I’m going to walk through a specific Bayesian method, a general way to answer multiple-choice questions when the answer is obscured by randomness. My purpose is to show the basic logic of the process, and to show that this logic is commonsensical and understandable. Don’t let statistics be mysterious to you!",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "your data. This comes out in the mathematical derivation of the method, which says we need to multiply our Bayes factor of 2.3 to 1 by the prior odds to get a final estimate.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "There is a lot more to say about this method of comparing the likelihood that different models generated your data. The method here only applies to multiple-choice questions, whereas real work often estimates a parameter: how",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "But the fundamental logic of comparing how often different possibilities would produce your observed data carries through to the most complex analyses. I hope this example gives the flavor of how a single unifying framework has been used to solve problems in medicine, cryptography, ballistics, insurance, and just about every other human activity.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Bayesian statistics is something remarkable, and I find its wide success incredible, unlikely, and almost shockingly too good to be true. You can always start from the general framework and work your way toward the details of your problem. This road demands more of the student, but it is the antidote to staring at equations and wondering if they apply.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Any claim of cause is implicitly a claim about data from a world we don’t ever get to see: a world where the cause never happened. it’s worth thinking about how to approximate this world through comparisons or modeling. Just looking for increases or decreases is not enough. As the Project Exile researchers put it:",
     "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -371,6 +371,11 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/platypus2000jp/n/nd95b71edbb3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/momoen_de/n/ndb1acc01b83e",
     "status": "ok",
     "method": "http"
@@ -381,133 +386,88 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/platypus2000jp/n/nd95b71edbb3d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/openwave/n/n86c4590c143a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/repkuririn7/n/n5b9d7572d30d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/macromill/n/n73fa02c20ec3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.krsk-phs.com/entry/counterfactual_assumptions",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://uxdaystokyo.com/articles/data_analyze_and_bias/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://wakara.co.jp/mathlog/20260104",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2724/2018",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://elsur.jpn.org/mt/cat13/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ouj.ac.jp/doc/kamoku/kyouyou/1984_syllabus.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.jabes1993.org/%E7%B5%8C%E5%96%B6%E5%80%AB%E7%90%86%E5%AD%A6%E4%BC%9A%E8%AA%8C_%E7%AC%AC31%E5%8F%B7.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://hgpi.org/wp-content/uploads/advocacy-college.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://opac.ll.chiba-u.jp/da/curator/900120516/dissertation_gist_202203.pdf",
+    "url": "https://x.com/mMEDICI_Inc/article/2065374280419004739",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://qiqumo.jp/contents/knowhow/3241",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asmarq.co.jp/column/column-cat/glossary/confounding/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/mrs1226/misc/55559523",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2721/2015",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.datacurrent.co.jp/column/correlation_causation20211109/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ai.jmir.org/2026/1/e76928/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://data.journalism.columbia.edu/sites/data.journalism.columbia.edu/files/content/curious-journalist-s-guide-to-data.pdf",
+    "url": "https://www.library.osaka-u.ac.jp/wp-content/uploads/2026_SS-033.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://journalistsresource.org/media/margin-error-journalists-surveys-polls/",
+    "url": "https://www.icrweb.jp/pluginfile.php/802/mod_resource/content/2/ICRweb_20191030.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/article/ojjams/38/1/38_169/_pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://getta.jp/gp-philosophy-overview/economics-encyclopedia/econ-credibility-revolution/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://sciencemediacentre.es/en/short-guide-statistics-journalists-how-open-black-box-scientific-study",
+    "url": "https://www.transparently.jp/dskentei/causal-inference",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/",
+    "url": "https://i-datascience.com/2026/10/31/%E3%80%90%E5%8C%BB%E7%99%82%E7%B5%B1%E8%A8%88%E7%89%88%E3%80%91%E5%8F%8D%E4%BA%8B%E5%AE%9F%E3%81%A8%E6%BD%9C%E5%9C%A8%E3%82%A2%E3%82%A6%E3%83%88%E3%82%AB%E3%83%A0%EF%BC%9A%E5%9B%A0%E6%9E%9C%E5%8A%B9/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
+    "url": "https://www.m.u-tokyo.ac.jp/sph/wp-content/uploads/2024/09/060e811d2c2c4818de8af815c3dbd750.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://hkashima.github.io/FSM2022_13.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://mmedici.co.jp/mmedici-library/zUxQIgoy",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://datadrivendetroit.org/blog/2019/12/27/comparing-data-how-to-use-reliability-measures-in-real-life/",
+    "url": "https://marginaleffects.com/chapters/comparisons.html",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S1048984323000012",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ds701.cds.bu.edu/14-Causal-Inference.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://onlinelibrary.wiley.com/doi/10.1111/ajps.12723",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sciencedirect.com/science/article/pii/S0895435620311756",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -518,11 +478,27 @@
    "results": [
     "https://note.com/m3dag/n/n3db1f5090e0e",
     "https://note.com/yu_epiphany/n/n80f78e5600d0",
+    "https://note.com/platypus2000jp/n/nd95b71edbb3d",
     "https://note.com/momoen_de/n/ndb1acc01b83e",
     "https://note.com/biostat_lab/n/naa6165d6ff13",
-    "https://note.com/platypus2000jp/n/nd95b71edbb3d",
     "https://note.com/openwave/n/n86c4590c143a",
-    "https://note.com/kuro_hakos/n/n843b073e5863"
+    "https://note.com/ready_honest8301/n/n0157f00e63b0"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務 note",
+   "results": [
+    "https://x.com/mMEDICI_Inc/article/2065374280419004739",
+    "https://www.library.osaka-u.ac.jp/wp-content/uploads/2026_SS-033.pdf",
+    "https://www.icrweb.jp/pluginfile.php/802/mod_resource/content/2/ICRweb_20191030.pdf",
+    "https://note.com/momoen_de/n/ndb1acc01b83e",
+    "https://www.jstage.jst.go.jp/article/ojjams/38/1/38_169/_pdf",
+    "https://getta.jp/gp-philosophy-overview/economics-encyclopedia/econ-credibility-revolution/",
+    "https://www.transparently.jp/dskentei/causal-inference"
    ],
    "engines": [
     "ddgs:google"
@@ -530,94 +506,62 @@
    "n_hits": 7
   },
   {
-   "query": "データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務 note",
-   "results": [
-    "https://note.com/repkuririn7/n/n5b9d7572d30d",
-    "https://note.com/macromill/n/n73fa02c20ec3",
-    "https://www.krsk-phs.com/entry/counterfactual_assumptions",
-    "https://uxdaystokyo.com/articles/data_analyze_and_bias/",
-    "https://wakara.co.jp/mathlog/20260104",
-    "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2724/2018",
-    "https://note.com/globis_engineers/n/n3f45bc222df8",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/0a32e609-d782-458a-8f03-660d8bb92f0e/",
-    "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
-    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
    "query": "データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務 やり方",
    "results": [
-    "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
-    "https://elsur.jpn.org/mt/cat13/",
-    "https://www.ouj.ac.jp/doc/kamoku/kyouyou/1984_syllabus.pdf",
-    "https://www.jabes1993.org/%E7%B5%8C%E5%96%B6%E5%80%AB%E7%90%86%E5%AD%A6%E4%BC%9A%E8%AA%8C_%E7%AC%AC31%E5%8F%B7.pdf",
-    "https://hgpi.org/wp-content/uploads/advocacy-college.pdf",
-    "https://opac.ll.chiba-u.jp/da/curator/900120516/dissertation_gist_202203.pdf",
-    "https://www.chosakai.gr.jp/wp/wp-content/uploads/2023/02/20230200_734pd.pdf",
-    "https://www.med.nagoya-u.ac.jp/yobo/dl/vol.14.pdf",
-    "https://sekine.c.ooco.jp/book/bookmemo.html",
-    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/"
+    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/",
+    "https://x.com/mMEDICI_Inc/article/2065374280419004739",
+    "https://www.library.osaka-u.ac.jp/wp-content/uploads/2026_SS-033.pdf",
+    "https://www.m.u-tokyo.ac.jp/sph/wp-content/uploads/2024/09/060e811d2c2c4818de8af815c3dbd750.pdf",
+    "https://www.transparently.jp/dskentei/causal-inference",
+    "https://hkashima.github.io/FSM2022_13.pdf",
+    "https://www.jstage.jst.go.jp/article/ojjams/38/1/38_169/_pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務 事例",
    "results": [
-    "https://qiqumo.jp/contents/knowhow/3241",
-    "https://www.krsk-phs.com/entry/counterfactual_assumptions",
-    "https://www.asmarq.co.jp/column/column-cat/glossary/confounding/",
-    "https://researchmap.jp/mrs1226/misc/55559523",
-    "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2721/2015",
-    "https://wakara.co.jp/mathlog/20260104",
-    "https://www.datacurrent.co.jp/column/correlation_causation20211109/",
-    "https://kunitomo-lab.sakura.ne.jp/2021-3-3Open(S).pdf",
-    "https://ai.jmir.org/2026/1/e76928/",
-    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/"
+    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/",
+    "https://x.com/mMEDICI_Inc/article/2065374280419004739",
+    "https://www.icrweb.jp/pluginfile.php/802/mod_resource/content/2/ICRweb_20191030.pdf",
+    "https://www.m.u-tokyo.ac.jp/sph/wp-content/uploads/2024/09/060e811d2c2c4818de8af815c3dbd750.pdf",
+    "https://www.jstage.jst.go.jp/article/ojjams/38/1/38_169/_pdf",
+    "https://www.transparently.jp/dskentei/causal-inference",
+    "https://mmedici.co.jp/mmedici-library/zUxQIgoy"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "data journalism counterfactual comparison confounding chance small counts margin of error guide",
    "results": [
-    "https://data.journalism.columbia.edu/sites/data.journalism.columbia.edu/files/content/curious-journalist-s-guide-to-data.pdf",
-    "https://journalistsresource.org/media/margin-error-journalists-surveys-polls/",
-    "https://sciencemediacentre.es/en/short-guide-statistics-journalists-how-open-black-box-scientific-study",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4877414/",
-    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
-    "https://datadrivendetroit.org/blog/2019/12/27/comparing-data-how-to-use-reliability-measures-in-real-life/",
-    "https://www.qualtrics.com/articles/strategy-research/margin-of-error/",
-    "https://knology.org/article/numbers-in-the-news-margin-of-error/",
+    "https://marginaleffects.com/chapters/comparisons.html",
+    "https://www.sciencedirect.com/science/article/pii/S1048984323000012",
+    "https://ds701.cds.bu.edu/14-Causal-Inference.html",
     "https://gijn.org/stories/data-reporting-donts-tips-avoid-misleading-numbers/",
-    "https://www.researchgate.net/publication/346765522_Approaches_to_Addressing_Missing_Values_Measurement_Error_and_Confounding_in_Epidemiologic_Studies"
+    "https://onlinelibrary.wiley.com/doi/10.1111/ajps.12723",
+    "https://www.sciencedirect.com/science/article/pii/S0895435620311756",
+    "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E734F72109F1BE99836E268DF3AA0359/S2513843X24000355a.pdf/methods-in-causal-inference-part-1-causal-diagrams-and-confounding.pdf"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務",
    "results": [
     "https://note.com/yu_epiphany/n/n80f78e5600d0",
     "https://note.com/cy_larm/n/n9251890dec5b",
+    "https://note.com/catchup/n/n804652e6cf3a",
+    "https://note.com/platypus2000jp/n/nd95b71edbb3d",
     "https://note.com/momoen_de/n/ndb1acc01b83e",
     "https://note.com/biostat_lab/n/naa6165d6ff13",
-    "https://note.com/platypus2000jp/n/nd95b71edbb3d",
-    "https://note.com/bactelia19/n/nbd5eb6979a9b",
     "https://note.com/m3dag/n/n3db1f5090e0e"
    ],
    "engines": [
@@ -630,10 +574,10 @@
    "results": [
     "https://x.com/Dataibridge_01/status/2064351334690910597",
     "https://x.com/mMEDICI_Inc/article/2065374280419004739",
-    "https://x.com/Dataibridge_01/status/2065635290732249118",
     "https://x.com/smo_yutohisano/status/2074054537707663494",
-    "https://x.com/mMEDICI_Inc/article/2067552926709731407",
     "https://x.com/Dataibridge_01/status/2086322900991434933",
+    "https://x.com/mMEDICI_Inc/article/2067552926709731407",
+    "https://x.com/Dataibridge_01/status/2065635290732249118",
     "https://x.com/tarantula_ds_/status/2127342053235519898"
    ],
    "engines": [
@@ -644,13 +588,13 @@
   {
    "query": "site:linkedin.com データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務",
    "results": [
+    "https://jp.linkedin.com/pulse/causality-counterfactuals-role-iot-digital-twin-dr-pg-madhavan?tl=ja",
     "https://jp.linkedin.com/pulse/counterfactuals-causal-inference-peter-walker-hns2e?tl=ja",
     "https://www.linkedin.com/posts/ku2t_本の紹介反事実と因果推論武田邦敬kunihiro-takeda-activity-7186335641662558209-WlLn",
-    "https://jp.linkedin.com/posts/datascience222_仮想的な反事実の分析-activity-7153855128507191296-iZTe",
     "https://www.linkedin.com/posts/hiroki-hamagami-867b1611b_datarobotを用いたアップリフトモデリング-activity-6996099567683334144-_jN0",
-    "https://jp.linkedin.com/pulse/causality-counterfactuals-role-iot-digital-twin-dr-pg-madhavan?tl=ja",
-    "https://jp.linkedin.com/pulse/types-ai-causality-optimas-ai-technologies-vd1wc?tl=ja",
-    "https://jp.linkedin.com/pulse/平均で結論を出す統計から異質性と因果経路で説明する意思決定への転換-michio-okazaki-9i5hc"
+    "https://jp.linkedin.com/pulse/causal-reasoning-counterfactual-analysis-multi-agent-systems-rao-qke9e?tl=ja",
+    "https://jp.linkedin.com/pulse/平均で結論を出す統計から異質性と因果経路で説明する意思決定への転換-michio-okazaki-9i5hc",
+    "https://jp.linkedin.com/pulse/因果推論という言葉と実際に使われている推定手法がズレる理由-michio-okazaki-6yhmc"
    ],
    "engines": [
     "ddgs:google"
@@ -665,77 +609,59 @@
     "https://www.facebook.com/JCEJinfo/posts/シノドスに対談掲載データジャーナリズムで常識を覆す赤倉優蔵亀松太郎藤代裕之日本ジャーナリスト教育センターjcejが行ったジャーナリストキャンプでデータジャーナリ/624311300946812/",
     "https://www.facebook.com/naoya.wada.16/posts/-９１１から四半世紀そして解決型報道の可能性-260911-fri-２５年前の今日はどこで何をしていたかとの問いかけから始まった今回の金曜懇話会エネルギーを主題/10247978299137297/",
     "https://www.facebook.com/tms.japan/posts/7110447355675076/",
-    "https://www.facebook.com/tms.japan/videos/事実factは不変真実truthは可変情報氾濫時代にこそ求められる判断の羅針盤-fact事実とは証拠やデータに基づき観察や実験を通じて検証可能な情報である-個人/4485885218333925/",
-    "https://www.facebook.com/groups/490748717675475/"
+    "https://www.facebook.com/tomoki.kurose/posts/事実やデータに織り交ぜて怪しげな情報を入れ込むし話は勢いある話の内容が幅広く立て板に水で話続けるのてなんかおかしいぞと思ってもリアルタイムでこれが間違いと理解指/27717403981255596/",
+    "https://www.facebook.com/hitoshi.kinoshita/posts/マクロデータや公開資料をいくら並べても相手は信用しないなぜかそんなことは既に知っているからです知っている情報を並べ直すだけなら時間の無駄でしかありませんさらにa/10163834773802162/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務 note 社長",
-   "results": [
-    "https://note.com/repkuririn7/n/n5b9d7572d30d",
-    "https://www.inter-bee.com/2012/common/book/review2012ja/m/textindex/index.html",
-    "https://note.com/ku2t/n/nbdad7229f4c4",
-    "https://www.krsk-phs.com/entry/counterfactual_assumptions",
-    "https://note.com/m3dag/n/n3db1f5090e0e",
-    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
-    "https://news.rease.co.jp/n/n3ef06df59a7b",
-    "https://wakara.co.jp/mathlog/20260104",
-    "https://tjo.hatenablog.com/entry/2024/02/28/174811",
-    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "データジャーナリズムで因果を言う前の比べる相手（反事実・対照・交絡）と偶然の幅（小さい件数・誤差の範囲）の実務 X 投稿",
    "results": [
-    "https://hkashima.github.io/FSM2023_13.pdf",
-    "https://mmedici.co.jp/mmedici-library/zUxQIgoy",
-    "https://www.ism.ac.jp/editsec/toukei/abstract/62-1j.html",
-    "https://www.docswell.com/s/she-knows-a-key/ZRP4NK-2022-09-08-225450",
-    "https://www.nies.go.jp/pr/publications/news/35/35-6/35-6-05.html",
-    "https://www.medi-08-data-06.work/entry/causal_inference_basic",
-    "https://jeaweb.jp/activities/seminars/individual.html?entry_id=2845",
-    "https://x.com/tanimoto_akira/status/2126282553053397382",
-    "https://www.youtube.com/watch?v=5Nxt2saOw60",
-    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/"
+    "https://i-datascience.com/2026/10/31/【医療統計版】反事実と潜在アウトカム：因果効/",
+    "https://x.com/mMEDICI_Inc/article/2065374280419004739",
+    "https://disassemble-channel.com/structural-causal-model/",
+    "https://www.jstage.jst.go.jp/article/ojjams/38/1/38_169/_pdf",
+    "https://www.m.u-tokyo.ac.jp/sph/wp-content/uploads/2024/09/060e811d2c2c4818de8af815c3dbd750.pdf",
+    "https://www.transparently.jp/dskentei/causal-inference",
+    "https://getta.jp/gp-philosophy-overview/economics-encyclopedia/econ-credibility-revolution/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "data journalism counterfactual comparison confounding chance small counts margin of error guide site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/balagangadharathilak",
-    "https://www.linkedin.com/in/sanghoonio",
-    "https://www.linkedin.com/in/eddie-landesberg",
-    "https://nl.linkedin.com/in/alejandroalvarezperez",
-    "https://ca.linkedin.com/in/matthew-provencher-05576b177",
-    "https://nl.linkedin.com/in/lkhagvaaerdenesuren",
-    "https://co.linkedin.com/in/themarketingscientist/es",
-    "https://my.linkedin.com/in/lim-zi-xiang-datascience",
     "https://www.linkedin.com/pulse/causal-inference-ii-counterfactuals-randomization-confounder-medin",
-    "https://www.linkedin.com/posts/handy-research_episode-11-counterfactual-framework-practical-activity-7439697916736229376-BenY"
+    "https://www.linkedin.com/pulse/causal-inference-scenario-illustration-ajay-taneja-ejzsf",
+    "https://in.linkedin.com/company/the-margin",
+    "https://no.linkedin.com/pulse/pooled-data-mmm-borrowed-strength-shared-noise-james-walker-h67pe?tl=no",
+    "https://www.linkedin.com/pulse/genai-social-science-part-i-unstructured-data-victor-aguiar-ph-d--40wne/",
+    "https://www.linkedin.com/advice/1/what-best-practices-addressing-confounding-variables-jkejf",
+    "https://in.linkedin.com/school/cmc-vellore/",
+    "https://www.linkedin.com/posts/handy-research_episode-11-counterfactual-framework-practical-activity-7439697916736229376-BenY",
+    "https://www.linkedin.com/pulse/potential-outcomes-challenge-counterfactuals-athulya-ganapathi-kandy-isjwc",
+    "https://www.linkedin.com/advice/0/how-can-you-address-bias-confounding-variables"
    ],
    "engines": [
     "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 15
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 18,
+ "runs": 19,
  "first_researched_at": "2026-11-05T20:04:55.850292+00:00"
 }

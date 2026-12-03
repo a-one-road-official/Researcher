@@ -1,0 +1,390 @@
+{
+ "name": "CTEK TECHNOLOGY CORPORATION",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:04:41.144418+00:00",
+ "official_url": "https://www.ctek.com.tw/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ctek.com.tw/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://kk-tcl.co.jp/ctek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.was-inc.net/product/ctek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.battery.co.jp/brand/ctek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tohatsu.com/ffdp/jp/vehicle/img/c-charger.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.was-inc.net/product/ctek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kk-tcl.co.jp/ctek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.battery.co.jp/brand/ctek/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ctechcorp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ctekedm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ctechcorp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mfg.com/manufacturer/ctek-technology-corporation-taichung-taiwan-783964/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.madesmarter.uk/resources/case-study-c-tec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ctek.com/en-us/blogs/ctek-magazine?srsltid=AY6E9615JuzStRDgFxd-esUWHKOo31GLmBwWbf0NJdUJL21b93i5PH1G",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cytekcorp.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sustainablemarketing.com.au/projects-portfolio/marketing-of-automotive-products-ctek",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ctek.com/?srsltid=AY6E962FubOcm3n_HG_GbH1TnSRrzLyAuMdDink5ijvqJVxnUOg48cB5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makeitapp.com/en/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eco-fyle.com/white-label-reseller-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/58129-39",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/ctek-corp/42899956",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ctekgroup.com/en/investors/key-financial-figures/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/CTEK.ST/profile/",
+    "status": "http_404",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION 日本 導入",
+   "results": [
+    "https://www.kk-tcl.co.jp/ctek/",
+    "https://www.was-inc.net/product/ctek/",
+    "https://www.battery.co.jp/brand/ctek/",
+    "https://www.tohatsu.com/ffdp/jp/vehicle/img/c-charger.pdf",
+    "https://www.youtube.com/watch?v=RVlywjbSN0Q",
+    "https://newscast.jp/news/937341",
+    "https://www.kk-tcl.co.jp/ctek/faq/customer/customer_ctek_map.php",
+    "https://zetapromotions.com/imported-electrical-appliances/",
+    "https://www.atpress.ne.jp/news/165140",
+    "https://ja.wikipedia.org/wiki/シーテック_(電設)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.was-inc.net/product/ctek/",
+    "https://www.kk-tcl.co.jp/ctek/",
+    "https://www.battery.co.jp/brand/ctek/",
+    "https://www.ctechcorp.co.jp/",
+    "https://ctekgroup.com/en/",
+    "https://www.ctct.co.jp/en/",
+    "https://www.ctc-g.co.jp/en/",
+    "https://www.ceatec.com/ja/exhibition/exhibitor-list.php",
+    "https://www.tama-p.co.jp/maker/",
+    "https://ja.wikipedia.org/wiki/キーサイト・テクノロジー"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 22
+  },
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION Japan",
+   "results": [
+    "https://ctekedm.com/",
+    "http://www.ctek.com.tw/en/index.html",
+    "https://www.ctechcorp.co.jp/",
+    "https://www.mfg.com/manufacturer/ctek-technology-corporation-taichung-taiwan-783964/",
+    "https://www.ezb2b.com/eng/c1999-c-tek-technology-corporation",
+    "https://www.amazon.co.jp/CTEK-%E3%83%9D%E3%83%BC%E3%82%BF%E3%83%96%E3%83%AB%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E5%85%85%E9%9B%BB%E5%99%A8-%E3%83%8F%E3%82%A4%E3%83%86%E3%82%AF%E3%83%91%E3%83%AF%E3%83%BC%E3%83%90%E3%83%B3%E3%82%AF%E4%BB%98%E3%81%8D-%E3%82%B9%E3%83%9E%E3%83%BC%E3%83%88%E3%83%90%E3%83%83%E3%83%86%E3%83%AA%E3%83%BC%E3%83%A1%E3%83%B3%E3%83%86%E3%83%8A%E3%83%B3%E3%82%B9-%E3%82%A2%E3%83%80%E3%83%97%E3%83%86%E3%82%A3%E3%83%96%E3%83%96%E3%83%BC%E3%82%B9%E3%83%88%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E4%BB%98%E3%81%8D/dp/B08WNCYNTH",
+    "https://ctek.com/?srsltid=AY6E961g_J9yurDrkTZnfr6deV_bQ9YVe3_llQjCIqLaQkczSxt4DqmA",
+    "https://item.rakuten.co.jp/ehimemachine/wcmxs5o0jp/",
+    "https://www.ctek.com/",
+    "https://ctekedm.com/home-english"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION manufacturing customer case study",
+   "results": [
+    "https://www.madesmarter.uk/resources/case-study-c-tec/",
+    "https://ctek.com/en-us/blogs/ctek-magazine?srsltid=AY6E9615JuzStRDgFxd-esUWHKOo31GLmBwWbf0NJdUJL21b93i5PH1G",
+    "https://www.cytekcorp.com/case-studies/",
+    "https://sustainablemarketing.com.au/projects-portfolio/marketing-of-automotive-products-ctek",
+    "https://altor.com/conversations/charged-for-the-future",
+    "https://ctek.com/blogs/ctek-magazine/how-ctek-is-helping-lamborghini-deliver-the-ultimate-driving-experience?srsltid=AY6E960OY8zYTggT8gz7PSIn6XGnyOXQp_SGwSSIEs9cMkjKKlR_DC3R",
+    "https://ctekgroup.com/wp-content/uploads/2025/04/CTEK-AR_ENG-2024-1.pdf",
+    "https://www.ctec-corp.com/customers/case-studies/",
+    "https://www.digi.com/company/press-releases/2021/digi-international-acquires-ctek"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION white label OR reseller OR partner program",
+   "results": [
+    "https://ctek.com/?srsltid=AY6E962FubOcm3n_HG_GbH1TnSRrzLyAuMdDink5ijvqJVxnUOg48cB5",
+    "https://www.makeitapp.com/en/reseller",
+    "https://eco-fyle.com/white-label-reseller-partner-program/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.carahsoft.com/partners/resellers-service-providers",
+    "https://www.mycompanyworks.com/reseller",
+    "https://selerix.com/who-we-serve/resellers/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://intandem.vcita.com/partner-program",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/58129-39",
+    "https://www.zoominfo.com/c/ctek-corp/42899956",
+    "https://ctekgroup.com/en/investors/key-financial-figures/",
+    "https://finance.yahoo.com/quote/CTEK.ST/profile/",
+    "https://quartr.com/companies/ctek_10987",
+    "https://ctekgroup.com/wp-content/uploads/2025/04/CTEK-AR_ENG-2024-1.pdf",
+    "https://simplywall.st/stocks/se/capital-goods/sto-ctek/ctek-shares",
+    "https://www.redeye.se/company/ctek/profile",
+    "https://finance.yahoo.com/quote/CTEK.ST/",
+    "https://tracxn.com/d/companies/ctek/__oRfzJXWUCGa38cWm2j_BGww48oungtO0ozzliqZvCvI"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com CTEK TECHNOLOGY CORPORATION",
+   "results": [
+    "https://note.com/diggle/n/n0242d389f44a?hl=en",
+    "https://note.com/dentsulabtokyo/n/n45a9968b6870?hl=en",
+    "https://note.com/okidesign/n/n20cfdd21a9f0",
+    "https://note.com/gentle_moraea373/n/nb3df6465b81c?hl=en",
+    "https://note.com/hiroshima_u10/n/n69d775b49e40",
+    "https://note.com/digitalmice/n/naa3a7a99d013?hl=en",
+    "https://note.com/infocom_research/n/n2a76c3bfa2b6?hl=en",
+    "https://note.com/gentle_moraea373/n/n374ee4fa3125?hl=en",
+    "https://note.com/digitalmice/n/n469ea0c503a1",
+    "https://note.com/digitalmice/n/na6e902159fe9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com CTEK TECHNOLOGY CORPORATION",
+   "results": [
+    "https://x.com/abhiadesai/status/2127197787372814506",
+    "https://x.com/ibisonlinestore/status/2119942823206441114",
+    "https://x.com/BenSchwerin",
+    "https://x.com/Sma_Reco/status/1936000874314399834",
+    "https://x.com/NickCortellucci",
+    "https://x.com/txbiz_ondemand/status/2120426356672700571",
+    "https://x.com/coatuemgmt",
+    "https://x.com/wingstuff",
+    "https://x.com/Atrium_Research",
+    "https://x.com/ctek_inc"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com CTEK TECHNOLOGY CORPORATION",
+   "results": [
+    "https://www.linkedin.com/company/ctek-sweden-ab",
+    "https://www.linkedin.com/company/ctek",
+    "https://nz.linkedin.com/company/combined-technoligies",
+    "https://www.linkedin.com/company/ctek-tool-and-machine-co-inc",
+    "https://www.linkedin.com/in/ceciliaroutledge/",
+    "https://nz.linkedin.com/in/bob-stokes-873581b",
+    "https://www.linkedin.com/in/chris-ctek-73718816a",
+    "https://www.linkedin.com/in/tamara-davis-4a033435",
+    "https://www.linkedin.com/in/leo-seitz-363a9071",
+    "https://in.linkedin.com/company/ctek-sweden-ab"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com CTEK TECHNOLOGY CORPORATION",
+   "results": [
+    "https://www.facebook.com/zenlow69/posts/the-smartest-chargers-ever-invented-ctek-chargers-use-advanced-technology-to-pro/1093125335707087/",
+    "https://www.facebook.com/groups/2649819628622377/posts/3991969651074028/",
+    "https://www.facebook.com/BandHAutospares/posts/the-new-ctek-battery-boost-and-chargeradaptive-booster-to-power-up-flat-batterie/1919594572723577/",
+    "https://www.facebook.com/groups/seadooforum/posts/2543473049338264/",
+    "https://www.facebook.com/groups/735824034641967/posts/1245006947057004/",
+    "https://www.facebook.com/groups/1008569317735440/posts/1358180879440947/",
+    "https://www.facebook.com/groups/4WDElectrical/posts/2019349014771896/",
+    "https://www.facebook.com/BaboosHardwareEssentials/posts/keep-your-battery-charged-keep-your-vehicle-ready-discover-ctek-smart-battery-ch/1767448315386603/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION note 社長",
+   "results": [
+    "https://ctek.com/?srsltid=AY6E960ACXyariwpWx0dQEM2Q6hCDu43OEcx2JWd8kgOxAILfIJPezwj",
+    "https://www.youtube.com/watch?v=6DAMB4GyjsA",
+    "https://ctekgroup.com/wp-content/uploads/2025/04/CTEK-AR_ENG-2024-1.pdf",
+    "https://www.trustpilot.com/review/www.ctek.com",
+    "https://theautobuilder.com/ctek-charger/",
+    "https://ctek.org/",
+    "https://www.atriumresearch.ca/ctek",
+    "https://note.com/diggle/n/n0242d389f44a",
+    "https://www.ctechcorp.co.jp/company/message/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "CTEK TECHNOLOGY CORPORATION X 投稿",
+   "results": [
+    "https://ctek.com/?srsltid=AY6E960A2U0aOoacwZanyxJn5zDOQm5MwgrxU6RhVSNcksbd1hvVsf_V",
+    "https://www.facebook.com/ctekbatterycharging/videos/this-is-the-next-generation-of-smart-chargingmeet-cs-one-gen-2-now-with-wi-fi-co/762015403000751/",
+    "https://se.linkedin.com/company/ctek-sweden-ab",
+    "https://ctekgroup.com/press-releases/view/8C77A3E712628BA4",
+    "https://www.youtube.com/watch?v=KJwvLwNaQl4",
+    "https://x.com/search?q=$CTEK",
+    "https://www.youtube.com/watch?v=6NvBT6bTvp4",
+    "https://www.facebook.com/ctekbatterycharging/",
+    "https://www.shopownermag.com/protect-sensitive-electronics-with-cteks-new-battery-chargers/",
+    "https://www.ctekchina.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

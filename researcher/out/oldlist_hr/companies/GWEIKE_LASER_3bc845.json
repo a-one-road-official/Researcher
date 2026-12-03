@@ -1,0 +1,1059 @@
+{
+ "name": "GWEIKE LASER",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T22:46:07.202394+00:00",
+ "official_url": "https://www.gweikecnc.com/",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "sales@wklaser.com",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "label": "Email",
+    "value": "sales@wklaser.com",
+    "url": "https://www.gweikecnc.com/ja/aboutus/",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Customer oriented, we have been providing quality services for customers in more than 150 countries and areas worldwide..",
+    "url": "https://www.gweikecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Learn about machine work and machine cutting through video.",
+    "url": "https://www.gweikecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "At 35.BI-MU, GWEIKE CNC connected high-power sheet cutting and tube processing with smaller, flexibl",
+    "url": "https://www.gweikecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What happens after the cut? At EuroBLECH in Hanover, GWEIKE CNC is putting sheet cutting, tube proce",
+    "url": "https://www.gweikecnc.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional focused on laser cutting machine",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Products are sold to USA, Canada, Australia, Europe, South east Asia,Africa etc,",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Gweike has a modem enter prise technology center and scientific and technological research and development team.",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Gweike has more than 500 professional young investment consultants.",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "At 35.BI-MU, GWEIKE CNC connected high-power sheet cutting and tube processing with smaller, flexible laser applications across the workshop.",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "What happens after the cut? At EuroBLECH in Hanover, GWEIKE CNC is putting sheet cutting, tube processing and bending into the same fabrication conversation.",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE will exhibit at the 140th Canton Fair, October 15–19, 2026. Visit Hall 20.1, Zone D, booths A07–12 and B12–17, to explore laser equipment for metal processing and compact producti",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover compact laser cutting, engraving, and marking solutions created for entrepreneurs, small businesses, creative studios, and customization service providers.",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE will attend AMTEX 2026 India at Booth D36 Hall 12, presenting fiber laser cutting, 12kW sheet metal cutting, and tube processing solutions for Indian manufacturers.",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE introduces the upgraded T3 Series heavy-duty tube laser cutting machine for 12m tube processing, bevel cutting, zero-tail cutting, and industrial fabrication.",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE Automatic Coil Flexible Production Line - Unlocking a new era of sheet metal processing",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "The application of laser cutting machine in small tube processing, is a competition of efficiency, cost, and precision.GWEIKE keeps exploring, innovating and revolutionizing, to stand",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "Four chucks, Dual procedure, Full mobility | Heavy-duty tube processing superstar debuts",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "At first glance, amazed by its strong bonesUpon closer inspection, impressed by its powerful brainGreat strength and agilityEmpower it of all kinds of delicate worksIt is the supersta",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE at EuroBLECH 2024 - Sheet Metal Processing Live Demos!",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "At FABTECH Canada 2026 in Toronto, visitors explored GWEIKE laser cutting equipment, discussed real production requirements, and learned more about fiber laser cutting, tube cutting, and intelligent metal fabrication solutions.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": ", where manufacturers, metal fabricators, job shops, and industrial production visitors explored laser cutting equipment and discussed practical metal processing needs with the GWEIKE team.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": ", visitors can see GWEIKE laser cutting solutions and speak with the team about machine selection, production planning, and application requirements.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "FABTECH Canada brings together manufacturing professionals who are looking for more efficient ways to cut, process, and manage metal parts. At the GWEIKE booth, many visitors are focusing on practical production questions, including cutting quality, machine stability, cutting speed, workshop layout, labor efficiency, and future automation planning.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "These discussions are especially relevant for companies involved in sheet metal fabrication, machinery manufacturing, steel structure processing, equipment production, construction-related metal parts, and industrial component manufacturing. Instead of only comparing machine specifications, many visitors are evaluating how a laser cutting system can fit into their complete production workflow.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "For round tubes, square tubes, rectangular tubes, profiles, and structural metal applications.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "For manufacturers planning capacity improvement, process optimization, and long-term equipment investment.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "During the exhibition, the GWEIKE team is meeting visitors who have specific production requirements rather than general equipment questions. Common discussion points include material type, cutting thickness, part size, expected output, available workshop space, loading requirements, operator training, and after-sales service planning.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "This type of on-site communication helps customers compare different equipment directions, including flat sheet laser cutting machines, pipe and tube laser cutting machines, sheet-and-tube laser cutting systems, and integrated metal processing solutions.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "Customers who process mainly sheet metal may focus on cutting area, laser power, material range, cutting speed, and automation options. Customers who process structural profiles or tubular components may need to evaluate tube length, chuck configuration, profile compatibility, loading and unloading methods, and software workflow.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "The GWEIKE booth provides a practical place for manufacturers to clarify important purchasing questions before choosing a laser cutting system.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "What production capacity is expected?",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE Team Presence at FABTECH Canada 2026",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "The exhibition also provides an opportunity for visitors to meet the GWEIKE team directly. Face-to-face communication is valuable for customers who want to understand not only machine functions, but also training, delivery, installation, application support, and long-term service considerations.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "By attending FABTECH Canada 2026, GWEIKE continues to communicate with North American manufacturers and better understand the production challenges they face in metal cutting, fabrication, and industrial processing.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": ". The machine is presented as part of GWEIKE’s broader metal cutting solution for manufacturers that require sheet metal cutting capability, stable cutting performance, and practical support for industrial production.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "FABTECH Canada 2026 is an important opportunity for GWEIKE CNC to connect with manufacturers, fabricators, and industrial production customers who are evaluating laser cutting technology for future growth.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "during the exhibition. Customers who are unable to attend can also contact GWEIKE CNC online to discuss material type, cutting thickness, machine selection, production requirements, and quotation details.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "Meet the GWEIKE team at FABTECH Canada 2026 Booth 7060, or contact us online to discuss laser cutting machines, tube cutting solutions, and production planning for your workshop.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "Fiber Laser Cutting Machine Price,Metal Laser Cutting Machine,GWEIKE LASER",
+    "url": "https://jpn.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "High-performance fiber laser cutting machines for sheet metal and tube processing,",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "designed for precision, speed and reliable industrial production.",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Fiber laser marking machines for precise and durable marking on metals and",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser welding machines for fast, clean and precise metal joining with low heat",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "input and reduced post-processing.",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Five-Axis Processing",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Equipped with a professional bevel cutting head,",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "for welding preparation and downstream fabrication.",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "GWEIKE Customer Case Videos | Laser Machine Feedback & Training",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "GWEIKE Customer Case Videos",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Watch real GWEIKE customer feedback, machine installation, training and after-sales support videos from different regions. See how sheet metal fiber laser cutters, tube laser cutters, high-power systems, automation lines and bending solutions are used in real workshops.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Product links by model",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "More customer videos from multiple regions",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Training and after-sales support records",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "See installation, operation training and customer support videos that help buyers understand the service process after delivery.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Machines shown in real production settings",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "These videos help buyers evaluate machine fit, production workflow, power level and application direction based on actual customer use.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Featured Customer Case Videos",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Representative GWEIKE customer case videos covering repeated purchases, high-power cutting, sheet metal production, sheet-and-tube processing and real workshop use.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "35 Years of Precision: 13 GWEIKE Laser Machines",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Global · Multiple GWEIKE laser machines · Long-term production use",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "32000 square meters factory.",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "FACTORY1",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "FACTORY2",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE will attend AMTEX 2026 India at Booth D36 Hall 12, presenting fiber laser cutting, 12kW sheet metal cutting, and tube processing solutions for Indian manufacturers.",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE CNC is connecting with North American manufacturers at FABTECH Canada 2026 in Toronto, highlighting fiber laser cutting, tube cutting, and metal fabrication solutions at Booth 706",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE introduces the upgraded T3 Series heavy-duty tube laser cutting machine for 12m tube processing, bevel cutting, zero-tail cutting, and industrial fabrication.",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "GWEIKE Automatic Coil Flexible Production Line - Unlocking a new era of sheet metal processing",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": "The MSV International Industrial Fair is the most important machine tools exhibition in Central Europe. The MSV 2024 was held at the Brno Exhibition Centre in the Czech Republic from",
+    "url": "https://www.gweikecnc.com/news/",
+    "pass": 1
+   },
+   {
+    "quote": ", where manufacturers, metal fabricators, job shops, and industrial production visitors explored laser cutting equipment and discussed practical metal processing needs with the GWEIKE team.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "FABTECH Canada brings together manufacturing professionals who are looking for more efficient ways to cut, process, and manage metal parts. At the GWEIKE booth, many visitors are focusing on practical production questions, including cutting quality, machine stability, cutting speed, workshop layout, labor efficiency, and future automation planning.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "These discussions are especially relevant for companies involved in sheet metal fabrication, machinery manufacturing, steel structure processing, equipment production, construction-related metal parts, and industrial component manufacturing. Instead of only comparing machine specifications, many visitors are evaluating how a laser cutting system can fit into their complete production workflow.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "For stainless steel, carbon steel, aluminum, galvanized steel, and common industrial sheet metal parts.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "For manufacturers planning capacity improvement, process optimization, and long-term equipment investment.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "On-Site Conversations Focus on Real Manufacturing Needs",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting Machine Selection for North American Manufacturers",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "The GWEIKE booth provides a practical place for manufacturers to clarify important purchasing questions before choosing a laser cutting system.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "By attending FABTECH Canada 2026, GWEIKE continues to communicate with North American manufacturers and better understand the production challenges they face in metal cutting, fabrication, and industrial processing.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": ". The machine is presented as part of GWEIKE’s broader metal cutting solution for manufacturers that require sheet metal cutting capability, stable cutting performance, and practical support for industrial production.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "FABTECH Canada 2026 is an important opportunity for GWEIKE CNC to connect with manufacturers, fabricators, and industrial production customers who are evaluating laser cutting technology for future growth.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "Laser Cutting, Welding, Bending & Cleaning Machines Manufacturer | GWEIKE",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Cutting, Welding, Bending & Cleaning Machines Manufacturer",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "designed for precision, speed and reliable industrial production.",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer feedback for a GA Series fiber laser cutting machine used for industrial metal sheet processing.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Customer feedback for a tube bevel cutting system used in industrial metal tube applications.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Automation, Bending and Production Line Customer Cases",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Customer feedback for a coil-fed laser cutting production line designed for continuous sheet metal processing.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Customer feedback from an old customer using a GWEIKE metal bending machine in factory production.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "/ -- GWEIKE is sharing customer application and training resources on its Thai-language website to help manufacturers explore how industrial laser cutting equipment is used in different working environments. The collection brings together machine applications and operator support videos, giving prospective buyers additional information to consider when evaluating equipment.",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   },
+   {
+    "quote": "Among the examples featured is a customer case from France involving a GWEIKE LF3015GA fiber laser cutting machine. The case video, published in 2025, presents the equipment in a customer setting and provides a reference for manufacturers interested in sheet metal laser cutting.",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   },
+   {
+    "quote": "For manufacturers evaluating sheet metal equipment, relevant questions include the material grade and thickness, the dimensions of the parts, the available floor space and the expected production volume. These details can also help identify whether an exchange table or other configuration should be discussed with the equipment supplier.",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   },
+   {
+    "quote": "Training and installation requirements vary by equipment and project. Before purchasing, manufacturers can discuss the expected scope of installation, operating instruction, maintenance guidance and technical support with the supplier.",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   },
+   {
+    "quote": "provides options for manufacturers working with tubular components, while the sheet and tube laser cutting machine range brings both processing formats into one equipment category.",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers considering a machine can share their material specifications, part drawings, working dimensions and production requirements with the GWEIKE team. These details provide a basis for discussing equipment configuration and any sample testing needed for the project.",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   },
+   {
+    "quote": "GWEIKE develops industrial laser cutting and metal fabrication equipment for manufacturers. Its Thai-language website provides product information,",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "and supply OEM service for more than",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "G.weikeの製品は、米国、カナダ、 オーストラリア、ヨーロッパ、アフリカを含む150を超える国と地域、 世界中の30以上のメーカーにOEMサービスを提供",
+    "url": "https://www.gweikecnc.com/ja/aboutus/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Email：sales@wklaser.com",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "E-mail:sales@wklaser.com",
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Email：sales@wklaser.com",
+    "url": "https://www.gweikecnc.com/ja/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "電子メール:sales@wklaser.com",
+    "url": "https://www.gweikecnc.com/ja/aboutus/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet the GWEIKE team at FABTECH Canada 2026 Booth 7060, or contact us online to discuss laser cutting machines, tube cutting solutions, and production planning for your workshop.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ". The machine is presented as part of GWEIKE’s broader metal cutting solution for manufacturers that require sheet metal cutting capability, stable cutting performance, and practical support for industrial production.",
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "pass": 1
+   },
+   {
+    "quote": "EIN Presswire provides this news content \"as is\" without warranty of any kind. We do not accept any responsibility or liability",
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "GWEIKE Customer Case Videos | Laser Machine Feedback & Training — Representative GWEIKE customer case videos covering repeated purchases, high-power cutting, sheet metal production, sheet-and-tube processing and real workshop use. A long-term customer case showing repeated equipment adoption and production trust across multiple GWEIKE laser machines.",
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Cutting, Welding, Bending & Cleaning Machines ... — Gweike Laser is a high-tech enterprise integrating R&D, production, sales and service. It has always been committed to leading the innovation and upgrading of laser equipment and providing high-quality full-scene laser intelligent solutions for global customers.",
+    "url": "https://www.gwklaser.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike laser - Customer Feedback from the ... - Facebook — Oct 8, 2026 · 🇺🇸 Customer Feedback from the USA The GWEIKE LF4020GH+ 20kW Fiber Laser Cutting Machine is delivering powerful performance and precision for our...",
+    "url": "https://www.facebook.com/gweikelaser/posts/-customer-feedback-from-the-usathe-gweike-lf4020gh-20kw-fiber-laser-cutting-mach/1444293264465214/",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike Laser Factory Information - RocketReach — Gweike Laser Factory is a Machinery Manufacturing company with $36.3 million in revenue and 13 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/gweike-laser-factory-profile_b6acf1eac86ad7cb",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike laser - Crunchbase Company Profile & Funding — Gweike Laser is an electronics company that manufactures fiber laser cutting machines, laser engravers, and CNC routers.",
+    "url": "https://www.crunchbase.com/organization/gweike-laser",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike laser - Overview, News & Similar companies - ZoomInfo — View Gweike laser (www.gweikecnc.com) location in Shandong, China , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/gweike-laser/439384871",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Harris (Gweike Laser) (@tZVwWbBTCqvlZsD) / X Gweike Laser Model :LF6025GH Working area:6000*2500mm High power fiber laser cutting machine, suitable for all kinds of industrial manufacturing. Please contact Harris to get a quote.",
+    "url": "https://x.com/tZVwWbBTCqvlZsD",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike's New MCore: This Desktop Laser Cutter Packs A 400 W ... Mar 12, 2026 · All3DP (@All3DP). 153 views. Gweike’s New MCore: This Desktop Laser Cutter Packs A 400 W Fiber & 80 W CO2",
+    "url": "https://x.com/All3DP/status/2032109587025825989",
+    "pass": 3
+   },
+   {
+    "quote": "@Gweike_laser | X The latest posts from @Gweike_laser",
+    "url": "https://x.com/Gweike_laser",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Gweike Laser Factory - LinkedIn G.WEIKE laser is a worldwide manufacturer and supplier of laser cutting machine .G.WEIKE laser has wide range of products including: Fiber Laser Cutting Machines Co2 Laser Cutting...",
+    "url": "https://www.linkedin.com/company/gweike-laser-factory",
+    "pass": 3
+   },
+   {
+    "quote": "蒋习锋 Will - CEO of G.WEIKE LASER CO., LTD | 领英GWEIKE LASER Maddy - G.Weike Tech Co., Ltd-fiber laser ...Hailee Ma - Gweike Laser Factory | LinkedInFila wang - GWEIKE LASER - Foreign Trade Clerk | LinkedInGweike Laser Gweike - Representante de ventas en Ruway ... G.WEIKE laser manufacturer has 15 years experience of laser machine production, owns 500 square meters of researching and office space, 26",
+    "url": "https://cn.linkedin.com/in/gweikejiangxifeng",
+    "pass": 3
+   },
+   {
+    "quote": "GWEIKE LASER Maddy - G.Weike Tech Co., Ltd-fiber laser ...Hailee Ma - Gweike Laser Factory | LinkedInFila wang - GWEIKE LASER - Foreign Trade Clerk | LinkedInGweike Laser Gweike - Representante de ventas en Ruway ... G.Weike Tech Co., Ltd-fiber laser cutting machine sales · Experience: G.Weike Tech Co., Ltd · Location: Hong Kong · 1 connection on LinkedIn. View GWEIKE LASER Maddy’s profile on... A",
+    "url": "https://hk.linkedin.com/in/gweike-laser-maddy-b72979286",
+    "pass": 3
+   },
+   {
+    "quote": "蒋习锋 Will - CEO of G.WEIKE LASER CO., LTD | 领英Laser Cutting, Welding, Bending & Cleaning Machines ...GWEIKEGWEIKE - ABOUT GWEIKEGWEIKE - ABOUT GWEIKEGWEIKE LASER, With Scientific R&D Idea, Offer European ...About company – G.WEIKE G.WEIKE laser manufacturer has 15 years experience of laser machine production, owns 500 square meters of researching and office space, 26000 square meters factory. It ha",
+    "url": "https://cn.linkedin.com/in/gweikejiangxifeng",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Gweike laser | Jinan - FacebookGweike Laser USA | Jinan - FacebookGweike Gweikecloud 50w laser cutter engraver (Like Omtech ...Gweike Laser (@gweikelasers) • Facebook, Connect with friendsG.weike laser USA - FacebookGweike Laser Pakistan - FacebookGweike Tech Co.,Ltd | Jinan - Facebook Nov 19, 2026 · GWEIKE Laser has won a Silver Award at the 2026 Canton Fair Design Awards (CF Award)! 🎉 This recog",
+    "url": "https://www.facebook.com/gweikelaser/",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike Laser USA | Jinan - Facebook Visitors are getting hands-on with GWEIKE’s newest laser systems — from the M3 Ultra 6-in-1 All-in-One Laser Machine to the G3 Dual Laser Engraver, and our powerful LCW Welding Series. ⚙️ Come see live demos of cutting, engraving, and welding — all happening right here!",
+    "url": "https://www.facebook.com/p/Gweike-Laser-USA-61579284426572/",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike Gweikecloud 50w laser cutter engraver (Like Omtech ... Gweike Gweikecloud 50w laser cutter engraver (Like Omtech Polar) - $1200, in San Francisco, California.",
+    "url": "https://l.facebook.com/marketplace/item/1079351787974208/",
+    "pass": 3
+   },
+   {
+    "quote": "Gweike Laser (@gweikelasers) • Facebook, Connect with friends Gweike Laser is on Facebook. Join Facebook to connect with Gweike Laser and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/gweikelasers/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.gweikecnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gweikecnc.com/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gweikecnc.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gweikecnc.com/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gweikecnc.com/ja/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gweikecnc.com/news/1109.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://gweikecnc.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.gweikecloud.com/products/g2-fiber-laser-marking-machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ensei-m.jp/gweike/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpn.gwklaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gwklaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gwklaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.gweikecloud.com/products/g2-fiber-laser-marking-machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gweikecloud.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gweikecnc.com/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gwklaser.com/resources/feedback.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gwklaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gweikecnc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qualys.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/gweike-laser-factory-profile_b6acf1eac86ad7cb",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/gweike-tech-coltd-profile_b6ac7c60c86bfbbf",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/gweike-laser",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/496399-06",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/tZVwWbBTCqvlZsD",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/All3DP/status/2032109587025825989",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/gweike-laser-factory",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/gweikejiangxifeng",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://hk.linkedin.com/in/gweike-laser-maddy-b72979286",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gweikelaser/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Gweike-Laser-USA-61579284426572/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://l.facebook.com/marketplace/item/1079351787974208/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gweikelasers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/gweikejiangxifeng",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Gweike_laser",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GWEIKE LASER 日本 導入",
+   "results": [
+    "https://gweikecnc.com/ja",
+    "https://jp.gweikecloud.com/products/g2-fiber-laser-marking-machine",
+    "https://ensei-m.jp/gweike/",
+    "https://jpn.gwklaser.com/",
+    "https://www.gweikecnc.com/ja/product/",
+    "https://jp.gweikecloud.com/",
+    "https://ensei-m.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GWEIKE LASER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.gwklaser.com/",
+    "https://www.wklaser.com/",
+    "https://www.gwklaser.com/resources/videos.html",
+    "https://gweikecnc.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GWEIKE LASER Japan",
+   "results": [
+    "https://www.gwklaser.com/",
+    "https://jp.gweikecloud.com/products/g2-fiber-laser-marking-machine",
+    "https://www.gweikecloud.com/",
+    "https://gweikecnc.com/ja",
+    "https://www.gweikecnc.com/ja/product/",
+    "https://jpn.gwklaser.com/",
+    "https://jp.gweikecloud.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GWEIKE LASER manufacturing customer case study",
+   "results": [
+    "https://www.gwklaser.com/resources/feedback.html",
+    "https://www.gwklaser.com/",
+    "https://gweikecnc.com/",
+    "https://www.einnews.com/pr_news/953341011/gweike-shares-laser-cutting-customer-case-for-thai-speaking-buyers",
+    "https://www.facebook.com/gweikelaser/posts/-customer-feedback-from-the-usathe-gweike-lf4020gh-20kw-fiber-laser-cutting-mach/1444293264465214/",
+    "https://www.facebook.com/gweikelaser/",
+    "https://www.linkedin.com/posts/caroline-wang-laser-machine_lasercutting-smartmanufacturing-operationalexcellence-activity-7322181822522523649-v4ei"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GWEIKE LASER white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.qualys.com/partners",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.logicmonitor.com/partners",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GWEIKE LASER founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/gweike-laser-factory-profile_b6acf1eac86ad7cb",
+    "https://rocketreach.co/gweike-tech-coltd-profile_b6ac7c60c86bfbbf",
+    "https://www.crunchbase.com/organization/gweike-laser",
+    "https://pitchbook.com/profiles/company/496399-06",
+    "https://www.zoominfo.com/c/gweike-laser/439384871",
+    "https://www.datanyze.com/companies/gweike-laser/439384871",
+    "https://gweikecnc.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GWEIKE LASER",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/umamusume_sui/n/nbaa80fbeea73",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GWEIKE LASER",
+   "results": [
+    "https://x.com:8443/Gweike_laser",
+    "https://x.com/tZVwWbBTCqvlZsD",
+    "https://x.com:8443/Gweike_laser/with_replies",
+    "https://x.com/All3DP/status/2032109587025825989",
+    "https://x.com/Gweike_Ukraine",
+    "https://x.com/JinanofChina/status/2109589095424884943",
+    "https://x.com/jcohenap/status/2127488579702288423"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GWEIKE LASER",
+   "results": [
+    "https://www.linkedin.com/company/gweike-laser-factory",
+    "https://www.linkedin.com/company/g-weike-science-and-technology-co-ltd",
+    "https://cn.linkedin.com/in/gweikejiangxifeng",
+    "https://hk.linkedin.com/in/gweike-laser-maddy-b72979286",
+    "https://cn.linkedin.com/in/hailee-lasersolutions/es",
+    "https://th.linkedin.com/in/fila-wang-ab7a53281",
+    "https://pe.linkedin.com/in/gweike-laser-gweike-4294a4364"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GWEIKE LASER",
+   "results": [
+    "https://www.facebook.com/gweikelaser/",
+    "https://www.facebook.com/p/Gweike-Laser-USA-61579284426572/",
+    "https://l.facebook.com/marketplace/item/1079351787974208/",
+    "https://www.facebook.com/gweikelasers/",
+    "https://www.facebook.com/p/Gweike-laser-USA-100070713230691/",
+    "https://www.facebook.com/Gweike.Pk/",
+    "https://www.facebook.com/people/Gweike-Tech-CoLtd/100063738108986/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GWEIKE LASER note 社長",
+   "results": [
+    "https://cn.linkedin.com/in/gweikejiangxifeng",
+    "https://www.gwklaser.com/",
+    "https://gweikecnc.com/ja",
+    "https://www.gwklaser.com/about/",
+    "https://jpn.gwklaser.com/about/index.html",
+    "https://gweikecnc.com/aboutus/",
+    "https://gweike.eu/en/about-company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GWEIKE LASER X 投稿",
+   "results": [
+    "https://www.youtube.com/watch?v=pk_nMUAti2c",
+    "https://www.youtube.com/watch?v=UVei-ilxPUI",
+    "https://x.com/Gweike_laser",
+    "https://www.gwklaser.com/",
+    "https://gweikecnc.com/ja",
+    "https://gweikecnc.com/",
+    "https://www.facebook.com/gweikelaser/videos/auto_cropped_ar_ig_9_x_16_v4_六合一客户现场方版mp4/1678125943717108/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部35頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部35頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部35頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部35頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部35頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

@@ -1,0 +1,537 @@
+{
+ "name": "範多機械株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:31:36.217841+00:00",
+ "official_url": "https://hanta.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒102-0083　東京都千代田区麹町三丁目2番1号",
+    "url": "https://www.hanta.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "大阪府 大阪市 西淀川区 竹島 5-6-34 オオサカフ オオサカシ ニシヨドガワク タケシマ 5-6-34",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：昭和23年（1948年）",
+    "url": "https://www.hanta.co.jp/about/",
+    "pass": 1
+   }
+  ],
+  "売上高": [
+   {
+    "label": "売上高",
+    "value": "233億4000万円 前年比 +5.74%",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "日本・ドイツ間の司法官交流とドイツの連邦通常裁判所，連邦憲法裁判…",
+    "url": "https://www.hanta.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "〒102-0083 東京都千代田区麹町三丁目2番1号",
+    "url": "https://www.hanta.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "道路機械・舗装機械専門メーカー 範多機械株式会社",
+    "url": "https://www.hantak.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報｜道路機械・舗装機械専門メーカー 範多機械株式会社",
+    "url": "https://www.hantak.co.jp/product/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "道路機械・舗装機械専門メーカー 範多機械株式会社",
+    "url": "https://www.hantak.co.jp/product/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜道路機械・舗装機械専門メーカー 範多機械株式会社",
+    "url": "https://www.hantak.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "こうしたオリジナリティあふれる製品は、道路舗装業界をはじめ、国土交通省、各高速道路株式会社、全国の地方自治体など、多くのお客様から厚いご支持をいただいております",
+    "url": "https://www.hantak.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "道路機械・舗装機械専門メーカー 範多機械株式会社",
+    "url": "https://www.hantak.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械株式会社の会社情報・子会社・関連会社 | 官報決算データベース",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械株式会社の会社情報・子会社・関連会社",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区日本橋人形町一丁目14番8号",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械株式会社の本店又は主たる事務所の所在地の変更情報",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "範多機械 - Wikipedia — 沿革 1865年 （慶応元年） 4月 - エドワード・ハズレット・ハンター が来日し、神戸で貿易会社 範多商店 創業。 1955年 （昭和30年） 2月3日 - 範多商会機械部を継承し、大阪市北区兎我野町に設立。",
+    "url": "https://ja.wikipedia.org/wiki/範多機械",
+    "pass": 3
+   },
+   {
+    "quote": "道路機械・舗装機械専門メーカー 範多機械株式会社 — 道路機械・舗装機械専門メーカーの範多機械は、徹底して道路やアスファルトにこだわり、道路舗装、道路補修、維持管理など道路整備技術を追求する製品を開発しております。",
+    "url": "https://www.hantak.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "製品情報｜道路機械・舗装機械専門メーカー 範多機械株式会社 — 道路機械・舗装機械専門メーカー範多機械の製品情報。 徹底して道路やアスファルトにこだわり、道路舗装、道路補修、維持管理など道路整備技術を追求する製品を開発しております。",
+    "url": "https://www.hantak.co.jp/product/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械株式会社様 | 導入事例 | クオリカ株式会社範多機械 - Wikipedia★指定工場・協力工場契約先 および 製品★ - moritave ページ！BellaDati、範多機械に建設機械向けフリートマネジメントシステム（FM...BellaDati、範多機械に建設機械向けフリートマネジメントシステム（FM... — その会社の伝統を引き継ぎ、範多機械は1955年に創設され、日本の公共インフラ整備に大きく貢献してきました。 現在の主力商品は道路のアスファルト舗装に使われる小型の「アスファルトフィニッシャ」です。 沿革 1865年 （慶応元年） 4月 - エドワード・ハズレット・ハンター が来日し、神戸で貿易会社 範多商店 創業。 1955年 （昭和30年） 2月3日 - 範多商会機械部を継承し、大阪市北区兎我野町に設立。 ★指定工場・協力工場契約先 および 製品★ Jul 23,",
+    "url": "https://www.qualica.co.jp/ja/case/hantak_201604.html",
+    "pass": 3
+   },
+   {
+    "quote": "BellaDati、範多機械に建設機械向けフリートマネジメントシステム（FM... — Jul 23, 2026 · 「範多機械様とのパートナーシップは、建設機械から得られるデータを製品開発、アフターサービス、さらには実際に機械をご利用いただくお客様の現場までシームレスにつなぎ、新たな価値を創出する重要な取り組みです。",
+    "url": "https://miraini-gr.com/news/20260723-169.html",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械 - Wikipedia — 範多機械株式会社 （はんたきかい、 英語: HANTA MACHINERY Co.,Ltd）は、 大阪府 大阪市 西淀川区 に本社を置く道路 建設機械 を扱う メーカー である。 主に アスファルトフィニッシャ 、 凍結防止剤散布車 を製造している。",
+    "url": "https://ja.wikipedia.org/wiki/範多機械",
+    "pass": 3
+   },
+   {
+    "quote": "「範多機械」の代理店21社 注目ランキング【2026年】| Metoree — 代理店注目ランキング導出方法について 代理店注目ランキングは、2026年11月時点での範多機械の代理店ページ内でのクリックシェアを基に算出しています。クリックシェアは、対象期間内の全企業の総クリック数を各企業のクリック数で割った値を指します。",
+    "url": "https://metoree.com/companies/20986/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械 - Wikipedia — 範多機械 ... 範多機械株式会社 （はんたきかい、 英語: HANTA MACHINERY Co.,Ltd）は、 大阪府 大阪市 西淀川区 に本社を置く道路 建設機械 を扱う メーカー である。 主に アスファルトフィニッシャ 、 凍結防止剤散布車 を製造している。",
+    "url": "https://ja.wikipedia.org/wiki/範多機械",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報｜道路機械・舗装機械専門メーカー 範多機械株式会社 — 道路機械・舗装機械専門メーカーの範多機械の会社情報。 徹底して道路やアスファルトにこだわり、道路舗装、道路補修、維持管理など道路整備技術を追求する製品を開発しております。",
+    "url": "https://www.hantak.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械 製品総合カタログ｜公式カタログ・スペック諸元表（建設機械... — 範多機械 製品総合カタログ (公式)。 全機種区分の機種情報をPDFで確認できる。 上記の解説文は、各メーカーの公式カタログ・諸元表をもとに作成した参考情報です。 正確な最新仕様につきましては、必ずリンク先のメーカー公式ページをご確認ください。",
+    "url": "https://kachishiru.jp/ja/makers/construction/hantak/hantak-sogo",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械｜公式カタログ・諸元表一覧（建設機械）|カチシル — 凍結防止剤散布車と除雪機械のメーカー (大阪府大阪市)。 製品総合カタログをPDFで公開している。 範多機械が現行で提供している製品カタログ（製品紹介ページ・PDF仕様書・諸元表）を、各公式サイトへのリンク集として網羅しています。",
+    "url": "https://kachishiru.jp/ja/makers/construction/hantak",
+    "pass": 3
+   },
+   {
+    "quote": "道路機械・舗装機械専門メーカー 範多機械株式会社 — 道路機械・舗装機械専門メーカー 範多機械株式会社 本社 〒555-0012 大阪市西淀川区御幣島2丁目14番21号 Tel：06-6472-1411（代） Fax：06-6472-5414",
+    "url": "https://www.hantak.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械株式会社の会社情報・子会社・関連会社 | 官報決算データベー... — Jul 6, 2026 · 範多機械株式会社の会社情報を掲載しています。社会保険被保険者数は195人です。範多機械株式会社の子会社・関連会社4社の情報も掲載しています。所在地は大阪府大阪市西淀川区竹島5丁目6番34号です。",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械株式会社 - 大阪府・機械業界の企業情報 | Baseconnect — 範多機械株式会社（大阪府大阪市）の企業情報ページ。機械業界の会社・従業員数194名。事業内容・役員・連絡先をBaseconnectで確認できます。",
+    "url": "https://baseconnect.in/companies/38ad179e-1e64-4527-b57f-3ac775f58cba",
+    "pass": 3
+   },
+   {
+    "quote": "Workato 2026 Company Profile: Valuation, Funding & Investors ...範多機械株式会社 の企業情報 | バフェット・コードfounded: Revenue, Competitors, Alternatives - Growjo — Apr 30, 2026 · Information on valuation, funding, cap tables, investors, and executives for Workato. Use the PitchBook Platform to explore the full profile. 範多機械株式会社は、小型道路機械の専門メーカーで、アスファルトフィニッシャを中心にアスファルトディストリビュータやアスファルトスプレヤ、コールドロードプレーナや路面切削機、ディープスタビライザHC",
+    "url": "https://pitchbook.com/profiles/company/104504-05",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "範多機械株式会社の会社情報・子会社・関連会社 | 官報決算データベース",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械株式会社の会社情報・子会社・関連会社",
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "範多機械株式会社 - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/範多機械株式会社/105026762485485/",
+    "pass": 3
+   },
+   {
+    "quote": "範多機械のCRP150。 全国の切削会社さんを集めて お披露目会。 | 株式... Apr 18, 2018 · 範多機械のCRP150。 全国の切削会社さんを集めて お披露目会。",
+    "url": "https://www.facebook.com/watch/?v=2044991602492648",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.hanta.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hanta.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%AF%84%E5%A4%9A%E6%A9%9F%E6%A2%B0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hantak.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hantak.co.jp/product/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qualica.co.jp/ja/case/hantak_201604.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%AF%84%E5%A4%9A%E6%A9%9F%E6%A2%B0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/20986/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%AF%84%E5%A4%9A%E6%A9%9F%E6%A2%B0",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hantak.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hantak.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kachishiru.jp/ja/makers/construction/hantak/hantak-sogo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hantak.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.canva.com/partners/reseller/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/opswat.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/9f93d/76221",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://baseconnect.in/companies/38ad179e-1e64-4527-b57f-3ac775f58cba",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pages/範多機械株式会社/105026762485485/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/watch/?v=2044991602492648",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "範多機械 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/範多機械",
+    "https://www.hantak.co.jp/",
+    "https://www.hantak.co.jp/product/index.html",
+    "https://www.qualica.co.jp/ja/case/hantak_201604.html",
+    "https://miraini-gr.com/news/20260723-169.html",
+    "https://prtimes.jp/main/html/rd/p/000000002.000146300.html",
+    "https://www.moritave.jp/指定工場-協力工場-1/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "範多機械 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/範多機械",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://metoree.com/companies/20986/distributors/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.fanuc.co.jp/eindex.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "範多機械 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/範多機械",
+    "https://www.hantak.co.jp/",
+    "https://www.hantak.co.jp/company/index.html",
+    "https://kachishiru.jp/ja/makers/construction/hantak/hantak-sogo",
+    "https://kachishiru.jp/ja/makers/construction/hantak",
+    "https://kenkey.jp/catalog/maker/hanta",
+    "https://www.sbic-wj.co.jp/outline/sort/22899/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "範多機械 manufacturing customer case study",
+   "results": [
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.hantak.co.jp/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.palantir.com/docs/foundry/use-case-examples/optimizing-production-with-erp-data-across-the-supply-chain",
+    "https://www.avanade.com/en/insights/clients",
+    "https://www.grantthornton.com/insights/case-studies/manufacturing/2025/customer-experience-transformation-at-a-global-manufacturer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "範多機械 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.verkada.com/partners/",
+    "https://partners.wiz.io/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "範多機械 founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/founded",
+    "https://getlatka.com/companies/opswat.com",
+    "https://catr.jp/companies/9f93d/76221",
+    "https://baseconnect.in/companies/38ad179e-1e64-4527-b57f-3ac775f58cba",
+    "https://pitchbook.com/profiles/company/104504-05",
+    "https://www.buffett-code.com/company/407wis5pq7/",
+    "https://growjo.com/company/founded",
+    "https://jobcatalog.yahoo.co.jp/company/1100006884/information/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:note.com 範多機械",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com 範多機械",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 範多機械",
+   "results": [
+    "https://www.linkedin.com/company/belladati",
+    "https://jp.linkedin.com/company/belladati",
+    "https://sg.linkedin.com/in/kazuto-saito-8558572b",
+    "https://cz.linkedin.com/in/bednee",
+    "https://sg.linkedin.com/in/ryan-pung-b48731b8",
+    "https://www.linkedin.com/posts/kazuto-saito-8558572b_belladati-industrialai-fleetmanagement-activity-7487654745201889281-MSWL",
+    "https://cn.linkedin.com/company/苏州范斯特机械科技有限公司"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 範多機械",
+   "results": [
+    "https://www.facebook.com/pages/範多機械株式会社/105026762485485/",
+    "https://www.facebook.com/watch/?v=2044991602492648",
+    "https://www.facebook.com/topgold.machine/posts/hanta-f45wj3範多-鋪裝機/810645341085731/",
+    "https://www.facebook.com/topgold.machine/posts/新貨到hanta-f1740w2-範多-舖裝機上金機械官網/3078363728889876/",
+    "https://www.facebook.com/100040057068023/posts/エマルジョンフィニッシャーニチレキさんと範多機械さんの共同開発の特殊機械今から豊橋ですその後はトヨタ田原工場で高所作業車の引き上げ今日も忙しそうです/2031897610468714/",
+    "https://www.facebook.com/topgold.machine/posts/hanta-範多-f1740w2hanta-範多-f1740w2-舖裝機/2296785613714362/",
+    "https://www.facebook.com/topgold.machine/posts/即將抵台hanta-範多f1740w2-舖裝機/2992849830774600/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "範多機械 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/範多機械",
+    "https://www.hantak.co.jp/blog/news/役員交代/",
+    "https://irbank.net/範多機械株式会社",
+    "https://hanta.jp/publics/index/20/",
+    "https://catr.jp/companies/9f93d/76221",
+    "https://irbank.net/mynumber/3120001050459",
+    "https://www.hantak.co.jp/blog/news/役員人事のお知らせ/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "範多機械 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/範多機械",
+    "https://www.hantak.co.jp/",
+    "https://www.hantak.co.jp/blog/",
+    "https://www.youtube.com/watch?v=0zKY18L6GFI",
+    "https://www.instagram.com/p/DexscauksFp/",
+    "https://www.youtube.com/watch?v=Zp2uEZDJ1bA",
+    "https://x.com/tada_no_1/status/2126614512484905330"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部26頁・検索12回）"
+ }
+}

@@ -7,383 +7,99 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-12-01T23:51:05.978721+00:00",
+ "researched_at": "2026-12-03T22:22:35.076732+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "EDINETで取引先の有価証券報告書を探す",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Acrobatで横向きにスキャンされたPDFを回転して保存す",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "採用した版（タグまたはコミット）と導入日を記録した",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "この周辺作業をまとめて委任できれば、社長は顧客との対話、採用、事業の方向づけ、最終判断といった、本人にしかできない仕事へ時間を戻せます",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "逆に、相手との信頼関係そのものを扱う交渉、解雇や採用の最終判断、法務・税務・労務の専門判断、資金移動、対外送信などは、人が責任を持つ工程を残します",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「この顧客は売上が大きくても無理な値引きをしない」「採用は経験年数より、学習速度と顧客への姿勢を見る」「投資は一年以内の回収だけでなく、三年後の選択肢が増えるかを見る」といった基準です",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "次のコードは、経営、営業、経理、採用を混ぜず、入力と成果物の置き場所をそろえるための作業フォルダを作ります",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "作業フォルダは「経営」「営業」「経理」「採用」のように責任と資料の境界で分けます",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "決算短信やIR資料は、売上や利益の増減だけでなく、事業別構成、投資、人員、解約や受注の先行指標を複数年で見ます",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFの表やグラフから数値を抽出した場合は、ページ番号と単位を残し、転記後の合計を検算します",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "第5章 文書・PDF・議事録――下書きを資産へ変える",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "商談前には、企業Web、ニュース、採用情報、過去接点から一枚の準備メモを作ります",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "請求書PDFの支払予定一覧は、取引先、請求日、支払期限、金額、税区分、振込先、承認状況を抽出し、重複請求と読み取り不明を検出します",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "社長は、単価改定、外注先の再編、採用のどれに投資するかを決める",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "第9章 人事・採用・組織づくり──「人を見る仕事」を雑にしないために使う",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "人事では、採用の合否、評価、配置、処遇をAIに決めさせません",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "社長や部門長が採用責任者を兼ねる中小企業で右腕を置く意味は、自動選考ではなく、人が人を見る時間を取り戻すことです",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "61．求人票を「応募を集める文章」から「入社後の約束」に変える",
-    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFや文書ファイルなど、見慣れた形式でも安全とは限らないため、送信者と送付の経緯を確認してください",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "求人や社内の役割定義を見る際には、担当する製品、決裁権、評価指標、連携先も合わせて確認すると、期待値のずれを防げます",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、PMMを採用すれば自動的に連携が改善するわけではありません",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "分析力は、複雑な統計処理を行う能力だけを指すものではありません",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "複数の顧客に共通する課題か、解決した場合に顧客や事業へどんな影響があるかを確かめずに採用すると、他の優先課題を後回しにする可能性があります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "求人票や社内の職務定義では、担当製品、事業目標、意思決定への参加範囲、連携部署、評価指標を具体的に確認しましょう",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "求人に記載された要件を確認し、自分の経験と不足する領域を分けて整理しましょう",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "メーカーが小売店に採用や売場展開を働きかける場合と、小売店が消費者に購入を促す場合では、相手の判断基準が異なります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "商品を採用してもらうことだけを目指すのではなく、販売現場が顧客に価値を説明し、無理なく取り扱える条件が整っているかを確認することが欠かせません",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "広告では低価格、営業では高品質、採用活動では自由な社風を強調するなど、接点ごとに異なる特徴を主役にすると、顧客や候補者がブランドの中心をつかみにくくなります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "顧客が商品を選ぶ理由を把握したいなら商品ブランド、採用や取引先との関係、企業全体への信頼を考えたいなら企業ブランドの連想が中心になります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "仕事の場面では、企業の導入事例や取引先の声、採用サイトに掲載された社員の経験などが、判断に影響します",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "専門家や業界団体、メディアなど第三者からの評価は、発信者自身の説明を補う手がかりになります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "特許などで一定の権利が保護される場合でも、別の技術で同じ課題を解決する製品が登場することがあります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "コモディディ化は、家電や食品のような形のある商品に限らず、ソフトウェア、専門サービス、流通、採用などにも関わります",
-    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "元資料と採用件数・金額が一致し、保留と重複の理由が残る",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "では、公的な経営相談、実装・伴走、戦略支援、当社の支援を目的別に整理しています",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "3行目が同一明細の重複と確認できた場合、採用するのは2件・合計5,000円",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "問い合わせの返信案、議事録、求人票、ホームページのお知らせなど",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "間違いが入金時や決算まで目に入らない仕事です",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "PDFからコピーすると改行が崩れることがあるため、別ファイルにしています",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "契約書、就業規則などの労務書類、登記や許認可の書類は作りません",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "対象期間の作業やPDFなどを整理し、報酬計算の根拠と、今後の改善に使う情報を分けて共有します",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "登記事項との一致、誇大表現の検出",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ホームページの更新（お知らせ・実績・採用）",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "法律相談、契約書、就業規則、登記や許認可の書類",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "大きなシステムの開発、貴社の名で外部へ送る行為、ツールの購入や契約の手続き、士業の業務（契約書・就業規則・登記・許認可の書類）",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "商業登記の電子証明書を取得するには？準備・申請から受け取りま",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Acrobatで必要なページだけ別のPDFへ抜き出し原本を残",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "将来の相場変動を1回の予測で決めるのではなく、乱数を使って数多くのシナリオ（本ツールでは1,000回）を生成し、結果のばらつきを統計的に把握する手法です",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "が漏えいしたおそれがあると発表し、第3四半期決算の発表も延期しています",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "売上、取引先との信頼、決算の開示スケジュールという、本来はITと無関係に見える経営の根幹が同時に揺らぎました",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "現在の統計を見る限り、この問いはほとんど意味を持ちません",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "前節で見た「VPN機器が最大の入口」という国内の統計と、ここでもつながります",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "決算発表の延期は、会計処理に必要なデータそのものにアクセスできなかったことを示唆します",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "表の最後のSSVC（Stakeholder-Specific Vulnerability Categorization）は、米カーネギーメロン大学ソフトウェア工学研究所が提案し、CISAが採用した意思決定の枠組みです",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：自社に該当する脆弱性がKEVに載っている、あるいは国内外の公的機関が悪用を警告している場合や、その機器がインターネットに公開されている場合は、点数にかかわらず優先度を大きく上げます",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ATT&CK、警察庁・IPAの統計、脅威情報",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本稿の統計・制度情報は2026年10月25日時点の公表資料に基づきます",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "付録：副作用を数える（計算・統計・対策・更新の詳細）",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "電力の仮定計算（約9〜33TWh）や、フィッシングを含む被害の統計は、付録にまとめました",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ソローは1987年に、「コンピュータの時代は、どこにでも見えるが、生産性の統計にだけは見えない」と指摘しました",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、企業ごとの変更頻度を測った統計は、本稿では確認できていません",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本編を支える、電力・CO2の計算、DDoS、被害統計と対策の優先順位、ソフトウェア更新の詳細をまとめました",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "源泉徴収票の作り方｜転記表と交付前の照合手順",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "医療費控除は、領収書と通知を集め、補填金を照合してから明細を入力し、確定申告します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "給与の票を手入力する順番、前職通算・年調未済・訂正票の選別、支払者と金額の照合、控除の重複を防ぐ確認表をまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "収支内訳書の書き方：一般用の様式と帳簿を照合する",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "収支内訳書の一般用様式と帳簿を対応させ、売上・仕入・棚卸・経費の集計から所得計算までを照合します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "個人事業主向けに、令和8年分の控除要件、帳簿から決算書への照合表、提出後の確認を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "技能実習制度の受入企業向けに、認定計画と現場業務の照合、賃金台帳・控除、社会保険、帳簿と監理団体の分担を参照表で整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "理由証明書との違い、通知前に照合する項目、予告・手当との関係、理由証明を請求された時期別の対応を、人事・経理向けの確認表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "労災隠しが疑われる会社向けに、未報告・虚偽報告の事実確認、提出控えとの照合、監督署への連絡と訂正、再発防止の確認表を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "求人票や面談内容との照合、条件変更の記録、給与担当への引継ぎを確認表で整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "通常の派遣や単なる契約仲介との違い、関連会社への応援の注意点を図解し、契約書・就業条件明示書・実際の指示を照合する確認表にまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "規程・カレンダー・本人の勤務表を照合する確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "更新時の書類と満了前の記録を照合する会社向けの確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "外国人雇用は、在留資格と予定業務の照合、労働条件の説明、入退社の手続を分けて進めます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "人事・経理向けに、制度の確認項目、給与と保険料の照合、申請・引継ぎ・復帰の記録例をまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "段階ごとに1つのスキルが、自分の記録ファイル、判断、検証、合格条件を受け持つ",
     "url": "https://www.eternalstudent.jp/category/IT",
@@ -835,7 +551,573 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "事業所得との境界、前々年の業務収入による書類保存・収支内訳書・現金主義、申告不要制度の注意点が分かります",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "手数料の通常単価と計算方法、免除、証明できる期間、収入印紙の注意点を確認",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "令和8年分の改修版の注意",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "社会保険料控除とは｜対象の保険料と年末調整の書き方、家族の分を払ったときの落とし穴",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本人情報とC欄の確認、令和8年分の用紙の注意点、年末の異動確認をまとめました",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "副業の確定申告は20万円まで不要？見落としがちな2つの落とし穴",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし①医療費控除やふるさと納税で確定申告するなら20万円以下も申告が必要、②住民税には20万円ルールがなく申告が必要、という2つの落とし穴があります",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "通常の派遣や単なる契約仲介との違い、関連会社への応援の注意点を図解し、契約書・就業条件明示書・実際の指示を照合する確認表にまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "無断欠勤とは｜会社の初動・連絡記録・給与処理と解雇の注意点",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会社の人事・労務担当向けに、連絡が取れないときの確認表、連絡記録の残し方、欠勤控除と懲戒減給の違い、年休の扱い、解雇を検討する前の注意点を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "落とし穴は残業で、8時間を1分でも超えた瞬間に1時間必要になり、しかも途中に与えなければならない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「50人未満だから何も要らない」は誤り",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "固定残業代（みなし残業）の落とし穴｜最低賃金には算入されない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "労働者死傷病報告 — 「休業4日未満なら報告不要」は誤り",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会社の税務・経理と選択制DCの注意点も整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "この書き込みに失敗したら、遷移しない",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "失敗したら作業を始めずに止まり、記録できなかったことを報告する",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "検証の結果は、変更記録に「成功・失敗・省略・実施不能」のいずれかと理由で記録します",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "6. 限界と注意点",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "最初に試す仕事は、売上への影響が大きい一方で、誤りを発見しやすいものが適しています",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この順序なら、失敗したときに原因を、入力不足、指示の曖昧さ、資料の古さ、処理の誤り、確認漏れに分解できます",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "任せる範囲を広げる判断基準は、三回続けて同じ品質が出たか、修正箇所が予測できるか、誤りを検出する方法があるかです",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "夜間処理も、翌朝までPCが利用可能であること、認証が切れないこと、想定外の外部操作を許可しないこと、失敗時に再開できるログを残すことが前提です",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "定型業務ではテンプレートを複製し、日付、対象、今回だけの注意点を変えます",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「機密に注意」より「顧客名、個人名、未公開価格を外部サービスへアップロードしない」のほうが判定できます",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし失敗を見つけるたびに規則を増やすと、矛盾して読みにくくなります",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "提案の想定Q&Aは、好意的な質問だけでなく、費用、導入負担、失敗時、他社との差、契約期間、社内説明を含む20問を用意します",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "発信では、生成量が成果に見えやすいため注意が必要です",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "LPはAIDA型などの構成を使い、注意、関心、欲求、行動がつながっているかを見ます",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "経理領域は効率化余地が大きい一方、誤りがそのまま支払いや申告へつながります",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "取引先ごとの与信情報は、支払遅延、取引額、公開財務、信用情報、担当者の事実メモを整理し、注意先をフラグ付けします",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "たとえば「プロジェクトを主導」と書かれていても、予算、人数、本人の裁量、失敗時の対応は分かりません",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "各課題には「誰に聞くか」「何を提出すれば完了か」「失敗してもよい範囲」を添えます",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "承認者が判断に必要な情報を起点に、必須項目、条件分岐、入力例、個人情報の注意を設計させます",
+    "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "特に注意したいのは、送金先の変更、パスワードの共有、秘密情報の送付、緊急のファイル確認など、通常の手順を省略させようとする依頼です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "組織では、個人の注意力だけに頼るのではなく、不審なメールを報告する窓口と対応ルールを定めておくことも有効です",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「お客様」など一般的な呼びかけしかない場合は注意材料になりますが、宛名が書かれているだけで正規のメールと判断することもできません",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "従業員には「怪しいメールを開かない」という注意だけでなく、判断に迷った場合の相談先と報告方法を周知します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "代替性が強ければ、一方の価格変更によって顧客が他方へ移りやすくなるため、企業は競合価格やキャンペーンに注意を払う必要があります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "もう一つの注意点は、売上や販売量の変化を、代替関係だけで説明してしまうことです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "また、代替財の関係を固定的に扱うのも誤りです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ECだけでなく、専門性の高い情報発信やデジタルサービスに応用する考え方、成果を確かめる際の指標、陥りやすい失敗も含めて整理します",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ロングテール現象を取り入れるメリットと注意点",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "商品情報の誤りや古い情報が残ると、顧客の誤購入や返品、信頼低下の原因になります",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "もう一つの注意点は、売上と利益を同じものとして扱わないことです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "仕様、用途、使用条件、互換性、サイズ、注意事項、納期など、購入判断に必要な情報をそろえます",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "成果を測る指標と、よくある失敗への対処",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "よくある失敗は、商品登録数を成果の代わりにしてしまうことです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "もう一つの失敗は、売れ筋を軽視してテールだけに注力することです",
+    "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "同じ種類・件数・完成条件で、準備、操作、確認、修正の時間と、見つかった誤りを残します",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例外、重複、失敗したときの停止と復旧",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "まず現在の作業、必要な完成形、間違いが起きたときの影響を確認します",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "当社が起こした失敗（領収書の整理で、2か月間1枚も保存されていなかった）",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "報告の冒頭には失敗が書いてあったのに、毎日の要約が「正常」とまとめていました",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "間違いが入金時や決算まで目に入らない仕事です",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「間違いに気づくまでにどれだけ時間がかかるか」です",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "間違いに気づくのが遅い仕事には、検査の手順をつけます",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "向き不向きは難易度ではなく「間違いに気づくまでの時間」で決まります",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "マニュアル、よくある失敗の記録",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "件数の突合、読み取りの誤り",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "枚数の突合、紙の読み取りの誤り",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "表記の誤り、重複の検出",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "枚数の突合、読み取り誤りの抽出",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし向き不向きは難易度ではなく「間違いに気づくまでの時間」で決まります",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ウイルス対策ソフトを入れ、ファイアウォールを設定し、社員にメールの添付ファイルを開かないよう注意する",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「入力値の検証漏れ」「認証の欠落」のように、個々の欠陥がどのような設計・実装上の誤りから生じたかを体系化しています",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "英ケンブリッジ大学の故ロス・アンダーソンは2001年の論文で、情報セキュリティの失敗の多くは技術ではなく",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "個人の不注意を責めるだけでは問題は解けません",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "どの順番で、何を基準に考えれば判断を誤りにくいか",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "現実には、防御は同じ理由で一斉に失敗しがちです",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "注意したいのは、EPSSが",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "は、CVSSだけに頼ることの非効率を数字で示しています（数値は第4版の解説によるもので、第5版では変わりうる点に注意してください）",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "7割以上でバックアップからの復元に失敗",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "第4章で見たように、AIを使った作戦でも成功した侵入は一部にとどまり、AIの誤りが攻撃の足を引っ張る場面もありました",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "3. 防御の失敗は経済構造から生じる",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "6. この分析の限界と注意点",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この式を使うとき、2つの注意があります",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "◎ 広告収益と、注意の獲得",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "このジレンマは、予見の失敗を、個人の能力ではなく、時間の構造の問題として捉え直します",
+    "url": "https://www.eternalstudent.jp/category/IT",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "実例": [
+   {
+    "quote": "日キルギス新協定の実例で発効と課税への適用開始の違いを示し、届出手続は既存の解説へ案内します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "開業届をe-Taxで作成・送信し、受付結果と提出データを保存する手順を解説",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告会とは？支援範囲・会費の実例と入会前の確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "地域で異なる支援範囲と会費の実例、別料金・相談予約・退会の確認事項、税理士や税務署との役割の違いを表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "個人事業主、副業、掛け持ち給与、年金、学生のケースと住民税・還付申告を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "住宅ローン控除が受けられないケース — その年だけ落ちるもの、まるごと消えるものを条文で分ける",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ストレスチェックの義務｜対象者・実施頻度・結果の取扱いと報告",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実施義務・受検・面接指導・集団分析を区別し、会社が準備する名簿と結果の取扱いを整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "判定は37号告示の9項目で、いちばん重い結果は罰金ではない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果の通知（66条の6）を怠ると50万円以下の罰金だが、意見聴取（66条の4）に罰則はない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "労働者代表の選出を担当する人向けに、目的の周知、投票などの手続、支持人数の集計、結果記録を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公的年金シミュレーターの使い方と試算結果の読み方",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "試算結果の読み方と、ねんきんネットとの違いも確かめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "賞与（ボーナス）の社会保険料｜上限・計算方法・免除されるケース",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "MVVの意味と違い、人事院の実例、管理部門向けの理念文書・業務での使い方を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "保存された結果は追跡ファイルで、どの指示が届き、どの順に道具が呼ばれたかはVS CodeのAgent Debug Logで確かめます",
     "url": "https://www.eternalstudent.jp/category/IT",
@@ -1276,6 +1558,96 @@
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "総合課税の計算方法｜給与と他の所得を合算する順序・資料対応表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "許認可とは？開業前の確認手順と業種別の窓口・根拠条文",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "開業に必要な許認可を営業内容・設備・所在地から確認する手順を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "源泉徴収票の作り方｜転記表と交付前の照合手順",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告後の所得税の納付方法：7つの払い方の期限・手数料・上限を1表で",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告後の所得税の納付方法7つを1表で比較",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "新卒のふるさと納税はいくらまで？初年度の年収・上限の計算例と申告方法",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "副業の確定申告のやり方｜資料・収支集計・申告書への入力対応表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "扶養控除を確定申告するには？必要書類と第二表・控除欄の確認手順",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会社員の確定申告のやり方｜年末調整後の必要書類・入力前後の確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告の第二表から住民税の通知書まで、付記事項・徴収方法・期限後申告の確認手順を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "医療費控除のやり方｜領収書・通知の集計から申告・保存まで",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "紙の通知とXMLデータで異なる提出・保存の扱い、集計フォームと合計額入力の違い、送信後の確認まで手順に沿って整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "源泉徴収票で確定申告する手順｜入力する票の選び方・転記後の確認",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "e-Taxにログインする方法｜マイナンバーカードと利用者識別番号・できない時の対処",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "本稿は、MicrosoftのオープンソースフレームワークHVE Core（Hypervelocity Engineering Core）を対象に、",
     "url": "https://www.eternalstudent.jp/category/IT",
@@ -1727,237 +2099,315 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "失敗・落とし穴": [
+  "一次情報の探し方": [
    {
-    "quote": "この書き込みに失敗したら、遷移しない",
+    "quote": "税金・給与・社会保険・年金・給付・補助金など、暮らしと仕事で迷いやすいことを、公的機関の一次資料にあたって整理しています",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "番号を書く欄、印刷・PDF配信の点検、番号入りで渡したとき、提供を拒まれたときの対応を一次資料で確認します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "給与・公的年金・無収入の申告要否と、自治体へ提出する資料の確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "マイナンバーカードの読取環境、入力データと控えPDFの違い、中断した申告の再開、受信通知と納付完了の確認を対応表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告決算書の書き方｜一般用の記入例と転記先",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一般用決算書の記入例で、帳簿から各ページへの転記と損益・残高の一致を確認します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告のやり方｜承認申請・記帳から決算書と確定申告まで",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告は承認申請の確認と日々の記帳から始め、決算書の作成、確定申告へ進みます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "個人事業主向けに、令和8年分の控除要件、帳簿から決算書への照合表、提出後の確認を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告会は、個人事業主の記帳から決算・申告を支援する納税者団体です",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公的年金の精算との違い、基礎控除申告書の給与以外の所得欄、年金だけの親を扶養にする所得要件を、令和8年分の確認表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "雑所得を公的年金等・業務・その他に分け、計算方法と取引例を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "所得と控除・税額を確認し、給与や公的年金の申告不要制度で判定します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告書を郵送するときの要点を一次情報で整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公的年金等の源泉徴収票の見方：欄ごとの意味と、確定申告・再交付での使い方",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "EDINETで取引先の有価証券報告書を探す",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Acrobatで横向きにスキャンされたPDFを回転して保存す",
+    "url": "https://vaynexis.jp/ai",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "採用した版（タグまたはコミット）と導入日を記録した",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "失敗したら作業を始めずに止まり、記録できなかったことを報告する",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "検証の結果は、変更記録に「成功・失敗・省略・実施不能」のいずれかと理由で記録します",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "6. 限界と注意点",
-    "url": "https://www.eternalstudent.jp/category/IT",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "最初に試す仕事は、売上への影響が大きい一方で、誤りを発見しやすいものが適しています",
+    "quote": "この周辺作業をまとめて委任できれば、社長は顧客との対話、採用、事業の方向づけ、最終判断といった、本人にしかできない仕事へ時間を戻せます",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この順序なら、失敗したときに原因を、入力不足、指示の曖昧さ、資料の古さ、処理の誤り、確認漏れに分解できます",
+    "quote": "逆に、相手との信頼関係そのものを扱う交渉、解雇や採用の最終判断、法務・税務・労務の専門判断、資金移動、対外送信などは、人が責任を持つ工程を残します",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "任せる範囲を広げる判断基準は、三回続けて同じ品質が出たか、修正箇所が予測できるか、誤りを検出する方法があるかです",
+    "quote": "「この顧客は売上が大きくても無理な値引きをしない」「採用は経験年数より、学習速度と顧客への姿勢を見る」「投資は一年以内の回収だけでなく、三年後の選択肢が増えるかを見る」といった基準です",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "夜間処理も、翌朝までPCが利用可能であること、認証が切れないこと、想定外の外部操作を許可しないこと、失敗時に再開できるログを残すことが前提です",
+    "quote": "次のコードは、経営、営業、経理、採用を混ぜず、入力と成果物の置き場所をそろえるための作業フォルダを作ります",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "定型業務ではテンプレートを複製し、日付、対象、今回だけの注意点を変えます",
+    "quote": "作業フォルダは「経営」「営業」「経理」「採用」のように責任と資料の境界で分けます",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「機密に注意」より「顧客名、個人名、未公開価格を外部サービスへアップロードしない」のほうが判定できます",
+    "quote": "決算短信やIR資料は、売上や利益の増減だけでなく、事業別構成、投資、人員、解約や受注の先行指標を複数年で見ます",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ただし失敗を見つけるたびに規則を増やすと、矛盾して読みにくくなります",
+    "quote": "PDFの表やグラフから数値を抽出した場合は、ページ番号と単位を残し、転記後の合計を検算します",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "提案の想定Q&Aは、好意的な質問だけでなく、費用、導入負担、失敗時、他社との差、契約期間、社内説明を含む20問を用意します",
+    "quote": "第5章 文書・PDF・議事録――下書きを資産へ変える",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "発信では、生成量が成果に見えやすいため注意が必要です",
+    "quote": "商談前には、企業Web、ニュース、採用情報、過去接点から一枚の準備メモを作ります",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "LPはAIDA型などの構成を使い、注意、関心、欲求、行動がつながっているかを見ます",
+    "quote": "請求書PDFの支払予定一覧は、取引先、請求日、支払期限、金額、税区分、振込先、承認状況を抽出し、重複請求と読み取り不明を検出します",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "経理領域は効率化余地が大きい一方、誤りがそのまま支払いや申告へつながります",
+    "quote": "社長は、単価改定、外注先の再編、採用のどれに投資するかを決める",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "取引先ごとの与信情報は、支払遅延、取引額、公開財務、信用情報、担当者の事実メモを整理し、注意先をフラグ付けします",
+    "quote": "第9章 人事・採用・組織づくり──「人を見る仕事」を雑にしないために使う",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "たとえば「プロジェクトを主導」と書かれていても、予算、人数、本人の裁量、失敗時の対応は分かりません",
+    "quote": "人事では、採用の合否、評価、配置、処遇をAIに決めさせません",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "各課題には「誰に聞くか」「何を提出すれば完了か」「失敗してもよい範囲」を添えます",
+    "quote": "社長や部門長が採用責任者を兼ねる中小企業で右腕を置く意味は、自動選考ではなく、人が人を見る時間を取り戻すことです",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "承認者が判断に必要な情報を起点に、必須項目、条件分岐、入力例、個人情報の注意を設計させます",
+    "quote": "61．求人票を「応募を集める文章」から「入社後の約束」に変える",
     "url": "https://note.com/comix_ceo162230/n/nefa267965ecf",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "特に注意したいのは、送金先の変更、パスワードの共有、秘密情報の送付、緊急のファイル確認など、通常の手順を省略させようとする依頼です",
+    "quote": "PDFや文書ファイルなど、見慣れた形式でも安全とは限らないため、送信者と送付の経緯を確認してください",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "組織では、個人の注意力だけに頼るのではなく、不審なメールを報告する窓口と対応ルールを定めておくことも有効です",
+    "quote": "求人や社内の役割定義を見る際には、担当する製品、決裁権、評価指標、連携先も合わせて確認すると、期待値のずれを防げます",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「お客様」など一般的な呼びかけしかない場合は注意材料になりますが、宛名が書かれているだけで正規のメールと判断することもできません",
+    "quote": "ただし、PMMを採用すれば自動的に連携が改善するわけではありません",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "従業員には「怪しいメールを開かない」という注意だけでなく、判断に迷った場合の相談先と報告方法を周知します",
+    "quote": "分析力は、複雑な統計処理を行う能力だけを指すものではありません",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "代替性が強ければ、一方の価格変更によって顧客が他方へ移りやすくなるため、企業は競合価格やキャンペーンに注意を払う必要があります",
+    "quote": "複数の顧客に共通する課題か、解決した場合に顧客や事業へどんな影響があるかを確かめずに採用すると、他の優先課題を後回しにする可能性があります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "もう一つの注意点は、売上や販売量の変化を、代替関係だけで説明してしまうことです",
+    "quote": "求人票や社内の職務定義では、担当製品、事業目標、意思決定への参加範囲、連携部署、評価指標を具体的に確認しましょう",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "また、代替財の関係を固定的に扱うのも誤りです",
+    "quote": "求人に記載された要件を確認し、自分の経験と不足する領域を分けて整理しましょう",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ECだけでなく、専門性の高い情報発信やデジタルサービスに応用する考え方、成果を確かめる際の指標、陥りやすい失敗も含めて整理します",
+    "quote": "メーカーが小売店に採用や売場展開を働きかける場合と、小売店が消費者に購入を促す場合では、相手の判断基準が異なります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ロングテール現象を取り入れるメリットと注意点",
+    "quote": "商品を採用してもらうことだけを目指すのではなく、販売現場が顧客に価値を説明し、無理なく取り扱える条件が整っているかを確認することが欠かせません",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "商品情報の誤りや古い情報が残ると、顧客の誤購入や返品、信頼低下の原因になります",
+    "quote": "広告では低価格、営業では高品質、採用活動では自由な社風を強調するなど、接点ごとに異なる特徴を主役にすると、顧客や候補者がブランドの中心をつかみにくくなります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "もう一つの注意点は、売上と利益を同じものとして扱わないことです",
+    "quote": "顧客が商品を選ぶ理由を把握したいなら商品ブランド、採用や取引先との関係、企業全体への信頼を考えたいなら企業ブランドの連想が中心になります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "仕様、用途、使用条件、互換性、サイズ、注意事項、納期など、購入判断に必要な情報をそろえます",
+    "quote": "仕事の場面では、企業の導入事例や取引先の声、採用サイトに掲載された社員の経験などが、判断に影響します",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "成果を測る指標と、よくある失敗への対処",
+    "quote": "専門家や業界団体、メディアなど第三者からの評価は、発信者自身の説明を補う手がかりになります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "よくある失敗は、商品登録数を成果の代わりにしてしまうことです",
+    "quote": "特許などで一定の権利が保護される場合でも、別の技術で同じ課題を解決する製品が登場することがあります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "もう一つの失敗は、売れ筋を軽視してテールだけに注力することです",
+    "quote": "コモディディ化は、家電や食品のような形のある商品に限らず、ソフトウェア、専門サービス、流通、採用などにも関わります",
     "url": "https://nano.globis.ac.jp/r/digital-glossary/article/170",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "同じ種類・件数・完成条件で、準備、操作、確認、修正の時間と、見つかった誤りを残します",
+    "quote": "元資料と採用件数・金額が一致し、保留と重複の理由が残る",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "例外、重複、失敗したときの停止と復旧",
+    "quote": "では、公的な経営相談、実装・伴走、戦略支援、当社の支援を目的別に整理しています",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "まず現在の作業、必要な完成形、間違いが起きたときの影響を確認します",
+    "quote": "3行目が同一明細の重複と確認できた場合、採用するのは2件・合計5,000円",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "当社が起こした失敗（領収書の整理で、2か月間1枚も保存されていなかった）",
-    "url": "https://vaynexis.jp/ai",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "報告の冒頭には失敗が書いてあったのに、毎日の要約が「正常」とまとめていました",
+    "quote": "問い合わせの返信案、議事録、求人票、ホームページのお知らせなど",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -1969,145 +2419,145 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「間違いに気づくまでにどれだけ時間がかかるか」です",
+    "quote": "PDFからコピーすると改行が崩れることがあるため、別ファイルにしています",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "間違いに気づくのが遅い仕事には、検査の手順をつけます",
+    "quote": "契約書、就業規則などの労務書類、登記や許認可の書類は作りません",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "向き不向きは難易度ではなく「間違いに気づくまでの時間」で決まります",
+    "quote": "対象期間の作業やPDFなどを整理し、報酬計算の根拠と、今後の改善に使う情報を分けて共有します",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "マニュアル、よくある失敗の記録",
+    "quote": "登記事項との一致、誇大表現の検出",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "件数の突合、読み取りの誤り",
+    "quote": "ホームページの更新（お知らせ・実績・採用）",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "枚数の突合、紙の読み取りの誤り",
+    "quote": "法律相談、契約書、就業規則、登記や許認可の書類",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "表記の誤り、重複の検出",
+    "quote": "大きなシステムの開発、貴社の名で外部へ送る行為、ツールの購入や契約の手続き、士業の業務（契約書・就業規則・登記・許認可の書類）",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "枚数の突合、読み取り誤りの抽出",
+    "quote": "商業登記の電子証明書を取得するには？準備・申請から受け取りま",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ただし向き不向きは難易度ではなく「間違いに気づくまでの時間」で決まります",
+    "quote": "Acrobatで必要なページだけ別のPDFへ抜き出し原本を残",
     "url": "https://vaynexis.jp/ai",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "ウイルス対策ソフトを入れ、ファイアウォールを設定し、社員にメールの添付ファイルを開かないよう注意する",
+    "quote": "将来の相場変動を1回の予測で決めるのではなく、乱数を使って数多くのシナリオ（本ツールでは1,000回）を生成し、結果のばらつきを統計的に把握する手法です",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "「入力値の検証漏れ」「認証の欠落」のように、個々の欠陥がどのような設計・実装上の誤りから生じたかを体系化しています",
+    "quote": "が漏えいしたおそれがあると発表し、第3四半期決算の発表も延期しています",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "英ケンブリッジ大学の故ロス・アンダーソンは2001年の論文で、情報セキュリティの失敗の多くは技術ではなく",
+    "quote": "売上、取引先との信頼、決算の開示スケジュールという、本来はITと無関係に見える経営の根幹が同時に揺らぎました",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "個人の不注意を責めるだけでは問題は解けません",
+    "quote": "現在の統計を見る限り、この問いはほとんど意味を持ちません",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "どの順番で、何を基準に考えれば判断を誤りにくいか",
+    "quote": "前節で見た「VPN機器が最大の入口」という国内の統計と、ここでもつながります",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "現実には、防御は同じ理由で一斉に失敗しがちです",
+    "quote": "決算発表の延期は、会計処理に必要なデータそのものにアクセスできなかったことを示唆します",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "注意したいのは、EPSSが",
+    "quote": "表の最後のSSVC（Stakeholder-Specific Vulnerability Categorization）は、米カーネギーメロン大学ソフトウェア工学研究所が提案し、CISAが採用した意思決定の枠組みです",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "は、CVSSだけに頼ることの非効率を数字で示しています（数値は第4版の解説によるもので、第5版では変わりうる点に注意してください）",
+    "quote": "：自社に該当する脆弱性がKEVに載っている、あるいは国内外の公的機関が悪用を警告している場合や、その機器がインターネットに公開されている場合は、点数にかかわらず優先度を大きく上げます",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "7割以上でバックアップからの復元に失敗",
+    "quote": "ATT&CK、警察庁・IPAの統計、脅威情報",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "第4章で見たように、AIを使った作戦でも成功した侵入は一部にとどまり、AIの誤りが攻撃の足を引っ張る場面もありました",
+    "quote": "本稿の統計・制度情報は2026年10月25日時点の公表資料に基づきます",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "3. 防御の失敗は経済構造から生じる",
+    "quote": "付録：副作用を数える（計算・統計・対策・更新の詳細）",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "6. この分析の限界と注意点",
+    "quote": "電力の仮定計算（約9〜33TWh）や、フィッシングを含む被害の統計は、付録にまとめました",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "この式を使うとき、2つの注意があります",
+    "quote": "ソローは1987年に、「コンピュータの時代は、どこにでも見えるが、生産性の統計にだけは見えない」と指摘しました",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "◎ 広告収益と、注意の獲得",
+    "quote": "ただし、企業ごとの変更頻度を測った統計は、本稿では確認できていません",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "このジレンマは、予見の失敗を、個人の能力ではなく、時間の構造の問題として捉え直します",
+    "quote": "本編を支える、電力・CO2の計算、DDoS、被害統計と対策の優先順位、ソフトウェア更新の詳細をまとめました",
     "url": "https://www.eternalstudent.jp/category/IT",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -2118,32 +2568,92 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://foreignpress.org/journalism-resources/the-number-is-right-the-table-header-is-wrong",
+    "url": "https://www.mext.go.jp/content/20260701-mxt_syogai01-000046146_11.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://debono.co.jp/media/canva-mcp-gaibu-ai-design/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://openjicareport.jica.go.jp/pdf/1000043852_03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/170",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.gentables.com/tools/validate-ocr-results",
+    "url": "https://kredo.jp/ax-media/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stackai.com/insights/how-to-extract-tables-from-pdfs-best-strategies-for-accurate-pdf-table-parsing",
+    "url": "https://keiri-tools.com/column/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://doctotable.com/en/blog/ocr-table-extraction-guide",
+    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/ae9a37b7/20250619_resources_standard_guidelines_guideline_05.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://lifeshift-inc.com/tokuyo-kango-taisei-kasan-youken/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pdfsdoctor.com/blog/how-to-extract-tables-from-pdf-files-for-data-analysis",
+    "url": "https://catalog.monex.co.jp/article/?p=46961",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.docsumo.com/blog/table-extraction-from-pdf",
+    "url": "https://yamanaka-bengoshi.jp/category/ai-legaltec/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d85eeb55/20240605_resources_standard_guidelines_guideline_05.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://gakko.re-career.net/tottori.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nutrient.io/blog/pdf-data-extraction-developer-guide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.atlasworkspace.ai/blog/extract-data-from-pdf-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scispace.com/guides/how-to-extract-data-from-pdfs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iweaver.ai/agents/pdf-to-table/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10646672/",
     "status": "ok",
     "method": "http"
    }
@@ -2158,39 +2668,80 @@
   },
   {
    "query": "PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活 note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.mext.go.jp/content/20260701-mxt_syogai01-000046146_11.pdf",
+    "https://debono.co.jp/media/canva-mcp-gaibu-ai-design/",
+    "https://openjicareport.jica.go.jp/pdf/1000043852_03.pdf",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "https://kredo.jp/ax-media/",
+    "https://keiri-tools.com/column/",
+    "https://yamanaka-bengoshi.jp/category/ai-legaltec/",
+    "https://gakko.re-career.net/tottori.html",
+    "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
+    "https://accclip.marimokikakugk.com/tags/visual/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   },
   {
    "query": "PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活 やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/ae9a37b7/20250619_resources_standard_guidelines_guideline_05.pdf",
+    "https://www.mext.go.jp/content/20260701-mxt_syogai01-000046146_11.pdf",
+    "https://debono.co.jp/media/canva-mcp-gaibu-ai-design/",
+    "https://kredo.jp/ax-media/",
+    "https://lifeshift-inc.com/tokuyo-kango-taisei-kasan-youken/",
+    "https://openjicareport.jica.go.jp/pdf/1000043852_03.pdf",
+    "https://catalog.monex.co.jp/article/?p=46961",
+    "https://yamanaka-bengoshi.jp/category/ai-legaltec/",
+    "https://keiri-tools.com/column/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/170"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   },
   {
    "query": "PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://kredo.jp/ax-media/",
+    "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d85eeb55/20240605_resources_standard_guidelines_guideline_05.pdf",
+    "https://www.mext.go.jp/content/20260701-mxt_syogai01-000046146_11.pdf",
+    "https://debono.co.jp/media/canva-mcp-gaibu-ai-design/",
+    "https://lifeshift-inc.com/tokuyo-kango-taisei-kasan-youken/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/170",
+    "https://keiri-tools.com/column/",
+    "https://openjicareport.jica.go.jp/pdf/1000043852_03.pdf",
+    "https://yamanaka-bengoshi.jp/category/ai-legaltec/",
+    "https://gakko.re-career.net/tottori.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
   },
   {
    "query": "verify PDF table extraction errors footnote units row column journalist data checking",
    "results": [
-    "https://foreignpress.org/journalism-resources/the-number-is-right-the-table-header-is-wrong",
-    "https://www.gentables.com/tools/validate-ocr-results",
-    "https://www.stackai.com/insights/how-to-extract-tables-from-pdfs-best-strategies-for-accurate-pdf-table-parsing",
-    "https://doctotable.com/en/blog/ocr-table-extraction-guide",
-    "https://pdfsdoctor.com/blog/how-to-extract-tables-from-pdf-files-for-data-analysis",
-    "https://www.docsumo.com/blog/table-extraction-from-pdf",
-    "https://parseur.com/blog/vision-ai-table-extraction",
-    "https://cookiedoc.app/articles/pdf-table-extraction"
+    "https://www.nutrient.io/blog/pdf-data-extraction-developer-guide/",
+    "https://www.atlasworkspace.ai/blog/extract-data-from-pdf-ai",
+    "https://scispace.com/guides/how-to-extract-data-from-pdfs",
+    "https://www.iweaver.ai/agents/pdf-to-table/",
+    "https://journalistsresource.org/home/10-simple-data-errors-that-can-ruin-an-investigation/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10646672/",
+    "https://parseeon.com/blog/pdf-tables.html",
+    "https://stackoverflow.com/questions/3203790/parsing-pdf-files-especially-with-tables-with-pdfbox",
+    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
+    "https://foreignpress.org/journalism-resources/the-number-is-right-the-table-header-is-wrong"
    ],
    "engines": [
     "ddgs:bing",
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 16
   },
   {
    "query": "site:note.com PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活",
@@ -2218,35 +2769,518 @@
   },
   {
    "query": "PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活 note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://openjicareport.jica.go.jp/pdf/1000043852_03.pdf",
+    "https://kredo.jp/ax-media/",
+    "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
+    "https://wakabayashi-castle-square.com/ai/",
+    "https://hiroba.kojihq.com/tags/%E4%B8%8A%E7%B4%9A",
+    "https://ai-news.iru-yo.com/topic/ai-community/",
+    "https://www.asyura2.com/acpn/k/kn/kns/kNSCqYLU/100000.html",
+    "http://www5d.biglobe.ne.jp/~kanyo/kanyo_HP/M001_04nikki4.html",
+    "https://gnews.jp/201104"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活 X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://openjicareport.jica.go.jp/pdf/1000043852_03.pdf",
+    "https://github.com/eymenefealtun/all-words-in-all-languages/blob/main/Japanese/Japanese.txt",
+    "http://www5d.biglobe.ne.jp/~kanyo/kanyo_HP/M001_04nikki4.html",
+    "https://gnews.jp/201104"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 4
   },
   {
    "query": "verify PDF table extraction errors footnote units row column journalist data checking site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/in/akash-hp",
+    "https://www.linkedin.com/pulse/how-get-cited-google-ai-overviews-gregory-shevchenko-9ty1f",
     "https://www.linkedin.com/posts/activity-7426681743472041984-COn4",
-    "https://www.linkedin.com/top-content/innovation/product-validation-methods/validating-business-data-from-pdf-layouts/",
     "https://www.linkedin.com/pulse/automate-table-data-extraction-from-pdf-reports-2026-guide-lidoapp-htdhc/",
     "https://www.linkedin.com/advice/3/what-some-tips-tricks-troubleshooting-pdf-data",
-    "https://www.linkedin.com/advice/3/what-some-common-challenges-pitfalls-pdf-data",
+    "https://www.linkedin.com/top-content/engineering/data-analysis-techniques-for-engineers/how-to-reconstruct-pdf-table-data/",
+    "https://www.linkedin.com/pulse/table-extraction-production-what-nobody-tells-you-sáez-ibáñez-e0gne",
     "https://www.linkedin.com/posts/venkateswarlu-bhagi-27635a120_day-8-automating-pdf-validation-in-tosca-activity-7434830428307443712-51HE",
-    "https://www.linkedin.com/pulse/table-extraction-production-what-nobody-tells-you-sáez-ibáñez-e0gne"
+    "https://www.linkedin.com/pulse/extract-pdf-tables-perfect-spreadsheets-ai-3-proven-prompts-sareen-d2jrc"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 9,
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "源泉徴収票の作り方｜転記表と交付前の照合手順",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "医療費控除は、領収書と通知を集め、補填金を照合してから明細を入力し、確定申告します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "給与の票を手入力する順番、前職通算・年調未済・訂正票の選別、支払者と金額の照合、控除の重複を防ぐ確認表をまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "収支内訳書の書き方：一般用の様式と帳簿を照合する",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "収支内訳書の一般用様式と帳簿を対応させ、売上・仕入・棚卸・経費の集計から所得計算までを照合します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "個人事業主向けに、令和8年分の控除要件、帳簿から決算書への照合表、提出後の確認を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "技能実習制度の受入企業向けに、認定計画と現場業務の照合、賃金台帳・控除、社会保険、帳簿と監理団体の分担を参照表で整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "理由証明書との違い、通知前に照合する項目、予告・手当との関係、理由証明を請求された時期別の対応を、人事・経理向けの確認表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "労災隠しが疑われる会社向けに、未報告・虚偽報告の事実確認、提出控えとの照合、監督署への連絡と訂正、再発防止の確認表を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "求人票や面談内容との照合、条件変更の記録、給与担当への引継ぎを確認表で整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "通常の派遣や単なる契約仲介との違い、関連会社への応援の注意点を図解し、契約書・就業条件明示書・実際の指示を照合する確認表にまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "規程・カレンダー・本人の勤務表を照合する確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "更新時の書類と満了前の記録を照合する会社向けの確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "外国人雇用は、在留資格と予定業務の照合、労働条件の説明、入退社の手続を分けて進めます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "人事・経理向けに、制度の確認項目、給与と保険料の照合、申請・引継ぎ・復帰の記録例をまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "事業所得との境界、前々年の業務収入による書類保存・収支内訳書・現金主義、申告不要制度の注意点が分かります",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "手数料の通常単価と計算方法、免除、証明できる期間、収入印紙の注意点を確認",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "令和8年分の改修版の注意",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "社会保険料控除とは｜対象の保険料と年末調整の書き方、家族の分を払ったときの落とし穴",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "本人情報とC欄の確認、令和8年分の用紙の注意点、年末の異動確認をまとめました",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "副業の確定申告は20万円まで不要？見落としがちな2つの落とし穴",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ただし①医療費控除やふるさと納税で確定申告するなら20万円以下も申告が必要、②住民税には20万円ルールがなく申告が必要、という2つの落とし穴があります",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "通常の派遣や単なる契約仲介との違い、関連会社への応援の注意点を図解し、契約書・就業条件明示書・実際の指示を照合する確認表にまとめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "無断欠勤とは｜会社の初動・連絡記録・給与処理と解雇の注意点",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会社の人事・労務担当向けに、連絡が取れないときの確認表、連絡記録の残し方、欠勤控除と懲戒減給の違い、年休の扱い、解雇を検討する前の注意点を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "落とし穴は残業で、8時間を1分でも超えた瞬間に1時間必要になり、しかも途中に与えなければならない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "「50人未満だから何も要らない」は誤り",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "固定残業代（みなし残業）の落とし穴｜最低賃金には算入されない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "労働者死傷病報告 — 「休業4日未満なら報告不要」は誤り",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会社の税務・経理と選択制DCの注意点も整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "日キルギス新協定の実例で発効と課税への適用開始の違いを示し、届出手続は既存の解説へ案内します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "開業届をe-Taxで作成・送信し、受付結果と提出データを保存する手順を解説",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告会とは？支援範囲・会費の実例と入会前の確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "地域で異なる支援範囲と会費の実例、別料金・相談予約・退会の確認事項、税理士や税務署との役割の違いを表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "個人事業主、副業、掛け持ち給与、年金、学生のケースと住民税・還付申告を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "住宅ローン控除が受けられないケース — その年だけ落ちるもの、まるごと消えるものを条文で分ける",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "ストレスチェックの義務｜対象者・実施頻度・結果の取扱いと報告",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "実施義務・受検・面接指導・集団分析を区別し、会社が準備する名簿と結果の取扱いを整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "判定は37号告示の9項目で、いちばん重い結果は罰金ではない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "結果の通知（66条の6）を怠ると50万円以下の罰金だが、意見聴取（66条の4）に罰則はない",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "労働者代表の選出を担当する人向けに、目的の周知、投票などの手続、支持人数の集計、結果記録を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公的年金シミュレーターの使い方と試算結果の読み方",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "試算結果の読み方と、ねんきんネットとの違いも確かめます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "賞与（ボーナス）の社会保険料｜上限・計算方法・免除されるケース",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "MVVの意味と違い、人事院の実例、管理部門向けの理念文書・業務での使い方を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "総合課税の計算方法｜給与と他の所得を合算する順序・資料対応表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "許認可とは？開業前の確認手順と業種別の窓口・根拠条文",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "開業に必要な許認可を営業内容・設備・所在地から確認する手順を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "源泉徴収票の作り方｜転記表と交付前の照合手順",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告後の所得税の納付方法：7つの払い方の期限・手数料・上限を1表で",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告後の所得税の納付方法7つを1表で比較",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "新卒のふるさと納税はいくらまで？初年度の年収・上限の計算例と申告方法",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "副業の確定申告のやり方｜資料・収支集計・申告書への入力対応表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "扶養控除を確定申告するには？必要書類と第二表・控除欄の確認手順",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "会社員の確定申告のやり方｜年末調整後の必要書類・入力前後の確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告の第二表から住民税の通知書まで、付記事項・徴収方法・期限後申告の確認手順を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "医療費控除のやり方｜領収書・通知の集計から申告・保存まで",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "紙の通知とXMLデータで異なる提出・保存の扱い、集計フォームと合計額入力の違い、送信後の確認まで手順に沿って整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "源泉徴収票で確定申告する手順｜入力する票の選び方・転記後の確認",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "e-Taxにログインする方法｜マイナンバーカードと利用者識別番号・できない時の対処",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "税金・給与・社会保険・年金・給付・補助金など、暮らしと仕事で迷いやすいことを、公的機関の一次資料にあたって整理しています",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "番号を書く欄、印刷・PDF配信の点検、番号入りで渡したとき、提供を拒まれたときの対応を一次資料で確認します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "給与・公的年金・無収入の申告要否と、自治体へ提出する資料の確認表",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "マイナンバーカードの読取環境、入力データと控えPDFの違い、中断した申告の再開、受信通知と納付完了の確認を対応表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告決算書の書き方｜一般用の記入例と転記先",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "一般用決算書の記入例で、帳簿から各ページへの転記と損益・残高の一致を確認します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告のやり方｜承認申請・記帳から決算書と確定申告まで",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告は承認申請の確認と日々の記帳から始め、決算書の作成、確定申告へ進みます",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "個人事業主向けに、令和8年分の控除要件、帳簿から決算書への照合表、提出後の確認を整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "青色申告会は、個人事業主の記帳から決算・申告を支援する納税者団体です",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公的年金の精算との違い、基礎控除申告書の給与以外の所得欄、年金だけの親を扶養にする所得要件を、令和8年分の確認表で整理します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "雑所得を公的年金等・業務・その他に分け、計算方法と取引例を整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "所得と控除・税額を確認し、給与や公的年金の申告不要制度で判定します",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "確定申告書を郵送するときの要点を一次情報で整理",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "公的年金等の源泉徴収票の見方：欄ごとの意味と、確定申告・再交付での使い方",
+    "url": "https://keiri-tools.com/column/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ]
+ },
+ "runs": 10,
  "first_researched_at": "2026-11-07T13:58:12.370568+00:00"
 }

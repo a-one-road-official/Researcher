@@ -8,9 +8,1017 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T00:53:04.138597+00:00",
+ "researched_at": "2026-12-03T22:29:45.721524+00:00",
  "evidence": {
+  "失敗・落とし穴": [
+   {
+    "quote": "In this article, we’ll explore the types of competitors worth tracking, a step-by-step research process, the tools that actually help, and the mistakes that waste the most time.",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Common mistakes to avoid",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "注意点として、電子官報は無料ですが、2004年7月1日より前に掲載されたものは閲覧できません",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Common Mistakes to Avoid",
+    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Common Mistakes to Avoid",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "30%以上なら比較的安定、10%未満は要注意",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "競合シェアの調べ方｜情報源・計算方法と比較の注意点",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、ページに更新日があっても、売上の対象年度が新しいとは限らない点に注意してください",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "失敗への懸念を伝え、軌道修正につながったと回答した材料",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "注意したいのは、書かれている数字がいつ時点のものかです",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In this guide, we’ll cover 12 sources, show how to match them to a decision, and explain how to stay ethical, measure results, and avoid common mistakes.",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What common mistakes make competitive intelligence sources useless?",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Personal bias and scattered records",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Better answers come from curiosity, clear questions, and a customer-first frame. The biggest mistake is getting defensive because the topic is a competitor. People sense that tension and share less.",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Most failures come from process, not from missing information. These mistakes show up most often:",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "For public companies, you can find revenue and growth data in annual reports. For private ones, you may need to rely on news articles, industry reports, or estimates from databases.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A defensible estimate whose assumptions you can show and defend",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Data provider estimates",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "App store revenue estimates",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Estimate customer count from logo walls, review volume and case studies, then multiply by a price you have already verified. Show your working, because the assumptions are what a reader will want to argue with.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mark each number Filed, Stated or Estimated. A report that mixes an audited figure with a model and prints both in the same font is worse than no report at all.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A raise usually comes with a press release, and often with a growth claim attached. The raise amount itself is not revenue, but it bounds the burn they can sustain, and the valuation sometimes implies a revenue multiple if the round is discussed in the trade press. Useful as a cross-check, never as the figure.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The two ways to build an estimate yourself",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This is the method worth learning properly, because it is the only estimate whose assumptions you can defend line by line. Estimate the customer count from named logos, review volume, case studies and any figure they publish, then multiply by an average contract value you derived from",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "by something between $100,000 and $300,000 depending on funding stage. It is fine as a plausibility check and poor as an estimate, because revenue per employee varies by several times with sales motion, offshore ratio and how much of the workforce is contracted. If your bottom-up build and this method disagree by more than roughly a factor of two, go back and check your customer count.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Estimates somebody else already built",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Data provider estimates.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "App store revenue estimates.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "You already know something no database does: how often you meet them, and how often they win. If you compete in 200 deals a year and they take 60 of them, you can size their revenue in your segment directly from your own average contract value. It is the narrowest estimate on this list and frequently the most decision-useful, because it is scoped to the market you actually sell in.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Write Filed, Stated or Estimated next to every number, every time. This single habit does more for the credibility of a competitive report than any amount of extra research.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Do not publish an estimate in a way that implies it is audited. Stating a modelled figure as fact about a named company is a reputational and, in some jurisdictions, a legal risk.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to Find Revenue Estimates for Private Companies | Inven",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "How to Find Revenue Estimates for Private Companies",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Publicly traded companies disclose financial data, but private companies are not obligated to do so. So, how do you get the revenue estimates and the value for private companies? Here's the combination of methods, data sources, and best practices.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Yet, revenue estimates are a crucial part of private company analysis - so how are they achieved then?",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Revenue estimation methods have been developed for approximating the financial performance of private companies. Stakeholders can obtain a more comprehensive picture of a private company's revenue through a combination of top-down and bottom-up approaches. While not as precise as official financial statements, these estimates provide a useful proxy for understanding a company's position.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Why Private Company Revenue Estimates Matter",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Private company revenue estimates play a crucial role in several key areas of business, including market research, competitor analysis and financial decisions.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ": Revenue estimates are essential for analyzing how different sectors are performing. This information is critical for companies’ forecasts, understanding the market landscape or planning market moves.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Accurate revenue estimates help investors assess a company's revenue potential. They enable investors to identify opportunities and make decisions on where to allocate capital.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ": Companies use revenue estimates to benchmark their performance against competitors. By comparing revenue estimates, companies can identify their own strengths and weaknesses, and develop strategies to gain a competitive edge.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Overall, private company revenue estimates are a vital tool for investors, analysts, and businesses, planning informed decision-making.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Private company revenue estimates can be derived using several methods. These methods generally fall into two categories: top-down and bottom-up approaches.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Top-down methods start with broad market data and allocate a portion to the target company, while bottom-up methods build estimates from company-specific factors. Understanding these methods will help you to make more reliable revenue estimates.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ": Reports may provide broad estimates that need to be tailored to specific companies.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ": Published data might not be the most current, potentially leading to outdated estimates.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "use revenue estimates to qualify leads and tailor pitches to a prospect’s budget.",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Private companies aren’t required to disclose financials to the public. Their revenue numbers are often estimates pieced together from indirect sources like employee counts, industry benchmarks, or media reports — unless the company chooses to share the information voluntarily.",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Several databases compile estimated revenue figures for private companies using algorithms, public records, and employee data:",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "These platforms estimate revenue using indicators like headcount, funding rounds, and industry averages. Accuracy varies, so treat these as informed estimates rather than exact figures.",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3. Estimate Using Employee Count",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A commonly used shortcut is to estimate revenue based on the number of employees and average industry revenue-per-employee ratios. For example, if a software company has 100 employees and the industry average revenue per employee is $200,000, a rough estimate would put annual revenue around $20 million.",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "信用調査会社：推定値を含めて売上規模を把握できる",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Q3. 決算公告の当期純利益から売上高を推定できますか？",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "決算書を開示していない企業でも、取材に基づく売上高（推定値を含む）が収録されているケースが多く、与信調査の定番手段です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "非公開や未確認の数字を、0や推定の実績で埋めません",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同名の別会社との混同も避け、所在地、事業内容、証券コードなどで対象を照合します",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "会社が説明する増収の理由と、自分が考えた仮説も分けます",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "貸借対照表に当期純利益が記載されていても、そこから売上は逆算できません",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実績、会社予想、第三者の推計",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "資産、純資産、当期純利益の金額から売上を逆算せず、売上が掲載された資料がなければ未確認として残します",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "アクセス数や従業員数から競合の売上を推定できますか？",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推計する場合も、購入率や単価、生産性などの前提に左右されます",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "本記事では、無料で探す5ステップ、有料サービスの選び方、売上が不明なときの推定方法を解説します",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "イノベーション総研の888名調査と実務向けの記録例も使い、調べた数字を参入判断や次の顧客検証へつなげる方法まで整理します",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "単体と連結、売上高と取扱高、実績と推定を混ぜない",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公告が見つかったら、対象会社と決算期を照合し、損益計算書に売上高の記載があるかを読みます",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "対象企業が多い、事業別の売上まで整理したい、情報同士の矛盾を調べる必要がある場合は、調査会社への依頼も選択肢です",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "06 撤退の規律：調べ続けて検証へ進めない",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "競合調査の先にある、顧客検証を進める",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "イノベーション総研が、顧客仮説の整理から検証計画、事業立ち上げまで支援します",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "企業の実績発表、第三者の収録値、自社の推定値",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "非上場企業の売上が分からないときは、推定値と確認済みの数字を分ける",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "売上が不明な場合は顧客数と単価から幅を置いて試算し、実績と推定、年間売上と期末の年換算値を分けます",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その場合は、売上の実績を「発見した」のではなく、前提を置いて「推定した」と明示します",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推定対象はこのサービスの売上であり、会社全体の売上とは限りません",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "なお、推定に必要な考え方は、",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推定の幅が意思決定を変える場合だけ、追加調査する",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "あわせて、公開情報では届かない領域をはっきりさせ、そこを推計で埋めずに扱う方法まで扱います",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "換算すると、あとで原文と突き合わせられなくなります",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公表資料を一件ずつ突き合わせる作業のイメージです",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推計で埋めるのではなく、仮説として印を付けて残します",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "推測のまま残し、事実と混ざらないようにしておけば、あとで公表された情報と突き合わせられます",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "右側は捨てずに、仮説の欄へ移します",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "差が見つかったら、それを自社の仮説として書き直します",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "そして、その仮説は自社の側で検証します",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここを推計で埋めず、仮説として印を付けて残します",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Cross-check important claims with a second, independent source.",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "A classic example of “substitute competitors” is how streaming services became substitutes for cable TV, or how ride-sharing apps disrupted the taxi industry. New entrants – start-ups or expanding companies – can quickly become direct competitors if they target your market with a similar offering.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Even industry news sites, trade publications, and third-party review sites might give you ideas. For example, industry reports or market research publications often list top players in a sector.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "means getting fresh data yourself – for example, interviewing customers (as mentioned), surveying consumers about brand perceptions, or even doing mystery shopping of a competitor’s service.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "How does their offering compare to yours? Identify areas of parity (where you and the competitor offer similar value) and areas of differentiation. For example, perhaps a competitor’s product has a feature yours lacks, or vice versa.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The sales process can be a competitive factor – for example, one software competitor might have a frictionless self-service sign-up, while another requires talking to a sales rep and custom quotes.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Seeing the data lined up makes it easier to spot differences. For example, you might notice Competitor A has the lowest price but also the lowest customer satisfaction, whereas Competitor B has the widest distribution but fewer product features.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In writing the report, keep it clear and factual and use data and examples wherever possible. This lends credibility and weight to your analysis, and it’s useful for persuading stakeholders why certain actions are necessary.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For example, media intelligence platforms like",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A real example: How competitor research changes strategy",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "What Is an NPS Survey Question? Meaning, Format, and Examples",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "True Experimental Designs: Features, Types with Examples",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Case Studies (27)",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Complete Likert Scale Questions, Examples and Surveys for 5, 7 and 9 point scales. Learn everything about Likert Scale with corresponding example for each question and survey demonstrations.",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Learn everything about Net Promoter Score (NPS) and the Net Promoter Question. Get a clear view on the universal Net Promoter Score Formula, how to undertake Net Promoter Score Calculation followed by a simple Net Promoter Score Example.",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "その結果、多くの非上場会社が官報（国が発行する公文書）に貸借対照表またはその要旨を掲載しています",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "設立時に定款をひな形通り作った中小企業の多くは公告方法を「官報」と定めているか、もしくは定めていない状態で放置していることが多く、その結果、決算公告は官報に掲載することになります",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "4. 検索結果から対象の掲載号を選択し、PDF形式で本文を確認",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "そのため「いくら売り上げているのか」「利益が出ているのか」という最も知りたい情報が官報からは得られないケースが多い点は理解しておく必要があります",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "違反に対する過料は法務局が職権で科すものですが、実態として積極的に摘発されているケースは少なく、義務を知らないまま未公告の状態が続いているケースがあります",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "大会社以外の中小企業では、貸借対照表の要旨を2枠で掲載するケースが最も多く、税込で75,000〜85,000円程度が一般的な費用感です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ただし、債務超過=即倒産ではなく、メインバンクの支援がある場合や事業再生中の場合などは継続しているケースもあります",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "決算公告から売上高を確認したいが見当たらない…その理由と、売上高が掲載される例外的なケース、確認できる代替の情報源までを会社法の条文に基づいて具体的に解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "決算公告での当期純損失・貸倒引当金の表記例、由来となった大正時代の慣習、（）表記との違いまで実例つきで解説します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Since private company data is inherently uncertain, presenting a range (for example, $8–10 million) is more honest and useful than a single false-precision figure.",
+    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Practical Example: Putting It All Together",
+    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Estimate customer count from logo walls, review volume and case studies, then multiply by a price you have already verified. Show your working, because the assumptions are what a reader will want to argue with.",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This is the method worth learning properly, because it is the only estimate whose assumptions you can defend line by line. Estimate the customer count from named logos, review volume, case studies and any figure they publish, then multiply by an average contract value you derived from",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Inven finds companies that are similar to your example company and provides their funding data, growth rate, headcount, ownership and geographical data. It has financial data with over 43M+ legal entities, with information on revenue, EBIT and balance sheet data. These data points will help you in defining the revenues of private companies both in the US and globally.",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A commonly used shortcut is to estimate revenue based on the number of employees and average industry revenue-per-employee ratios. For example, if a software company has 100 employees and the industry average revenue per employee is $200,000, a rough estimate would put annual revenue around $20 million.",
+    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Learn the PESTLE analysis framework with real industry examples. Evaluate Political, Economic, Social, Technological, Legal & Environmental factors.",
+    "url": "https://vantainsights.com/insights/competitive-analysis-framework",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "まず会社法の仕組みから確認し、次に「会社の規模×公告方法」別の早見表で売上高がわかるケースを整理します",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "中小企業の取引先を調べる場面では、相手が大会社に該当しないケースが大半であり、決算公告に売上高が載っていないのはむしろ標準的な状態といえます",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "筆者が実際に取引先候補の決算公告を官報検索で調べた際も、売上高がわからないことに最初は戸惑いましたが、純資産と当期純利益の2つを数期分並べて見るだけで「純資産が毎期着実に増えている＝利益を出し続けている会社」だと判断でき、結果的に与信判断には十分でした",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "決算書を開示していない企業でも、取材に基づく売上高（推定値を含む）が収録されているケースが多く、与信調査の定番手段です",
+    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば会社が買収の影響を説明しているなら、売上増加をそのまま既存事業の顧客獲得力と捉えないようにします",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実在企業の調査結果やDSSの実績ではありません",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果の短い説明文だけでは採用せず、元ページやPDFを開いて数字の前後を読みます",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、単位が「百万円」の表にある「1,200」は、1,200万円ではなく12億円です",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、架空のA社グループが食品卸と発注支援ソフトを営んでいるとします",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "検索結果が3件あることを「3つの独立した情報で確認できた」とは扱いません",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば月額3万円で、年間平均200契約、期末時点では300契約まで増えた架空のサービスを考えます",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "従業員数に業界平均の1人あたり売上を掛ける方法もありますが、実際には、外注の多さ、卸売かサービス業か、兼業の有無で結果は大きく変わります",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "これは大企業の新規事業関与者が、直近の経験に最も近い選択肢を一つ選んだ結果で、非上場企業の売上の公開状況を調べたものではありません",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、競合の伸びが想定より小さければ、価格、対象顧客、販売方法のどれを追加確認するかまで記録します",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "例えば、発注支援ソフトの事業を検討しているなら、次のように整理できます",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果はそろっているのに参入や検証の判断が進まない場合は、",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果を報告する際に迷いやすい、非公開情報・AIの利用・数字の不一致について答えます",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "調査結果を、次の事業判断に使える形へ",
+    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "最初に決めるのは、その調査結果を何の判断に使うのかという一文です",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Googleの広告の透明性については、広告主またはウェブサイトの名前で検索でき、日付や対象地域などで結果を絞り込めます",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "For example: “We will buy this equipment if we can sell 10,000 more units.” That number tells you what evidence counts.",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Good examples include “What are you hearing about lead times this quarter?” and “Are buyers asking more about a particular feature?” Skip anything that asks for a rival’s pricing or volumes. If a supplier hesitates, drop the topic and move on. That respect protects the relationship and keeps you on the right side of the line.",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Case Studies (27)",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Complete Likert Scale Questions, Examples and Surveys for 5, 7 and 9 point scales. Learn everything about Likert Scale with corresponding example for each question and survey demonstrations.",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Learn everything about Net Promoter Score (NPS) and the Net Promoter Question. Get a clear view on the universal Net Promoter Score Formula, how to undertake Net Promoter Score Calculation followed by a simple Net Promoter Score Example.",
+    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "手順・やり方": [
+   {
+    "quote": "The Guide on How to Conduct Competitor Research Effectively",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "How to Conduct Competitor Research: A Quick Guide to Competitive Analysis",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "This guide walks through the steps of effective competitor research (also known as competitive analysis) – from pinpointing your direct and indirect competitors to gathering actionable insights that drive a successful business strategy.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 1: Identifying Your Direct and Indirect Competitors",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 2: Gather Information on Competitors",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 3: Comparing Strengths, Weaknesses, and Market Gaps",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 4: Presenting Your Findings in a Competitive Analysis Report",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 5: Taking Action and Gaining a Competitive Edge",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Final Thoughts and Next Steps",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Before we dive into the specifics of the competitor analysis framework, it's probably worth defining the difference between market research and competitive analysis.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Market research helps you find customers, while competitive analysis helps make your business unique and find a competitive advantage. Knowing how to conduct competitor research can help you refine your business strategy, identify market gaps and opportunities, and better serve your target audience.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Companies that might not offer the exact same product, but they solve the same customer problem through a different method. Your target audience may overlap partially with theirs. For instance, a gym’s indirect competitor could be a fitness app – different offerings, but both vying to satisfy the customer’s need for exercise and wellness.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "your competitors are, the next step is to gather as much relevant information about them as possible.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "To collect all this data, you'll probably need to use a mix of both primary and secondary research methods.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Beyond individual competitor weaknesses, take a step back and consider the market as a whole. Are there customer needs that none of the competitors currently address well? This might be revealed by customer comments or by underserved segments.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
    {
     "quote": "売上に対する比率を見る場合は同じ範囲の売上を分母にし、他社と集計方法が違う項目を同じ費用として並べないようにします",
     "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
@@ -1519,886 +2527,40 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "注意点として、電子官報は無料ですが、2004年7月1日より前に掲載されたものは閲覧できません",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Common Mistakes to Avoid",
-    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Common Mistakes to Avoid",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "30%以上なら比較的安定、10%未満は要注意",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "有限会社に決算公告の義務はある？特例有限会社の扱いと注意点を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "合併で消滅する会社の決算公告義務｜存続会社が引き継ぐ手続きと注意点",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "競合シェアの調べ方｜情報源・計算方法と比較の注意点",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、ページに更新日があっても、売上の対象年度が新しいとは限らない点に注意してください",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "失敗への懸念を伝え、軌道修正につながったと回答した材料",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "注意したいのは、書かれている数字がいつ時点のものかです",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In this guide, we’ll cover 12 sources, show how to match them to a decision, and explain how to stay ethical, measure results, and avoid common mistakes.",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What common mistakes make competitive intelligence sources useless?",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Personal bias and scattered records",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Better answers come from curiosity, clear questions, and a customer-first frame. The biggest mistake is getting defensive because the topic is a competitor. People sense that tension and share less.",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Most failures come from process, not from missing information. These mistakes show up most often:",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "A defensible estimate whose assumptions you can show and defend",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Data provider estimates",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "App store revenue estimates",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Estimate customer count from logo walls, review volume and case studies, then multiply by a price you have already verified. Show your working, because the assumptions are what a reader will want to argue with.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mark each number Filed, Stated or Estimated. A report that mixes an audited figure with a model and prints both in the same font is worse than no report at all.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A raise usually comes with a press release, and often with a growth claim attached. The raise amount itself is not revenue, but it bounds the burn they can sustain, and the valuation sometimes implies a revenue multiple if the round is discussed in the trade press. Useful as a cross-check, never as the figure.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The two ways to build an estimate yourself",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This is the method worth learning properly, because it is the only estimate whose assumptions you can defend line by line. Estimate the customer count from named logos, review volume, case studies and any figure they publish, then multiply by an average contract value you derived from",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "by something between $100,000 and $300,000 depending on funding stage. It is fine as a plausibility check and poor as an estimate, because revenue per employee varies by several times with sales motion, offshore ratio and how much of the workforce is contracted. If your bottom-up build and this method disagree by more than roughly a factor of two, go back and check your customer count.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Estimates somebody else already built",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Data provider estimates.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "App store revenue estimates.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "You already know something no database does: how often you meet them, and how often they win. If you compete in 200 deals a year and they take 60 of them, you can size their revenue in your segment directly from your own average contract value. It is the narrowest estimate on this list and frequently the most decision-useful, because it is scoped to the market you actually sell in.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Write Filed, Stated or Estimated next to every number, every time. This single habit does more for the credibility of a competitive report than any amount of extra research.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Do not publish an estimate in a way that implies it is audited. Stating a modelled figure as fact about a named company is a reputational and, in some jurisdictions, a legal risk.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to Find Revenue Estimates for Private Companies | Inven",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "How to Find Revenue Estimates for Private Companies",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Publicly traded companies disclose financial data, but private companies are not obligated to do so. So, how do you get the revenue estimates and the value for private companies? Here's the combination of methods, data sources, and best practices.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Yet, revenue estimates are a crucial part of private company analysis - so how are they achieved then?",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Revenue estimation methods have been developed for approximating the financial performance of private companies. Stakeholders can obtain a more comprehensive picture of a private company's revenue through a combination of top-down and bottom-up approaches. While not as precise as official financial statements, these estimates provide a useful proxy for understanding a company's position.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Why Private Company Revenue Estimates Matter",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Private company revenue estimates play a crucial role in several key areas of business, including market research, competitor analysis and financial decisions.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ": Revenue estimates are essential for analyzing how different sectors are performing. This information is critical for companies’ forecasts, understanding the market landscape or planning market moves.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Accurate revenue estimates help investors assess a company's revenue potential. They enable investors to identify opportunities and make decisions on where to allocate capital.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ": Companies use revenue estimates to benchmark their performance against competitors. By comparing revenue estimates, companies can identify their own strengths and weaknesses, and develop strategies to gain a competitive edge.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Overall, private company revenue estimates are a vital tool for investors, analysts, and businesses, planning informed decision-making.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Private company revenue estimates can be derived using several methods. These methods generally fall into two categories: top-down and bottom-up approaches.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Top-down methods start with broad market data and allocate a portion to the target company, while bottom-up methods build estimates from company-specific factors. Understanding these methods will help you to make more reliable revenue estimates.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ": Reports may provide broad estimates that need to be tailored to specific companies.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ": Published data might not be the most current, potentially leading to outdated estimates.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "use revenue estimates to qualify leads and tailor pitches to a prospect’s budget.",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Private companies aren’t required to disclose financials to the public. Their revenue numbers are often estimates pieced together from indirect sources like employee counts, industry benchmarks, or media reports — unless the company chooses to share the information voluntarily.",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Several databases compile estimated revenue figures for private companies using algorithms, public records, and employee data:",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "These platforms estimate revenue using indicators like headcount, funding rounds, and industry averages. Accuracy varies, so treat these as informed estimates rather than exact figures.",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3. Estimate Using Employee Count",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A commonly used shortcut is to estimate revenue based on the number of employees and average industry revenue-per-employee ratios. For example, if a software company has 100 employees and the industry average revenue per employee is $200,000, a rough estimate would put annual revenue around $20 million.",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "信用調査会社：推定値を含めて売上規模を把握できる",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q3. 決算公告の当期純利益から売上高を推定できますか？",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算書を開示していない企業でも、取材に基づく売上高（推定値を含む）が収録されているケースが多く、与信調査の定番手段です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算公告の官報掲載期限｜いつまでに申し込めばいい？逆算スケジュール完全ガイド",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "会社法の「遅滞なく」の実務解釈、総会後2〜6週間が目安の申込締切、繁忙期の注意点、3月・12月決算など決算期別の逆算スケジュール表を網羅",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "非公開や未確認の数字を、0や推定の実績で埋めません",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同名の別会社との混同も避け、所在地、事業内容、証券コードなどで対象を照合します",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "会社が説明する増収の理由と、自分が考えた仮説も分けます",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "貸借対照表に当期純利益が記載されていても、そこから売上は逆算できません",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実績、会社予想、第三者の推計",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "資産、純資産、当期純利益の金額から売上を逆算せず、売上が掲載された資料がなければ未確認として残します",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "アクセス数や従業員数から競合の売上を推定できますか？",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推計する場合も、購入率や単価、生産性などの前提に左右されます",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "本記事では、無料で探す5ステップ、有料サービスの選び方、売上が不明なときの推定方法を解説します",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "イノベーション総研の888名調査と実務向けの記録例も使い、調べた数字を参入判断や次の顧客検証へつなげる方法まで整理します",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "単体と連結、売上高と取扱高、実績と推定を混ぜない",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公告が見つかったら、対象会社と決算期を照合し、損益計算書に売上高の記載があるかを読みます",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "対象企業が多い、事業別の売上まで整理したい、情報同士の矛盾を調べる必要がある場合は、調査会社への依頼も選択肢です",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "06 撤退の規律：調べ続けて検証へ進めない",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "競合調査の先にある、顧客検証を進める",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "イノベーション総研が、顧客仮説の整理から検証計画、事業立ち上げまで支援します",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "企業の実績発表、第三者の収録値、自社の推定値",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "非上場企業の売上が分からないときは、推定値と確認済みの数字を分ける",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "売上が不明な場合は顧客数と単価から幅を置いて試算し、実績と推定、年間売上と期末の年換算値を分けます",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その場合は、売上の実績を「発見した」のではなく、前提を置いて「推定した」と明示します",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推定対象はこのサービスの売上であり、会社全体の売上とは限りません",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "なお、推定に必要な考え方は、",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推定の幅が意思決定を変える場合だけ、追加調査する",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "あわせて、公開情報では届かない領域をはっきりさせ、そこを推計で埋めずに扱う方法まで扱います",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "換算すると、あとで原文と突き合わせられなくなります",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公表資料を一件ずつ突き合わせる作業のイメージです",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推計で埋めるのではなく、仮説として印を付けて残します",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "推測のまま残し、事実と混ざらないようにしておけば、あとで公表された情報と突き合わせられます",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "右側は捨てずに、仮説の欄へ移します",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "差が見つかったら、それを自社の仮説として書き直します",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "そして、その仮説は自社の側で検証します",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここを推計で埋めず、仮説として印を付けて残します",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Cross-check important claims with a second, independent source.",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "その結果、多くの非上場会社が官報（国が発行する公文書）に貸借対照表またはその要旨を掲載しています",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "設立時に定款をひな形通り作った中小企業の多くは公告方法を「官報」と定めているか、もしくは定めていない状態で放置していることが多く、その結果、決算公告は官報に掲載することになります",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "4. 検索結果から対象の掲載号を選択し、PDF形式で本文を確認",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "そのため「いくら売り上げているのか」「利益が出ているのか」という最も知りたい情報が官報からは得られないケースが多い点は理解しておく必要があります",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "違反に対する過料は法務局が職権で科すものですが、実態として積極的に摘発されているケースは少なく、義務を知らないまま未公告の状態が続いているケースがあります",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "大会社以外の中小企業では、貸借対照表の要旨を2枠で掲載するケースが最も多く、税込で75,000〜85,000円程度が一般的な費用感です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ただし、債務超過=即倒産ではなく、メインバンクの支援がある場合や事業再生中の場合などは継続しているケースもあります",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "決算公告から売上高を確認したいが見当たらない…その理由と、売上高が掲載される例外的なケース、確認できる代替の情報源までを会社法の条文に基づいて具体的に解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "決算公告での当期純損失・貸倒引当金の表記例、由来となった大正時代の慣習、（）表記との違いまで実例つきで解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Since private company data is inherently uncertain, presenting a range (for example, $8–10 million) is more honest and useful than a single false-precision figure.",
-    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Practical Example: Putting It All Together",
-    "url": "https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Estimate customer count from logo walls, review volume and case studies, then multiply by a price you have already verified. Show your working, because the assumptions are what a reader will want to argue with.",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This is the method worth learning properly, because it is the only estimate whose assumptions you can defend line by line. Estimate the customer count from named logos, review volume, case studies and any figure they publish, then multiply by an average contract value you derived from",
-    "url": "https://www.flares.tech/sources/competitor-revenue",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Inven finds companies that are similar to your example company and provides their funding data, growth rate, headcount, ownership and geographical data. It has financial data with over 43M+ legal entities, with information on revenue, EBIT and balance sheet data. These data points will help you in defining the revenues of private companies both in the US and globally.",
-    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A commonly used shortcut is to estimate revenue based on the number of employees and average industry revenue-per-employee ratios. For example, if a software company has 100 employees and the industry average revenue per employee is $200,000, a rough estimate would put annual revenue around $20 million.",
-    "url": "https://targetcompanyresearch.com/how-to-find-a-companys-revenue-complete-2026-guide/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Learn the PESTLE analysis framework with real industry examples. Evaluate Political, Economic, Social, Technological, Legal & Environmental factors.",
-    "url": "https://vantainsights.com/insights/competitive-analysis-framework",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "まず会社法の仕組みから確認し、次に「会社の規模×公告方法」別の早見表で売上高がわかるケースを整理します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "中小企業の取引先を調べる場面では、相手が大会社に該当しないケースが大半であり、決算公告に売上高が載っていないのはむしろ標準的な状態といえます",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "筆者が実際に取引先候補の決算公告を官報検索で調べた際も、売上高がわからないことに最初は戸惑いましたが、純資産と当期純利益の2つを数期分並べて見るだけで「純資産が毎期着実に増えている＝利益を出し続けている会社」だと判断でき、結果的に与信判断には十分でした",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "決算書を開示していない企業でも、取材に基づく売上高（推定値を含む）が収録されているケースが多く、与信調査の定番手段です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば会社が買収の影響を説明しているなら、売上増加をそのまま既存事業の顧客獲得力と捉えないようにします",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実在企業の調査結果やDSSの実績ではありません",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果の短い説明文だけでは採用せず、元ページやPDFを開いて数字の前後を読みます",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、単位が「百万円」の表にある「1,200」は、1,200万円ではなく12億円です",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、架空のA社グループが食品卸と発注支援ソフトを営んでいるとします",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "検索結果が3件あることを「3つの独立した情報で確認できた」とは扱いません",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば月額3万円で、年間平均200契約、期末時点では300契約まで増えた架空のサービスを考えます",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "従業員数に業界平均の1人あたり売上を掛ける方法もありますが、実際には、外注の多さ、卸売かサービス業か、兼業の有無で結果は大きく変わります",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "これは大企業の新規事業関与者が、直近の経験に最も近い選択肢を一つ選んだ結果で、非上場企業の売上の公開状況を調べたものではありません",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、競合の伸びが想定より小さければ、価格、対象顧客、販売方法のどれを追加確認するかまで記録します",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "例えば、発注支援ソフトの事業を検討しているなら、次のように整理できます",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果はそろっているのに参入や検証の判断が進まない場合は、",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果を報告する際に迷いやすい、非公開情報・AIの利用・数字の不一致について答えます",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "調査結果を、次の事業判断に使える形へ",
-    "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "最初に決めるのは、その調査結果を何の判断に使うのかという一文です",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Googleの広告の透明性については、広告主またはウェブサイトの名前で検索でき、日付や対象地域などで結果を絞り込めます",
-    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "For example: “We will buy this equipment if we can sell 10,000 more units.” That number tells you what evidence counts.",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Good examples include “What are you hearing about lead times this quarter?” and “Are buyers asking more about a particular feature?” Skip anything that asks for a rival’s pricing or volumes. If a supplier hesitates, drop the topic and move on. That respect protects the relationship and keeps you on the right side of the line.",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Case Studies (27)",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Complete Likert Scale Questions, Examples and Surveys for 5, 7 and 9 point scales. Learn everything about Likert Scale with corresponding example for each question and survey demonstrations.",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Learn everything about Net Promoter Score (NPS) and the Net Promoter Question. Get a clear view on the universal Net Promoter Score Formula, how to undertake Net Promoter Score Calculation followed by a simple Net Promoter Score Example.",
-    "url": "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/144292/n/n5a70d02eb458",
+    "url": "https://note.com/hasegawa_shohey/n/n6a3e3b5af228",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tsunobuchi/n/nfb921e361805",
+    "url": "https://note.com/sk_kasou/n/n5f399867efe8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ma_strategynews/n/n3372925ef17f",
+    "url": "https://note.com/ys_nexus/n/n8ab65ecb32c2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/honda_crosscom/n/n2b7e5eb5cc79",
+    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n4f59afa11247",
+    "url": "https://note.com/with_how/n/n80c08f1b3872",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kagawatomo/n/n0f5fcb738bcf",
+    "url": "https://note.com/kei_china_biz/n/n297f294ce195",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tasty_yarrow630/n/n2151fcfbffcf",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/petenshoku/n/na62945a43e5c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kashiman/n/n1ae07868b012",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nera.com/content/dam/nera/Japan/files/2013/Paper17-a.pdf",
-    "status": "robots_disallowed",
-    "method": ""
+    "method": "browser"
    },
    {
     "url": "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
@@ -2406,7 +2568,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-analysis-examples/",
+    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
     "status": "ok",
     "method": "http"
    },
@@ -2416,77 +2578,47 @@
     "method": "http"
    },
    {
-    "url": "https://otemachiprep.com/dt-033-ai-ma-longlist/",
+    "url": "https://service.g-search.jp/2024/12/20/01062.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
+    "url": "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ipo-method.com/capital-policy/9755/",
+    "url": "https://cdlab.pro/blog/private-company-benchmark",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "url": "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://jicpa.or.jp/specialized_field/publication/files/2-3-41-2-20131224.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/zaimani_com/n/n55c23417fd36",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/",
+    "url": "https://www.flares.tech/sources/competitor-revenue",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.fsa.go.jp/policy/kaiji/20250324/16.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.coursera.org/articles/competitor-analysis",
+    "url": "https://creately.com/guides/how-to-do-a-competitive-analysis/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.uschamber.com/co/start/strategy/how-to-conduct-competitive-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.antler.co/blog/startup-competitor-analysis",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/startups/comments/3g28ay/how_do_you_do_competitor_research/",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.bdc.ca/en/articles-tools/marketing-sales-export/marketing/how-evaluate-competition",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://libguides.library.ohio.edu/business/entrepreneur/competitor-analysis",
+    "url": "https://www.meltwater.com/en/blog/competitor-analysis",
     "status": "ok",
     "method": "http"
    }
@@ -2496,140 +2628,114 @@
   {
    "query": "競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例） site:note.com",
    "results": [
-    "https://note.com/144292/n/n5a70d02eb458",
-    "https://note.com/tsunobuchi/n/nfb921e361805",
-    "https://note.com/ma_strategynews/n/n3372925ef17f",
-    "https://note.com/honda_crosscom/n/n2b7e5eb5cc79",
-    "https://note.com/kagawatomo/n/n4f59afa11247",
-    "https://note.com/kagawatomo/n/n0f5fcb738bcf",
-    "https://note.com/kagawatomo/n/n41abb6bcd142",
-    "https://note.com/kagawatomo/n/ndd5d58104076",
-    "https://note.com/kagawatomo/n/n535b7dc1a668",
-    "https://note.com/dc_lawyer/n/n8816d885eafa"
+    "https://note.com/hasegawa_shohey/n/n6a3e3b5af228",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://note.com/ys_nexus/n/n8ab65ecb32c2",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/with_how/n/n80c08f1b3872",
+    "https://note.com/kei_china_biz/n/n297f294ce195",
+    "https://note.com/prf/n/n8a700adcdf60"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例） note",
    "results": [
-    "https://note.com/tasty_yarrow630/n/n2151fcfbffcf",
-    "https://note.com/petenshoku/n/na62945a43e5c",
-    "https://note.com/kashiman/n/n1ae07868b012",
-    "https://www.jpx.co.jp/listing/stocks/new/co3pgt0000001sxv-att/12note-1s.pdf",
-    "https://note.com/144292/n/n5a70d02eb458",
-    "https://www.andrew.ac.jp/soken/pdf_3-1/sokenk228-1.pdf",
-    "https://www.nera.com/content/dam/nera/Japan/files/2013/Paper17-a.pdf",
-    "https://mba.kobe-u.ac.jp/oldweb_pics/contents/students/thesis_files/workingpaper/2009/WP2009-10.pdf",
-    "https://www.cpa-ishiwari.jp/column/valuation-multiple-backsolve/",
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/"
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "https://note.com/hasegawa_shohey/n/n6a3e3b5af228"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例） やり方",
    "results": [
+    "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-analysis-examples/",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "https://otemachiprep.com/dt-033-ai-ma-longlist/",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-mikata-shukkatsu/",
-    "https://ipo-method.com/capital-policy/9755/",
-    "https://www.youtube.com/watch?v=Lkugw2q8Sew",
-    "https://www.fsa.go.jp/policy/kaiji/2019-01.pdf",
-    "https://www.cpa-ishiwari.jp/column/valuation-multiple-backsolve/",
-    "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/"
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://cdlab.pro/blog/private-company-benchmark",
+    "https://note.com/sk_kasou/n/n5f399867efe8"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例） 事例",
    "results": [
-    "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
     "https://www.g-search.or.jp/column/trend/unlisted-company/",
-    "https://otemachiprep.com/dt-033-ai-ma-longlist/",
-    "https://jicpa.or.jp/specialized_field/publication/files/2-3-41-2-20131224.pdf",
-    "https://note.com/zaimani_com/n/n55c23417fd36",
-    "https://www.choosenic.com/yuho-shukatsu-navi/articles/guide/non-listed-company-research/",
-    "https://www.fsa.go.jp/policy/kaiji/20250324/16.pdf"
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://cdlab.pro/blog/private-company-benchmark"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "how to research competitor revenue private company step by step sources",
    "results": [
-    "https://www.coursera.org/articles/competitor-analysis",
-    "https://www.uschamber.com/co/start/strategy/how-to-conduct-competitive-research",
-    "https://www.antler.co/blog/startup-competitor-analysis",
-    "https://www.reddit.com/r/startups/comments/3g28ay/how_do_you_do_competitor_research/",
-    "https://www.bdc.ca/en/articles-tools/marketing-sales-export/marketing/how-evaluate-competition",
-    "https://libguides.library.ohio.edu/business/entrepreneur/competitor-analysis",
     "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
-    "https://www.salesforce.com/blog/small-business/what-is-competitor-anaylsis/",
-    "https://www.questionpro.com/blog/competitive-intelligence-sources/",
-    "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies"
+    "https://www.inven.ai/articles/how-to-find-revenue-estimates-for-private-companies",
+    "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "https://www.flares.tech/sources/competitor-revenue",
+    "https://creately.com/guides/how-to-do-a-competitive-analysis/",
+    "https://www.meltwater.com/en/blog/competitor-analysis",
+    "https://www.coursera.org/articles/competitor-analysis"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 15
+   "n_hits": 7
   },
   {
    "query": "site:note.com 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）",
    "results": [
-    "https://note.com/honda_crosscom/n/n2b7e5eb5cc79",
-    "https://note.com/kagawatomo/n/n4f59afa11247",
-    "https://note.com/kagawatomo/n/n455c241c3a9f",
-    "https://note.com/kagawatomo/n/n63ab1f177cc1",
-    "https://note.com/kagawatomo/n/n5c2a409db4db",
-    "https://note.com/dc_lawyer/n/n8816d885eafa",
-    "https://note.com/kagawatomo/n/nd4879d31e072",
-    "https://note.com/wish11_11/store",
-    "https://note.com/ttnu_consultants/n/n85bc9d9fcad8",
-    "https://note.com/kagawatomo/n/nefcfe2cd0c1f"
+    "https://note.com/hasegawa_shohey/n/n6a3e3b5af228",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://note.com/ys_nexus/n/n8ab65ecb32c2",
+    "https://note.com/zaimani_com/n/n55c23417fd36",
+    "https://note.com/kei_china_biz/n/n297f294ce195",
+    "https://note.com/prf/n/n8a700adcdf60",
+    "https://note.com/with_how/n/n80c08f1b3872"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:x.com 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）",
    "results": [
-    "https://x.com/zakiryo1533/article/2076676054467727432",
-    "https://x.com/sugiharg/status/2119943181462798615",
-    "https://x.com/masahirochaen/status/2051281504781934905",
-    "https://x.com/MakeAI_CEO/article/2094926606318150012",
-    "https://x.com/zakiryo1533/article/2065096178136682867",
-    "https://x.com/kawai_design/article/2087320120272236676",
-    "https://x.com/masahirochaen/status/2027012182492553348",
-    "https://x.com/fujikawa/status/2124284350263185548",
-    "https://x.com/CraftData2",
-    "https://x.com/miyabi_foxx/article/2079083859162128661"
+    "https://x.com/ai_worknote/status/2115020693947506740",
+    "https://x.com/fujitaka_biz/status/2031837829157032184",
+    "https://x.com/PwC_Japan/status/2115949357208138036",
+    "https://x.com/grok/status/1918116292940447820",
+    "https://x.com/Dr_Taka_Endo/status/2044158756796219821",
+    "https://x.com/takumi_deveblog/status/2081680913889436101",
+    "https://x.com/zeiken_info/status/2108461289257537740"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）",
@@ -2640,7 +2746,23 @@
     "https://jp.linkedin.com/pulse/how-create-competitor-analysis-report-excel-chartexpo-txyif?tl=ja",
     "https://www.linkedin.com/pulse/中国e25中国半導体市場を競合分析した結果報告書実例-国良-大槻-otsuki--spjsc",
     "https://www.linkedin.com/pulse/今の売上のつくり方を考える12の問い-一佐-森口-fsgyc/",
-    "https://jp.linkedin.com/pulse/competitive-analysis-examples-excel-your-next-project-chartexpo-5icgf?tl=ja"
+    "https://sd.linkedin.com/posts/keiichironozaki_競合さんとの付き合い方-一言でいうと変わったなぁ-と思うのですがコレは-it-activity-7020517578833895425-Lq67"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）",
+   "results": [
+    "https://www.facebook.com/anagramsinc/posts/競合分析シート作成のコツ自社競合ともに一覧表にまとめて可視化する比較項目はサービスに応じて決める強みをハイライトしておく口コミなど定性的データも入れるlpのファ/5549763918413262/",
+    "https://www.facebook.com/ferretone/posts/競合分析やってますか事業の進め方を決める上で欠かせないのが競合分析です自社の強みがよく分かっていない他社よりも先の一手を打っていきたいそんな方は競合分析の手順に/578019152535244/",
+    "https://www.facebook.com/nikkeib2b/videos/財務競合環境分析の効率化脱属人化を無料トライアルで体感/1721998848941417/",
+    "https://www.facebook.com/sellersprite.jp/videos/amazonで似た商品を見つけたけどどこを比べればいい競合を見るときは販売数だけでなく成長率価格評価出品時期などを一緒に見るのがポイント今回は2つのasinを実/1111489991396892/",
+    "https://www.facebook.com/ryukyushimpo/posts/オキジム自治体入札で不適切行為競合他社に見積額伝える-独禁法に抵触の可能性-沖縄-経済-ビジネス/1707153588083976/",
+    "https://www.facebook.com/kcpa.jp/",
+    "https://www.facebook.com/groups/637510185769530/posts/1086651360855408/"
    ],
    "engines": [
     "ddgs:google"
@@ -2648,127 +2770,257 @@
    "n_hits": 7
   },
   {
-   "query": "site:facebook.com 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）",
-   "results": [
-    "https://www.facebook.com/kidera.yoshi/",
-    "https://www.facebook.com/kcpa.jp/",
-    "https://www.facebook.com/buffett.code.official/",
-    "https://www.facebook.com/anagramsinc/posts/競合分析シート作成のコツ自社競合ともに一覧表にまとめて可視化する比較項目はサービスに応じて決める強みをハイライトしておく口コミなど定性的データも入れるlpのファ/5549763918413262/",
-    "https://www.facebook.com/ferretone/posts/競合分析やってますか事業の進め方を決める上で欠かせないのが競合分析です自社の強みがよく分かっていない他社よりも先の一手を打っていきたいそんな方は競合分析の手順に/578019152535244/",
-    "https://www.facebook.com/nikkeib2b/videos/財務競合環境分析の効率化脱属人化を無料トライアルで体感/1721998848941417/",
-    "https://www.facebook.com/ryukyushimpo/posts/オキジム自治体入札で不適切行為競合他社に見積額伝える-独禁法に抵触の可能性-沖縄-経済-ビジネス/1707153588083976/",
-    "https://www.facebook.com/sellersprite.jp/videos/amazonで似た商品を見つけたけどどこを比べればいい競合を見るときは販売数だけでなく成長率価格評価出品時期などを一緒に見るのがポイント今回は2つのasinを実/1111489991396892/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
    "query": "競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例） note 社長",
    "results": [
-    "https://note.com/ryoo_growth/n/nb1c188ffe1fa",
-    "https://note.com/ai_raku_lifenote/n/n59a074988173",
-    "https://note.com/ma_strategynews/n/n3372925ef17f",
-    "https://note.com/nobuyosicom/n/n88137a5c0dda",
-    "https://www.help-note.com/hc/ja/articles/42691602684057-%E5%85%B1%E5%90%8C%E9%81%8B%E5%96%B6%E3%83%9E%E3%82%AC%E3%82%B8%E3%83%B3%E3%81%AB%E8%BF%BD%E5%8A%A0%E3%81%95%E3%82%8C%E3%81%9F%E6%9C%89%E6%96%99%E8%A8%98%E4%BA%8B%E3%81%AE%E5%A3%B2%E4%B8%8A%E3%81%AF%E8%AA%B0%E3%81%AE%E3%82%82%E3%81%AE%E3%81%AB%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%99%E3%81%8B",
-    "https://note.com/zaimani_com/n/n55c23417fd36",
-    "https://www.nikkei.com/article/DGXZQOUD1067V0Q6A810C2000000/",
-    "https://assets.kpmg.com/content/dam/kpmgsites/jp/pdf/2016/jp-kpi19.pdf.coredownload.inline.pdf",
-    "https://researchmap.jp/blogs/blog_entries/view/515443/f86942066c60a7abbd28846c01c4ff7c?frame_id=1028063",
-    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/"
+    "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://note.com/hasegawa_shohey/n/n6a3e3b5af228",
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例） X 投稿",
    "results": [
-    "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "https://xn--q6vw15bczbg0p.com/knowhow/u4_x/",
-    "https://innovationlaw.jp/author/sec/",
-    "http://ffr-plus.jp/publication/pdf/msr_magazine018.pdf",
-    "https://www.advertimes.com/20261130/article565888/?utm_source=feed&page=2",
-    "https://www.mext.go.jp/content/20260704-mxt_syogai01-000046146_2.pdf",
-    "https://rpc.cfainstitute.org/sites/default/files/-/media/documents/book/rf-publication/2019/future-of-investment-management-japanese.pdf",
     "https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/",
-    "https://www.g-search.or.jp/column/trend/unlisted-company/"
+    "https://www.delight-solutions.co.jp/column/マーケティング分析手法/competitor-sales-research/",
+    "https://www.g-search.or.jp/column/trend/unlisted-company/",
+    "https://service.g-search.jp/2024/12/20/01062.html",
+    "https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/",
+    "https://note.com/sk_kasou/n/n5f399867efe8",
+    "https://cdlab.pro/blog/private-company-benchmark"
    ],
    "engines": [
-    "ddgs:google",
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 18
+   "n_hits": 7
   },
   {
    "query": "how to research competitor revenue private company step by step sources site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/how-conduct-market-research-competitor-analysis-gregory-brown-vexnc",
-    "https://www.linkedin.com/pulse/research-your-competitors-through-linkedin-glaiza-lopena",
-    "https://www.linkedin.com/pulse/step-by-step-guide-building-your-business-model-canvas-inodash-ndzof",
-    "https://business.linkedin.com/sell/resources/sales-terms/sales-lead-generation",
-    "https://www.linkedin.com/pulse/how-build-go-to-market-strategy-ai-startups-proven-zuzana-klimkova-5dmwe",
-    "https://business.linkedin.com/advertise/resources/lead-generation",
-    "https://business.linkedin.com/sell/resources/sales-terms/sales-development-representative",
-    "https://business.linkedin.com/sell/resources/sales-inmail-templates",
-    "https://business.linkedin.com/advertise/resources/marketing-terms/abm",
-    "https://business.linkedin.com/sell/resources/sales-terms/cold-calling"
+    "https://www.linkedin.com/advice/0/how-do-you-research-competitors-skills-entrepreneurship",
+    "https://www.linkedin.com/pulse/complete-step-by-step-guide-competitor-analysis-vishal-vishwakarma-wxz6c?tl=en",
+    "https://pe.linkedin.com/advice/1/how-do-you-research-monitor-competitors-skills-brand-management",
+    "https://business.linkedin.com/advertise/resources/marketing-terms/competitive-analysis",
+    "https://vn.linkedin.com/pulse/how-use-competitive-pricing-analysis-make-better-margin-armin-kakas-y8yte?tl=vi",
+    "https://ua.linkedin.com/pulse/how-dealmakers-use-agentic-ai-deal-sourcing-grata-data-due3e?tl=uk",
+    "https://www.linkedin.com/advice/3/what-best-sources-data-information-competitive"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "売上に対する比率を見る場合は同じ範囲の売上を分母にし、他社と集計方法が違う項目を同じ費用として並べないようにします",
-    "url": "https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "電子公告とは、決算公告などの法定公告をインターネット上で公開する方法です",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "帝国データバンクの決算公告を無料で検索する方法｜有料サービスとの違いも解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "帝国データバンクで決算公告を無料検索する方法を解説",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "失敗・落とし穴": [
    {
-    "quote": "大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します",
-    "url": "https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/",
+    "quote": "In this article, we’ll explore the types of competitors worth tracking, a step-by-step research process, the tools that actually help, and the mistakes that waste the most time.",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Common mistakes to avoid",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "For public companies, you can find revenue and growth data in annual reports. For private ones, you may need to rely on news articles, industry reports, or estimates from databases.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "A classic example of “substitute competitors” is how streaming services became substitutes for cable TV, or how ride-sharing apps disrupted the taxi industry. New entrants – start-ups or expanding companies – can quickly become direct competitors if they target your market with a similar offering.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Even industry news sites, trade publications, and third-party review sites might give you ideas. For example, industry reports or market research publications often list top players in a sector.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "means getting fresh data yourself – for example, interviewing customers (as mentioned), surveying consumers about brand perceptions, or even doing mystery shopping of a competitor’s service.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "How does their offering compare to yours? Identify areas of parity (where you and the competitor offer similar value) and areas of differentiation. For example, perhaps a competitor’s product has a feature yours lacks, or vice versa.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "The sales process can be a competitive factor – for example, one software competitor might have a frictionless self-service sign-up, while another requires talking to a sales rep and custom quotes.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Seeing the data lined up makes it easier to spot differences. For example, you might notice Competitor A has the lowest price but also the lowest customer satisfaction, whereas Competitor B has the widest distribution but fewer product features.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "In writing the report, keep it clear and factual and use data and examples wherever possible. This lends credibility and weight to your analysis, and it’s useful for persuading stakeholders why certain actions are necessary.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "For example, media intelligence platforms like",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "A real example: How competitor research changes strategy",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "What Is an NPS Survey Question? Meaning, Format, and Examples",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "True Experimental Designs: Features, Types with Examples",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Case Studies (27)",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Complete Likert Scale Questions, Examples and Surveys for 5, 7 and 9 point scales. Learn everything about Likert Scale with corresponding example for each question and survey demonstrations.",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Learn everything about Net Promoter Score (NPS) and the Net Promoter Question. Get a clear view on the universal Net Promoter Score Formula, how to undertake Net Promoter Score Calculation followed by a simple Net Promoter Score Example.",
+    "url": "https://www.questionpro.com/blog/how-to-research-your-competitors/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "The Guide on How to Conduct Competitor Research Effectively",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "How to Conduct Competitor Research: A Quick Guide to Competitive Analysis",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "This guide walks through the steps of effective competitor research (also known as competitive analysis) – from pinpointing your direct and indirect competitors to gathering actionable insights that drive a successful business strategy.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 1: Identifying Your Direct and Indirect Competitors",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 2: Gather Information on Competitors",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 3: Comparing Strengths, Weaknesses, and Market Gaps",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 4: Presenting Your Findings in a Competitive Analysis Report",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Step 5: Taking Action and Gaining a Competitive Edge",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Final Thoughts and Next Steps",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Before we dive into the specifics of the competitor analysis framework, it's probably worth defining the difference between market research and competitive analysis.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Market research helps you find customers, while competitive analysis helps make your business unique and find a competitive advantage. Knowing how to conduct competitor research can help you refine your business strategy, identify market gaps and opportunities, and better serve your target audience.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Companies that might not offer the exact same product, but they solve the same customer problem through a different method. Your target audience may overlap partially with theirs. For instance, a gym’s indirect competitor could be a fitness app – different offerings, but both vying to satisfy the customer’s need for exercise and wellness.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "your competitors are, the next step is to gather as much relevant information about them as possible.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "To collect all this data, you'll probably need to use a mix of both primary and secondary research methods.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
+   },
+   {
+    "quote": "Beyond individual competitor weaknesses, take a step back and consider the market as a whole. Are there customer needs that none of the competitors currently address well? This might be revealed by customer comments or by underserved segments.",
+    "url": "https://www.cision.com/resources/insights/how-to-conduct-competitor-research/",
+    "pass": 3,
+    "first_seen": "2026-12-03"
    }
   ]
  },
- "runs": 19,
+ "runs": 20,
  "first_researched_at": "2026-11-05T19:12:25.377131+00:00"
 }

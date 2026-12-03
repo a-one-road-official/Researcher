@@ -1,0 +1,836 @@
+{
+ "name": "川崎近海汽船",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:49:52.756967+00:00",
+ "official_url": "https://www.kawakin.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1966年(昭和41年)5月1日",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "219名（陸員120名　海員99名）(2018年3月現在)",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "導入事例 | 川崎近海汽船 株式会社 様 | 海運業独特のコード体系に柔軟に対応 | R&AC",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区霞が関一丁目4番2号",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   },
+   {
+    "quote": "海上運送事業、海運仲立業、港湾運送事業および倉庫業、 貨物運送取扱事業、海運代理店業、損害保険代理業、 ならびに生命保険の募集に関する業務",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   },
+   {
+    "quote": "30時間以上かかっていた消込作業がほんの数十秒で完了！ 営業効率の向上も達成できた「Victory-ONE/G4」の導入事例",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区東日本橋2-8-3 JMFビル東日本橋01 3階",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   },
+   {
+    "quote": "TEL: 03-5835-2197（東京）06-6208-5118（大阪）",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   },
+   {
+    "quote": "「安全離着岸支援システム」による離着岸操船の自動化実証に成功 | プレスリリース | 川崎重工業株式会社",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "川崎重工は、川崎汽船株式会社、川崎近海汽船株式会社の３社で取り組んでいる「安全離着岸支援システム」の研究・開発における実船を活用した実環境下での実証試験において、港湾内操船および離着岸操船の自動化",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "なお、本システムは日本海事協会（",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "なお、本装置は日本海事協会（",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "確かに洋上風力発電所の開発は日本において重要であり、事業の拡大が見込めるだろうと",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "川崎汽船の方が、日本におけるオフショア支援事業に参入するにあたり、子会社の近海汽船の経営資源を必要としているのではないかと考えています",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Approval in Principle",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.khi.co.jp/pressrelease/detail/20240408_1.html",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.khi.co.jp/pressrelease/detail/20230105_1.html",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "FY2020 (Mar 2021) runs Apr 1, 2020 – Mar 31, 2021.",
+    "url": "https://hachiquant.com/companies/9179/valuation",
+    "pass": 3
+   },
+   {
+    "quote": "April 15, 2022",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "川崎近海汽船 - Wikipedia — 概要 1966年 （昭和 41年） 5月1日 に川崎汽船の内航営業権を譲渡されて設立し、内航、 フェリー （八戸港 - 苫小牧港 、 宮古港 - 室蘭港）のほか、 東南アジア や ロシア などに近海航路を開設し運航している。",
+    "url": "https://ja.wikipedia.org/wiki/川崎近海汽船",
+    "pass": 3
+   },
+   {
+    "quote": "川崎汽船 - Wikipedia — 1964年 4月 - 飯野海運 の子会社であった飯野汽船と合併。 1966年 5月 - 内航部門を分離し、 川崎近海汽船 を設立。 1968年 - コンテナ船を導入。 1970年 - 日本/北太平洋岸航路でコンテナ船によるサービス開始。 1982年 - 本社を東京に移転。",
+    "url": "https://ja.wikipedia.org/wiki/川崎汽船",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | 川崎近海汽船 株式会社 様 | 海運業独特のコード体系に柔...「安全離着岸支援システム」による離着岸操船の自動化実証に成功 | プ...釧路―日立を結ぶ「第二ほくれん丸」RORO船として日本初 自動運航船と... — 海運業独特のコード体系に柔軟に対応 川崎近海汽船 株式会社 様 導入製品：Victory-ONE 業種：運輸・倉庫 課題：消込システムの新規導入 | 債権管理体制の強化 May 20, 2025 · 川崎重工は、川崎汽船株式会社、川崎近海汽船株式会社の3社で取り組んでいる「安全離着岸支援システム」の研究・開発における実船を活用した実環境下での実証試験において、港湾内操船および離着岸操船の自動化 ※1 に成功しました。 Mar 24, 2026 · この度、釧路―日立間を結ぶ定期内航RORO船「第二ほくれん丸」 (川崎近海汽船株式会社運航)の自動運航実証実験が完",
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "pass": 3
+   },
+   {
+    "quote": "「安全離着岸支援システム」による離着岸操船の自動化実証に成功 | プ... — May 20, 2025 · 川崎重工は、川崎汽船株式会社、川崎近海汽船株式会社の3社で取り組んでいる「安全離着岸支援システム」の研究・開発における実船を活用した実環境下での実証試験において、港湾内操船および離着岸操船の自動化 ※1 に成功しました。",
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "pass": 3
+   },
+   {
+    "quote": "釧路―日立を結ぶ「第二ほくれん丸」RORO船として日本初 自動運航船と... — Mar 24, 2026 · この度、釧路―日立間を結ぶ定期内航RORO船「第二ほくれん丸」 (川崎近海汽船株式会社運航)の自動運航実証実験が完了し、日本海事協会による自動運航船に関する認証を2026年1月27日付で取得しました。",
+    "url": "https://www.kline.co.jp/ja/news/csr/csr-20260324-2.html",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船株式会社｜メンテナンス中 — 川崎近海汽船株式会社は、海上運送事業や内航RORO船サービスを提供する企業です。",
+    "url": "https://www.kawakin.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 | 川崎近海汽船株式会社グループ会社・海外拠点 業種別一覧 | 企業情報 | 川崎汽船株式会社川崎汽船 - Wikipedia定期航路 清水-大分間 | 川崎近海汽船株式会社 — 川崎近海汽船株式会社 主たる子会社・関係会社 川崎汽船株式会社のグループ会社・海外拠点 業種別一覧をご覧いただけます。 川崎汽船 ... 川崎汽船株式会社 （かわさききせん、 英: Kawasaki Kisen Kaisha, Ltd.[4]）は、 東京都 千代田区 内幸町 （日比谷 地区）に 本社 を置く（登記 上の本店は 兵庫県 神戸市 中央区）、日本の大手 海運 会社である。 通称 “K”Line と呼ばれる場合もある。 川崎近海汽船株式会社は大型の高速RORO船の定期航路網で、 国内の長距離幹線輸送を海上輸送でサポートいたします。 首都圏と北海道・九州を結ぶ定期航路、そして大分/清水航路では対象",
+    "url": "https://kawakin.co.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "定期航路 清水-大分間 | 川崎近海汽船株式会社 — 川崎近海汽船株式会社は大型の高速RORO船の定期航路網で、 国内の長距離幹線輸送を海上輸送でサポートいたします。 首都圏と北海道・九州を結ぶ定期航路、そして大分/清水航路では対象域を 東海・甲信地区へ拡げ、物流の省力化とドライバー不足等への ...",
+    "url": "https://kawakin-roro.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船株式會社様 | Weather X | 日本気象協会 — 本ページは、日本気象協会の気象・海象データサービスPOLARISを活用した、川崎近海汽船株式會社様の導入事例を紹介するページです。最適航路選定や燃費改善を目的に、気象・海象データを運航判断に活用した事例について掲載しています。",
+    "url": "https://weather-jwa.jp/case/kawakin",
+    "pass": 3
+   },
+   {
+    "quote": "KAWASAKI KINKAI KISEN KAISHA (9179) 川崎近海汽船 — ROE, margins .... — KAWASAKI KINKAI KISEN KAISHA (9179) 川崎近海汽船: FY2020 ROE -0.4%, net margin -0.3%, equity ratio 53.9%. From official Japanese filings.",
+    "url": "https://hachiquant.com/companies/9179/valuation",
+    "pass": 3
+   },
+   {
+    "quote": "IR情報 | 川崎近海汽船株式会社 — Mar 16, 2022 · 川崎近海汽船株式会社 IR情報 当社株式は、2022年5月30日をもって上場廃止となりました。 こちらには上場廃止までに公開していた情報を掲載しています。",
+    "url": "http://www.kawakin.co.jp/ir/",
+    "pass": 3
+   },
+   {
+    "quote": "9107.JP | Kawasaki Kisen Kaisha Ltd. Financial Statements - WSJ会社情報 - 川崎近海汽船株式会社川崎近海汽船 (株)【川崎汽船グループ】の2027年度会社概要 | マイナ...Kawasaki Kisen Kaisha Ltd, 9107:TYO profile - FT.com — Kawasaki Kisen Kaisha Ltd. balance sheet, income statement, cash flow, earnings & estimates, ratio and margins. View 9107.JP financial statements in full. 川崎近海汽船株式会社 主たる子会社・関係会社 川崎近海汽船 (株)【川崎汽船グループ】の前年度会社概要ページです。マイナビ2028は、インタ",
+    "url": "https://www.wsj.com/market-data/quotes/JP/XTKS/9107/financials",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報 - 川崎近海汽船株式会社川崎近海汽船 (株)【川崎汽船グループ】の2027年度会社概要 | マイナ...Kawasaki Kisen Kaisha Ltd, 9107:TYO profile - FT.com — 川崎近海汽船株式会社 主たる子会社・関係会社 川崎近海汽船 (株)【川崎汽船グループ】の前年度会社概要ページです。マイナビ2028は、インターンシップ＆キャリア、前年の採用データ、エントリー情報を公開しており、自己分析や企業研究、皆さんの就職活動をサポートします。 22 hours ago · Kawasaki Kisen Kaisha Ltd (9107:TYO) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholder",
+    "url": "http://www.kawakin.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船 (株)【川崎汽船グループ】の2027年度会社概要 | マイナ... — 川崎近海汽船 (株)【川崎汽船グループ】の前年度会社概要ページです。マイナビ2028は、インターンシップ＆キャリア、前年の採用データ、エントリー情報を公開しており、自己分析や企業研究、皆さんの就職活動をサポートします。",
+    "url": "https://job.mynavi.jp/28/pc/search/corp78155/outline.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "What is revenue growth?",
+    "url": "https://hachiquant.com/companies/9179/valuation",
+    "pass": 3
+   },
+   {
+    "quote": "以下に、2021 年 11 月 30 日付で子会社である宇徳を買収した",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "ここで、2021 年 4 月以降に発表された、親会社による完全子会社化を企図した株式交換の事例について、被買収会社の純資産と株式交換効力発生日の親会社の株価換算での評価額を比較したグラフをご覧ください",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "近海汽船を除く 10 例のうち、評価額が BPS より低かった事例、すなわち子会社の価値を解散価値より低いと見積もった事例は 4 例あります",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "近海汽船がオフショアオペレーションを子会社化しOSV事業に参入したのが",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "川崎汽船の方が、日本におけるオフショア支援事業に参入するにあたり、子会社の近海汽船の経営資源を必要としているのではないかと考えています",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "買収されることなく、上場を維持することで近海汽船の成長の果実を受け取る機会を得るか、「適正な価格」で買収されることです",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "この優良企業が、突如として親会社によって子会社化されることとなりました",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、本件においては、完全子会社化発表日の終値である4305円を下回る株価が４月６日以降続いています",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "私が目指すのは、この不当な交換比率による子会社化を止めることです",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "川崎近海汽船の交換比率が不当に低いと思う根拠｜四代目 Apr 19, 2022 · このグラフは、過去 10 年間に近海汽船の株価が川崎汽船の株価に対して何倍の位置にあったかを示しています。 近海汽船の株価が川崎汽船の株価より低かった時期（グラフ中の 1.00 倍のラインを下回った時期）はほとんどありません。",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船の企業価値を高めるために｜四代目 Apr 15, 2022 · 私の望むことは次の二つのうちのいずれかです。 買収されることなく、上場を維持することで近海汽船の成長の果実を受け取る機会を得るか、「適正な価格」で買収されることです。",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船の不当に低い株式交換契約について｜四代目 Apr 13, 2022 · 私が目指すのは、この不当な交換比率による子会社化を止めることです。 そのためには、より多くの近海汽船の株主の目に触れる事が重要です。 多くの方に共感いただき、拡散いただければ大変助かります。",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "川崎近海汽船の交換比率が不当に低いと思う根拠｜四代目",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船の交換比率が不当に低いと思う根拠",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "このグラフは、過去 10 年間に近海汽船の株価が川崎汽船の株価に対して何倍の位置にあったかを示しています。近海汽船の株価が川崎汽船の株価より低かった時期（グラフ中の 1.00 倍のラインを下回った時期）はほとんどありません。そして、近海汽船の株価が本件交換比率である 0.58 倍を下回ったのは、川崎汽船がコンテナ運賃暴騰の恩恵を最大限に受けた直近の 1 年にも満たない期間にすぎません。",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "次に川崎汽船の株価チャートをご覧ください。",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "好不況のサイクルが海運業、とりわけコンテナ船やドライバルク船市場においては繰り返されており、その度に川崎汽船の株価は大きく上下に変動しています。そして、現在の川崎汽船の株価は、この過大な株価変動サイクルの最も良い時期にいます。このタイミングでの株式交換は、我々近海汽船の少数株主にとって非常に不利です。",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "以下に、2021 年 11 月 30 日付で子会社である宇徳を買収した",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "このように、大きな市況サイクルの波に翻弄される海運業を営む親会社との株式交換は、その業績変動リスクを加味した上で保守的に交換比率を算定するべきであると考えます。",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "ここで、2021 年 4 月以降に発表された、親会社による完全子会社化を企図した株式交換の事例について、被買収会社の純資産と株式交換効力発生日の親会社の株価換算での評価額を比較したグラフをご覧ください。効力発生日に達していない事案については、4 月 19 日時点の終値換算での評価額とし",
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船の企業価値を高めるために｜四代目",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "私が近海汽船の株式を購入したのには以下のような理由がありました。",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "株式投資において利益を出すには二種類の方法があります。キャピタルゲインとインカムゲインです。キャピタルゲインとは簡単に言えば買った株が上がった時に売って得られる利益、インカムゲインとは配当や株主優待等で得られる利益です。本件について言えば、近海汽船は実力より遥かに低く",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "評価されてい たので、市場が近海汽船の魅力に気づく時が来ればキャピタルゲインが得られる可能性は高いと考えました。しかし、市場がその魅力にいつ気づくのかはわかりません。気づかれずにずっと株価が低いままでは、キャピタルゲインは得られません。したがって、キャピタルゲインを得られる",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "可能性は高くとも、それがいつ得られるかわからない以上、それだけでは投資対象になりません。",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、近海汽船には高い配当を支払う余力があると私は考えました。キャピタルゲインを得る機会を待ちつつも、毎年の配当によるインカムゲインがあれば十分に投資する価値があると考え、近海汽船の",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "株の購入に踏み切りました。2019年11月の事です。図らずも、近海汽船は今年2月9日に配当を200円に増配すると発表し、私の見立てが正しかったことを証明してくれました。中期経営計画によれば、近海汽船はここから2年で合計53億円の純利益を計上すると見られます。",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "自己資本を有する近海汽船ですから、この利益の相当な割合を配当に回したとしても経営に問題はないはずです。また、2年後以降の業績も、近海汽船は過去20年に亘って一度も経常赤字を計上したことがなく安定した利益を稼ぎ出していることから、長きにわたってインカムゲインを得られたはずだと私は",
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船の不当に低い株式交換契約について｜四代目",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船の不当に低い株式交換契約について",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "はじめまして。四代目と申します。2年前から川崎近海汽船（以下、近海汽船）の株主となり、長期で近海汽船の株を保有するつもりでした。",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "近海汽船は投資家にとって魅力的な企業でした。",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "私は解散価値を考えるときに、帳簿上の数字だけを見るのではなく、それらの資産の換金性の高さや、その資産から生み出される利益によって解散価値を増減するべきだと考えています。これを仮に",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "総資産488億円のうち、換金性の高い流動資産と投資その他の資産が224億円を占めます。また、242億円を計上する船舶も、換金性こそ高くはないものの、潤沢な利益を生み出していることから、額面から割り引いて考える必要はないと思います。",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "は自己資本である288億円に限りなく近く、現在の株価水準ではPBR0.4倍前後と低く、未だに企業価値は株価に反映されていないと考えています。",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   },
+   {
+    "quote": "過去20年間に一度も経常赤字を計上したことがありません",
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#川崎近海汽船\" - Results on X | Live Posts & Updates Results for \"#川崎近海汽船\" on X (Twitter). Find the latest posts, discussions, and updates about #川崎近海汽船. 20 results found.",
+    "url": "https://x.com/hashtag/川崎近海汽船",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船60周年記念キャンペーン、ご好評につき第2弾開催！！ 60... 4h 川崎近海汽船60周年記念キャンペーン、ご好評につき第2弾開催！ ！ 🎉 60年の感謝を込めて、7月12日 (日)から数量限定・先着順で記念グッズをプレゼントいたします！ 📅開始 ：2026年7月12日 (日)～（無くなり次第終了） 📍場所 ：八戸港・苫小牧港の受付 ...",
+    "url": "https://x.com/silver_ferry/status/2065364147207016750",
+    "pass": 3
+   },
+   {
+    "quote": "【6/1から開催 】 川崎近海汽船60周年を記念して、シルバーフェリーで... May 29 【6/1から開催🎉】 川崎近海汽船60周年を記念して、シルバーフェリーでは選べる2つの賞品を用意した「川崎近海汽船60周年ありがとうキャンペーン」を実施します！ 特等室での船旅や、レストラン「シルバー」のお食事券が当たるチャンス🎁",
+    "url": "https://x.com/silver_ferry/status/2060287413130514834",
+    "pass": 3
+   },
+   {
+    "quote": "シルバーフェリー (SilverFerry) (@silver_ferry) / X 川崎近海汽船株式会社 シルバーフェリーの公式アカウントです。 運航に関わる情報のみならず、地域の情報を発信していきます。 お問い合わせに対する返信は行っておりません。",
+    "url": "https://x.com/silver_ferry",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "川崎近海汽船（株） - LinkedIn 川崎近海汽船（株） Maritime Transportation 千代田区, 東京都 7 followers About us Website http://www.kawakin.co.jp External link for 川崎近海汽船（株）",
+    "url": "https://www.linkedin.com/company/川崎近海汽船（株）",
+    "pass": 3
+   },
+   {
+    "quote": "斎藤 淳一 - 川崎近海汽船（株） - 総務部 | LinkedIn 川崎近海汽船（株） - 総務部 · 職歴: 川崎近海汽船（株） · 場所: 東京都。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで斎藤 淳一さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/淳一-斎藤-3293b11b6",
+    "pass": 3
+   },
+   {
+    "quote": "Keiko Hayakawa - 川崎近海汽船（株）K-line Kinkai - 営業部 (Sales)...川崎汽船（株） | LinkedIn倉富 正敏 - 監査役 川崎近海汽船 | LinkedIn 川崎近海汽船（株）K-line Kinkai - 営業部 (Sales),経理部 (Accounting) 課長代理 · 職歴: 川崎近海汽船（株） · 学歴: 東京海洋大学 · 場所: 東京都 · LinkedInのつながり5人。 川崎汽船（株） 海上輸送 千代田区、東京都 175人のフォロワー 監査役 川崎近海汽船 · ・東証STD市場上場海運企業の親会社による完全子会社化の交渉過程で、少数株主保護のための特別委員 ・M&A による子会社買収プロセスに関与 ・上場REIT運用会社にて、AUM の拡大、他ファンドの買収、公募増資を頻繁に経験6年 ・大手 ...",
+    "url": "https://jp.linkedin.com/in/keiko-hayakawa-3a1938285",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "川崎近海汽船 - Facebook 川崎近海汽船株式会社（かわさききんかいきせん、Kawasaki Kinkai Kisen Kaisha, Ltd.）は、東京都千代田区に本社を置く日本の海運会社。 川崎汽船が株式の47.5%を保有（2013年3月末）しており、同社の子会社。 東京証券取引所第二部上場。 概要1966年（昭和41年）5月1 ...",
+    "url": "https://www.facebook.com/profile.php/?id=204082246282568",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船株式会社 - Facebook Aug 30, 2020 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/川崎近海汽船株式会社/112374547256452/",
+    "pass": 3
+   },
+   {
+    "quote": "川崎近海汽船「シルバーエイト」船内 - Facebook Nov 28, 2025 · 今日は、川崎近海汽船を見にフェリー埠頭 へ。 久々に見たフェリーは各別だったな 私が最後に乗ったのは、8年前の中学1年生だな。 また、家族で乗れる機会を夢見ています (笑)みんなもぜひ、 フェリー埠頭へ行ってフェリー船を見てね #フェリー埠頭 …",
+    "url": "https://www.facebook.com/pages/川崎近海汽船シルバーエイト船内/174758692713881/",
+    "pass": 3
+   },
+   {
+    "quote": "FacebookAkira Ohtani - 常陸那珂港区と苫小牧港を結ぶ、近海郵船と川崎近海汽...海事プレス - 川崎近海汽船が運航する新造フェリー“シルバーブリーズ”...日本海事新聞社 - ＜2026年02月04日付のヘッドライン＞ 川崎汽船、通... When this happens, it's usually because the owner only shared it with a small group of people, changed who can see it or it's been deleted. 常陸那珂港区と苫小牧港を結ぶ、近海郵船と川崎近海汽船共同運行の北海道定期RORO航路開設25周年記念式典が開催されました。 常陸那珂港区全貨物量の約30％以上を担っていただいている大切な基幹航路です。 益々のご発展を期待申し上げます。 Jun 13, 202",
+    "url": "https://www.facebook.com/kline.saiyo/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kawakin.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E8%BF%91%E6%B5%B7%E6%B1%BD%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E6%B1%BD%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-ac.co.jp/case/121/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%BB%E3%82%AB%E3%83%BC%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E8%BF%91%E6%B5%B7%E6%B1%BD%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E5%B7%9D%E5%B4%8E%E6%B1%BD%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://kawakin.co.jp/company",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emergn.com/files/Emergn_Case_Study_Maersk_US.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.wartsila.com/insights/business-areas/marine/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/profile/Mark-Von-Rosing/publication/287816444_Maersk_Line_-_The_Innovation_Transformation_of_Maersk_Line_Leading_Practices_from_the_Outperformers_case_study_research_paper/links/5a19b2210f7e9be37f9a5891/Maersk-Line-The-Innovation-Transformation-of-Maersk-Line-Leading-Practices-from-the-Outperformers-case-study-research-paper.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.maersk.com/news/category/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.superantispyware.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hachiquant.com/companies/9179/valuation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wsj.com/market-data/quotes/JP/XTKS/9107/financials",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/enhancekinkai/n/ned597c91484e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/川崎近海汽船",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/silver_ferry/status/2065364147207016750",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/silver_ferry/status/2060287413130514834",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/silver_ferry",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/川崎近海汽船（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/淳一-斎藤-3293b11b6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/keiko-hayakawa-3a1938285",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=204082246282568",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/川崎近海汽船株式会社/112374547256452/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/川崎近海汽船シルバーエイト船内/174758692713881/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kline.saiyo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/silver_ferry",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "川崎近海汽船 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/川崎近海汽船",
+    "https://ja.wikipedia.org/wiki/川崎汽船",
+    "https://www.r-ac.co.jp/case/121/",
+    "https://www.khi.co.jp/pressrelease/detail/20250520_1.html",
+    "https://www.kline.co.jp/ja/news/csr/csr-20260324-2.html",
+    "https://ai-revolution.co.jp/media/ai-in-shipping/",
+    "https://www.kline.co.jp/ja/news.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川崎近海汽船 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/イースタン・カーライナー",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.kline.co.jp/ja/corporate/profile/fleet.html",
+    "https://ecl-agency.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川崎近海汽船 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/川崎近海汽船",
+    "https://ja.wikipedia.org/wiki/川崎汽船",
+    "https://www.kawakin.co.jp/",
+    "https://kawakin.co.jp/company",
+    "https://kawakin-roro.jp/",
+    "https://www.kline.co.jp/ja/index.html",
+    "https://www.kline.co.jp/ja/corporate/group_industry.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川崎近海汽船 manufacturing customer case study",
+   "results": [
+    "https://www.emergn.com/files/Emergn_Case_Study_Maersk_US.pdf",
+    "https://www.wartsila.com/insights/business-areas/marine/case-studies",
+    "https://www.researchgate.net/profile/Mark-Von-Rosing/publication/287816444_Maersk_Line_-_The_Innovation_Transformation_of_Maersk_Line_Leading_Practices_from_the_Outperformers_case_study_research_paper/links/5a19b2210f7e9be37f9a5891/Maersk-Line-The-Innovation-Transformation-of-Maersk-Line-Leading-Practices-from-the-Outperformers-case-study-research-paper.pdf",
+    "https://www.maersk.com/news/category/case-studies",
+    "https://weather-jwa.jp/case/kawakin",
+    "https://www.kawakin.co.jp/saiyo/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/maersk.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川崎近海汽船 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program",
+    "https://www.servicenow.com/partners.html",
+    "https://dor.wa.gov/taxes-rates/retail-sales-tax/reseller-permits/how-verify-reseller-permits",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川崎近海汽船 founded funding employees revenue",
+   "results": [
+    "https://hachiquant.com/companies/9179/valuation",
+    "http://www.kawakin.co.jp/ir/",
+    "https://www.wsj.com/market-data/quotes/JP/XTKS/9107/financials",
+    "http://www.kawakin.co.jp/company/",
+    "https://job.mynavi.jp/28/pc/search/corp78155/outline.html",
+    "https://markets.ft.com/data/equities/tearsheet/profile?s=9107:TYO",
+    "https://www.kline.co.jp/ja/ir/finance/indicator.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 川崎近海汽船",
+   "results": [
+    "https://note.com/enhancekinkai/n/n0a0a2f267f28",
+    "https://note.com/gmf_plus/n/n73f40eaaf9d5",
+    "https://note.com/enhancekinkai/n/n3d1d4c4298f2",
+    "https://note.com/enhancekinkai/n/ned597c91484e",
+    "https://note.com/irukabu/n/nfa0cb200d1f1",
+    "https://note.com/ikineba357/n/nb462c5a0a1a5",
+    "https://note.com/careercompass_c/n/n12f8c7f7e2c8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 川崎近海汽船",
+   "results": [
+    "https://x.com/hashtag/川崎近海汽船",
+    "https://x.com/silver_ferry/status/2065364147207016750",
+    "https://x.com/silver_ferry/status/2060287413130514834",
+    "https://x.com/silver_ferry",
+    "https://x.com/Bn6Etk/status/2126975498492453243",
+    "https://x.com/kline_jpn",
+    "https://x.com/kline_jpn/status/2100781888764092720"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 川崎近海汽船",
+   "results": [
+    "https://www.linkedin.com/company/川崎近海汽船（株）",
+    "https://jp.linkedin.com/company/kawasaki-kaisen-kashi-ltd-k-line-",
+    "https://jp.linkedin.com/in/淳一-斎藤-3293b11b6",
+    "https://jp.linkedin.com/in/keiko-hayakawa-3a1938285",
+    "https://jp.linkedin.com/in/正敏-倉富-656382a1",
+    "https://www.linkedin.com/posts/hirofumi-yamamoto-maritime-bridge_maritimebridgejapan-japanshipping-shipbuilding-activity-7533463912328060928-Jmkd",
+    "https://jp.linkedin.com/company/川崎汽船（株）"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 川崎近海汽船",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=204082246282568",
+    "https://www.facebook.com/pages/川崎近海汽船株式会社/112374547256452/",
+    "https://www.facebook.com/pages/川崎近海汽船シルバーエイト船内/174758692713881/",
+    "https://www.facebook.com/kline.saiyo/",
+    "https://www.facebook.com/kaijipress/posts/川崎近海汽船が運航する新造フェリーシルバーブリーズが13日苫小牧港に初入港しました従来船のべにりあにはなかった最上級の特等室を新たに設けたほかペットと一緒に過ご/5648690238505754/",
+    "https://www.facebook.com/akira.ohtani.3/posts/常陸那珂港区と苫小牧港を結ぶ近海郵船と川崎近海汽船共同運行の北海道定期roro航路開設25周年記念式典が開催されました常陸那珂港区全貨物量の約30以上を担ってい/28236507192677989/",
+    "https://www.facebook.com/JapanMaritimeDaily/photos/2026年02月04日付のヘッドライン川崎汽船通期純利益上振れ1150億円来期120円に増配商船三井フィリピン商船大3期生184人巣立つ池田会長責任感専門性大切/1540577544742794/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川崎近海汽船 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/石井繁礼",
+    "https://kawakin.co.jp/company/directors/",
+    "https://www.kawakin.co.jp/company/president/",
+    "https://www.kaijipress.com/person/logbook/2026/09/204366/",
+    "https://www.kaijipress.com/person/jinji/2026/05/201240/",
+    "https://www.kline.co.jp/ja/corporate/topmessage.html",
+    "https://the-shashi.com/tse/9107/executives/ceo/igarashi-takenobu/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "川崎近海汽船 X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/川崎近海汽船",
+    "https://www.kawakin.co.jp/schedule/ferry/",
+    "https://x.com/silver_ferry",
+    "https://x.com/kline_jpn",
+    "https://search.yahoo.co.jp/realtime/search/川崎汽船/",
+    "https://www.kline.co.jp/ja/index.html",
+    "https://www.kline.co.jp/ja/news.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

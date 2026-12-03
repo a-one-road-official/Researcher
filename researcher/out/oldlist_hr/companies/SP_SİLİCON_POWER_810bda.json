@@ -1,0 +1,528 @@
+{
+ "name": "SP SİLİCON POWER",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:09:33.854465+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.silicon-power.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SiliconPower_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/siliconpower_japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2052638/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4537",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.silicon-power.com/jp/purchase/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silicon-power.com/jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4537&prefcd=13&rgcd=3",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.silicon-power.com/jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SiliconPower_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.silicon-power.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2052638/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silicon-power.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/silicon-power-industrial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.silicon-power-industrial.com/aboutus/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://embeddedcomputing.com/technology/storage/the-road-to-embedded-world-na-sp-industrial-demonstrates-end-to-end-storage-reliability-for-embedded-and-edge-systems",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silicon-power.com/business/become-a-channel-partner/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amazon.com/stores/SPSiliconPower/page/E524BFD5-6C66-41F6-9C0F-997EB4A22A45",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/silicon-power-industrial",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sp-siliconpower.com/policies/terms-of-service?srsltid=AY6E960-ND7-knOuwwOk265hAPc48qptlUU7kW-aPwrjGgU7LVBJnPqf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Silicon_Power",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/4973.TWO/financials/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://investors.sunpower.com/news-releases/news-release-details/sunpower-announces-record-profit-q325/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://siliconcatalyst.com/investors",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SP SİLİCON POWER",
+   "results": [
+    "https://www.silicon-power.com/",
+    "https://sp-siliconpower.com/?srsltid=AY6E960WMX0ukyAkMo2G02OR1XYWvrXH54aasQF4KzR0OuiB-mKEcVwZ",
+    "https://www.reddit.com/r/pcmasterrace/comments/198mh5b/is_silicon_power_a_reputable_brand/",
+    "https://www.amazon.com/stores/SPSiliconPower/page/E524BFD5-6C66-41F6-9C0F-997EB4A22A45",
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://www.ebay.com/b/Silicon-Power-Internal-Hard-Disk-Drives/56083/bn_71174166",
+    "https://www.silicon-power.com/download/",
+    "https://sp-siliconpower.com/collections/memory-cards",
+    "https://www.silicon-power-industrial.com/support-detail/sp-toolbox/",
+    "https://www.amazon.com/stores/SPSiliconPower/page/CEB6FF30-6F25-4A24-A97B-E1408CB2B502"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "株式会社SP SİLİCON POWER",
+   "results": [
+    "https://www.silicon-power.com/jp/",
+    "https://sp-siliconpower.com/?srsltid=AY6E963Pgce5Aj2MU6huYWCS5cJ8yMHuYtt2A4AuOc0rGv9b63sxVpga",
+    "https://www.silicon-power.com/jp/about/",
+    "https://www.amazon.co.jp/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E3%83%91%E3%83%AF%E3%83%BC/s?k=%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E3%83%91%E3%83%AF%E3%83%BC",
+    "https://x.com/SiliconPower_JP",
+    "https://www.rakuten.co.jp/silicon-power-direct/",
+    "https://www.silicon-power-industrial.com/jp/",
+    "https://www.takumic.co.jp/maker/silicon-power-computer-communications-inc-2/",
+    "https://www.askul.co.jp/m/4003002-40030020100/",
+    "https://ja.wikipedia.org/wiki/シリコンパワー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SP SİLİCON POWER 株式会社",
+   "results": [
+    "https://www.silicon-power.com/jp/",
+    "https://mono.ipros.com/company/detail/2052638/",
+    "https://www.silicon-power.com/jp/about/",
+    "https://x.com/SiliconPower_JP",
+    "https://sp-siliconpower.com/?srsltid=AY6E960cCyugWn_PEgbIzi7d4I1mMOrn3P1RwuYHwzaMFlPkJXKTzrbT",
+    "https://jp.linkedin.com/company/silicon-power",
+    "https://www.computex.biz/ExhibitorDetail.aspx?scom_id=878",
+    "https://www.amazon.co.jp/%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E3%83%91%E3%83%AF%E3%83%BC/s?k=%E3%82%B7%E3%83%AA%E3%82%B3%E3%83%B3%E3%83%91%E3%83%AF%E3%83%BC",
+    "https://www.facebook.com/spsiliconpowerusa/",
+    "https://ja.wikipedia.org/wiki/シリコンパワー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＳＰ　ＳİＬİＣＯＮ　ＰＯＷＥＲ",
+   "results": [
+    "https://www.silicon-power.com/",
+    "https://sp-siliconpower.com/?srsltid=AY6E961GVwPDs7y9BobkPc6k6QNlnvNxsDt4YHT9Ma3lcxHMzwod7AXJ",
+    "https://www.amazon.com/stores/SPSiliconPower/page/E524BFD5-6C66-41F6-9C0F-997EB4A22A45",
+    "https://www.reddit.com/r/pcmasterrace/comments/198mh5b/is_silicon_power_a_reputable_brand/",
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://www.newegg.com/Seller-Store/SP-Silicon-Power?srsltid=AY6E963NsbZ0BvOiae6Idf6cRgA4hCfm89ztCB87IFrr3drtzPABKBGj",
+    "https://ja.wikipedia.org/wiki/シリコンパワー",
+    "https://www.silicon-power.com/download/",
+    "https://sp-siliconpower.com/collections/memory-cards",
+    "https://www.silicon-power-industrial.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "SPSİLİCONPOWER",
+   "results": [
+    "https://www.silicon-power.com/",
+    "https://www.amazon.com/stores/SPSiliconPower/page/E524BFD5-6C66-41F6-9C0F-997EB4A22A45",
+    "https://sp-siliconpower.com/?srsltid=AY6E962owiJ31SyIg_IathPHknCA_5LKja1DGVWVWR4IXyz0ip7_2XMS",
+    "https://www.newegg.com/Seller-Store/SP-Silicon-Power?srsltid=AY6E962xOJH4dIw3TiFCFwN414x57rzk5adiht5OA1q1kI8lhXokUJfE",
+    "https://www.reddit.com/r/buildapc/comments/z3lziq/thoughts_on_silicon_power_ssd/",
+    "https://www.facebook.com/spsiliconpowerusa/",
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://www.amazon.com/clp/B06XH2ZDXW",
+    "https://www.ebay.com/itm/237012613122",
+    "https://eshop.silicon-power.com/en/collections/all"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SP SİLİCON POWER Japan",
+   "results": [
+    "https://www.silicon-power.com/jp/",
+    "https://x.com/SiliconPower_JP",
+    "https://www.silicon-power.com/",
+    "https://mono.ipros.com/company/detail/2052638/",
+    "https://www.instagram.com/siliconpower_japan/",
+    "https://sp-siliconpower.com/?srsltid=AY6E961f0Ae4Z1GxnELMTN497QmnT4yq6efyAq4A7sdFFh5m0mI_o5-4",
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://ja.wikipedia.org/wiki/シリコンパワー",
+    "https://jp-eshop.silicon-power.com/",
+    "https://jp-eshop.silicon-power.com/pages/会社概要"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "SP SİLİCON POWER 日本",
+   "results": [
+    "https://www.silicon-power.com/jp/",
+    "https://x.com/SiliconPower_JP",
+    "https://mono.ipros.com/company/detail/2052638/",
+    "https://www.instagram.com/siliconpower_japan/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4537",
+    "https://www.amazon.co.jp/silicon-power/s?k=silicon+power",
+    "https://www.yodobashi.com/maker/0000004199/",
+    "https://www.facebook.com/p/Silicon-Power-Japan-100092291928709/",
+    "https://jp-eshop.silicon-power.com/?srsltid=AY6E961SFmYREkfPyLDtEdBm8pkx6SkvFVywJNXt6LtdonX9RpkPvDbV",
+    "https://ja.wikipedia.org/wiki/シリコンパワー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SP SİLİCON POWER K.K.",
+   "results": [
+    "https://www.silicon-power.com/",
+    "https://sp-siliconpower.com/?srsltid=AY6E962g643-tfsSWQ-3mQaUMHBsk_RRf-iXHd6XExtwuyevk4W2LG-H",
+    "https://www.reddit.com/r/buildapc/comments/z3lziq/thoughts_on_silicon_power_ssd/",
+    "https://www.youtube.com/watch?v=WxN5Pbnr-iU",
+    "https://www.amazon.com/Silicon-Power-Performance-Internal-SP004TBSS3A55S25/dp/B0BVLRFFWQ",
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://www.amazon.com/live/video/027b9f24a1c64b93bd03d4418e345efd",
+    "https://www.silicon-power-industrial.com/support/",
+    "https://www.silicon-power.com/download/",
+    "https://www.silicon-power-industrial.com/support-detail/sp-toolbox/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SP SİLİCON POWER 日本 導入",
+   "results": [
+    "https://www.silicon-power.com/jp/",
+    "https://x.com/SiliconPower_JP",
+    "https://www.instagram.com/siliconpower_japan/",
+    "https://mono.ipros.com/company/detail/2052638/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4537",
+    "https://www.silicon-power-industrial.com/jp/",
+    "https://corespec-pc.com/column_silicon_power_brand_guide.html",
+    "https://www.facebook.com/p/Silicon-Power-Japan-100092291928709/",
+    "https://www.amazon.co.jp/silicon-power/s?k=silicon+power",
+    "https://ja.wikipedia.org/wiki/シリコンパワー"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SP SİLİCON POWER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4537",
+    "https://www.silicon-power.com/jp/purchase/",
+    "https://www.silicon-power.com/jp/about/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4537&prefcd=13&rgcd=3",
+    "https://www.silicon-power-industrial.com/jp/",
+    "https://mono.ipros.com/company/detail/2052638/",
+    "https://www.takumic.co.jp/maker/silicon-power-computer-communications-inc-2/",
+    "https://www.silicon-power.com/jp/location/asia/",
+    "https://www.qoo10.jp/shop-info/silicon-power-direct",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SP SİLİCON POWER Japan",
+   "results": [
+    "https://www.silicon-power.com/jp/",
+    "https://x.com/SiliconPower_JP",
+    "https://www.silicon-power.com/",
+    "https://mono.ipros.com/company/detail/2052638/",
+    "https://www.instagram.com/siliconpower_japan/",
+    "https://sp-siliconpower.com/?srsltid=AY6E960l6Vy8xRywT0rPqbPneTgL-legJatc_y61Us7xoo6y6nXKE-os",
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://ja.wikipedia.org/wiki/シリコンパワー",
+    "https://jp-eshop.silicon-power.com/",
+    "https://jp-eshop.silicon-power.com/pages/会社概要"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "SP SİLİCON POWER manufacturing customer case study",
+   "results": [
+    "https://www.silicon-power.com/",
+    "https://www.linkedin.com/company/silicon-power-industrial",
+    "https://www.silicon-power-industrial.com/aboutus/",
+    "https://embeddedcomputing.com/technology/storage/the-road-to-embedded-world-na-sp-industrial-demonstrates-end-to-end-storage-reliability-for-embedded-and-edge-systems",
+    "https://www.trustpilot.com/review/www.silicon-power.com",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963G9CevxA8N4SbkBprFSvAHOE4TTebc1Wdzn4TUhlELJTI2P7yn",
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://www.reddit.com/r/buildapc/comments/z3lziq/thoughts_on_silicon_power_ssd/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://thesiliconpartners.com/case-studies/power-systems-manufacturer-sap-test-automation/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SP SİLİCON POWER white label OR reseller OR partner program",
+   "results": [
+    "https://www.silicon-power.com/business/become-a-channel-partner/",
+    "https://www.amazon.com/stores/SPSiliconPower/page/E524BFD5-6C66-41F6-9C0F-997EB4A22A45",
+    "https://www.linkedin.com/company/silicon-power-industrial",
+    "https://sp-siliconpower.com/policies/terms-of-service?srsltid=AY6E960-ND7-knOuwwOk265hAPc48qptlUU7kW-aPwrjGgU7LVBJnPqf",
+    "https://www.silicon-power-industrial.com/",
+    "https://www.facebook.com/spsiliconpowerusa/",
+    "https://www.silicon-power.com/",
+    "https://www.intermedia.com/resellers",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SP SİLİCON POWER founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://finance.yahoo.com/quote/4973.TWO/financials/",
+    "https://investors.sunpower.com/news-releases/news-release-details/sunpower-announces-record-profit-q325/",
+    "https://siliconcatalyst.com/investors",
+    "https://www.solidpowerbattery.com/investor-relations/investor-news/news-details/2026/Solid-Power-Reports-Full-Year-2025-Results/default.aspx",
+    "https://www.silicon-power.com/investor/financial-information/",
+    "https://ir.siliconmotion.com/news-releases/news-release-details/silicon-motion-announces-results-fourth-quarter-and-year-ended/",
+    "https://growjo.com/company/SP_Group",
+    "https://simplywall.st/stocks/tw/tech/tpex-4973/silicon-power-computer-communications-shares/management",
+    "https://stockanalysis.com/quote/tpex/4973/revenue/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com SP SİLİCON POWER",
+   "results": [
+    "https://note.com/gretsch23/n/nd1a2ae034364?hl=en",
+    "https://note.com/4cv_lab/n/n5ec4d830cee8?hl=en",
+    "https://note.com/4cv_lab/n/nddf8326cc6f4?hl=en",
+    "https://note.com/samon_daisuki/n/na72ede123bb6?hl=en",
+    "https://note.com/cia_note/n/n1d8c8887d197?hl=en",
+    "https://note.com/tetgraph/n/n7b5b2ec010fb?hl=en",
+    "https://note.com/4cv_lab/n/na0dc0941dc48",
+    "https://note.com/joyfull_2525/n/n21d5201b29c9?hl=en",
+    "https://note.com/4cv_lab/n/n305e3260e3c5?hl=en",
+    "https://note.com/holy_beetle811/n/n75e1fbe372b3"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com SP SİLİCON POWER",
+   "results": [
+    "https://x.com/SiliconPower_JP",
+    "https://x.com/SiliconPower_JP/status/2127293676460343667",
+    "https://x.com/SiliconPower_JP/status/2115745472044523943",
+    "https://x.com/SiliconPower_JP/status/2127293919289635008",
+    "https://x.com/SiliconPower_JP/status/2122263405340049721",
+    "https://x.com/SiliconPower_JP/status/2124820255344144644",
+    "https://x.com/SiliconPower_JP/status/2125877235630621016",
+    "https://x.com/SiliconPower_JP/status/2125489663893004663",
+    "https://x.com/SiliconPower_JP/status/2056980155243929833",
+    "https://x.com/SiliconPowerEN"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com SP SİLİCON POWER",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SP SİLİCON POWER",
+   "results": [
+    "https://www.facebook.com/spsiliconpowerusa/",
+    "https://www.facebook.com/siliconpower.au/",
+    "https://www.facebook.com/siliconpower.aus/",
+    "https://www.facebook.com/SiliconPowerNp/",
+    "https://www.facebook.com/SiliconPowerCS/",
+    "https://www.facebook.com/siliconpower.mm/",
+    "https://www.facebook.com/p/Silicon-Power-Egypt-100076158993829/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SP SİLİCON POWER note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://ja.wikipedia.org/wiki/シリコンパワー",
+    "https://www.silicon-power.com/",
+    "https://jp-eshop.silicon-power.com/pages/会社概要",
+    "https://stockanalysis.com/quote/tpex/4973/company/",
+    "https://www.silicon-power.com/tw/about/",
+    "https://www.linkedin.com/company/silicon-power"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SP SİLİCON POWER X 投稿",
+   "results": [
+    "https://en.wikipedia.org/wiki/Silicon_Power",
+    "https://en.wikipedia.org/wiki/SpaceX",
+    "https://ja.wikipedia.org/wiki/シリコンパワー",
+    "https://x.com/SiliconPowerEN",
+    "https://www.silicon-power.com/xpower/",
+    "https://x.com/SiliconPower_JP",
+    "https://www.silicon-power.com/download/",
+    "https://www.facebook.com/spsiliconpowerusa/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

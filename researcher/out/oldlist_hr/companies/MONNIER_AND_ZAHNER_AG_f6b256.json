@@ -1,0 +1,388 @@
+{
+ "name": "MONNIER AND ZAHNER AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T23:06:23.122481+00:00",
+ "official_url": "https://www.monnier-zahner.ch/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Verzahnungsmaschinen, Profilfräsmaschinen, Rollmaschinen, Schleifmaschinen und Sondermaschinen",
+    "url": "https://www.monnier-zahner.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir realisieren Maschinenprojekte durch Planung, Entwicklung, Produktion und Montage. Standardmaschinen werden auf die Bedürfnisse des Kunden angepasst und optimiert. Für spezielle Anwendungen entwickeln wir auch gerne Sondermaschinen. Der Sondermaschinenbau ist eine von unseren Kernkompetenzen und ein wichtiges Standbein.",
+    "url": "https://www.monnier-zahner.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Grinding Hub Americas 2027, in cooperation with Helios Medical Products",
+    "url": "https://www.monnier-zahner.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Helios Gear Products, L.L.C.",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@heliosgearproducts.com",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "http://www.heliosgearproducts.com",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "509-0136 Gifu Prefecture Japan",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/monnier-and-zahner-ag",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nishi-Ku 550-0014 Osaka Japan",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "509-0136 Gifu Prefecture Japan",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@heliosgearproducts.com",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   },
+   {
+    "quote": "info@tltechnology-swiss.ch",
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "MONNIER AND ZAHNER AG — Monnier + Zahner AG We are a manufacturer of machine tools, producing innovative machine tools for the automotive, watchmaking, medical and dental industries. We implement machine projects from planning and development to production and assembly.",
+    "url": "https://www.maktekfuari.com/en/brand/monnier-and-zahner-ag",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Martin Wälti – Geschäftsführer bei Monnier + Zahner AG | LinkedInZahner - LinkedInReto Jungi – Monnier + Zahner AG | LinkedInMonnier + Zahner AG posted on LinkedInThe Monnier + Zahner AG-team welcomes you to the AMB show in ...Monnier + Zahner AG posted on LinkedIn Geschäftsführer bei Monnier + Zahner AG · Berufserfahrung: Monnier + Zahner AG · Ausbildung: Berner Fachhochschule BFH · Standort: Ber",
+    "url": "https://ch.linkedin.com/in/martin-wälti-882746337",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.monnier-zahner.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.monnier-zahner.ch/kontakt/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.machinetools.com/ja/brands/monnier-and-zahner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jp.usedmachinery.bz/manufacturers/list/14279",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/monnier-zahner-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/monnier-zahner-ag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/monnier-and-zahner-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/azoya/case-study/monnier-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/rsm-us-llp_zahner_104439.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/monnier-zahner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pappers.ch/en/company/monnier-and-zahner-ag-CHE101942170",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/monnier-zahner-ag/460263838",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ch.linkedin.com/in/martin-wälti-882746337",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MONNIER AND ZAHNER AG 日本 導入",
+   "results": [
+    "https://www.monnier-zahner.ch/en/",
+    "https://www.machinetools.com/ja/brands/monnier-and-zahner",
+    "https://www.jp.usedmachinery.bz/manufacturers/list/14279",
+    "https://www.monnier-zahner.ch/en/maschinen/",
+    "https://www.jp.usedmachinery.bz/machines/general_view/382423",
+    "https://seibushoko.com/maker/",
+    "https://mono.ipros.com/product/detail/2000131971/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MONNIER AND ZAHNER AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.monnier-zahner.ch/en/dienstleistungen/pre-sales/",
+    "https://www.linkedin.com/company/monnier-zahner-ag",
+    "https://www.monnier-zahner.ch/en/firma/downloadbereich/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://bbs.fobshanghai.com/company/1kc75802h8z3i04.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MONNIER AND ZAHNER AG Japan",
+   "results": [
+    "https://www.monnier-zahner.ch/en/",
+    "https://www.monnier-zahner.ch/",
+    "https://www.linkedin.com/company/monnier-zahner-ag",
+    "https://www.maktekfuari.com/en/brand/monnier-and-zahner-ag",
+    "https://www.machinetools.com/ja/brands/monnier-and-zahner",
+    "https://www.dnb.com/business-directory/company-profiles.monnier__zahner_ag.4140e6b39f2f7870ce25834ed2734f55.html",
+    "https://www.machinetools.com/en/companies/269857-monnier-plus-zahner-ag"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MONNIER AND ZAHNER AG manufacturing customer case study",
+   "results": [
+    "https://www.monnier-zahner.ch/en/",
+    "https://www.casestudies.com/company/azoya/case-study/monnier-customer-case-study",
+    "https://www.monnier-zahner.ch/en/maschinen/",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/rsm-us-llp_zahner_104439.pdf",
+    "https://www.casestudies.com/company/dassault-systemes-iqms/case-study/zahner-customer-case-study",
+    "https://matchory.com/supplier/monnier-zahner",
+    "https://www.monnier.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MONNIER AND ZAHNER AG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.shopify.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MONNIER AND ZAHNER AG founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/monnier-zahner",
+    "https://www.pappers.ch/en/company/monnier-and-zahner-ag-CHE101942170",
+    "https://www.monnier-zahner.ch/en/",
+    "https://www.zoominfo.com/c/monnier-zahner-ag/460263838",
+    "https://www.dnb.com/business-directory/company-profiles.monnier__zahner_ag.4140e6b39f2f7870ce25834ed2734f55.html",
+    "https://rocketreach.co/monnier-zahner-ag-profile_b44928e5fcdef29f",
+    "https://www.pappers.ch/de/company/monnier-and-zahner-ag-CHE101942170"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MONNIER AND ZAHNER AG",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/dashboard",
+    "https://note.com/cocoa369/all",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MONNIER AND ZAHNER AG",
+   "results": [
+    "https://x.com/Monnier_Freres",
+    "https://x.com/ZahnerPhoto",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/humilliatedTina",
+    "https://x.com/JHWeissmann/status/2127522874420273280"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MONNIER AND ZAHNER AG",
+   "results": [
+    "https://www.linkedin.com/company/monnier-zahner-ag",
+    "https://ch.linkedin.com/in/martin-wälti-882746337",
+    "https://www.linkedin.com/company/zahner",
+    "https://ch.linkedin.com/in/reto-jungi-447083123",
+    "https://www.linkedin.com/posts/monnier-zahner-ag_amb22-activity-6975344205413916672-2qZ-",
+    "https://www.linkedin.com/posts/monnier-zahner-ag_the-monnier-zahner-ag-team-welcomes-you-activity-6938363376070746112-cfbf",
+    "https://www.linkedin.com/posts/monnier-zahner-ag_amb-activity-6976837434223304704-gZMP"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MONNIER AND ZAHNER AG",
+   "results": [
+    "https://www.facebook.com/Monnier-Zahner-AG-233574973981219/",
+    "https://www.facebook.com/Monnier-Zahner-AG-536276123471862/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/Monnier-Zahner-AG-144036929638070/",
+    "https://www.facebook.com/Zahner-AG-105868618101051/",
+    "https://www.facebook.com/moni.zahner/",
+    "https://www.facebook.com/MTmarketplace/posts/for-sale-monnier-zahner-monnier-zahner-120-gear-hobbersid-556675listed-by-americ/6023957684283553/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MONNIER AND ZAHNER AG note 社長",
+   "results": [
+    "https://www.monnier-zahner.ch/en/",
+    "https://www.pappers.ch/en/company/monnier-and-zahner-ag-CHE101942170",
+    "https://www.monnier-zahner.ch/",
+    "https://ch.linkedin.com/in/martin-wälti-882746337",
+    "https://www.dnb.com/business-directory/company-profiles.monnier__zahner_ag.4140e6b39f2f7870ce25834ed2734f55.html",
+    "https://ch.linkedin.com/company/monnier-zahner-ag",
+    "https://www.pappers.ch/de/company/monnier-and-zahner-ag-CHE101942170"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MONNIER AND ZAHNER AG X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

@@ -3137,6 +3137,10 @@
 ## MR Chemie GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Bangladesh, Bhutan, Brunei Darussalam, Cambodia, Taiwan, Indonesia, Japan, Korea, Laos, Mongolia, Myanmar, Nepal, Pakistan, Philippines, Singapore, Sri Lanka, Thailand, Vietnam, India, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan」（https://www.mr-chemie.de/en/mr-chemie-international/asia-mr/）
 
+## Multiax International CNC S.r.l.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「Founded in Italy in 1995 as Heian Europe, the company started as a joint venture between an Italian CNC machine distributor with a Japanese manufacturer of CNC machines. Together they innovated the CNC marketplace to produce a line of advanced CNC machines built exclusively in Italy.」（https://www.multiax.com/_uk/azienda）
+- 「After being in CNC machine market from the '70s, the activity was reorganized in 1995 as a joint venture of an Italian CNC machine distributor with a Japanese manufacturer of CNC machines to design and manufacture a line of innovative and advanced CNC Machining Centers built in Italy.」（https://www.machinetools.com/en/companies/2846-multiax-international-cnc-srl）
+
 ## Qualified AM GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Additive Japan Corporation」（https://mga-net.com/members/qualifiedam/）
 
@@ -3151,6 +3155,12 @@
 ## Rovalma S.A.（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Japan - Rovalma S.A.Rovalma S.A.」（https://rovalma.com/map_maps/japan/）
 - 「Osaka, 590-0007, Japan」（https://rovalma.com/map_maps/japan/）
+
+## Sandvik Machining Solutions AB（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
+- 「中国、日本、韓国、インドにおける旺盛な自動車生産、半導体サプライチェーン、重工業の存在がこの成長を支えています」（https://note.com/better_equation/n/n0b894f3de0d5）
+- 「イスラエルのイスカル（Iscar）を旗艦企業とし、韓国最大手のテグテック（TaeguTec）、米国のインガソール（Ingersoll Cutting Tools）、日本のタンガロイ（Tungaloy）などで構成されています」（https://note.com/better_equation/n/n0b894f3de0d5）
+- 「日本の非鉄金属・素材大手である三菱マテリアルの加工事業カンパニーは、アジアおよび世界の切削工具市場において極めて重要な地位を占めています」（https://note.com/better_equation/n/n0b894f3de0d5）
+- 「Sandvik is a high-tech and global engineering Group with about 42,000 employees with a strong commitment to enhancing customer productivity, profitability and safety.」（https://en.industryarena.com/sandvik-machining）
 
 ## Schunk Ingenieurkeramik GmbH（https://formnext.mesago.com/frankfurt/en/exhibitor-search.html）
 - 「Ceramics Japan, Tokyo/JP」（https://www.ceramic-applications.com/supplier/schunk-ingenieurkeramik-gmbh/）
@@ -3772,6 +3782,11 @@
 ## Grip Perfect（https://www.gripkorea.com/）
 - 「Characteristics: The surface is moist and has a sticky feel that clings to the hand. This is the most popular type in Japan.」（https://note.com/pickleball/n/n774c372651ba?hl=en）
 
+## GUANGDONG CINCY INTELLIGENT EQUIPMENT CO.,LTD（http://www.cincy.group/）
+- 「公司的客户分布于全国各地，并出口日本、东南亚及欧美等国家或地区」（http://www.cincy.group/Abouts）
+- 「广东鑫信智能装备有限公司引进瑞士阿奇GF慢走丝，瑞士米克朗GF高速CNC加工中心，瑞士阿奇GF放电加工机，日本YASDA高速CNC加工中心，日本ROKU-ROKU高速加工中心，日本WAIDA坐标磨床，日本AMADA光学投影磨床，日本冈本NC数控成型磨床，日本原装进口Sodick油割机，日本原装进口Sodick慢走丝,日本Sodick镜面火花机, 日本MAKINO放电火花机，全球最尖端瑞士PVD镀层设备等先进加工设备」（http://www.cincy.group/Abouts）
+- 「精密品质检测仪器有德国ZEISS三坐标测量仪，日本东京精密轮廓仪，日本东京精密真圆度仪，日本东京精密表面粗度仪，瑞士TESA高度规，日本尼康投影仪，奥地利Alicona 3D光学测量仪等等」（http://www.cincy.group/Abouts）
+
 ## GUANGDONG JSWAY CNC MACHINE TOOL CO., LTD（https://www.jswaymachinetool.com/）
 - 「来用日本原装NSK-P4色精密移杜宙承 m SLR RAVAPRASSH, CRB」（https://irrorwxhlolplq5m-static.micyjz.com/cloud/pnBpkKjpljSRmlqkpmqljm/IMG_7477_kantuwang.jpg）
 - 「Most of the major standard parts of CNC lathe machine use Taiwan brands, Japanese brands, and domestic brands. Such as screw guide HIWIN, PMI, THK. NSK for bearings, YASKAWA for servo motors, and Inovance. Control system uses SYNTEC, LNC, KND.」（https://www.jsway-cnc.com/）
@@ -3851,10 +3866,19 @@
 ## LZK CNC MACHINE TOOL(ANHUI) MANUFACTURING CO.,LTD.（https://www.lzkchina.com/）
 - 「North America, South America, Europe, Southeast Asia/ Mideast, Africa, East Asia(Japan/ South Korea), Australia, Domestic, South Asia」（https://shearing-machine.en.made-in-china.com/company-LZK-CNC-Machine-Tool-Anhui-Manufacturing-Co-Ltd-.html）
 
+## MONNIER AND ZAHNER AG（https://www.monnier-zahner.ch/）
+- 「Nishi-Ku 550-0014 Osaka Japan」（https://www.monnier-zahner.ch/kontakt/）
+- 「509-0136 Gifu Prefecture Japan」（https://www.monnier-zahner.ch/kontakt/）
+
 ## MST Corporation（https://time-time.net/）
 - 「Current local time in Tokyo, Japan」（https://time-time.net/time/tokyo-japan.php）
 - 「日本で初めてとなるSIMS IMS-4f（カメカ）を導入」（https://www.mst.or.jp/about/history/）
 - 「JST/日本標準時とMST/米国山岳部標準時の変換と時差の計算 - 時差計算ドットコム」（https://www.jisakeisan.com/?t1=jst&t2=mst）
+
+## NANJING TECHNICAL EQUIPMENT MANUFACTURE CO., LTD.（https://njyigong.en.made-in-china.com/）
+- 「South America, Southeast Asia/ Mideast, East Asia(Japan/ South Korea)」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html）
+- 「Japanese Mitsui thread machine」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html）
+- 「South America, Southeast Asia/ Mideast, East Asia(Japan/ South Korea)」（https://njyigong.en.made-in-china.com/company-Nanjing-Technical-Equipment-Manufacture-Co-Ltd-.html?selectedDiyCategoryId=xmnxQmJjeEyQ&selectedItemId=xmQExQndGJUQ&itemName=THE-11TH-CHINA-SHENZHEN-INTERNATIONAL-MACHINERY-MANUFACTURING-EXHIBITION&isNewShowroomUrl=1&xcase=diyItemDetail）
 
 ## OSG TURKEY KESİCİ TAKIMLAR SAN. İÇ VE DIŞ TİC.A.Ş（）
 - 「Aichi, Japan-based OSG Corporation is the world’s largest manufacturer of round cutting tools. Established in 1938, OSG has a longstanding reputation as a total solution cutting tool provider throughout the manufacturing industry.」（https://www.maktekfuari.com/en/katilimci-listesi/osg-turkey-kesici-takimlar-san-ic-ve-dis-ticas-126693-2991）

@@ -1,0 +1,874 @@
+{
+ "name": "CAMPRO",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T22:34:58.000948+00:00",
+ "official_url": "https://www.camprocnc.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "CNC machine tools, machining center, precision lathe｜CAMPRO Precision Machinery",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "CAMPRO CNC Machine Tool Manufacturer",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 2003, Campro Precision Machinery Co., Ltd. develops, designs, and manufactures CNC machine tools in Taiwan and provides machining application support.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Our machine lineup includes vertical, horizontal, double-column, and 5-axis machining centers, as well as CNC lathes and turn-mill centers. We continue to develop our 5-axis and turn-mill capabilities while improving machine accuracy, rigidity, stability, and machining efficiency.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Core brand of the company — machining centers, CNC turning, mill-turn and full turnkey automation solutions built for global production lines.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Part of the CAMPRO family, Milltex focuses on selected vertical and bridge-type machining center solutions.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Learn More About CAMPRO",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2003, CAMPRO has delivered more than 10,000 CNC machine tools across a range of industries.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "CAMPRO draws on past automation and IIoT experience to assess machine requirements and interfaces, working with external specialists as needed.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "CAMPRO inspects and tests each machine to its model specifications before delivery, verifying accuracy, function, and cutting performance.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Campro Machinery Advances High-Value Five-Axis Machining Applications",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Graser Technology 株式会社-CAMPro",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMProは、設計と製造の橋渡しに特化した自動化ツールです",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "こうした構造化データを基盤として開発されたのが、後工程検証向けネイティブツール「CAMPro」シリーズです",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "Cross Probing により Allegro へ即時フィードバック、設計修正を効率化",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro シリーズは、用途や機能、予算に応じて以下の 4 製品をラインアップしています",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro110",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro220",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro330",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro550",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro と Allegro の統合連携",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro と Allegro を統合することで、高品質な PCB 設計を支援します",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro の Job Version Compare モジュールは、Layout データの自動バージョン比較を提供します",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro は、包括的な DFM 自動検証機能を提供します",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro は、出力された Gerber データと設計データ間の IPC 整合性を迅速に検証する自動化プロセスを提供します",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro では、多様な DFM 条件を設定可能です",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro 是一款專注於在設計端與生產端之間的自動化工具，針對設計端 EE/Layout 人員提供方便實用的工具，設計者可以進一步優化並有效率地準備製造所需的資料，以更輕鬆、更高效的方式完成工作！",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "基於此結構下，產出了原生的後段檢查程式 CAMPro 系列，並搭配 Cadence",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "Cross Probing 回到 Allegro，方便使用者設計更正",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro 系列分為下列四產品，以搭配不同的功能和預算需求 :",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro110",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro220",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro330",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro550",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro 與 Allegro 整合串聯",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro 與 Allegro 整合後可協助您在設計高品質 PCB 時，自動偵測各種需求檢驗項目，依照生產規格做最詳細的檢查並在投入生產前做最後確認，讓原本手動繁瑣的流程自動化、降低返工問題、確保未來生產的流暢度和優越品質，加速產品上市的時間",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro 的 Job Version Compare 模組提供自動化 Layout 版本比對，用最智能、高效能且操作簡單的方式讓這些困擾迎刃而解",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro 提供一系列 DFM 自動化檢測，在問題發生前就解決問題，防範於未然",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPro 提供快速檢測導出的 Gerber 和設計檔的 IPC 吻合自動化檢測流程",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "在 CAMPro 中可設定多樣的 DFM 條件，除此之外，您還可以直接載入您或板廠在 Valor 中所訂的 ERF (原本的 ASCII 版) 檢查設定到 CAMPro 並立即套用，不須重設！",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】YYCamPro使い方完全ガイド｜初心者向け",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "このガイドでは、YYCamProの基本から応用まで、初心者の方でもすぐに実践できるよう丁寧に解説します",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProは、",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YY日本が「配信プラットフォーム」だとすると、YYCamProは「配信スタジオ」のような存在",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProは完全無料のアプリでありながら、有料ツールにも劣らない機能を搭載しています",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "「無料だから機能が少ない」というイメージは、YYCamProには当てはまりません",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProでできること｜主な機能一覧",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProが多くの配信者に選ばれる理由は、その機能の豊富さにあります",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProが特に評価されているのが、",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProの大きな強みの一つが、",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProの使い方｜ステップバイステップ",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "ここでは、YYCamProを初めて使う方向けに、配信開始までの流れをわかりやすく解説します",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "まず、YYCamProの公式サイトまたはアプリストアからYYCamProをダウンロードします",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProの配信ボタンを押すだけで、連携したプラットフォームへリアルタイムで配信が始まります",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProを使いこなす5つのコツ",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProなら画面を切り替えずに確認できます",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YYCamProは、次のような方に特に向いています",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "今すぐYYCamProを無料でダウンロードして、あなたの配信ライフをスタートしましょう",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "Q1. YYCamProは本当に無料ですか？",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "はい、YYCamProは完全無料のアプリです",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "CAMPRO CNC Machine Tool Manufacturer",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Core brand of the company — machining centers, CNC turning, mill-turn and full turnkey automation solutions built for global production lines.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Excellence – More Than 10,000 Machines Delivered",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Tool Support for Automation and Smart Manufacturing",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Part of the CAMPRO family, Milltex focuses on selected vertical and bridge-type machining center solutions.",
+    "url": "https://www.camprocnc.com/en",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Graser Technology 株式会社-CAMPro",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "YY日本が「配信プラットフォーム」だとすると、YYCamProは「配信スタジオ」のような存在",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YY日本はコメント管理・視聴者分析・配信録画・ギフト機能など、配信に必要な基本機能をすべて無料で備えています",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YY日本を含む複数のライブ配信サービスとの連携",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "インストール後、YY日本または使用したい配信プラットフォームのアカウントと連携します",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "アカウントをお持ちでない場合は、先にYY日本のアカウントを作成しておくとスムーズです",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "Q3. YY日本のアカウントがないと使えませんか？",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "YY日本との連携が最も一般的ですが、YYCamProは複数の配信プラットフォームに対応しています",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "ただし、YY日本と組み合わせることでより多くの機能を活用できます",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Graser Technology 株式会社-CAMPro — その結果、ベアボードの Open／Short チェックをはじめとする各種後工程処理において、データの対応精度と作業効率が大幅に向上します。 こうした構造化データを基盤として開発されたのが、後工程検証向けネイティブツール「CAMPro」シリーズです。",
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "pass": 3
+   },
+   {
+    "quote": "Graser映陽科技-CAMPro — CAMPro 與 Allegro 整合後可協助您在設計高品質 PCB 時，自動偵測各種需求檢驗項目，依照生產規格做最詳細的檢查並在投入生產前做最後確認，讓原本手動繁瑣的流程自動化、降低返工問題、確保未來生產的流暢度和優越品質，加速產品上市的時間。",
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "pass": 3
+   },
+   {
+    "quote": "【2026年最新】YYCamPro使い方完全ガイド｜初心者向け — インストール後、YY日本または使用したい配信プラットフォームのアカウントと連携します。 連携は画面の指示に従うだけで完了します。 アカウントをお持ちでない場合は、先にYY日本のアカウントを作成しておくとスムーズです。",
+    "url": "https://yycampro.com/course/ja/194",
+    "pass": 3
+   },
+   {
+    "quote": "Global CAMPRO｜CAMPRO — CAMPRO penetrated the markets of Indonesia, Singapore, India, the United States, Canada, Thailand, France and other parts of Europe, and established points of sales and distribution.",
+    "url": "https://www.camprocnc.com/en/global",
+    "pass": 3
+   },
+   {
+    "quote": "Online Catalog｜CAMPRO — Access Campro CNC’s product catalogs, brochures, and technical specifications. Find the right CNC solution for your manufacturing needs.",
+    "url": "https://www.camprocnc.com/en/media-center/catalog",
+    "pass": 3
+   },
+   {
+    "quote": "Chief Manufacturing | Customer Success Story - YouTubeCase Study: Cambro (food storage manufacturer) boosts ...case studySpecialty Roller - Berwick, Pa | Customer Success StoryHigh-Precision CNC Manufacturer Capabilities | Campro USACambro increases inventory efficiency with John Galt Solutions — Jun 8, 2025 · Owner Jack Casperson showcases their impressive Campro CNC fleet, including the CPV1050B",
+    "url": "https://www.youtube.com/watch?v=-y3ml4cujgc",
+    "pass": 3
+   },
+   {
+    "quote": "Specialty Roller - Berwick, Pa | Customer Success Story — Aug 24, 2026 · After four years of running Campro CNC machines, this customer says they’ve experienced no mechanical or structural issues beyond routine maintenance—and Campro would be the leading candidate...",
+    "url": "https://www.youtube.com/watch?v=X1rmRr_lIP0",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "CAMPRO - ESPOL (@CAMPRO_Ec) / X El artículo científico “Methodology for design process of a snap-fit joint made by additive manufacturing”, fue presentado por Director #CAMPRO - Dr. Jorge Amaya R., en la 12th CIRP International Conference on Intelligent Computation in Manufacturing Engineering (Ischia – Italia)",
+    "url": "https://x.com/CAMPRO_Ec",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPRO (@CAMPROmarketing) / X Sep 5, 2024 · CAMPRO’s posts CAMPRO @CAMPROmarketing Sep 5, 2024 Today is a good day to HODL💡 17",
+    "url": "https://x.com/CAMPROmarketing",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPRO BUSINESS (@CamproBusiness) / X 1 followers · 20 following. Joined Sep 2022. See the latest conversations with @CamproBusiness",
+    "url": "https://x.com/CamproBusiness",
+    "pass": 3
+   },
+   {
+    "quote": "Residence & Commercial (@CAMPRO_ESTATE) / X Telegram: Contact @CamproRealEstates 156 Residence & Commercial @CAMPRO_ESTATE Mar 3, 2023",
+    "url": "https://x.com/CAMPRO_ESTATE",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPRO (@CAMPROmarketing) / X Sep 5, 2024 · MARKETING | PROMOTION | CRYPTO INFLUENCER💡 GROW YOUR BUSINESS OR PROJECT WITH ME🥇 ⬇️MY GRAPHIC DESIGN TELEGRAM⬇️",
+    "url": "https://x.com/CAMPROmarketing",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by CAMPRO (@CAMPROmarketing) / X MARKETING | PROMOTION | CRYPTO INFLUENCER💡 GROW YOUR BUSINESS OR PROJECT WITH ME🥇 ⬇️MY GRAPHIC DESIGN TELEGRAM⬇️",
+    "url": "https://x.com/CAMPROmarketing/with_replies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Campro USA - LinkedIn About us Campro USA sells and services one of the worlds faster growing machine tool product lines.",
+    "url": "https://www.linkedin.com/company/campro-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Campro - LinkedIn About us CAMPRO CCTV production with CE & RoHS Directives and strictly follow the same QC criteria and production standard, which enable CAMPRO CCTV to ..",
+    "url": "https://www.linkedin.com/company/camprobangladesh",
+    "pass": 3
+   },
+   {
+    "quote": "CAMPRO | LinkedIn CAMPRO es la empresa de construcción corporativa y gerencia integral de proyectos de Grupo CAM. Ejecutamos proyectos industriales, comerciales y corporativos con certeza, control y excelencia...",
+    "url": "https://ec.linkedin.com/showcase/campro-ec/",
+    "pass": 3
+   },
+   {
+    "quote": "Campro Precision Machinery Co., Ltd. - LinkedIn Since its establishment in 2003, Campro Machinery has been dedicated to producing high-quality metal cutting machine tools, including CNC lathes, CNC Machining Center, and 5-axis machining...",
+    "url": "https://tw.linkedin.com/company/campro-precision-machinery-co-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "CamPro - FacebookCamPro Studio - FacebookCampro - Cámara Paraguaya de Empresas Productoras de Cine y …Campro (@camprocreative) • Facebook, Connect with friendsCampro USA | Bethlehem PA - FacebookCampro Audio Visuals | Johannesburg - FacebookCampro direct - Facebook Oct 16, 2026 · To every Campro athlete who represented us on the European stage: thank you. Your hard work, sportsmanship, and perform",
+    "url": "https://www.facebook.com/CamProBullets/",
+    "pass": 3
+   },
+   {
+    "quote": "CamPro Studio - FacebookCampro - Cámara Paraguaya de Empresas Productoras de Cine y …Campro (@camprocreative) • Facebook, Connect with friendsCampro USA | Bethlehem PA - FacebookCampro Audio Visuals | Johannesburg - FacebookCampro direct - Facebook Apr 14, 2026 · At CamPro, we specialize in high-end portraits that highlight your true, natural features with perfect lighting and that beautiful shall",
+    "url": "https://www.facebook.com/camprostudio/",
+    "pass": 3
+   },
+   {
+    "quote": "Campro - Cámara Paraguaya de Empresas Productoras de Cine y … Oct 2, 2026 · Desde la CAMPRO, enviamos nuestras condolencias a su familia, colegas y amigos, y celebramos su vida y obra, agradeciendo el legado que deja en el teatro, el cine y la televisión paraguaya.",
+    "url": "https://www.facebook.com/campropy/",
+    "pass": 3
+   },
+   {
+    "quote": "Campro (@camprocreative) • Facebook, Connect with friends Campro is on Facebook. Join Facebook to connect with Campro and others you may know. Facebook gives people the power to share and makes the world more...",
+    "url": "https://www.facebook.com/camprocreative/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.camprocnc.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "data:image/gif;base64,R0lGODlhAwACAPAAAP///wAAACH5BAAAAAAALAAAAAADAAIAAA==",
+    "status": "error",
+    "method": ""
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.graser.co.jp/product_campro.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.graser.com.tw/product_campro.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yycampro.com/course/ja/194",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://response.jp/article/2026/11/25/419419.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japancampers.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://camgo-campervan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/cambro-manufacturing",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=-y3ml4cujgc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/john-galt-solutions/case-study/cambro-manufacturing-increases-inventory-efficiency-with-john-galt-solutions",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/edenred-pay_cambro-manufacturing-co_820886.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CAMPRO_Ec",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CAMPROmarketing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CamproBusiness",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CAMPRO_ESTATE",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/campro-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/camprobangladesh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ec.linkedin.com/showcase/campro-ec/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tw.linkedin.com/company/campro-precision-machinery-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/CamProBullets/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/camprostudio/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/campropy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/camprocreative/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CAMPROmarketing",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CAMPROmarketing/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "CAMPRO 日本 導入",
+   "results": [
+    "https://www.graser.co.jp/product_campro.html",
+    "https://www.graser.com.tw/product_campro.htm",
+    "https://yycampro.com/course/ja/194",
+    "https://response.jp/article/2026/11/25/419419.html",
+    "https://carview.yahoo.co.jp/article/detail/e7ad0f5bf18b7d4cb4b021c08933ad0e3dcb4050/",
+    "https://global.toyota/jp/newsroom/corporate/43749686.html",
+    "https://bestcarweb.jp/feature/column/1654047"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAMPRO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAMPRO Japan",
+   "results": [
+    "https://www.camprocnc.com/en/global",
+    "https://www.japancampers.com/",
+    "https://camgo-campervan.com/",
+    "https://www.camprocnc.com/en/media-center/catalog",
+    "https://campbike.jp/",
+    "https://campro.eu/en/",
+    "https://www.camper-japan.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAMPRO manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/cambro-manufacturing",
+    "https://www.youtube.com/watch?v=-y3ml4cujgc",
+    "https://www.casestudies.com/company/john-galt-solutions/case-study/cambro-manufacturing-increases-inventory-efficiency-with-john-galt-solutions",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/edenred-pay_cambro-manufacturing-co_820886.pdf",
+    "https://www.youtube.com/watch?v=X1rmRr_lIP0",
+    "https://www.campro-usa.com/manufacturer-capability",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/cambro.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAMPRO white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.fortinet.com/partners/partner-program/become-a-fortinet-partner",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAMPRO founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com CAMPRO",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/brave_raven4464",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/quirky_hosta1908/n/nd6d649b7840e",
+    "https://note.com/yycampro/n/nc54f92c237ae",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com CAMPRO",
+   "results": [
+    "https://x.com/CAMPRO_Ec",
+    "https://x.com/CAMPROmarketing",
+    "https://x.com/CamproBusiness",
+    "https://x.com/CAMPRO_ESTATE",
+    "https://x.com/campropy",
+    "https://help.x.com/zh-cn/using-x",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com CAMPRO",
+   "results": [
+    "https://www.linkedin.com/company/campro-usa",
+    "https://www.linkedin.com/company/camprobangladesh",
+    "https://ec.linkedin.com/showcase/campro-ec/",
+    "https://tw.linkedin.com/company/campro-precision-machinery-co-ltd",
+    "https://ca.linkedin.com/company/campro-bullet",
+    "https://uk.linkedin.com/in/campro-uk-880248435",
+    "https://nl.linkedin.com/company/campro-scientific"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com CAMPRO",
+   "results": [
+    "https://www.facebook.com/CamProBullets/",
+    "https://www.facebook.com/camprostudio/",
+    "https://www.facebook.com/campropy/",
+    "https://www.facebook.com/camprocreative/",
+    "https://www.facebook.com/CamproUSA/",
+    "https://www.facebook.com/camproaudiovisualsstudios/",
+    "https://www.facebook.com/CamProDirect/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAMPRO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://note.com/sadaaki",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://diamond.jp/articles/-/388572",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "CAMPRO X 投稿",
+   "results": [
+    "https://www.instagram.com/campro_x_sr/",
+    "https://campro.ca/",
+    "https://x.com/CAMPROmarketing",
+    "https://x.com/CAMPROmarketing/with_replies",
+    "https://www.instagram.com/p/DbqVP0Oz7UD/",
+    "https://help.x.com/ja/using-x/advanced-xpro-features",
+    "https://note.com/ai_hirochi/n/n580453685d7e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部32頁・検索12回）"
+ }
+}

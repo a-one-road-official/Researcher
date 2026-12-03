@@ -1,0 +1,431 @@
+{
+ "name": "MEKOTEK MAKİNE SAN VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:12:53.675639+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Necati Sarıkaya - Mekotek Makina San ve Tic Aş | LinkedInMimtek Makine San. ve Tic. A.Ş - LinkedInŞefik Günaydın - Mekotek Makine Sanayi A.Ş. | LinkedInMekotek Fiber Laser Machines - Silivri, İstanbul, Türkiye ...METSAN MAKİNE SAN. TİC. A.Ş. - LinkedIn 1999 Yılında Lazer Sektöründe Teknik Servis Müdürü olarak İtalyan bir firmada 14 yıl hizmet verdikten sonra aynı firmada 7 yıl Satış müdürü olarak ",
+    "url": "https://tr.linkedin.com/in/necati-sarıkaya-54045074",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mekotek.com.tr/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekoteklaser.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekoteklaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekoteklaser.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekoteklazer.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mekotekusa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekoteklaser.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://packworldturkiye.com/en/15-yillik-deneyim-mekotek-makine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mekotekusa.com/?page_id=396",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Mekotek_Makine_AS_en_22128107.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.cn/php/company-profile/TR/Mekotek_Makine_AS_en_22128107.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mekoteklaser.com/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/mekotek-makine-sanayi-as%CC%A7/1315101026",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/necati-sarıkaya-54045074",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş.",
+   "results": [
+    "https://www.mekotek.com.tr/",
+    "https://www.mekotek.com.tr/en/",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.mekoteklazer.com/",
+    "https://mekotekusa.com/?page_id=396",
+    "https://www.mekoteklaser.com/",
+    "https://mekotek.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MEKOTEK MAKİNE SAN VE TİC. A.Ş.",
+   "results": [
+    "https://www.mekoteklaser.com/",
+    "https://mekotekusa.com/",
+    "https://www.mekotekmakina.com/",
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.mekotek.com.tr/en/",
+    "https://mekotekusa.com/?page_id=396"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. 株式会社",
+   "results": [
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekotek.com.tr/en/",
+    "https://www.mekoteklaser.com/",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://mekotekusa.com/",
+    "https://www.mekoteklazer.com/",
+    "https://www.mekotekmakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＥＫＯＴＥＫ　ＭＡＫİＮＥ　ＳＡＮ　ＶＥ　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://www.mekotek.com.tr/",
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekoteklazer.com/",
+    "https://www.mekoteklaser.com/",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.mekotekmakina.com/",
+    "https://www.mekoteklazer.com/hakkimizda/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKOTEKMAKİNESANVETİC.A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. 日本",
+   "results": [
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://mekotekusa.com/?page_id=396",
+    "https://www.mekoteklazer.com/",
+    "https://www.mekotek.com.tr/",
+    "https://www.mekoteklaser.com/",
+    "https://www.mekotekmakina.com/",
+    "https://www.mekotek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. K.K.",
+   "results": [
+    "https://www.mekotek.com.tr/",
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.mekoteklazer.com/",
+    "https://mekotekusa.com/",
+    "https://www.mekoteklaser.com/",
+    "https://www.mekotekmakina.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. 日本 導入",
+   "results": [
+    "https://www.mekotek.com.tr/",
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.mekoteklaser.com/",
+    "https://www.mekoteklazer.com/",
+    "https://mekotekusa.com/",
+    "https://mekotek.net/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. Japan",
+   "results": [
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.mekoteklazer.com/",
+    "https://mekotekusa.com/",
+    "https://www.mekotek.com.tr/en/",
+    "https://www.mekoteklaser.com/",
+    "https://mekotek.net/",
+    "https://www.mekotek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.mekoteklaser.com/",
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://packworldturkiye.com/en/15-yillik-deneyim-mekotek-makine",
+    "https://mekotekusa.com/?page_id=396",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://mekotekusa.com/",
+    "https://www.mekotek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://devicepartner.microsoft.com/en-us/connect/distributor",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.autodesk.com/partners/overview",
+    "https://www.parallels.com/partners/locator/",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/TR/Mekotek_Makine_AS_en_22128107.html",
+    "https://www.emis.cn/php/company-profile/TR/Mekotek_Makine_AS_en_22128107.html",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.zoominfo.com/c/mekotek-makine-sanayi-aş/1315101026",
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://rocketreach.co/mekotek-makine-sanayi-as-profile_b781fcebc256ce0e",
+    "https://www.dnb.com/business-directory/company-profiles.mekotek_makine_sanayi_ve_ticaret_anonim_sirketi.173568feedfa11747ca5a783734dfc3b.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MEKOTEK MAKİNE SAN VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/flat9_yuki",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/npaka",
+    "https://note.com/tsugu0721/n/nfe5d6abb624c",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/ddon8695/n/nfc6f6bc5af60"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MEKOTEK MAKİNE SAN VE TİC. A.Ş.",
+   "results": [
+    "https://x.com/eralmakine",
+    "https://x.com/neri_ltd",
+    "https://x.com/nurolmakina",
+    "https://x.com/AtronmacMakine",
+    "https://x.com/yanmar_turkey",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/MKEgovtr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MEKOTEK MAKİNE SAN VE TİC. A.Ş.",
+   "results": [
+    "https://www.linkedin.com/company/mekotek-makine/",
+    "https://tr.linkedin.com/in/tarık-g-47884b156",
+    "https://tr.linkedin.com/in/necati-sarıkaya-54045074",
+    "https://tr.linkedin.com/in/şefik-günaydın-791b1310a",
+    "https://tr.linkedin.com/in/mekotek-fiber-laser-machines-ba279b208",
+    "https://tr.linkedin.com/company/metsan-maki̇ne-san-ti̇c-a-ş",
+    "https://www.linkedin.com/company/mimtek-makine-san-ve-tic-a-ş"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MEKOTEK MAKİNE SAN VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/Mekoteklazer/",
+    "https://www.facebook.com/Mekoteklazer/videos/mekotek-makina/164190931627284/",
+    "https://www.facebook.com/mekotek/",
+    "https://www.facebook.com/Mekoteklazer/posts/mekotek-makina-san-ve-tiç-aşilginize-teşekkür-eder/123260272626954/",
+    "https://www.facebook.com/Mekotek-Makine-San-Tic-Aş-114148181759236/",
+    "https://www.facebook.com/Mekoteklazer/posts/132293268390321/",
+    "https://www.facebook.com/Mekoteklazer/posts/mekotek-lazer-hakkindamekotek-makina-san-tic-aş-2008-yılında-kurulmuş-bir-firmad/128565508763097/",
+    "https://www.facebook.com/Mekoteklazer/posts/mekotek-makina-san-tic-aş-2008-yılında-kurulmuş-bir-firmadır-15-yıldır-türkiyede/128549985431316/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MEKOTEK MAKİNE SAN VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://www.mekotek.com.tr/",
+    "https://www.mekotek.com.tr/en/pages/about-us-16.html",
+    "https://www.mekoteklaser.com/about-us/",
+    "https://www.mekoteklazer.com/",
+    "https://mekotekusa.com/?page_id=396",
+    "https://www.mekoteklaser.com/",
+    "https://www.mekotekmakina.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）"
+ }
+}

@@ -1,0 +1,525 @@
+{
+ "name": "GMいちはら工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:31:30.923912+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "GMいちはら工業の掲載車両一覧 | メーカー情報別 | 日本の消防・救急車両.net",
+    "url": "https://fire-rescue-ems.net/manufacturer/gm-ichihara.html",
+    "pass": 3
+   },
+   {
+    "quote": "【ジーエムいちはら工業株式会社】消防自動車製造",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   },
+   {
+    "quote": "さて、この度ジーエムいちはら工業株式会社は、2026年8月8日（土）に開催される『2026うつのみや花火大会』に協賛いたします",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   },
+   {
+    "quote": "今後ともジーエムいちはら工業株式会社をよろしくお願いいたします",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人 日本自動車車体工業会に加盟しました",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   },
+   {
+    "quote": "この度ジーエムいちはら工業株式会社は、一般社団法人 日本自動車車体工業会に正会員として加盟しました",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   },
+   {
+    "quote": "一般社団法人 日本自動車車体工業会は、車体産業の総合的な発展を図るため、本部での部会活動と委員会活動に加え、全国に支部を設置し、地域単位でも活動しています",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "当日は企業PRの一環として、スマートフォン用防水ケースを配布する予定です",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "GM ICHIHARA Industrial Co.,Ltd..",
+    "url": "https://www.gmichihara.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "GMいちはら工業の掲載車両一覧 | メーカー情報別 | 日本の消防・救急... — トップ › メーカー情報別 ›GMいちはら工業 MANUFACTURER ARCHIVE GMいちはら工業の掲載車両 GMいちはら工業のメーカー情報・関連車両を5台掲載しています。 車両分類ごとに確認できます。 検索画面で絞り込む → VEHICLES 分類別の掲載車両 消防ポンプ自動車 4台",
+    "url": "https://fire-rescue-ems.net/manufacturer/gm-ichihara.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#GMいちはら工業\" - Results on X | Live Posts & Updates Results for \"#GMいちはら工業\" on X (Twitter). Find the latest posts, discussions, and updates about #GMいちはら工業. 5 results found.",
+    "url": "https://x.com/hashtag/ＧＭいちはら工業",
+    "pass": 3
+   },
+   {
+    "quote": "角田宇宙センターの自衛消防の消防ポンプ自動車はGMいちはら工業株式... Jcc0701F (JCC0701の乗り物好き). 1 likes 0 replies. 角田宇宙センターの自衛消防の消防ポンプ自動車はGMいちはら工業株式会社製 消防車はモリタ以外も製造してる https://t.co/cMXkAkoYvq",
+    "url": "https://x.com/Jcc0701F/status/2111756208122323152",
+    "pass": 3
+   },
+   {
+    "quote": "成田市消防本部 成田ポンプ1 艤装：GMいちはら工業 Seki Tai (せきたい) ~Main~ (@Seki_Tai119110). 29 likes 471 views. 成田市消防本部 成田ポンプ1 艤装：GMいちはら工業",
+    "url": "https://x.com/Seki_Tai119110/status/2066531834687820028",
+    "pass": 3
+   },
+   {
+    "quote": "セレガーラ92 on X: \"#石橋地区消防 の壬生消防署のタンク車で、#GMい... #石橋地区消防 の壬生消防署のタンク車で、#GMいちはら工業 が艤装した車両。 地元の宇都宮市消防局では癒着性が高い某社に切り換えているためGM艤装車両はあと2台しか残っていない・・・ #日野レンジャー #消防車 ※壬生消防署の皆様ありがとうございました 01 Dec 2026 01:38:09",
+    "url": "https://x.com/selegala92/status/2127577961985667479",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%A8%E3%83%A0%E3%81%84%E3%81%A1%E3%81%AF%E3%82%89%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://fire-rescue-ems.net/manufacturer/gm-ichihara.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmichihara.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmichihara.com/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%A8%E3%83%A0%E3%81%84%E3%81%A1%E3%81%AF%E3%82%89%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmichihara.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/8060001010448",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmichihara.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%A8%E3%83%A0%E3%81%84%E3%81%A1%E3%81%AF%E3%82%89%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmichihara.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gmichihara.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/find-your-partner-or-reseller?view=o365-worldwide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mobian.studio/white-label-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%BC%E3%82%A8%E3%83%A0%E3%81%84%E3%81%A1%E3%81%AF%E3%82%89%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ingram_Micro",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/general-motors",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gmichihara.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/ＧＭいちはら工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Jcc0701F/status/2111756208122323152",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Seki_Tai119110/status/2066531834687820028",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/selegala92/status/2127577961985667479",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GMいちはら工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GMいちはら工業",
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/",
+    "https://www.gmichihara.com/company",
+    "https://www.job-net.jp/employers/8060001010448",
+    "https://compalyze.co.jp/company/8060001010448",
+    "https://data-link-plus.com/jp/corporation/8060001010448",
+    "https://ja.wikid.org/ジーエムいちはら工業"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社GMいちはら工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/",
+    "https://www.gmichihara.com/company",
+    "https://compalyze.co.jp/company/8060001010448",
+    "https://kumamoto-ichihara.com/",
+    "https://ja.wikid.org/ジーエムいちはら工業",
+    "https://data-link-plus.com/jp/corporation/8060001010448"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMいちはら工業 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/",
+    "https://www.gmichihara.com/company",
+    "https://houjin.goo.to/corporations/sp8060001010448",
+    "https://compalyze.co.jp/company/8060001010448",
+    "https://www.wikiwand.com/ja/articles/GMいちはら工業",
+    "https://ja.wikid.org/ジーエムいちはら工業"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＧＭいちはら工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GMいちはら工業",
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/",
+    "https://www.gmichihara.com/company",
+    "https://www.weblio.jp/content/ジーエムいちはら工業",
+    "https://www.wikiwand.com/ja/articles/GMいちはら工業",
+    "https://www.job-net.jp/employers/8060001010448",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=8060001010448"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "GMいちはら工業 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/company",
+    "https://data-link-plus.com/jp/corporation/8060001010448",
+    "https://www.gmichihara.com/",
+    "https://ja.wikid.org/ジーエムいちはら工業",
+    "https://www.job-net.jp/employers/8060001010448",
+    "https://www.wikiwand.com/ja/articles/GMいちはら工業"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMいちはら工業 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/GMいちはら工業",
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/",
+    "https://www.gmichihara.com/company",
+    "https://www.wikiwand.com/ja/articles/GMいちはら工業",
+    "https://compalyze.co.jp/company/8060001010448",
+    "https://ja.wikid.org/ジーエムいちはら工業",
+    "https://profilbaru.com/ja/ジーエムいちはら工業"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "GMいちはら工業 K.K.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/",
+    "https://www.gmichihara.com/company",
+    "https://www.wikiwand.com/ja/articles/GMいちはら工業",
+    "https://compalyze.co.jp/company/8060001010448",
+    "https://www.job-net.jp/employers/8060001010448",
+    "https://www.weblio.jp/content/ジーエムいちはら工業",
+    "https://salesnow.jp/db/companies/jcbwexbwec9se9t37"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "GMいちはら工業 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://fire-rescue-ems.net/manufacturer/gm-ichihara.html",
+    "https://www.gmichihara.com/",
+    "https://www.gmichihara.com/history",
+    "https://www.wikiwand.com/ja/articles/GMいちはら工業",
+    "https://www.instagram.com/p/DR4keIHkjPX/",
+    "https://ja.wikid.org/ジーエムいちはら工業"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMいちはら工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GMいちはら工業 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/company",
+    "https://data-link-plus.com/jp/corporation/8060001010448",
+    "https://www.gmichihara.com/",
+    "https://ja.wikid.org/ジーエムいちはら工業",
+    "https://www.job-net.jp/employers/8060001010448",
+    "https://www.wikiwand.com/ja/articles/GMいちはら工業"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMいちはら工業 manufacturing customer case study",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/company",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.gmichihara.com/",
+    "https://baseconnect.in/branch_offices/28cec109-8dc1-42ef-97aa-3d2df20c86c0",
+    "https://baseconnect.in/branch_offices/24e07b3a-ec91-46b2-a454-66887e164eee",
+    "https://en-hyouban.com/company/10105763778/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMいちはら工業 white label OR reseller OR partner program",
+   "results": [
+    "https://learn.microsoft.com/ja-jp/microsoft-365/admin/manage/find-your-partner-or-reseller?view=o365-worldwide",
+    "https://mobian.studio/white-label-reseller-programs/",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.google.com/",
+    "https://www.nutanix.com/ja/partners/resellers",
+    "https://channelservices.cloud.google.com/",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "GMいちはら工業 founded funding employees revenue",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://en.wikipedia.org/wiki/Ingram_Micro",
+    "https://craft.co/general-motors",
+    "https://www.gmichihara.com/",
+    "https://baseconnect.in/companies/89acf815-9003-4769-8650-86cbc79c1f41",
+    "https://stockanalysis.com/quote/bom/517380/company/",
+    "https://jobcatalog.yahoo.co.jp/company/2000362134/information/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GMいちはら工業",
+   "results": [
+    "https://note.com/ichihara_3",
+    "https://note.com/orangesrpc/n/nae38933bdf98",
+    "https://note.com/i_chi_",
+    "https://note.com/ichihara_3/all",
+    "https://note.com/orangesrpc/n/ne51e779dd771",
+    "https://tales.note.com/",
+    "https://note.com/itihara_ii/n/ncf9ab2752b80"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com GMいちはら工業",
+   "results": [
+    "https://x.com/hashtag/ＧＭいちはら工業",
+    "https://x.com/Jcc0701F/status/2111756208122323152",
+    "https://x.com/Seki_Tai119110/status/2066531834687820028",
+    "https://x.com/selegala92/status/2127577961985667479",
+    "https://x.com/saichi662/status/2127703880339534166",
+    "https://x.com/DXZE119syoubou/status/2115354950935216372",
+    "https://x.com/esuhai1991p/status/2104877847605129649"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GMいちはら工業",
+   "results": [
+    "https://jp.linkedin.com/in/gm-いち-0158b1229",
+    "https://in.linkedin.com/company/gm-hitech",
+    "https://tw.linkedin.com/in/hsin-yi信懿-wang王-4b9687109",
+    "https://business.linkedin.com/br/pt/advertise/ads",
+    "https://tw.linkedin.com/in/martinchi1974",
+    "https://www.linkedin.com/jobs/ジーエムいちはら工業-海外拠点-jobs",
+    "https://www.linkedin.com/posts/n.s.-international-ltd_nippon-seiki-north-america-is-thrilled-to-activity-7320470911218831360-nEBG"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GMいちはら工業",
+   "results": [
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/ジーエムいちはら工業-644196029313804/",
+    "https://www.facebook.com/sctechtw/",
+    "https://www.facebook.com/akemichi/",
+    "https://www.facebook.com/trabody/videos/消防車売れましたtrabody_box-消防車を日本で1番運転し続けているトラボディ実はポンプ車の真空にする方法を分かっていなかったそこは誰とでも仲良くなれるト/2029116914523585/",
+    "https://www.facebook.com/groups/625666617622405/posts/エンジンがかかって公道を走れるコンディションを保つというか生き返らせることが出来るのも特殊な才能だと思うんです/2568132986709082/",
+    "https://www.facebook.com/groups/625666617622405/posts/2568682749987439/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMいちはら工業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジーエムいちはら工業",
+    "https://www.gmichihara.com/224",
+    "https://www.gmichihara.com/",
+    "https://compalyze.co.jp/company/8060001010448",
+    "https://houjin.jp/c/8060001010448",
+    "https://infolounge.smbcc-businessclub.jp/articles/937",
+    "https://jobcatalog.yahoo.co.jp/company/1100025577/information/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GMいちはら工業 X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）"
+ }
+}

@@ -1,0 +1,1306 @@
+{
+ "name": "Belotti",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T22:12:21.378768+00:00",
+ "official_url": "https://www.belotti.com/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Belotti 5-axis technologies boosting Dallara hypercar production.",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "High-performance and precision technologies tailored to the aerospace and automotive industries.",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The brand-new technology center, where cutting-edge solutions are engineered and tested to streamline the production processes of the manufacturing companies.",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Experience our latest hardware and software technologies in CNC machining and robotic automation for advanced materials processing.",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Belotti and Cranchi Yachts: four machining centers and a technology retrofit supporting yacht and marine components production",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Belotti & Dallara: Precision CNC technologies driving the world’s finest supercars",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "From digital design to hull production: how 5-axis CNC machining centers are transforming marine manufacturing",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "BELOTTI INTEGRATED TECHNOLOGIES FOR PRECISION MACHINING OF HONEYCOMB STRUCTURES | M&MT – MATERIALS AND MANUFACTURING TECHNOLOGIES",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "PRECISION MACHINING FOR HIGH-PERFORMANCE MOTORSPORT HELMETS | M&MT – MATERIALS AND MANUFACTURING TECHNOLOGIES",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Belotti America Inc. is the US branch of Belotti S.p.A., the Italian leading manufacturer of 3- and 5-axis CNC centers for milling and trimming operations on composite, plastic, and light alloy materials. Our customizable range of solutions can be integrated with 3D printing extruders, waterjet technologies, and ultrasonic cutting systems",
+    "url": "https://directory.imts.com/8_0/exhibitor/1003971/Belotti-America-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Italian pronunciation:",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "; born 20 December 1993) is an Italian professional",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "The following season, he was fully promoted to the first team, and made 31 appearances in",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Lega Pro Prima Divisione",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Given the presence in the squad of the defender",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": ", and provided an assist to",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": ". On 3 May 2014, he was promoted to",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "in which he scored the fastest hat-trick in Serie A since 30 January 2000 (seven minutes and 15 seconds), surpassing the previous record belonging to the Ukrainian",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Often injured, he was unable to repeat his performance of the previous season, scoring 10 goals in Serie A.",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "On 25 June 2024, Belotti signed a two-year contract with newly promoted Serie A club",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Lega Pro representative",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "in Italy's final group match, although the result was not enough to see the Italian under-21 side progress to the semi-finals, as the",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Although he is primarily deployed as an out-and-out striker or",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Giuseppe Prisco Award: 2017",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Premio Nazionale Carriera Esemplare \"Gaetano Scirea\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "4 April 2019 at the",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "\"Padre Belotti: \"Atalanta, ricordi quel provino?\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "25 April",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "\"L'uomo del giorno: Mauro Belotti \"sono molto contento per la crescita del gruppo\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "\"PRESI BELOTTI E VERRE VIVIANO IN PRESTITO ALL'ARSENAL\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "\"Torino, preso Belotti dal Palermo: ha firmato, costera 7,5 milioni\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "\"Torino, Belotti per la prima volta capitano dal 1° contro il Palermo\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": ". Football Italia. 29 April 2017.",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Campanale, Susan (10 April 2017).",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "DIY 3D Printed CNC Cuts Metal with 0.05mm Accuracy - Complete Build",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "The partnership gives rise to a new hybrid manufacturing platform capable of combining, within a single environment, additive deposition processes for thermoset matrix composites and high‑precision CNC subtractive machining.",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "GoHighLevel Setup Agency | Software Pro Digital",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Built Around Your Sales Process",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "GoHighLevel does almost everything, which is exactly why it overwhelms new users. Software Pro Digital is a GoHighLevel setup agency in NYC that configures your GHL CRM around your business, or white-labels it as your own branded platform.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "GoHighLevel replaces a stack of separate tools, which is its strength and its problem. Out of the box it is a blank, sprawling platform, and most businesses either never finish setting it up or wire it so loosely that the team avoids it. A half-configured CRM is worse than none, because data scatters and nobody trusts it.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We configure GoHighLevel end to end: pipelines, custom fields, calendars, automations, and integrations built around your sales process, with data migrated cleanly from your old system. For agencies, we white-label the platform under your brand and domain so you can resell it. Software Pro Digital makes it usable, then trains your team to run it.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "What a Proper GHL Setup Delivers",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We configure around your process, then train your team so the CRM actually gets used.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "The work means building your pipelines, custom fields, calendars, automations, and integrations, then migrating data from your old system cleanly so the team trusts it. White label goes further, branding the platform under your own name and domain so you can resell it as your own software, with documentation and training to finish.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "It matters because GoHighLevel is a blank, sprawling platform out of the box. A half-configured account scatters data and gets avoided, while a setup that fits how you actually sell gets adopted and used every day. The platform is rarely the problem; the configuration is what decides whether it earns its place.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Pipelines, fields, and calendars built around your sales process.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We build pipelines, custom fields, and stages around your sales process, so the CRM reflects how you actually work.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We build reusable snapshots, so you can deploy a proven setup to new clients or locations in minutes.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Team Onboarding and Training",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We learn your process, tools, and goals, then plan the pipelines, automations, and branding the build needs.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Why Software Pro Digital",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Built Around Your Process",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "2,700+ Paid Conversions and 900+ LSA Leads for a Virginia Pet Care Brand",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "\"From website revamp to scalable growth: driving leads through SEO and paid strategy.\"",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "View detailed insights, process and results",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "+260% Search Impressions for a Full-Service Digital Agency",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "\"Scaling a digital agency's visibility and leads through a website revamp and SEO.\"",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "1,500%+ Growth in Search Impressions for a Florida Dog Boarding Facility",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "High-performance and precision technologies tailored to the aerospace and automotive industries.",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The brand-new technology center, where cutting-edge solutions are engineered and tested to streamline the production processes of the manufacturing companies.",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "From digital design to hull production: how 5-axis CNC machining centers are transforming marine manufacturing",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "BELOTTI INTEGRATED TECHNOLOGIES FOR PRECISION MACHINING OF HONEYCOMB STRUCTURES | M&MT – MATERIALS AND MANUFACTURING TECHNOLOGIES",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "PRECISION MACHINING FOR HIGH-PERFORMANCE MOTORSPORT HELMETS | M&MT – MATERIALS AND MANUFACTURING TECHNOLOGIES",
+    "url": "https://www.belotti.com/en/",
+    "pass": 1
+   },
+   {
+    "quote": "International Manufacturing Technology Show 2026 | Belotti America Inc",
+    "url": "https://directory.imts.com/8_0/exhibitor/1003971/Belotti-America-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti America Inc. is the US branch of Belotti S.p.A., the Italian leading manufacturer of 3- and 5-axis CNC centers for milling and trimming operations on composite, plastic, and light alloy materials. Our customizable range of solutions can be integrated with 3D printing extruders, waterjet technologies, and ultrasonic cutting systems",
+    "url": "https://directory.imts.com/8_0/exhibitor/1003971/Belotti-America-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Additive > Hybrid - Additive Manufacturing",
+    "url": "https://directory.imts.com/8_0/exhibitor/1003971/Belotti-America-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti Powered by Moi centers for hybrid additive and subtractive manufacturing of thermoset matrix - YouTube",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti Powered by Moi centers for hybrid additive and subtractive manufacturing of thermoset matrix",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "Thermosetting composites additive manufacturing towards hybrid technologies JEC World 2026",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti S.p.A. and Moi Composites S.r.l. announce a strategic collaboration that integrates Short Fiber Manufacturing (SFM®) additive technology into Belotti machining centers.",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "The partnership gives rise to a new hybrid manufacturing platform capable of combining, within a single environment, additive deposition processes for thermoset matrix composites and high‑precision CNC subtractive machining.",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "The worldwide leading software for optimizing cutting operations for Panel Saws or Nested-based Routers. This powerful, user-friendly program optimizes manufacturing productions for speed or waste, significantly reducing overall cutting costs.",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   },
+   {
+    "quote": "Stiles can introduce you to advances in software integration. From raw materials to design, from production to shipping, our solutions help you manage your manufacturing processes by delivering more powerful information and greater control.",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   },
+   {
+    "quote": "If it’s in your shop, we can be your rebuild solution. Stiles offers you the widest range of remanufacturing capabilities in the industry.",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   },
+   {
+    "quote": "Do you want to produce more efficiently? Processes and flows are key. We optimize these together with you, re-organize them and make sure that you reduce your lead time and save costs. This enables you to implement customized manufacturing and achieve your business goals.",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   },
+   {
+    "quote": "Optimize Your Manufacturing",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   },
+   {
+    "quote": "Whether you’re establishing a new production line, enhancing an existing one, or expanding your current facility, Stiles has the expertise to build the optimal mass timber solution tailored to your needs.",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   },
+   {
+    "quote": "Factory Management (fm) and the Factory Management logo are trademarks of Stiles Machinery Inc.",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "シーメンスは、BEAD Composites LFAM システムの市場投入で CEAD と Belotti をサポート - FacFox 3D 印刷サービス - ニュース - Makeit Technology|株式会社FACFOX",
+    "url": "http://ja.insta3dm.com/news/siemens-supports-cead-and-belotti-in-bringing-63993392.html",
+    "pass": 3
+   },
+   {
+    "quote": "【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Belotti Spa - CNC machining centers — Belotti Spa - CNC machining centers Belotti Spa https://www.belotti.com > ...",
+    "url": "https://www.belotti.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti SpA | LinkedIn — Belotti SpA | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/belotti-s-p-a-",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti SpA (@belotti_spa) · Bergamo - Instagram — Belotti SpA (@belotti_spa) · Bergamo - Instagram Instagram https://www.instagram.com > belotti_...",
+    "url": "https://www.instagram.com/belotti_spa/",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti America Inc — Belotti America Inc IMTS 2026 https://directory.imts.com > exhibitor",
+    "url": "https://directory.imts.com/8_0/exhibitor/1003971/Belotti-America-Inc",
+    "pass": 3
+   },
+   {
+    "quote": "Andrea Belotti - Wikipedia — Andrea Belotti - Wikipedia Wikipedia https://en.wikipedia.org > wiki > And...",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti confirms its leadership as one of the most important ... — Belotti confirms its leadership as one of the most important ... Belotti Spa https://www.belotti.com > belotti-conf...",
+    "url": "https://www.belotti.com/en/belotti-confirms-its-leadership-as-one-of-the-most-important-italian-manufacturers-of-cnc-milling-machine/",
+    "pass": 3
+   },
+   {
+    "quote": "Andrea Belotti - 選手プロフィール 26/27 - Transfermarkt — Andrea Belotti - 選手プロフィール 26/27 - Transfermarkt transfermarkt.jp https://www.transfermarkt.jp > profil > spieler",
+    "url": "https://www.transfermarkt.jp/andrea-belotti/profil/spieler/167727",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti Bottega - 4001B Piedmont Ave, Oakland, California - Yelp — Belotti Bottega - 4001B Piedmont Ave, Oakland, California - Yelp Yelp https://www.yelp.com > ... > Italian",
+    "url": "https://www.yelp.com/biz/belotti-bottega-oakland",
+    "pass": 3
+   },
+   {
+    "quote": "CEAD and Belotti making large-scale additive and subtractive ... — CEAD and Belotti making large-scale additive and subtractive ... CEAD https://ceadgroup.com > news > cead-...",
+    "url": "https://ceadgroup.com/resources/news/cead-and-belotti-making-large-scale-additive-and-subtractive-manufacturing-accessible-for-the-industry/",
+    "pass": 3
+   },
+   {
+    "quote": "BEAD: the all-in-one solution for additive manufacturing and ... — BEAD: the all-in-one solution for additive manufacturing and ... Belotti Spa https://www.belotti.com > bead-the-al...",
+    "url": "https://www.belotti.com/en/bead-the-all-in-one-solution-for-additive-manufacturing-and-cnc-machining/",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti Powered by Moi centers for hybrid additive ... - YouTube — Belotti Powered by Moi centers for hybrid additive ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti America | LinkedIn — Belotti America | LinkedIn LinkedIn https://www.linkedin.com > showcase",
+    "url": "https://www.linkedin.com/showcase/belotti-america/",
+    "pass": 3
+   },
+   {
+    "quote": "Nicole Belotti - Operations & Development Manager, Board ... — Nicole Belotti - Operations & Development Manager, Board ... LinkedIn https://nl.linkedin.com > nicole-belott...",
+    "url": "https://nl.linkedin.com/in/nicole-belotti-1b7142249",
+    "pass": 3
+   },
+   {
+    "quote": "Pedro Belotti | Scaling SaaS with AI — FP&A, M&A, GTM — Pedro Belotti | Scaling SaaS with AI — FP&A, M&A, GTM LinkedIn https://www.linkedin.com > pedro-bel...",
+    "url": "https://www.linkedin.com/in/pedro-belotti-818bab12",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "that runs until 30 June 2023. As part of the overall agreement there is also the option for an additional two-year extension, based on certain performance-related criteria.",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti married Giorgia Duro on 15 June 2017.",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "Premio Nazionale Carriera Esemplare \"Gaetano Scirea\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "\"Fiorentina 3-2 Club Brugge: Nzola gives Viola narrow first-leg lead\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "\"Scheda analitica della carriera\"",
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "pass": 3
+   },
+   {
+    "quote": "INFORMATION ON THIS WEB SITE IS PROVIDED AS-IS AND AS-AVAILABLE WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.",
+    "url": "https://stilesmachinery.com/trademarks/",
+    "pass": 3
+   },
+   {
+    "quote": "the Only Ad Metric Is Revenue",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "Tracking that follows ad spend to actual revenue",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "Unlike lead-gen ads, the goal is profitable orders, so success is measured on return on ad spend rather than clicks. Get the feed and tracking right and paid search and social become a channel that scales revenue predictably, pouring budget into the products and queries that sell and cutting the ones that only spend.",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "We set up accurate revenue and value tracking, so the account optimizes toward profit, not form fills.",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "We scale the winners, expand into new campaign types, and report revenue and ROAS, not clicks.",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "We bid and allocate around margin and order value, so the account grows the revenue you keep, not just the revenue you report.",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "You see spend, ROAS, and revenue every week, with a clear plan for the next dollar.",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "channel, not so much the engineers because it's that product marketing person who's the bridge between the two, which is why that job is so hard because everything that somebody else doesn't own is owned by product management.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Companies need to generate revenue. And often, deals are justified on revenue. Even on talent deals, you're",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": ". So unless you're in an altruistic endeavor, revenue is the reason for the deals.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "when there's an acquisition and integration, and so many things can go wrong.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "So in this case, the host company and the inbound team had been working together as partners, and the customers liked using the products together, even though they are separate products. The teams knew each other, so the host company decided to make the acquisition. And they needed time to get the product into the host company's suite.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "But in the meantime, it kept the product in the market, it kept Salesforce motivated, and it got the customers on board. So realistically, there's no negative besides the commissions paid without any revenue.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "If you turn the inbound sales reps into generalists and your product is easier to sell than theirs, they will start selling your product, which is great for your product, but you just tanked the acquired product.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Even worse is if there's a competitive product in the market and your account reps have no help to sell the acquired product, they might actually tell the customer to go buy the product from a third party because they can't sell it and they can't represent it.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "That's like your worst nightmare scenario, but I've seen that happen. Maybe people got their eyes set on a different part of the goal or they actually don't believe their product is so hard to sell. If it's really hard, they might not.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Before LOI, you make a P&L. You're making the business case to justify whatever price you will present and negotiate in the LOI. Of course, that business case has got to have elements of revenue, headcount, etc., so you must have an idea.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "What is the plan for the acquired product, and how long will that plan take? There is a big debate between optimists and pessimists about how long these things take.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "The first thing you can do with them is make them overlay specialists. This is a common format. They don't want to be called overlay so you might want to avoid that word, but that is what they are. In a way, they're not thrilled about that because they are no longer the single face to the customer and must be part of a team.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "The third place you can park them is in the geographies. You can send some guys in APAC, others in Europe, and what will happen is, the next time there's a layoff, those people are the most vulnerable because they don't carry big quotas. They carry a specialist quota.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "What requirements are on me as far as when will the acquisition start generating revenue?",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "So scenario one is, finance has said this deal has to be accretive in the first year. We need that revenue to continue without slowdown. That's fine, but you should know that you will need to run that business off the inbound teams' whole infrastructure with their sales reps to generate that revenue.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "That has a big impact on your plans for headcount–who you're going to keep and not keep. You can't get rid of the finance people running quotes to cash. You must keep that team because you need to keep that revenue going.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "And I haven't even talked about back-office compatibilities, which also has to be factored in. I just talked about the front-facing part of the product. We all lived through this where we were working for companies that sold on-prem software, and all of a sudden we started acquiring companies that were software as a service.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Now that you've identified that value driver, how you work with the team and what kind of hiring arrangement you make with those people could be different because you're factoring in that pipeline.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Value drivers must be able to answer the question, how will I get that value? Strategic rationales only say, \"well, the value is this.\" The value driver says this is how I will get the value out of that. And the same holds for revenue.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Am I going to get the revenue just by continuing to sell this product standalone? If that product has an average deal value that is only a fraction of what the reps are used to selling, they're not going to bother selling it. So it's a problem if your strategic rationale is that you will be able to sell a lot of these things.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "At several of the companies I've worked at, they have people that are within the integration infrastructure. They're with functional teams, usually, they're not part of the I M O. They're either from sales, they might be from marketing, or from a product, and they have to drive that. And everybody else should be supporting them because everybody else's plans depend highly on that plan.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "on the price list and getting it qualified to sell from you. Either part of a suite or standalone.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": "Consider comping your reps on sales of the newly acquired product. You want the two sets of reps to get to know one another and start strategizing on joint activities. Your reps aren't gonna do that if they're not gonna get any comp for it.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   },
+   {
+    "quote": ". Retaining the sales team is also a key metric, as losing salespeople can slow down achieving revenue synergies. Many times, those sales teams leave fast. But that's not been my experience. By providing a fair compensation plan, engaging the sales team, and providing proper training, companies can retain top talent and achieve revenue goals.",
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "GHL CRM Setup & White Label",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "GoHighLevel does almost everything, which is exactly why it overwhelms new users. Software Pro Digital is a GoHighLevel setup agency in NYC that configures your GHL CRM around your business, or white-labels it as your own branded platform.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Setup and white label",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We configure GoHighLevel end to end: pipelines, custom fields, calendars, automations, and integrations built around your sales process, with data migrated cleanly from your old system. For agencies, we white-label the platform under your brand and domain so you can resell it. Software Pro Digital makes it usable, then trains your team to run it.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "A branded, resellable platform for agencies",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "The work means building your pipelines, custom fields, calendars, automations, and integrations, then migrating data from your old system cleanly so the team trusts it. White label goes further, branding the platform under your own name and domain so you can resell it as your own software, with documentation and training to finish.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Setup and white label suit businesses and agencies adopting GHL, and these signals point to it.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Agencies Reselling GHL",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "You want to resell GHL under your own brand.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We brand the platform with your logo, colors, and custom domain, so agencies can resell it as their own software.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We set up the account, build pipelines and fields, and apply white-label branding and your custom domain.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "For agencies, we brand the platform fully under your domain, so clients see your software, not GoHighLevel.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "White-Label Agency Partner",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Straight answers about configuration and white label.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "What does white-labeling GoHighLevel mean?",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "It means the platform runs under your brand instead of GoHighLevel's, your logo, colors, and custom domain, so your clients log into what looks like your own software. Agencies use it to resell the platform as a branded SaaS product, and we handle the full branding setup.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Do you build reusable setups for agencies?",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "We do. We build snapshots, reusable templates of a full configuration, so you can deploy a proven setup to a new client or location in minutes. For agencies scaling on GoHighLevel, snapshots turn a one-time build into a repeatable asset.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Get your setup plan for configuring or white-labeling GoHighLevel. No obligation, just a senior strategist showing you the path.",
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "pass": 3
+   },
+   {
+    "quote": "Plenty of agencies chase ROAS on paper. We optimize to the profit a store actually keeps.",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   },
+   {
+    "quote": "White-Label Agency Partner",
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Replies by Andrea Belotti (@gallobelotti) / X Replies by Andrea Belotti (@gallobelotti) / X X https://x.com > with_replies",
+    "url": "https://x.com/gallobelotti/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "EuroFoot on X: \"       Andrea Belotti (32) is currently playing in ... EuroFoot on X: \"       Andrea Belotti (32) is currently playing in ... X https://x.com > @eurofootcom",
+    "url": "https://x.com/eurofootcom/status/2114664081298719080",
+    "pass": 3
+   },
+   {
+    "quote": "Andrea Belotti (@gallobelotti) / X Andrea Belotti (@gallobelotti) / X X https://x.com > gallobelotti",
+    "url": "https://x.com/gallobelotti",
+    "pass": 3
+   },
+   {
+    "quote": "Lega B on X: \" Belotti and Ambrosino complete the comeback ... Lega B on X: \" Belotti and Ambrosino complete the comeback ... X https://x.com > @Lega_B",
+    "url": "https://x.com/Lega_B/status/2101756111007174778",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Belotti SpA | LinkedIn Belotti SpA | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/belotti-s-p-a-",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti America | LinkedIn Belotti America | LinkedIn LinkedIn https://www.linkedin.com > showcase",
+    "url": "https://www.linkedin.com/showcase/belotti-america/",
+    "pass": 3
+   },
+   {
+    "quote": "Jonathon Belotti - Building modal.com - LinkedIn Jonathon Belotti - Building modal.com - LinkedIn LinkedIn https://www.linkedin.com > jonathon...",
+    "url": "https://www.linkedin.com/in/jonathonbelotti",
+    "pass": 3
+   },
+   {
+    "quote": "Guilherme Belotti – Creative Director / Game Design Director Guilherme Belotti – Creative Director / Game Design Director LinkedIn Sverige https://se.linkedin.com > gbelotti",
+    "url": "https://se.linkedin.com/in/gbelotti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Andrea Belotti (@gallobelottiofficial) - Photos | Facebook Andrea Belotti (@gallobelottiofficial) - Photos | Facebook Facebook https://www.facebook.com > ... > Athlete > Andrea Belotti",
+    "url": "https://www.facebook.com/gallobelottiofficial/photos/",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti restaurant in Rockridge serves amazing Italian dishes Belotti restaurant in Rockridge serves amazing Italian dishes Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/224448411967537/posts/1745569823188714/",
+    "pass": 3
+   },
+   {
+    "quote": "Belotti Ristorante e Bottega | Oakland CA - Facebook Belotti Ristorante e Bottega | Oakland CA - Facebook Facebook https://www.facebook.com > ... > Italian Restaurant",
+    "url": "https://www.facebook.com/BelottiRB/",
+    "pass": 3
+   },
+   {
+    "quote": "You have to try Belotti's agnolotti pasta - San Francisco You have to try Belotti's agnolotti pasta - San Francisco Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/SFChronicle/videos/you-have-to-try-belottis-agnolotti-pasta/1071251558877038/",
+    "pass": 3
+   },
+   {
+    "quote": "Andrea Belotti (@gallobelottiofficial) • Facebook Andrea Belotti (@gallobelottiofficial) • Facebook Facebook https://www.facebook.com > ... > スポーツ選手",
+    "url": "https://www.facebook.com/gallobelottiofficial/?locale=ja_JP",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.belotti.com/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cadjapan.com/products/items/belladati/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://group.nec/global/ja/about/technology/rd/journal/archives/g2501/250118",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newscast.jp/smart/news/1345603",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ja.insta3dm.com/news/siemens-supports-cead-and-belotti-in-bringing-63993392.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/belotti-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/belotti_spa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://directory.imts.com/8_0/exhibitor/1003971/Belotti-America-Inc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/belotti-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.transfermarkt.jp/andrea-belotti/profil/spieler/167727",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ceadgroup.com/resources/news/cead-and-belotti-making-large-scale-additive-and-subtractive-manufacturing-accessible-for-the-industry/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/belotti-america/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stilesmachinery.com/trademarks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.democratandchronicle.com/press-release/story/251544/software-pro-digital-takes-pet-business-growth-to-new-york-vet-and-pet-boarding-expo-after-superzoo-2026/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/pedro-belotti-818bab12",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mascience.com/podcast/gtm-integration",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/news/tech/startups-are-hiring-less-and-raising-more",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/gallobelotti/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eurofootcom/status/2114664081298719080",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gallobelotti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Lega_B/status/2101756111007174778",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/belotti-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/belotti-america/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/jonathonbelotti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://se.linkedin.com/in/gbelotti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gallobelottiofficial/photos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/224448411967537/posts/1745569823188714/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/BelottiRB/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SFChronicle/videos/you-have-to-try-belottis-agnolotti-pasta/1071251558877038/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gallobelotti/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/gallobelottiofficial/?locale=ja_JP",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/belotti-s-p-a-",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Belotti 日本 導入",
+   "results": [
+    "https://www.cadjapan.com/products/items/belladati/case/",
+    "https://group.nec/global/ja/about/technology/rd/journal/archives/g2501/250118",
+    "https://newscast.jp/smart/news/1345603",
+    "http://ja.insta3dm.com/news/siemens-supports-cead-and-belotti-in-bringing-63993392.html",
+    "https://special.nikkeibp.co.jp/atclh/ONB/26/kpmg0319/",
+    "https://www.arabnews.jp/business/%E6%97%A5%E6%9C%AC%E7%8B%AC%E8%87%AA%E3%81%AEai%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A81000%E4%B8%87%E5%8F%B0%E3%81%AEai%E3%83%AD%E3%83%9C%E3%83%83%E3%83%88%E5%B0%8E%E5%85%A5%E3%82%92%E8%A8%88%E7%94%BB-180740",
+    "https://www.belldata.com/case/",
+    "https://web.motormagazine.co.jp/_ct/17311642",
+    "https://www.belotti.com/en/",
+    "https://www.belotti.com/en/company/history/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Belotti 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.belotti.com/en/",
+    "https://www.linkedin.com/company/belotti-s-p-a-",
+    "https://www.instagram.com/belotti_spa/",
+    "https://directory.imts.com/8_0/exhibitor/1003971/Belotti-America-Inc",
+    "https://bellottispa.com/en/about-us/",
+    "https://www.belotti.com/en/company/company/",
+    "https://sandro-belotti.com/en/company/",
+    "https://www.hasmak.com.tr/yeni/EN/belotti.html",
+    "https://we-are-imv.com/about/company/global-agent-dss/",
+    "https://ja.wikipedia.org/wiki/秦英之"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Belotti Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Andrea_Belotti",
+    "https://www.linkedin.com/company/belotti-s-p-a-",
+    "https://www.belotti.com/en/belotti-confirms-its-leadership-as-one-of-the-most-important-italian-manufacturers-of-cnc-milling-machine/",
+    "https://www.transfermarkt.jp/andrea-belotti/profil/spieler/167727",
+    "https://www.yelp.com/biz/belotti-bottega-oakland",
+    "https://www.facebook.com/gallobelottiofficial/?locale=ja_JP",
+    "https://guide.michelin.com/en/california/oakland/restaurant/belotti-ristorante-e-bottega",
+    "https://belottirb.com/bio",
+    "https://www.belotti.com/en/company/company/",
+    "https://belottirb.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Belotti manufacturing customer case study",
+   "results": [
+    "https://ceadgroup.com/resources/news/cead-and-belotti-making-large-scale-additive-and-subtractive-manufacturing-accessible-for-the-industry/",
+    "https://www.belotti.com/en/bead-the-all-in-one-solution-for-additive-manufacturing-and-cnc-machining/",
+    "https://www.youtube.com/watch?v=d2r1sRQj44k",
+    "https://www.linkedin.com/showcase/belotti-america/",
+    "https://appliedmfg.com/case-studies/",
+    "https://c3.ai/customers",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.belotti.com/en/success-stories/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Belotti white label OR reseller OR partner program",
+   "results": [
+    "https://softwareprodigital.com/services/b2b-outreach/ghl-crm-setup",
+    "https://stilesmachinery.com/trademarks/",
+    "https://www.democratandchronicle.com/press-release/story/251544/software-pro-digital-takes-pet-business-growth-to-new-york-vet-and-pet-boarding-expo-after-superzoo-2026/",
+    "https://softwareprodigital.com/services/ecommerce-marketing/ppc",
+    "https://nl.linkedin.com/in/nicole-belotti-1b7142249",
+    "https://www.makeup-in-newyork.com/exhibitors?guests_list_80956_page=3",
+    "https://www.belotti.com/wp-content/uploads/2021/04/sampe_journal_20130304.pdf",
+    "https://www.pbs.org/video/handcrafted-vfzfyu/",
+    "https://pulse2.com/motion-society-names-chanel-simmons-u-s-managing-director-as-platform-tops-8-billion-monthly-views/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Belotti founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/in/pedro-belotti-818bab12",
+    "https://www.mascience.com/podcast/gtm-integration",
+    "https://www.reveliolabs.com/news/tech/startups-are-hiring-less-and-raising-more",
+    "https://bullfincher.io/",
+    "https://belvo.com/blog/belvo-secures-15-million-in-new-round-of-funding-open-finance-latin-america/",
+    "https://www.cnbc.com/make-it/2025/10/16/tech-startups-hiring-fewer-workers-raising-more-money-as-ai-grows-revelio-labs-data.html",
+    "https://dealroom.co/news/168055-collective-lands-100m-to-automate-the-finances-of-one-person-businesses/",
+    "https://pitchbook.com/profiles/company/459308-44",
+    "https://growjo.com/company/Belvo",
+    "https://prospeo.io/c/marino-belotti-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Belotti",
+   "results": [
+    "https://note.com/ykaw/n/n46edaf9ea5b8",
+    "https://note.com/nao_msng/n/nb007d691a0fd?hl=en",
+    "https://note.com/silicate_melt/n/n8dca5361a838?hl=en",
+    "https://note.com/mata1976/n/n37cd5ebaff47?hl=en",
+    "https://note.com/interista0421/n/nb0c163c86411?hl=en",
+    "https://note.com/mata1976/n/n6bf7f5f62820?hl=ko",
+    "https://note.com/mata1976/n/ne9d7c366891f",
+    "https://note.com/ideal_impala5340/n/n4c0e41ebe29b?hl=en",
+    "https://note.com/natenote/n/nf14d1e0a3b16",
+    "https://note.com/reading_monkey/n/n0f18e691d267"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com Belotti",
+   "results": [
+    "https://x.com/gallobelotti/with_replies",
+    "https://x.com/eurofootcom/status/2114664081298719080",
+    "https://x.com/gallobelotti",
+    "https://x.com/Lega_B/status/2101756111007174778",
+    "https://x.com/Lega_B/status/2113996328502280218",
+    "https://x.com/khaledalnouss1/status/2101746780215849296",
+    "https://x.com/DeadlineDayLive/status/2096682093564637548",
+    "https://x.com/foet247europa/status/2098643517744599110",
+    "https://x.com/eurofootcom/status/2097601904348172665",
+    "https://x.com/belottirb"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com Belotti",
+   "results": [
+    "https://www.linkedin.com/company/belotti-s-p-a-",
+    "https://www.linkedin.com/showcase/belotti-america/",
+    "https://www.linkedin.com/in/jonathonbelotti",
+    "https://se.linkedin.com/in/gbelotti",
+    "https://www.linkedin.com/in/pedro-belotti-818bab12",
+    "https://www.linkedin.com/in/patbelotti",
+    "https://www.linkedin.com/in/david-belotti-ph-d-256b8b11",
+    "https://www.linkedin.com/in/chris-belotti",
+    "https://www.linkedin.com/in/jeffreybelotti",
+    "https://it.linkedin.com/company/belotti-s-p-a-"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Belotti",
+   "results": [
+    "https://www.facebook.com/gallobelottiofficial/photos/",
+    "https://www.facebook.com/groups/224448411967537/posts/1745569823188714/",
+    "https://www.facebook.com/BelottiRB/",
+    "https://www.facebook.com/SFChronicle/videos/you-have-to-try-belottis-agnolotti-pasta/1071251558877038/",
+    "https://www.facebook.com/groups/bigbearca/posts/10169959039555436/",
+    "https://www.facebook.com/orlando.belotti/",
+    "https://www.facebook.com/p/Belotti-Design-Build-61550865432394/",
+    "https://www.facebook.com/BelottiBottega/",
+    "https://www.facebook.com/diego.belotti.14/",
+    "https://www.facebook.com/gallobelottiofficial/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Belotti note 社長",
+   "results": [
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.com/bilcom/m/m817efea6b844",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.youtube.com/watch?v=xPafg3yYObE",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Belotti X 投稿",
+   "results": [
+    "https://x.com/gallobelotti/with_replies",
+    "https://www.facebook.com/gallobelottiofficial/?locale=ja_JP",
+    "https://www.instagram.com/alexbelottii/",
+    "https://www.linkedin.com/company/belotti-s-p-a-",
+    "https://www.youtube.com/watch?v=G0MDXLadj4o",
+    "https://www.belotti.com/en/category/media-en/",
+    "http://paulbelotti.com/",
+    "https://en.wikipedia.org/wiki/Belotti",
+    "https://x.com/Belotti443219",
+    "https://x.com/gamabelotti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

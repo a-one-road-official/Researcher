@@ -1,0 +1,1282 @@
+{
+ "name": "共栄タンカー",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:41:04.712612+00:00",
+ "official_url": "https://www.kyoeitanker.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "67名（陸上：38名／海上：29名）",
+    "url": "https://www.kyoeitanker.co.jp/company/profile.html",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1937年(昭和12年)3月19日",
+    "url": "https://www.kyoeitanker.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1949年(昭和24年)7月1日",
+    "url": "https://www.kyoeitanker.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：October 1st, 2019",
+    "url": "https://www.kyoeitanker.co.jp/eng/company/group.html",
+    "pass": 1
+   }
+  ],
+  "株主": [
+   {
+    "label": "主要株主",
+    "value": "日本郵船株式会社 ジャパンマリンユナイテッド株式会社 コスモ石油株式会社 三井住友海上火災保険株式会社",
+    "url": "https://www.kyoeitanker.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "label": "Shareholders",
+    "value": "Wholly owned by KYOEI TANKER CO.,LTD.",
+    "url": "https://www.kyoeitanker.co.jp/eng/company/group.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "企業情報｜原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "会社基本方針｜原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/company/principles.html",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要｜原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区三田3丁目2番6号 Gスクエア三田 4階",
+    "url": "https://www.kyoeitanker.co.jp/company/profile.html",
+    "pass": 1
+   },
+   {
+    "quote": "組織図・役員一覧｜原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/company/organization.html",
+    "pass": 1
+   },
+   {
+    "quote": "拠点一覧｜原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/company/offices.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都港区三田3丁目2番6号",
+    "url": "https://www.kyoeitanker.co.jp/company/offices.html",
+    "pass": 1
+   },
+   {
+    "quote": "共栄タンカーの歴史｜原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本初のクリーン・タンカー（ガソリン油槽船）初代共栄丸（742トン）竣工",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "企業再建法に基づき解散し、旧共栄タンカー株式会社の現物出資及び譲渡により共栄汽船株式会社を設立",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "丸善石油株式会社（現コスモ石油）所有大型タンカーつばめ丸（33,725トン）を運航受託",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券取引所第1部に上場",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "海運再建整備法に基づく海運集約実施により日本郵船株式会社グループに参加",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "神戸市より東京八重洲のヒロセビルに本社移転",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "大協タンカー株式会社所属船員全員受け入れ、油槽船鈴鹿丸、東海丸 、大協丸を用船",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "早わかり共栄タンカー｜原油輸送主体の外航運輸業｜共栄タンカー株式会社",
+    "url": "https://www.kyoeitanker.co.jp/ir/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "ヒューマンエラーを防ぐため、当社は東京とマニラでの独自の船員教育を実施しております",
+    "url": "https://www.kyoeitanker.co.jp/ir/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "2029年にジャパンマリンユナイテッド（JMU）で竣工予定の新造船（日本郵船と共有）を投入する",
+    "url": "https://www.jmd.co.jp/article.php?no=312289",
+    "pass": 3
+   },
+   {
+    "quote": "マーシャル船籍、パナマ抜き世界第2位に浮上、日本関係船も4年で67%増",
+    "url": "https://www.kaijipress.com/news/tramper/2026/02/199106/",
+    "pass": 3
+   },
+   {
+    "quote": "日本郵船、CDP7年連続最高評価",
+    "url": "https://www.kaijipress.com/news/tramper/2026/02/199106/",
+    "pass": 3
+   },
+   {
+    "quote": "新造船商況この1年/成約一覧＜上＞、バルカーはケープ発注が急拡大、中国の受注相次ぐ、日本も一定数確保",
+    "url": "https://www.kaijipress.com/news/tramper/2026/02/199106/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区三田3-2-6Gスクエア三田",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "主要取引先は日本郵船、コスモ石油",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、日本郵船グループに属し、外航海運業を中心としたビジネスモデルを展開している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社の2023年度累計（2022年4月-2023年3月）の連結業績は、売上高が14,271百万円に達し、前年比117.5%の成長を記録した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、厳しい経営環境を認識しつつ、長期傭船契約に基づく安定した収益基盤の確保を中心に据えた中期経営計画を策定している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "・共栄タンカー株式会社の2023年度累計は売上高14,271百万円で前年比117.5%の成長を記録し、2024年度には再び赤字が予想されるが、長期傭船契約や新市場進出が成長戦略の中心となる",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "・共栄タンカー株式会社は、長期傭船契約に基づく安定した収益基盤の確保を中心に、中期経営計画を策定し、国内外での市場開拓や環境への配慮を重視しつつ、リスク管理体制の強化と全社的な生産性向上を目指して持続可能な成長を実現することを目指している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、外航海運業を中心に構築されたビジネスモデルを持つ企業であり、日本郵船グループに属し、高い安定性を誇る",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "貸船業務は、主力事業として顧客との長期契約に基づくもので、運航の安定性を提供すると同時に、現在の主要顧客基地である日本郵船やコスモ石油との関係を強化していることにより、リスク管理にも寄与している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカーは、日本郵船グループに属することから、強固な市場ポジションを確立している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "特に、日本郵船やコスモ石油といった大口顧客との長期的な契約は、安定して収益を上げるための基盤を形成しており、これが競争優位性を強化する要因となっている",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、安定したビジネスモデル、国際市場への進出、持続可能な運営といった多角的な戦略を展開している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社の売上高は、2019年度から2023年度にかけて顕著な変動を示している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "営業利益に関しても、共栄タンカー株式会社は過去数年間にわたって波乱が見られる",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社の今後の成長戦略には、独自の顧客基盤の強化や新市場への進出が含まれる",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は堅実な基盤の上にさらなる成長を目指しており、未来の戦略の実行が業績向上に寄与することが期待される",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、現在の経営環境は厳しい状況にあると認識している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、2025年3月18日に連結子会社であるKYOEI TANKER SINGAPORE PTE.LTD.（以下「KTS社」）の取締役会において、シンガポール籍製品船「CHALLENGE PROCYON」の譲渡を決定した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、2024年7月に新たな船舶を起工し、2025年8月に竣工する計画を発表した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、外航海運業を専門にした企業である",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "1937年3月に設立され、当初は神戸市で事業を開始したが、経営の安定と成長に伴い、本社を東京都港区三田に移転した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "また、主要取引先には日本郵船やコスモ石油などの大手企業が名を連ねており、持続的なビジネスの基盤を形成している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "1956年には資本金を2億円に増資し、1961年には東京証券取引所に上場し、その後、1963年には日本郵船グループに参加した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "2022年には東京証券取引所のスタンダード市場に移行しており、これらのマイルストーンは同社が確固たる地位を築くための重要なステップであるといえる",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "代表取締役社長である近藤耕司氏は、1983年に昭和海運に入社し、その後日本郵船での豊富な経験を経て現職に就任した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "Kyoei Tanker Co., Ltd. - Japan IR",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Corporate IR Information - Clear, Accessible",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Fiscal Year Ending March 2027 Second Quarter (Interim) Financial Summary [Japanese GAAP] (Consolidated)",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Q1 FY2027 Financial Results for the Period Ended March 2027 (Japanese GAAP)",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "NYK Group Launches Trial to Utilize 3D Models in Design of New LPG Tanker | NYK Line - 日本郵船株式会社 ↗",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "JapanIR is an investor relations information platform that summarizes IR information from Japanese companies and provides it in an accessible format for domestic and international investors.",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Operated by: JapanIR Office",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "【インタビュー 次世代の船主経営】共栄タンカー社長・高田泰氏、安全運航がESGの原点|日本海事新聞 電子版",
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "pass": 3
+   },
+   {
+    "quote": "「今後もコスモ石油と日本郵船向けのVLCCの長期貸船が事業の核であることは変わらない",
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "pass": 3
+   },
+   {
+    "quote": "それら日本の顧客との強固な関係を基に、海外顧客との商売も増やしていき、新たな事業の柱を育成したい",
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "pass": 3
+   },
+   {
+    "quote": "「まず日本からパナマックスバルカー2隻とMR（ミディアムレンジ）型プロダクト船1隻をシンガポール法人に移管する",
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "pass": 3
+   },
+   {
+    "quote": "79（昭和54）年早大商卒、日本郵船入社",
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "pass": 3
+   },
+   {
+    "quote": "東京都出身、63歳",
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "石油製品運搬船CHAMPION PROSPERITY（115,098D/W）竣工",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "石油製品運搬船CHALLENGE PROCYON（45,996D/W）竣工",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "LPG船 LEGEND PROSPERITY（55,133D/W）竣工",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "LPG船 LEGEND PRESTIGE（55,076D/W）竣工",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "Maritime Technology and Education Training",
+    "url": "https://www.kyoeitanker.co.jp/eng/company/",
+    "pass": 1
+   },
+   {
+    "quote": "Environmental Protection Activities",
+    "url": "https://www.kyoeitanker.co.jp/eng/company/",
+    "pass": 1
+   },
+   {
+    "quote": "共栄タンカー株式会社は、2025年3月18日に連結子会社であるKYOEI TANKER SINGAPORE PTE.LTD.（以下「KTS社」）の取締役会において、シンガポール籍製品船「CHALLENGE PROCYON」の譲渡を決定した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "PER (Price Earnings Ratio)",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "PBR (Price to Book Ratio)",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Price & Trading Details",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Announces differences between the cumulative consolidated earnings forecast and actual results for the second quarter of the fiscal year ending March 2027. Revenue is expected to exceed the previous forecast, but interim net income attributable to owners of the parent...",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Due to the estimated total loss recognition of a vessel owned by a consolidated subsidiary, the Company will record extraordinary gains and losses and revise its full-year earnings forecast. Approximately 2,900 million yen will be recorded as an extraordinary gain...",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Profit rebounds for Kyoei Tanker as owner warns of operating headwinds ahead - TradeWinds News ↗",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Data provided by Yahoo Finance",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "JapanIR is an investor relations information platform that summarizes IR information from Japanese companies and provides it in an accessible format for domestic and international investors.",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "FY2025 (Mar 2026) runs Apr 1, 2025 – Mar 31, 2026.",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "Each year is shown as filed in that year's own report; restatements of past years in later reports are not applied. Year-over-year changes compare with the prior year as the current year's report restates it.",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "当社連結子会社 KYOEI TANKER SINGAPORE PTE. LTD.（以下「KTS社」）が所有する石油製品船「CHALLENGEPROCYON（チャレンジ・プロキオン）号」（以下「本船」）につきまして、船舶保険における推定全損認定に伴う保険金の額が確定したことから、本船の簿価切り下げ額等を控除した金額を「受取保険金差益」として特別利益に計上することといたしました",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "シンガポール籍製品船“CHALLENGE PROCYON”（１隻）（2011年建造 積載貨重量トン45,996MT）",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "東京証券取引所第1部に上場",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "KYOEI TANKER SINGAPORE PTE. LTD.（現連結子会社）を設立",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wholly owned by KYOEI TANKER CO.,LTD.",
+    "url": "https://www.kyoeitanker.co.jp/eng/company/group.html",
+    "pass": 1
+   },
+   {
+    "quote": "2019年11月にシンガポールに連結子会社を設立",
+    "url": "https://www.kyoeitanker.co.jp/ir/about.html",
+    "pass": 1
+   },
+   {
+    "quote": "船隊拡充と海外顧客開拓を進め、2019年シンガポール子会社を設立",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社は、2025年3月18日に連結子会社であるKYOEI TANKER SINGAPORE PTE.LTD.（以下「KTS社」）の取締役会において、シンガポール籍製品船「CHALLENGE PROCYON」の譲渡を決定した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "1956年には資本金を2億円に増資し、1961年には東京証券取引所に上場し、その後、1963年には日本郵船グループに参加した",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、国際展開を進めるシンガポール子会社を通じて、アジア市場におけるプレゼンス向上に向けた戦略を展開している",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "For the second quarter of the fiscal year ending March 2027, consolidated results were: revenue 7,577 million yen, operating income 347 million yen, ordinary income 183 million yen, interim net income attributable to owners of parent 2,296 million yen. Full-year...",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Announces differences between the cumulative consolidated earnings forecast and actual results for the second quarter of the fiscal year ending March 2027. Revenue is expected to exceed the previous forecast, but interim net income attributable to owners of the parent...",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Notice Regarding Recording of Extraordinary Gains and Losses and Revision of Earnings Forecast Due to Estimated Total Loss Recognition of Vessel Owned by Consolidated Subsidiary",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Due to the estimated total loss recognition of a vessel owned by a consolidated subsidiary, the Company will record extraordinary gains and losses and revise its full-year earnings forecast. Approximately 2,900 million yen will be recorded as an extraordinary gain...",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "Strait of Hormuz Traffic Thins Friday as Shipowners Err on Side of Safety - Bloomberg.com ↗",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   },
+   {
+    "quote": "銘柄は証券コード9130で、上場企業として株式市場で取引されています",
+    "url": "https://consovation.com/%E5%85%B1%E6%A0%84%E3%82%BF%E3%83%B3%E3%82%AB%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%8C%E9%AD%85%E3%81%9B%E3%82%8B%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8/",
+    "pass": 3
+   },
+   {
+    "quote": "67 employees",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "In FY2025 (ended Mar 31, 2026), KYOEI TANKER CO.,LTD. (9130) reported revenue of ¥15.5B (+2.3% YoY), operating income of ¥1.2B (-9.4%) and net income to owners of ¥414M (-91.9%). Figures are consolidated, J-GAAP.",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "What is revenue growth?",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "当社の企業集団は当社及び子会社９社（外国会社９社）、その他の関係会社１社（国内会社）で構成されていて、主な事業の内容は船舶運航業務及び船舶貸渡業であり、当該事業に係る関係会社の位置づけは次のとおりです",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "（子会社） （1）船舶を保有し、当社に船舶を貸し渡す事業を営んでおります",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "（海外子会社５社） （2）船舶を保有し、得意先に貸し渡す事業を営んでおります",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "（海外子会社１社） （3）船舶を当社より借り受け、当社に貸し渡す事業を営んでおります",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "（海外子会社２社） （その他の関係会社） 日本郵船株式会社は当社の主要株主であり、子会社間で船舶を共有する等当社の事業上重要且つ緊密な関係にあります",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "当社連結子会社 KYOEI TANKER SINGAPORE PTE. LTD.（以下「KTS社」）が所有する石油製品船「CHALLENGEPROCYON（チャレンジ・プロキオン）号」（以下「本船」）につきまして、船舶保険における推定全損認定に伴う保険金の額が確定したことから、本船の簿価切り下げ額等を控除した金額を「受取保険金差益」として特別利益に計上することといたしました",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "当社連結子会社が保有する固定資産を以下の通り譲渡することを決議いたしました",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "資産を譲渡する連結子会社の名称 ： ALLEGIANCE MARITIME S.A.（当社100%出資海外子会社、所在地：パナマ）",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "当該事象につきましては、発生時に東京証券取引所の定める有価証券上場規程に基づき適時開示を行っております",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "当社連結子会社は保有する固定資産を以下の通り譲渡することを決議いたしました",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "資産を譲渡する連結子会社の名称 ： KYOEI TANKER SINGAPORE PTE.LTD.（当社100%出資海外子会社、所在地：シンガポール共和国）",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "資産を譲渡する連結子会社の名称 ： KYOEI TNAKER SINGAPORE PTE.LTD.（当社100%出資海外子会社、所在地：シンガポール共和国）",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "原油輸送主体の外航運輸業｜共栄タンカー株式会社 — トピックス 企業情報 会社基本方針 会社概要 組織図・役員一覧 拠点一覧 共栄タンカーの歴史 共栄タンカーグループ 事業案内 フリートリスト オイルロード ～1万キロの旅に密着～ タンカー構造と船内設備 IR情報",
+    "url": "https://www.kyoeitanker.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカーの歴史｜原油輸送主体の外航運輸業｜共栄タンカー株式会... — 1930s 1937年 (昭和12年)3月 共栄タンカー株式会社を神戸市に設立 日本初のクリーン・タンカー（ガソリン油槽船）初代共栄丸（742トン）竣工 後列右：林田七郎",
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー、コスモ石油と長期契約。29年竣工VLCC投入。長年の信頼 ... — Feb 5, 2026 · 29年竣工VLCC投入。 長年の信頼 強固に 共栄タンカーがコスモ石油と新造VLCC（大型原油タンカー）の長期定期貸船契約を締結した。 2029年にジャパンマリンユナイテッド（JMU）で竣工予定の新造船（日本郵船と共有）を投入する。",
+    "url": "https://www.jmd.co.jp/article.php?no=312289",
+    "pass": 3
+   },
+   {
+    "quote": "新造VLCCでコスモ石油と長期契約共栄タンカー、コスモ向け4隻体制に |... — Feb 6, 2026 · 共栄タンカーは29年に竣工予定の新造VLCC1隻をコスモ石油との長期定期貸船契約に投入する。 長年にわたる強固な信頼関係が今回の契約につながったとしている。 今回の契約により、共栄タンカーのコスモ石油向けのVLCCは4隻体制となる。",
+    "url": "https://www.kaijipress.com/news/tramper/2026/02/199106/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー – Business Structure — Mar 16, 2026 · 共栄タンカー株式会社は株主還元を重視し、安定した利益配分や自己株式の取得に積極的に取り組む姿勢を示している。 これにより、株主の期待に応えつつ、企業の成長を確実に支える基盤を確立し、持続的な企業価値の向上に寄与することが求められる。",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー – Business Structure — Mar 16, 2026 · 要約 共栄タンカー株式会社は、日本郵船グループに属し、外航海運業を中心としたビジネスモデルを展開している。 主な事業内容は、船舶の運航業務と貸渡業務であり、大型原油タンカー、LPG船、ばら積船を所有・運航し、顧客に海上輸送 […]",
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "pass": 3
+   },
+   {
+    "quote": "拠点一覧｜原油輸送主体の外航運輸業｜共栄タンカー株式会社 — 共栄タンカー 共栄タンカー株式会社（きょうえいタンカー、英：KYOEI TANKER CO.,LTD.）は、東京都中央区に本社を置く海上運送業などを行っている企業。 エネルギーの物流を支え安全運航と海洋・地球環境の保全を実現します。 KYOEI TANKER CO.,LTD.",
+    "url": "https://bpon.org/拠点一覧原油輸送主体の外航運輸業共栄タンカー/",
+    "pass": 3
+   },
+   {
+    "quote": "kyoeitanker.co.jp - 原油輸送主体の外航運輸業｜共栄タンカー株式会... — 原油輸送主体の外航運輸業｜共栄タンカー株式会社 エネルギーの物流を支え安全運航と海洋・地球環境の保全を実現します。 https://www.kyoeitanker.co.jp Safety status Safe Server location Japan Domain Created 28 years ago Latest check 2 days ago",
+    "url": "https://sur.ly/i/kyoeitanker.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "【インタビュー 次世代の船主経営】共栄タンカー社長・高田泰氏、安全... — Oct 20, 2020 · VLCC（大型原油タンカー）による原油輸送を中核事業とする共栄タンカー。 経営環境が厳しさを増す中でも、シンガポール拠点での自営運航や小型LPG（液化石油ガス）船への参入など新しい事業に果敢に挑戦している。",
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー株式会社が魅せるビジネスモデルと成長戦略 | チームマイ... — Mar 1, 2025 · 企業概要と最近の業績共栄タンカー株式会社当社は、大型原油タンカー (VLCC)の運航を主力とする外航海運会社です。 産業や生活に不可欠なエネルギーである石油を、中東から日本へ輸送する重要な役割を担っています。",
+    "url": "https://consovation.com/共栄タンカー株式会社が魅せるビジネスモデルと/",
+    "pass": 3
+   },
+   {
+    "quote": "【インタビュー 新トップに聞く】共栄タンカー社長・近藤耕司氏。買船... — Aug 10, 2022 · 買船や借船も選択肢に VLCC（大型原油タンカー）などの長期貸船契約主体の事業運営で安定経営に定評がある共栄タンカー。 近藤耕司社長は新造船価格の高騰を受けて、「新造自社船にこだわらず、中古買船や定期借船も検討していきたい」と語る。",
+    "url": "https://www.jmd.co.jp/article.php?no=279719",
+    "pass": 3
+   },
+   {
+    "quote": "メキシコ滞留のプロダクト船、推定全損に共栄タンカー、特別利益24億... — Jun 29, 2026 · 同社の連結子会社共栄タンカー・シンガポール（KYOEI TANKER SINGAPORE）が保有するMR型プロダクト船“CHALLENGE PROCYON”（2011年建造）は、メキシコでの荷揚げ後に現地当局の出港許可が下りず、運航再開の見通しが立たない状況が続いていたが、今回、船舶保険上 ...",
+    "url": "https://www.kaijipress.com/news/tramper/2026/06/202462/",
+    "pass": 3
+   },
+   {
+    "quote": "KYOEI TANKER CO.,LTD. (9130) 共栄タンカー株式会社 — Financial ove... — KYOEI TANKER CO.,LTD.（共栄タンカー株式会社） (9130) financial overview: revenue, operating and net income trends, margins, ROE, EPS, and ten years of statements from official Japanese (EDINET) filings.",
+    "url": "https://hachiquant.com/companies/9130",
+    "pass": 3
+   },
+   {
+    "quote": "IR情報｜原油輸送主体の外航運輸業｜共栄タンカー株式会社 — 早わかり共栄タンカー 共栄タンカーがわかる5つのポイント Introduction to our company 共栄タンカーとは Who we are 数字で見る共栄タンカー Facts & Figures 安全・環境への配慮 Safety & Environmental Activities 共栄タンカーの強み Strength 共栄タンカーのこれから Global Vision",
+    "url": "https://www.kyoeitanker.co.jp/ir/",
+    "pass": 3
+   },
+   {
+    "quote": "決算短信｜原油輸送主体の外航運輸業｜共栄タンカー株式会社 — トピックス 企業情報 会社基本方針 会社概要 組織図・役員一覧 拠点一覧 共栄タンカーの歴史 共栄タンカーグループ 事業案内 フリートリスト オイルロード ～1万キロの旅に密着～ タンカー構造と船内設備 IR情報",
+    "url": "https://www.kyoeitanker.co.jp/ir/summary.html",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカーの業績推移（10期） - the-shashi.com — Nov 1, 2026 · 共栄タンカーの業績推移。損益・貸借・キャッシュ・フロー・セグメントまで10期を1枚の表に並べたもの。",
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー（9130）の事業内容・業績｜平均年収956万円（海運業で6... — 共栄タンカー（9130）は海運業の会社。 2026年3月期は売上155億円・営業利益12億円、平均年収956万円（海運業10社の中で6位）。 事業内容と業績を有価証券報告書の数字で図解。",
+    "url": "https://zukaikeizai.com/kaisha/9130/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrials / Marine Shipping",
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "共栄タンカー（9130）株価・今後の見通し・予想｜noteマネー 共栄タンカー（9130）は買い？売り？投資家がnoteで書いた評価、値動きの分析、今後の動向などが集まっています。業績や関連ニュースもあわせて確認できます。",
+    "url": "https://note.com/tag/vm/investment_money/company-9130",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー（9130） ★2.8 世界のエネルギー輸送を支える小さな船主... Jul 8, 2026 · メンバー限定の掲示板 メンバー限定の記事 メンバー限定の会員証 活動期間に応じたバッジ 参加手続きへ ログイン #日本株 #NISA #企業分析 #個別株 #決算分析 #決算短信 #共栄タンカー この記事は noteマネー にピックアップされました 9130 共栄タンカー",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "【共栄タンカー・9130】企業分析｜利益7.9倍の正体は「船を売った利益... Aug 19, 2026 · 共栄タンカーという会社を理解するには、 船を運航して稼ぐ利益 と 船という巨大な資産を保有することで生まれる利益 を分けて考える必要がある。 今回はそこから見ていきたい。",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "【海運株】地政学リスクで連想買い急増！「共栄タンカー」の「長期契... Mar 4, 2026 · どうも、ベイファンです！ 今回は、四季報を読んでいて、 「日本郵船系の外航海運会社」 「タンカーの長期貸船主体。 」 というワードにピンときた、共栄タンカーを取り上げてみようと思います👍 では、さっそく、みていきましょう。",
+    "url": "https://note.com/light_tulip2744/n/n6ff1597e6e0c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "共栄タンカー（9130）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-9130",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー（9130） ★2.8 世界のエネルギー輸送を支える小さな船主の実力｜AIによる個別株情報分析室",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー（9130） ★2.8 世界のエネルギー輸送を支える小さな船主の実力",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "本稿は 有償の生成AIを活用して作成したレポートです。掲載データは企業 IR 資料などをもとにまとめました。必ず元データもご確認ください。10年以上の長期投資を前提に評価するよう、2026年6月に評価基準を見直しております。",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "本ページをご覧いただき、ありがとうございます。実験的に始めた記事作成です…",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "本プロジェクトをご支援いただける方用のプランです。",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "限定コンテンツを閲覧いただけます。過去掲載記事が増えてきたため、過去の全記事について、一覧表示と絞り込みができるページもご利用いただけます（掲示板をご覧ください）",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "サポーターズプランの全機能に加え、本プランでは米国株およびJ-REITの分析記事も提供。Note掲載前の未公開記事も閲覧可。二重課金を防ぐため、すでにサポーターズプランに参加いただいている方は、既存プランを解約した上でご参加ください。どうぞよろしくお願いいたします。",
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "pass": 3
+   },
+   {
+    "quote": "【共栄タンカー・9130】企業分析｜利益7.9倍の正体は「船を売った利益」。本業減益の裏で見える、長期契約型タンカー会社の強さ｜あさひ|企業分析クリエイター",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "【共栄タンカー・9130】企業分析｜利益7.9倍の正体は「船を売った利益」。本業減益の裏で見える、長期契約型タンカー会社の強さ",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "海運会社の決算を見るとき、売上高や最終利益だけを見てはいけない。",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "今回の共栄タンカーの決算は、その典型だと思う。",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "そして、親会社株主に帰属する四半期純利益は17億84百万円だった。",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "前年同期と比較すると、売上高は2.8％減、営業利益は55.8％減、経常利益は67.0％減。それなのに純利益だけは",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ、本業の利益が半分以下になっているのに、最終利益は大幅に増えているのか。",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカーは、この第1四半期にばら積船1隻を売却し、",
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "pass": 3
+   },
+   {
+    "quote": "【海運株】地政学リスクで連想買い急増！「共栄タンカー」の「長期契約の強み」と今後の株価の行方を徹底解説!!｜ベイファン＠個別株分析",
+    "url": "https://note.com/light_tulip2744/n/n6ff1597e6e0c",
+    "pass": 3
+   },
+   {
+    "quote": "【海運株】地政学リスクで連想買い急増！「共栄タンカー」の「長期契約の強み」と今後の株価の行方を徹底解説!!",
+    "url": "https://note.com/light_tulip2744/n/n6ff1597e6e0c",
+    "pass": 3
+   },
+   {
+    "quote": "というワードにピンときた、共栄タンカーを取り上げてみようと思います👍",
+    "url": "https://note.com/light_tulip2744/n/n6ff1597e6e0c",
+    "pass": 3
+   },
+   {
+    "quote": "YouTubeチャンネル登録をお願いします",
+    "url": "https://note.com/light_tulip2744/n/n6ff1597e6e0c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "としやん on X: \"共栄タンカー保有船の現在位置 チャットGPT5.4 think... 共栄タンカーの公式フリート一覧を母集団にし、各船の現在地はMarineTrafficの公開表示を参照しています。 なお、MarineTrafficの公開表示は「Japan Coast」「Persian Gulf」などの海域ベース表示です。 原油船 •KYO-EI：Laccadive Sea（ラッカディブ海）。",
+    "url": "https://x.com/toshi49e/status/2030656071208202260",
+    "pass": 3
+   },
+   {
+    "quote": "なるみ on X: \"共栄タンカーが爆上げ 上がってる理由を自分なりに分析... 共栄タンカーが爆上げ 上がってる理由を自分なりに分析してみた 共栄タンカーは、「ホルムズ海峡・中東情勢悪化」で思惑が乗りやすい小型海運株で運賃上昇や原油上昇で思惑買いが入りやすい 中東情勢悪化やサウジの原油生産が1990年以来の最低水準まで ...",
+    "url": "https://x.com/nrm_710/status/2098284975699480637",
+    "pass": 3
+   },
+   {
+    "quote": "渡邉英徳 wtnv on X: \"メキシコ湾岸を出航した共栄タンカーのVLCC「HO... メキシコ湾岸を出航した共栄タンカーのVLCC「HOU-EI（朋栄）」が，行先を千葉に設定しました。 アメリカからの「喜望峰ルート」経由の原油輸入は，しばらくの間途絶えていました。 中東情勢が極めて不安定なため，代替調達の重要性が増しています。",
+    "url": "https://x.com/hwtnv/status/2078681799258149230",
+    "pass": 3
+   },
+   {
+    "quote": "共栄タンカー、ばら積船を譲渡、2027年3月期に特別利益約18億円 共栄タンカー、ばら積船を譲渡、2027年3月期に特別利益約18億円 www.media-ir.com",
+    "url": "https://x.com/mediaircom/status/2015555645735637492",
+    "pass": 3
+   },
+   {
+    "quote": "dub on X: \"共栄タンカー 爆益感謝で、チャート的にも面白くなりそう... Sep 14, 2026 · 共栄タンカー 爆益感謝で、チャート的にも面白くなりそうだけど、今から高値掴みは注意🥺☕️ 板薄くて値動きに影響したら嫌なので夜酔っ払ってなければ投稿します。",
+    "url": "https://x.com/uizakura2/status/2099705956590559616",
+    "pass": 3
+   },
+   {
+    "quote": "きゃぶ on X: \"共栄タンカーいくぞ\" Sep 10, 2026 · 共栄タンカー 9130 「トランプがまた何かやって原油上がりそう」 という雑な話だけじゃない。 今回WTIが80ドル前後まで落ちているのは、 イラン・オマーン協議で ホルムズ海峡再開期待が出ているから。",
+    "url": "https://x.com/kabuakadayo0/status/2098233282672627719",
+    "pass": 3
+   },
+   {
+    "quote": "はてなブログに投稿しました 共栄タンカー さんの 株主優待が届きまし... はてなブログに投稿しました共栄タンカー さんの 株主優待が届きました - ダッフィー船長航海記 / Captain Duffy fleet777.hatenablog.jp/entry/2026/08/… #はてなブログ #共栄タンカー #株主優待",
+    "url": "https://x.com/fleet727/status/2085953034153300043",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "共栄タンカー（株） | LinkedIn 共栄タンカー（株） 海運 港区、東京都 2人のフォロワー",
+    "url": "https://jp.linkedin.com/company/共栄タンカー（株）",
+    "pass": 3
+   },
+   {
+    "quote": "加藤 毅 - - | LinkedIn - · 職歴: 共栄タンカー（株） · 場所: 東京。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで加藤 毅さんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/毅-加藤-7b10172b2",
+    "pass": 3
+   },
+   {
+    "quote": "林田 一男 - 共栄タンカー - 社長 | LinkedInIto Naoya - 弥生（株） - 人事・総務 | LinkedIn吉田 雅和 - 共栄タンカー - グループ長 | LinkedIn#kyoeitanker #共栄タンカー #lpgcarriers #tanker #japaneseshipping...TENZAN Passes Through Strait of Hormuz | Maritime Bridge ... 共栄タンカー - 社長 · 職歴: 共栄タンカー · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで林田 一男さんのプロフィールを閲覧しましょう。 弥生（株） - 人事・総務 · 職歴: 弥生株式会社（Yayoi Co., Ltd.） · 学歴: 上智大学 Sophia",
+    "url": "https://jp.linkedin.com/in/一男-林田-20a939b2",
+    "pass": 3
+   },
+   {
+    "quote": "Ito Naoya - 弥生（株） - 人事・総務 | LinkedIn吉田 雅和 - 共栄タンカー - グループ長 | LinkedIn#kyoeitanker #共栄タンカー #lpgcarriers #tanker #japaneseshipping...TENZAN Passes Through Strait of Hormuz | Maritime Bridge ... 弥生（株） - 人事・総務 · 職歴: 弥生株式会社（Yayoi Co., Ltd.） · 学歴: 上智大学 Sophia University · 場所: 日本 · LinkedInのつながり3人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでIto Naoyaさんのプロフィールを閲覧しましょう。 共栄タンカー - グループ長 · 職歴: 共栄タンカー · 場所: 東京。 10",
+    "url": "https://jp.linkedin.com/in/ito-naoya-a2b256187",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "一度しか言わない。 急騰の正体共栄タンカー、止まらない。 9130・共... Mar 17, 2026 · 急騰の正体共栄タンカー、止まらない。 9130・共栄タンカー 終値2,599円（+500・+23.82%） 会社発表はゼロ。 でも、チャートが語っている。 世界の石油の20%が通る海が止まった。 運送料は暴騰する。 市場は「有事の値上がり」を、誰よりも早く先食いし ている。",
+    "url": "https://www.facebook.com/reel/25986977760957901/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kyoeitanker.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/company/principles.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/company/profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/company/organization.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/company/offices.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/company/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/eng/company/group.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/ir/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyoeitanker.co.jp/eng/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=312289",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kaijipress.com/news/tramper/2026/02/199106/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://invest-strategist.com/kyoeitanker-ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bpon.org/%E6%8B%A0%E7%82%B9%E4%B8%80%E8%A6%A7%E5%8E%9F%E6%B2%B9%E8%BC%B8%E9%80%81%E4%B8%BB%E4%BD%93%E3%81%AE%E5%A4%96%E8%88%AA%E9%81%8B%E8%BC%B8%E6%A5%AD%E5%85%B1%E6%A0%84%E3%82%BF%E3%83%B3%E3%82%AB%E3%83%BC/",
+    "status": "http_520",
+    "method": "http"
+   },
+   {
+    "url": "https://japanir.jp/en/company/company-9130/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=261619",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://consovation.com/%E5%85%B1%E6%A0%84%E3%82%BF%E3%83%B3%E3%82%AB%E3%83%BC%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%8C%E9%AD%85%E3%81%9B%E3%82%8B%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%A2%E3%83%87%E3%83%AB%E3%81%A8/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=279719",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hachiquant.com/companies/9130",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://the-shashi.com/tse/9130/financials/summary/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-9130",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/asahikigyou/n/n98250f89021d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/light_tulip2744/n/n6ff1597e6e0c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/toshi49e/status/2030656071208202260",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/nrm_710/status/2098284975699480637",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hwtnv/status/2078681799258149230",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mediaircom/status/2015555645735637492",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/共栄タンカー（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/毅-加藤-7b10172b2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/一男-林田-20a939b2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/ito-naoya-a2b256187",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/reel/25986977760957901/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/uizakura2/status/2099705956590559616",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kabuakadayo0/status/2098233282672627719",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fleet727/status/2085953034153300043",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "共栄タンカー 日本 導入",
+   "results": [
+    "https://www.kyoeitanker.co.jp/",
+    "https://www.kyoeitanker.co.jp/company/history.html",
+    "https://www.jmd.co.jp/article.php?no=312289",
+    "https://www.kaijipress.com/news/tramper/2026/02/199106/",
+    "https://invest-strategist.com/kyoeitanker-ja/",
+    "https://note.com/tatsuya_sabato/n/n29d99482cd5a",
+    "https://www.kaijipress.com/news/tramper/2025/12/197990/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共栄タンカー 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "共栄タンカー Japan",
+   "results": [
+    "https://www.kyoeitanker.co.jp/",
+    "https://invest-strategist.com/kyoeitanker-ja/",
+    "https://bpon.org/拠点一覧原油輸送主体の外航運輸業共栄タンカー/",
+    "https://japanir.jp/en/company/company-9130/",
+    "https://sur.ly/i/kyoeitanker.co.jp/",
+    "https://www.kyoeitanker.co.jp/company/profile.html",
+    "https://www.reuters.com/jp/markets/companies/9130.T/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共栄タンカー manufacturing customer case study",
+   "results": [
+    "https://www.kyoeitanker.co.jp/",
+    "https://www.jmd.co.jp/article.php?no=261619",
+    "https://consovation.com/共栄タンカー株式会社が魅せるビジネスモデルと/",
+    "https://www.jmd.co.jp/article.php?no=279719",
+    "https://www.kaijipress.com/news/tramper/2026/06/202462/",
+    "https://www.kyoeitanker.co.jp/ir/business.html",
+    "https://note.com/tatsuya_sabato/n/n29d99482cd5a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共栄タンカー white label OR reseller OR partner program",
+   "results": [
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://www.seoreseller.com/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.cloudways.com/blog/seo-reseller/",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://www.agencyplatform.com/seo-reseller-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共栄タンカー founded funding employees revenue",
+   "results": [
+    "https://hachiquant.com/companies/9130",
+    "https://www.kyoeitanker.co.jp/ir/",
+    "https://www.kyoeitanker.co.jp/ir/summary.html",
+    "https://the-shashi.com/tse/9130/financials/summary/",
+    "https://zukaikeizai.com/kaisha/9130/",
+    "https://edinetdb.jp/company/E04251",
+    "https://edinet.twentyfive.jp/companies/9130"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 共栄タンカー",
+   "results": [
+    "https://note.com/tag/vm/investment_money/company-9130",
+    "https://note.com/pocoa_420/n/n79870dfa9e5e",
+    "https://note.com/asahikigyou/n/n98250f89021d",
+    "https://note.com/light_tulip2744/n/n6ff1597e6e0c",
+    "https://note.com/gentle_ixora67/n/n01d66d505c68",
+    "https://note.com/tatsuya_sabato/n/n29d99482cd5a",
+    "https://note.com/aiswingtrade/n/n5d3d3afa701e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 共栄タンカー",
+   "results": [
+    "https://x.com/toshi49e/status/2030656071208202260",
+    "https://x.com/nrm_710/status/2098284975699480637",
+    "https://x.com/hwtnv/status/2078681799258149230",
+    "https://x.com/mediaircom/status/2015555645735637492",
+    "https://x.com/hwtnv/status/2067454941879533996",
+    "https://x.com/ai_analyst_ir/status/2118665232344068296",
+    "https://x.com/eri_jaa2030/status/2067732922514510083"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 共栄タンカー",
+   "results": [
+    "https://jp.linkedin.com/company/共栄タンカー（株）",
+    "https://jp.linkedin.com/in/毅-加藤-7b10172b2",
+    "https://jp.linkedin.com/in/一男-林田-20a939b2",
+    "https://jp.linkedin.com/in/ito-naoya-a2b256187",
+    "https://jp.linkedin.com/in/雅和-吉田-2126a7a7",
+    "https://www.linkedin.com/posts/kaijipress_kyoeitanker-共栄タンカー-lpgcarriers-activity-7490197486503108608-gE2U",
+    "https://www.linkedin.com/posts/maritime-bridge-japan_all-vessels-carrying-japanese-crew-members-activity-7473691866048245760-lkf_"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 共栄タンカー",
+   "results": [
+    "https://www.facebook.com/reel/25986977760957901/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/2026年05月21日付のヘッドラインlng船年後半に発注増加輸送需要大幅増加29年以降-船不足かインタビュー-再び成長路線へ伊藤忠ロジスティクス社長佐々和秀氏/1650916007042280/",
+    "https://www.facebook.com/JapanMaritimeDaily/photos/2026年05月21日付のヘッドラインlng船年後半に発注増加輸送需要大幅増加29年以降-船不足かインタビュー-再び成長路線へ伊藤忠ロジスティクス社長佐々和秀氏/1650930220374192/",
+    "https://www.facebook.com/JapanMaritimeDaily/photos/2026年02月05日付のヘッドライン日本郵船通期経常1950億円上方修正自動車堅調入港料延期商船三井比船員に安全啓発350人が意見交換ジェミニ1航路-紅海回帰/1541638817970000/",
+    "https://www.facebook.com/nikkei/posts/タンカー6隻ホルムズ通過-原油4安で衝突前水準近づく-アメリカがイランと戦闘終結の覚書に署名ホルムズ海峡の通航が回復へ日本の共栄タンカーが所有する超大型タンカー/1542997873838276/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共栄タンカー note 社長",
+   "results": [
+    "https://www.kaijipress.com/person/logbook/2026/08/203441/",
+    "https://www.jmd.co.jp/article.php?no=317522",
+    "https://www.kyoeitanker.co.jp/company/organization.html",
+    "https://www.kaijipress.com/news/tramper/2026/08/203291/",
+    "https://www.nikkei.com/article/DGXZQODZ00003_Z10C26A5000000/",
+    "https://www.kyoeitanker.co.jp/ir/message.html",
+    "https://the-shashi.com/tse/9130/ceo/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "共栄タンカー X 投稿",
+   "results": [
+    "https://x.com/uizakura2/status/2099705956590559616",
+    "https://x.com/kabuakadayo0/status/2098233282672627719",
+    "https://www.kyoeitanker.co.jp/",
+    "https://x.com/fleet727/status/2085953034153300043",
+    "https://x.com/SofbanTaro_FIRE/status/2072559211675050201",
+    "https://x.com/inaKING__/status/2099450661268337030",
+    "https://x.com/eri_jaa2030/status/2067732922514510083"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "売上高": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部30頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

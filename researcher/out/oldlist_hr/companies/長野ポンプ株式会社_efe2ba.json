@@ -1,0 +1,887 @@
+{
+ "name": "長野ポンプ株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:48:12.450341+00:00",
+ "official_url": "https://www.naganopump.co.jp/",
+ "identified_by": "search:ddgs:bing:長野ポンプ",
+ "profile": {
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "70名（令和5年6月現在）",
+    "url": "https://www.naganopump.co.jp/company/overview/",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "石川県金沢市浅野本町ロ145番地 TEL 076-252-4336 FAX 076-252-4335",
+    "url": "https://www.naganopump.co.jp/company/overview/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "石川県 金沢市 浅野本町 ロ 145 イシカワケン カナザワシ アサノホンマチ ロ 145",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "〒920-0841 石川県金沢市浅野本町ロ145番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "兵庫県神戸市西区高塚台3丁目2番地16",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "東京都港区高輪4丁目5番4号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "愛知県名古屋市緑区鳴海町字山下50番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "東京都江東区有明3丁目5番7号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "東京都足立区千住橋戸町23番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "東京都港区白金台5丁目17番2号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "愛知県名古屋市北区上飯田西町3丁目5番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "大阪府枚方市招提田近3丁目5番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "長野県岡谷市田中町1丁目1番1号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "兵庫県伊丹市北本町1丁目310番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "大阪府高槻市井尻2丁目30番15号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "東京都荒川区町屋2丁目2番6号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "大阪府大阪市東成区深江北2丁目3番33号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "京都府京都市伏見区納所和泉屋13番地5",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "大阪府大阪市中央区内平野町2丁目3番14号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "大阪府大阪市東住吉区杭全7丁目4番21号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "大阪府大阪市生野区小路2丁目18番2号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "label": "本店(登記)所在地",
+    "value": "千葉県千葉市中央区生実町1278番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "街では開襟シャツやパーマネントが流行し、日本初のプロ野球チーム『大日本東京野球クラブ（現在の読売巨人軍）』が創立された、昭和９年、長野ポンプは金沢市尾張町で産声を上げました",
+    "url": "https://www.naganopump.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちが日本市場に初めて投入した消防車のオールアルミニウムフレーム『ALPAS』は劇的な車体の軽量化を実現し、これまで不可能とされていた３ｔ級消防車専用シャシに最大１．５ｔの水を積載することを可能としました",
+    "url": "https://www.naganopump.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "これは日本の消防戦術を大きく変える可能性を秘めています",
+    "url": "https://www.naganopump.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "quote": "東京都江戸川区篠崎町1丁目7番16号ラフィーネ篠崎 1階A号室",
+    "url": "https://www.naganopump.co.jp/company/office/",
+    "pass": 1
+   },
+   {
+    "quote": "長野ポンプヒストリー・消防車博物館 | 長野ポンプ株式会社",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "長野ポンプ株式会社は、初代長野三郎（明治36年～昭和37年・1903～1962）が、当時の尋常小学校を卒業の後、大正5年（1916）能瀬喞ポンプ筒製作所に入所（写真右から二人目が本人）奉公年季明け後、大阪の㈱森田ガソリン喞筒製作所（現㈱モリタ）に入社、昭和4年金沢市尾張町に長野商店を開設し㈱森田ガソリン喞筒製作所製消防ポンプの販売を始めた",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "また金沢電気軌道株式会社（後の北陸鉄道株式会社）による路面電車の運行も大正8年（1919年）から始まった",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金沢市電気軌道株式会社（現北陸鉄道㈱）による市電開通",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "長野三郎、株式会社森田ガソリン喞筒製作所（現㈱モリタ）入社",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "金沢市尾張町に長野商店を開設、株式会社森田ガソリン喞筒製作所製消防ポンプの販売を始める",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和34年、株式会社長野ポンプ製作所に商号変更",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "昭和41年長野ポンプ株式会社に商号変更",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "このA-1級ポンプは、昭和56年に社団法人日本損害保険協会が地方自治体に寄贈事業として行っていた車輌に採用され、平成15年本事業が終了するまでの22年間に延べ81台の車輌が各地の消防本部に納車され好評を得た",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "社団法人 日本損害保険協会が、地方自治体に消防車輌を寄贈する事業に、75㎜吸水管ＮＦ75型Ａ-1級が採用され、延べ81台の長野式A-１級消防車が各地の消防本部に納車された",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "（社）日本損害保険協会が自治体に寄贈のA-I級ポンプ車",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "1500Ｌ水槽付ＣＤ－Ⅰを日本で初めて開発",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "日本初、オールアルミ製消防車",
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "pass": 1
+   },
+   {
+    "quote": "長野ポンプ株式会社の消防車づくりの思想と理念",
+    "url": "https://www.naganopump.co.jp/company/concept/",
+    "pass": 1
+   },
+   {
+    "quote": "長野ポンプ株式会社は1934年（昭和9年）、初代社長 長野三郎によって石川県金沢市に設立された",
+    "url": "https://www.naganopump.co.jp/company/concept/",
+    "pass": 1
+   },
+   {
+    "quote": "当時は日本国内に１００を越えるポンプメーカーが存在していた",
+    "url": "https://www.naganopump.co.jp/company/concept/",
+    "pass": 1
+   },
+   {
+    "quote": "長野ポンプ株式会社 -質の高い消防車を生み出す、つくり手の技と心- ひと技ココロ",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "古い時代の消防車の写真を見ていると、日本人の技術のすごさを感じます",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "－長野ポンプは、現在、国内の全メーカーが採用している「電磁クラッチ式自動揚水装置」を昭和42年に日本で初めて開発されました",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本初の非常に画期的な発明でしたが、特許は取得せず広く一般に公開しました",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社には、NC旋盤ではない、昔ながらの旋盤を駆使するベテランの技術者もいますが、機械と人が一体となって精度を出す感覚は、日本人ならではではないでしょうか",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "－「日本人ならでは」を一歩進めて、「金沢ならでは」のものづくりについて、どうお考えですか",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "経歴 東京の防災関連メーカーを経て97年に長野ポンプ入社",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の消防車2021掲載記事",
+    "url": "https://jrescue.net/fire_engine/nakama-pump-r01/",
+    "pass": 3
+   },
+   {
+    "quote": "【動画】ロープレスキュー大会「GRIMP JAPAN 2026」",
+    "url": "https://jrescue.net/fire_engine/nakama-pump-r01/",
+    "pass": 3
+   },
+   {
+    "quote": "2025-01-31 第35回 長野ポンプ株式会社 - YouTube",
+    "url": "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "pass": 3
+   },
+   {
+    "quote": "2025-01-31 第35回 長野ポンプ株式会社",
+    "url": "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "pass": 3
+   },
+   {
+    "quote": "日本人が言いがちだけど、実は失礼な英語",
+    "url": "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "pass": 3
+   },
+   {
+    "quote": "現状日本人が乗れる唯一の「北朝鮮」行き夜行列車に乗ってみた",
+    "url": "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社 代表取締役 長野 幸浩さん",
+    "url": "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の会社情報・決算公告・子会社・関連会社 | 官報決算データベース",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の会社情報・決算公告・子会社・関連会社",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の商号または名称変更履歴",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の本店又は主たる事務所の所在地の変更情報",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "quote": "平成３０年７月１日石川県金沢市湊一丁目８６番地３カワセ株式会社（",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の企業情報・財務データ | FUMA（フーマ）",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社（製造業）の企業情報です",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "quote": "本店(登記)所在地 ：東京都港区高輪4丁目5番4号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "quote": "本店(登記)所在地 ：東京都江東区有明3丁目5番7号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "quote": "本店(登記)所在地 ：東京都足立区千住橋戸町23番地",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "quote": "本店(登記)所在地 ：東京都港区白金台5丁目17番2号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "quote": "本店(登記)所在地 ：東京都荒川区町屋2丁目2番6号",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "長野ポンプ株式会社 — 長野ポンプ 鉄からアルミへ～アルミ・プロファイル材の導入～ naganopump Watch on 鉄からアルミへ～アルミ・プロファイル材の導入～ 長野ポンプ 心臓部～高圧二段バランスタービンポンプ～ naganopump Watch on 心臓部～高圧二段バランスタービンポンプ～",
+    "url": "https://www.naganopump.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社 -質の高い消防車を生み出す、つくり手の技と心- ... — 人の命を救うことに、命をかける人たちのために －長野ポンプは、現在、国内の全メーカーが採用している「電磁クラッチ式自動揚水装置」を昭和42年に日本で初めて開発されました。 その経緯を教えてください。",
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス | 長野ポンプ株式会社 — 消防車両 水槽付き消防ポンプ自動車（CD-Ⅰ型・1,300L・ﾌｫｰﾑﾌﾟﾛ搭載） 化学消防ポンプ自動車（Ⅱ型・水1,500L、薬液500L） 化学消防ポンプ自動車（Ⅱ型・水3500L、薬液500L）",
+    "url": "https://www.naganopump.co.jp/products/",
+    "pass": 3
+   },
+   {
+    "quote": "消防ポンプ自動車CD-I型 中間市消防本部 | 消防・レスキューの専門サ... — Nov 23, 2025 · 日野・デュトロ3t級シャーシをベースに、長野ポンプが艤装を担当した。 長野ポンプ製ポンプ車が九州に配備されるのは珍しく、前年度の長崎市消防局に続く導入例となった。",
+    "url": "https://jrescue.net/fire_engine/nakama-pump-r01/",
+    "pass": 3
+   },
+   {
+    "quote": "ALPASで山積する課題を解決！水槽付消防ポンプ自動車Ⅰ-A型 成田市消防... — May 6, 2024 · これらの問題を解決したのが、長野ポンプのALPASシステムだった。 オールアルミフレームのため資機材庫レイアウトの自由度が高く、1500L水槽を搭載しながら大量のホースを積載し、コンパクトな車両に仕上がった。",
+    "url": "https://jrescue.net/fire_engine/narita-ponpu-h30/",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社 — プライバシーポリシー お問い合わせ 長野ポンプ株式会社 本社／石川県金沢市浅野本町ロ145番地 TEL 076-252-4336 FAX 076-252-4335 © 2020 naganopump,inc.",
+    "url": "https://www.naganopump.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "OVERVIEW - 会社概要 |長野ポンプ株式会社事業所一覧 | 長野ポンプ株式会社製品・サービス | 長野ポンプ株式会社ごあいさつ | 長野ポンプ株式会社製品・サービス検索結果 | 長野ポンプ株式会社お問い合わせ | 長野ポンプ株式会社 — プライバシーポリシー お問い合わせ 長野ポンプ株式会社 本社／石川県金沢市浅野本町ロ145番地 TEL 076-252-4336 FAX 076-252-4335 © 2020 naganopump,inc. 長野ポンプ株式会社は消防車の製造・販売を行う会社です。すべての消防車を フルオーダーシステムで製作しています。 消防車両 水槽付き消防ポンプ自動車（CD-Ⅰ型・1,300L・ﾌｫｰﾑﾌﾟﾛ搭載） 化学消防ポンプ自動車（Ⅱ型・水1,500L、薬液500L） 化学消防ポンプ自動車（Ⅱ型・水3500L、薬液500L） 初代長野三郎は何を想い、長野ポ",
+    "url": "https://www.naganopump.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "事業所一覧 | 長野ポンプ株式会社 — 長野ポンプ株式会社は消防車の製造・販売を行う会社です。すべての消防車を フルオーダーシステムで製作しています。",
+    "url": "https://www.naganopump.co.jp/company/office/",
+    "pass": 3
+   },
+   {
+    "quote": "ごあいさつ | 長野ポンプ株式会社 — 初代長野三郎は何を想い、長野ポンプを創業したのでしょうか。 八十余年の時が過ぎ去った今では、連綿と受け継がれてきたものづくりの哲学と、彼が残した言葉から推察するしかありません。 『人の命を救うために自分の命を懸ける人たちのために』",
+    "url": "https://www.naganopump.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "製品・サービス検索結果 | 長野ポンプ株式会社 — プライバシーポリシー お問い合わせ 長野ポンプ株式会社 本社／石川県金沢市浅野本町ロ145番地 TEL 076-252-4336 FAX 076-252-4335 © 2020 naganopump,inc.",
+    "url": "https://www.naganopump.co.jp/products-search-result/",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社 — Watch on ALPAS～アルパス・スーパー・ストラクチャー～ 長野ポンプ 鉄からアルミへ～アルミ・プロファイル材の導入～ naganopump Watch on 鉄からアルミへ～アルミ・プロファイル材の導入～ 長野ポンプ 心臓部～高圧二段バランスタービンポンプ～ naganopump",
+    "url": "https://www.naganopump.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2025-01-31 第35回 長野ポンプ株式会社 - YouTube — Jan 31, 2025 · 長野ポンプ株式会社 代表取締役 長野 幸浩さん国内初の軽量消防車を開発し、県の消防学校に寄贈した実績もあります。「人の命を救うために ...",
+    "url": "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の会社情報・決算公告・子会社・関連会社 | 官報決... — Jul 6, 2026 · 長野ポンプ株式会社の会社情報を掲載しています。 最新の2017年4月期決算は純利益4109万1000円、利益剰余金1億296万円、総資産11億3378万1000円です。 社会保険被保険者数は82人です。 長野ポンプ株式会社の子会社・関連会社1社の情報も掲載しています。",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の会社概要｜製造業・従業員71名・法人番号2220001... — 長野ポンプ株式会社（法人番号2220001004793）、本店所在地は石川県金沢市、業種は製造業、公式サイトはnaganopump.co.jp、政府調達2件（gBizINFO）。 国税庁・経済産業省の公開データと公式サイトの記載を根拠に掲載。",
+    "url": "https://houjin.navi-index.com/companies/2220001004793",
+    "pass": 3
+   },
+   {
+    "quote": "OVERVIEW - 会社概要 |長野ポンプ株式会社長野ポンプ株式会社 - 機械業界の会社の企業情報 | BaseconnectEarnings Release - datocms-assets.com長野ポンプ株式会社の企業情報・財務データ | FUMA（フーマ）長野ポンプ株式会社の企業情報・会社概要(石川県金沢市) | プルミアム — プライバシーポリシー お問い合わせ 長野ポンプ株式会社 本社／石川県金沢市浅野本町ロ145番地 TEL 076-252-4336 FAX 076-252-4335 © 2020 naganopump,inc. ポンプ関連製品の提供およびポンプ技術の専門性を有する事業を展開する。 ポンプの設計、製造、販売、および関連するメンテナンスサービスを手掛ける。 業界における技術的専門性を基盤に、多様なポンプ製品の供給を行う。 Our commercial perf",
+    "url": "https://www.naganopump.co.jp/company/overview/",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の企業情報・財務データ | FUMA（フーマ） — 長野ポンプ（ながのポンプ、英名：naganopump,inc.）は、1934年設立のはん用機械器具製造業の企業である。 水槽付消防ポンプ自動車や、AED・救急画像伝送システム・救急資機材などの製造販売を行う。",
+    "url": "https://fumadata.com/search/detail/2080843",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の企業情報・会社概要(石川県金沢市) | プルミアム — 長野ポンプ株式会社（法人番号：2220001004793）は、石川県金沢市に所在します。 業種情報では「製造業」に分類されています。 代表者は長野 幸 浩、設立・創業は1959年7月7日、資本金は2,700万円。",
+    "url": "https://prumium.jp/companies/2220001004793",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "長野ポンプ株式会社の会社情報・決算公告・子会社・関連会社 | 官報決算データベース",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ株式会社の会社情報・決算公告・子会社・関連会社",
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "なぜここに 驚く場所 古墳あり 横にあるのは 水に関して｜南河内ニュ... Aug 20, 2026 · 長野ポンプ場敷地内にひっそりある大日寺古墳はいつ頃の遺跡？ 南河内地域で古墳といえば、世界遺産のある羽曳野や隣接する富田林を連想するかもしれません。 しかし、河内長野にも数は少なめです www.okukawachi.biz #今日の短歌 #小説 #夏の1コマ #散歩日記",
+    "url": "https://note.com/minamikawachi/n/nfa2d7954cb9b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SHARK on X: \"~安達タンク1~ 安達地方広域行政組合消防本部 北消防署 ... ~安達タンク1~ 安達地方広域行政組合消防本部 北消防署 安達タンク1 令和5年度に更新された車両で、艤装は長野ポンプとなっています！ 安達のAをシャッターデザインに取り入れ、シンプルながらかっこよく仕上がっています😊 #安達地方広域行政組合消防本部",
+    "url": "https://x.com/KMFD119/status/2117761239275409849",
+    "pass": 3
+   },
+   {
+    "quote": "長野市消防局 鶴賀消防署若槻分署 ポンプ車 導入年度：2025年 艤装：... 導入年度：2025年 艤装：長野ポンプ 運用隊：若槻消防隊 26年春に配備となりました。 日野レンジャーからサイズダウンでの更新ですが水槽は前任同様1500リットルとなります。 昨年度導入の中央署の車両とほぼ同じ仕様ですが前面にメッキが入っております。",
+    "url": "https://x.com/NaganoCityFDFan/status/2058479116178116783",
+    "pass": 3
+   },
+   {
+    "quote": "長野市消防局中央消防署安茂里分署 安茂里2 この車両は令和5年に配備... Ora (@ora63201726). 118 likes. 長野市消防局中央消防署安茂里分署 安茂里2 この車両は令和5年に配備された長野ポンプ艤装のCD−I型ポンプ車です。 1500Lの水槽やホースカーを装備しています。 ALPASを採用しているためCD−I型に多くの水を積むことができます。",
+    "url": "https://x.com/ora63201726/status/1841409620818137273",
+    "pass": 3
+   },
+   {
+    "quote": "消防車両24時 on X: \"行田市消防本部 行田市消防署 行田タンク1（大型... 行田市消防本部 行田市消防署 行田タンク1（大型水槽付消防ポンプ自動車Ⅰ-A型） 5000Lの水を積載している車両。 平成21年度配備。艤装は長野ポンプ",
+    "url": "https://x.com/DXZE119syoubou/status/1945028463217242516",
+    "pass": 3
+   },
+   {
+    "quote": "めんだこ on X: \"中間市消防本部 中間市消防署 水槽付きポンプ車\"消防... Apr 1, 2026 · 中間市消防本部 中間市消防署 水槽付きポンプ車\"消防中間1\" 令和7年に配備されたタンク車。 艤装は長野ポンプとなっています。 県内初の現行フォワードを採用し、 水2500㍑に加えFORM PROを搭載。 昨年5月納車も運用開始は年明け後。",
+    "url": "https://x.com/FHR9002/status/2039176069593645135",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "#消防士 #長野ポンプ #消防団 #消防車 #消防 #防災 | 長野ポンプ 石川... Sep 10, 2025 · 長野ポンプ🚒石川県の消防車メーカー ReelsSep 10, 2025 194 194 Last viewed on: Apr 21, 2026",
+    "url": "https://www.facebook.com/reel/1299464091658034/",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ 石川県の消防車メーカー - Facebook Feb 23, 2024 · 長野ポンプ製電動ホースレイヤー #防災 #消防車 #消防士 #消防団 #長野ポンプ",
+    "url": "https://www.facebook.com/17841457003702612/videos/786319113535895/",
+    "pass": 3
+   },
+   {
+    "quote": "長野ポンプ 石川県の消防車メーカー - Facebook Sep 7, 2025 · 長野ポンプ🚒石川県の消防車メーカー ReelsSep 7, 2025 199 199 Last viewed on: Apr 13, 2026",
+    "url": "https://www.facebook.com/reel/728747910195433/",
+    "pass": 3
+   },
+   {
+    "quote": "#長野ポンプ #消防士 #消防団 #消防車 #防災 #操法大会 | 長野ポンプ ... Jul 30, 2025 · #長野ポンプ #消防士 #消防団 #消防車 #防災 #操法大会",
+    "url": "https://www.facebook.com/reel/1002014311867270/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.naganopump.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naganopump.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naganopump.co.jp/company/overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naganopump.co.jp/company/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naganopump.co.jp/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.naganopump.co.jp/company/concept/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jrescue.net/fire_engine/nakama-pump-r01/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2000425704/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intermedia.com/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipvanish.com/reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crn.com/partner-program-guide/ppg2025",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/fbaae/5854",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://houjin.navi-index.com/companies/2220001004793",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://fumadata.com/search/detail/2080843",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/minamikawachi/n/nfa2d7954cb9b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/KMFD119/status/2117761239275409849",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/NaganoCityFDFan/status/2058479116178116783",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ora63201726/status/1841409620818137273",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/DXZE119syoubou/status/1945028463217242516",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/reel/1299464091658034/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/17841457003702612/videos/786319113535895/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/reel/728747910195433/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/reel/1002014311867270/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FHR9002/status/2039176069593645135",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "長野ポンプ",
+   "results": [
+    "https://www.naganopump.co.jp/",
+    "https://www.naganopump.co.jp/company/office/",
+    "https://www.instagram.com/naganopump/",
+    "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "https://www.kensetumap.com/company/532312/profile.php",
+    "https://www.youtube.com/@naganopump5679",
+    "https://nihon-after.sakura.ne.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長野ポンプ 日本 導入",
+   "results": [
+    "https://www.naganopump.co.jp/",
+    "https://www.bp-musashi.jp/hitowazakokoro/v03_naganopump.html",
+    "https://www.naganopump.co.jp/products/",
+    "https://jrescue.net/fire_engine/nakama-pump-r01/",
+    "https://jrescue.net/fire_engine/narita-ponpu-h30/",
+    "https://monoist.itmedia.co.jp/mn/articles/2609/01/news017.html",
+    "https://www.pref.ishikawa.lg.jp/movie/page/0954.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長野ポンプ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "長野ポンプ Japan",
+   "results": [
+    "https://www.naganopump.co.jp/",
+    "https://www.naganopump.co.jp/company/overview/",
+    "https://www.naganopump.co.jp/company/office/",
+    "https://www.naganopump.co.jp/company/",
+    "https://www.naganopump.co.jp/products-search-result/",
+    "https://www.naganopump.co.jp/contact/",
+    "https://www.naganopump.co.jp/products/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長野ポンプ manufacturing customer case study",
+   "results": [
+    "https://www.naganopump.co.jp/",
+    "https://www.naganopump.co.jp/company/",
+    "https://www.youtube.com/watch?v=24QUATZ16o4",
+    "https://mono.ipros.com/en/product/detail/2000425704/",
+    "https://pr.mono.ipros.com/en/nagano-aichi/product/detail/2000519098/",
+    "https://www.malhaty.com/en/result.html",
+    "https://www2.jica.go.jp/ja/priv_sme_partner/document/1497/Nz221-012_report.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長野ポンプ white label OR reseller OR partner program",
+   "results": [
+    "https://www.intermedia.com/resellers",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.ipvanish.com/reseller/",
+    "https://www.crn.com/partner-program-guide/ppg2025",
+    "https://www.oracle.com/partner/",
+    "https://www.godaddy.com/reseller-program",
+    "https://cloud.google.com/find-a-partner/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長野ポンプ founded funding employees revenue",
+   "results": [
+    "https://catr.jp/companies/fbaae/5854",
+    "https://houjin.navi-index.com/companies/2220001004793",
+    "https://www.naganopump.co.jp/company/overview/",
+    "https://fumadata.com/search/detail/2080843",
+    "https://prumium.jp/companies/2220001004793",
+    "https://baseconnect.in/companies/bb61ad70-6448-4549-b2d1-2833266dbdb8",
+    "https://www.datocms-assets.com/178475/1794424929-9m26-alvotech-earnings-release_final.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 長野ポンプ",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/minamikawachi/n/nfa2d7954cb9b",
+    "https://note.com/calm_willet803/n/n76ec2c0688b8",
+    "https://note.com/okamoto_kaori/n/n65e7c872ab39",
+    "https://note.com/mantyo/n/nc6d4f9627976",
+    "https://note.com/okamoto_kaori/n/n60191a1f834d",
+    "https://note.com/nagayamamusik/n/n84c0393b8931"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 長野ポンプ",
+   "results": [
+    "https://x.com/KMFD119/status/2117761239275409849",
+    "https://x.com/NaganoCityFDFan/status/2058479116178116783",
+    "https://x.com/ora63201726/status/1841409620818137273",
+    "https://x.com/DXZE119syoubou/status/1945028463217242516",
+    "https://x.com/nagano_city/status/2069223924513251580",
+    "https://x.com/matsuihideo2626/status/2068542728791871570",
+    "https://x.com/NaganoCityFDFan/status/1910634844729782414"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 長野ポンプ",
+   "results": [
+    "https://jp.linkedin.com/in/宏司-真柄-0a268b2a6",
+    "https://jp.linkedin.com/in/真宙-大谷-7256b4203",
+    "https://www.linkedin.com/in/danielvykhopen",
+    "https://ro.linkedin.com/in/madalina-feraru/en",
+    "https://uk.linkedin.com/in/katarina-strupinska-89b3a7b",
+    "https://www.linkedin.com/jobs/diane-nanatsu-no-taizai-jobs",
+    "https://ca.linkedin.com/in/thalat-monajemi-a85514409"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 長野ポンプ",
+   "results": [
+    "https://www.facebook.com/reel/1299464091658034/",
+    "https://www.facebook.com/17841457003702612/videos/786319113535895/",
+    "https://www.facebook.com/reel/728747910195433/",
+    "https://www.facebook.com/reel/1002014311867270/",
+    "https://www.facebook.com/HR586.Emergency/photos/長野ポンプ株式会社-nagano-fire-engine-co-ltd消防ポンプ自動車-pump-truck-/865996526925915/",
+    "https://www.facebook.com/119nagano/",
+    "https://www.facebook.com/jrescue.ikaros/posts/jレスキュー11月号は明日発売特集はポンプ機関運用のための水力学と消火戦術長野ポンプの社長が機関員に向けて提唱する心得八箇条に落とし込まれたポンプ機関運用術は新/1100624235398927/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長野ポンプ note 社長",
+   "results": [
+    "https://www.naganopump.co.jp/company/overview/",
+    "https://www.naganopump.co.jp/company/",
+    "https://www.kensetumap.com/company/532312/profile.php",
+    "https://www.kensetumap.com/company/35957/profile.php",
+    "https://houjin.jp/c/2220001004793",
+    "https://sakuranote.net/sponsor/naganopump/",
+    "https://www.yomiuri.co.jp/local/hokuriku/feature/CO041011/20230516-OYTAT50013/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "長野ポンプ X 投稿",
+   "results": [
+    "https://www.naganopump.co.jp/",
+    "https://www.instagram.com/naganopump/",
+    "https://www.instagram.com/reel/DaATLkfJTYl/",
+    "https://x.com/FHR9002/status/2039176069593645135",
+    "https://x.com/KMFD119/status/2117761239275409849",
+    "https://x.com/k0noka/status/2127724499294650748",
+    "https://x.com/nagapong/status/2128088019349737844"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）"
+ }
+}

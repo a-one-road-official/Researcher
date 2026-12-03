@@ -1,0 +1,257 @@
+{
+ "name": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:22:19.748192+00:00",
+ "official_url": "https://www.bmtmakina.com.tr",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "連絡先": [
+   {
+    "quote": "info@bmtmakina.com.tr",
+    "url": "https://www.bmtmakina.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "info@bmtmakina.com.tr",
+    "url": "https://www.bmtmakina.com.tr/500.aspx?aspxerrorpath=/Temsilcilik-Urunler.aspx",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.bmtmakina.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bmtmakina.com.tr/500.aspx?aspxerrorpath=/Temsilcilik-Urunler.aspx",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bmtmakina.com.tr/500.aspx?aspxerrorpath=/Temsilcilik-Urunler.aspx",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bmt-makina-ltd-şti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.nbd.ltd/trader/info/NBDX1H139607341",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/bmt-makina-ltd-şti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.marketinsidedata.com/en/company/bmt-makina-ekipmanlari/838f2770c1a65811d584dbc3b3bf1946",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/mfASoocezg8",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://www.linkedin.com/company/bmt-makina-ltd-şti",
+    "https://www.bmtmakina.com.tr/",
+    "https://en.nbd.ltd/trader/info/NBDX1H139607341",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/exhibitor-list/bmt-makina-ekipmanlari-danismanlik-ltd-sti-145253-3162",
+    "https://www.dnb.com/business-directory/company-profiles.bmt_makina_ekipmanlari_danismanlik_limited_sirketi.da4af4dbf34c3901862738d084e837d2.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. Japan",
+   "results": [
+    "https://www.bmtmakina.com.tr/",
+    "https://www.bmtmakina.com.tr/detay/hakkimizda/",
+    "https://www.linkedin.com/company/bmt-makina-ltd-şti",
+    "https://www.marketinsidedata.com/en/company/bmt-makina-ekipmanlari/838f2770c1a65811d584dbc3b3bf1946",
+    "https://bmmakina.com.tr/",
+    "https://www.maktekfuari.com/brand/bmt-makina-ekipmanlari-danismanlik-ltd-sti",
+    "https://www.maktekfuari.com/en/exhibitor-list/bmt-makina-ekipmanlari-danismanlik-ltd-sti-145253-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/draft_hakkutsu/n/nea427958d703",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/tiyu/n/nf9fff74208ab"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ.",
+   "results": [
+    "https://x.com/BMTMicro",
+    "https://x.com/BMT_Medical",
+    "https://x.com/ICM_Makina_LTD",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/AriA1exander/status/2127799193402282492",
+    "https://x.com/jcohenap/status/2127488579702288423"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ.",
+   "results": [
+    "https://www.linkedin.com/company/bmt-makina-ltd-şti",
+    "https://tr.linkedin.com/company/bmt-makina",
+    "https://www.linkedin.com/company/bmk-aritma-ekpmanlari-i̇nş-mak-san-ve-ti̇c-ltd-şti̇/",
+    "https://tr.linkedin.com/company/bmt-grup",
+    "https://www.linkedin.com/company/dmt-makina-ltd-şti",
+    "https://www.linkedin.com/company/b-m-t-otomasyon-makine-san-tic-ltd-sti",
+    "https://tr.linkedin.com/in/erkan-erdoğan-9a6017138"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ.",
+   "results": [
+    "https://www.facebook.com/BMTGlobal/",
+    "https://www.facebook.com/ugur.cuma.1/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/Bmtsan-Makina-teknoloji-563845217045897/",
+    "https://www.facebook.com/BMT-5-Makina-Mühendislik-307735819423880/",
+    "https://www.facebook.com/bmt.medikal/posts/biyomedikal-teknolojileri-yogunbakim-ve-ameliyathane-ekipmanlari/2194162387339973/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. note 社長",
+   "results": [
+    "https://www.bmtmakina.com.tr/",
+    "https://www.bmtmakina.com.tr/detay/hakkimizda/",
+    "https://www.linkedin.com/company/bmt-makina-ltd-şti",
+    "https://www.maktekfuari.com/en/exhibitor-list/bmt-makina-ekipmanlari-danismanlik-ltd-sti-145253-3162",
+    "https://bmmakina.com.tr/",
+    "https://www.endustri.io/firma/bmt-makina-ekipmanlari-danismanlik/",
+    "https://www.marketinsidedata.com/en/company/bmt-makina-ekipmanlari/838f2770c1a65811d584dbc3b3bf1946"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "BMT MAKİNA EKİPMANLARI DANIŞMANLIK LTD ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部9頁・検索12回）"
+ }
+}

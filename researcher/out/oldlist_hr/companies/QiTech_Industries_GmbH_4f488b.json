@@ -1,0 +1,408 @@
+{
+ "name": "QiTech Industries GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜Metal AM｜未接触",
+ "researched_at": "2026-12-03T22:48:44.086225+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "QiTech Industries GmbH, Darmstadt, Germany - North Data — QiTech Industries GmbH, Darmstadt, Germany, District Court of Darmstadt HRB 106709: Network, Financial information",
+    "url": "https://www.northdata.com/QiTech+Industries+GmbH,+Darmstadt/HRB+106709",
+    "pass": 3
+   },
+   {
+    "quote": "QiTech Industries GmbH, Darmstadt - North Data — QiTech Industries GmbH, Darmstadt, Amtsgericht Darmstadt HRB 106709: Netzwerk, Wirtschaftsinfos Die Informationen dieser Seite wurden durch Analyse öffentlicher Quellen mittels eines voll-automatischen Algorithmus erstellt, und können teils oder weitgehend fehlerbehaftet sein.",
+    "url": "https://www.northdata.de/QiTech+Industries+GmbH,+Darmstadt/HRB+106709",
+    "pass": 3
+   },
+   {
+    "quote": "QITECH - Startuprad.io — The business is publicly associated with two Darmstadt-registered GmbHs, QiTech Industries GmbH and QiTech GmbH, reflecting a reported split between machine manufacturing and filament sales.",
+    "url": "https://www.startuprad.io/entities/qitech",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Christoph Eisenach – Co-Founder QiTech Industries ...QITEC GmbH | LinkedInQI Tech | LinkedInOlusegun Oruame - Facilitator @ Qitech; @ Knowhow Media ...QITECH - LinkedIn Co-Founder QiTech Industries & Webdesigner - StartUp Teens Winner 2020 · Berufserfahrung: QiTech GmbH · Ausbildung: Hochschule Mainz - University of Applied Sciences · Standort: Oppenheim · 69 Kontakte auf LinkedIn. Sehen Sie sich ",
+    "url": "https://de.linkedin.com/in/christoph-eisenach-a48735222",
+    "pass": 3
+   },
+   {
+    "quote": "Noel Lieder – Co-Founder @ QiTech Industries | LinkedInFilamentExtruder, Winder & Machine Control | QiTechNoel Lieder, DARMSTADT - Manager-Profil | CompanyHouseAbout QiTech - Get to know our teamÜber QiTech - Lerne unser Team kennenQiTech, Technology company - 2026 Company Profile, Team | The ...QiTech – Software & Engineering | LinkedIn Co-Founder @ QiTech Industries · Berufserfahrung: STARTUP TE",
+    "url": "https://de.linkedin.com/in/noel-lieder-a52532221",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://en.qitech.de/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qitech.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qitech.de/news",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github.com/qitechgmbh/control",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/QiTech+Industries+GmbH,+Darmstadt/HRB+106709",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.de/QiTech+Industries+GmbH,+Darmstadt/HRB+106709",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qitech.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.de/QiTech+GmbH,+Darmstadt/HRB+107434",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qitech.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tools.growbotics.ai/ja/brand/qitech",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.qitech.de/team",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.implisense.com/en/companies/qitech-gmbh-darmstadt--DESTUBO3YO47",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.qitech.de/news/unsere-arbeit-als-qitech-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.qitech.de/news/unsere-arbeit-als-qitech-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.baytechconsulting.com/case-study/quest-industries-erp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/560375-56",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/483567-13",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/qi-tech/financials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/qitech-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/christoph-eisenach-a48735222",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/noel-lieder-a52532221",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "QiTech Industries GmbH 日本 導入",
+   "results": [
+    "https://en.qitech.de/news",
+    "https://www.qitech.de/",
+    "https://www.qitech.de/news",
+    "https://github.com/qitechgmbh/control",
+    "https://en.qitech.de/",
+    "https://www.ethercat.org/jp/members/members_4AF9DA219D364BDDB238547AE69698A2.htm",
+    "https://socialsolution.omron.com/field-engineering/case/fa02.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QiTech Industries GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.northdata.com/QiTech+Industries+GmbH,+Darmstadt/HRB+106709",
+    "https://www.northdata.de/QiTech+Industries+GmbH,+Darmstadt/HRB+106709",
+    "https://www.qitech.de/",
+    "https://www.northdata.de/QiTech+GmbH,+Darmstadt/HRB+107434",
+    "https://en.qitech.de/",
+    "https://www.ampulse.online/company/qitech-industries-gmbh",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QiTech Industries GmbH Japan",
+   "results": [
+    "https://www.qitech.de/",
+    "https://tools.growbotics.ai/ja/brand/qitech",
+    "https://en.qitech.de/team",
+    "https://app.implisense.com/en/companies/qitech-gmbh-darmstadt--DESTUBO3YO47",
+    "https://www.startuprad.io/entities/qitech",
+    "https://www.linkedin.com/company/qitechde",
+    "https://en.qitech.de/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QiTech Industries GmbH manufacturing customer case study",
+   "results": [
+    "https://en.qitech.de/news/unsere-arbeit-als-qitech-industries",
+    "https://www.qitech.de/news/unsere-arbeit-als-qitech-industries",
+    "https://www.baytechconsulting.com/case-study/quest-industries-erp",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.linkedin.com/company/qitechde",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://en.qitech.de/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QiTech Industries GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.appspace.com/resellers-alliances/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QiTech Industries GmbH founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/560375-56",
+    "https://pitchbook.com/profiles/company/483567-13",
+    "https://www.cbinsights.com/company/qi-tech/financials",
+    "https://www.crunchbase.com/organization/qitech-gmbh",
+    "https://www.crunchbase.com/organization/qitech",
+    "https://www.thecompanycheck.com/company/b/qitech/a77dd4b27cb9403d9",
+    "https://growjo.com/company/QI_Tech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com QiTech Industries GmbH",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/topic/language_learning",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/draft_candidate/m/mc6ed818cf2b4",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com QiTech Industries GmbH",
+   "results": [
+    "https://x.com/QitechIn",
+    "https://x.com/qitechca",
+    "https://x.com/",
+    "https://x.com/humilliatedTina",
+    "https://x.com/hiscoraline/status/2117883148188909857",
+    "https://x.com/CBHeresy/status/2116747378128503093",
+    "https://x.com/Didiss_15/status/2105919191639380435"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com QiTech Industries GmbH",
+   "results": [
+    "https://www.linkedin.com/company/qitechnologies/",
+    "https://www.linkedin.com/company/qitechde",
+    "https://de.linkedin.com/in/christoph-eisenach-a48735222",
+    "https://de.linkedin.com/company/qitec-gmbh",
+    "https://br.linkedin.com/company/qi-tech",
+    "https://ng.linkedin.com/in/segunoruame",
+    "https://www.linkedin.com/company/qitech"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com QiTech Industries GmbH",
+   "results": [
+    "https://www.facebook.com/qitech.de/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/qitechca/",
+    "https://www.facebook.com/QiTech.in/",
+    "https://www.facebook.com/qitechsarl/",
+    "https://www.facebook.com/QiTech.Industries/",
+    "https://www.facebook.com/qitech.de/videos/die-entwicklung-von-unserer-plastikschmelze-extruderdie-erste-version-noch-mit-d/1708340526033375/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QiTech Industries GmbH note 社長",
+   "results": [
+    "https://de.linkedin.com/in/noel-lieder-a52532221",
+    "https://en.qitech.de/team",
+    "https://www.qitech.de/team",
+    "https://www.thecompanycheck.com/company/b/qitech/a77dd4b27cb9403d9",
+    "https://www.linkedin.com/company/qitechde",
+    "https://en.qitech.de/",
+    "https://www.companyhouse.de/p/Noel-Lieder-UDh-nZj_pI2gchFIIRueKXEQTH8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "QiTech Industries GmbH X 投稿",
+   "results": [
+    "https://www.qitech.de/",
+    "https://github.com/qitechgmbh/control",
+    "https://github.com/QiTechGmbH/",
+    "https://www.qitech.de/news",
+    "https://en.qitech.de/",
+    "https://www.youtube.com/@qitechde",
+    "https://en.qitech.de/how-to"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部26頁・検索12回）"
+ }
+}

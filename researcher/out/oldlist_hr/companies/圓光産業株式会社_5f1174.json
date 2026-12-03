@@ -1,0 +1,956 @@
+{
+ "name": "圓光産業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:45:24.451337+00:00",
+ "official_url": "https://enko.co.jp/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：昭和37年8月",
+    "url": "https://enko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1962年８月",
+    "url": "https://www.careermap.jp/corporations/107374",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "【本社・工場・給油部】尾道市因島重井町474-25 【第二工場】尾道市因島中庄町4951-2",
+    "url": "https://enko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "〒722-2102  広島県尾道市因島重井町474-25",
+    "url": "https://www.careermap.jp/corporations/107374",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員",
+    "value": "89名",
+    "url": "https://enko.co.jp/company/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "91人 (（2025年5月期）)",
+    "url": "https://www.careermap.jp/corporations/107374",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "・西日本最大級の大型めっき設備、総敷地面積１４，０００平方メートルの大型ストックヤード、６００社の顧客との関係性、併せ持つ強みを活かして、大型鋼構造物のモノづくり～表面処理の一括対応が可能です",
+    "url": "https://mono.ipros.com/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業株式会社は、溶融亜鉛めっき加工やリン酸亜鉛被膜を行っている",
+    "url": "https://mono.ipros.com/company/detail/2059651/category/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業株式会社（広島県尾道市） 概要 - 企業情報",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業株式会社の求人情報・採用情報を検索",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "求職活動を公的にサポートしてくれる窓口として、正社員、アルバイト、派遣社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、勤務地、賃金、職種などの条件を指定して検索できます",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業株式会社の法人番号が指定されたのは2015年（平成27年）10月5日、法人データが国税庁で更新されたのは2019年（令和元年）9月18日です",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "(圓光産業株式会社) is a joint-stock company (kabushiki gaisha) with its head office in Onomichi, Hiroshima Prefecture, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業株式会社 | 専門学校の就活No.1サイト キャリアマップ",
+    "url": "https://www.careermap.jp/corporations/107374",
+    "pass": 3
+   },
+   {
+    "quote": "■Eastern Golf Practice Range (Tokyo)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "- Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Our technology is also used in the Tokyo Skytree and the National Stadium!",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "- Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "圓光産業 — 圓光産業株式会社 めっきの未来を動かす仕事。 ENKOの新しい未来を創ってゆける仲間を待っています。",
+    "url": "https://enko.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 | 圓光産業 - enko.co.jp — 圓光産業 ENKO INDUSTRY 当社は、お客様の立場に立って何事もスピーディーに対応し、 安全で健全で安心出来うる製品を提供し、 品質システム（PDCA）でお客様に満足させる製品作りを継続的に実行します。",
+    "url": "https://enko.co.jp/course/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 | 企業情報 | イプロスものづくり八光産業株式会社 (ヤコウサンギョウ カブシキガイシャ)永光産業株式会社圓光産業の製品・サービス一覧｜イプロスものづくり — Sep 4, 2021 · 圓光産業の企業情報や製品・サービス、関連カタログをご紹介。 スカイツリー、国立競技場にもわが社の技術が！ イプロスものづくりでは、製造・加工受託など製造業向けの情報を多数掲載。 Dec 4, 2026 · オーバーホール業務 アングルバルブ インラインバルブ 手動/圧空のベローズバルブ (L型・Y型) 各種 導入機構 ・各種回転導入機 ・トランスファーロッド ・X-Yステージ 非接触式回転機構 「マグトラン」 非接触、長寿命を応用した 回転機構 兵庫県加古川市にある永光産業株式会社は、海外20ヶ国以上の納入実績もある、産業用機械の設計・製造事業を担う企業です。ニーズに合わせたファクトリーオート",
+    "url": "https://mono.ipros.com/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業の製品・サービス一覧｜イプロスものづくり — Sep 4, 2021 · 圓光産業株式会社は、溶融亜鉛めっき加工やリン酸亜鉛被膜を行っている 会社です。 当社では、大型溶融炉によって圧倒的な生産量と安心の量産体制を整備。 また、天候に左右されず仕上げ作業や仕分け作業が可能な屋内工場も 完備しております。",
+    "url": "https://mono.ipros.com/company/detail/2059651/category/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 株式会社 | 公益財団法人 日本適合性認定協会 (JAB) — Aug 21, 2003 · JABについて 日本適合性認定協会とは 適合性評価と認定 国際相互承認の価値 JAB認定と社会とのかかわり JABに認定された適合性評価機関検索 認定の決定に関する報告 新たに認定された (サブスキームの拡大含む) 適合性評価機関 認定一時停止となった適合性評価機関",
+    "url": "https://www.jab.or.jp/compatible_organizations/106643",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 圓光産業八光産業株式会社 (ヤコウサンギョウ カブシキガイシャ)永光産業株式会社圓光産業株式会社（広島県尾道市） 概要 - 企業情報圓光産業株式会社 | 専門学校の就活No.1サイト キャリアマップ圓光産業の企業概要・売上・業績など｜Yahoo!しごとカタログ — 圓光産業株式会社 〒722-2102 広島県尾道市因島重井町474-25 Dec 4, 2026 · 【営業時間】平日 9：00～17:30 SEMICON JAPAN 2026 八光産業株式会社 〒108-0073 東京都港区三田2-7-23デリス三田2F TEL：03-3456-2577 FAX：03-3453-8997 兵庫県加古川市にある永光産業株式会社は、海外20ヶ国以上の納入実績もある、産業用機械の設計・製造事業を担う企業です。ニーズに合わせたファクトリーオートメーション（FA）の実現やロボットシステム",
+    "url": "https://enko.co.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業株式会社（広島県尾道市） 概要 - 企業情報 — Oct 5, 2015 · 概要 圓光産業株式会社 （エンコウサンギョウ）は広島県尾道市の企業です。 法人番号は1240001037850、住所は広島県尾道市因島重井町474番地の25です。 業種（大分類）は「製造業」に分類されます。",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業株式会社 | 専門学校の就活No.1サイト キャリアマップ — 会社情報 社名・店名 圓光産業株式会社 フリガナ / エンコウサンギョウ 本社所在地 〒722-2102 広島県尾道市因島重井町474-25 本社へのアクセス 山陽本線 尾道駅から乗用車で25分。",
+    "url": "https://www.careermap.jp/corporations/107374",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業の企業概要・売上・業績など｜Yahoo!しごとカタログ — 圓光産業株式会社の企業概要を掲載。 就職・転職に役立つ圓光産業株式会社の事業や業績の情報やチャートをリサーチでき、 企業分析や採用の調査としてご活用いただけます。",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2000344375/information/",
+    "pass": 3
+   },
+   {
+    "quote": "Yuan Guang Industrial Co., Ltd. Business Introduction 圓光産業 ..... — - Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 | Company information | IPROS GMS — - Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 | Company information | IPROS GMS — Introducing 圓光産業's corporate information, products and services, and related catalogs. Our technology is also used in the Tokyo Skytree and the National Stadium! IPROS GMS features extensive information for the manufacturing industry, including Manufacturing and processing contract.",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 | 企業情報 | イプロス — 圓光産業の企業情報や製品・サービス、関連カタログをご紹介。 スカイツリー、国立競技場にもわが社の技術が！ イプロスでは、建材・資材・什器メーカーなBtoB向けの情報を多数掲載。",
+    "url": "https://www.ipros.com/company/detail/2059651/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "(圓光産業株式会社) is a joint-stock company (kabushiki gaisha) with its head office in Onomichi, Hiroshima Prefecture, Japan.",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "can be verified through the Online Registry Information Provision Service",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "We are not responsible for the availability of third-party websites or their contents.",
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "pass": 3
+   },
+   {
+    "quote": "Yuan Guang Industrial Co., Ltd. Business Introduction 圓光産業 | IPROS GMS",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and production support",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass and clay products",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Petroleum and coal products",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Leave the molten zinc plating and zinc phosphate coating processing to us!",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "We have established an overwhelming production capacity and a reliable mass production system with our large melting furnace.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Inquire About This Product",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "■JA Onomichi General Hospital Relocation and New Construction Project (Onomichi City)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "■Fukuyama Medical Association Multi-story Parking Garage Construction Project (Fukuyama City)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "■(Tentative Name) Kamiyacho Redevelopment Project New Construction (Hiroshima City)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "■Hiroshima Legal Affairs Bureau Comprehensive Construction Project (Hiroshima City)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "■Eastern Golf Practice Range (Tokyo)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "- Used in various fields such as construction, civil engineering, roads, telecommunications, and shipbuilding.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "- Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Product/Service List (3)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Related Products from 圓光産業",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Related Popular Products",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "[Data & Case Studies] Surface Treatment Processing 'SG Plating'",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Small lot production of castings | Consistent support from pattern design to production of prototype oil filters",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Small lot production of castings | Consistent support from pattern design to aluminum sand mold casing.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Small lot production of castings | Comprehensive support from pattern design to aluminum sand casting",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 | Company information | IPROS GMS",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and production support",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass and clay products",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Petroleum and coal products",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services(3)",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "- Used in various fields such as construction, civil engineering, roads, telecommunications, and shipbuilding.",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "- Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services (3)",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to product/service list",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Other Companies in Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Gifu/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Kanagawa/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Aichi/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS | Search site for the B2B industry",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS AI | B2B Exhibition",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Yuan Guang Industrial Co., Ltd. Business Introduction 圓光産業 | IPROS GMS",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Yuan Guang Industrial Co., Ltd. Business Introduction",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Yuanguang Industrial Co., Ltd. is a company that specializes in hot-dip galvanizing and zinc phosphate coating.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Additionally, we have an indoor factory that allows for finishing and sorting work without being affected by the weather.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Contract manufacturing",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "■Daicel Chemical Factory (Otake City)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "■Hiroshima Naka Ward Incineration Plant (Hiroshima City)",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "- Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "- On your behalf, we can handle manufacturing and surface treatment tailored to your desired quality, cost, and delivery, and if needed, we can also support design and on-site installation.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated production from aluminum die casting to processing | Mass production of industrial machine parts",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Aluminum sand casting quality improvement case of products transferred from other companies | Industrial machinery parts",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "The related categories of Contract manufacturing",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "- Leveraging strengths such as one of the largest plating facilities in western Japan, a large stockyard with a total area of 14,000 square meters, and relationships with 600 customers, we can provide comprehensive support for the manufacturing and surface treatment of large steel structures.",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "- On your behalf, we can handle manufacturing and surface treatment tailored to your desired quality, cost, and delivery, and if needed, we can also support design and on-site installation.",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Yuan Guang Industrial Co., Ltd. Business Introduction",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Other Companies in Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Gifu/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Kanagawa/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "Aichi/／Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "*For more details, please download the PDF or feel free to contact us.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please download the PDF or feel free to contact us.",
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "圓光産業 - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/pages/圓光産業/105940414289342/",
+    "pass": 3
+   },
+   {
+    "quote": "圓光産業 - Facebook 圓光産業",
+    "url": "https://www.facebook.com/圓光産業-271725606197446/",
+    "pass": 3
+   },
+   {
+    "quote": "Facebook 実は、鋼材の腐食を抑制する あらゆる産業で必要不可欠な技術なんです。 そのめっき技術で様々な製品に実績を残す 《圓光産業》さんからは、めっき作業を体験できます！ まさに、キラッと光る作業体験は...",
+    "url": "https://www.facebook.com/zosentekko/photos/溶融亜鉛めっきようゆうあえんめっきという言葉を知っていますか実は鋼材の腐食を抑制するあらゆる産業で必要不可欠な技術なんですそのめっき技術で様々な製品に実績を残す/344039079264501/",
+    "pass": 3
+   },
+   {
+    "quote": "ピックアップ因島 - 【YouTube】圓光 ... - Facebook Apr 2, 2022 · 【YouTube】圓光産業株式会社を工場見学 造船鉄工祭オンライン https://youtu.be/6bIXpgkeQTc?utm_source=dlvr.it&utm_medium=facebook",
+    "url": "https://www.facebook.com/innoshimap/photos/youtube圓光産業株式会社を工場見学-造船鉄工祭オンライン-httpsyoutube6bixpgkeqtcutm_sourcedlvritutm_mediu/6038031432890258/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【鉄工祭 ワークショップ紹介】 ⛑️ メッキ体験：圓光産業（株） テス... Oct 16, 2024 · 造船鉄工祭 (@zosentekko). 520 views. 【鉄工祭 ワークショップ紹介】 ⛑️ メッキ体験：圓光産業（株） テストピースを使ったメッキ体験 募集人数：100名 参加金額：無料 鉄工祭ならではの、ここでしかできない体験をしにきてね🎵",
+    "url": "https://x.com/zosentekko/status/1846487222976938360",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://enko.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enko.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/company/detail/2059651/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/company/detail/2059651/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://data-link-plus.com/jp/corporation/1240001037850",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.careermap.jp/corporations/107374",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2000318954/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kpmg.com/in/en/services/kpmg-case-studies.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://reolink.com/distributor-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2059651/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/pigment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/gong",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/pages/圓光産業/105940414289342/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/圓光産業-271725606197446/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zosentekko/photos/溶融亜鉛めっきようゆうあえんめっきという言葉を知っていますか実は鋼材の腐食を抑制するあらゆる産業で必要不可欠な技術なんですそのめっき技術で様々な製品に実績を残す/344039079264501/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/innoshimap/photos/youtube圓光産業株式会社を工場見学-造船鉄工祭オンライン-httpsyoutube6bixpgkeqtcutm_sourcedlvritutm_mediu/6038031432890258/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/zosentekko/status/1846487222976938360",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "圓光産業 日本 導入",
+   "results": [
+    "https://enko.co.jp/",
+    "https://enko.co.jp/course/",
+    "https://mono.ipros.com/company/detail/2059651/",
+    "https://mono.ipros.com/company/detail/2059651/category/",
+    "https://www.jab.or.jp/compatible_organizations/106643",
+    "https://www.yako-sangyo.co.jp/",
+    "https://eikoh-eng.co.jp/",
+    "https://www.ngk.co.jp/news/2026/20261110_1.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "圓光産業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.koyoweb.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "圓光産業 Japan",
+   "results": [
+    "https://enko.co.jp/",
+    "https://enko.co.jp/company/",
+    "https://data-link-plus.com/jp/corporation/1240001037850",
+    "https://www.careermap.jp/corporations/107374",
+    "https://jobcatalog.yahoo.co.jp/company/2000344375/information/",
+    "https://www.yako-sangyo.co.jp/",
+    "https://eikoh-eng.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "圓光産業 manufacturing customer case study",
+   "results": [
+    "https://mono.ipros.com/en/product/detail/2000318954/",
+    "https://mono.ipros.com/en/company/detail/2059651/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://kpmg.com/in/en/services/kpmg-case-studies.html",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452",
+    "https://www.eos.info/industries/customer-success-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "圓光産業 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://reolink.com/distributor-reseller/",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.wiz.io/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "圓光産業 founded funding employees revenue",
+   "results": [
+    "https://mono.ipros.com/en/company/detail/2059651/",
+    "https://getlatka.com/companies/pigment",
+    "https://compworth.com/company/founded",
+    "https://getlatka.com/companies/gong",
+    "https://www.ipros.com/company/detail/2059651/",
+    "https://pitchbook.com/profiles/company/507301-75",
+    "https://www.forbes.com/sites/rashishrivastava/2026/04/15/mercors-23-year-old-billionaire-founders-grapple-with-employee-fraud-and-north-korean-infiltration/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 圓光産業",
+   "results": [
+    "https://note.com/seiko_detergent",
+    "https://note.com/witty_whale4527",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/ccandcraft/n/nffa18f53b1ff",
+    "https://note.com/witty_whale4527/n/n70579753e425",
+    "https://note.com/enzin_agerukun/n/nff20277f33b3",
+    "https://note.com/shinsekai_tech/n/nb245349fea33",
+    "https://note.com/ryo789tanaka/n/n95b9642f0a6b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com 圓光産業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com 圓光産業",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com 圓光産業",
+   "results": [
+    "https://www.facebook.com/pages/圓光産業/105940414289342/",
+    "https://www.facebook.com/圓光産業-271725606197446/",
+    "https://www.facebook.com/zosentekko/photos/溶融亜鉛めっきようゆうあえんめっきという言葉を知っていますか実は鋼材の腐食を抑制するあらゆる産業で必要不可欠な技術なんですそのめっき技術で様々な製品に実績を残す/344039079264501/",
+    "https://www.facebook.com/innoshimap/photos/youtube圓光産業株式会社を工場見学-造船鉄工祭オンライン-httpsyoutube6bixpgkeqtcutm_sourcedlvritutm_mediu/6038031432890258/",
+    "https://www.facebook.com/hiroshima.aaa/posts/今日は因島市の圓光産業さんの工場見学会です出発進行圓光産業さんは溶融亜鉛メッキを施す会社ですバスは安全安心のツバメ観光さんです/2684656431597582/",
+    "https://www.facebook.com/LikeInnoshima/videos/933215575833774/",
+    "https://www.facebook.com/yuanlight.official/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "圓光産業 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://compalyze.co.jp/company/1240001037850",
+    "https://enko.co.jp/company/",
+    "https://www.instagram.com/reel/DEeWpeVzFuO/",
+    "https://irbank.net/圓光産業株式会社",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.instagram.com/reel/Dbj7u5nx7Uk/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "圓光産業 X 投稿",
+   "results": [
+    "https://x.com/zosentekko/status/1846487222976938360",
+    "https://www.instagram.com/p/C8V9kGRSWDM/",
+    "https://enko.co.jp/",
+    "https://enko.co.jp/wp-content/uploads/2024/01/juchuEY-1621-07.xls",
+    "https://www.youtube.com/watch?v=LhFP5yCTpDE",
+    "https://www.instagram.com/p/DfoJXGgBnmr/",
+    "https://x.com/mura_buta/status/2128341060887941273",
+    "https://www.yako-sangyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

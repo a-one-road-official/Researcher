@@ -1,0 +1,344 @@
+{
+ "name": "ÖZKAYALI MAKİNA A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T22:25:57.224445+00:00",
+ "official_url": "https://www.ozkayali.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Your browser does not support the video tag.",
+    "url": "https://www.ozkayali.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/ozkayali-makina-as",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/ozkayali-makina-as",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ÖZKAYALI MAKİNA A.Ş. — Özkayalı Makina has been manufacturing workholding systems and precision machine tools in Türkiye since 1994. Its main product groups include CNC hydraulic chucks, precision and 5-axis vises, live centers, hard and soft jaws, and zero-point clamping systems.",
+    "url": "https://www.maktekfuari.com/en/brand/ozkayali-makina-as",
+    "pass": 3
+   },
+   {
+    "quote": "ÖZKAYALI MAKİNA A.Ş. - maktekfuari.com — Özkayalı Makina has been manufacturing workholding systems and precision machine tools in Türkiye since 1994. Its main product groups include CNC hydraulic chucks, precision and 5-axis vises, live centers, hard and soft jaws, and zero-point clamping systems.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/ozkayali-makina-as",
+    "pass": 3
+   },
+   {
+    "quote": "ÖZKAYALI MAKİNA A.Ş. — 企业档案 · Kim Üretir — Oct 2, 2026 · 这是您的企业吗？ 该档案由我们根据公开来源整理。 如果您代表该企业，请接管、更新资料并完成验证。 来源： https://www.maktekfuari.com/brand/ozkayali-makina-as 认领此档案",
+    "url": "https://kimuretir.com/zh-CN/company/ozkayali-makina-a-s",
+    "pass": 3
+   },
+   {
+    "quote": "ÖZKAYALI MAKİNA A.Ş. - maktekfuari.com — Özkayalı Makina, 1994 yılından bu yana Türkiye’de iş bağlama sistemleri ve hassas makina takımları üretimi yapan güçlü bir üreticidir. CNC hidrolik aynalar, hassas ve 5 eksen mengeneler, döner puntalar, sert ve yumuşak çeneler ile zero point tabla sistemleri başlıca ürün gruplarını oluşturmaktadır.",
+    "url": "https://www.maktekfuari.com/brand/ozkayali-makina-as",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ozkayali.com.tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/ozkayali-makina-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/ozkayali-makina-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B3%95%E4%BA%BA%E3%81%AE%E7%A8%AE%E9%A1%9E%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E8%88%B9%E8%88%B6%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/ozkayali-makina-as",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/ozkayali-makina-takim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://ozenirlermakina.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ozkayamakine.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.udemy.com/partner-with-udemy/reseller/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/xngo/7485/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/ozcelik-makina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/ozceylanlar",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/%C3%B6zg%C3%BC-maki-na",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. 日本 導入",
+   "results": [
+    "https://www.ozkayali.com.tr/en/homepage/",
+    "https://www.ozkayali.com.tr/en/contact/",
+    "https://www.maktekfuari.com/en/brand/ozkayali-makina-as",
+    "https://www.maktekfuari.com/en/product-detail/brand/ozkayali-makina-as",
+    "https://kimuretir.com/zh-CN/company/ozkayali-makina-a-s",
+    "https://www.ozkayamakine.com/en/",
+    "https://www.scribd.com/document/891430603/Ozkayalı"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の法人の種類の一覧",
+    "https://ja.wikipedia.org/wiki/船舶代理店",
+    "https://www.ozkayali.com.tr/en/homepage/",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.jetro.go.jp/world/qa/04A-000912.html",
+    "https://www.instagram.com/ozkayaliworkholding/",
+    "https://www.maktekfuari.com/en/brand/ozkayali-makina-as"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. Japan",
+   "results": [
+    "https://www.ozkayali.com.tr/en/homepage/",
+    "https://www.ozkayali.com.tr/",
+    "https://www.maktekfuari.com/brand/ozkayali-makina-as",
+    "https://en.industryarena.com/ozkayali-makina-takim",
+    "https://www.ozkayamakine.com/en/",
+    "https://www.maktekfuari.com/en/brand/ozkayali-makina-as",
+    "https://www.ozilkaymakina.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.ozkayali.com.tr/en/homepage/",
+    "https://www.ozkayali.com.tr/",
+    "http://ozenirlermakina.com/case-studies/",
+    "https://www.ozkayamakine.com/en/",
+    "https://www.researchgate.net/publication/275974026_KAIZEN_-_A_case_study",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.instagram.com/ozkayaliworkholding/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://business.udemy.com/partner-with-udemy/reseller/",
+    "https://www.hp.com/h41268/live/index.aspx?qid=33344",
+    "https://www.google.com/",
+    "https://wa.me/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/quote/xngo/7485/revenue/",
+    "https://www.crunchbase.com/organization/ozcelik-makina",
+    "https://craft.co/ozceylanlar",
+    "https://www.crunchbase.com/organization/özgü-maki-na",
+    "https://www.thecompanycheck.com/company/b/okai/bf6c42f09b9941af9",
+    "https://www.datanyze.com/companies/ozgul-makina/430555170",
+    "https://www.ozkayali.com.tr/en/homepage/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ÖZKAYALI MAKİNA A.Ş.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/brave_raven4464",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ÖZKAYALI MAKİNA A.Ş.",
+   "results": [
+    "https://x.com/kalemakinacom",
+    "https://x.com/",
+    "https://x.com/nurolmakina",
+    "https://x.com/takimdunyasicom/status/845612293585092608",
+    "https://x.com/MartinJGallegos/status/2127455919579762861",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/AfiliaskAyse"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ÖZKAYALI MAKİNA A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/ozkayali-workholding-tools",
+    "https://www.linkedin.com/company/ozcelik-machinery",
+    "https://tr.linkedin.com/company/ozcelik-machinery",
+    "https://in.linkedin.com/company/batekglobal",
+    "https://nl.linkedin.com/in/leventozkayali",
+    "https://www.linkedin.com/company/ozgunmakina/",
+    "https://www.linkedin.com/posts/ozkayali-workholding-tools_özkayalı-hassasbağlama-talaşlıimalat-activity-7530587458049105920-I17V"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ÖZKAYALI MAKİNA A.Ş.",
+   "results": [
+    "https://www.facebook.com/ozkayaliworkholding/",
+    "https://www.facebook.com/ozcelikmakine/",
+    "https://www.facebook.com/ozcagdasmakina.tr/",
+    "https://www.facebook.com/pages/ÖZKAYALI+MAKİNA+TAKIM+SAN.TİC.LTD.ŞTİ/605599282961242/",
+    "https://www.facebook.com/ozkayaliworkholding/videos/özkayalı-hassas-makina-mengenesi-güçlü-sıkma-performansı-ve-özel-tasarımıyla-iş-/2132142620554221/",
+    "https://www.facebook.com/ozkayaliworkholding/posts/özkayalı-hassas-makina-mengenesi-güçlü-sıkma-performansı-ve-özel-tasarımıyla-iş-/1118826736613505/",
+    "https://www.facebook.com/ozkayaliworkholding/posts/özkayalı-makinada-en-üst-düzey-ürünlerimizi-sunmak-için-son-teknolojiyi-eşsiz-iş/1040324371130409/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ÖZKAYALI MAKİNA A.Ş. X 投稿",
+   "results": [
+    "https://www.ozkayali.com.tr/",
+    "https://www.ozkayali.com.tr/en/homepage/",
+    "https://www.ozkayamakine.com/en/",
+    "https://x.com/UzayMakina",
+    "https://www.maktekfuari.com/en/brand/ozkayali-makina-as",
+    "https://www.ozkayamakine.com/tr/",
+    "https://www.instagram.com/ozkayaliworkholding/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索12回）"
+ }
+}

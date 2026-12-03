@@ -1,0 +1,1087 @@
+{
+ "name": "株式会社アイチコーポレーション",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:43:16.198939+00:00",
+ "official_url": "https://aichi-corp.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "売上高（連結）",
+    "value": "596億13百万円（2026年3月期）",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "label": "売上高（単独）",
+    "value": "592億54百万円（2026年3月期）",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "label": "売上高",
+    "value": "399億4千2百万円（連結）",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数（連結）",
+    "value": "1,012名（2026年3月末現在）",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "label": "従業員数（単独）",
+    "value": "940名（2026年3月末現在） ※従業員数は就業員数。",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "1,033名（連結）",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "1,012 人",
+    "url": "https://firmnavi.com/companies/jp-6345",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "本社所在地",
+    "value": "〒362-8550 埼玉県上尾市大字領家字山下1152番地の10",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "label": "本社所在地",
+    "value": "埼玉県上尾市大字領家字山下1152番地の10",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "label": "本社所在地",
+    "value": "埼玉県上尾市大字領家字山下１１５２番地の１０",
+    "url": "https://firmnavi.com/companies/jp-6345",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立年",
+    "value": "設立年：1962年",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "総株主の議決権の数に対する割合",
+    "value": "27.28%",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "会社情報 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company",
+    "pass": 1
+   },
+   {
+    "quote": "アイチコーポレーションについて ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/aboutus",
+    "pass": 1
+   },
+   {
+    "quote": "経営理念 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company/company_philosophy",
+    "pass": 1
+   },
+   {
+    "quote": "会社概要 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券取引所プライム市場・名古屋証券取引所プレミア市場",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "quote": "北日本支店、関東支店、中部支店、関西支店、中四国支店、九州支店、東京事務所",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "quote": "〒103-0028 東京都中央区八重洲1-3-18",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "quote": "VORT東京八重洲maxim11階",
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "pass": 1
+   },
+   {
+    "quote": "沿革 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "子会社として北陸に販売会社（株式会社北越アイチ）を設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "子会社として九州・中国・北海道に販売会社（株式会社九州アイチ・株式会社中国アイチ・株式会社北海道アイチ）を設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "子会社として、東北・四国に販売会社（株式会社東北アイチ・株式会社四国アイチ）を設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券取引所第一部、名古屋証券取引所第一部に上場",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "販売会社のうち、株式会社東北アイチ、株式会社北海道アイチを株式会社北日本アイチに、株式会社中国アイチ、株式会社四国アイチを株式会社中四国アイチに合併",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アステックの主要事業内容を中古車販売に変更",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "高所作業車レンタル会社の株式会社レンテックに出資し、グループ化",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社北日本アイチ、株式会社北越アイチ、株式会社中四国アイチおよび株式会社九州アイチの4社を株式会社アイチコーポレーションに吸収合併",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "愛知車輌工業株式会社および株式会社レンテックを吸収合併",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "支店名を東京支店から関東支店、名古屋支店から中部支店、大阪支店から関西支店に変更",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券取引所の市場区分見直しにより、プライム市場へ移行",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "【HISTORY 01】アイチのはじまり ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company/history_aichi/history01",
+    "pass": 1
+   },
+   {
+    "quote": "戦後は進駐軍の多様な機械化車輌を目の当たりにする中で「これこそ日本の復興の主役になる」と確信します",
+    "url": "https://www.aichi-corp.co.jp/company/history_aichi/history01",
+    "pass": 1
+   },
+   {
+    "quote": "しかし、日本の大手メーカーなどは手のかかる特装車などはあまり作ろうとはせず、機械化があまり進んでいきませんでした",
+    "url": "https://www.aichi-corp.co.jp/company/history_aichi/history01",
+    "pass": 1
+   },
+   {
+    "quote": "関係会社 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company/company_group",
+    "pass": 1
+   },
+   {
+    "quote": "サービス拠点 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company/bases/bases_service",
+    "pass": 1
+   },
+   {
+    "quote": "【HISTORY 02】アイチが変えたインフラ業界 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/company/history_aichi/history02",
+    "pass": 1
+   },
+   {
+    "quote": "現在では、日本だけではなく、世界中において、高所作業車が活躍する無足場工法が活躍する風景が当たり前になっています",
+    "url": "https://www.aichi-corp.co.jp/company/history_aichi/history02",
+    "pass": 1
+   },
+   {
+    "quote": "株式会社アイチコーポレーション 特殊車両のものづくりプロセス改革錯綜する現場の課題をまとめ上げ、グローバル市場でのシェア拡大を狙う | 事例 | 電通総研",
+    "url": "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "pass": 3
+   },
+   {
+    "quote": "田上 吉夫氏 （株式会社アイチコーポレーション 取締役 技術・開発部門管掌）",
+    "url": "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "pass": 3
+   },
+   {
+    "quote": "1962年、日本の建設機械の歴史に名を刻むこのA型建柱車を生み出して以来、特殊車両メーカーとして国内市場を牽引してきたアイチコーポレーション",
+    "url": "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーションとの資本業務提携に関するお知らせ｜プレスリリース｜伊藤忠商事株式会社",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーションとの資本業務提携に関するお知らせ",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "quote": "伊藤忠商事株式会社（本社：東京都港区、代表取締役社長COO：石井 敬太、以下「伊藤忠商事」）は、このたび、株式会社豊田自動織機（本社：愛知県刈谷市、代表取締役社長：伊藤 浩一、以下「豊田自動織機」）との間で同社から同社の子会社である株式会社アイチコーポレーション（本社：埼玉県上尾市、代表取締役社長執行役員：山岸 俊哉、以下「アイチコーポレーション」）株式の27%を取得すること（以下「本株式取得」）に合意し、これに伴い、アイチコーポレーションとの間で資本業務提携（以下「本資本業務提携」）に関する契約を締結いたしました",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本の高所作業車市場は、電力・通信・建設業界を中心としたインフラ整備需要によって堅調に推移しています",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "quote": "将来的には同様の課題を抱える特殊架装車メーカーとの協業も模索しながら、国内でのバリューチェーン延伸、並びに長年培われた日本の技術・製品の海外展開を共同で取り組むことも視野に入れ、本資本業務提携をスタートして参ります",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "quote": "VPSお客様導入事例 株式会社アイチコーポレーション様 | デジタルプロセス株式会社",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーション様は、1962年（昭和37年）の創業以来、一貫して電気・通信・鉄道・建設工事など、社会のインフラ工事を支える機械化車両を提供",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   },
+   {
+    "quote": "Xphereお客様事例 富士電機株式会社 様",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社東野精機様 iCADフォルダ管理連携",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   },
+   {
+    "quote": "～ 株式会社ヤマウラ様における VridgeR /",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   },
+   {
+    "quote": "決算情報 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱車などの機械化車両で「作業環境創造」を実現するアイチコーポレーション－",
+    "url": "https://www.aichi-corp.co.jp/ir/kesan",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーションは埼玉県上尾市に本社を置く機械の上場企業です",
+    "url": "https://firmnavi.com/companies/jp-6345",
+    "pass": 3
+   },
+   {
+    "quote": "2019-06-03 令和１年６月１日埼玉県上尾市大字領家字山下１１５２番地の１０株式会社アイチ研修センター（1030001041122）を合併",
+    "url": "https://firmnavi.com/companies/jp-6345",
+    "pass": 3
+   },
+   {
+    "quote": "上場市場：東京証券取引所プライム市場・名古屋証券取引所プレミア市場",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "設立：1962年（愛知車輌株式会社として設立、1992年に社名変更）",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "証券コード6345、株式会社アイチコーポレーションの過去5期 (2022年3月期〜2026年3月期)の有価証券報告書データをもとに、 業績と財務指標の推移と今後の注目ポイントをまとめました",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーションは、電力・電気・通信工事用の穴掘建柱車(あなほりけんちゅうしゃ)や高所作業車、建設・荷役用の高所作業車などを製造・販売する特装車メーカーです",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車や穴掘建柱車といった特殊車両のリーディングカンパニーとして、日本のインフラを支え続けてきたアイチコーポレーション",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "北陸電力送配電株式会社と「災害時における復旧作業の支援に関する協定書」を締結するなど、具体的な活動も進めている",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "技術革新と社会貢献を両立させるアイチコーポレーションの挑戦は、これからも日本の、そして世界の「高所」を拓き続けることだろう",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "子会社として北陸に販売会社（株式会社北越アイチ）を設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "子会社として九州・中国・北海道に販売会社（株式会社九州アイチ・株式会社中国アイチ・株式会社北海道アイチ）を設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "子会社として、東北・四国に販売会社（株式会社東北アイチ・株式会社四国アイチ）を設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "東京証券取引所第一部、名古屋証券取引所第一部に上場",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "中国に子会社浙江愛知工程機械有限公司を設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "ニュージーランドに子会社AICHI NZ LIMITEDを設立",
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "pass": 1
+   },
+   {
+    "quote": "伊藤忠商事株式会社（本社：東京都港区、代表取締役社長COO：石井 敬太、以下「伊藤忠商事」）は、このたび、株式会社豊田自動織機（本社：愛知県刈谷市、代表取締役社長：伊藤 浩一、以下「豊田自動織機」）との間で同社から同社の子会社である株式会社アイチコーポレーション（本社：埼玉県上尾市、代表取締役社長執行役員：山岸 俊哉、以下「アイチコーポレーション」）株式の27%を取得すること（以下「本株式取得」）に合意し、これに伴い、アイチコーポレーションとの間で資本業務提携（以下「本資本業務提携」）に関する契約を締結いたしました",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーションは埼玉県上尾市に本社を置く機械の上場企業です",
+    "url": "https://firmnavi.com/companies/jp-6345",
+    "pass": 3
+   },
+   {
+    "quote": "上場市場：東京証券取引所プライム市場・名古屋証券取引所プレミア市場",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アイチコーポレーション - Wikipedia — アイチコーポレーション ... 株式会社アイチコーポレーション （英: AICHI CORPORATION）は、 埼玉県 上尾市 にある大手機械メーカーである。 東京証券取引所 プライム市場上場。",
+    "url": "https://ja.wikipedia.org/wiki/アイチコーポレーション",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱... — HOME アイチコーポレーションについて 会社情報 経営理念 会社概要 沿革 歴史 関係会社 営業サービス拠点 サステナビリティ サステナビリティ関連方針 V:価値創造 E:環境 S:社会 G:ガバナンス 地域社会貢献活動 IR情報 IR情報/IRニュース 決算情報 アニュアル ...",
+    "url": "https://www.aichi-corp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーション 特殊車両のものづくりプロセス改革錯... — オート三輪の荷台にドリル付きクレーンを搭載した穴掘り車両。 1962年、日本の建設機械の歴史に名を刻むこのA型建柱車を生み出して以来、特殊車両メーカーとして国内市場を牽引してきたアイチコーポレーション。",
+    "url": "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーションとの資本業務提携に関するお知らせ｜...高所作業車アイチ、海外開拓へ4割増産 群馬県に新工場 - 日本経済新聞アイチの歴史｜建柱車メーカーから高所作業車大手への発展 — Mar 19, 2025 · アイチコーポレーションは、国内におけるトラックマウント式高所作業車 ※1 において、約7割もの市場シェアを誇り、高所作業車メーカーのマーケットリーダーとして、長年にわたり社会インフラ整備に欠かせない製品とサービスを提供しています。 Sep 29, 2025 · 高所作業車の国内最大手、アイチコーポレーションは2026年に作業車の生産能力を約4割増やす。群馬県に3拠点目となる新工場を稼働させ、大株主 ... Oct 21, 2026 · アイチコーポレーションは、1962年に設立された愛知車輌を起源とする特装車メーカーである。 1966年に高所作業車「AS-B4」の",
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車アイチ、海外開拓へ4割増産 群馬県に新工場 - 日本経済新聞 — Sep 29, 2025 · 高所作業車の国内最大手、アイチコーポレーションは2026年に作業車の生産能力を約4割増やす。群馬県に3拠点目となる新工場を稼働させ、大株主 ...",
+    "url": "https://www.nikkei.com/article/DGXZQOUC308380Q5A730C2000000/",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーション - Wikiwand — 株式会社アイチコーポレーション （英: AICHI CORPORATION）は、 埼玉県 上尾市 にある大手機械メーカーである。 東京証券取引所 プライム市場上場。 1962年 （昭和 37年）創業。 高所作業車 などの 特装車 で高いシェアを有する。 旧社名は愛知車輌株式会社。",
+    "url": "https://www.wikiwand.com/ja/アイチコーポレーション",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポ（6345）のプロフィール | 会社四季報オンライン — Oct 29, 2026 · 豊田自動織機（6201） アイチコーポレーション（6345）株に係る変更報告書を提出 豊田自動織機（6201） アイチコーポレーション（6345）株に係る変更報告書を提出 伊藤忠商事（8001） アイチコーポレーション（6345）株に係る大量保有報告書を提出",
+    "url": "https://shikiho.toyokeizai.net/stocks/6345/corporate",
+    "pass": 3
+   },
+   {
+    "quote": "VPSお客様導入事例 株式会社アイチコーポレーション様 | デジタルプロ... — May 10, 2014 · アイチコーポレーション様は、高所作業車や穴掘建柱車などの機械化車両メーカーとして「作業環境創造」を推進してこられました。 同社は65％という圧倒的国内シェアを誇り、国際市場でも第3位の座を獲得。",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーション 公式サイト －高所作業車、穴掘建柱... — 作業環境の創造で 社会に貢献するアイチ。 私たちは作業環境創造企業として、 環境対応から災害復旧支援活動まで、 お客さまの課題解決に主体的に取り組むことで 社会に貢献します。",
+    "url": "https://www.aichi-corp.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "決算情報 ｜ 株式会社アイチコーポレーション 公式サイト －高所作業... — Jan 29, 2026 · HOME アイチコーポレーションについて 会社情報 経営理念 会社概要 沿革 歴史 関係会社 営業サービス拠点 サステナビリティ サステナビリティ関連方針 V:価値創造 E:環境 S:社会 G:ガバナンス 地域社会貢献活動 IR情報 IR情報/IRニュース 決算情報 アニュアル ...",
+    "url": "https://www.aichi-corp.co.jp/ir/kesan",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーションの決算・売上・資本金｜有価証券報告書データ ... — Nov 15, 2026 · 株式会社アイチコーポレーションは埼玉県上尾市に本社を置く機械の上場企業です。 2026年度の総資産は858.78 億円、売上高は592.55 億円、純資産は686.17 億円（自己資本比率79.9%）です。 純資産は2025年度の787.62 億円から減っています。 従業員は1,012人です。",
+    "url": "https://firmnavi.com/companies/jp-6345",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーションの業績推移（10期） — アイチコーポレーションの業績推移。損益・貸借・キャッシュ・フロー・セグメントまで10期を1枚の表に並べたもの。",
+    "url": "https://the-shashi.com/tse/6345/financials/summary/",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーション | 業績 | 銘柄データ | トレーダ... — 3 days ago · 6345/アイチコーポレーション。 特装車を展開。 高所作業車は国内首位。 レンタル業者や電力会社向け多い。 鉄道用軌陸両用車も。 決算、業績、売上高、PER、PBR、配当などを掲載しています。",
+    "url": "https://www.traders.co.jp/stocks/61_6345/achievement",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Teamcenter Assistant Preset（TCAP）ご紹介",
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【高配当研究所】アイチコーポレーション(6345)／伊藤忠・豊田自動織... Jul 21, 2026 · 今回は、高所作業車で国内最大手とされるアイチコーポレーション（証券コード：6345）をご紹介します。 2025年に伊藤忠商事・豊田自動織機との資本業務提携を実施し、2026年5月には伊藤忠商事が追加出資（TOB）を行い新たな筆頭株主となりました。",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車のトップメーカー「アイチコーポレーション」の業績を有価... Jul 23, 2026 · 証券コード6345、株式会社アイチコーポレーションの過去5期 (2022年3月期〜2026年3月期)の有価証券報告書データをもとに、 業績と財務指標の推移と今後の注目ポイントをまとめました。",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "【アイチコーポレーション】大幅自社株買いと消却で見えた！「資本効... Apr 24, 2026 · 以上の分析から、アイチコーポレーションに対する投資戦略をまとめるにょろ。 まず、期待値が極めて高いのは「時間分散による買い下がり」にょろ。 128億円の自社株買いという巨大なクッションがあるため、下値リスクは限定的にょろよ。",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーション、25年3月期決算説明会資料と補足記事 May 21, 2025 · 技術革新と社会貢献を両立させるアイチコーポレーションの挑戦は、これからも日本の、そして世界の「高所」を拓き続けることだろう。 今後の同社の動向から目が離せない。 この記事は、同社の公表された資料等を参考にして作成しました。",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【高配当研究所】アイチコーポレーション(6345)／伊藤忠・豊田自動織機タッグで変わる高所作業車の雄、配当性向60%方針の中身を読む｜haito",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "【高配当研究所】アイチコーポレーション(6345)／伊藤忠・豊田自動織機タッグで変わる高所作業車の雄、配当性向60%方針の中身を読む",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車で国内最大手とされるアイチコーポレーション（証券コード：6345）",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "2025年に伊藤忠商事・豊田自動織機との資本業務提携を実施し、2026年5月には伊藤忠商事が追加出資（TOB）を行い新たな筆頭株主となりました。配当性向60%以上という明確な株主還元方針を掲げる一方、当期は営業CFが前期比で大きく減少するという動きも見られました。その中身を丁寧に読み解いていきます。",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "上場市場：東京証券取引所プライム市場・名古屋証券取引所プレミア市場",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "設立：1962年（愛知車輌株式会社として設立、1992年に社名変更）",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "時価総額：約897〜901億円（2026年7月17日時点）",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車等特装車（トラックマウント式・自走式・SSL）の製造・販売と、部品・修理のアフターサービス事業を展開しています。主要顧客は電力・通信・鉄道・建設業界等の社会インフラ関連企業です。2025年に伊藤忠商事・豊田自動織機と資本業務提携を実施し両社の持分法適用会社となっており、2026年5月の伊藤忠商事による追加出資後は、伊藤忠商事（27.3%）が豊田自動織機（21.4%）に代わり新たな筆頭株主となっています。",
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車のトップメーカー「アイチコーポレーション」の業績を有価証券報告書から読み解く｜くーな",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車のトップメーカー「アイチコーポレーション」の業績を有価証券報告書から読み解く",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "証券コード6345、株式会社アイチコーポレーションの過去5期 (2022年3月期〜2026年3月期)の有価証券報告書データをもとに、 業績と財務指標の推移と今後の注目ポイントをまとめました。",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイチコーポレーションは、電力・電気・通信工事用の穴掘建柱車(あなほりけんちゅうしゃ)や高所作業車、建設・荷役用の高所作業車などを製造・販売する特装車メーカーです。トラックの荷台に作業用の機構を架装する「特装車」の分野で、特に電設工事用の高所作業車ではトップシェアを持ちます。鉄道工事用車両や住宅地改良車なども手がけているほか、部品供給・修理・車検を含むアフターサービス事業も収益の柱の一つです。",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "決算期は3月末、豊田自動織機グループの一員でもあります。事業セグメントは大きく「特装車」「部品・修理」「その他」の3つで構成されています。",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "過去5期の連結業績(単位:億円)は以下の通りです。",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "2022/3期：売上高565.9億円/営業利益68.6億円/経常利益77.4億円/当期純利益56.4億円/ROE7.6%/自己資本比率84.0%",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "2023/3期：売上高606.8億円/営業利益73.5億円/経常利益80.2億円/当期純利益59.6億円/ROE7.7%/自己資本比率82.1%",
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "pass": 3
+   },
+   {
+    "quote": "【アイチコーポレーション】大幅自社株買いと消却で見えた！「資本効率改善」への不退転の決意と投資戦略｜決算ちゃん",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "【アイチコーポレーション】大幅自社株買いと消却で見えた！「資本効率改善」への不退転の決意と投資戦略",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "2026年4月24日に発表された決算短信は、まさに市場の虚を突くような内容だったにょろ。売上高は前年同期比0.5%増の596億13百万円、営業利益は1.0%増の75億11百万円と、本業の数字だけを見れば「横ばい」という印象を受けるかもしれないにょろ。でも、その裏側に隠された「資本政策」の激変こそが、投資家心理を揺さぶる真のサプライズなんだにょろよ。",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "会社側は今回、自己株式の取得に128億円という巨額の資金を投じ、さらに発行済株式総数の約13.4%にあたる1,000万株を消却したんだにょろ。このタイミングでの大規模な還元は、単なる利益配分を超えた、経営陣からの強烈なメッセージにょろ。「現在の株価は、我が社の真の価値を反映していない」という、一種の抗議に近い自信の表れなんだにょろよ。",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "発表のタイミングが週末の金曜日だったことも、非常に戦略的にょろ。土日の間に投資家がこの「128億円の弾薬」の意味をじっくり反芻し、週明けからの需給をコントロールしようとする意図が見えるにょろ。特に、1株当たり純利益（EPS）が100.73円と、前期の84.96円から大幅に跳ね上がっている点は、既存株主にとってこの上ないお守りになるにょろ。",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "需給面では、これだけ大胆な自社株買いと消却が行われると、市場に流通する浮動株が一気に絞り込まれるにょろ。これは、空売りを仕掛けていた勢力にとっては「踏み上げ」のリスクを突きつける、まさに狼狽売りを封じる鉄壁の守りになるんだにょろよ。",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーションの財務諸表をプロの視点で解剖すると、その「生存能力」の高さに驚かされるにょろ。今回の自社株買いにより、現金及び預金は267億8百万円へと減少したけれど、依然として無借金に近いクリーンなバランスシートを維持しているにょろよ。",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "特筆すべきは、自己資本比率が81.2%という驚異的な水準にあることにょろ。128億円もの資金を市場に還元してもなお、この数字を維持できるのは、長年蓄積してきた「内部留保」という名の弾薬が豊富だからにょろ。BPS（1株当たり純資産）も1,167.89円へと上昇しており、解散価値を意識した下値の堅さは、まさに岩盤級なんだにょろよ。",
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーション、25年3月期決算説明会資料と補足記事｜kikai-news.net 産機通信",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーション、25年3月期決算説明会資料と補足記事",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "高所を拓く技術革新のフロンティア ～アイチコーポレーション、成長戦略の軌跡と未来",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "高所作業車や穴掘建柱車といった特殊車両のリーディングカンパニーとして、日本のインフラを支え続けてきたアイチコーポレーション。創業以来培ってきた確かな技術力と、常に市場のニーズを捉える先見の明で、同社は今、新たな成長ステージへと舵を切っている。堅調な業績を背景に、大胆な中期経営計画を打ち出したアイチコーポレーションの「今」と「これから」に迫る。",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "■成長の証し：安定的な高収益を誇る盤石な事業基盤",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーションの直近の業績は、同社の事業の強固さを物語る。2025年3月期決算では、売上高593億600万円（前期比12％増）を達成。営業利益も74億4,000万円（同17％増）と二桁成長を記録し、親会社株主に帰属する当期純利益は63億3,400万円（同20％増）と大幅な増益を記録した。",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "特筆すべきは、主力である特装車セグメントが15％増収と業績を牽引した点だ。社会インフラの整備や維持管理、そして電力・通信網の構築といった、社会になくてはならない分野で同社の製品が高い評価を得ていることがわかる。さらに、部品・修理セグメントも堅調に推移しており、製品納入後のアフターサポートまで一貫して顧客の信頼を獲得している証左と言えるだろう。この好調な業績を背景に、同社は1株当たり年間配当を前期比15円増の55円に増配した。株主への還元も怠らない姿勢を示した。",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   },
+   {
+    "quote": "続く2026年3月期も、売上高3％増、経常利益1％増、最終利益3％増と堅実な成長を計画しており、年間配当も前期比5円増の60円とする方針を打ち出す。直近の四半期決算では、連結経常利益が前年同期比で41.9％増と大きく伸びており、今期も好調な滑り出しを見せている。",
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "アイチコーポレーション新卒採用【公式】 (@aichicorp_saiyo) / X アイチコーポレーション新卒採用の公式アカウントです。 採用担当がイベントや、会社のことについてつぶやいていきます。 〜世界のインフラ整備を、 環境から変えていく〜 #27卒 #28卒 #就活 #インターン #完成車メーカー #製造業 詳細はコチラ！",
+    "url": "https://x.com/aichicorp_saiyo",
+    "pass": 3
+   },
+   {
+    "quote": "商用車メーカーの中の人 on X: \"サイタマにアイチがあるって事を知っ... 高所作業車で圧倒的な存在感を誇るアイチコーポレーション。 トラックに架装される高所作業車では約7割のシェアを持つトップメーカー。 社名がアイチだから本社は愛知県……と思いきや、まさかの埼玉県上尾市なんですよ。",
+    "url": "https://x.com/trucknakanohito/status/2100344246054326468",
+    "pass": 3
+   },
+   {
+    "quote": "\"#アイチコーポレーション\" - Results on X | Live Posts & Updates Results for \"#アイチコーポレーション\" on X (Twitter). Find the latest posts, discussions, and updates about #アイチコーポレーション. 19 results found.",
+    "url": "https://x.com/hashtag/アイチコーポレーション",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーション新卒採用【公式】 (@aichicorp_saiyo) / X Oct 5, 2023 · アイチコーポレーション新卒採用の公式アカウントです。 採用担当がイベントや、会社のことについてつぶやいていきます。 〜世界のインフラ整備を、 環境から変えていく〜 #27卒 #28卒 #就活 #インターン #完成車メーカー #製造業 詳細はコチラ！",
+    "url": "https://x.com/aichicorp_saiyo",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "伊藤忠商事株式会社 - 【株式会社アイチコーポレーション株式の追加取... Jun 1, 2026 · 【株式会社アイチコーポレーション株式の追加取得完 了および両社協業のさらなる推進について】 伊藤忠商事は、アイチコーポレーションの株式追加取 得を完了しました。",
+    "url": "https://www.facebook.com/itochu.corp/posts/株式会社アイチコーポレーション株式の追加取得完了および両社協業のさらなる推進について伊藤忠商事はアイチコーポレーションの株式追加取得を完了しました今回の追加取得/1496897845563941/",
+    "pass": 3
+   },
+   {
+    "quote": "アイチコーポレーション - Facebook アイチコーポレーション - Facebook ... アイチコーポレーション",
+    "url": "https://www.facebook.com/pages/アイチコーポレーション/199504726748094/",
+    "pass": 3
+   },
+   {
+    "quote": "伊藤忠商事株式会社 - 【株式会社アイチコーポレーション株式の追加取... 【株式会社アイチコーポレーション株式の追加取得について】 伊藤忠商事は、持分法適用会社であるアイチコーポレーションの株式を追加取得することを決定しました。 ...",
+    "url": "https://www.facebook.com/itochu.corp/posts/株式会社アイチコーポレーション株式の追加取得について伊藤忠商事は持分法適用会社であるアイチコーポレーションの株式を追加取得することを決定しましたアイチコーポレー/1450531650200561/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aichi-corp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/aboutus",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company/company_philosophy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company/company_outline",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company/company_history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company/history_aichi/history01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company/company_group",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company/bases/bases_service",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/company/history_aichi/history02",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%81%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%81%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wikiwand.com/ja/%E3%82%A2%E3%82%A4%E3%83%81%E3%82%B3%E3%83%BC%E3%83%9D%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://aicorpo.com/about/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itimanufacturing.com/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dipro.co.jp/news/detail?id=301",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fitsmallbusiness.com/best-white-label-crm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ongraph.com/white-label-software/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.personizely.net/blog/white-label-saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Intel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aichi-corp.co.jp/ir/kesan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://firmnavi.com/companies/jp-6345",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://the-shashi.com/tse/6345/financials/summary/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sankituushin/n/n0610acc88cbc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/aichicorp_saiyo",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/trucknakanohito/status/2100344246054326468",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/itochu.corp/posts/株式会社アイチコーポレーション株式の追加取得完了および両社協業のさらなる推進について伊藤忠商事はアイチコーポレーションの株式追加取得を完了しました今回の追加取得/1496897845563941/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/アイチコーポレーション/199504726748094/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/itochu.corp/posts/株式会社アイチコーポレーション株式の追加取得について伊藤忠商事は持分法適用会社であるアイチコーポレーションの株式を追加取得することを決定しましたアイチコーポレー/1450531650200561/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/アイチコーポレーション",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/aichicorp_saiyo",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイチコーポレーション 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイチコーポレーション",
+    "https://www.aichi-corp.co.jp/",
+    "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "https://www.itochu.co.jp/ja/news/press/2025/250319.html",
+    "https://www.nikkei.com/article/DGXZQOUC308380Q5A730C2000000/",
+    "https://the-shashi.com/tse/6345/",
+    "https://www.aichi-corp.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイチコーポレーション 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アイチコーポレーション Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイチコーポレーション",
+    "https://www.aichi-corp.co.jp/",
+    "https://www.wikiwand.com/ja/アイチコーポレーション",
+    "https://aicorpo.com/about/company/",
+    "https://shikiho.toyokeizai.net/stocks/6345/corporate",
+    "https://www.aichi-corp.co.jp/en/",
+    "https://www.aichi-steel.co.jp/ENGLISH/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイチコーポレーション manufacturing customer case study",
+   "results": [
+    "https://itimanufacturing.com/success-stories/",
+    "https://www.dentsusoken.com/case_report/case/2016aichicorp.html",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.dipro.co.jp/news/detail?id=301",
+    "https://www.aichi-corp.co.jp/",
+    "https://www.tmaxsoft.com/jp/case-study/view?caseSeq=187",
+    "https://www.aichi-corp.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイチコーポレーション white label OR reseller OR partner program",
+   "results": [
+    "https://fitsmallbusiness.com/best-white-label-crm/",
+    "https://www.ongraph.com/white-label-software/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.personizely.net/blog/white-label-saas",
+    "https://whop.com/blog/reseller-programs/",
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.thehoth.com/resellers/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイチコーポレーション founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Intel",
+    "https://www.aichi-corp.co.jp/ir/kesan",
+    "https://firmnavi.com/companies/jp-6345",
+    "https://the-shashi.com/tse/6345/financials/summary/",
+    "https://www.traders.co.jp/stocks/61_6345/achievement",
+    "https://gurafu.net/jpn/aichi",
+    "https://shikiho.toyokeizai.net/stocks/6345"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイチコーポレーション",
+   "results": [
+    "https://note.com/deft_knot1002/n/n6b5c44cb25a5",
+    "https://note.com/kuuna_freedom/n/n6bdf1a77f3c0",
+    "https://note.com/good_abelia4787/n/n4e8558fa326f",
+    "https://note.com/sankituushin/n/n0610acc88cbc",
+    "https://note.com/bright_bee861/n/n397c18155930",
+    "https://note.com/100k_labo/n/n4bb8768c5e4b",
+    "https://note.com/sankituushin/n/nc7c125fd2bb7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイチコーポレーション",
+   "results": [
+    "https://x.com/aichicorp_saiyo",
+    "https://about.x.com/en",
+    "https://jf.x.com/images/media-preview/2126989724489601182",
+    "https://x.com/trucknakanohito/status/2100344246054326468",
+    "https://help.x.com/en/using-x",
+    "https://x.com/trucknakanohito/status/1800816361155002548",
+    "https://about.x.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイチコーポレーション",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com アイチコーポレーション",
+   "results": [
+    "https://www.facebook.com/itochu.corp/posts/株式会社アイチコーポレーション株式の追加取得完了および両社協業のさらなる推進について伊藤忠商事はアイチコーポレーションの株式追加取得を完了しました今回の追加取得/1496897845563941/",
+    "https://www.facebook.com/pages/アイチコーポレーション/199504726748094/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/itochu.corp/posts/株式会社アイチコーポレーション株式の追加取得について伊藤忠商事は持分法適用会社であるアイチコーポレーションの株式を追加取得することを決定しましたアイチコーポレー/1450531650200561/",
+    "https://www.facebook.com/sycorporation/",
+    "https://www.facebook.com/hashtag/アイチコーポレーション/",
+    "https://www.facebook.com/itochu.corp/photos/d41d8cd9/1076880342422477/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイチコーポレーション note 社長",
+   "results": [
+    "https://the-shashi.com/tse/6345/ceo/",
+    "https://kigyo-scope.jp/company/6345/ceo/",
+    "https://the-shashi.com/tse/6345/executives/ceo/nakazawa-shunichi/",
+    "https://shachojp.com/p/aichi",
+    "https://note.com/sankituushin/n/nd49ab2ea4f2f",
+    "https://www.nikkan.co.jp/articles/view/00777899",
+    "https://www.aichi-corp.co.jp/hubfs/aichi-corp.co.jp/files/news/2025/12/20251226_jinji.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイチコーポレーション X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイチコーポレーション",
+    "https://x.com/hashtag/アイチコーポレーション",
+    "https://x.com/aichicorp_saiyo",
+    "https://www.aichi-corp.co.jp/",
+    "https://www.aichi-corp.co.jp/ir/kesan",
+    "https://finance.yahoo.co.jp/cm/message/1006345/a5a2a5a4a5aa53a1bca5dda5la1bca57a5ga5s",
+    "https://wolf-fun.secret.jp/?cmd=stock_detail&code=6345"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "料金": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

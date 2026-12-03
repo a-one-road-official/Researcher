@@ -1,0 +1,427 @@
+{
+ "name": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:22:08.233921+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ | Machineer — Oct 13, 2026 · MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ - Metal İşleme Makineleri - Nilüfer, Bursa. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleple...",
+    "url": "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "pass": 3
+   },
+   {
+    "quote": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ - maktekfuari.com — About Master Teknik Makina: Master Teknik Makina, a company with many years of experience in the sheet metal processing machinery sector, transferred its expertise to the field in December 2020 and provides professional sales and service.",
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ — Master Teknik Makina is the sole distributor in Turkey for ADH, a leading Chinese manufacturer of intelligent sheet metal equipment, including CNC press brakes, fiber laser cutting machines, and automated production lines.",
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Master Teknik Makina, a company with many years of experience in the sheet metal processing machinery sector, transferred its expertise to the field in December 2020 and provides professional sales and service.",
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "We offer the most reliable and innovative solutions in the maintenance, repair, and technical support of CNC punch, laser cutting, bending, and other sheet metal processing machines, and in providing machines and combinations tailored to our customers' needs.",
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Master Teknik Makina is the sole distributor in Turkey for ADH, a leading Chinese manufacturer of intelligent sheet metal equipment, including CNC press brakes, fiber laser cutting machines, and automated production lines.",
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Master Teknik Makina is the sole distributor in Turkey for ADH, a leading Chinese manufacturer of intelligent sheet metal equipment, including CNC press brakes, fiber laser cutting machines, and automated production lines.",
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.masterteknikmakina.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknikmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknik.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknikmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknik.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknikmakina.com/hakkimizda",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknikmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknik.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknikmakina.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknikmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.masterteknik.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "status": "network_error:SSLError",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.maktekfuari.com/brand/master-teknik-makina-muhsanticltdsti",
+    "https://www.masterteknikmakina.com/en",
+    "https://masterteknik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.masterteknikmakina.com/en",
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.maktekfuari.com/brand/master-teknik-makina-muhsanticltdsti",
+    "https://masterpick.net/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ 株式会社",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.masterteknikmakina.com/hakkimizda",
+    "https://www.maktekfuari.com/brand/master-teknik-makina-muhsanticltdsti",
+    "https://www.mastertechnic.com.tr/iletisim.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＡＳＴＥＲ　ＴＥＫＮİＫ　ＭＡＫİＮＡ　ＭÜＨ．ＳＡＮ．ＴİＣ．ＬＴＤ．ŞＴİ",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknikmakina.com/en",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.masterteknik.net/",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://www.maktekfuari.com/brand/master-teknik-makina-muhsanticltdsti",
+    "https://masterpick.net/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTERTEKNİKMAKİNAMÜH.SAN.TİC.LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ Japan",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://www.masterteknikmakina.com/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.mastertechnic.com.tr/iletisim.html",
+    "https://masterteknik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ 日本",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.masterteknik.net/",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://www.masterteknikmakina.com/hakkimizda",
+    "https://www.maktekfuari.com/brand/master-teknik-makina-muhsanticltdsti",
+    "https://masterteknik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ 日本 導入",
+   "results": [
+    "https://www.masterteknikmakina.com/en",
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.mastermakina.com/",
+    "https://www.mastertechnic.com.tr/iletisim.html",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ Japan",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://www.masterteknikmakina.com/hakkimizda",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.mastertechnic.com.tr/iletisim.html",
+    "https://masterteknik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ manufacturing customer case study",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://masterteknik.com/iletisim/",
+    "https://www.masterteknikmakina.com/en",
+    "https://www.mastermakina.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ founded funding employees revenue",
+   "results": [
+    "https://www.masterteknikmakina.com/en",
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://masterteknik.com/iletisim/",
+    "https://www.mastermakina.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://x.com/MakMuhMert",
+    "https://x.com/estu_makine",
+    "https://jf.x.com/images/media-preview/2090201138901455297",
+    "https://x.com/insuteknik",
+    "https://x.com/blsmuhendislik",
+    "https://x.com/TeknikCt",
+    "https://x.com/sbc_showa"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://tr.linkedin.com/company/masterteknikmakina",
+    "https://tr.linkedin.com/in/master-makina-b8b838329",
+    "https://www.linkedin.com/company/master-metal-san-ti̇c-ltd-şti̇",
+    "https://www.linkedin.com/company/master-metal-sanayi̇-ti̇c-ltd-şti̇",
+    "https://tr.linkedin.com/company/mastermakina",
+    "https://tr.linkedin.com/in/mustafaozbay0",
+    "https://tr.linkedin.com/in/ali-çiçek-24b941121"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ",
+   "results": [
+    "https://www.facebook.com/masterteknikmakina/",
+    "https://www.facebook.com/Master-Teknik-Ltd-Şti-399770653221694/",
+    "https://www.facebook.com/makfenmachineryTR/",
+    "https://www.facebook.com/masteknikservis/",
+    "https://www.facebook.com/masterteknikmuhendislik/",
+    "https://www.facebook.com/Mesteknik/",
+    "https://www.facebook.com/Master-Teknik-Elektrik-Elektronik-Mekanik-Sanayi-ve-Ticaret-Ltd-Şti-316053695205813/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ note 社長",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://www.masterteknikmakina.com/hakkimizda",
+    "https://www.mastertechnic.com.tr/iletisim.html",
+    "https://www.maktekfuari.com/en/brand/master-teknik-makina-muhsanticltdsti",
+    "https://masterteknik.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MASTER TEKNİK MAKİNA MÜH.SAN.TİC.LTD.ŞTİ X 投稿",
+   "results": [
+    "https://www.masterteknikmakina.com/",
+    "https://www.masterteknik.net/",
+    "https://machineer.com.tr/tr/firmalar/master-teknik-makina-muh",
+    "https://masterpick.net/",
+    "https://www.mastermakina.com/",
+    "https://www.mastertechnic.com.tr/iletisim.html",
+    "https://www.masterteknikmakina.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

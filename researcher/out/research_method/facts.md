@@ -784,6 +784,8 @@
 ## コンサル・アナリストのリサーチの型（consultant research methodology）
 - 文脈：型
 - 手順・やり方：
+  - 「このステップで行うべきことは、（１）で特定したリサーチで答える論点に対し、仮説を持ったうえでアプローチ・情報ソース・大まかな時間配分を明確化することです」（https://gaishishukatsu.com/archives/36953）
+  - 「このステップは基本的にひたすら手足を動かす段階で、少しずつ慣れていくしかないのですが、制限時間とやらなければいけないことの全体像を睨んで時間の上手な使い方をすることで、効率を引き上げて徹夜を回避することができます」（https://gaishishukatsu.com/archives/36953）
   - 「つまり「若手のうちはコツコツ、マネージャー到達で一気に跳ねる」というのが、この会社の給与カーブの実態に近い」（https://note.com/consulting_lab15/n/n08265e3c8f88）
   - 「まずはマネジャーを目指すのがファーストステップ」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
   - 「成果に自信が持てないコンサルタントへ：不安と向き合いパフォーマンスを上げる方法」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
@@ -797,8 +799,6 @@
   - 「新卒で入った総合系コンサルティングファームで3年経ち、ステップアップのタイミングだと思ったからです」（https://my-vision.co.jp/success-stories/case216）
   - 「将来的に事業会社に行くつもりでしたが、もう少しコンサルティングファームでステップアップしたいと思ったからです」（https://my-vision.co.jp/success-stories/case216）
   - 「いきなり転職先のリストを紹介されるのではなく、私の理想のキャリアを実現するために、どういったキャリアステップで進んでいくのが良いのかについて親身に考えていただきました」（https://my-vision.co.jp/success-stories/case216）
-  - 「知っているだけでコンサル未経験者であっても誰もが真似できる「コツ」」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「キックオフのゴールは、現状仮説として考えている結論の初期共有とプロジェクトの進め方の合意」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
 - 突き合わせ・推定：
   - 「つまり「どの業界の、どんな課題を、どんな専門性で解くか」という掛け算が、入社した瞬間からキャリアの個性を作り始める設計になっている」（https://note.com/consulting_lab15/n/n08265e3c8f88）
   - 「一般的には、初期段階で課題の整理と目標設定を行い、情報収集や仮説検証を経て解決策を提示」（https://consulgo.jp/article/consulting-project/）
@@ -816,21 +816,21 @@
   - 「健康リスクAI予測から効果シミュレーション、人的資本経営指標策定への試み — AIで健康投資の効果検証を支える経営へ —」（https://www.dir.co.jp/business/case/index.html）
   - 「キックオフのゴールは、現状仮説として考えている結論の初期共有とプロジェクトの進め方の合意」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
 - 一次情報の探し方：
-  - 「そして採用面で特徴的なのが「セクター（業界別）×ユニット（専門性別）」というマトリクス編成だ」（https://note.com/consulting_lab15/n/n08265e3c8f88）
-  - 「EYSCの採用広報を見ると、繰り返し強調されているのが「キャリアパスの広さ」だ」（https://note.com/consulting_lab15/n/n08265e3c8f88）
-  - 「当社では本投稿でご案内したリサーチ・トラックを含む三つのトラックのプロフェッショナルの採用を原則として常に実施しています」（https://note.com/logospartners/n/nf52c62f3e65d）
-  - 「事業会社での経験が長い方や、海外MBAを取得済みの方は、中途採用の場合、このコンサルタントから始まる方もいらっしゃいます」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
-  - 「中途採用でコンサルティングファームへの転職をされる方の場合、まずはマネジャーのポジションを目指すことが最初のマイルストーンかと思います」（https://career-incubation.co.jp/consulting/research/forefront/post-28.html）
-  - 「担当をしてくれた町田さんが、コンサルティングファームや各ファームの求人に関して、表面的な内容だけでなく、所属しているコンサルタントの人柄や、実際のプロジェクト事例などの知識を多く有していたため、各ファームの特徴・傾向について確信を持ちながら面接を進めることが出来ました」（https://my-vision.co.jp/success-stories/case216）
-  - 「町田さんは戦略系コンサルティングファームの業界動向や採用のトレンドを熟知しており、私の経験であればどのファームに内定の可能性があるか？各ファームを目指す場合にはどんな対策がどの程度必要か？を忖度なく教えていただきました」（https://my-vision.co.jp/success-stories/case216）
-  - 「きっかけは、以前に転職活動をしていた知人が、人気企業にことごとく不採用になったという話を聞いたことでした」（https://my-vision.co.jp/success-stories/case216）
-  - 「しかし、営業職出身でも採用しているファームがあると山中 さんから伺い、コンサル業界を目指そうと思いました」（https://my-vision.co.jp/success-stories/case216）
-  - 「そこには第二新卒向けの求人も含まれていて、自分のキャリアでも幅広い選択肢があることが分かり、とても感動したことを覚えています」（https://my-vision.co.jp/success-stories/case216）
-  - 「24歳という年齢で転職できたことで、ポテンシャル枠としてこれまでの業務経験をあまり重視されずに採用されましたし、仮に5年後とかであれば取れる選択肢も一気に減っていたと思います」（https://my-vision.co.jp/success-stories/case216）
-  - 「実際に私が行きたいと思っていたファームは、既にITやDXなどの経験がある方でも採用されにくいぐらい難関のファームで、当然私の今の業務経験では難しいポジションでした」（https://my-vision.co.jp/success-stories/case216）
-  - 「自分に合った求人紹介だけでも本当に助かったのですが、選考対策も非常に手厚く、感謝しています」（https://my-vision.co.jp/success-stories/case216）
-  - 「横浜国立大学を卒業後、飲料メーカーに入社し、マーケティング職を経験し、その次に企画職として新規事業の立ち上げ、他に採用人事を経験しました」（https://my-vision.co.jp/success-stories/case216）
-  - 「過去の採用実績を元に、看護師からの挑戦であっても採用実績・内定可能性があるファームを探し出しご提案いただけ、大変助かりました」（https://my-vision.co.jp/success-stories/case216）
+  - 「当社では三つのトラックのプロフェッショナルの採用を原則として常に実施しています」（https://note.com/logospartners/n/nf8590715c903）
+  - 「当社では三つのトラックのプロフェッショナルの採用を原則として常に実施しています」（https://note.com/logospartners/n/n1336b63e98cd）
+  - 「リサーチ＆コンサルティングユニット｜新卒採用情報｜みずほ証券株式会社」（https://career.mizuho-sc.com/new_graduate/atfirst03/field04.html）
+  - 「ベイン・アンド・カンパニー 中途採用候補者向けキャリアセミナー」（https://www.movin.co.jp/consul/career_works/analyst.html）
+  - 「経営戦略コンサルティングに興味のある中途採用希望者必見！外資戦略コンサルティングファーム「ベイン・アンド・カンパニー」がオンラインキャリアセミナーを開催」（https://www.movin.co.jp/consul/career_works/analyst.html）
+  - 「ベイン・アンド・カンパニーで中途採用の1day選考会を開催！世界的な戦略コンサルで働くチャンスです」（https://www.movin.co.jp/consul/career_works/analyst.html）
+  - 「PwCコンサルティング X-Value＆Strategyチーム 中途採用キャリアセミナー」（https://www.movin.co.jp/consul/career_works/analyst.html）
+  - 「クライアントの経営アジェンダの設定から解決までを一貫して支援するPwC X-Value & Strategyチームにて中途採用向けのキャリアセミナーが開催されます！部門概要、プロジェクト事例のご紹介に加えて、現役コンサルタントとの座談会も予定されています」（https://www.movin.co.jp/consul/career_works/analyst.html）
+  - 「企業年金案件では、マネージャー・ストラクチャー構築（運用するファンドの構成）が主要な業務となっており、公的年金案件とは異なる業務内容であるため難しさを感じることも多いですが、先輩社員に助言をもらいながら、日々勉強を続けています」（https://www.nfrc.co.jp/careers/emp_intro.html）
+  - 「業界を選び、条件を入れて求人検索」（https://www.antelope.co.jp/）
+  - 「PEファンドの採用基準はなぜファンドごとに異なるのか」（https://www.antelope.co.jp/）
+  - 「今回は、PEファンドの中途採用における採用ターゲットや、ファンドごとの採用方針の違いについてお話ししたいと思います...」（https://www.antelope.co.jp/）
+  - 「資産運用業界の採用ニーズは引き続き強く、運用から営業、ミドル・バックまで幅広いポジションで募集が行われています」（https://www.antelope.co.jp/）
+  - 「2026年上期 投資銀行の採用動向と下期の見通し」（https://www.antelope.co.jp/）
+  - 「2026年1～6月の投資銀行領域における採用動向を振り返ってみたいと思います」（https://www.antelope.co.jp/）
 - 失敗・落とし穴：
   - 「※本サイトに掲載されている記事の内容は、正しく客観的な情報を提供するように務めていますが、情報に誤りがあったり、古くなっていることがあることをご了承願います」（https://consulgo.jp/article/consulting-project/）
   - 「ただし、事業会社の選考と同じ感覚で臨むと、書類でも面接でも落ちやすくなるので注意が必要です」（https://www.tiglon-partners.com/knowledge/a10bb00000055sdyaa/21457/）
@@ -848,6 +848,11 @@
   - 「確かに、経験上アンケートにかいてある内容を鵜呑みにするのは危険であります」（https://note.com/lpkojitaku/n/n34c9eadcab84）
   - 「また、性別やライフスタイルの異なる消費者を同一グループに混ぜないように注意しよう」（https://note.com/lpkojitaku/n/n34c9eadcab84）
 - 実例：
+  - 「例えばリサーチアナリストの基本給は1,200万円であり、これはジュニアアソシエイトの基本給である1,750万円の約70%に相当しており、またオペレーションアソシエイトはアナリストの基本給の1,500万円の70%の1,050万円となっています」（https://note.com/logospartners/n/n1336b63e98cd）
+  - 「例えばある年度のコンサルティングトラックの基本給に対する業績連動賞与の比率が30%であれば、リサーチ・オペレーショントラックの比率は15%となります」（https://note.com/logospartners/n/n1336b63e98cd）
+  - 「リサーチは経営戦略に近しい場に従事する戦略コンサルタントの主業務の一つであり、市場環境の調査・競合サービスの調査・最新事例の調査を行うことで、戦略策定に必要なファクトを整理しています」（https://www.arts-crafts.co.jp/post-16243/）
+  - 「なので、今回は、戦略コンサルタントが実施する「リサーチの基本やまとめ方」について、実例を交えて紹介しようと思います」（https://www.arts-crafts.co.jp/post-16243/）
+  - 「上記にも述べた通り、戦略策定のためには「市場環境の調査・競合サービスの調査・最新事例の調査」等を行います」（https://www.arts-crafts.co.jp/post-16243/）
   - 「EYSCの職位は、下から順にコンサルタント（新卒はアナリストからのケースもあり）→シニアコンサルタント→マネージャー→シニアマネージャー→ディレクター→パートナーという6段階に分かれている」（https://note.com/consulting_lab15/n/n08265e3c8f88）
   - 「新卒入社者でも20代でマネージャーに昇格するケースは珍しくなく、これがコンサル業界特有の「若くして責任を持つ」文化の象徴になっている」（https://note.com/consulting_lab15/n/n08265e3c8f88）
   - 「例えばビジネスDDにおいては、コンサルティング・トラックと同様に消費者調査、有識者ヒアリング、デスクトップリサーチ、内部データ分析などをリードすることになります」（https://note.com/logospartners/n/nf52c62f3e65d）
@@ -858,12 +863,8 @@
   - 「その後、ExcelやBIツールを使ってデータを加工・視覚化し、PowerPointで分析結果や提案資料を作成」（https://consulgo.jp/article/consulting-analyst/）
   - 「分析結果をわかりやすく説明し、意思決定を支援できる力」（https://consulgo.jp/article/consulting-analyst/）
   - 「実際の現場では、リサーチや分析を重ねた結果が、プロジェクトの意思決定や施策に活かされる場面が多く、」（https://consulgo.jp/article/consulting-analyst/）
-  - 「論理的思考力は先天的な資質だけでなく、日々の業務や読書、ケーススタディを通じて伸ばせるスキルであり、継続的なトレーニングが大きな武器になります」（https://consulgo.jp/article/consulting-analyst/）
-  - 「試験は一次・二次に分かれ、知識だけでなくケースに基づく実践的な課題解決能力も問われるため、アナリストとしての思考力を鍛えるには最適な資格といえます」（https://consulgo.jp/article/consulting-analyst/）
-  - 「具体的にイメージを持っていただけるよう、ケーススタディのような形でご説明します」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「先ほど台湾かタイがいいとおっしゃっていたけど、例えば、台湾なんてうちは全く手を出したことがないんだよなあ」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
-  - 「ケーススタディのため、トピックは限りなくシンプルな例にしていますし、マネジャーとアナリストの発言も意図的に落差の大きい内容にしています」（https://note.com/taticodesportivo/n/nf0af68bfab8c）
 - 検索結果の抜粋：
+  - 「リサーチ ＆ コンサルティング ユニット - みずほ証券 採用情報 — リサーチ ＆ コンサルティング ユニット - みずほ証券 採用情報 みずほ証券 採用情報 https://career.mizuho-sc.com > atfirst03 > field04」（https://career.mizuho-sc.com/new_graduate/atfirst03/field04.html）
   - 「【コンサル流】リサーチにおける考え方 - アーツアンドクラフツ株式会... — Sep 30, 2022 · 目次 [ ] リサーチの重要性 リサーチ方法（デスクリサーチ）の紹介 ①リサーチ目的の確認 ②リサーチプランの設計 ③リサーチの実施 ④アウトプットの作成 実例の紹介 ①リサーチの目的（実例） ②リサーチプランの設計（実例） ③リサーチの実施（実例）」（https://www.arts-crafts.co.jp/post-16243/）
   - 「【コンサル流】リサーチにおける考え方 - アーツアンドクラフツ株式会... — Sep 30, 2022 · 外資就活（2022）「調査・リサーチの成果を最大化する方法｜現役コンサルタントが語るプロフェッショナルの極意 (2)」 みずほ銀行（2022）「コンテンツ産業の展望 2022 ～日本企業の勝ち筋～」」（https://www.arts-crafts.co.jp/post-16243/）
   - 「【 コンサル 流】 リサーチ における考え方 — 【 コンサル 流】 リサーチ における考え方 アーツアンドクラフツ株式会社 - https://www.arts-crafts.co.jp > post-16243」（https://www.arts-crafts.co.jp/post-16243/）
@@ -878,7 +879,6 @@
   - 「外資系コンサルのリサーチ技法｜MIDAS_TOUCH — Nov 1, 2025 · リサーチを単なる情報収集ではなく「思考を構築するための営み」として捉え、目的設定から仮説構築、情報の収集と検証、そして洞察の導出に至るまでの流れを、明確な方法論として描いています。」（https://note.com/ten365_blog/n/n7c6df28110e7）
   - 「【3分でわかる】外資系コンサルのリサーチ技法｜事象を観察し本質を見... — May 9, 2025 · ただ情報を集めるのではなく、“仮説を持って調べ、構造を掴み、答えを導く”のがプロのリサーチ。 検索も闇雲に始めるのではなく、「何のために何を調べるか」を設計する力が問われる。 情報の海に溺れず、泳ぎきるための羅針盤が本書にはある。」（https://note.com/hiradairaheipei/n/ne937a31c89c1）
   - 「【3分で読める】外資系コンサルのリサーチ技法｜事象を観察し本質を見... — May 9, 2025 · 検索で得られる情報だけでは足りないとき、 現地調査、ユーザーインタビュー、定量アンケートなどで“情報をつくる”手法がある。 この「能動的リサーチ」は、 一次情報の価値と信頼性 を高める強力な武器になる。」（https://note.com/hiradairaheipei/n/na29c20d99741）
-  - 「コンサル流リサーチ術：質の高いアウトプットを最速で生み出す方法｜3... — Dec 1, 2025 · コンサルだけでなく、すべての知的生産に携わる人にとって必読の一冊。 「やるべきことを絞る」「意味のある問いから始める」という本記事の要点と完全に一致しています。 ⸻ まとめ：リサーチ力は「探す力」ではなく「絞る力」」（https://note.com/gomaengineer/n/nf0782f7d7838）
 
 ## OSINT 企業調査の手法（調査報道・OSINTアナリスト）（OSINT company investigation methodology analyst）
 - 文脈：凄腕・OSINT
@@ -2869,8 +2869,8 @@
 - 一次情報の探し方：
   - 「follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
   - 「1. **Trace to the birth certificate:** follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and *with what incentive* (vendor research isn't wrong by default, but its selection pressure is part of the record).」（https://skillmd.com/skills/mohitagw15856/source-triangulation）
-- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
-- 実例：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## コンサルの調べ方（目的・予想の仮説・公益社団法人の調査報告）（consulting desk research hypothesis expected answer association reports）
 - 文脈：分析の型
@@ -5115,22 +5115,23 @@
 ## 競合・非上場の売上の調べ方を手順で書いた実務記事（公開情報の組み合わせ・推定の式・失敗例）（how to research competitor revenue private company step by step sources）
 - 文脈：推定
 - 手順・やり方：
-  - 「売上に対する比率を見る場合は同じ範囲の売上を分母にし、他社と集計方法が違う項目を同じ費用として並べないようにします」（https://www.delight-solutions.co.jp/column/%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E5%88%86%E6%9E%90%E6%89%8B%E6%B3%95/competitor-sales-research/）
-  - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「電子公告とは、決算公告などの法定公告をインターネット上で公開する方法です」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「帝国データバンクの決算公告を無料で検索する方法｜有料サービスとの違いも解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「帝国データバンクで決算公告を無料検索する方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「本記事では「官報 決算公告 非上場」というニーズに応えるため、電子官報・有料データベース・民間サービスを使い分けて非上場会社の決算公告を調べる方法を、実務担当者向けに体系的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「定款に公告方法の定めがない場合は官報が自動適用」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「官報で非上場会社の決算公告を調べる3つの方法」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法1：電子官報（kanpou.go.jp）— 最もシンプルな無料検索」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法2：官報情報検索サービス（国立印刷局）— 過去の官報を調べたい場合」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「方法3：民間データベース・官報AIサービス」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「会社法939条4項は「公告方法についての定款の定めがないときは、公告方法は官報に掲載する方法とする」と定めています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「つまり、定款に電子公告や日刊新聞公告の方法を定めていない会社は、自動的に「官報」が公告方法になります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
+  - 「The Guide on How to Conduct Competitor Research Effectively」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「How to Conduct Competitor Research: A Quick Guide to Competitive Analysis」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「This guide walks through the steps of effective competitor research (also known as competitive analysis) – from pinpointing your direct and indirect competitors to gathering actionable insights that drive a successful business strategy.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Step 1: Identifying Your Direct and Indirect Competitors」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Step 2: Gather Information on Competitors」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Step 3: Comparing Strengths, Weaknesses, and Market Gaps」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Step 4: Presenting Your Findings in a Competitive Analysis Report」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Step 5: Taking Action and Gaining a Competitive Edge」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Final Thoughts and Next Steps」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Before we dive into the specifics of the competitor analysis framework, it's probably worth defining the difference between market research and competitive analysis.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Market research helps you find customers, while competitive analysis helps make your business unique and find a competitive advantage. Knowing how to conduct competitor research can help you refine your business strategy, identify market gaps and opportunities, and better serve your target audience.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Companies that might not offer the exact same product, but they solve the same customer problem through a different method. Your target audience may overlap partially with theirs. For instance, a gym’s indirect competitor could be a fitness app – different offerings, but both vying to satisfy the customer’s need for exercise and wellness.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「your competitors are, the next step is to gather as much relevant information about them as possible.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「To collect all this data, you'll probably need to use a mix of both primary and secondary research methods.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Beyond individual competitor weaknesses, take a step back and consider the market as a whole. Are there customer needs that none of the competitors currently address well? This might be revealed by customer comments or by underserved segments.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
 - 突き合わせ・推定：
+  - 「For public companies, you can find revenue and growth data in annual reports. For private ones, you may need to rely on news articles, industry reports, or estimates from databases.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
   - 「A defensible estimate whose assumptions you can show and defend」（https://www.flares.tech/sources/competitor-revenue）
   - 「Data provider estimates」（https://www.flares.tech/sources/competitor-revenue）
   - 「App store revenue estimates」（https://www.flares.tech/sources/competitor-revenue）
@@ -5145,7 +5146,6 @@
   - 「App store revenue estimates.」（https://www.flares.tech/sources/competitor-revenue）
   - 「You already know something no database does: how often you meet them, and how often they win. If you compete in 200 deals a year and they take 60 of them, you can size their revenue in your segment directly from your own average contract value. It is the narrowest estimate on this list and frequently the most decision-useful, because it is scoped to the market you actually sell in.」（https://www.flares.tech/sources/competitor-revenue）
   - 「Write Filed, Stated or Estimated next to every number, every time. This single habit does more for the credibility of a competitive report than any amount of extra research.」（https://www.flares.tech/sources/competitor-revenue）
-  - 「Do not publish an estimate in a way that implies it is audited. Stating a modelled figure as fact about a named company is a reputational and, in some jurisdictions, a legal risk.」（https://www.flares.tech/sources/competitor-revenue）
 - 一次情報の探し方：
   - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説 | 電子決算公告ドットコムMagazine」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「官報で非上場会社の決算公告を調べる方法｜電子官報・DBの活用法まで解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
@@ -5163,6 +5163,8 @@
   - 「方法3：民間データベース・官報AIサービス」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「官報の決算公告に何が書いてあるのか——記載内容と「見方」」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
 - 失敗・落とし穴：
+  - 「In this article, we’ll explore the types of competitors worth tracking, a step-by-step research process, the tools that actually help, and the mistakes that waste the most time.」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
+  - 「Common mistakes to avoid」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
   - 「大会社の判定基準(資本金5億円・負債200億円)、注記の省略範囲、公告方法別の注意点を条文に沿って解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「注意点として、電子官報は無料ですが、2004年7月1日より前に掲載されたものは閲覧できません」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
   - 「官報決算公告のタイミングを完全解説｜定時総会後の申込スケジュールと注意点」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
@@ -5176,24 +5178,22 @@
   - 「ただし、ページに更新日があっても、売上の対象年度が新しいとは限らない点に注意してください」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「失敗への懸念を伝え、軌道修正につながったと回答した材料」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
   - 「注意したいのは、書かれている数字がいつ時点のものかです」（https://savee.co.jp/analytics/research/kyougou-chousa-yarikata/）
-  - 「In this guide, we’ll cover 12 sources, show how to match them to a decision, and explain how to stay ethical, measure results, and avoid common mistakes.」（https://www.questionpro.com/blog/competitive-intelligence-sources/）
-  - 「What common mistakes make competitive intelligence sources useless?」（https://www.questionpro.com/blog/competitive-intelligence-sources/）
 - 実例：
+  - 「A classic example of “substitute competitors” is how streaming services became substitutes for cable TV, or how ride-sharing apps disrupted the taxi industry. New entrants – start-ups or expanding companies – can quickly become direct competitors if they target your market with a similar offering.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Even industry news sites, trade publications, and third-party review sites might give you ideas. For example, industry reports or market research publications often list top players in a sector.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「means getting fresh data yourself – for example, interviewing customers (as mentioned), surveying consumers about brand perceptions, or even doing mystery shopping of a competitor’s service.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「How does their offering compare to yours? Identify areas of parity (where you and the competitor offer similar value) and areas of differentiation. For example, perhaps a competitor’s product has a feature yours lacks, or vice versa.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「The sales process can be a competitive factor – for example, one software competitor might have a frictionless self-service sign-up, while another requires talking to a sales rep and custom quotes.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「Seeing the data lined up makes it easier to spot differences. For example, you might notice Competitor A has the lowest price but also the lowest customer satisfaction, whereas Competitor B has the widest distribution but fewer product features.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「In writing the report, keep it clear and factual and use data and examples wherever possible. This lends credibility and weight to your analysis, and it’s useful for persuading stakeholders why certain actions are necessary.」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「For example, media intelligence platforms like」（https://www.cision.com/resources/insights/how-to-conduct-competitor-research/）
+  - 「A real example: How competitor research changes strategy」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
+  - 「What Is an NPS Survey Question? Meaning, Format, and Examples」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
+  - 「True Experimental Designs: Features, Types with Examples」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
+  - 「Case Studies (27)」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
+  - 「Complete Likert Scale Questions, Examples and Surveys for 5, 7 and 9 point scales. Learn everything about Likert Scale with corresponding example for each question and survey demonstrations.」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
+  - 「Learn everything about Net Promoter Score (NPS) and the Net Promoter Question. Get a clear view on the universal Net Promoter Score Formula, how to undertake Net Promoter Score Calculation followed by a simple Net Promoter Score Example.」（https://www.questionpro.com/blog/how-to-research-your-competitors/）
   - 「その結果、多くの非上場会社が官報（国が発行する公文書）に貸借対照表またはその要旨を掲載しています」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「設立時に定款をひな形通り作った中小企業の多くは公告方法を「官報」と定めているか、もしくは定めていない状態で放置していることが多く、その結果、決算公告は官報に掲載することになります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「4. 検索結果から対象の掲載号を選択し、PDF形式で本文を確認」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「そのため「いくら売り上げているのか」「利益が出ているのか」という最も知りたい情報が官報からは得られないケースが多い点は理解しておく必要があります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「違反に対する過料は法務局が職権で科すものですが、実態として積極的に摘発されているケースは少なく、義務を知らないまま未公告の状態が続いているケースがあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「大会社以外の中小企業では、貸借対照表の要旨を2枠で掲載するケースが最も多く、税込で75,000〜85,000円程度が一般的な費用感です」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「ただし、債務超過=即倒産ではなく、メインバンクの支援がある場合や事業再生中の場合などは継続しているケースもあります」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「食べチョクの決算公告はどこで見れる？運営会社ビビッドガーデンの実例で解説」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「内容・調べ方・合同会社USJとの違いを実例で解説し、自分で調べる手順も紹介します」（https://media.denshi-kessan-koukoku.com/columns/kanpou-kessan-koukoku-hijojo-kensaku/）
-  - 「決算公告から売上高を確認したいが見当たらない…その理由と、売上高が掲載される例外的なケース、確認できる代替の情報源までを会社法の条文に基づいて具体的に解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「決算公告での当期純損失・貸倒引当金の表記例、由来となった大正時代の慣習、（）表記との違いまで実例つきで解説します」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
-  - 「Since private company data is inherently uncertain, presenting a range (for example, $8–10 million) is more honest and useful than a single false-precision figure.」（https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/）
-  - 「Practical Example: Putting It All Together」（https://targetcompanyresearch.com/how-to-estimate-a-private-company's-revenue-(2026)/）
-  - 「Estimate customer count from logo walls, review volume and case studies, then multiply by a price you have already verified. Show your working, because the assumptions are what a reader will want to argue with.」（https://www.flares.tech/sources/competitor-revenue）
-  - 「This is the method worth learning properly, because it is the only estimate whose assumptions you can defend line by line. Estimate the customer count from named logos, review volume, case studies and any figure they publish, then multiply by an average contract value you derived from」（https://www.flares.tech/sources/competitor-revenue）
 
 ## 大学図書館・統計局の e-Stat の使い方の手引き（統計コード・ファイルとデータベース・注記・API）（e-Stat user guide university library statistics code database API）
 - 文脈：統計
@@ -6088,11 +6088,23 @@
 ## データ報道の手順（データ辞書・元データを上書きしない・現実との照合・論理の点検）（data journalism data dictionary verification workflow）
 - 文脈：突き合わせ
 - 手順・やり方：
+  - 「Data journalism applies quantitative analysis, statistical methods, and structured datasets to the reporting and presentation of news stories. This page covers how data journalism works mechanically, what distinguishes it from adjacent forms of reporting, what tensions arise in its practice, and how its core verification steps map onto broader」（https://journalismauthority.com/data-journalism/）
+  - 「applies statistical or computational methods — frequency counts, rate calculations, regression analysis, geographic aggregation — to derive findings. Tools in common professional use include Python (particularly pandas and geopandas libraries), R, SQL, and spreadsheet software such as Microsoft Excel or Google Sheets for simpler datasets.」（https://journalismauthority.com/data-journalism/）
+  - 「requires the reporter to check every derived figure against the underlying source data, test whether the analytical method is appropriate for the dataset structure, and have a second analyst independently replicate key findings. This is the phase most directly analogous to traditional source corroboration.」（https://journalismauthority.com/data-journalism/）
+  - 「translates findings into charts, maps, tables, or interactive graphics. The Reuters Graphics team and the New York Times's The Upshot are documented examples of in-house units that have published methodologies alongside their data stories, allowing readers to inspect source datasets directly.」（https://journalismauthority.com/data-journalism/）
+  - 「Publishing full methodology and source data is the gold standard for data journalism credibility, but it can expose the identities of individuals in datasets that were disclosed under confidentiality assumptions. De-identification is not always sufficient: the Netflix Prize dataset was re-identified by Narayanan and Shmatikoff (2008,」（https://journalismauthority.com/data-journalism/）
+  - 「Dataset selection, variable operationalization, analytical method, and visualization design all involve editorial choices that shape what the data appears to show. A crime rate story using raw incident counts versus population-adjusted rates will yield structurally different findings from the same underlying police records. Data journalism is systematic, not neutral.」（https://journalismauthority.com/data-journalism/）
+  - 「- Document every transformation step in a reproducible script or annotated spreadsheet」（https://journalismauthority.com/data-journalism/）
+  - 「- Publish the methodology in a standalone note or sidebar」（https://journalismauthority.com/data-journalism/）
   - 「A one-hour, basic video tutorial on how to use the ChatGPT Data Analysis tool」（https://journaliststoolbox.ai/ai-driven-data-tools/）
   - 「A step-by-step guide to analyzing data with Python and the Jupyter Notebook.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
   - 「An AI tool that helps you extract valuable information from any document and organizes with just a few steps.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
   - 「How to use GPT for Sheets and Docs add-ons」（https://journaliststoolbox.ai/ai-driven-data-tools/）
+- 突き合わせ・推定：
+  - 「- Cross-check at least one derived statistic against a published secondary source」（https://journalismauthority.com/data-journalism/）
 - 一次情報の探し方：
+  - 「The scope encompasses a wide range of activities: downloading and querying government databases, filing Freedom of Information Act requests for records in structured formats (as authorized under」（https://journalismauthority.com/data-journalism/）
+  - 「- Request data in machine-readable format (CSV, JSON, XML) rather than PDF」（https://journalismauthority.com/data-journalism/）
   - 「Turns text, images and PDFs into editable flowcharts and system architecture diagrams. Users can refine diagrams through chat, compare saved versions and export PNG, SVG or PDF for documentation and visual explanations. One guest diagram is free without registration, and further AI usage consumes credits; generated relationships and labels should be checked before publication.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
   - 「Turns your ideas and content into effective visuals that are interactive, editable and ready to present. Upload PDFs, web pages, documents and more.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
   - 「Generates charts from plain English descriptions. Type something like “US newsroom employment over the last 20 years” and it finds the data, picks the right chart type, and renders it in seconds. It can also recreate charts from screenshots, which is useful for pulling editable visuals out of PDFs and reports」（https://journaliststoolbox.ai/ai-driven-data-tools/）
@@ -6106,12 +6118,10 @@
   - 「Turns your PDF into a chatbot」（https://journaliststoolbox.ai/ai-driven-data-tools/）
   - 「DocHush Free PDF Redaction Checker」（https://journaliststoolbox.ai/ai-driven-data-tools/）
   - 「A great PDF to text tool.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
-  - 「A desktop tool designed to compress PDF files quickly while maintaining high visual quality. It helps users save storage space and easily share large documents through batch processing and automation features. With complete offline functionality, it ensures your files remain private and secure at all times.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
-  - 「AI SPREADSHEET AND SCRAPING TOOLS | PDF CHAT」（https://journaliststoolbox.ai/ai-driven-data-tools/）
 - 実例：
+  - 「translates findings into charts, maps, tables, or interactive graphics. The Reuters Graphics team and the New York Times's The Upshot are documented examples of in-house units that have published methodologies alongside their data stories, allowing readers to inspect source datasets directly.」（https://journalismauthority.com/data-journalism/）
   - 「Examples of AI use with charts.」（https://journaliststoolbox.ai/ai-driven-data-tools/）
-- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 名寄せの精度の測り方（正解の組・精度・再現率・F1・混入と落としの重み）（entity resolution evaluation precision recall F1 ground truth pairs）
 - 文脈：同一性
@@ -11268,27 +11278,28 @@
 ## 1人あたりの分母の換算（常勤換算・FTE・延べ人数）と所定労働時間の違いで値が変わる例（full-time equivalent conversion denominator per employee comparison pitfalls）
 - 文脈：推定
 - 手順・やり方：
-  - 「また、常勤換算方法の計算に当たり、職員が」（https://note.com/yuwa_office/n/ndd4f1677286a）
-  - 「の計算に当たり、職員が育児・介護休業法等による育児・介護等の短時間勤務制度を利用する場合に加えて、「治療と仕事の両立ガイドライン」に沿って事業者が設ける短時間勤務制度等を利用する場合にも、週30時間以上の勤務で「常勤」として扱うことを認めるとされ、あわせて「常勤換算方法」の計算に当たり、職員が「治療と仕事の両立ガイドライン」に沿って事業者が設ける短時間勤務制度等を利用する場合、週30時間以上の勤務で常勤換算での計算上も1（常勤）と扱うことを認めるという見直しが行われました(令和6年2月時点で公表されている資料に基づく内容です)」（https://note.com/yuwa_office/n/n6e51e9503644）
-  - 「常勤換算方法という計算式自体は難しくないのですが、」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
-  - 「常勤換算方法は、非常勤職員の勤務時間を積み上げて常勤1人分に換算する考え方ですが、これはあくまで」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
-  - 「「勤務表を見ると職員は揃っているはずなのに、実地指導で人員基準の不足を指摘された」「常勤換算の計算方法はわかっているつもりなのに、数値が合わない」——こうした経験を持つ介護施設の管理者・採用担当者は少なくありません」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
-  - 「この記事では、よくある計算ミスのパターンと、自施設の基準充足状況を正しく確認する方法を具体的に解説します」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
-  - 「常勤換算（フルタイム換算・FTE）とは、パートタイム職員の勤務時間を常勤職員の人数に置き換えて計算する方法です（」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
-  - 「確認の手順：実施すべき5ステップ」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
-  - 「ステップ3の結果がステップ4以上か確認する」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
-  - 「特に地域密着型サービスは市区町村が指定権者となるため、詳しくは」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
-  - 「「人員配置基準」とは？3：1のルールや常勤換算の計算方法を、具体例を交えて解説 - チャームPOINT（チャームポイント）｜介護で働くリアルを伝える情報メディア」（https://point.charmcc.jp/trivia/Fk9gX）
-  - 「「人員配置基準」とは？3：1のルールや常勤換算の計算方法を、具体例を交えて解説」（https://point.charmcc.jp/trivia/Fk9gX）
-  - 「介護職員及び看護職員の総数は、常勤換算方法で、入所者の数が三又はその端数を増すごとに一以上とすること」（https://point.charmcc.jp/trivia/Fk9gX）
-  - 「介護付き有料老人ホームは、介護スタッフが24時間常駐し、日常生活のサポートが受けられる入居型の介護施設です」（https://point.charmcc.jp/trivia/Fk9gX）
-  - 「また、新型ウィルスの感染拡大などの緊急事態時にも、厚生労働省から例外的に特別措置が発表されています」（https://point.charmcc.jp/trivia/Fk9gX）
+  - 「常勤換算とは｜障害福祉サービスの計算方法と常勤・専従の違い【計算例つき】」（https://www.shogai-fukushi.net/jyoukinkansan/）
+  - 「常勤換算とは｜障害福祉サービスの計算方法・常勤と専従の違い・休暇や育休中の扱い」（https://www.shogai-fukushi.net/jyoukinkansan/）
+  - 「常勤換算方法とは、事業所の従業者の」（https://www.shogai-fukushi.net/jyoukinkansan/）
+  - 「（1週間に勤務すべき時間数が32時間を下回る場合は32時間を基本とします）で割ることで、従業者の員数を常勤の従業者の員数に換算する方法です」（https://www.shogai-fukushi.net/jyoukinkansan/）
+  - 「ご状況をお伺いし、サポート内容・お見積もり・進め方をご案内します」（https://www.shogai-fukushi.net/jyoukinkansan/）
+  - 「常勤換算とは？178万円の年収の壁を踏まえた常勤換算の計算方法と注意点 - Dearie（ディアリー） あしたの介護へ」（https://www.dearest-partners.jp/archives/688）
+  - 「常勤換算とは？178万円の年収の壁を踏まえた常勤換算の計算方法と注意点」（https://www.dearest-partners.jp/archives/688）
+  - 「一方、スタッフを配置する側となる介護施設や福祉施設には、利用者に適切なサービスを行えるよう「常勤換算」という計算方法で人員配置の基準が定められています」（https://www.dearest-partners.jp/archives/688）
+  - 「この記事では、常勤換算の基本的な考え方や計算方法に加え、年収の壁の見直しが介護現場の人員配置やシフト設計にどのような影響を与えるのかを解説します」（https://www.dearest-partners.jp/archives/688）
+  - 「では、事業所の種類ごとに介護職員の人員配置基準と計算方法を見てみましょう」（https://www.dearest-partners.jp/archives/688）
+  - 「利用者が23人の場合であれば、常勤換算で2.6人以上の介護職員が必要となることから、例えば常勤を2人、残りの0.6人分を非常勤の介護職員で補うなどの方法で基準を満たします」（https://www.dearest-partners.jp/archives/688）
+  - 「※定員10人以下の地域密着型通所介護においては、介護職員または看護職員のいずれか1名がいればこの配置基準を満たしたとみなされます」（https://www.dearest-partners.jp/archives/688）
+  - 「施設の種類ごとに定められたこれらの「人員配置基準」を、その施設が実際に満たせているかを判定するために、スタッフ全員の労働力を公平に測定する方法が、前述した「常勤換算」です」（https://www.dearest-partners.jp/archives/688）
+  - 「常勤換算の計算は1か月（4週間）を基本として行い、基本的な計算方法は次の通りです」（https://www.dearest-partners.jp/archives/688）
+  - 「今注目の共生型ケア施設「幼老複合施設」について知ろう」（https://www.dearest-partners.jp/archives/688）
 - 突き合わせ・推定：
   - 「複数名いる場合は、非常勤全員の週勤務時間を合計してから割り算します」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
   - 「計算シートには、職種ごとの常勤換算数を自動集計する機能や、人員配置基準との照合機能が備わっているものもあります」（https://comimi.jp/archives/column/fte-kaigo）
   - 「認知・リード獲得に加え、事業開発の仮説検証や講演・勉強会など、」（https://comimi.jp/archives/column/fte-kaigo）
   - 「常勤換算では、対象業務や休暇の扱いをそろえたうえで、シフトの予定時間と勤怠実績を照合します」（https://shiftta.com/blog/jokin-kanzan-calculation/）
 - 一次情報の探し方：
+  - 「（PDF・11ページ）」（https://www.shogai-fukushi.net/jyoukinkansan/）
   - 「「勤務表を見ると職員は揃っているはずなのに、実地指導で人員基準の不足を指摘された」「常勤換算の計算方法はわかっているつもりなのに、数値が合わない」——こうした経験を持つ介護施設の管理者・採用担当者は少なくありません」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
   - 「ただし、休業者の代替として採用した職員の勤務時間は算入できます」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
   - 「求人票や施設パンフレットに「介護職員2.5:1」と書いてあるのを見て、「うちの施設や、他の求人にある『3:1』とは何が違うのか」「そもそも比率はどう出すのか」と気になった管理者・採用担当者は少なくありません」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
@@ -11303,8 +11314,12 @@
   - 「「常勤の看護師が辞めてしまったけど、代わりの職員の採用がうまくいっていない」など、常勤の看護師が退職することがわかり、人員基準を満たせない状態になった場合は、なるべく早い段階で指定権者（都道府県・市の介護保険課等）に報告・相談をしましょう」（https://zest.jp/column/personnel-standards）
   - 「また、採用活動を継続して新たに人員を確保できた際の報告が必要かどうかについても、あらかじめ確認しておきましょう」（https://zest.jp/column/personnel-standards）
   - 「基準を下回らないよう、日ごろから看護職員の採用や定着に取り組んでおくことも大切です」（https://zest.jp/column/personnel-standards）
-  - 「採用や定着に向けた取り組みの全体像は、以下の記事で解説しています」（https://zest.jp/column/personnel-standards）
 - 失敗・落とし穴：
+  - 「障害福祉サービスの指定申請で補正が出やすいポイント｜人員・設備・運営規程の注意点」（https://www.shogai-fukushi.net/jyoukinkansan/）
+  - 「障害福祉サービス事業所の労働保険｜加入義務・手続き・注意点」（https://www.shogai-fukushi.net/jyoukinkansan/）
+  - 「常勤換算とは？178万円の年収の壁を踏まえた常勤換算の計算方法と注意点 - Dearie（ディアリー） あしたの介護へ」（https://www.dearest-partners.jp/archives/688）
+  - 「常勤換算とは？178万円の年収の壁を踏まえた常勤換算の計算方法と注意点」（https://www.dearest-partners.jp/archives/688）
+  - 「産休や育休も長期休暇に該当しますので、基本的には算入できない点に注意しましょう」（https://www.dearest-partners.jp/archives/688）
   - 「人員配置基準の計算でよくある間違いとその対処法 | 介護施設の運営ガイド」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
   - 「人員配置基準の計算ミスは、①常勤換算（FTE）の計算式の誤りと②誰を人数に算入してよいかの誤解の2つにほぼ集約されます」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
   - 「人員配置基準の計算は、一見シンプルに見えて見落としやすい落とし穴がいくつもあります」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
@@ -11315,12 +11330,11 @@
   - 「人員配置基準の考え方や注意点に触れながら、ルールを遵守したうえで、質の高い介護サービスを実現するチャームケアの取り組みをご紹介します」（https://point.charmcc.jp/trivia/Fk9gX）
   - 「常勤換算は、実際に介護の仕事に携わっている時間が計算の基準になる点に注意が必要です」（https://point.charmcc.jp/trivia/Fk9gX）
   - 「介護施設や介護サービスを提供する事業所において、人員配置を考える際、注意すべき点を確認します」（https://point.charmcc.jp/trivia/Fk9gX）
-  - 「有休・産休・兼務など、間違いやすいケースの扱い」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「この点を誤解すると、計算結果が大きく変わってしまうため、注意が必要です」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「労働基準法で定められた法定労働時間（週40時間）とは異なる場合がありますので注意してください」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「ここで注意したいのは、Gさんのように看護職員と介護職員を兼務している場合の扱いです」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「ここでは、特に間違いやすいポイントを解説します」（https://comimi.jp/archives/column/fte-kaigo）
 - 実例：
+  - 「例えば、その事業所における1週間当たりの所定労働時間が合計40時間となっている場合であれば、週30時間働く正社員を「非常勤」、週40時間働く契約社員を「常勤」としてカウントします」（https://www.dearest-partners.jp/archives/688）
+  - 「利用者が23人の場合であれば、常勤換算で2.6人以上の介護職員が必要となることから、例えば常勤を2人、残りの0.6人分を非常勤の介護職員で補うなどの方法で基準を満たします」（https://www.dearest-partners.jp/archives/688）
+  - 「例えば、介護付き有料老人ホームにおいて、利用者3人（要介護者）に対し、常勤換算で1人以上の介護職員が必要だった従来の人員配置基準を0.9（3:0.9）へと緩和する特例の適用には、単にICT機器を導入するだけでなく、以下の複数の要件をすべて満たす必要があります」（https://www.dearest-partners.jp/archives/688）
+  - 「しかし一方で、職員本人は年収の壁を意識して働き方を調整するケースが多くあります」（https://www.dearest-partners.jp/archives/688）
   - 「という言葉を雇用形態(正社員かどうか)だと思い込んでしまうケースです」（https://note.com/yuwa_office/n/n6e51e9503644）
   - 「「兼務したときにどこまでカウントしてよいのか」という前提部分でつまずくケースが少なくありません」（https://note.com/yuwa_office/n/n2b5ac9c7e2be）
   - 「「どちらも切り捨て」や「どちらも四捨五入」としてしまうと、実態とは異なる結果になります」（https://kaigo-staffing-guide.com/articles/staffing-calculation-mistakes）
@@ -11332,10 +11346,6 @@
   - 「常勤換算でよくある計算ミスと運営指導での指摘事例」（https://comimi.jp/archives/column/fte-kaigo）
   - 「有休・産休・兼務など、間違いやすいケースの扱い」（https://comimi.jp/archives/column/fte-kaigo）
   - 「例えば、常勤職員が1人、常勤職員の半分の時間だけ働く非常勤職員が2人いる事業所の場合、直感的には3人の職員がいるように見えます」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「例えば、訪問介護の特定事業所加算では、サービス提供責任者の常勤換算人数や体制が要件に含まれています」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「例えば、就業規則で「週40時間」が常勤の勤務時間と定められている事業所の場合、」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「この点を誤解すると、計算結果が大きく変わってしまうため、注意が必要です」（https://comimi.jp/archives/column/fte-kaigo）
-  - 「例えば、就業規則で「週35時間」と定めている事業所であれば、月の常勤勤務時間は35時間×4週＝140時間となります」（https://comimi.jp/archives/column/fte-kaigo）
 
 ## 競合仮説分析（ACH）の限界と仮説マッピング：仮説を作る段の偏り・実証の弱さ（analysis of competing hypotheses limitations hypothesis mapping empirical evidence）
 - 文脈：突き合わせ
@@ -11965,151 +11975,156 @@
 ## PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活（verify PDF table extraction errors footnote units row column journalist data checking）
 - 文脈：手法
 - 手順・やり方：
-  - 「本稿は、MicrosoftのオープンソースフレームワークHVE Core（Hypervelocity Engineering Core）を対象に、」（https://www.eternalstudent.jp/category/IT）
-  - 「HVE Coreの考え方（RPIという工程の分け方、なぜ調査中に実装させないのか、組織への導入手順）は、前回の記事「」（https://www.eternalstudent.jp/category/IT）
-  - 「本稿はその続編で、方法論の「なぜ」ではなく、仕組みの「どう動くか」を扱います」（https://www.eternalstudent.jp/category/IT）
-  - 「実践への落とし込み：入口の選び方・調査の手順・チェックリスト」（https://www.eternalstudent.jp/category/IT）
-  - 「（Research：調査、Plan：計画、Implement：実装、Review：レビューを分けて進める開発手順）の1セッションです」（https://www.eternalstudent.jp/category/IT）
-  - 「エージェントやスキルが、手順の途中で別のスキルを名前で呼び出すこと」（https://www.eternalstudent.jp/category/IT）
-  - 「スキルは仕事の手順に結びつくので、その手順を実行する主体に確実に届けられます」（https://www.eternalstudent.jp/category/IT）
-  - 「スキルの本文には、各段階のスキルを「その手順を再現するのではなく、起動せよ」と書かれています」（https://www.eternalstudent.jp/category/IT）
-  - 「Parnas（1972）は、モジュールの分け方を処理の手順ではなく「変わりやすい設計判断を一つずつ隠す」ことで決めるべきだと論じました」（https://www.eternalstudent.jp/category/IT）
-  - 「逆に、セッションの進め方が変わっても、計画スキルは自分の記録の作り方を変える必要がありません」（https://www.eternalstudent.jp/category/IT）
-  - 「4-2. 処理の順序：10のステップ」（https://www.eternalstudent.jp/category/IT）
-  - 「S2 モードの決定：4つの進め方」（https://www.eternalstudent.jp/category/IT）
-  - 「依頼文からも既存の状態からも進め方が決まらないとき、司令塔は「どのように進めますか」と尋ね、次の4つの選択肢を示します」（https://www.eternalstudent.jp/category/IT）
-  - 「の実装を再開して」と頼むと、S1の手順が働きます」（https://www.eternalstudent.jp/category/IT）
-  - 「5. 実践への落とし込み：入口の選び方・調査の手順・チェックリスト」（https://www.eternalstudent.jp/category/IT）
+  - 「総合課税の計算方法｜給与と他の所得を合算する順序・資料対応表」（https://keiri-tools.com/column/）
+  - 「許認可とは？開業前の確認手順と業種別の窓口・根拠条文」（https://keiri-tools.com/column/）
+  - 「開業に必要な許認可を営業内容・設備・所在地から確認する手順を整理」（https://keiri-tools.com/column/）
+  - 「源泉徴収票の作り方｜転記表と交付前の照合手順」（https://keiri-tools.com/column/）
+  - 「確定申告後の所得税の納付方法：7つの払い方の期限・手数料・上限を1表で」（https://keiri-tools.com/column/）
+  - 「確定申告後の所得税の納付方法7つを1表で比較」（https://keiri-tools.com/column/）
+  - 「新卒のふるさと納税はいくらまで？初年度の年収・上限の計算例と申告方法」（https://keiri-tools.com/column/）
+  - 「副業の確定申告のやり方｜資料・収支集計・申告書への入力対応表」（https://keiri-tools.com/column/）
+  - 「扶養控除を確定申告するには？必要書類と第二表・控除欄の確認手順」（https://keiri-tools.com/column/）
+  - 「会社員の確定申告のやり方｜年末調整後の必要書類・入力前後の確認表」（https://keiri-tools.com/column/）
+  - 「確定申告の第二表から住民税の通知書まで、付記事項・徴収方法・期限後申告の確認手順を整理します」（https://keiri-tools.com/column/）
+  - 「医療費控除のやり方｜領収書・通知の集計から申告・保存まで」（https://keiri-tools.com/column/）
+  - 「紙の通知とXMLデータで異なる提出・保存の扱い、集計フォームと合計額入力の違い、送信後の確認まで手順に沿って整理します」（https://keiri-tools.com/column/）
+  - 「源泉徴収票で確定申告する手順｜入力する票の選び方・転記後の確認」（https://keiri-tools.com/column/）
+  - 「e-Taxにログインする方法｜マイナンバーカードと利用者識別番号・できない時の対処」（https://keiri-tools.com/column/）
 - 突き合わせ・推定：
-  - 「段階ごとに1つのスキルが、自分の記録ファイル、判断、検証、合格条件を受け持つ」（https://www.eternalstudent.jp/category/IT）
-  - 「復旧時には、保存された「意図」と実際にある記録ファイルを突き合わせます」（https://www.eternalstudent.jp/category/IT）
-  - 「、記録ファイルの有無と中身を照合すれば、どこまで進んだかを判断できる構造です」（https://www.eternalstudent.jp/category/IT）
-  - 「再開時は active_phase・next_action・記録の有無を照合し、最後の書き込みがないだけで起動をやり直さない」（https://www.eternalstudent.jp/category/IT）
-  - 「検証の結果は、変更記録に「成功・失敗・省略・実施不能」のいずれかと理由で記録します」（https://www.eternalstudent.jp/category/IT）
-  - 「S7 レビュー：記録を照合し、判定と行き先を決める」（https://www.eternalstudent.jp/category/IT）
-  - 「と、判断への関与の仕方（利用者かAIか）を「Parent Decision Record」節に書いてから、照合に入ります」（https://www.eternalstudent.jp/category/IT）
-  - 「照合を進めながら、受け入れ基準と変更の対応状況を、指摘（」（https://www.eternalstudent.jp/category/IT）
-  - 「司令塔はレビュー記録と、引き継いだ未解決の作業、受け入れ基準を突き合わせ、各項目を「範囲内で必須」「任意の改善」「範囲外」に分類します」（https://www.eternalstudent.jp/category/IT）
-  - 「※1 再開時に、状態と記録を突き合わせるため」（https://www.eternalstudent.jp/category/IT）
-  - 「指摘の処置は計画スキルが計画の「Critique Disposition」節に書く ※4 計画の参照欄からたどる場合 ※5 計画ファイルの「Critique Disposition」節を通じて読む ※6 レビューを省略した場合に、変更記録・検証・計画の後続項目で代える ※7 子ループでは批評とレビューが既定で省略される」（https://www.eternalstudent.jp/category/IT）
-  - 「中身を複製しないので、記録が書き換わっても状態ファイルとの食い違いが起きにくくなります」（https://www.eternalstudent.jp/category/IT）
-  - 「、記録の有無）と変更記録の状態を照合し、復旧した状態を保存してから、意図されていたレビューへ進みます」（https://www.eternalstudent.jp/category/IT）
-  - 「どちらの場合も、記録がないことだけを理由に結論を出さず、3つを突き合わせます」（https://www.eternalstudent.jp/category/IT）
-  - 「データベースは、データを書き換える前に「これから何をするか」をログに書き、障害の後はログと実際のデータを突き合わせて、途中で止まった処理を完了させるか取り消します（Mohan et al., 1992）」（https://www.eternalstudent.jp/category/IT）
+  - 「源泉徴収票の作り方｜転記表と交付前の照合手順」（https://keiri-tools.com/column/）
+  - 「医療費控除は、領収書と通知を集め、補填金を照合してから明細を入力し、確定申告します」（https://keiri-tools.com/column/）
+  - 「給与の票を手入力する順番、前職通算・年調未済・訂正票の選別、支払者と金額の照合、控除の重複を防ぐ確認表をまとめます」（https://keiri-tools.com/column/）
+  - 「収支内訳書の書き方：一般用の様式と帳簿を照合する」（https://keiri-tools.com/column/）
+  - 「収支内訳書の一般用様式と帳簿を対応させ、売上・仕入・棚卸・経費の集計から所得計算までを照合します」（https://keiri-tools.com/column/）
+  - 「個人事業主向けに、令和8年分の控除要件、帳簿から決算書への照合表、提出後の確認を整理します」（https://keiri-tools.com/column/）
+  - 「技能実習制度の受入企業向けに、認定計画と現場業務の照合、賃金台帳・控除、社会保険、帳簿と監理団体の分担を参照表で整理」（https://keiri-tools.com/column/）
+  - 「理由証明書との違い、通知前に照合する項目、予告・手当との関係、理由証明を請求された時期別の対応を、人事・経理向けの確認表で整理します」（https://keiri-tools.com/column/）
+  - 「労災隠しが疑われる会社向けに、未報告・虚偽報告の事実確認、提出控えとの照合、監督署への連絡と訂正、再発防止の確認表を整理」（https://keiri-tools.com/column/）
+  - 「求人票や面談内容との照合、条件変更の記録、給与担当への引継ぎを確認表で整理」（https://keiri-tools.com/column/）
+  - 「通常の派遣や単なる契約仲介との違い、関連会社への応援の注意点を図解し、契約書・就業条件明示書・実際の指示を照合する確認表にまとめます」（https://keiri-tools.com/column/）
+  - 「規程・カレンダー・本人の勤務表を照合する確認表」（https://keiri-tools.com/column/）
+  - 「更新時の書類と満了前の記録を照合する会社向けの確認表」（https://keiri-tools.com/column/）
+  - 「外国人雇用は、在留資格と予定業務の照合、労働条件の説明、入退社の手続を分けて進めます」（https://keiri-tools.com/column/）
+  - 「人事・経理向けに、制度の確認項目、給与と保険料の照合、申請・引継ぎ・復帰の記録例をまとめます」（https://keiri-tools.com/column/）
 - 一次情報の探し方：
-  - 「EDINETで取引先の有価証券報告書を探す」（https://vaynexis.jp/ai）
-  - 「Acrobatで横向きにスキャンされたPDFを回転して保存す」（https://vaynexis.jp/ai）
-  - 「採用した版（タグまたはコミット）と導入日を記録した」（https://www.eternalstudent.jp/category/IT）
-  - 「この周辺作業をまとめて委任できれば、社長は顧客との対話、採用、事業の方向づけ、最終判断といった、本人にしかできない仕事へ時間を戻せます」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「逆に、相手との信頼関係そのものを扱う交渉、解雇や採用の最終判断、法務・税務・労務の専門判断、資金移動、対外送信などは、人が責任を持つ工程を残します」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「「この顧客は売上が大きくても無理な値引きをしない」「採用は経験年数より、学習速度と顧客への姿勢を見る」「投資は一年以内の回収だけでなく、三年後の選択肢が増えるかを見る」といった基準です」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「次のコードは、経営、営業、経理、採用を混ぜず、入力と成果物の置き場所をそろえるための作業フォルダを作ります」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「作業フォルダは「経営」「営業」「経理」「採用」のように責任と資料の境界で分けます」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「決算短信やIR資料は、売上や利益の増減だけでなく、事業別構成、投資、人員、解約や受注の先行指標を複数年で見ます」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「PDFの表やグラフから数値を抽出した場合は、ページ番号と単位を残し、転記後の合計を検算します」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「第5章 文書・PDF・議事録――下書きを資産へ変える」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「商談前には、企業Web、ニュース、採用情報、過去接点から一枚の準備メモを作ります」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「請求書PDFの支払予定一覧は、取引先、請求日、支払期限、金額、税区分、振込先、承認状況を抽出し、重複請求と読み取り不明を検出します」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「社長は、単価改定、外注先の再編、採用のどれに投資するかを決める」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「第9章 人事・採用・組織づくり──「人を見る仕事」を雑にしないために使う」（https://note.com/comix_ceo162230/n/nefa267965ecf）
+  - 「税金・給与・社会保険・年金・給付・補助金など、暮らしと仕事で迷いやすいことを、公的機関の一次資料にあたって整理しています」（https://keiri-tools.com/column/）
+  - 「番号を書く欄、印刷・PDF配信の点検、番号入りで渡したとき、提供を拒まれたときの対応を一次資料で確認します」（https://keiri-tools.com/column/）
+  - 「給与・公的年金・無収入の申告要否と、自治体へ提出する資料の確認表」（https://keiri-tools.com/column/）
+  - 「マイナンバーカードの読取環境、入力データと控えPDFの違い、中断した申告の再開、受信通知と納付完了の確認を対応表で整理します」（https://keiri-tools.com/column/）
+  - 「青色申告決算書の書き方｜一般用の記入例と転記先」（https://keiri-tools.com/column/）
+  - 「一般用決算書の記入例で、帳簿から各ページへの転記と損益・残高の一致を確認します」（https://keiri-tools.com/column/）
+  - 「青色申告のやり方｜承認申請・記帳から決算書と確定申告まで」（https://keiri-tools.com/column/）
+  - 「青色申告は承認申請の確認と日々の記帳から始め、決算書の作成、確定申告へ進みます」（https://keiri-tools.com/column/）
+  - 「個人事業主向けに、令和8年分の控除要件、帳簿から決算書への照合表、提出後の確認を整理します」（https://keiri-tools.com/column/）
+  - 「青色申告会は、個人事業主の記帳から決算・申告を支援する納税者団体です」（https://keiri-tools.com/column/）
+  - 「公的年金の精算との違い、基礎控除申告書の給与以外の所得欄、年金だけの親を扶養にする所得要件を、令和8年分の確認表で整理します」（https://keiri-tools.com/column/）
+  - 「雑所得を公的年金等・業務・その他に分け、計算方法と取引例を整理」（https://keiri-tools.com/column/）
+  - 「所得と控除・税額を確認し、給与や公的年金の申告不要制度で判定します」（https://keiri-tools.com/column/）
+  - 「確定申告書を郵送するときの要点を一次情報で整理」（https://keiri-tools.com/column/）
+  - 「公的年金等の源泉徴収票の見方：欄ごとの意味と、確定申告・再交付での使い方」（https://keiri-tools.com/column/）
 - 失敗・落とし穴：
-  - 「この書き込みに失敗したら、遷移しない」（https://www.eternalstudent.jp/category/IT）
-  - 「失敗したら作業を始めずに止まり、記録できなかったことを報告する」（https://www.eternalstudent.jp/category/IT）
-  - 「検証の結果は、変更記録に「成功・失敗・省略・実施不能」のいずれかと理由で記録します」（https://www.eternalstudent.jp/category/IT）
-  - 「6. 限界と注意点」（https://www.eternalstudent.jp/category/IT）
-  - 「最初に試す仕事は、売上への影響が大きい一方で、誤りを発見しやすいものが適しています」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「この順序なら、失敗したときに原因を、入力不足、指示の曖昧さ、資料の古さ、処理の誤り、確認漏れに分解できます」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「任せる範囲を広げる判断基準は、三回続けて同じ品質が出たか、修正箇所が予測できるか、誤りを検出する方法があるかです」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「夜間処理も、翌朝までPCが利用可能であること、認証が切れないこと、想定外の外部操作を許可しないこと、失敗時に再開できるログを残すことが前提です」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「定型業務ではテンプレートを複製し、日付、対象、今回だけの注意点を変えます」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「「機密に注意」より「顧客名、個人名、未公開価格を外部サービスへアップロードしない」のほうが判定できます」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「ただし失敗を見つけるたびに規則を増やすと、矛盾して読みにくくなります」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「提案の想定Q&Aは、好意的な質問だけでなく、費用、導入負担、失敗時、他社との差、契約期間、社内説明を含む20問を用意します」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「発信では、生成量が成果に見えやすいため注意が必要です」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「LPはAIDA型などの構成を使い、注意、関心、欲求、行動がつながっているかを見ます」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「経理領域は効率化余地が大きい一方、誤りがそのまま支払いや申告へつながります」（https://note.com/comix_ceo162230/n/nefa267965ecf）
+  - 「事業所得との境界、前々年の業務収入による書類保存・収支内訳書・現金主義、申告不要制度の注意点が分かります」（https://keiri-tools.com/column/）
+  - 「手数料の通常単価と計算方法、免除、証明できる期間、収入印紙の注意点を確認」（https://keiri-tools.com/column/）
+  - 「令和8年分の改修版の注意」（https://keiri-tools.com/column/）
+  - 「社会保険料控除とは｜対象の保険料と年末調整の書き方、家族の分を払ったときの落とし穴」（https://keiri-tools.com/column/）
+  - 「本人情報とC欄の確認、令和8年分の用紙の注意点、年末の異動確認をまとめました」（https://keiri-tools.com/column/）
+  - 「副業の確定申告は20万円まで不要？見落としがちな2つの落とし穴」（https://keiri-tools.com/column/）
+  - 「ただし①医療費控除やふるさと納税で確定申告するなら20万円以下も申告が必要、②住民税には20万円ルールがなく申告が必要、という2つの落とし穴があります」（https://keiri-tools.com/column/）
+  - 「通常の派遣や単なる契約仲介との違い、関連会社への応援の注意点を図解し、契約書・就業条件明示書・実際の指示を照合する確認表にまとめます」（https://keiri-tools.com/column/）
+  - 「無断欠勤とは｜会社の初動・連絡記録・給与処理と解雇の注意点」（https://keiri-tools.com/column/）
+  - 「会社の人事・労務担当向けに、連絡が取れないときの確認表、連絡記録の残し方、欠勤控除と懲戒減給の違い、年休の扱い、解雇を検討する前の注意点を整理します」（https://keiri-tools.com/column/）
+  - 「落とし穴は残業で、8時間を1分でも超えた瞬間に1時間必要になり、しかも途中に与えなければならない」（https://keiri-tools.com/column/）
+  - 「「50人未満だから何も要らない」は誤り」（https://keiri-tools.com/column/）
+  - 「固定残業代（みなし残業）の落とし穴｜最低賃金には算入されない」（https://keiri-tools.com/column/）
+  - 「労働者死傷病報告 — 「休業4日未満なら報告不要」は誤り」（https://keiri-tools.com/column/）
+  - 「会社の税務・経理と選択制DCの注意点も整理します」（https://keiri-tools.com/column/）
 - 実例：
-  - 「保存された結果は追跡ファイルで、どの指示が届き、どの順に道具が呼ばれたかはVS CodeのAgent Debug Logで確かめます」（https://www.eternalstudent.jp/category/IT）
-  - 「ケーススタディ：1セッションで、いつ何が読み書きされるか」（https://www.eternalstudent.jp/category/IT）
-  - 「後者であれば、指示の書き方をいくら工夫しても結果は変わりません」（https://www.eternalstudent.jp/category/IT）
-  - 「この結果、RPIの入口は3つになりました」（https://www.eternalstudent.jp/category/IT）
-  - 「サブエージェントは結果を会話で返すだけで、記録は親が書く」（https://www.eternalstudent.jp/category/IT）
-  - 「4. ケーススタディ：1セッションで、いつ何が読み書きされるか」（https://www.eternalstudent.jp/category/IT）
-  - 「司令塔は行き先を書いてから段階を起動し、遷移直後に結果を書く」（https://www.eternalstudent.jp/category/IT）
-  - 「レンズの結果が届くたびに、その行の状態を更新し、確かめた指摘（」（https://www.eternalstudent.jp/category/IT）
-  - 「など）を加え、次の結果に進む前に記録を保存します」（https://www.eternalstudent.jp/category/IT）
-  - 「サブエージェントを使う場合、別々のファイルを変更する独立したタスクは並列に、同じファイルや依存関係のある作業は順番に進め、結果は親が確かめてからチェックを付けます」（https://www.eternalstudent.jp/category/IT）
-  - 「検証の結果は、変更記録に「成功・失敗・省略・実施不能」のいずれかと理由で記録します」（https://www.eternalstudent.jp/category/IT）
-  - 「ファイルに残るのは保存された結果だけである」（https://www.eternalstudent.jp/category/IT）
-  - 「ただし、その順序を守るのはモデルであり、結果はファイルで、過程はデバッグログで確かめる」（https://www.eternalstudent.jp/category/IT）
-  - 「材料がファイルやWebに存在する、完成形を言葉で定義できる、途中の判断に標準的な基準を置ける、結果を人が検査できる、という四点です」（https://note.com/comix_ceo162230/n/nefa267965ecf）
-  - 「「競合五社について、料金、対象顧客、主な機能、導入支援、導入事例を公式サイトから調査し、出典URL付きの比較表と、当社が取るべき施策三案をA4三枚相当でまとめる」（https://note.com/comix_ceo162230/n/nefa267965ecf）
+  - 「日キルギス新協定の実例で発効と課税への適用開始の違いを示し、届出手続は既存の解説へ案内します」（https://keiri-tools.com/column/）
+  - 「開業届をe-Taxで作成・送信し、受付結果と提出データを保存する手順を解説」（https://keiri-tools.com/column/）
+  - 「青色申告会とは？支援範囲・会費の実例と入会前の確認表」（https://keiri-tools.com/column/）
+  - 「地域で異なる支援範囲と会費の実例、別料金・相談予約・退会の確認事項、税理士や税務署との役割の違いを表で整理します」（https://keiri-tools.com/column/）
+  - 「個人事業主、副業、掛け持ち給与、年金、学生のケースと住民税・還付申告を整理します」（https://keiri-tools.com/column/）
+  - 「住宅ローン控除が受けられないケース — その年だけ落ちるもの、まるごと消えるものを条文で分ける」（https://keiri-tools.com/column/）
+  - 「ストレスチェックの義務｜対象者・実施頻度・結果の取扱いと報告」（https://keiri-tools.com/column/）
+  - 「実施義務・受検・面接指導・集団分析を区別し、会社が準備する名簿と結果の取扱いを整理します」（https://keiri-tools.com/column/）
+  - 「判定は37号告示の9項目で、いちばん重い結果は罰金ではない」（https://keiri-tools.com/column/）
+  - 「結果の通知（66条の6）を怠ると50万円以下の罰金だが、意見聴取（66条の4）に罰則はない」（https://keiri-tools.com/column/）
+  - 「労働者代表の選出を担当する人向けに、目的の周知、投票などの手続、支持人数の集計、結果記録を整理します」（https://keiri-tools.com/column/）
+  - 「公的年金シミュレーターの使い方と試算結果の読み方」（https://keiri-tools.com/column/）
+  - 「試算結果の読み方と、ねんきんネットとの違いも確かめます」（https://keiri-tools.com/column/）
+  - 「賞与（ボーナス）の社会保険料｜上限・計算方法・免除されるケース」（https://keiri-tools.com/column/）
+  - 「MVVの意味と違い、人事院の実例、管理部門向けの理念文書・業務での使い方を整理」（https://keiri-tools.com/column/）
 
 ## 2つのファクトチェック団体の突き合わせ（同じ主張を選んだ割合と判定の一致・選択の偏り）（cross-checking fact-checkers selection agreement rating agreement study）
 - 文脈：手法
 - 手順・やり方：
-  - 「. Extensive research has been devoted to this problem, yet it remains unresolved. There has been considerable recent progress in methods, especially leveraging LLMs」（https://arxiv.org/html/2411.05060v1）
-  - 「. There are many surveys of the method landscape」（https://arxiv.org/html/2411.05060v1）
-  - 「provided an early framework, defining fake news, detailing its characteristics, and summarizing detection techniques from a data mining perspective. Subsequent surveys, such as」（https://arxiv.org/html/2411.05060v1）
-  - 「, have explored alternative methodologies, focusing respectively on natural language processing (NLP) methods and interdisciplinary perspectives. However, while these surveys and others」（https://arxiv.org/html/2411.05060v1）
-  - 「highlight the limitations of 20 articles using publicly available datasets. While this approach provides a good overview of literature trends, a grey area remains regarding whether the errors in these 20 articles stem primarily from methodology or dataset issues. We also find the work of」（https://arxiv.org/html/2411.05060v1）
-  - 「(T) indicates the method used to establish true claims」（https://arxiv.org/html/2411.05060v1）
-  - 「(F) indicates the method used to determine false claims」（https://arxiv.org/html/2411.05060v1）
-  - 「. The strength of this approach lies in its rigorous review process, ensuring each piece of information is thoroughly evaluated, which leads to consistent reviews across fact-checkers. However, this method is not scalable and is costly」（https://arxiv.org/html/2411.05060v1）
-  - 「. Additionally, this method has been shown to be effective in reducing the spread of misinformation and to produce veracity ratings similar to those of professional fact-checkers」（https://arxiv.org/html/2411.05060v1）
-  - 「Finally, algorithmic methods can also be used to evaluate the veracity of content using NLP or other ML techniques」（https://arxiv.org/html/2411.05060v1）
-  - 「, or just generically poor performance (e.g., even state-of-the-art methods often have below 70% accuracy compared to human labels」（https://arxiv.org/html/2411.05060v1）
-  - 「Thus, we provide two baselines for future use. We follow the recent method of」（https://arxiv.org/html/2411.05060v1）
-  - 「As an initial step towards higher-fidelity evaluation, we constructed an evaluator based on contradictions between the explanation generated by a predictive system, and a fact-checking article. In particular, we provide GPT-4-0409 both」（https://arxiv.org/html/2411.05060v1）
-  - 「Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing」（https://arxiv.org/html/2411.05060v1）
-  - 「Empirical Methods in Natural Language Processing 2023」（https://arxiv.org/html/2411.05060v1）
+  - 「cues, and in addition to fact-checking as a method of deception detection. Further, TDT’s con-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「as the most preferred and efficacious method of deception detection, and (b) due to the truth-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Extraction Method [39, 40] for the statements PolitiFact checked but The Washington Post did」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Fact methods, we could not find a clear conceptual definition of deception as stated by the」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「tion) as one of the most preferred methods of lie detection. Our results show that fact-checking」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「However, this may require new methods as the opportunity for direct comparison of checked」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「gence (e.g., ChatGPT) can perform cross-checks, but this may be an important step to」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Methodology: David M. Markowitz, Timothy R. Levine, Kim B. Serota, Alivia D. Moore.」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「12. PolitiFact. The principles of the Truth-O-Meter: PolitiFact’s methodology for independent fact-checking.」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「19. Zacharia J, Grotto A. How to report responsibly on hacks and disinformation: 10 guidelines and a tem-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「automated meaning extraction method for natural language. Journal of Research in Personality. 2008;」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「40. Markowitz DM. The meaning extraction method: An approach to evaluate content patterns from large-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Scholars identify two main reasons for apparent disagreement: substantive differences in assessment and methodological differences such as which claims are selected for checking and how verdict scales are applied; the latter—variation in “triggers” for fact‑checking and sampling choices—explains many mismatches between outlets rather than clear factual disputes」（https://factually.co/fact-checks/media/agreement-disagreement-major-fact-checking-outlets-studies-a71a42）
+  - 「3. Methods matter: sampling, scaling and cross‑national limits」（https://factually.co/fact-checks/media/agreement-disagreement-major-fact-checking-outlets-studies-a71a42）
+  - 「Experimental and large‑scale work finds that small, politically balanced crowds can rate article trustworthiness in ways that correlate closely with professional fact‑checkers, and publisher‑level credibility ratings from crowd or third‑party projects often align strongly with professional measures, suggesting robust signal overlap across methods」（https://factually.co/fact-checks/media/agreement-disagreement-major-fact-checking-outlets-studies-a71a42）
 - 突き合わせ・推定：
-  - 「Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements.」（https://arxiv.org/html/2411.05060v1）
-  - 「Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements - PMC」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「checked PolitiFact fact-checks 77.4% of the time (22.6% selection disagreement). Moderate agreement was observed for deceptiveness scaling. Nearly complete agreement was observed for bottom-line attributed veracity. Additional cross-checking with other sources (Snopes,」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「) compared in their assessment of statements fact-checked. We therefore evaluated the extent to which fact-checkers are checking the same statements and if cross-validation is possible. The ability to cross-check and, by implication, the ability of fact-check readers to trust results across multiple fact-checking organizations leads to our second research question:」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「We took a layered approach to evaluate how often statements fact-checked by other popular sources were cross-checked with PolitiFact. First, we evaluated only statements from」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「= 513 statements during Trump’s presidency). We could not cross-check」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「Cross-checking PolitiFact and」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「for more details). Coders resolved cross-checking discrepancies after discussion and re-performing the fact-checks together to ensure the right cross-check occurred. Please see the」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「for examples of five representative and successful cross-checks across」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「and PolitiFact. Note, since this coding procedure was a simple cross-checking task and did not involve thematic interpretation akin to qualitative coding, special coding software was not required. Please see the」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「Cross-checking PolitiFact with Snopes and」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「Cross-checking selection agreement」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「Our cross-checking revealed 22.6% of statements fact-checked by PolitiFact did not appear in」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「Table 1. Summary of cross-checking results across analyses for President Trump data.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
+  - 「Cross-checkingjournalisticfact-checkers:The」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「tional cross-checking with other sources (Snopes, FactCheck.org), original sources, and」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「MooreAD (2023)Cross-checkingjournalisticfact-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「checkers do not focus on the same statements, cross-checking is not viable.」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「statements and if cross-validation is possible. The ability to cross-check and, by implication,」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Cross-checking journalistic fact-checkers」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「sources were cross-checked with PolitiFact. First, we evaluated only statements from The」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「could not cross-check true or mostly true statements by PolitiFact (n = 64) because these state-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Cross-checking PolitiFact and The Washington Post. Two coders, the first and fourth」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「S1 File for more details). Coders resolved cross-checking discrepancies after discussion and re-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「performing the fact-checks together to ensure the right cross-check occurred. Please see the」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「S1 File for examples of five representative and successful cross-checks across The Washington」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Post and PolitiFact. Note, since this coding procedure was a simple cross-checking task and」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Cross-checking PolitiFact with Snopes and FactCheck.org. The first and second authors」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Cross-checking selection agreement」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
 - 一次情報の探し方：
+  - 「Growth-of-Fact-Checking.pdf」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
   - 「http://www.americanpressinstitute.org/wp-content/uploads/2015/04/The-Growth-of-Fact-Checking.pdf」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
   - 「PDF (816.3 KB)」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
 - 失敗・落とし穴：
+  - 「including the perception that fact-checkersare biased, concerns around disinformation,or a」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「number of reviewed statements was small as well, which would bias reliability calculations.」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「liberal political bias that fact-checking organizations might have against a Republican presi-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「tle, yet unknown fact-checking bias existed for The Washington Post or if a similar rate of selec-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「to variable base-rates of lying. Relatedly, the fact-checkers have a responsibility to be unbiased」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「checkers are susceptible to human error and human biases that might affect their judgment.」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「assumes the searcher would be interested in. Algorithmic bias in fact-checking and citizens’」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「untrained and whose judgments may be constrained by past exposure to the candidates, biased」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「universally forgiving if a mistakenly incorrect fact-check occurs. This suggests that the results」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「lines on social media: Effects of truth-bias and endorsement cues. Communication Research. 2022; 49:」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Disclaimer: Factually can make mistakes. Please verify important information or breaking news.」（https://factually.co/fact-checks/media/agreement-disagreement-major-fact-checking-outlets-studies-a71a42）
+  - 「Research warns that sampling frames and scaling schemes shape findings about agreement: studies that standardize samples and harmonize ratings tend to show higher inter‑rater concordance, whereas ad hoc comparisons that don’t account for selection bias inflate apparent disagreement」（https://factually.co/fact-checks/media/agreement-disagreement-major-fact-checking-outlets-studies-a71a42）
   - 「examines 10 datasets to identify some of these weaknesses and strengths. However, a broad approach is used to outline biases, which fails to detail the specifics of each dataset, leaving researchers uncertain about their individual quality. Another example,」（https://arxiv.org/html/2411.05060v1）
   - 「expands the analysis of the spurious correlations issue to those induced by event-based collection, dataset merges, and labeling bias, using the Twitter15, Twitter16, and PHEME datasets. However, in both of these studies, the limited number of datasets analyzed fails to provide a comprehensive view of the diverse landscape of available datasets in this field. Similarly,」（https://arxiv.org/html/2411.05060v1）
   - 「. As a result, experts must selectively choose the information they evaluate, which leads to many pieces of information going unchecked and potential biases in the selection of news and information that is evaluated」（https://arxiv.org/html/2411.05060v1）
-  - 「Verite: a robust benchmark for multimodal misinformation detection accounting for unimodal bias.」（https://arxiv.org/html/2411.05060v1）
-  - 「. Finally, we note that statements that are not explicitly related to politics tend to be more true on average (57.51% vs. 48.28%). This suggests a potential bias on models trained with these data, where political statements may be assumed to be more likely false.」（https://arxiv.org/html/2411.05060v1）
-  - 「]. People, however, may question the credibility of fact-checkers for different reasons, including the perception that fact-checkers are biased, concerns around disinformation, or a general distrust in the media or institutions. A crucial question is: How do we know the fact-checkers are accurate? The answer is to check and compare the fact-checkers [」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「) was low and the total number of reviewed statements was small as well, which would bias reliability calculations. Discrepancies were resolved after discussion and coders re-performing the fact-checks together.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「One concern with our analysis relates to the perceived liberal political bias that fact-checking organizations might have against a Republican president such as Donald Trump. To address this issue, all available fact-checks during President Biden’s first 100 days were extracted from」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「. This analysis helped to indicate if a subtle, yet unknown fact-checking bias existed for」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「because of a person’s unique Google history and what Google assumes the searcher would be interested in. Algorithmic bias in fact-checking and citizens’ experiences should be acknowledged.」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
-  - 「Luo M, Hancock JT, Markowitz DM. Credibility perceptions and detection accuracy of fake news headlines on social media: Effects of truth-bias and endorsement cues. Communication Research. 2022;49: 171–195. doi: 10.1177/0093650220921321」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
 - 実例：
-  - 「This gap has thus spurred the emergence of additional surveys dedicated to addressing these dataset-centric nuances, which can be categorized into two types. The first one focuses on categorizing existing datasets to guide the research community in their selection. For example,」（https://arxiv.org/html/2411.05060v1）
-  - 「surveyed 27 datasets based on eleven characteristics (e.g., application purpose, type of disinformation, language, size, news content type, etc.) and compared these quantitatively. Another example,」（https://arxiv.org/html/2411.05060v1）
-  - 「summarized the characteristic features of 23 existing datasets, providing a clearer picture of those available to the public. However, these surveys have an important drawback; they often lack in-depth analysis. In fact, only descriptive characteristics are listed, thus neglecting key characteristics of their quality and effectiveness for future research. This is also the case for」（https://arxiv.org/html/2411.05060v1）
-  - 「examines 10 datasets to identify some of these weaknesses and strengths. However, a broad approach is used to outline biases, which fails to detail the specifics of each dataset, leaving researchers uncertain about their individual quality. Another example,」（https://arxiv.org/html/2411.05060v1）
-  - 「We particularly flag four datasets for spurious correlations between certain words and labels: IFND, MM-COVID, Twitter16, and TruthSeeker2023. For example, consider the latest, Truthseeker2023. Nearly all tweets here mentioning politicians are labeled as “false”, with only those containing “Trump” showing more variation (see also Appendix」（https://arxiv.org/html/2411.05060v1）
-  - 「We also observe that there is a large amount of ambiguity and room for interpretation in the examples that are being marked wrong by categorical label in these three datasets.」（https://arxiv.org/html/2411.05060v1）
-  - 「. We chose a score-based approach to avoid forcing a potentially misleading binary in cases where there is a partial contradiction. With this approach, good predictions should have low contradiction against a high quality, professional fact-checking article. We also tested binary and trinary versions of this prompt, described in the Appendix, which yielded nearly identical results.」（https://arxiv.org/html/2411.05060v1）
-  - 「We also note that our unified label schema simplifies some labels that might have meaningful information, for example, gradations of veracity instead of binary true/false. Some granularity has been traded for the ability to establish a unified schema across all the claims datasets. When using these datasets, we advise careful consideration of the optimal labels to apply.」（https://arxiv.org/html/2411.05060v1）
-  - 「The role of the crowd in countering misinformation: A case study of the covid-19 infodemic.」（https://arxiv.org/html/2411.05060v1）
-  - 「) and the dataset also contains other labels covering, for example, its harmfulness, its interest for the general public and its need to be fact-checked by experts.」（https://arxiv.org/html/2411.05060v1）
-  - 「, we show some examples of keywords that could lead to bad classifications. The number under the keywords is the number of times the word appears in claims based on its labels of veracity. We can thus see that there is an absence of true statements referring to Harris or Biden, but many that refer to Trump in the Truthseeker2023 dataset.」（https://arxiv.org/html/2411.05060v1）
-  - 「The two annotators also manually labeled 100 examples that were originally marked correct. They agreed 76 were not wrong, 2 were uncertain, and 1 was wrong. There were only 5 additional examples that were marked wrong by one but not both annotators.」（https://arxiv.org/html/2411.05060v1）
-  - 「Again, the annotators labeled examples that the categorical labels marked incorrect. These were from the GPT-4 (with web search) version of the baseline system. There were only 70 of these total, so the annotators labeled all 70. They had 44% agreement, and agreed that 39 examples were not wrong while agreeing only a mere 3 were wrong. An additional 25 were marked not wrong by one annotator.」（https://arxiv.org/html/2411.05060v1）
-  - 「Then the annotators labeled 100 examples that were correct according to the categorical labels. They agreed that 89 examples were not wrong, and there were 0 that they agreed were wrong. There were another 5 examples that were marked wrong by one but not both annotators.」（https://arxiv.org/html/2411.05060v1）
-  - 「Relatedly, some fact-checkers scale the nature of false and misleading statements by providing a “grade” for their deceptiveness. PolitiFact, for example, rates false statements on their Truth-O-Meter from」（https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/）
+  - 「ing a “grade” for their deceptiveness. PolitiFact, for example, rates false statements on their」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「deceptive intent [32]. A politician, for example, may believe what they say, even if it is patently」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「false. In such cases, the statement is not a lie, but it could be fact-checked as false or misleading.」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「wise come to mind. Truth-default research shows, for example, that a communicator’s identity」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「as a well-known politician, for example, is not sufficient to trigger critical considerations of」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「equivalent). In a few cases, verbatim matches were impossible due to subtle transcription dif-」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「ferences between sources or if a single word indicated a false statement. For example, consider」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「reference to possible election cheating, however. In such cases, we ensured that the same topic」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「S1 File for examples of five representative and successful cross-checks across The Washington」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「remaining 2 statements reached majority agreement (75%). In both cases, the fourth coder」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Note. The denominator in each cross-check agreement calculation is the PolitiFact value. For example, 64.7% of PolitiFact half true statements were also observed in The」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「Washington Post database. For the cross-checking with Snopes and PolitiFact, two cases had the label as “full flop,” which reflects a change in position on an issue, but」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「not necessarily deception. Therefore, cases representing this category were excluded and the number of fact-checked statements for PolitiFact sums to 98, not 100. The」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「PolitiFact believed they had some validity. For example, three examples in the top left corner」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
+  - 「the case for President Trump as they set out to do a comprehensive review of his statements」（https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289004&type=printable）
 
 ## 公的統計の質の低下の見分け方（回答率の低下・予算と人員の削減・公表の遅れや中止）（official statistics quality decline response rates budget cuts how to judge reliability）
 - 文脈：手法
@@ -13684,7 +13699,7 @@
   - 「end of March, the file labeled ݐ ൌ 2012 , for example, consists of a large amount of」（https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf）
   - 「A part of the KJ FLG file is accompanied by the list of merging firm(s) in the case」（https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf）
   - 「dynamics of Japanese firms suffer from data truncation. For example, studies using」（https://www.imes.boj.or.jp/research/papers/english/22-E-07.pdf）
-- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ26頁・検索12回）
 
 ## 速報の推計の片寄りと効率の検定（地域・項目ごと・基準改定を分ける）の解説と実例（testing unbiasedness and efficiency of first release estimates regional accounts revisions）
 - 文脈：突き合わせ

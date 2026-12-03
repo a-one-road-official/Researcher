@@ -1,0 +1,404 @@
+{
+ "name": "Meltio - Directedmetal 3D S.L.",
+ "aliases": [],
+ "context": "旧営業リスト｜Wire-laser metal AM｜未接触",
+ "researched_at": "2026-12-03T22:27:32.963148+00:00",
+ "official_url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "AM Directory – Additive Manufacturing Suppliers & Exhibitors",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Formnext once again exceeded our expectations in 2026. Thank you for being part of it! We look forward to welcoming you back next year. Save the date: Formnext 2027 starts on 26 October.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://formnext.mesago.com/content/dam/messefrankfurt-mesago/general/logos/Mesago-Logo200_200.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://meltio3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://hdc3d.com/meltio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/interestingengineering/videos/meltio-engine-a-unique-metal-3d-printer/1727093625396526/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://meltio3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/directed-metal-3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meltio3d.com/legal-notice/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hdc3d.com/meltio/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meltio3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Meltio",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/@Meltio",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://meltio3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.defenseadvancement.com/news/meltio-wire-laser-metal-3d-printing-expands-in-industrial-defense-applications/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://meltio3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/directed-metal-3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phillipscorp.com/meltio-m600/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://es.linkedin.com/company/meltio3d",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://meltio3d.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Meltio",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/directed-metal-3d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Meltio - Directedmetal 3D S.L. 日本 導入",
+   "results": [
+    "https://meltio3d.com/",
+    "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "https://hdc3d.com/meltio/",
+    "https://www.facebook.com/interestingengineering/videos/meltio-engine-a-unique-metal-3d-printer/1727093625396526/",
+    "https://www.youtube.com/watch?v=3otHEyhjzjE",
+    "https://www.3dpc.co.jp/products/meltio-robot-cell",
+    "https://3dgbire.com/pages/meltio-3d-printers?srsltid=AY6E960Tp685itQGBaMvEDxnnlCc-5HfYTgZZa7ojFb-VVnbJHaPZqiw",
+    "http://www.nihonbinary.co.jp/Products/3DModeling/MELTIO450.html",
+    "https://www.youtube.com/watch?v=ss7lbAv3gCI",
+    "https://3dpc.co.jp/articles/what-is-meltio"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Meltio - Directedmetal 3D S.L. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://meltio3d.com/",
+    "https://en.industryarena.com/directed-metal-3d",
+    "https://meltio3d.com/legal-notice/",
+    "https://hdc3d.com/meltio/",
+    "https://production-to-go.com/en/manufacturers/meltio",
+    "https://www.3dpc.co.jp/articles/what-is-meltio",
+    "https://3dgbire.com/pages/meltio-3d-printers?srsltid=AY6E963oUBbYkqU4tiks7HcnInSxnBJLrccslz-iVuY-ToC__YkJEsg4",
+    "https://www.accufacture.com/metal-am-solutions",
+    "https://tedae.org/asociado/meltio-directedmetal-3d/",
+    "https://ja.wikipedia.org/wiki/ヘキサゴン_(スウェーデンの企業)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Meltio - Directedmetal 3D S.L. Japan",
+   "results": [
+    "https://meltio3d.com/",
+    "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "https://en.wikipedia.org/wiki/Meltio",
+    "https://www.youtube.com/@Meltio",
+    "https://en.industryarena.com/directed-metal-3d",
+    "https://www.facebook.com/MatterHackers/videos/the-meltio-m600-is-an-industrial-metal-3d-printer-using-laser-metal-deposition-w/1798601350826947/",
+    "https://meltio3d.com/legal-notice/",
+    "https://hdc3d.com/meltio/",
+    "https://meltio3d.com/metal-3d-printers/",
+    "https://3dpc.co.jp/articles/what-is-meltio"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Meltio - Directedmetal 3D S.L. manufacturing customer case study",
+   "results": [
+    "https://meltio3d.com/",
+    "https://www.defenseadvancement.com/news/meltio-wire-laser-metal-3d-printing-expands-in-industrial-defense-applications/",
+    "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "https://www.3deo.co/metal-3d-printing-applications-customer-case-studies/",
+    "https://cdn.rls.si/documents/case-studies/Meltio_case_study.pdf",
+    "https://hdc3d.com/usecase-meltio/",
+    "https://en.wikipedia.org/wiki/Meltio",
+    "https://prototypingsolutions.com/how-do-you-decide-if-a-meltio-wire-laser-metal-3d-printer-makes-sense-for-your-business/",
+    "https://en.industryarena.com/directed-metal-3d",
+    "https://hdc3d.com/portfolio-item/meltio-use-case-study-by-daidore/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Meltio - Directedmetal 3D S.L. white label OR reseller OR partner program",
+   "results": [
+    "https://meltio3d.com/",
+    "https://en.industryarena.com/directed-metal-3d",
+    "https://www.phillipscorp.com/meltio-m600/",
+    "https://es.linkedin.com/company/meltio3d",
+    "https://snowbirdtech.com/snowbird-technologies-is-new-sales-partner-for-meltio/",
+    "https://meltio3d.com/privacy-policy/",
+    "https://en.wikipedia.org/wiki/Meltio",
+    "https://www.youtube.com/watch?v=sZvl30pccO4",
+    "https://www.voxelmatters.com/meltio-signs-3d-printer-solutions-as-reseller-for-benelux-region/",
+    "https://www.3ds.com/partners/locate-partner"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Meltio - Directedmetal 3D S.L. founded funding employees revenue",
+   "results": [
+    "https://meltio3d.com/",
+    "https://en.wikipedia.org/wiki/Meltio",
+    "https://en.industryarena.com/directed-metal-3d",
+    "https://www.youtube.com/watch?v=82P1ASIlUBc",
+    "https://meltio3d.com/meltio-consolidates-its-position-as-the-metal-am-industrys-trusted-partner/",
+    "https://es.linkedin.com/company/meltio3d",
+    "https://pitchbook.com/profiles/company/458381-98",
+    "https://www.robotics247.com/article/meltio-installs-over-500-metal-3d-printers-worldwide",
+    "https://production-to-go.com/en/manufacturers/meltio",
+    "https://meltio3d.com/about-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:note.com Meltio - Directedmetal 3D S.L.",
+   "results": [
+    "https://note.com/robizy/n/na72a7b1660aa?hl=en",
+    "https://note.com/magic_sable5134/n/n555a2e66ccd1?hl=en",
+    "https://note.com/robizy/n/na72a7b1660aa",
+    "https://note.com/magic_sable5134/n/n3ea26f0b1317",
+    "https://note.com/magic_sable5134/n/n29564e5a4cb8?hl=en",
+    "https://note.com/magic_sable5134/n/n3ea26f0b1317?hl=en",
+    "https://note.com/kbtfn744/n/na5b6649bb376"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Meltio - Directedmetal 3D S.L.",
+   "results": [
+    "https://x.com/spaceandtech_/status/2043378118837322026",
+    "https://x.com/grok/status/2043460157653303696",
+    "https://x.com/BrianRoemmele/status/1773203609301225834",
+    "https://x.com/hashtag/meltio",
+    "https://x.com/MultistationSAS/status/1813908159901192325",
+    "https://x.com/WevolverApp/status/1632025900224053249",
+    "https://x.com/BIEspana/status/2044003897186902181"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Meltio - Directedmetal 3D S.L.",
+   "results": [
+    "https://es.linkedin.com/company/meltio3d",
+    "https://www.linkedin.com/in/brian-matthews-55156411",
+    "https://es.linkedin.com/in/angel-llavero-lopez-de-villalta",
+    "https://es.linkedin.com/in/alejandrogilgarcia",
+    "https://es.linkedin.com/in/rubengarcia-l",
+    "https://es.linkedin.com/in/raul-casado-garmon",
+    "https://es.linkedin.com/in/javier-garc%C3%ADa-torres-8847331a9",
+    "https://es.linkedin.com/in/juan-jose-mu%C3%B1oz-fern%C3%A1ndez",
+    "https://es.linkedin.com/in/davidbonillomart%C3%ADnez"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Meltio - Directedmetal 3D S.L.",
+   "results": [
+    "https://www.facebook.com/JaenporIndustria/posts/actualidad-la-tecnolog%C3%ADa-desarrollada-por-meltio-sigue-demostrando-su-impacto-a/964052319733876/",
+    "https://www.facebook.com/usembassymadrid/posts/enhorabuena-la-empresa-espa%C3%B1ola-meltio3d-situada-en-linares-ja%C3%A9n-ha-ganado-un-pr/658047859690233/",
+    "https://www.facebook.com/JaenporIndustria/posts/impulsa-el-talento-de-tu-empresa-y-gana-competitividad-ya-est%C3%A1n-disponibles-las/921798310625944/",
+    "https://www.facebook.com/Agenciasekuens/posts/ayudassekuens2026-sekuens-lanza-una-nueva-convocatoria-de-ayudas-dotada-con-55m/1414219387417854/",
+    "https://www.facebook.com/meltio3d/",
+    "https://www.facebook.com/elestrechodigital/posts/directed-metal-3d-s-l-meltio-ganadora-del-premio-alas-a-la-internacionalización-/4654059778034766/",
+    "https://www.facebook.com/meltio3d/videos/how-a-french-family-business-is-redefining-metal-manufacturing/1043317937359762/",
+    "https://www.facebook.com/meltio3d/posts/969302067851387/",
+    "https://www.facebook.com/meltio3d/posts/what-is-3e-metal-deposition-technologyits-an-1⃣-easy-2⃣-efficient-and-3⃣-expanda/149513289762027/",
+    "https://www.facebook.com/meltio3d/videos/how-multi-material-3d-printing-works-with-meltios-cutting-edge-technology/2246550125780559/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "Meltio - Directedmetal 3D S.L. note 社長",
+   "results": [
+    "https://meltio3d.com/",
+    "https://en.wikipedia.org/wiki/Meltio",
+    "https://en.industryarena.com/directed-metal-3d",
+    "https://www.youtube.com/watch?v=ss7lbAv3gCI",
+    "https://www.facebook.com/MatterHackers/videos/the-meltio-m600-is-an-industrial-metal-3d-printer-using-laser-metal-deposition-w/1798601350826947/",
+    "https://hdc3d.com/ja/meltio/",
+    "https://www.robotics247.com/article/meltio-installs-over-500-metal-3d-printers-worldwide",
+    "https://3dgbire.com/pages/meltio-3d-printers?srsltid=AY6E961NuUDDT2Mk8eNnYwCY2rdKayVyiwGjOjP7QpRW2vl2-2e7PA2V",
+    "https://es.linkedin.com/in/angel-llavero-lopez-de-villalta",
+    "https://www.bloomberg.com/profile/company/2528253D:SM"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Meltio - Directedmetal 3D S.L. X 投稿",
+   "results": [
+    "https://meltio3d.com/",
+    "https://www.youtube.com/watch?v=3otHEyhjzjE",
+    "https://www.youtube.com/@Meltio",
+    "https://en.industryarena.com/directed-metal-3d",
+    "https://www.facebook.com/interestingengineering/videos/meltios-cutting-edge-3d-printing-solutions/474528301641144/",
+    "https://www.facebook.com/3Dnatives/videos/wire-laser-metal-3d-printing-technology-credit-hs-automation-x-meltio/25222880743998641/",
+    "https://www.youtube.com/watch?v=abvj1B1DoBs",
+    "https://hdc3d.com/ja/meltio/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部24頁・検索12回）"
+ }
+}

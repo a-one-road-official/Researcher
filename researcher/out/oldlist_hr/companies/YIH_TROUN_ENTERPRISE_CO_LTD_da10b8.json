@@ -1,0 +1,593 @@
+{
+ "name": "YIH TROUN ENTERPRISE CO. LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:15:23.845048+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Home - Yih Troun Enterprise Co. Ltd.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Yih Troun Enterprise Co. Ltd.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 23 categories",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "About Yih Troun Enterprise Co. Ltd.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "In order to increase efficiency and decrease cost, we have been committed to the development of indexable cutting tools. Y.T. has established its own brand across 40 different countries with almost 4500 products consisting more than 30 different patents.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "(1) 2007 Taiwan Top 100 Enterprise Award.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "(5) 2014 Special invitation in \"Emerging Industry Incubation-Accelerating Program\", received \"Top 1000 Taiwan D&B SME Award\", \"Ringier Technology Innovation Awards\".",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "In addition to Y.T.'s excellent product design and enthusiastic sale, veteran technical team provides a full range of after-sales technical support to the customers.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   },
+   {
+    "quote": "(2) 2008 Taiwan Government Special Advisory for Factories.",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home - Yih Troun Enterprise Co. Ltd. — About Yih Troun Enterprise Co. Ltd. Yih Troun, abbreviated as Y.T. was established in 1977 in Taiwan as a global frontier in the concept of manufacturing INDEXABLE HIGH FEED CUTTER and INDEXABLE TAP. It is the one and only company in Taiwan to manufacture indexable shank holder together with unique core technology for carbide insert sintering and grinding. It",
+    "url": "https://en.industryarena.com/yih-troun",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://adachisogyo.co.jp/yt/yt_index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cut-tools.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.adachisogyo.co.jp/yt/yt_guidemt.html",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://adachinet.jp/products/list?category_id=3",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cut-tools.com.tw/en/page/contact-info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.techspex.com/suppliers/yih-troun-enteprise-co",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/yih-troun",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cut-tools.com.tw/en/page/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://adachisogyo.co.jp/yt/yt_company.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.exhibitb2b.com/client/yihtroun.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cut-tools.com.tw/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/yih-troun-enterprise-co/tech_details",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/yih-troun-enterprise-co-ltd-53b72a18a_emohannover-metalworking-europeaninternationalmachinetoolexhibition50thanniversary-activity-7371772828104171520-PgBL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=VgGFyN9Qt6I",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pe.linkedin.com/posts/yih-troun-cutting-tools_developing-a-customized-milling-cutter-activity-7318899379006758912-RjIz",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/yih-troun-enterprise-co-ltd/457613576",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/yih-troun-enterprise-co",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cut-tools.com.tw/en/page/company-profile.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD.",
+   "results": [
+    "https://www.cut-tools.com.tw/",
+    "https://www.cut-tools.com.tw/en/category/index.html",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://www.exhibitb2b.com/client/yihtroun.html",
+    "https://en.industryarena.com/yih-troun",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://www.findcompany.com.tw/益壯企業有限公司"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社YIH TROUN ENTERPRISE CO. LTD.",
+   "results": [
+    "https://www.cut-tools.com.tw/",
+    "https://www.cut-tools.com.tw/en/attachment/index.html",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://www.exhibitb2b.com/client/yihtroun.html",
+    "https://en.industryarena.com/yih-troun",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://www.findcompany.com.tw/益壯企業有限公司"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. 株式会社",
+   "results": [
+    "https://www.cut-tools.com.tw/",
+    "https://www.cut-tools.com.tw/en/page/contact-info.html",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://adachisogyo.co.jp/yt/yt_company.html",
+    "http://adachisogyo.co.jp/yt/yt_index.html",
+    "https://en.industryarena.com/yih-troun",
+    "https://www.findcompany.com.tw/益壯企業有限公司"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＹＩＨ　ＴＲＯＵＮ　ＥＮＴＥＲＰＲＩＳＥ　ＣＯ．　ＬＴＤ．",
+   "results": [
+    "https://www.cut-tools.com.tw/",
+    "https://www.cut-tools.com.tw/en/category/index.html",
+    "https://www.findcompany.com.tw/益壯企業有限公司",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://en.industryarena.com/yih-troun",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://www.exhibitb2b.com/client/yihtroun.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIHTROUNENTERPRISECO.LTD.",
+   "results": [
+    "https://www.cut-tools.com.tw/en/attachment/index.html",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://www.exhibitb2b.com/client/yihtroun.html",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://en.industryarena.com/yih-troun",
+    "https://fr.industryarena.com/yih-troun",
+    "https://www.cut-tools.com.tw/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. Japan",
+   "results": [
+    "https://www.cut-tools.com.tw/en/page/company-profile.html",
+    "https://adachisogyo.co.jp/yt/yt_company.html",
+    "https://www.exhibitb2b.com/client/yihtroun.html",
+    "https://www.cut-tools.com.tw/",
+    "http://adachisogyo.co.jp/yt/yt_index.html",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://en.industryarena.com/yih-troun"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. 日本",
+   "results": [
+    "https://www.cut-tools.com.tw/",
+    "http://adachisogyo.co.jp/yt/yt_index.html",
+    "https://adachisogyo.co.jp/yt/yt_company.html",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://fr.industryarena.com/yih-troun",
+    "https://www.tendata.com/en/buyer/yih-troun-enterprise-co-ltd-TWNN426b1f6c6f2b4ea538bd67f7b206a4c4.html",
+    "https://www.cut-tools.com.tw/en/page/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. K.K.",
+   "results": [
+    "https://www.cut-tools.com.tw/en/page/company-profile.html",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://www.tendata.com/en/buyer/yih-troun-enterprise-co-ltd-TWNN426b1f6c6f2b4ea538bd67f7b206a4c4.html",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://www.exhibitb2b.com/client/yihtroun.html",
+    "https://www.cut-tools.com.tw/",
+    "https://en.industryarena.com/yih-troun"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. 日本 導入",
+   "results": [
+    "http://adachisogyo.co.jp/yt/yt_index.html",
+    "https://www.cut-tools.com.tw/",
+    "https://www.adachisogyo.co.jp/yt/yt_guidemt.html",
+    "https://adachinet.jp/products/list?category_id=3",
+    "https://www.teraido.jp/disp/serieslist/?makerNm=ＹＩＨ　ＴＲＯＵＮ",
+    "https://www.cut-tools.com.tw/en/page/index.html",
+    "https://mono.ipros.com/product/detail/2000086299/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cut-tools.com.tw/en/page/contact-info.html",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://www.techspex.com/suppliers/yih-troun-enteprise-co",
+    "https://en.industryarena.com/yih-troun",
+    "https://www.volza.com/company-profile/yih-troun-enterprise-co-ltd-65331968/",
+    "https://adachisogyo.co.jp/yt/yt_company.html",
+    "https://www.cut-tools.com.tw/en/page/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. Japan",
+   "results": [
+    "https://www.cut-tools.com.tw/en/page/company-profile.html",
+    "https://adachisogyo.co.jp/yt/yt_company.html",
+    "https://www.exhibitb2b.com/client/yihtroun.html",
+    "https://www.cut-tools.com.tw/",
+    "http://adachisogyo.co.jp/yt/yt_index.html",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://en.industryarena.com/yih-troun"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. manufacturing customer case study",
+   "results": [
+    "https://www.crunchbase.com/organization/yih-troun-enterprise-co/tech_details",
+    "https://www.linkedin.com/posts/yih-troun-enterprise-co-ltd-53b72a18a_emohannover-metalworking-europeaninternationalmachinetoolexhibition50thanniversary-activity-7371772828104171520-PgBL",
+    "https://www.youtube.com/watch?v=VgGFyN9Qt6I",
+    "https://pe.linkedin.com/posts/yih-troun-cutting-tools_developing-a-customized-milling-cutter-activity-7318899379006758912-RjIz",
+    "https://www.linkedin.com/posts/yih-troun-cutting-tools-gmbh-53b72a18a_yihtroun-emohannover-metalworking-activity-7376497016035770369-5u_6",
+    "https://www.cut-tools.com.tw/",
+    "https://www.cut-tools.com.tw/en/page/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://www.autodesk.com/support/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/yih-troun-enterprise-co-ltd/457613576",
+    "https://www.crunchbase.com/organization/yih-troun-enterprise-co",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://www.cut-tools.com.tw/en/page/company-profile.html",
+    "https://www.cut-tools.com.tw/",
+    "https://discovery.patsnap.com/company/yih-troun-enterprise/financial/",
+    "https://manuals.plus/m/3a3faf820c72d4f34378ae87e2f9154dd569cba67f4f5d56c08fa76885d05acf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com YIH TROUN ENTERPRISE CO. LTD.",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/yasutomiyazono",
+    "https://note.com/light_coot554",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/hijiki06/n/na680ba6c0bca",
+    "https://note.com/yasaitokudamono_/n/n55d5f026f21a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com YIH TROUN ENTERPRISE CO. LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com YIH TROUN ENTERPRISE CO. LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com YIH TROUN ENTERPRISE CO. LTD.",
+   "results": [
+    "https://www.facebook.com/people/益壯企業有限公司-Yih-Troun-Enterprise-Coltd/100063749986281/",
+    "https://www.facebook.com/100063749986281/posts/益壯yih-trounmaktek-eurasia-2026下一站益壯土耳其匯聚來自全球的工具機金屬加工與自動化產業專業人士maktek-eurasia兩年一度/1690848503050133/",
+    "https://www.facebook.com/100063749986281/photos/d41d8cd9/985514743583516/",
+    "https://www.facebook.com/100063749986281/posts/益壯ccmt-2026-火熱開展啦就是今天2026-ccmt盛大登場益壯yih-troun攤位也帥氣開張這次我們把孔加工大明星通通帶來現場而且不是只有看得到而已/1550074667127518/",
+    "https://www.facebook.com/100063749986281/posts/益壯yih-troun2026-越南cmesyt-is-coming-vietnam️2026-cmes-越南國際機床展即將於-8-月-26-日正式登場益壯也準/1656870943114556/",
+    "https://www.facebook.com/100063749986281/posts/️你還在為了使用刀具前端-𝟭𝟬買整支鎢鋼-首選益壯-捨棄式飛碟銑刀打破傳統螺紋式鎖固的概念益壯專利特殊錐度三凸結合中心導柱設計提供可換式飛碟鎢鋼頭-一種經濟高精/1556341323167519/",
+    "https://www.facebook.com/100063749986281/posts/emo展2025高光時刻-人氣爆棚熱度持續升溫emo展進入倒數階段感謝所有前來-yih-troun-交流洽談的業界夥伴們來自四面八方的現場人潮持續不斷讓我們倍感/1365666922234961/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YIH TROUN ENTERPRISE CO. LTD. X 投稿",
+   "results": [
+    "https://x.com/yihtroun",
+    "https://www.cut-tools.com.tw/",
+    "https://www.cut-tools.com.tw/en/attachment/index.html",
+    "https://www.findcompany.com.tw/en/YIH+TROUN+ENTERPRISE+CO.,+LTD.",
+    "https://www.cens.com/cens/html/en/supplier/supplier_home_14207.html",
+    "https://www.facebook.com/p/益壯企業有限公司-Yih-Troun-Enterprise-Coltd-100063749986281/",
+    "https://patents.justia.com/assignee/yih-troun-enterprise-co-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

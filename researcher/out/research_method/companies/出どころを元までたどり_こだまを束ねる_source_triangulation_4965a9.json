@@ -9,7 +9,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T00:52:40.147247+00:00",
+ "researched_at": "2026-12-03T22:22:55.990374+00:00",
  "evidence": {
   "突き合わせ・推定": [
    {
@@ -115,20 +115,6 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and",
-    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1. **Trace to the birth certificate:** follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and *with what incentive* (vendor research isn't wrong by default, but its selection pressure is part of the record).",
-    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "(independence meaning different methods or data, not different websites). The output is a confidence grade and — the practical part — the phrasing that honestly matches it.",
@@ -208,40 +194,89 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and",
+    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1. **Trace to the birth certificate:** follow each citation to its citation until the original appears — the survey, the paper, the filing, the dataset. The questions at the origin: who made it, with what method, what sample, when, and *with what incentive* (vendor research isn't wrong by default, but its selection pressure is part of the record).",
+    "url": "https://skillmd.com/skills/mohitagw15856/source-triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://www.researchgate.net/post/What-is-triangulation-of-data-in-qualitative-research",
-    "status": "http_403",
+    "url": "https://note.com/_novita_/n/n6c6761f4478b",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://wyoscholar.uwyo.edu/bitstreams/f9485e21-d883-462c-9122-db7bc23ed990/download",
+    "url": "https://note.com/zen_ai_lab/n/n1514d7e7c104",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/chiteki/n/na21c1f529c02",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mindvoyproject/n/n6ebe1e0bbdc5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kat10750645/n/nd6feb57f956e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/goldmist1959/n/nb892f5128ad2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/courage_sapuri/n/n8ccf9319ee56",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/minoru_osawa/presentations/51791774/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.kogakuin.ac.jp/n/n92bee155823e?gs=ca4a44d8abfcd5fc647e6b6634ce5f73",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/89436/1/Atsuko_Kimura_summary.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://nias.repo.nii.ac.jp/records/1293",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://repository.kulib.kyoto-u.ac.jp/handle/2433/293301",
+    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2721/2015",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://jpcoar.repo.nii.ac.jp/records/2000675",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://repository.dl.itc.u-tokyo.ac.jp/records/2007573",
-    "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://www.researchgate.net/profile/Helen-Noble-4/publication/333794057_Triangulation_in_research_with_examples/links/5dcf19fe4585156b351642e1/Triangulation-in-research-with-examples.pdf",
@@ -249,7 +284,17 @@
     "method": "pdf"
    },
    {
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://www.evalacademy.com/articles/part-2-how-do-you-present-triangulated-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribbr.com/methodology/triangulation/",
     "status": "ok",
     "method": "http"
    },
@@ -259,81 +304,96 @@
     "method": "http"
    },
    {
-    "url": "https://quali-fi.com/learn/triangulation",
+    "url": "https://jpcoar.repo.nii.ac.jp/records/2000675",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://www.crazyegg.com/blog/data-triangulation-in-qualitative-research/",
+    "url": "https://researchmap.jp/fukudahi/works/29320111",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://atlasti.com/research-hub/researcher-triangulation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://collection.rcgs.jp/resource/VARIATION0039426",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://www.publication.law.nihon-u.ac.jp/pdf/treatise/treatise_91/all.pdf",
+    "url": "https://www.jsnr.or.jp/journal/files/37_2.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "url": "https://agi.repo.nii.ac.jp/records/2000264",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://core.ac.uk/download/pdf/230011484.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://cvim.ipsj.or.jp/data/uploads/CVIM-200th-Anniversary.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25158659/",
+    "status": "http_203",
+    "method": "http"
+   },
+   {
+    "url": "https://www.betterevaluation.org/methods-approaches/methods/triangulation",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12304027/",
+    "url": "https://www.ons.org/publications-research/onf/41/5/use-triangulation-qualitative-research",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.evalacademy.com/articles/part-1-what-is-data-triangulation-in-evaluation",
+    "url": "https://www.atlasworkspace.ai/blog/researcher-triangulation",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.facebook.com/PARSResearch/posts/data-triangulation-triangulation-is-a-powerful-technique-that-facilitates-valida/1796410810649647/",
+    "url": "https://rice.uga.edu/cgi-bin/sequence_display.cgi?orf=LOC_Os03g27900.1",
     "status": "robots_disallowed",
     "method": ""
+   },
+   {
+    "url": "https://ullyses.stsci.edu/previews/V-DN-TAU_preview_dr7.html",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
  "search_log": [
   {
    "query": "出どころを元までたどり、こだまを束ねる（source triangulation・検証の表） site:note.com",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/_novita_/n/n6c6761f4478b",
+    "https://note.com/zen_ai_lab/n/n1514d7e7c104",
+    "https://note.com/chiteki/n/na21c1f529c02",
+    "https://note.com/mindvoyproject/n/n6ebe1e0bbdc5",
+    "https://note.com/kat10750645/n/nd6feb57f956e",
+    "https://note.com/goldmist1959/n/nb892f5128ad2",
+    "https://note.com/tsuzurika/n/n243e77314a07"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "出どころを元までたどり、こだまを束ねる（source triangulation・検証の表） note",
    "results": [
-    "https://www.researchgate.net/post/What-is-triangulation-of-data-in-qualitative-research",
-    "https://wyoscholar.uwyo.edu/bitstreams/f9485e21-d883-462c-9122-db7bc23ed990/download",
-    "https://repository.kulib.kyoto-u.ac.jp/handle/2433/293301",
-    "https://journals.library.brandeis.edu/index.php/PAJLS/ja/article/view/2721/2015",
-    "https://jpcoar.repo.nii.ac.jp/records/2000675",
-    "https://repository.dl.itc.u-tokyo.ac.jp/records/2007573",
-    "https://qualitati.com/blog/ja/what-is-triangulation-qualitative-research-2026",
-    "https://researchmap.jp/feedbackward/works/43801152?lang=en",
-    "https://synapsesocial.com/ja/papers/69ccb68116edfba7beb88231"
+    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
+    "https://note.com/courage_sapuri/n/n8ccf9319ee56",
+    "https://researchmap.jp/minoru_osawa/presentations/51791774/attachment_file.pdf",
+    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
+    "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/89436/1/Atsuko_Kimura_summary.pdf",
+    "https://nias.repo.nii.ac.jp/records/1293",
+    "https://webview.isho.jp/journal/detail/pdf/10.11477/mf.048514200700121374",
+    "https://collection.rcgs.jp/resource/VARIATION0005488",
+    "https://www.publication.law.nihon-u.ac.jp/pdf/treatise/treatise_91/all.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -343,15 +403,15 @@
   {
    "query": "出どころを元までたどり、こだまを束ねる（source triangulation・検証の表） やり方",
    "results": [
+    "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
     "https://www.researchgate.net/profile/Helen-Noble-4/publication/333794057_Triangulation_in_research_with_examples/links/5dcf19fe4585156b351642e1/Triangulation-in-research-with-examples.pdf",
+    "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
     "https://www.evalacademy.com/articles/part-2-how-do-you-present-triangulated-data",
+    "https://www.scribbr.com/methodology/triangulation/",
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7616800/",
     "https://quali-fi.com/learn/triangulation",
     "https://www.crazyegg.com/blog/data-triangulation-in-qualitative-research/",
-    "https://atlasti.com/research-hub/researcher-triangulation",
-    "https://www.scribd.com/presentation/487941618/report-research-apas-pptx",
-    "https://www.quora.com/What-is-triangulation-of-data-in-qualitative-research-Is-it-a-method-of-validating-the-information-collected-through-various-methods",
-    "https://note.com/goldmist1959/n/nb892f5128ad2"
+    "https://atlasti.com/research-hub/researcher-triangulation"
    ],
    "engines": [
     "yahoo_jp"
@@ -361,60 +421,49 @@
   {
    "query": "出どころを元までたどり、こだまを束ねる（source triangulation・検証の表） 事例",
    "results": [
-    "https://collection.rcgs.jp/resource/VARIATION0039426",
-    "https://www.publication.law.nihon-u.ac.jp/pdf/treatise/treatise_91/all.pdf"
+    "https://jpcoar.repo.nii.ac.jp/records/2000675",
+    "https://researchmap.jp/fukudahi/works/29320111",
+    "https://www.jsnr.or.jp/journal/files/37_2.pdf",
+    "https://agi.repo.nii.ac.jp/records/2000264",
+    "https://core.ac.uk/download/pdf/230011484.pdf",
+    "https://cvim.ipsj.or.jp/data/uploads/CVIM-200th-Anniversary.pdf",
+    "https://soes.sakura.ne.jp/journal/2006-09-JOES-Vol12.pdf",
+    "https://www.publication.law.nihon-u.ac.jp/pdf/treatise/treatise_91/all.pdf",
+    "https://www.cmoa.jp/reader/sample/title_id/372420/?srsltid=AY6E961B_AQwnMQzYzIEZ809mjWd0k4X-QtUdIxUFdiB1WVvPE_pmCNp"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 2
+   "n_hits": 9
   },
   {
    "query": "source triangulation trace to origin echo verbatim numbers validation matrix",
    "results": [
-    "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12304027/",
-    "https://www.researchgate.net/profile/Helen-Noble-4/publication/333794057_Triangulation_in_research_with_examples/links/5dcf19fe4585156b351642e1/Triangulation-in-research-with-examples.pdf",
-    "https://www.evalacademy.com/articles/part-1-what-is-data-triangulation-in-evaluation",
-    "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "https://www.monitoringevaluationstudio.com/resources/reference/triangulation",
-    "https://www.facebook.com/PARSResearch/posts/data-triangulation-triangulation-is-a-powerful-technique-that-facilitates-valida/1796410810649647/",
-    "https://www.greatquestion.com/glossary/triangulation",
-    "https://martelelectronics.com/articles/qualitative-research-transcription-guide?srsltid=AY6E963FryGc-jOtQyGhUh-N1ix8gOBJb5v-oPLXgU7yMJUVwOL-qHlq",
-    "https://thegeneticgenealogist.com/2016/06/19/a-triangulation-intervention/"
+    "https://pubmed.ncbi.nlm.nih.gov/25158659/",
+    "https://www.betterevaluation.org/methods-approaches/methods/triangulation",
+    "https://www.evalacademy.com/articles/part-2-how-do-you-present-triangulated-data",
+    "https://www.ons.org/publications-research/onf/41/5/use-triangulation-qualitative-research",
+    "https://www.atlasworkspace.ai/blog/researcher-triangulation",
+    "https://rice.uga.edu/cgi-bin/sequence_display.cgi?orf=LOC_Os03g27900.1",
+    "https://ullyses.stsci.edu/previews/V-DN-TAU_preview_dr7.html",
+    "https://journals.library.ualberta.ca/ijqm/index.php/IJQM/article/view/1480/5586",
+    "https://www.monitoringevaluationstudio.com/resources/reference/triangulation"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 9
   },
   {
    "query": "site:note.com 出どころを元までたどり、こだまを束ねる（source triangulation・検証の表）",
    "results": [
-    "https://note.com/ai_raku_lifenote/n/n0573ff8b19b0",
     "https://note.com/_novita_/n/n6c6761f4478b",
     "https://note.com/dedokoro_lab",
     "https://note.com/zen_ai_lab/n/n1514d7e7c104",
+    "https://note.com/kat10750645/n/nd6feb57f956e",
     "https://note.com/tsuzurika/n/n243e77314a07",
     "https://note.com/goldmist1959/n/nb892f5128ad2",
     "https://note.com/matuno_w/n/n8f726df39686"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:x.com 出どころを元までたどり、こだまを束ねる（source triangulation・検証の表）",
-   "results": [
-    "https://x.com/koki_okino/status/2118744971482382522",
-    "https://x.com/ono_cardiology/status/2033845853790556569",
-    "https://x.com/syabydaby/status/2111484202588021003",
-    "https://x.com/ema_lounge_ai/status/2119065637867991396",
-    "https://x.com/O_OnOsamu/status/2123580831579111632",
-    "https://x.com/airi_study_life/status/2118635333684445229",
-    "https://x.com/mina_suki_yo/status/2068136901211722213"
    ],
    "engines": [
     "ddgs:bing"
@@ -422,15 +471,15 @@
    "n_hits": 7
   },
   {
-   "query": "site:linkedin.com 出どころを元までたどり、こだまを束ねる（source triangulation・検証の表）",
+   "query": "site:x.com 出どころを元までたどり、こだまを束ねる（source triangulation・検証の表）",
    "results": [
-    "https://www.linkedin.com/top-content/science/research-methods/triangulation-methods-in-research/",
-    "https://www.linkedin.com/top-content/science/research-methods/triangulation-vs-single-source-research/",
-    "https://tr.linkedin.com/posts/junior-legal-scholars-research-assistant-program_data-source-triangulation-tədqiqat-mövzusu-activity-7188582194670358528-7IJo",
-    "https://developer.linkedin.com/",
-    "https://fr.linkedin.com/advice/0/how-do-you-use-mixed-methods-triangulation?lang=fr",
-    "https://jp.linkedin.com/pulse/what-source-grounding-how-does-work-method-grid-koame?tl=ja",
-    "https://jp.linkedin.com/pulse/understanding-verification-validation-key-pillars-quality-ttcyc?tl=ja"
+    "https://x.com/syabydaby/status/2111484202588021003",
+    "https://x.com/airi_study_life/status/2118635333684445229",
+    "https://x.com/O_OnOsamu/status/2123580831579111632",
+    "https://x.com/mina_suki_yo/status/2068136901211722213",
+    "https://x.com/Khamla8/status/2128516251198910608",
+    "https://x.com/mina_suki_yo/status/2084642205717963218",
+    "https://x.com/tsuntsun2914/status/2065335458033516717"
    ],
    "engines": [
     "ddgs:google"
@@ -438,15 +487,21 @@
    "n_hits": 7
   },
   {
+   "query": "site:linkedin.com 出どころを元までたどり、こだまを束ねる（source triangulation・検証の表）",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
    "query": "site:facebook.com 出どころを元までたどり、こだまを束ねる（source triangulation・検証の表）",
    "results": [
-    "https://www.facebook.com/bunkashiryoukankamebun/posts/保津川を下り角倉了以素庵の足跡をたどりました現在開催中の特別展関連事業として角倉了以素庵の足跡をたどるフィールドワークを10月10日土秋晴れのもと開催することが/1620633416527303/",
-    "https://www.facebook.com/mienaikenchiku/videos/杭をつかんで次の杭を押す日本の圧入機が踏ん張れる理由-建築-土木-圧入工法-サイレントパイラー-説明文-出典参考-既設の杭の引抜き抵抗を反力として次の杭を油圧で/1688605203054980/",
     "https://www.facebook.com/kusanomidou/videos/httpskusanomidocomstudyhistoryjapanbakumatu134718酒井兵庫の脱走と伝承を記事で読む新選組-酒井兵庫-沖田総司-池/1519090656945122/",
-    "https://www.facebook.com/reel/1073182953875049/",
-    "https://www.facebook.com/travien999/videos/核を止める盾が核を増やすミサイル防衛の逆説を地図で解説-一九七二年の条約から二〇〇二年の離脱までアメリカの盾とロシア中国の対抗策を一本の線でたどります-もしアメ/1138870892087829/",
+    "https://www.facebook.com/asahicom/videos/sqハッシー2-1mp4/1100763659529635/",
+    "https://www.facebook.com/mienaikenchiku/videos/杭をつかんで次の杭を押す日本の圧入機が踏ん張れる理由-建築-土木-圧入工法-サイレントパイラー-説明文-出典参考-既設の杭の引抜き抵抗を反力として次の杭を油圧で/1688605203054980/",
     "https://www.facebook.com/hikaritabaneru/posts/エドワードレビンソンさんのピンホール写真ワークショップ写真ワークショップ光を束ねるのオプショナル企画は写真家エドワードレビンソンさんの住まいでアトリエもある千葉/1800649426899389/",
-    "https://www.facebook.com/eiko.shima/videos/技術を使うことと技術を生かすこと花を学び続けるとさまざまな技法が身についていきます編む絡める束ねる組み立てるできることが増えるのはとても楽しいことですけれど作品/1661794598793742/"
+    "https://www.facebook.com/travien999/videos/核を止める盾が核を増やすミサイル防衛の逆説を地図で解説-一九七二年の条約から二〇〇二年の離脱までアメリカの盾とロシア中国の対抗策を一本の線でたどります-もしアメ/1138870892087829/",
+    "https://www.facebook.com/bunkashiryoukankamebun/posts/保津川を下り角倉了以素庵の足跡をたどりました現在開催中の特別展関連事業として角倉了以素庵の足跡をたどるフィールドワークを10月10日土秋晴れのもと開催することが/1620633416527303/",
+    "https://www.facebook.com/momaspr/photos/コレクションの舞台裏-テーマ④点を打つ-村上善男-の美術と研究独自の東北の作家論を展開し絵画シリーズ気象図釘打ちを制作した村上善男村上が自らの東北解釈をカンヴァ/1714411349841199/"
    ],
    "engines": [
     "ddgs:google"
@@ -458,13 +513,13 @@
    "results": [
     "https://note.com/courage_sapuri/n/n8ccf9319ee56",
     "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://www.murc.jp/wp-json/wp/v2/column_reports/94147",
+    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
     "https://researchmap.jp/nakashimay/presentations/55368062",
-    "https://tsukuba.repo.nii.ac.jp/records/50656",
-    "https://library.toda.saitama.jp/bib/?B12844649",
-    "https://repository.kulib.kyoto-u.ac.jp/handle/2433/66920",
+    "https://nias.repo.nii.ac.jp/records/874",
+    "https://www.murc.jp/wp-json/wp/v2/column_reports/94236",
+    "https://lab.ndl.go.jp/dl/book/1691495?page=69",
     "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7161801/7161801.pdf",
-    "https://www.rakuten.ne.jp/gold/loupe-studio/evidence/images/tim-2016/evidence-tim_201602.pdf"
+    "https://webview.isho.jp/journal/detail/pdf/10.15106/j_kyobu79_912"
    ],
    "engines": [
     "yahoo_jp"
@@ -474,15 +529,15 @@
   {
    "query": "出どころを元までたどり、こだまを束ねる（source triangulation・検証の表） X 投稿",
    "results": [
-    "https://aist.repo.nii.ac.jp/records/2003492",
-    "https://x.com/Perfect_Insider/with_replies",
-    "https://researchmap.jp/fukudahi/works/29320111",
-    "https://x.com/TJO_datasci/with_replies",
-    "https://x.com/AcdFendder",
-    "https://collection.rcgs.jp/resource/WORK0007696",
-    "https://nias.repo.nii.ac.jp/records/877",
-    "https://agi.repo.nii.ac.jp/records/2000145",
-    "https://agi.repo.nii.ac.jp/records/2000193"
+    "https://www.quirkos.com/blog/post/triangulation-in-qualitative-research-analysis/",
+    "https://www.researchgate.net/profile/Helen-Noble-4/publication/333794057_Triangulation_in_research_with_examples/links/5dcf19fe4585156b351642e1/Triangulation-in-research-with-examples.pdf",
+    "https://www.betterevaluation.org/methods-approaches/methods/triangulation",
+    "https://onlinejournalismblog.com/2023/01/19/how-triangulating-can-help-you-identify-more-sources/",
+    "https://www.evalacademy.com/articles/part-2-how-do-you-present-triangulated-data",
+    "https://dscout.com/people-nerds/triangulate-user-research",
+    "https://www.facebook.com/ppds4research/posts/triangulating-qualitative-data-heres-how-1-gather-different-sources-collect-info/399884599459652/",
+    "https://quali-fi.com/learn/triangulation",
+    "https://www.crazyegg.com/blog/data-triangulation-in-qualitative-research/"
    ],
    "engines": [
     "yahoo_jp"
@@ -492,25 +547,19 @@
   {
    "query": "source triangulation trace to origin echo verbatim numbers validation matrix site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/from-trace-ids-matrix-what-does-change-actually-affect-spark-tsai-u1rzc",
-    "https://www.linkedin.com/pulse/atria-echotrace-fine-tuning-medgemma-cardiovascular-tracing-anwer-kwfyc",
-    "https://au.linkedin.com/company/originstrace",
-    "https://in.linkedin.com/company/source-trace-systems",
-    "https://ng.linkedin.com/company/origintrace",
-    "https://ra.linkedin.com/products/acviss-origin-track-trace/",
-    "https://in.linkedin.com/in/srinivasan-m-5292b4227"
+    "https://id.linkedin.com/in/muhammadrafliramdani/in"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 1
   }
  ],
  "missing": {
-  "失敗・落とし穴": "記載なし（読んだ20頁・検索12回）",
-  "実例": "記載なし（読んだ20頁・検索12回）"
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 25,
+ "runs": 26,
  "first_researched_at": "2026-11-05T06:29:42.994050+00:00"
 }

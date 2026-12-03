@@ -1,0 +1,450 @@
+{
+ "name": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:29:15.863818+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ — Mekatronik Mühendisleri Derneği (MEKMÜHDER), mekatronik mühendislerinin mesleki gelişimini desteklemek, mesleğin tanınırlığını artırmak ve üniversite–sanayi–sivil toplum iş birliğini güçlendirmek amacıyla faaliyet gösteren bir meslek kuruluşudur.",
+    "url": "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "pass": 3
+   },
+   {
+    "quote": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ — Misyonumuz: Mekatronik alanındaki gelişmelerin ve bu alandaki inovasyonların öncüsü olmak. Mekatronik Mühendisleri Derneği, 01 Mart 2016 tarihinde kurulan, 09 Mart 2016’da tüzüğü onaylanan; Mekatronik Mühendisleri ve Mekatronik ile alakalı ilk ve tek dernektir.",
+    "url": "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "pass": 3
+   },
+   {
+    "quote": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ — Eğitimler, teknik etkinlikler, konferanslar, akademik faaliyetler, sektörel buluşmalar ve üniversite–sanayi iş birlikleri aracılığıyla öğrencileri, mühendisleri, akademisyenleri ve sektör temsilcilerini bir araya getirmektedir.",
+    "url": "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mekatronik.org.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mekatronik.org.tr/etkinlikler/etkinlik/teknopark-istanbul-teknik-gezi-etkinligi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/mekmuhder/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/mekmuhderistanbul/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/@MekMuhDer",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mekatronik.org.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mekatronik.org.tr/blog/2026/11/30/mekatronik-arac-yapimi-ve-android-uygulama-kursu-basladi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://creators.riotgames.com/en-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.qualys.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mekatronik.org.tr/blog/2026/10/29/mekmuhder-istanbul-olarak-teknopark-istanbul-ve-cube-incubation-teknik-gezimizi-gerceklestirdik/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mekatronik.org.tr/uyelik/bireysel-uyelik/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://mekatronik.org.tr/etkinlikler/etkinlik/istanbul-subesi-bulusma-etkinligi/",
+    "https://www.facebook.com/mekmuhder/",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://mekatronik.org.tr/uyelik/bireysel-uyelik/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.linkedin.com/company/mekmuhder",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＭＥＫＡＴＲＯＮİＫ　ＭÜＨＥＮＤİＳＬＥＲİ　ＤＥＲＮＥĞİ　İＳＴＡＮＢＵＬ　ŞＵＢＥＳİ",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://mekatronik.org.tr/uyelik/bireysel-uyelik/",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.linkedin.com/company/mekmuhder"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİKMÜHENDİSLERİDERNEĞİİSTANBULŞUBESİ",
+   "results": [
+    "https://mkt.yildiz.edu.tr/",
+    "https://mekatronik.org.tr/",
+    "https://www.kariyer.net/is-ilanlari/mekatronik+muhendisi",
+    "https://tercihrehberim.com/en/universite/istanbul-gelisim-universitesi/mekatronik-202790372",
+    "https://mkm.subu.edu.tr/",
+    "https://isradar.com.tr/is-ilanlari/istanbul/muhendis",
+    "https://www.stm.com.tr/tr"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ Japan",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://mekatronik.org.tr/blog/2026/11/30/mekatronik-arac-yapimi-ve-android-uygulama-kursu-basladi/",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ 日本",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://mekatronik.org.tr/etkinlikler/etkinlik/teknopark-istanbul-teknik-gezi-etkinligi/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ K.K.",
+   "results": [
+    "https://mekatronik.org.tr/kurumsal/dernek/iletisim/",
+    "https://mekatronik.org.tr/",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.linkedin.com/company/mekmuhder"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ 日本 導入",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://mekatronik.org.tr/etkinlikler/etkinlik/teknopark-istanbul-teknik-gezi-etkinligi/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://platform.win-eurasia.com/company/019dcdda-fe4a-762b-ba6f-f16b0c89ad60/mekatronik-muhendisleri-dernegi-mekmuhder"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://www.youtube.com/@MekMuhDer",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ Japan",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://mekatronik.org.tr/blog/2026/11/30/mekatronik-arac-yapimi-ve-android-uygulama-kursu-basladi/",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://creators.riotgames.com/en-us",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://www.qualys.com/partners",
+    "https://partners.target.com/",
+    "https://www.icann.org/resources/pages/reseller-2013-05-03-en",
+    "https://rr-n1-tor.opensrs.net/resellers/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ founded funding employees revenue",
+   "results": [
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://mekatronik.org.tr/blog/2026/10/29/mekmuhder-istanbul-olarak-teknopark-istanbul-ve-cube-incubation-teknik-gezimizi-gerceklestirdik/",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://mekatronik.org.tr/uyelik/bireysel-uyelik/",
+    "https://mekatronik.org.tr/blog/2025/06/29/2025-2028-donemi-mekmuhder-istanbul-subesi-genel-kurulu/",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://platform.win-eurasia.com/company/019dcdda-fe4a-762b-ba6f-f16b0c89ad60/mekatronik-muhendisleri-dernegi-mekmuhder"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/hikarusan",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/asakoi_558",
+    "https://note.com/brave_raven4464",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ",
+   "results": [
+    "https://x.com/mekmuhder",
+    "https://x.com/mekatronik_p",
+    "https://x.com/mekadindernegi",
+    "https://x.com/mkmsubu",
+    "https://x.com/tekderistanbul",
+    "https://x.com/fmoistanbul",
+    "https://x.com/YTUMechatronics"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ",
+   "results": [
+    "https://www.linkedin.com/company/mekmuhder",
+    "https://www.linkedin.com/company/mekatronikmuhendislik",
+    "https://tr.linkedin.com/posts/mekmuhder_mekmühder-mekmühderistanbul-istanbul-activity-7345025740901339138-4RO1",
+    "https://tr.linkedin.com/posts/mekmuhder_mekatronik-networking-etkinlik-activity-7377690086030733312-tZhc",
+    "https://www.linkedin.com/posts/mekmuhder_mekmuhder-i̇stanbulşube-bursaşube-activity-6940026201591689216-NdLL",
+    "https://www.linkedin.com/posts/ömer-eroğlu-m4734_mekatronik-mekatronikmühendisliği-robotik-activity-7101561359317790720-BGbX",
+    "https://tr.linkedin.com/posts/mekmuhder_mechatronics-smc-industrycollaboration-activity-7375204599579709440-tJo2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ",
+   "results": [
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.facebook.com/mekmuhder/posts/-mekatronik-sistemler-nelerdir-mekmuhder-mekatronik-mekatronikmühendisliği-mekat/4683520408405786/",
+    "https://www.facebook.com/mekmuhder/posts/-mekmühder-paintistanbul-2026da-yerini-alıyormekatronik-mühendisleri-derneği-mek/1478539584278301/",
+    "https://www.facebook.com/mechatronicsa/posts/mekatronik-mühendisleri-derneği-genel-başkanı-ömer-yasin-adıgüzel-mekatronik-müh/3774936762631481/",
+    "https://www.facebook.com/mekmuhder/posts/-basında-mekmühdermekatronik-mühendisleri-derneği-olarak-mekatronik-mühendisliği/1488572763274983/",
+    "https://www.facebook.com/mekmuhder/posts/-mekatronik-mühendisliğinde-kariyer-yolculuğumekatronik-mühendisleri-derneği-mek/1490008763131383/",
+    "https://www.facebook.com/mekmuhder/posts/-mekmühder-powder-dosing-expo-2026da-yerini-alıyormekatronik-mühendisleri-derneğ/1489754496490143/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ note 社長",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://mekatronik.org.tr/blog/2026/10/29/mekmuhder-istanbul-olarak-teknopark-istanbul-ve-cube-incubation-teknik-gezimizi-gerceklestirdik/",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://www.facebook.com/mekmuhder/",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MEKATRONİK MÜHENDİSLERİ DERNEĞİ İSTANBUL ŞUBESİ X 投稿",
+   "results": [
+    "https://mekatronik.org.tr/",
+    "https://mekatronik.org.tr/blog/2025/06/29/2025-2028-donemi-mekmuhder-istanbul-subesi-genel-kurulu/",
+    "https://www.instagram.com/mekmuhderistanbul/",
+    "https://madenturkiyefuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.maktekfuari.com/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi",
+    "https://www.facebook.com/mekmuhder/",
+    "https://www.maktekfuari.com/en/brand/mekatronik-muhendisleri-dernegi-istanbul-subesi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

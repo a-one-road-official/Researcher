@@ -1,0 +1,439 @@
+{
+ "name": "FABRYKA NARZEDZI FANAR S.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-03T22:08:31.329649+00:00",
+ "official_url": "https://www.fanar.pl/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "For steel with a tensile strength from 1200 to 1400 MPa and aluminium with high silicon content.",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We are recognized supplier at home and abroad. Our products successfully support the biggest world manufacturers in",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer wide range of tools for machining. We are specialized in shank tools for hole processing.",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Orders processed online",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Presence in countries",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The latest company and product information and promotions.",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "for the highest quality threads",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We support you on your way to succeed. Thanks to our tools you gain efficiency and stability of manufacturing process while creating your best product.",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "[javascript protected email address]",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We have over fifty years of experience in tools manufacturing.",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We are recognized supplier at home and abroad. Our products successfully support the biggest world manufacturers in",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "automotive, aviation, home appliances and other sector of industry.",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "We support you on your way to succeed. Thanks to our tools you gain efficiency and stability of manufacturing process while creating your best product.",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "FANAR S.A. to be a part of Sandvik Group",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We invite you to contact us:",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   },
+   {
+    "quote": "[javascript protected email address]",
+    "url": "https://www.fanar.pl/en/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fanar.pl/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/fabryka.narzedzi.fanar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "http://www.fanar.eu/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=fXZtEvoFZac",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.fanar.eu/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cemecon.com/jp/en",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.home.sandvik/en/news-and-media/news/2021/07/sandvik-to-acquire-the-polish-round-tools-company-fanar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pl.linkedin.com/company/fabryka-narzedzi-fanar",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.home.sandvik/en/news-and-media/news/2021/11/sandvik-completes-the-acquisition-of-polish-round-tools-company-fanar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.prnewswire.com/news-releases/sandvik-to-acquire-the-polish-round-tools-company-fanar-301334719.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.home.sandvik/en/news-and-media/news/2021/11/sandvik-completes-the-acquisition-of-polish-round-tools-company-fanar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/fabryka.narzedzi.fanar/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.home.sandvik/en/news-and-media/news/2021/07/sandvik-to-acquire-the-polish-round-tools-company-fanar/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bizjournals.com/bizjournals/potmsearch/results/_industry_id/0&c=10203412401193318161&mkt=en-us",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.etmm-online.com/delivering-complex-tools-within-seventy-two-hours-a-614714/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. 日本 導入",
+   "results": [
+    "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family",
+    "https://www.instagram.com/fabryka.narzedzi.fanar/",
+    "http://www.fanar.eu/",
+    "https://www.youtube.com/watch?v=fXZtEvoFZac",
+    "https://www.fanar.pl/en/",
+    "https://macro.net.pl/en/catalogs/fanar-s-a/",
+    "https://www.youtube.com/user/FANARsa",
+    "https://www.fanuc.co.jp/eindex.html",
+    "https://mfgtechupdate.com/delivering-complex-tools-within-seventy-two-hours/",
+    "https://www.fanar.pl/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.fanar.eu/",
+    "https://www.fanar.pl/en/",
+    "https://www.cemecon.com/jp/en",
+    "https://www.fanar.pl/en/contact/contact/",
+    "https://www.fudohsan.jp/company/11424",
+    "https://smd.co.jp/dealers/",
+    "https://www.f-com.co.jp/index.php",
+    "https://www.fanuc.co.jp/",
+    "https://compalyze.co.jp/api/company/8430001001954/export"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. Japan",
+   "results": [
+    "https://www.home.sandvik/en/news-and-media/news/2021/07/sandvik-to-acquire-the-polish-round-tools-company-fanar/",
+    "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family",
+    "https://pl.linkedin.com/company/fabryka-narzedzi-fanar",
+    "https://www.fanar.pl/en/fanar-s-a-to-be-a-part-of-sandvik-group/",
+    "https://www.instagram.com/fabryka.narzedzi.fanar/",
+    "http://www.fanar.eu/",
+    "https://www.youtube.com/watch?v=fXZtEvoFZac",
+    "https://www.maktekfuari.com/en/brand/efemet-kesici-takimlar-santicltdsti",
+    "https://www.cemecon.com/jp/en",
+    "https://akta.pro/company-profiles/000f4ed/fabryka-narzedzi-fanar"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. manufacturing customer case study",
+   "results": [
+    "https://www.home.sandvik/en/news-and-media/news/2021/11/sandvik-completes-the-acquisition-of-polish-round-tools-company-fanar/",
+    "https://www.prnewswire.com/news-releases/sandvik-to-acquire-the-polish-round-tools-company-fanar-301334719.html",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.fanar.pl/en/fanar-s-a-to-be-a-part-of-sandvik-group/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.youtube.com/user/FANARsa/videos",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://markforged.com/resources/case-studies",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.fanar.pl/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. white label OR reseller OR partner program",
+   "results": [
+    "https://www.home.sandvik/en/news-and-media/news/2021/11/sandvik-completes-the-acquisition-of-polish-round-tools-company-fanar/",
+    "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family",
+    "https://www.fanar.pl/en/fanar-s-a-to-be-a-part-of-sandvik-group/",
+    "https://www.instagram.com/fabryka.narzedzi.fanar/",
+    "https://pl.linkedin.com/company/fabryka-narzedzi-fanar",
+    "https://www.home.sandvik/en/news-and-media/news/2021/07/sandvik-to-acquire-the-polish-round-tools-company-fanar/",
+    "https://macro.net.pl/en/catalogs/fanar-s-a/",
+    "https://www.fanar.pl/en/legal-notice/",
+    "https://webinone.com/reseller-program",
+    "https://store.anycubic.com/pages/reseller-program"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. founded funding employees revenue",
+   "results": [
+    "https://www.home.sandvik/en/news-and-media/news/2021/07/sandvik-to-acquire-the-polish-round-tools-company-fanar/",
+    "https://www.fanar.pl/en/fanar-s-a-to-be-a-part-of-sandvik-group/",
+    "https://www.bizjournals.com/bizjournals/potmsearch/results/_industry_id/0&c=10203412401193318161&mkt=en-us",
+    "https://www.etmm-online.com/delivering-complex-tools-within-seventy-two-hours-a-614714/",
+    "https://www.home.sandvik/siteassets/investors/reports--presentations/annual-reports/annual-report-2023.pdf",
+    "https://uprightplatform.com/company/09a94801-ea77-4b99-9f29-6e742f1b270b/financial-effects",
+    "https://prnmedia.prnewswire.com/news-releases/497682681.html",
+    "https://www.globalinforesearch.com/reports/2413676/part-feeders",
+    "https://strategictechinvestor.com/2019/05/1-5-billion-in-sales-is-just-the-beginning-for-this-hot-collaboration-software-firm/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com FABRYKA NARZEDZI FANAR S.A.",
+   "results": [
+    "https://note.com/hikarusan",
+    "https://note.com/tag/MTG",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/sakusaku55/n/n116759f53c4f",
+    "https://note.com/ai_teacherv/n/n3c421654d69e",
+    "https://note.com/kokyu_1069/n/n0f43f98a429a",
+    "https://note.com/kzstock/n/n8464ba129797"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FABRYKA NARZEDZI FANAR S.A.",
+   "results": [
+    "https://x.com/fanar_sa",
+    "https://x.com/FANAR_LTDA",
+    "https://x.com/alfanar_company",
+    "https://x.com/financialjuice/status/2118766217683247129",
+    "https://x.com/SaskiaBelleman/status/2117983819076940055",
+    "https://x.com/haagsenieuws/status/2116181940583989306",
+    "https://x.com/geenstijl/status/2118054373213221218"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FABRYKA NARZEDZI FANAR S.A.",
+   "results": [
+    "https://pl.linkedin.com/company/fabryka-narzedzi-fanar",
+    "https://pl.linkedin.com/in/tomasz-d%C5%82ugok%C4%99cki-226644170",
+    "https://pl.linkedin.com/in/maciej-tyc-b2335079",
+    "https://pl.linkedin.com/in/dariusz-ptaszkiewicz",
+    "https://www.linkedin.com/company/sandvik-coromant",
+    "https://www.linkedin.com/pub/dir/Anna/Golenda",
+    "https://pl.linkedin.com/in/micha%C5%82-rybarz",
+    "https://pl.linkedin.com/in/igor-kaleta-931035117",
+    "https://pl.linkedin.com/in/krzysztof-stanis%C5%82awczuk-2194a892",
+    "https://www.linkedin.com/company/fabryka-narzedzi-fanar/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com FABRYKA NARZEDZI FANAR S.A.",
+   "results": [
+    "https://www.facebook.com/fabryka.narzedzi.fanar/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/posts/poszukujemy-pracownika-na-stanowisko-in%C5%BCynier-ds-bada%C5%84-i-rozwoju-pow%C5%82ok-pvd/7097523400320339/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/posts/zestaw-gwintownik%C3%B3w-r%C4%99cznych-inox-do-wykonywania-najwy%C5%BCszej-jako%C5%9Bci-gwint%C3%B3w-r%C4%99cz/7677023779036962/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/videos/nakr%C3%B3j-gwintownika/722321302669350/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/videos/wiert%C5%82a-do-usuwania-z%C5%82amanych-gwintownik%C3%B3w/131280126939762/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/videos/wygniatanie-gwintu-wgn/2904155853202307/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/videos/oprawka-do-gwintowania-synchronicznego-mastersync/1299445963975710/",
+    "https://www.facebook.com/adam.gutowski.98/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/videos/wygniatak-wgn/3406381376311220/",
+    "https://www.facebook.com/Fabryka-narzędzi-FANAR-113090198277157/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. note 社長",
+   "results": [
+    "https://www.home.sandvik/en/news-and-media/news/2021/07/sandvik-to-acquire-the-polish-round-tools-company-fanar/",
+    "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family",
+    "https://www.instagram.com/fabryka.narzedzi.fanar/",
+    "https://www.fanar.pl/en/fanar-s-a-to-be-a-part-of-sandvik-group/",
+    "http://www.fanar.eu/",
+    "https://www.youtube.com/watch?v=5f0O9Vqksdo",
+    "https://pl.linkedin.com/company/fabryka-narzedzi-fanar",
+    "https://my.pitchbook.com/profile/871675-39/company/profile",
+    "https://www.youtube.com/watch?v=fXZtEvoFZac"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FABRYKA NARZEDZI FANAR S.A. X 投稿",
+   "results": [
+    "https://www.home.sandvik/en/news-and-media/news/2021/11/sandvik-completes-the-acquisition-of-polish-round-tools-company-fanar/",
+    "https://www.fanar.pl/en/fanar-s-a-to-be-a-part-of-sandvik-group/",
+    "https://www.instagram.com/fabryka.narzedzi.fanar/",
+    "https://pl.linkedin.com/company/fabryka-narzedzi-fanar",
+    "https://www.youtube.com/watch?v=fXZtEvoFZac",
+    "https://www.home.sandvik/en/news-and-media/news/2021/07/sandvik-to-acquire-the-polish-round-tools-company-fanar/",
+    "https://www.secotools.com/article/fanar_becomes_a_part_of_the_seco_family?language=pl",
+    "https://macro.net.pl/en/catalogs/fanar-s-a/",
+    "https://www.facebook.com/fabryka.narzedzi.fanar/",
+    "https://en.wikipedia.org/wiki/Alfanar_Projects"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "name": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:44:22.361593+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Moğollar Makina İstanbul - makinaturkiye.comMOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.MOĞOLLAR MAKİNA İMALAT SAN. VE TİC.LTD.ŞTİ. | https ...Contact – Mogol Makinaİletişim – Mogol Makina — Moğollar Makina İstanbul Adres İletişim Bilgileri Telefon Konum Bilgileri Şirket Faliyetleri Ürünleri Ürün görselleri Videoları Mogollar Makina Dis Ticaret Denizcilik ",
+    "url": "https://www.makinaturkiye.com/mogollarmakina",
+    "pass": 3
+   },
+   {
+    "quote": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. — Mogollar Makina Dis Ticaret Denizcilik Ltd. Sti started its operations in a small office in Istanbul Perpa Trade Center in 1998 and is based on Abacioglu Vida, which was originally established in 1952 in the fastener industry.",
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. — Siz değerli çalışma arkadaşlarımızın talep ve ihtiyaçlarını en iyi şekilde karşılamak ilkelerimizin başında gelmektedir. Mogol Makina, Tayvan’daki bazı firmaların Türkiye temsilciliğini yapmaktadır.",
+    "url": "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "pass": 3
+   },
+   {
+    "quote": "Moğollar Makina İstanbul - makinaturkiye.comMOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.Contact – Mogol Makinaİletişim – Mogol MakinaMOĞOLLAR MAKİNA İMALAT SAN. VE TİC.LTD.ŞTİ. | https ...Moğol Makina - LinkedIn — Moğollar Makina İstanbul Adres İletişim Bilgileri Telefon Konum Bilgileri Şirket Faliyetleri Ürünleri Ürün görselleri Videoları Mogollar Makina Dis Ticaret Denizcilik Ltd. Sti started its",
+    "url": "https://www.makinaturkiye.com/mogollarmakina",
+    "pass": 3
+   },
+   {
+    "quote": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. — Mogollar Makina Dis Ticaret Denizcilik Ltd. Sti started its operations in a small office in Istanbul Perpa Trade Center in 1998 and is based on Abacioglu Vida, which was originally established in 1952 in the fastener industry.",
+    "url": "https://www.maktekfuari.com/en/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Moğollar Makina İstanbul - makinaturkiye.comMoğol MakinaMoğol Makina - LinkedInContact – Mogol MakinaMOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.Mogollar Makina Dis Ticaret Denizcilik Limited Sirketi — Moğollar Makina İstanbul Adres İletişim Bilgileri Telefon Konum Bilgileri Şirket Faliyetleri Ürünleri Ürün görselleri Videoları İletişim TEL : +90 262 724 8",
+    "url": "https://www.makinaturkiye.com/mogollarmakina",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.makinaturkiye.com/mogollarmakina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/mogollarmakina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/mogollar-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2014.2042",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/wtBUu07H2Gc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ericsson.com/en/partners/channel-partners/find-your-channel-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/mogollarmakina",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/mogollar-makina",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "https://www.bulurum.com/details/2507001h2dab_dcibb__142745bd6e_g",
+    "https://tr.linkedin.com/company/mogollar-makina",
+    "http://mogolmakina.com/index.php/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "http://mogolmakina.com/index.php/en/contact/",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "http://www.mogol.com.tr/",
+    "http://mogolmakina.com/index.php/iletisim/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "https://tr.linkedin.com/company/mogollar-makina",
+    "https://www.ibosb.com/firma/mogollar-makina-dis-ticsan-ltd-sti",
+    "http://mogolmakina.com/index.php/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＭＯĞＯＬＬＡＲ　ＭＡＫİＮＡ　ＤＩŞ　ＴİＣ．ＤＥＮİＺＣİＬİＫ　ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/en/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "https://tr.linkedin.com/company/mogollar-makina",
+    "http://mogolmakina.com/index.php/iletisim/",
+    "https://www.bulurum.com/details/2507001h2dab_dcibb__142745bd6e_g"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLARMAKİNADIŞTİC.DENİZCİLİKLTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "http://mogolmakina.com/index.php/en/contact/",
+    "http://www.mogol.com.tr/",
+    "http://mogolmakina.com/index.php/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. 日本",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "http://mogolmakina.com/index.php/en/contact/",
+    "https://www.endustri.io/firma/mogollar-makina/",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "http://www.mogol.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. K.K.",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "https://tr.linkedin.com/company/mogollar-makina",
+    "https://www.bulurum.com/details/2507001h2dab_dcibb__142745bd6e_g",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "http://mogolmakina.com/index.php/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "http://mogolmakina.com/index.php/en/contact/",
+    "http://www.mogol.com.tr/",
+    "http://mogolmakina.com/index.php/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://www.maktekfuari.com/en/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.sektorel.com/mogollar-makina-imalat-san-ve-ticltdsti/",
+    "https://tr.linkedin.com/company/mogollar-makina",
+    "http://www.mogol.com.tr/",
+    "http://mogolmakina.com/index.php/en/contact/",
+    "http://mogolmakina.com/index.php/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2014.2042",
+    "https://www.youtube.com/shorts/wtBUu07H2Gc",
+    "https://www.ericsson.com/en/partners/channel-partners/find-your-channel-partner",
+    "https://ia802906.us.archive.org/0/items/in.ernet.dli.2015.110835/2015.110835.The-American-Voter_text.pdf",
+    "https://www.stubhub.com/",
+    "https://www.oregon.gov/DOR/forms/FormsPubs/or-business-registry-resale-cert_800-002.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.makinaturkiye.com/mogollarmakina",
+    "https://tr.linkedin.com/company/mogollar-makina",
+    "https://www.maktekfuari.com/en/product-detail/brand/mogollar-makina-dis-ticdenizcilik-ltdsti",
+    "https://www.maktekfuari.com/katilimci-listesi/mogollar-makina-dis-ticdenizcilik-ltdsti-145371-3162",
+    "https://www.marketinsidedata.com/en/company/mogollar-makina-dis/dece01fbbec5f3dffaffeddecb1063b2",
+    "http://www.mogol.com.tr/",
+    "http://mogolmakina.com/index.php/en/contact/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/kkyoso/n/n62eaa6af4c7d",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514",
+    "https://note.com/basebowyer/n/nea46cf874b40",
+    "https://note.com/lofty_laelia5757/n/n8f949b6d9e47"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.",
+   "results": [
+    "https://x.com/MogollarOnline",
+    "https://jf.x.com/images/media-preview/2123613028721766587",
+    "https://x.com/timastarih/status/2028816224243818862",
+    "https://help.x.com/en",
+    "https://x.com/RoGameNews/status/2040105732930941282",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/jcohenap/status/2127488579702288423"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/mogollar-makina",
+    "https://www.linkedin.com/posts/mogollar-makina_besiad-bağlantıelemanları-isilişlem-activity-6783266234155732992-QtGv",
+    "https://tr.linkedin.com/company/maksi̇mtrade",
+    "https://www.linkedin.com/company/maksan-tmc",
+    "https://tr.linkedin.com/company/majordenizcilik",
+    "https://tr.linkedin.com/company/eminoglumakina",
+    "https://tr.linkedin.com/company/tt-maki̇ne-san-ve-diş-ti̇c-ltd-şti̇"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/pages/Moğollar-Makina/231039293651024/",
+    "https://www.facebook.com/p/Moğollar-Makina-100054651901407/",
+    "https://www.facebook.com/MogollarOfficial/",
+    "https://www.facebook.com/eskinmakina/",
+    "https://www.facebook.com/molismakina/",
+    "https://www.facebook.com/golsanmakina/",
+    "https://www.facebook.com/sintekteknikmakinasanayivedisticltdsti/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "MOĞOLLAR MAKİNA DIŞ TİC.DENİZCİLİK LTD.ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

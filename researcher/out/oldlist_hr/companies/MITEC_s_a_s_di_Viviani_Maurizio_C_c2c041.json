@@ -1,0 +1,470 @@
+{
+ "name": "MITEC s.a.s. di Viviani Maurizio & C.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-03T22:27:14.244607+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Contact – MITEC — MITEC s.a.s. di Viviani Maurizio & C. +39 0341 980352 info@mitec-web.com Registered office via G.B. Tantardini, 1",
+    "url": "https://www.mitec-web.com/en/contacts/",
+    "pass": 3
+   },
+   {
+    "quote": "MITEC DI VIVIANI MAURIZIO E C. S.A.S., Partita IVA ...Mitec Di Viviani Maurizio & C. S.A.S, PrimalunaMitec Di Viviani Maurizio E C. Sas: Partita IVA, telefono e ...MITEC s.a.s. di Viviani Maurizio & C. - maktekfuari.com — Si specifica che le informazioni di impresa riportate non provengono direttamente dalle Camere di Commercio e dal Registro delle Imprese, se desideri informazioni commerciali agg",
+    "url": "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "pass": 3
+   },
+   {
+    "quote": "Mitec Di Viviani Maurizio & C. S.A.S, PrimalunaMitec Di Viviani Maurizio E C. Sas: Partita IVA, telefono e ...MITEC s.a.s. di Viviani Maurizio & C. - maktekfuari.com — Nov 12, 2026 · Vedi Mitec Di Viviani Maurizio & C. S.A.S a Primaluna, Via Provinciale 34 su Cylex e trova ☎ 0341 980..., dati di contatto, ⌚ orari di apertura. Consulta le informazioni su Mitec Di Viviani Maurizio E C. Sas con sede ",
+    "url": "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "pass": 3
+   },
+   {
+    "quote": "Mitec Di Viviani Maurizio E C. Sas: Partita IVA, telefono e ...MITEC DI VIVIANI MAURIZIO E C. S.A.S., Partita IVA ...MITEC s.a.s. di Viviani Maurizio & C. - maktekfuari.comMitec Di Viviani Maurizio & C. S.A.S, Primaluna — Consulta le informazioni su Mitec Di Viviani Maurizio E C. Sas con sede a Primaluna. Consulta partita IVA, telefono e indirizzo. Se desideri offuscare parte delle informazioni (e",
+    "url": "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "pass": 3
+   },
+   {
+    "quote": "MITEC DI VIVIANI MAURIZIO E C. S.A.S., Partita IVA ...MITEC s.a.s. di Viviani Maurizio & C. - maktekfuari.comMitec Di Viviani Maurizio & C. S.A.S, Primaluna — Se desideri offuscare parte delle informazioni (es. indirizzo sede legale) procedi con il form seguente. Il form può essere compilato unicamente dal titolare della persona giuridica interessata. MAKTEK Eurasia 2026 9th International Machine ",
+    "url": "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.mitec-web.com/en/contacts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/jp/our-people",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/posts/mitec-sas-di-viviani-maurizio_un-nostro-cliente-decisamente-esperto-80000-activity-7271591590161235968-tz-X",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mitec-web.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://it.linkedin.com/posts/mitec-sas-di-viviani-maurizio_non-solo-alta-tecnologia-per-stampi-progressivi-activity-7399155606625976321-8lxt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/mitec-sas-di-viviani-maurizio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.gartner.com/reviews/market/software-resellers",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.acunetix.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cybo.com/IT-biz/mitec-di-viviani-maurizio-c-s-a-s",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mitec-web.com/en/about-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fatturatoitalia.it/mitec_di_viviani_maurizio_e_c_sas-02390890131/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C.",
+   "results": [
+    "https://www.mitec-web.com/en/contacts/",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c",
+    "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "https://www.mitec-web.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社MITEC s.a.s. di Viviani Maurizio & C.",
+   "results": [
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c",
+    "https://www.mitec-web.com/en/contacts/",
+    "https://www.mitec-web.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＭＩＴＥＣ　ｓ．ａ．ｓ．　ｄｉ　Ｖｉｖｉａｎｉ　Ｍａｕｒｉｚｉｏ　＆　Ｃ．",
+   "results": [
+    "https://www.mitec-web.com/",
+    "https://www.mitec-web.com/en/contacts/",
+    "https://www.mitec-web.com/contatti/",
+    "https://www.mitec-web.com/chi-siamo/",
+    "https://www.mitec-web.com/en/about-us/",
+    "https://www.mitec-web.com/en/servizi/systems/",
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITECs.a.s.diVivianiMaurizio&C.",
+   "results": [
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://mitecsme.com/",
+    "https://www.mitec-web.com/",
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c",
+    "https://www.mitec-web.com/en/about-us/",
+    "https://www.cybo.com/IT-biz/mitec-di-viviani-maurizio-c-s-a-s"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. Japan",
+   "results": [
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "https://www.mitec-web.com/",
+    "https://www.mitec-web.com/en/contacts/",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. 日本",
+   "results": [
+    "https://www.mitec-web.com/en/contacts/",
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c",
+    "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "https://www.mitec-web.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. K.K.",
+   "results": [
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.cybo.com/IT-biz/mitec-di-viviani-maurizio-c-s-a-s",
+    "https://www.mitec-web.com/",
+    "https://www.mitec-web.com/en/contacts/",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. 日本 導入",
+   "results": [
+    "https://www.mitec-web.com/en/contacts/",
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c",
+    "https://www.mitec-web.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.mckinsey.com/jp/our-people",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://www.jetro.go.jp/jetro/overseas/it_milano/",
+    "https://www.bms.com/jp/about-us/key-facts.html",
+    "https://www.genetec.com/ja/about-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. Japan",
+   "results": [
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "https://www.mitec-web.com/",
+    "https://www.mitec-web.com/en/contacts/",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. manufacturing customer case study",
+   "results": [
+    "https://it.linkedin.com/posts/mitec-sas-di-viviani-maurizio_un-nostro-cliente-decisamente-esperto-80000-activity-7271591590161235968-tz-X",
+    "https://www.mitec-web.com/en/",
+    "https://it.linkedin.com/posts/mitec-sas-di-viviani-maurizio_non-solo-alta-tecnologia-per-stampi-progressivi-activity-7399155606625976321-8lxt",
+    "https://www.linkedin.com/company/mitec-sas-di-viviani-maurizio",
+    "https://www.linkedin.com/posts/mitec-sas-di-viviani-maurizio_satisfactions-from-last-week-job-some-activity-7038967763041673217-KC1J",
+    "https://pe.linkedin.com/posts/maurizio-viviani-b8a8b9198_comunicazione-odierna-da-un-cliente-o-meglio-activity-6765384528602165248-6rXE",
+    "https://www.mitec-web.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. white label OR reseller OR partner program",
+   "results": [
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.gartner.com/reviews/market/software-resellers",
+    "https://www.acunetix.com/partners/",
+    "https://partner.microsoft.com/en-us/dashboard/account/exp/enrollment/welcome?cloudInstance=Global&accountProgram=valueaddedreseller",
+    "https://www.google.com/",
+    "https://dor.mo.gov/forms/149.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. founded funding employees revenue",
+   "results": [
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.cybo.com/IT-biz/mitec-di-viviani-maurizio-c-s-a-s",
+    "https://www.mitec-web.com/en/about-us/",
+    "https://www.fatturatoitalia.it/mitec_di_viviani_maurizio_e_c_sas-02390890131/",
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://italianbusinessregister.it/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com MITEC s.a.s. di Viviani Maurizio & C.",
+   "results": [
+    "https://note.com/contest/創作大賞2026",
+    "https://note.com/tag/Pops",
+    "https://note.com/mimata_okoshi/n/nc3e8043e44af",
+    "https://note.com/bellem/n/ne002e05f8e35",
+    "https://note.com/pn3/n/nd5ce5222f709",
+    "https://note.com/backrowattack/n/na5ab643d4abe",
+    "https://note.com/kei_healthlab/n/n6f418529294c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com MITEC s.a.s. di Viviani Maurizio & C.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2104007096216006912",
+    "https://x.com/MITEC_MY",
+    "https://x.com/MITECMEDICAL",
+    "https://x.com/BassottiViviani/status/1623666571850776577",
+    "https://x.com/BassottiViviani/status/2106332292503474581",
+    "https://x.com/BassottiViviani/status/2118664076641304810",
+    "https://x.com/501Awani/status/2112008658804691230"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com MITEC s.a.s. di Viviani Maurizio & C.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com MITEC s.a.s. di Viviani Maurizio & C.",
+   "results": [
+    "https://www.facebook.com/maurizio.viviani/",
+    "https://www.facebook.com/mitecmilano/",
+    "https://www.facebook.com/maurizio.viviani.52/",
+    "https://www.facebook.com/Mitec.Srl/",
+    "https://www.facebook.com/public/Maurizio-Viviani/",
+    "https://www.facebook.com/mitecmilano/posts/2692578621018553/",
+    "https://www.facebook.com/viviani.maurizio/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. note 社長",
+   "results": [
+    "https://www.mitec-web.com/en/contacts/",
+    "https://italy.globaldatabase.com/company/mitec-di-viviani-maurizio-e-c-s-a-s",
+    "https://www.cylex-italia.it/primaluna/mitec-di-viviani-maurizio---c--s-a-s-13381779.html",
+    "https://www.informazione-aziende.it/Azienda_MITEC-DI-VIVIANI-MAURIZIO-E-C-SAS",
+    "https://www.maktekfuari.com/en/brand/mitec-sas-di-viviani-maurizio-c",
+    "https://www.ufficiocamerale.it/5372/mitec-di-viviani-maurizio-e-c-sas",
+    "https://www.mitec-web.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "MITEC s.a.s. di Viviani Maurizio & C. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

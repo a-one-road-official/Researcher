@@ -1,0 +1,1426 @@
+{
+ "name": "新明和工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-03T22:22:50.943977+00:00",
+ "official_url": "https://shinmaywa.co.jp",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1949",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Takarazuka, JP | view all locations",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "パーキングシステム | 新明和工業株式会社",
+    "url": "https://www.shinmaywa.co.jp/products/parking/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和グループ 国内生産拠点 | 新明和工業株式会社",
+    "url": "https://www.shinmaywa.co.jp/company/base/",
+    "pass": 3
+   },
+   {
+    "quote": "営業所・特約店 | 線処理システム | 新明和工業株式会社",
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "タック株式会社（イビデングループ） 営業統括部 産業・公共営業グループ",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "タック株式会社（イビデングループ） 営業統括部 産業・公共営業グループ",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "日本マスタートラスト信託銀行・三信ほか、上位株主の推移",
+    "url": "https://the-shashi.com/tse/7224/financials/sales/",
+    "pass": 3
+   },
+   {
+    "quote": "日本株、国内指数、ETF、REIT等",
+    "url": "https://finance.yahoo.co.jp/quote/7224.T/profile",
+    "pass": 3
+   },
+   {
+    "quote": "また重要度の★印は、当ページを運営する株式会社ミンカブ・ジ・インフォノイドの判断に基づくもので、 特定の通貨やその他の金融商品の購入・売却を勧誘するものでは一切ありません",
+    "url": "https://finance.yahoo.co.jp/quote/7224.T/profile",
+    "pass": 3
+   },
+   {
+    "quote": "堅実なものづくりの安定感と、古い日本企業特有の意思決定の重さが、同居している",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "日本の会社員の平均は超えるが、突き抜けてはいない、堅実な水準だ",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "【株式】「高野山 奥之院」で「企業墓」を発見した「TOYO TIRE株式会社」の配当を分析・評価",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業【US-2】救難飛行艇 なぜ世界は飛行艇を捨て、日本だけが守り抜いたのか？",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【自衛隊を支える日本の技術②】《荒波に挑んだ新明和工業のUS-2》〜世界に誇る救難飛行艇の開発秘話〜",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "人口3,800万人のポーランドが4.3兆円を3日で動かした理由と、日本の武器産業が「次の市場」として狙われている現実",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "ポス鳥（ビジネス＆投資NEWS解説）おそらく日本で１番「事業の失敗例を載せているnoteアカウント」",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【フォレンジック・エクイティ・リサーチ】極東開発工業株式会社（7226.T）",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【個別株セクター解説②】防衛株って何？日本の注目銘柄10選",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "⾃⾛型ロープウェイ「Zippar」の開発を手掛けるZip Infrastructure株式会社とエレベータ方式駐車設備などを提供する新明和工業株式会社が資本業務提携を締結",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "新明和工業 株式会社 — 新明和工業 株式会社 新明和工業株式会社 https://www.shinmaywa.co.jp",
+    "url": "https://www.shinmaywa.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "パーキングシステム | 新明和工業 株式会社 — パーキングシステム | 新明和工業 株式会社 新明和工業株式会社 https://www.shinmaywa.co.jp > 製品・サービス",
+    "url": "https://www.shinmaywa.co.jp/products/parking/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業 - Wikipedia — 新明和工業 - Wikipedia Wikipedia https://ja.wikipedia.org > wiki > 新明和工業",
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "新明和グループ 国内生産拠点 | 新明和工業 株式会社 — 新明和グループ 国内生産拠点 | 新明和工業 株式会社 新明和工業株式会社 https://www.shinmaywa.co.jp > 企業情報",
+    "url": "https://www.shinmaywa.co.jp/company/base/",
+    "pass": 3
+   },
+   {
+    "quote": "日中共同の新機種開発（産機・環境／産業用機械） - 新明和工業 — 日中共同の新機種開発（産機・環境／産業用機械） - 新明和工業 shinmaywa-saiyo.com https://www.shinmaywa-saiyo.com > works > project",
+    "url": "https://www.shinmaywa-saiyo.com/works/project/04.html",
+    "pass": 3
+   },
+   {
+    "quote": "「 新明和工業 」の 代理店 108社 注目ランキング【2026年】 — 「 新明和工業 」の 代理店 108社 注目ランキング【2026年】 Metoree https://metoree.com > 会社一覧 > 新明和工業株式会社",
+    "url": "https://metoree.com/companies/2942/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "営業所・特約店 | 線処理システム | 新明和工業 株式会社 — 営業所・特約店 | 線処理システム | 新明和工業 株式会社 新明和工業株式会社 https://www.shinmaywa.co.jp > wire-processing > network",
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "新明和グループ一覧 | 新明和工業 株式会社 — 新明和グループ一覧 | 新明和工業 株式会社 新明和工業株式会社 https://www.shinmaywa.co.jp > 企業情報",
+    "url": "https://www.shinmaywa.co.jp/company/group/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業 株式会社 / ShinMaywa Industries, Ltd. - Facebook — 新明和工業 株式会社 / ShinMaywa Industries, Ltd. - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業 ×日刊工業新聞 — 新明和工業 ×日刊工業新聞 日刊工業新聞 https://www.nikkan.co.jp > shinmaywa",
+    "url": "https://www.nikkan.co.jp/jm/shinmaywa",
+    "pass": 3
+   },
+   {
+    "quote": "Shinmeiwa Industries Co., Ltd. Overhaul Case Studies 新明和工業 .... — In our overhaul case studies, we introduce examples of overhauls for key components such as the \"shaft (main axis),\" the \"impeller,\" and the \"mechanical seal\" that protects the pump.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Shinmeiwa Industries Co., Ltd. Overhaul Case Studies 新明和工業 .... — In our overhaul case collection, we introduce examples of overhauls for key components such as the \"shaft (main axis)\" which is essential for pumps, the \"impeller\" which is vital for pump operation, and the \"mechanical seal\" that protects the pump.",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Overhaul case study collection gift 新明和工業 | IPROS GMS — Our overhaul case collection introduces examples of overhauls for key components such as the \"shaft (main axis)\" which is essential for pumps, the \"impeller\" which is vital for pump operation, and the \"mechanical seal\" that protects the pump.",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Overhaul Case Study Collection Giveaway 新明和工業 | IPROS — In our overhaul case collection, we introduce examples of overhauls for key components such as the \"shaft (main axis)\" which is essential for pumps, the \"impeller\" which is vital for pump operation, and the \"mechanical seal\" that protects the pump.",
+    "url": "https://www.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "ShinMaywa Company Profile - Office Locations, Competitors ...新明和工業の売上高2,850億円・推移23カ年新明和工業(株)【7224】：企業情報（決算時期・代表者名・大株主情報...ShinMaywa Industries (7224) 新明和工業 — ROE, margins & valuation...新明和工業 売上/利益/業績推移の決算グラフで経営分析 | グラフで決... — Oct 29, 2024 · ShinMaywa has 5 employees across 33 locations and ¥285.02 b in annual revenue in FY 2026. See insights on ShinMaywa including office locations, competitors, re",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業の売上高2,850億円・推移23カ年 — 新明和工業の2026年3月期の売上高は2,850億円（285,024百万円）、前期比+7.0%。5期連続の増収で、2012年3月期以降の15期で最大 ...",
+    "url": "https://the-shashi.com/tse/7224/financials/sales/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業(株)【7224】：企業情報（決算時期・代表者名・大株主情報...ShinMaywa Industries (7224) 新明和工業 — ROE, margins & valuation...新明和工業 売上/利益/業績推移の決算グラフで経営分析 | グラフで決... — Dec 4, 2026 · 新明和工業(株)【7224】の決算時期や平均年収、代表者名、大株主情報、大量保有報告状況、IR動画などの企業情報をご覧いただけます。Yahoo!ファイナンスでは株価速報、チャート、ランキング、ポートフォリオ、ニュース、掲示板など投資判断に役立つ情報を掲載しています。 ShinMaywa Industries (7224) 新明和工業: FY2025 ROE 9.7%, net margin 4.0%, equity ratio 42.2%. From official Japanes",
+    "url": "https://finance.yahoo.co.jp/quote/7224.T/profile",
+    "pass": 3
+   },
+   {
+    "quote": "ShinMaywa Industries (7224) 新明和工業 — ROE, margins & valuation... — ShinMaywa Industries (7224) 新明和工業: FY2025 ROE 9.7%, net margin 4.0%, equity ratio 42.2%. From official Japanese filings.",
+    "url": "https://hachiquant.com/companies/7224/valuation",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業 売上/利益/業績推移の決算グラフで経営分析 | グラフで決... — Jul 20, 2026 · 輸送機器、産業機器製造事業を展開する、新明和工業、2026年3月期までの通期本決算の、業績の推移や財務を紹介します。 東京証券取引所などの適時開示情報（上場企業など）、官報、WEBサイト上の電子公告などに（未上場企業など）、過去に公開された、財務諸表、計算書類、決算公告などの ...",
+    "url": "https://gurafu.net/jpn/shinmaywa",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "ShinMaywa (Bangkok) Co., Ltd. Philippine Representative Office",
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "Unit 2401, 24th floor, Berkshire House, 25 Westlands Road, Quarry Bay, Hong Kong",
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "Prime Tower: 287-288 Udyog Vihar Phase-II, Gurugram, Haryana, 122 016 India",
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "Shinmeiwa Industries Co., Ltd. Overhaul Case Studies | 新明和工業 - Powered by ipros",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "All products and services",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Pumps and related products",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Automatic wire processing machine",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "In our overhaul case studies, we introduce examples of overhauls for key components such as the \"shaft (main axis),\" the \"impeller,\" and the \"mechanical seal\" that protects the pump.",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ Corrosion and damage occur at the mechanical seal mounting part, preventing the shaft's sealing capability.",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ Measure the shaft's balance (axial runout) to confirm there is no torsional strain, and apply thermal spraying to regenerate the corroded and damaged areas.",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ The disassembled impeller undergoes dynamic balance measurement as needed, and additional processing is performed based on the measurement results.",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "○ Protecting the pump: \"Mechanical Seal\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ A critical component that prevents water ingress into the motor.",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "100V Motor Cold Water Cleaning Machine \"Impact Prime II\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Motorized High-Pressure Washer 'MPC'",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Motorized High-Pressure Washer 'TSX955'",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Motorized High-Pressure Washer 'MF' <Frame Type>",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Motorized High-Pressure Cleaning Machine 'ST630M'",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "High-pressure washer with explosion-proof motor 'MI1018A'",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Explosion-proof motor equipped high-pressure washer 'MI2014A'",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Gasoline Engine High-Pressure Washer 'JQ1513G'",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Gasoline Engine High-Pressure Washer \"JA1513L\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Gasoline Engine High-Pressure Washer \"JA160L\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "High-pressure washer \"JA1513LS\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Gasoline Engine High-Pressure Washer \"JA1011L\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Gasoline Engine High-Pressure Washer \"GK430\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Gasoline Engine High-Pressure Washer 'GK730'",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Gasoline Engine High-Pressure Washer \"GK1515\"",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Shinmeiwa Industries Co., Ltd. Overhaul Case Studies 新明和工業 | IPROS GMS",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and production support",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass and clay products",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Petroleum and coal products",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "In our overhaul case studies, we introduce examples of overhauls for key components such as the \"shaft (main axis),\" the \"impeller,\" and the \"mechanical seal\" that protects the pump.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Special site - Product/service details - https://pr.mono.ipros.com/shinmaywa/product/",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Inquire About This Product",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ Corrosion and damage occur at the mechanical seal mounting part, preventing the shaft's sealing capability.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ Measure the shaft's balance (axial runout) to confirm there is no torsional strain, and apply thermal spraying to regenerate the corroded and damaged areas.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ The disassembled impeller undergoes dynamic balance measurement as needed, and additional processing is performed based on the measurement results.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "○ Protecting the pump: \"Mechanical Seal\"",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ A critical component that prevents water ingress into the motor.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Product/Service List (93)",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Orchid and Flower Gift Comprehensive Catalog",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Support for managing inspection data and improving inspection operations in the manufacturing industry [Free consultation]",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Find products and companies by related keywords",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS | Search site for the B2B industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS AI | B2B Exhibition",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Shinmeiwa Industries Co., Ltd. Overhaul Case Studies 新明和工業 | IPROS",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "In our overhaul case collection, we introduce examples of overhauls for key components such as the \"shaft (main axis)\" which is essential for pumps, the \"impeller\" which is vital for pump operation, and the \"mechanical seal\" that protects the pump.",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Inquire About This Product",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ Corrosion and damage occur at the mechanical seal mounting area, compromising the sealing capability of the shaft.",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ Measure the balance of the shaft (shaft runout) to confirm there is no torsional strain, then apply thermal spraying to regenerate the corroded and damaged areas.",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "→ The disassembled impeller undergoes dynamic balance measurement as needed, and additional processing is performed based on the measurement results.",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "○ Protecting the Pump: \"Mechanical Seal\"",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Building 6, Youlejia City, Industrial Park, 333 Lane, Zhujian Road Minhang, Shanghai, China (201107)",
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "Overhaul case study collection gift",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "[Free Consultation] Support for Skill Transfer and Personalization Elimination in Manufacturing Industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Support for managing inspection data and improving inspection operations in the manufacturing industry [Free consultation]",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Building materials, supplies and fixtures manufacturers",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Housing manufacturers and construction companies",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Reduction of Maintenance Frequency with Special Mechanical Seals",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Special Structure Mechanical Seal",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Two-Part Mechanical Seal That Can Be Installed Without Disassembling the Pump",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Overhaul case study collection gift 新明和工業 | IPROS GMS",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Overhaul case study collection gift",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "[Free Consultation] Support for Skill Transfer and Personalization Elimination in Manufacturing Industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Support for managing inspection data and improving inspection operations in the manufacturing industry [Free consultation]",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing & Industrial",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturing equipment",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   },
+   {
+    "quote": "Xi'an XAE Flying Aviation Manufacturing Technology",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Unit 2401, 24th floor, Berkshire House, 25 Westlands Road, Quarry Bay, Hong Kong",
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "pass": 3
+   },
+   {
+    "quote": "ShinMaywa Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co",
+    "url": "https://craft.co/shinmaywa",
+    "pass": 3
+   },
+   {
+    "quote": "What is revenue growth?",
+    "url": "https://hachiquant.com/companies/7224/valuation",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "● For more details, please contact us or download the catalog.",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please contact us or download the catalog.",
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "● For more details, please contact us or download the catalog.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please contact us or download the catalog.",
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please contact us or download the catalog.",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "● For more details, please contact us or download the catalog.",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please contact us or download the catalog.",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "● For more details, please contact us or download the catalog.",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【新明和工業】新明和工業を徹底解説｜特装車・流体・航空機が支える... Aug 2, 2026 · 冒頭要約 新明和工業は、ダンプトラックや塵芥車などの特装車を主力に、機械式駐車設備、水処理用ポンプ、産業機械、救難飛行艇や民間航空機部品まで手掛ける複合インフラメーカーです。",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "【取材レポート】新明和工業：特装車事業では国内トップシェア、航空... Sep 29, 2025 · 新明和工業は、特装車、パーキングシステム、産機・環境システム、流体、航空機など多岐にわたる分野で製品・サービスを提供する総合機械メーカーである。 特装車事業では、トラックメーカーが製造した車体に取り付ける機能部位を開発・生産。",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業の年収｜30歳で528万は妥当か【2027年最新】 Jun 17, 2026 · 新明和工業だ。 海上での救難に使われるUS-2飛行艇まで作る、知る人ぞ知る特装車の大手である。 連結売上は2,850億円、当期純利益は115億円。 決して小さくない規模で、5期を通じて売上は右肩上がりに伸び、利益も大きく増えている。",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業の人気・新着記事まとめ｜note 【新明和工業企業研究】ES・面接対策・聞かれることは？ インターン｜5分研究プレゼン・事業部マッチング・役員面接＋想定質問100問 内定直結 ¥490 就活の裏技【記事検索可能】 1か月前",
+    "url": "https://note.com/tag/新明和工業",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【新明和工業】新明和工業を徹底解説｜特装車・流体・航空機が支える「複合インフラ企業」の成長力と課題｜株式 投入イソフラボン",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "【新明和工業】新明和工業を徹底解説｜特装車・流体・航空機が支える「複合インフラ企業」の成長力と課題",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業は、ダンプトラックや塵芥車などの特装車を主力に、機械式駐車設備、水処理用ポンプ、産業機械、救難飛行艇や民間航空機部品まで手掛ける複合インフラメーカーです。",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期は、受注高3,270億円、売上高2,850億円、営業利益163億円となり、受注高、売上高、各利益が過去最高を更新しました。2027年3月期第1四半期も、売上高は前年同期比8.7％増、営業利益は43.6％増と好調です。",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "同社の最大の特徴は、売上規模の大きい特装車、高収益の流体、保守・更新需要を持つパーキング、成長余地のある航空機を組み合わせていることです。一方、産機・環境システムの収益低下、独占禁止法違反、機械式立体駐車場の仕様不適合など、経営管理と品質保証には明確な課題が残っています。",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "投資判断上の核心は、過去最高の受注残高を売上と利益に転換しながら、現在6.7％のROICを2031年3月期目標の10％以上へ引き上げられるかです。",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業は、特装車、パーキングシステム、産機・環境システム、流体、航空機の5事業を柱としています。2026年4月からは槶原敬士氏が取締役社長を務めています。",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "各事業は一見すると関連が薄いように見えます。しかし、共通しているのは、都市、輸送、環境に関わる社会インフラを、機械・制御・流体・構造設計などの技術で支えている点です。",
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "pass": 3
+   },
+   {
+    "quote": "【取材レポート】新明和工業：特装車事業では国内トップシェア、航空機では防衛向けの受注増加｜FISCO",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "【取材レポート】新明和工業：特装車事業では国内トップシェア、航空機では防衛向けの受注増加",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "特装車、パーキングシステム、産機・環境システム、流体、航空機など多岐にわたる分野で製品・サービスを提供する総合機械メーカー",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "である。特装車事業では、トラックメーカーが製造した車体に取り付ける機能部位を開発・生産。",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "ダンプトラックや塵芥車などは国内市場でトップシェア",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "を誇る。売上構成では、2025年3月期実績において特装車が41%、パーキングシステムが17%、産機・環境システムが12%、流体が10%、航空機が13%、その他が7%を占めており、",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "出典：同社「2025年3月期決算説明資料」より",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "製品の設計・製造に加え、保守・アフターサービスを含む一気通貫型で、継続的な収益基盤を形成",
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業の年収｜30歳で528万は妥当か【2027年最新】｜企業スコープ_ハイクラス向け企業分析",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業の年収｜30歳で528万は妥当か【2027年最新】",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "ダンプトラックの荷台が空に向かって持ち上がる。住宅街の角を曲がってくるパッカー車が、家庭ごみを飲み込んでいく。立体駐車場で、車が音もなく上の段へ運ばれていく。これらの裏側に、ほとんどの人が名前を知らない一社がいる。新明和工業だ。海上での救難に使われるUS-2飛行艇まで作る、知る人ぞ知る特装車の大手である。",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "連結売上は2,850億円、当期純利益は115億円。決して小さくない規模で、5期を通じて売上は右肩上がりに伸び、利益も大きく増えている。それなのに、この会社で働く社員の30歳時点の年収相場は、約528万円にとどまる。有価証券報告書に載る単体平均年収782万円とは、だいぶ体感がずれる数字だ。",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "特装車という社会インフラを支え、防衛装備まで手がける堅実なメーカーで、なぜ30歳の年収は528万円なのか。それは妥当な水準なのか、それとも見劣りするのか。本記事では、最新の有価証券報告書、IR資料、社員クチコミといった一次データから、規模や知名度だけでは見えてこない新明和工業の本質を読み解いていく。",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "社名を聞いてすぐに製品が思い浮かぶ人は少ない。だが、街を走るダンプやごみ収集車、商業施設の機械式駐車場、空港の搭乗橋まで、生活の足元を支える装置の多くにこの会社の技術が入っている。決算書を開くと、その地味で堅い実像が見えてくる。",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "2026年3月期の連結売上は2,850億円。当期純利益は115億円で、前期比28%増と伸びている。製造業として派手さはないが、受注残高は2025年3月期末時点で3,187億円まで積み上がっており、当面の仕事の量は確保できている。社会基盤の整備に直結する製品群を抱えているため、景気の波を受けつつも需要そのものが消えにくい。これがこの会社の安定の源泉だ。",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "平均年収は単体で782万円。ただしこれは提出会社である単体の数字で、平均年齢44.0歳・平均勤続14.2年という、ベテランが厚い母集団の平均だ。しかも単体3,669人には工場の現場を担う技能職が相当数含まれる。総合職と技能職、若手とベテランが混ざった全体の平均が782万円であり、これをそのまま自分の将来年収と読むのは早計だ。調査ベースで30歳総合職の実像をたどると、年収相場は約528万円。",
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業の人気・新着記事まとめ｜note",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "将来のない飛行艇事業を昭和の演歌に出てくる飲み屋のメンヘラ女の語と持ち上げる日経ビジネスのビジネスセンス。",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【株式】「高野山 奥之院」で「企業墓」を発見した「TOYO TIRE株式会社」の配当を分析・評価",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業【US-2】救難飛行艇 なぜ世界は飛行艇を捨て、日本だけが守り抜いたのか？",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "【自衛隊を支える日本の技術②】《荒波に挑んだ新明和工業のUS-2》〜世界に誇る救難飛行艇の開発秘話〜",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業、塵芥車のおもちゃが付録の知育雑誌を監修",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "小笠原に飛行艇を飛ばせ――国産US-2を世界に売る国家産業戦略",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   },
+   {
+    "quote": "搭乗橋（パッセンジャー・ボーディング・ブリッジ／パッセンジャー・ローディング・ブリッジ）の航空機への着脱の自動化 ― 続【昇降口とタラップ最上段との段差をよっこらしょと降りられた首相】",
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "神戸空港島に新明和工業のUS-2新工場が2029年稼働へ 新明和工業は2026年10月30日の決算会見で、神戸空港島北西部の約1万7500平方メートルに新工場を建設し、2029年の操業開始を発表しました。 防衛省向けUS-2の組み立てに加え、航空宇宙部品の製造も予定され、現在の甲南工場から移行します。",
+    "url": "https://x.com/i/trending/2116435844219523425",
+    "pass": 3
+   },
+   {
+    "quote": "未来へ羽ばたく神戸空港 on X: \"【新明和工業、神戸空港島に生産拠点... 【新明和工業、神戸空港島に生産拠点を開設へ！】 神戸市は15日、新明和工業株式会社が航空宇宙関連部品の生産拠点を神戸空港島に開設すると発表した。同社が進出するのは、空港島北西部にある17,500㎡の事業用地で、神戸市が7月に事業者公募を行なっていた。 今後、同社は市と50年間の ...",
+    "url": "https://x.com/MARINE_AIR_NOW/status/2110624289708024205",
+    "pass": 3
+   },
+   {
+    "quote": "#新明和工業 - Search / X 救難飛行艇や特装車を手がける新明和工業が、防衛関連事業の拡大を加速している。 2026年3月期に300億円だった防衛関連売上高を、2031年3月期には500億円規模に引き上げる計画で、誘導弾関連や兵站（後方支援）分野へ事業を広げる。",
+    "url": "https://x.com/hashtag/新明和工業",
+    "pass": 3
+   },
+   {
+    "quote": "未来へ羽ばたく神戸空港 on X: \"神戸空港島の新明和工業新工場、救難... 神戸空港島の新明和工業新工場、救難飛行艇の組み立てを行うことが判明 2029年操業へ 先日、神戸空港島への進出が明らかになった新明和工業の新工場について、防衛省向け救難飛行艇「US-2」の組み立てを行う工場となることが分かった。",
+    "url": "https://x.com/MARINE_AIR_NOW/status/2116372086344307000",
+    "pass": 3
+   },
+   {
+    "quote": "#新明和工業 - Search / X See posts about #新明和工業 on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/新明和工業",
+    "pass": 3
+   },
+   {
+    "quote": "\"#新明和工業株式会社\" - Results on X | Live Posts & Updates Results for \"#新明和工業株式会社\" on X (Twitter). Find the latest posts, discussions, and updates about #新明和工業株式会社. 19 results found.",
+    "url": "https://x.com/hashtag/新明和工業株式会社",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "新明和工業（株） | LinkedIn 新明和工業（株） Transportation/Trucking/Railroad 宝塚市新明和町, 兵庫県 60 followers Follow Report this company",
+    "url": "https://www.linkedin.com/company/新明和工業（株）",
+    "pass": 3
+   },
+   {
+    "quote": "加藤 幹章 - 新明和工業株式会社 - 顧問 | LinkedInUEKI DAISUKE - 新明和工業（株） - 流体事業部 海外営業 専任部長 | ...Masen Neubauer - Dealer Development Manager at Yamaha Motor ...角野 浩司 - 新明和工業株式会社 | LinkedIn小見戸 成訓 - 新明和工業（株） - リーダー | LinkedIn中川 祐助 - 新明和工業株式会社 - 担当部長 | LinkedIn 新明和工業株式会社 - 顧問 · 職歴: 新明和工業株式会社 · 場所: 兵庫県。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで加藤 幹章さんのプロフィールを閲覧しましょう。 新明和工業（株） - 流体事業部 海外営業 専任部長 · 職歴: 新明和工業（株） · 場所: 横浜 ·",
+    "url": "https://jp.linkedin.com/in/幹章-加藤-b391ba16b",
+    "pass": 3
+   },
+   {
+    "quote": "UEKI DAISUKE - 新明和工業（株） - 流体事業部 海外営業 専任部長 | ...Masen Neubauer - Dealer Development Manager at Yamaha Motor ...角野 浩司 - 新明和工業株式会社 | LinkedIn小見戸 成訓 - 新明和工業（株） - リーダー | LinkedIn中川 祐助 - 新明和工業株式会社 - 担当部長 | LinkedIn 新明和工業（株） - 流体事業部 海外営業 専任部長 · 職歴: 新明和工業（株） · 場所: 横浜 · LinkedInのつながり35人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでUEKI DAISUKEさんのプロフィールを閲覧しましょう。 Dealer Development Manager at Yamaha Motor Corpor",
+    "url": "https://jp.linkedin.com/in/ueki-daisuke-12bbb359",
+    "pass": 3
+   },
+   {
+    "quote": "Masen Neubauer - Dealer Development Manager at Yamaha Motor ...角野 浩司 - 新明和工業株式会社 | LinkedIn小見戸 成訓 - 新明和工業（株） - リーダー | LinkedIn中川 祐助 - 新明和工業株式会社 - 担当部長 | LinkedIn Dealer Development Manager at Yamaha Motor Corporation, USA · Experience: Yamaha Motor Corporation, USA · Education: Western Governors University · Location: Woodstock · 197 connections on ... 新明和工業株式会社 · 職歴: 新明和工業（株） · 場所: 神戸 · LinkedInの",
+    "url": "https://www.linkedin.com/in/masen-neubauer-557033151",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "新明和工業株式会社 / ShinMaywa Industries, Ltd. | Takarazuka-shi ...新明和工業株式会社 / ShinMaywa Industries, Ltd.新明和工業株式会社 / ShinMaywa Industries, Ltd. | Facebook新明和グループの生産拠点紹介... - 新明和工業株式会社 / ShinMaywa ...新明和の生産拠点紹介 ... - 新明和工業株式会社 / ShinMaywa Industr...新明和工業株式会社 / ShinMaywa Industries, Ltd. | Facebook新明和工業株式会社 / ShinMaywa Industries, Ltd. | Facebook Oct 26, 2026 · 皆さまの温かいご支援のおかげで、 本日、当Facebookページは 開設7周年を迎えました👏",
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業株式会社 / ShinMaywa Industries, Ltd.新明和工業株式会社 / ShinMaywa Industries, Ltd. | Facebook新明和グループの生産拠点紹介... - 新明和工業株式会社 / ShinMaywa ...新明和の生産拠点紹介 ... - 新明和工業株式会社 / ShinMaywa Industr...新明和工業株式会社 / ShinMaywa Industries, Ltd. | Facebook新明和工業株式会社 / ShinMaywa Industries, Ltd. | Facebook Nov 16, 2023 · 政井さんとは 新明和工業の入社時から二人三脚でさまざまなプロジ ェクトを成功させ、甲南工場の板金成型、表面処理、 塗装といった部署間の壁を取り払い、生産性の高い組 織運営を構築してきました。 Jul 11, 2",
+    "url": "https://www.facebook.com/ShinMaywa.Official/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和グループの生産拠点紹介... - 新明和工業株式会社 / ShinMaywa ... Apr 11, 2025 · 🟦こちらの投稿をご覧いただけましたら、ぜひ「いい ね👍」を押して、本アカウント「新明和工業株式会社 / ShinMaywa Industries, Ltd. 」のフォローをよろしくお願いいたします！ 週に1～3回、新製品などのニュースや社内の紹介など を発信しています！",
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介特装車事業部-寒川工場皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠点紹介シリーズ今回は/122212867112186943/",
+    "pass": 3
+   },
+   {
+    "quote": "新明和工業株式会社 / ShinMaywa Industries, Ltd. | Facebook Jan 20, 2025 · 🟦こちらの投稿をご覧いただけましたら、ぜひ「いい ね👍」を押して、本アカウント「新明和工業株式会社 / ShinMaywa Industries, Ltd. 」のフォローをよろしくお願いいたします！ 週に1～3回、新製品などのニュースや社内の紹介など を発信しています！",
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介新明和パークテック株式会社-羽生工場皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠点紹介/122194659956186943/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://shinmaywa.co.jp",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.shinmaywa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinmaywa.co.jp/products/parking/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinmaywa.co.jp/company/base/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/2942/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinmaywa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinmaywa-auto.co.jp/servicebase/factory.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinmaywa.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.nikkan.co.jp/jm/shinmaywa",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2000212390/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ipros.com/en/product/detail/2000212390/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2000222067/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://craft.co/shinmaywa",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://the-shashi.com/tse/7224/financials/sales/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.co.jp/quote/7224.T/profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hachiquant.com/companies/7224/valuation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bright_bee861/n/nda688408cfa9",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/i/trending/2116435844219523425",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MARINE_AIR_NOW/status/2110624289708024205",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/新明和工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/MARINE_AIR_NOW/status/2116372086344307000",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/新明和工業（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/幹章-加藤-b391ba16b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/ueki-daisuke-12bbb359",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/masen-neubauer-557033151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ShinMaywa.Official/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介特装車事業部-寒川工場皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠点紹介シリーズ今回は/122212867112186943/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介新明和パークテック株式会社-羽生工場皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠点紹介/122194659956186943/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/新明和工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/新明和工業株式会社",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "新明和工業 日本 導入",
+   "results": [
+    "https://www.shinmaywa.co.jp/",
+    "https://www.shinmaywa.co.jp/products/parking/",
+    "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "https://www.shinmaywa.co.jp/company/base/",
+    "https://www.shinmaywa-saiyo.com/works/project/04.html",
+    "https://www.shinmaywa.co.jp/ir/investors/main-business.html",
+    "https://www.youtube.com/watch?v=W5qCsyWgx4A",
+    "https://www.mlit.go.jp/report/press/house05_hh_001092.html",
+    "https://www.shinmaywa.co.jp/products/truck/",
+    "https://ja.wikipedia.org/wiki/新明和工業"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "新明和工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/2942/distributors/",
+    "https://www.shinmaywa.co.jp/products/wire-processing/network.html",
+    "https://www.shinmaywa.co.jp/",
+    "http://www.shinmaywa-auto.co.jp/servicebase/factory.php",
+    "https://www.shinmaywa.co.jp/company/group/",
+    "https://www.shinmaywa.co.jp/products/truck/network/",
+    "https://ja.wikipedia.org/wiki/ServiceNow",
+    "https://metoree.com/companies/2942/distributors/tokyo/",
+    "https://metoree.com/companies/2942/distributors/osaka/",
+    "https://miwa-denki.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "新明和工業 Japan",
+   "results": [
+    "https://www.shinmaywa.co.jp/",
+    "https://ja.wikipedia.org/wiki/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/",
+    "https://www.nikkan.co.jp/jm/shinmaywa",
+    "http://www.shinmaywa-auto.co.jp/",
+    "https://www.linkedin.com/company/%E6%96%B0%E6%98%8E%E5%92%8C%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://ja.wikipedia.org/wiki/新明和工業",
+    "https://en.wikipedia.org/wiki/ShinMaywa",
+    "https://zh.wikipedia.org/wiki/新明和工業",
+    "https://shinmaywa.snar.jp/index.aspx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "新明和工業 manufacturing customer case study",
+   "results": [
+    "https://pr.mono.ipros.com/en/shinmaywa/product/detail/2000212390/",
+    "https://mono.ipros.com/en/product/detail/2000212390/",
+    "https://www.ipros.com/en/product/detail/2000212390/",
+    "https://mono.ipros.com/en/product/detail/2000222067/",
+    "https://www.ipros.com/en/product/detail/2000222067/",
+    "https://pr.mono.ipros.com/en/shinmaywa/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新明和工業 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.shopify.com/partners/blog/shopify-partner-program-tiers",
+    "https://partners.wiz.io/",
+    "https://www.logicmonitor.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新明和工業 founded funding employees revenue",
+   "results": [
+    "https://craft.co/shinmaywa",
+    "https://the-shashi.com/tse/7224/financials/sales/",
+    "https://finance.yahoo.co.jp/quote/7224.T/profile",
+    "https://hachiquant.com/companies/7224/valuation",
+    "https://gurafu.net/jpn/shinmaywa",
+    "https://www.shinmaywa.co.jp/ir/highlight.html",
+    "https://www.shinmaywa.co.jp/english/ir/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 新明和工業",
+   "results": [
+    "https://note.com/bright_bee861/n/nda688408cfa9",
+    "https://note.com/fisco_jp/n/ne8b1142f4365",
+    "https://note.com/company_scope/n/n8eb037b4f1a5",
+    "https://note.com/tag/新明和工業",
+    "https://note.com/jobhuntkeyence/n/neaab34a23b0f",
+    "https://note.com/raven_100/n/n420a6b296e32",
+    "https://note.com/kakuka0904/n/n6a08dee7b15b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 新明和工業",
+   "results": [
+    "https://x.com/i/trending/2116435844219523425",
+    "https://x.com/MARINE_AIR_NOW/status/2110624289708024205",
+    "https://x.com/hashtag/新明和工業",
+    "https://x.com/MARINE_AIR_NOW/status/2116372086344307000",
+    "https://x.com/sumui1234/status/2128013611482374498",
+    "https://x.com/rokko_works",
+    "https://x.com/meiwa_corp"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 新明和工業",
+   "results": [
+    "https://www.linkedin.com/company/新明和工業（株）",
+    "https://jp.linkedin.com/in/幹章-加藤-b391ba16b",
+    "https://jp.linkedin.com/in/ueki-daisuke-12bbb359",
+    "https://www.linkedin.com/in/masen-neubauer-557033151",
+    "https://jp.linkedin.com/in/kdn-844a2a19b",
+    "https://jp.linkedin.com/in/成訓-小見戸-0003b9217",
+    "https://jp.linkedin.com/in/祐助-中川-640bab358"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 新明和工業",
+   "results": [
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/",
+    "https://www.facebook.com/ShinMaywa.Official/",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介特装車事業部-寒川工場皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠点紹介シリーズ今回は/122212867112186943/",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介新明和パークテック株式会社-羽生工場皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠点紹介/122194659956186943/",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介turbomax-co-ltd-オソン工場皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠/122182213814186943/",
+    "https://www.facebook.com/ShinMaywaIndustries.official2024/posts/新明和グループの生産拠点紹介特装車事業部-佐野工場-皆さんこんにちは各拠点の概要とそこで働く人々の顔そして活力を発信する新明和グループの生産拠点紹介シリーズ今回/122157067142186943/",
+    "https://www.facebook.com/ShinMaywa.Official/posts/新明和の生産拠点紹介産機システム事業部-宝塚工場編皆さんこんにちは多種多様な製品を製造する当社グループの生産拠点は国内海外合わせて28拠点にのぼりますその中から/713477933366768/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新明和工業 note 社長",
+   "results": [
+    "https://the-shashi.com/tse/7224/executives/ceo/kunihara-takashi/",
+    "https://the-shashi.com/tse/7224/ceo/",
+    "https://shachojp.com/p/shinmaywa-industries",
+    "https://kigyo-scope.jp/company/7224/ceo/",
+    "https://www.sankei.com/article/20251220-GGE6QNX74NM4TFZVR52ICWLI54/",
+    "https://www.shinmaywa.co.jp/news/2026/20260401-01.html",
+    "https://www.shinmaywa.co.jp/sustainability/esg/governance/leadership.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "新明和工業 X 投稿",
+   "results": [
+    "https://x.com/hashtag/新明和工業",
+    "https://x.com/hashtag/新明和工業株式会社",
+    "https://search.yahoo.co.jp/realtime/search/新明和工業/?ei=UTF-8&rkf=1&ifr=tl_cbz",
+    "https://www.instagram.com/p/DgakzRpEiij/",
+    "https://www.instagram.com/shinmaywa_official/",
+    "https://www.shinmaywa.co.jp/",
+    "https://www.shinmaywa.co.jp/aircraft/rd/people/blog/20260518/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部42頁・検索12回）"
+ }
+}
