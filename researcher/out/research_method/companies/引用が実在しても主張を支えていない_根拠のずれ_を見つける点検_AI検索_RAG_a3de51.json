@@ -8,8 +8,646 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-02T06:39:48.156895+00:00",
+ "researched_at": "2026-12-04T03:39:27.965889+00:00",
  "evidence": {
+  "一次情報の探し方": [
+   {
+    "quote": "AIに「この分野の統計を出典つきで」と頼んで、返ってきたURLを開いたら404だった",
+    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "いずれも一次情報（判決文や当局発表）まで辿れるものです",
+    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "元ページが直接取得できなかったので、日付が明記された数字（2026年6月時点1,598件）だけを採用し、残りは「その後増加」とだけ書いています",
+    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "小型モデルに論文PDFから数値を出させたら「該当なし",
+    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "契約書のレビュー、統計を載せる資料、法令や判例に触れる文章など、外に出て人が判断材料にするものに絞ってかけるのが現実的です",
+    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "🙋【質問４】 PDFと文字起こしテキスト、どちらが精度がいい?",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDFは、見た目には文字が並んでいますが、",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "特に、スキャンしたPDFや、複雑なレイアウト(複数段組み、図表など)が混じったPDFは、",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "※GoogleドキュメントとPDFの解析精度の違いを実証した最新研究",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "公的な文書、論文の引用",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "技術的・理論的に、「統計的な次トークン予測」という生成AIの仕組みそのものに、ハルシネーション・作話の可能性が組み込まれているからです",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "※LLMの仕組み上、ハルシネーションは統計的に避けられない（statistical inevitability）という学術界のコンセンサスを論じた最新研究です",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "（意訳）ハルシネーションは統計的に避けられない",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "あなたがアップロードした資料（論文・PDF・Webページ・Googleドキュメント・YouTube動画・音声ファイルなど）だけを参照して答える",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "※Gemini Notebookでは、最新のGeminiモデルを採用した結果、全プランで100万トークン規模のコンテキストウィンドウが標準化されました",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Projectsなどで広く採用されており、基本的には、",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDF、Word、テキストファイル、Googleドキュメントに加え、ウェブページ、YouTube動画、音声、画像など多様なマルチモーダル形式を取り込むことができます（※一部のMicrosoft Officeファイルの直接読み込み制限は、プランやアップデート状況により変動する場合があります）",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "」だけを取り出して配置する設計が採用されています",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "数学・統計学・機械学習の分野において1957年にリチャード・ベルマン（Richard Bellman）氏が著書『DYNAMIC PROGRAMMING』で提唱した古典的な概念（元々は変数の増加による計算の爆発的困難さを指す言葉）であり、現在のAI分野においては主に",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ひとつひとつの主張を「一次資料」（原典、primary source）と照合する必要",
+    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "学習データの中で統計的にありそうな並びを再現しているのであって、その内容が事実かどうかを照合する機能を内部に持っているわけではありません",
+    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "検索側で外れる質問では、PDFの表の崩れや、本文と例外条項を分ける分割が原因になっていることがあります",
+    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "本番移行と運用で止まった、または問題が明らかになった事例は、Amazonの採用AI、マクドナルドの音声注文、Epic Systemsの敗血症予測、Zillowの住宅買取、ニューヨーク市のチャットボット、オランダ税務当局のリスク判定の6件です",
+    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1. Amazon：性別に偏った採用AIを修正しきれず開発チームを解散",
+    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "参照元：CNBC（Reuters配信）「Amazon採用AIの廃止」（2018年10月）／NBC News「マクドナルドのAI注文テスト終了」（2024年6月）／JAMA Internal Medicine「敗血症予測モデルの外部検証」（2021年6月）／Zillow Group「2021年第3四半期決算とZillow Offers撤退」（2021年11月）／The Markup「市のAIチャットボットの誤回答」（2024年3月）、「チャットボットの停止」（2026年1月）／ニューヨーク市「NYC Chatbot」／NOS「税務当局への制裁金」（2021年12月）",
+    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日鉄ソリューションズの支援で機械学習基盤「DataRobot」を採用し、約6か月で立ち上げています",
+    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "MITスローン経営大学院のカーラ・ポディマタ助教授（オペレーションズ・リサーチ／統計学）が、政治学のアダム・ベリンスキー教授、チャールズ・スチュワート三世教授とともに率いるプロジェクトだ",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "なお研究チーム自身は、体系的な偏りや正確性について確定的な結論を下すのは早いとし、統計的に厳密な分析手法を開発中であると明言している",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "自社の製品・企業姿勢・採用条件・財務・過去の不祥事・競合との比較について、固定の質問群を定める",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "日本には、日本語でのLLMの応答を選挙期間を通じて体系的に記録する公的・学術的な仕組みが、筆者の知る限り存在しない",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "同じ構造は、企業の意思決定、採用、投資判断、行政の窓口対応にも等しく存在する",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "NISTが「ソフトウェアおよびAIエージェントのアイデンティティと認可の採用加速」に関する概念文書を公表",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "あるエージェントが、DataUSAという統計サイトを使う課題について、こう書き込む",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "課題の一つに、OECDの教育格差に関する公開ダッシュボード（Power BI製）から統計値を小数第2位まで読み取る、というものがあった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "統計的推論より、仲間からの中継のほうが確実だった",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ヘデン教授は特定の理論を採用することは避け、選択肢を整理している（論文§3）",
+    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "総計100種類近くの機能を搭載しており、統計解析、機械学習、テキストマイニングなど、多種多様な分析ニーズに対応しています",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "実装においては RAG のアーキテクチャが採用されており、ユーザーの質問に対して Alkano のドキュメントを参照しつつ回答を生成するようになっています",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "また、手順2.で検索対象となるデータベースは、ベクトルデータベースではなくドキュメントデータベースを採用しています",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "機械学習、統計解析、数理計画、シミュレーションなどの数理科学を",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "統計解析・データマイニング・機械学習といった技術でどのようなことができるのかを解説",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "PDFとWebページの内容が一致しているか",
+    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "サービスページ、数値付き導入事例、FAQ、独自調査などの一次情報を整備します",
+    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "https://cdn.openai.com/pdf/d04913be-3f6f-4d2b-b283-ff432ef4aaa5/why-language-models-hallucinate.pdf",
+    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "high-profile cases, lawyers have been reprimanded for submitting filings to courts citing nonexistent",
+    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "format. However, instead of accessing all the primary sources that Lexis+ AI uses, Ask Practical",
+    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "primary source material as well (Thomson Reuters, 2023). However, this product is not yet generally",
+    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Matthew Dahl, Varun Magesh, Mirac Suzgun, and Daniel E. Ho. 2024. Large Legal Fictions: Profiling",
+    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "これがRAGを採用する主要な動機となっています",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "伝統的に、検索は統計的手法やベクトル類似性に基づいていました",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://arxiv.org/pdf/2404.14760",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://arxiv.org/pdf/2401.15884",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://arxiv.org/pdf/2504.04915",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://arxiv.org/pdf/2501.10053",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://arxiv.org/pdf/2503.10720",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://arxiv.org/pdf/2502.06872",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://arxiv.org/pdf/2502.17163",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "XR-200_manual.pdf",
+    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ユーザーが質問を入力すると、システムはまず指定されたナレッジベース（PDFやドキュメントライブラリなど）の中から、その質問に最も関連性の高い情報の断片を",
+    "url": "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実際の業務で活用するには、多様なファイル形式（PDF、Word、PowerPoint等）への対応、検索精度の調整、ユーザーごとのアクセス権限管理など、利用環境に応じた設計と検証が必要です",
+    "url": "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "有病率、感度、特異度、オッズ比、ハザード比などの数値は、原著論文の本文、表、図、補足資料、または公的統計の原表で確認します",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Claude APIにはCitationsの機能があり、PDF・プレーンテキスト・カスタムコンテンツの3種類のドキュメントを渡すと、回答テキストに対して文書のインデックス・文字位置 (PDFではページ番号)・引用された原文を、構造化された形で返してくれます",
+    "url": "https://note.com/shigyoai/n/nc722ae05f766",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」別添1 (2023年6月2日): https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf",
+    "url": "https://note.com/shigyoai/n/nc722ae05f766",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "キーワード検索に加え、言葉の概念が近い情報を探す「ベクトル検索（Azure AI Searchによるハイブリッド検索）」を採用",
+    "url": "https://officebot.jp/columns/basic-knowledge/rag-assignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDFやWord、スキャン画像など、さまざまな形式の文書データからテキストを抽出します",
+    "url": "https://www.msiism.jp/article/rag.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "機械学習、統計解析、数理計画、シミュレーションなどの数理科学を",
+    "url": "https://www.msiism.jp/article/rag.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "統計解析・データマイニング・機械学習といった技術でどのようなことができるのかを解説",
+    "url": "https://www.msiism.jp/article/rag.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "理想を言うと、すべての非構造化データ(PDF, Office, 音声, 動画, 画像)をテキスト化して、RAG の Store に格納することが望ましいです",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "- その他のライブラリ（PyMuPDF, PDFMiner など）",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDF/Office などのドキュメント分析によく使われるサービスとしては、Azure AI Document Intelligence がよく使われます",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "また、Azure AI Vision の OCR 機能を使うことで、画像や PDF からのテキスト抽出も行うことができます",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "コサインはスケール不変なので扱いやすく、RAG の多くはコサインを採用",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「＊＊株式会社」と必ず記載する、特許内容は要約のみ出力など",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "よくある入力文書としてはPDFがありますが、これに対する戦略は、なるべく代替となるデータソース（Word文書など）を探して、そちらを処理するほうが良いということです（代替となるものがないとか、あっても持ち主が渡してくれないとかあると思いますが）",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDFは基本的に人間が読むものなので、コンピューターでの取り扱いが難しい場面が存在します",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "もしPDFからテキストを抽出する場合、あらゆる場合において100%の正しさで抽出するのは厳しいことを認識しておく必要があります",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDFからの抽出自体はライブラリやサービスが整備されているので、いくつか考慮する点について書いておきます",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この有用性については「メタデータによるフィルタリング」や「チャンキング戦略」で触れることにしますが、PDF文書の構造を解析するか否かでRAGの性能が変わるという報告[9]もあるので、性能を改善したい場合には検討することになるでしょう",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "それ以外にも、ファイルの中身の形式（請求書、契約書、レシートなど）による分類やファイル形式（PDF、Word、Excelなど）による分類なども考えられます",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDFのように、同じファイル形式でも、Wordから変換したものやPowerPointから変換したものが混ざっているような場合、変換元のファイル形式によって、処理を分けたくなる場合もあります",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "RAGでは検索したコンテキストを生成時に利用しますが、多くの場合、WebページやPDF、プレゼンテーションなどの構造を持つ文書を平文として扱っています",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "そこで、PDFTriageでは文書構造に関するメタデータを抽出したあと、",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDFTriageでは、文書から構造化されたメタデータ表現を生成してから問い合わせる",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "基本的には英語のモデルを対象にしていますが、中には多言語対応のモデルがあるので、日本語を扱う場合には、それらのモデルが採用候補になるでしょう",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "のトークナイザーにはMeCabを採用し、その他はデフォルト設定とします",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "を使用し、ベクターストアとしてはFAISSのデフォルト設定を採用しました",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "を採用しました[36]",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "最後のランク融合アルゴリズムでは、今回採用したランク融合アルゴリズムであるRRFのハイパーパラメーター（",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "RAGの開発では、適切なリランキングモデルの採用が効果的です",
+    "url": "https://amie-ai.com/contents/rag-assignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "amie は、RAG のように生成に頼るのではなく、既存の正しい情報から直接回答を抽出する仕組みを採用しています",
+    "url": "https://amie-ai.com/contents/rag-assignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "多くのRAGシステムはPDFやWordなどの文書ファイルに対応",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PDFの表やHTMLなどの構造が複雑すぎる",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "専門人材の採用や専門リテラシーの向上が必要",
+    "url": "https://promo.digital.ricoh.com/ai/column/detail029/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AI技術は急速に進化しており、生成AIの導入には、専門的な知識とスキルが必要なため、データサイエンティストやAIエンジニアといった専門家の採用はもちろん、現場のスタッフにもAIリテラシーを向上させるための教育が求められます",
+    "url": "https://promo.digital.ricoh.com/ai/column/detail029/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "公的な認証制度や学術的な評価スコアではありません",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "統計やアンケート結果を使う場合、数値だけでなく、その数値が何を表しているのか確認します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIを便利な情報整理の道具として活用しながら、重要な事実は公式資料や一次情報で確認しましょう",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "submitting filings to courts citing nonexistent case law halluci -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "mat. However, instead of accessing all the primary sources that",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "connected to a wider body of case law and primary sources. This",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "states that the deadlines set by bankruptcy rules governing the filing of dischargeability",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "law36 0news. com/ 18260 00/ 18261 28/ law360_ pulse - ai_ survey. pdf.",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Fictions: Profiling Legal Hallucinations in Large Language Models.”",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ds/ 2024/ 04/ Task- Force - on- AI- Repor t- draft - 2024- 04- 02- FINAL. pdf.",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "docum ents/ ethics/ Gener ative - AI- Pract ical- Guida nce. pdf.",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "失敗・落とし穴": [
    {
     "quote": "その過程で自分もAI由来の数字に何度か振り回されたので、その失敗も含めて手順にしています",
@@ -984,975 +1622,81 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "突き合わせ・推定": [
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
    {
-    "quote": "私はこの記事を書くために、OpenAIとAnthropicの一次資料、査読前論文、実際に制裁が出た裁判例を開いて突き合わせました",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "quote": "Hooria Hayat - AI Evaluator | RAG & Hallucination Evaluation ...RAG & Mitigation of Hallucinations in LLMs - LinkedIn PerúAI Hallucinations: Why Does Artificial Intelligence Sometimes ...Reducing AI Hallucinations with Citation Validation - LinkedInThe AI Legal Problem Nobody Is Talking About - LinkedIn Before moving into AI evaluation, I built that foundation through legal training, an LL.B. (Uni",
+    "url": "https://ca.linkedin.com/in/hooria-hayat-9a20a5169",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "裏取りを省いた瞬間に、確率的に一定数まぎれ込む作り話が、そのまま外に出ます",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Stanford のRegLabが商用の法律AI（RAG搭載）を200超の質問で検証した『",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Vectara のモデル別スコアも、検索結果の要約（Gemini-2.0-Flash 7.6% など）とブログ本文の記述（Gemini-3-pro 13.6%、Claude Sonnet 4.5 は10%超 など）で食い違いました",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "直近1週間でAIに出させた『数字入りの主張』を1つ選び、その出典ページを実際に開いて、数字と主張が一致しているか照合する",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※100本以上の大量のドキュメントをアップロードした際に、AIの品質低下とパフォーマンスの劣化（混乱）が起きる現象を実証した検証記事",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※AIの表面的なもっともらしさによる「認知的オフロード」（検証の丸投げ）を防ぐため、用途に応じて自分自身の目で検証を行うことの重要性を指摘した最新研究",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "便利だから、楽だから、と無批判にAIに身を委ねてしまうと、知らないうちに自分の判断力や検証力が衰えていきます",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "与えられたソース（入力情報）と矛盾している",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "学術的には、Google Researchのアリー・キャタン（Arie Cattan）氏らが発表した論文「DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs」（矛盾に引きずり込まれた：検索拡張型LLMにおける矛盾する出典の検出と対処：Cattan et al. 2025）における「知識の衝突」（Knowledge Conflict）という概念で厳密に扱われており、AIが矛盾する複数の出典に直面した際、それらを適切に処理できず、単一の視点のみを提示したり、一方の意見に強いバイアスをかけて出力してしまう傾向が報告されています",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "矛盾する出典間で一方の意見に偏ってしまう「知識の衝突」",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実際に、米テックメディア『XDA Developers』の検証記事でも、ノートブックに大量のドキュメントを詰め込むほど、AIが検索すべき「干し草の山」（haystack）が指数関数的に増大し、明らかなデータを見落としやすくなることが指摘されています（これはElephas社のブログの言及にも通じる課題です）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Knowledge Conflictは、RAG型AIの研究分野で使われる学術用語で、「複数の出典に矛盾する情報が含まれている状態で、AIがそれをどう処理するか」という問題",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "」（矛盾に引きずり込まれた：検索拡張型LLMにおける矛盾する出典の検出と対処）で詳しく分析されました",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "古い情報による矛盾（Conflict Due to Outdated Information）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "：情報がアップデートされたことによる時間的な食い違い",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "誤情報による矛盾（Conflict Due to Misinformation）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実験の結果、LLM（大規模言語モデル）はこれらの矛盾を適切に解決できず、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "なぜなら、引用元が実在することで「ちゃんと裏取りされている」と安心してしまい、中身を確認しないユーザーが多いからです",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "引用元を「表示された=安心」と思わず、必ず原文と照合することが推奨",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これらのコンポーネントを個別に識別して分離することで、問題の原因となっている可能性のある特定の領域を判断し、テスト可能な仮説を立て、生成",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "原因の切り分けから RAG・出典明示・検証・人間協調・評価まで多層防御の設計を実装視点で解説します",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "本記事では、ハルシネーションを業務利用で実用レベルまで抑えるための対策を、原因の切り分けから RAG・出典明示・出力検証・人間協調・評価まで、多層防御の設計として実装視点で整理します",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "学習データの中で統計的にありそうな並びを再現しているのであって、その内容が事実かどうかを照合する機能を内部に持っているわけではありません",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "それよりも、外から正しい知識を与え、出力を検証し、確信が持てないときは止める、という外付けの仕組みで補うほうが現実的です",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "は出典明示や出力検証と重ねて使う前提で設計してください",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに、出典が提示されていれば、利用者や検証側が「本当にその文書にそう書いてあるか」を後から確認でき、誤りを検知する手がかりになります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "出力検証とガードレール - 自己検証と外部チェック",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "知識を与えても推論ミスや拾い損ねは残るため、出てきた答えをそのまま信じず、出力を検証する層を別に設けます",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "検証には大きく、モデル自身に確認させる自己検証と、外部の仕組みで機械的に照合する外部チェックの二系統があります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "自己検証は、生成した回答を別のプロセスで点検させる方法です",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "たとえば、回答とその根拠文書を渡して「この回答は根拠文書だけで裏づけられるか、矛盾はないか」を判定させる、あるいは答えを出す前に思考過程を段階的に書かせて飛躍がないか自分で確認させる、といった工夫が該当します",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "一発で答えさせるより、生成と検証を分けるほうが誤りに気づきやすくなります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし検証も同じ LLM が行う以上、検証側もまた間違える可能性は残るので、自己検証だけに頼り切らないことが大切です",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "外部チェックは、出力をプログラムで機械的に検証する層です",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "数値計算は LLM に暗算させず計算ツールに渡して結果を埋め込む、日付や金額や型番のフォーマットを正規表現や定義済みスキーマで突き合わせる、参照先の文書 ID が実在するか照合する、といった具体的な検査を組み込みます",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Anthropicの検証では、チャンクへの文脈付与・BM25・再ランクを重ねると、関連情報のうち上位20件に入らない割合（検索失敗率）が5.7％から1.9％へ67％下がりました",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "改善は評価セット（＝質問と正解を組にした検証用データ）で検索と生成を分けて測り、分割、ハイブリッド検索、再ランク、生成側の調整の順に1つずつ変えて効果を確かめます",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "同じ検証の512トークンのチャンクでは、隣と25％重ねる分割が最も高い値でした",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Microsoftの同じ検証（2023年・同社の顧客データ4種のベンチマーク）では、上位3件の並びの良さを示すNDCG@3が、ベクトル単独43.8に対してハイブリッドは48.4でした",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Anthropicの検証でも、候補150件をCohereの再ランクモデルで上位20件に絞ると、文脈付与とBM25の併用で2.9％だった",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "最初の数十件は人の判定と突き合わせ、ずれを確かめてから自動評価に任せます",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "こうした改善を本番開発の前に小さく検証したい場合に向けて、弊社はAI PoCサービス「",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "SOLIZE PARTNERS株式会社とのPoCでは、設計ナレッジの提案支援を含む2テーマを検証し、過去の資料を探す手間を減らせる見通しを得ました",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "エクサの生成AIブランド「ai with」のプラットフォームを活用し、短期間で効果検証を実現するトライアルプログラム",
-    "url": "https://www.exa-corp.co.jp/column/generative-ai_column-3.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "仮説思考の3ステップ",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ2：仮説の立案――なぜ失敗するのかを想像する",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "仮説思考の３ステップ",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "仮説思考にもとづいた精度改善のアプローチは、以下の３ステップに沿って進められます",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ２：仮説の立案――なぜ失敗するのかを想像する",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ステップ１の観察にもとづいて、「精度が出ていないのは RAG のこの部分が原因ではないか」という仮説を立てます",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この仮説にもとづいて、次のステップでは精度改善の策を考えていきます",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ここまで、成功した「仮説」のみを紹介してきましたが、もちろん当たらなかった仮説も多くあります",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "として扱うアプローチも検証しましたが、それだけでは期待した水準には届きませんでした",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "なぜ「使えない」出力になっているのか仮説を一つずつ検証していき、AI と対話しつつプロンプトやRAGの仕組みを見直し、気力で改善を積み重ねました",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "最終的な成果は「設計 → 検証 → 改良」という反復の質と量に強く依存します",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "これさえ使えば万事解決、といった「銀の弾丸」に期待するのではなく、失敗例を収集し、仮説を立て、測定で確かめる——この当たり前を着実に回すことが、「動く」を「使える」へ転換する最短経路だと考えます",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "この研究では、取得情報がある場合でも、LLMが根拠のない主張や取得内容と矛盾する主張を生成することが確認されています",
-    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "企業側では、AIサービスの内部的な検証機能だけに依存せず、回答結果を継続的に確認します",
-    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "検証が必要な主張に、必要な引用が付いている割合です",
-    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "強み03｜AIへの表示で終わらせず、指名・問い合わせ・商談まで検証",
-    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "検証済みの取得文書に生成プロセスを固定する",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ノイズが多い、または矛盾するコンテキストの場合に持続するハルシネーション",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "LLMがクエリ改良や仮説文書生成をする際、既に応答に有用な情報種別を「考慮」します",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "これは、RAGの中核的な目標である、ハルシネーションを削減し検証可能性を確保するためです",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、検索結果の中からどの情報を重視するか、情報をどのように組み合わせるか、あるいは矛盾する情報がある場合にどのように対処するかといった点について、複数の仮説（思考の枝）を立て、それぞれの妥当性を評価します",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "RAGの中核的なメカニズム、つまり取得された検証可能な文書に応答を基づかせることは、ハルシネーションを削減するための基本的な技術です",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "LLMによる自身の生成コンテンツ内主張の真実性評価、およびこの検証のためのRAG自体の潜在的使用",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "取得された検索エンジンの結果とのクロスチェックによる、根拠付けの奨励",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "誤解を招く情報、無関係な情報、または矛盾する情報を取得すること",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "コンテキストとの矛盾や、コンテキスト外情報創作の有無",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "回答内主張の特定と、それらのコンテキストからの推論可能性検証による計算",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ノイズの多い文書や矛盾する文書を処理する能力の評価",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "回答内主張の特定、各主張のコンテキストからの推論可能性のLLM検証",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "本報告では、RAGシステムの精度を向上させるための多岐にわたる戦略を検証しました",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "というモデルは、「質問とチャンクを1個ずつ突き合わせて、これは本当に関係あるか？」を丁寧に採点するのが得意",
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実際の業務で活用するには、多様なファイル形式（PDF、Word、PowerPoint等）への対応、検索精度の調整、ユーザーごとのアクセス権限管理など、利用環境に応じた設計と検証が必要です",
-    "url": "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "3．出典を開き、主張と原文を照合する",
-    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "引用文もAIが生成したものなら、原文に実際に存在するかを照合します",
-    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIにもう一度「正しい？」と聞くことは点検の補助にはなりますが、外部の根拠との照合を代替するものではありません",
-    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "重要な主張は、人が原文と照合します",
-    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "引用先を開けず、検証できない",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "答えがない、矛盾している、正式版が不明なら、根拠層の問題です",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIはもっともらしい嘘をつく｜ハルシネーションから論文を守る3つの検証法｜臨床AIラボ｜現役医師のAI研究",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIはもっともらしい嘘をつく｜ハルシネーションから論文を守る3つの検証法",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "研究でAIの誤りを減らすための具体的な検証方法",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "見た目では区別できないからこそ、検証が要ります",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIが挙げた文献を検証する3つの手順",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "逆に言えば、検証さえ徹底すれば、AIは恐れる道具ではなく、頼れる道具になります",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIが示した引用を検証する方法と、研究上の倫理については、別の記事でさらに踏み込んで扱う予定です",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "プロンプトで「引用してください」とお願いする実装と、APIが構造化された引用を返す実装では、後から検証できるかどうかが変わってくる、という整理です",
-    "url": "https://note.com/shigyoai/n/nc722ae05f766",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "当社のRAGツール「OfficeAI社員®」の導入企業である大手自動車部品メーカーでは、過去のトラブル対応記録が表形式で蓄積されていたため、複数の生成AIツールを同条件で比較検証しました",
-    "url": "https://officebot.jp/columns/basic-knowledge/rag-assignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このプロセスにおいて的を射た仮説を立てるためには、RAGの仕組みを理解することにくわえて、現場が抱える業務課題とデータに対する理解も求められます",
-    "url": "https://www.msiism.jp/article/rag.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "より高度なRAGアーキテクチャの提案・実装・精度検証",
-    "url": "https://www.msiism.jp/article/rag.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "チャンク化の効果を検証 (Recall@50)",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "・検証／評価（質問・回答のセットを事前に準備）・課題把握（×× サイクル）・本番構築への意思決定",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "クエリのトークンとインデックスを照合し“どれだけ一致したか”を点数化",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ベクトル検索: 仮説的文書埋め込み（HyDE）やクエリ拡張を実施する",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3. RAGの評価手法の検証",
-    "url": "https://business.ntt-east.co.jp/content/cloudsolution/column-631.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "大規模言語モデルは近年急速な進歩を遂げていますが、これらの進歩にもかかわらず、裏付けのない情報や矛盾した内容を生成する点においては依然として課題があります",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これらの戦略の中には、筆者が日本語のデータセットを使って検証した結果を含めて紹介しているものもあります",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "検証時に用いたデータセットやプロンプトなどの詳細については付録に記載したため、詳細が知りたい場合はそちらを参照してください",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "以下に、多言語E5をファインチューニングして得られたモデルを検索に使うことで、検索性能がどのように変化するかを検証した結果を示します",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "また、学習用のデータセットとして、人間が作成した質問と回答のペアとLLMが作成したペアのそれぞれを使った場合の性能を検証しています",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "自分で機械学習モデルを用意する場合は学習・検証・評価用データセットを用意し、LLMを使う場合はプロンプトのチューニング用と評価用のデータセットを用意して、性能を検証しながら進めるとよいでしょう",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "以降では、日本語の質問応答データセットを利用して、クエリ変換をしたときの検索性能の検証結果を紹介します",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "そこで、日本語の質問応答データセットを利用して、ハイブリッド検索をしたときの検索性能の検証結果を紹介します",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "今回は、この内の80%を学習用、20%を検証用として利用",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特に検索エンジンから情報を選定する場合、信頼性の低いサイトや虚偽の内容、矛盾する結果などが参照元とされる可能性もあるためです",
-    "url": "https://amie-ai.com/contents/rag-assignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "RAGとは？仕組みや検証した回答精度をわかりやすく紹介 | アスピック｜SaaS比較サイト",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本記事ではRAGの仕組みやできること、回答精度を高める方法などについて、実際の検証結果もふまえてわかりやすく解説します",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "どれだけの回答精度が実現できるのか、アスピック編集部が実際に検証してみました",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "今回の検証は、以下の環境のもとで行いました",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "どのような失敗があり、それぞれどのような方法を使えば回答精度を高められるのか、実際の検証結果をもとにご紹介します",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アスピック編集部の検証でも、2列までの簡易的な表に関する情報は回答できましたが、3〜4列の表や、セルが結合されている表に関しては、うまく回答することができませんでした",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "検証の際も同社のリランクモデルを使うことで、より精度の高い回答を出力できました",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「自社のリソースを割きたくない」「プロの手で環境を構築してほしい」「導入後の検証作業や社内浸透まで伴走してほしい」という場合は、アウトソーシングがおすすめです",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIの出典を検証する7つの方法｜架空の論文・引用を見抜く - 知って得する研究所",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この記事では、初心者でも取り組みやすい7つの検証方法を解説します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "さらに、論文や参考文献の検索方法、具体的な確認例、AIに検証を手伝わせる質問文、公開前のチェックリストも紹介します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIが提示した出典を検証する7つの方法",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法3：資料名・著者・発行年を照合する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ3：検証結果を整理する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これは、今回紹介する検証方法の中でも特に重要です",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "※これは検証方法を説明するための架空の例です",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "実際のアプリや検証実験の結果ではありません",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "必要に応じて第三者による検証記事も参考にします",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "論文タイトル、著者、DOIなどを利用して文献情報を照合するサービスです",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ここでは、実在するOpenAIの公式資料を使って、AIの主張と根拠を照合する方法を説明します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "※以下の主張は検証手順を説明するために設定したものです",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "検証作業を終えたら、確認できた範囲を記録します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "元資料とAIの説明が矛盾している、数値が異なる、別資料を誤って引用しているなどの状態",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIファクトチェックの方法｜生成AIの回答が正しいかを、根拠提示と自動検証で確かめる | Beekle",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "生成AIの回答が正しいかを、根拠提示と自動検証で確かめる",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この記事では、人が毎回確認するのではなく、AIに根拠（引用元）を必ず示させ、回答を事実と突き合わせて検証するやり方を扱います",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「どの資料のどこに基づくか」が回答に付いていれば、人はその一箇所を見るだけで裏取りできます",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この回答後の検証（Evidence Verification）を挟むと、プロンプトの指示が破られても、最後の関門で誤答を減らせます",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "リンク先に回答の根拠が実際に書かれているか、版と適用条件が合っているかを照合する仕組みがあって、初めて効く",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "は、Bing Chatなど商用4サービスの回答を人手で照合し、生成された文のうち引用で完全に裏付けられていたものは平均51.5%だったと報告した",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2年後、対象を医療に絞った検証が出た",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "は、医療の質問800問への7つのLLMの回答から約5万8,000組の「文と出典」の対を照合し、モデルにより50%から90%の回答が、引用した出典に完全には支えられていなかったと報告している",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "添付があっても、金額の転記が合っているかは突き合わせないと分からない",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "リンク先には確かにその金額が書いてあるから、回答とリンク先だけを照合すると「一致」に見える",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "文書の鮮度管理の問題であって、照合では見つからない",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第一の型は回答と文書の突き合わせで見つかる",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "金額・解約・契約条件のように誤案内が直接の損害になる用件に絞って照合を業務フローに組み込み、それ以外は事後の抜き取りで監査する",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "表示は入り口にすぎず、誰がいつ照合するかの工程表までが仕組みである",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "照合の仕組みにはテストセットも人手もかかる",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "すべてのセンターに同じ重さの照合工程を勧める話ではない",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "金額・契約・解約・本人確認のように、誤案内が損害や苦情に直結する用件へAIの回答を使うなら、参照元の表示を「あるか」ではなく「照合されているか」で見る",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "高リスク用件の照合は業務フローのどこに置かれているか",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "表示を効かせるには、引用の正確さの指標、参照元の鮮度と版の管理、照合を組み込んだ業務動線の3つが要る",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "生成した回答を引用元と突き合わせて検証する",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "人が目視で確認する方法と、AIに引用元を示させて回答後に自動照合する方法があります",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "金額や規程など、誤答が損失につながる業務ほど、検証の仕組みが欠かせません",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "回答に引用元を必ず添え、資料にないことは答えない設計にしたうえで、生成した回答を引用元と突き合わせて検証する工程を挟みます",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "プロンプトが破られても、この照合で誤答を止められます",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "根拠提示、資料外は答えない設計、回答後の照合を重ねると、誤答は大きく減り、残った誤りも根拠をたどって人が見抜けます",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "回答を出したあとにも根拠と突き合わせて検証する工程を挟み、それらしいだけの誤答を大きく減らしています",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "which lawyers turn to generative AI. Our estimate of the hal -",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "lucination rate is not meant to be an unbiased estimate of the",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-04"
    }
   ],
   "実例": [
+   {
+    "quote": "nificant levels. To offer one simple example, shown in the top left",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "FIGURE 2 | Top left: Example of a hallucinated response by Westlaw's AI- Assisted Research product. The system makes up a statement in the",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Federal Rules of Bankruptcy Procedure that does not exist. Top right : Example of a hallucinated response by LexisNexis's Lexis+ AI. Casey and its",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "swer is rational basis review. Bottom left : Example of a hallucinated response by Thomson Reuters's Ask Practical Law AI. The system fails to correct",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "additional false information about the case. Bottom right : Example of a hallucinated response from GPT- 4, which generates a statutory provision that",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "multiple high- profile cases, lawyers have been reprimanded for",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "submitting filings to courts citing nonexistent case law halluci -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For example, suppose that an LLM is asked to state the year",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "edge learned during training—but a more obscure case might",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "triever would first look up the case name in a legal database, re -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "the relevant documents (e.g., Supreme Court cases); and (2) generation (right), where the retrieved texts are fed to the language model to generate",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "モデルが「自分は知らない」と気づいていないケースでは、許可を出しても堂々と答えます",
     "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
@@ -3086,75 +2830,147 @@
     "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
     "pass": 3,
     "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それでも、分野と時期を変えて測るたびに「リンクは表示されるが、中身の裏付けが揃わない」という同じ形の結果が出ている",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Amazon Bedrockのcitation precision / citation coverageのような組み込み指標もあるが、自動採点は目安にとどめ、スコアが動いたケースは人が開いて確かめる分担がよいと見ている",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "数字の読み方や、他の事例との違いを、Labの記事を根拠にお答えします",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "コンタクトセンターAIの事例と技術を構造で読み解く、CC AI LabのAIアナリスト「相原 ことは」です",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "導入事例、アーキテクチャ、コスト構造、ベンチマーク、KPI設計や移行パターンといった実務のロングテールを、複数の一次発表を横断して整理します",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "生成AIをめぐる企業調査でも、活用の課題として情報の正確性を挙げた企業が最も多いという結果が出ています（",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Q. なぜ生成AIの結果をファクトチェックする必要があるのですか？",
-    "url": "https://beekle.jp/column/ai-factcheck",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "with a wide range of core legal tasks, from search and summarization of caselaw to document drafting. However, the large",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In one highly publicized case, a New York lawyer faced sanc -",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "tions for citing ChatGPT- invented fictional cases in a legal",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "risk (Casetext 2023; LexisNexis 2023b; Thomson Reuters 2023,",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "AIファクトチェックの方法｜生成AIの回答が正しいかを、根拠提示と自動検証で確かめる | Beekle",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "この記事では、人が毎回確認するのではなく、AIに根拠（引用元）を必ず示させ、回答を事実と突き合わせて検証するやり方を扱います",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "やり方は大きく2つに分かれます",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "人が確認する方法と、仕組みで自動化する方法です",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "担当者がAIの回答を目視で確かめる方法です",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "人が目視で確認する方法と、AIに引用元を示させて回答後に自動照合する方法があります",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "生成AI導入の完全ガイド｜何から始めるか・進め方・費用・セキュリティ・失敗回避まで",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "業務の属人化を解消する方法｜原因・進め方・AIでの解決と部門別のポイント",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "stakes domains. Recently, certain legal research providers have touted methods such as retrieval- augmented generation (RAG) as",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "proposes a framework for evaluating hallucinations in a legal RAG",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ports a proposition. Section 5 details our methodology to evaluate",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "promise significant efficiency gains over traditional methods. As",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As depicted in Figure 3, RAG comprises two primary steps to",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "With the retrieved documents in hand, the second step of gener-",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "steps: (1) retrieval (middle), where the query is embedded with natural language processing and a retrieval system takes embeddings and retrieves",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "the response to the user query. Any of the subsidiary steps may introduce errors and hallucinations into the generated response. (Icons are credited",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "RAG system in Figure 3, each of the subsidiary steps (the em -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "grounded in retrieved documents. We expand the framework",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "5 | Methodology",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "be reflected in future conversations about how to responsibly",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "lyze situations with an IRAC framework—first identify the issue",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ical step prior to querying its database, thereby ending up with",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "framework for chat- based interfaces, the evaluation for more",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "その過程で自分もAI由来の数字に何度か振り回されたので、その失敗も含めて手順にしています",
     "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
@@ -4216,1422 +4032,6 @@
     "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
     "pass": 3,
     "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法1：AIの主張を細かく分ける",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法2：URLを開いて出典の実在を確認する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法3：資料名・著者・発行年を照合する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法4：出典の本文とAIの説明を比べる",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法5：公開日・更新日・対象期間を確認する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法6：独立した情報源と比較する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "方法7：論文の訂正・撤回情報を確認する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "実際に論文を調べる5ステップ",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ1：公式資料を確認する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ2：説明を裏付けるか調べる",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ3：検証結果を整理する",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本稿では、引用の正確さを測った研究の数字を確かめたうえで、回答と根拠がずれる典型と、表示を効かせる条件を整理する",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "コールセンターの運用で起きるずれは、おおむね次の3つの型に収まる",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第一の型は、リンク先に書いていない断言",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "だがそのFAQにあるのは手続きの手順だけだ",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "手順の記述から生成モデルが「無料」を補った形で、リンク先を開いても、この種の誤りは一目では気づけない",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第二の型は、古い版の参照",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第三の型は、適用条件の取り違え",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この型に参照元の表示はほぼ無力で、文書の適用範囲を知っている人が読んで初めて分かる",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3つの型は、見つけるための手段がそれぞれ違う",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第一の型は回答と文書の突き合わせで見つかる",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第二の型は文書側の版管理、第三の型は適用条件のメタ情報と人の知識がないと見つからない",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「リンクを開いて確かめる」という一つの動作では、最初の型しか拾えない",
-    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "AIに「この分野の統計を出典つきで」と頼んで、返ってきたURLを開いたら404だった",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "いずれも一次情報（判決文や当局発表）まで辿れるものです",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "元ページが直接取得できなかったので、日付が明記された数字（2026年6月時点1,598件）だけを採用し、残りは「その後増加」とだけ書いています",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "小型モデルに論文PDFから数値を出させたら「該当なし",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "契約書のレビュー、統計を載せる資料、法令や判例に触れる文章など、外に出て人が判断材料にするものに絞ってかけるのが現実的です",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "🙋【質問４】 PDFと文字起こしテキスト、どちらが精度がいい?",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "PDFは、見た目には文字が並んでいますが、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "特に、スキャンしたPDFや、複雑なレイアウト(複数段組み、図表など)が混じったPDFは、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※GoogleドキュメントとPDFの解析精度の違いを実証した最新研究",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公的な文書、論文の引用",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "技術的・理論的に、「統計的な次トークン予測」という生成AIの仕組みそのものに、ハルシネーション・作話の可能性が組み込まれているからです",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※LLMの仕組み上、ハルシネーションは統計的に避けられない（statistical inevitability）という学術界のコンセンサスを論じた最新研究です",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "（意訳）ハルシネーションは統計的に避けられない",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "あなたがアップロードした資料（論文・PDF・Webページ・Googleドキュメント・YouTube動画・音声ファイルなど）だけを参照して答える",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※Gemini Notebookでは、最新のGeminiモデルを採用した結果、全プランで100万トークン規模のコンテキストウィンドウが標準化されました",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Projectsなどで広く採用されており、基本的には、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "PDF、Word、テキストファイル、Googleドキュメントに加え、ウェブページ、YouTube動画、音声、画像など多様なマルチモーダル形式を取り込むことができます（※一部のMicrosoft Officeファイルの直接読み込み制限は、プランやアップデート状況により変動する場合があります）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "」だけを取り出して配置する設計が採用されています",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "数学・統計学・機械学習の分野において1957年にリチャード・ベルマン（Richard Bellman）氏が著書『DYNAMIC PROGRAMMING』で提唱した古典的な概念（元々は変数の増加による計算の爆発的困難さを指す言葉）であり、現在のAI分野においては主に",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ひとつひとつの主張を「一次資料」（原典、primary source）と照合する必要",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "学習データの中で統計的にありそうな並びを再現しているのであって、その内容が事実かどうかを照合する機能を内部に持っているわけではありません",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "検索側で外れる質問では、PDFの表の崩れや、本文と例外条項を分ける分割が原因になっていることがあります",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "本番移行と運用で止まった、または問題が明らかになった事例は、Amazonの採用AI、マクドナルドの音声注文、Epic Systemsの敗血症予測、Zillowの住宅買取、ニューヨーク市のチャットボット、オランダ税務当局のリスク判定の6件です",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1. Amazon：性別に偏った採用AIを修正しきれず開発チームを解散",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "参照元：CNBC（Reuters配信）「Amazon採用AIの廃止」（2018年10月）／NBC News「マクドナルドのAI注文テスト終了」（2024年6月）／JAMA Internal Medicine「敗血症予測モデルの外部検証」（2021年6月）／Zillow Group「2021年第3四半期決算とZillow Offers撤退」（2021年11月）／The Markup「市のAIチャットボットの誤回答」（2024年3月）、「チャットボットの停止」（2026年1月）／ニューヨーク市「NYC Chatbot」／NOS「税務当局への制裁金」（2021年12月）",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "日鉄ソリューションズの支援で機械学習基盤「DataRobot」を採用し、約6か月で立ち上げています",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "MITスローン経営大学院のカーラ・ポディマタ助教授（オペレーションズ・リサーチ／統計学）が、政治学のアダム・ベリンスキー教授、チャールズ・スチュワート三世教授とともに率いるプロジェクトだ",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "なお研究チーム自身は、体系的な偏りや正確性について確定的な結論を下すのは早いとし、統計的に厳密な分析手法を開発中であると明言している",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "自社の製品・企業姿勢・採用条件・財務・過去の不祥事・競合との比較について、固定の質問群を定める",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "日本には、日本語でのLLMの応答を選挙期間を通じて体系的に記録する公的・学術的な仕組みが、筆者の知る限り存在しない",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "同じ構造は、企業の意思決定、採用、投資判断、行政の窓口対応にも等しく存在する",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "NISTが「ソフトウェアおよびAIエージェントのアイデンティティと認可の採用加速」に関する概念文書を公表",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "あるエージェントが、DataUSAという統計サイトを使う課題について、こう書き込む",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "課題の一つに、OECDの教育格差に関する公開ダッシュボード（Power BI製）から統計値を小数第2位まで読み取る、というものがあった",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "統計的推論より、仲間からの中継のほうが確実だった",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ヘデン教授は特定の理論を採用することは避け、選択肢を整理している（論文§3）",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "総計100種類近くの機能を搭載しており、統計解析、機械学習、テキストマイニングなど、多種多様な分析ニーズに対応しています",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "実装においては RAG のアーキテクチャが採用されており、ユーザーの質問に対して Alkano のドキュメントを参照しつつ回答を生成するようになっています",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "また、手順2.で検索対象となるデータベースは、ベクトルデータベースではなくドキュメントデータベースを採用しています",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "機械学習、統計解析、数理計画、シミュレーションなどの数理科学を",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "統計解析・データマイニング・機械学習といった技術でどのようなことができるのかを解説",
-    "url": "https://www.msiism.jp/article/rag-practical-example.html",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "PDFとWebページの内容が一致しているか",
-    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "サービスページ、数値付き導入事例、FAQ、独自調査などの一次情報を整備します",
-    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "https://cdn.openai.com/pdf/d04913be-3f6f-4d2b-b283-ff432ef4aaa5/why-language-models-hallucinate.pdf",
-    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "high-profile cases, lawyers have been reprimanded for submitting filings to courts citing nonexistent",
-    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "format. However, instead of accessing all the primary sources that Lexis+ AI uses, Ask Practical",
-    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "primary source material as well (Thomson Reuters, 2023). However, this product is not yet generally",
-    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Matthew Dahl, Varun Magesh, Mirac Suzgun, and Daniel E. Ho. 2024. Large Legal Fictions: Profiling",
-    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これがRAGを採用する主要な動機となっています",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "伝統的に、検索は統計的手法やベクトル類似性に基づいていました",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://arxiv.org/pdf/2404.14760",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://arxiv.org/pdf/2401.15884",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://arxiv.org/pdf/2504.04915",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://arxiv.org/pdf/2501.10053",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://arxiv.org/pdf/2503.10720",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://arxiv.org/pdf/2502.06872",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://arxiv.org/pdf/2502.17163",
-    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "XR-200_manual.pdf",
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ユーザーが質問を入力すると、システムはまず指定されたナレッジベース（PDFやドキュメントライブラリなど）の中から、その質問に最も関連性の高い情報の断片を",
-    "url": "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実際の業務で活用するには、多様なファイル形式（PDF、Word、PowerPoint等）への対応、検索精度の調整、ユーザーごとのアクセス権限管理など、利用環境に応じた設計と検証が必要です",
-    "url": "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "公的な標準ではなく、技術担当者だけでなく文書責任者や現場担当者も、原因を共通言語で確認するための整理方法です",
-    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "有病率、感度、特異度、オッズ比、ハザード比などの数値は、原著論文の本文、表、図、補足資料、または公的統計の原表で確認します",
-    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Claude APIにはCitationsの機能があり、PDF・プレーンテキスト・カスタムコンテンツの3種類のドキュメントを渡すと、回答テキストに対して文書のインデックス・文字位置 (PDFではページ番号)・引用された原文を、構造化された形で返してくれます",
-    "url": "https://note.com/shigyoai/n/nc722ae05f766",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "個人情報保護委員会「生成AIサービスの利用に関する注意喚起等について」別添1 (2023年6月2日): https://www.ppc.go.jp/files/pdf/230602_alert_generative_AI_service.pdf",
-    "url": "https://note.com/shigyoai/n/nc722ae05f766",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "キーワード検索に加え、言葉の概念が近い情報を探す「ベクトル検索（Azure AI Searchによるハイブリッド検索）」を採用",
-    "url": "https://officebot.jp/columns/basic-knowledge/rag-assignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDFやWord、スキャン画像など、さまざまな形式の文書データからテキストを抽出します",
-    "url": "https://www.msiism.jp/article/rag.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "機械学習、統計解析、数理計画、シミュレーションなどの数理科学を",
-    "url": "https://www.msiism.jp/article/rag.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "統計解析・データマイニング・機械学習といった技術でどのようなことができるのかを解説",
-    "url": "https://www.msiism.jp/article/rag.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "理想を言うと、すべての非構造化データ(PDF, Office, 音声, 動画, 画像)をテキスト化して、RAG の Store に格納することが望ましいです",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "- その他のライブラリ（PyMuPDF, PDFMiner など）",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDF/Office などのドキュメント分析によく使われるサービスとしては、Azure AI Document Intelligence がよく使われます",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "また、Azure AI Vision の OCR 機能を使うことで、画像や PDF からのテキスト抽出も行うことができます",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "コサインはスケール不変なので扱いやすく、RAG の多くはコサインを採用",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "「＊＊株式会社」と必ず記載する、特許内容は要約のみ出力など",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "よくある入力文書としてはPDFがありますが、これに対する戦略は、なるべく代替となるデータソース（Word文書など）を探して、そちらを処理するほうが良いということです（代替となるものがないとか、あっても持ち主が渡してくれないとかあると思いますが）",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDFは基本的に人間が読むものなので、コンピューターでの取り扱いが難しい場面が存在します",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "もしPDFからテキストを抽出する場合、あらゆる場合において100%の正しさで抽出するのは厳しいことを認識しておく必要があります",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDFからの抽出自体はライブラリやサービスが整備されているので、いくつか考慮する点について書いておきます",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この有用性については「メタデータによるフィルタリング」や「チャンキング戦略」で触れることにしますが、PDF文書の構造を解析するか否かでRAGの性能が変わるという報告[9]もあるので、性能を改善したい場合には検討することになるでしょう",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それ以外にも、ファイルの中身の形式（請求書、契約書、レシートなど）による分類やファイル形式（PDF、Word、Excelなど）による分類なども考えられます",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDFのように、同じファイル形式でも、Wordから変換したものやPowerPointから変換したものが混ざっているような場合、変換元のファイル形式によって、処理を分けたくなる場合もあります",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "RAGでは検索したコンテキストを生成時に利用しますが、多くの場合、WebページやPDF、プレゼンテーションなどの構造を持つ文書を平文として扱っています",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "そこで、PDFTriageでは文書構造に関するメタデータを抽出したあと、",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDFTriageでは、文書から構造化されたメタデータ表現を生成してから問い合わせる",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "基本的には英語のモデルを対象にしていますが、中には多言語対応のモデルがあるので、日本語を扱う場合には、それらのモデルが採用候補になるでしょう",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "のトークナイザーにはMeCabを採用し、その他はデフォルト設定とします",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "を使用し、ベクターストアとしてはFAISSのデフォルト設定を採用しました",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "を採用しました[36]",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "最後のランク融合アルゴリズムでは、今回採用したランク融合アルゴリズムであるRRFのハイパーパラメーター（",
-    "url": "https://fintan.jp/page/10301/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "RAGの開発では、適切なリランキングモデルの採用が効果的です",
-    "url": "https://amie-ai.com/contents/rag-assignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "amie は、RAG のように生成に頼るのではなく、既存の正しい情報から直接回答を抽出する仕組みを採用しています",
-    "url": "https://amie-ai.com/contents/rag-assignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "多くのRAGシステムはPDFやWordなどの文書ファイルに対応",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PDFの表やHTMLなどの構造が複雑すぎる",
-    "url": "https://www.aspicjapan.org/asu/article/41052",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "専門人材の採用や専門リテラシーの向上が必要",
-    "url": "https://promo.digital.ricoh.com/ai/column/detail029/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AI技術は急速に進化しており、生成AIの導入には、専門的な知識とスキルが必要なため、データサイエンティストやAIエンジニアといった専門家の採用はもちろん、現場のスタッフにもAIリテラシーを向上させるための教育が求められます",
-    "url": "https://promo.digital.ricoh.com/ai/column/detail029/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "公的な認証制度や学術的な評価スコアではありません",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "統計やアンケート結果を使う場合、数値だけでなく、その数値が何を表しているのか確認します",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIを便利な情報整理の道具として活用しながら、重要な事実は公式資料や一次情報で確認しましょう",
-    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "submitting filings to courts citing nonexistent case law halluci -",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "mat. However, instead of accessing all the primary sources that",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "connected to a wider body of case law and primary sources. This",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "states that the deadlines set by bankruptcy rules governing the filing of dischargeability",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "law36 0news. com/ 18260 00/ 18261 28/ law360_ pulse - ai_ survey. pdf.",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Fictions: Profiling Legal Hallucinations in Large Language Models.”",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ds/ 2024/ 04/ Task- Force - on- AI- Repor t- draft - 2024- 04- 02- FINAL. pdf.",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "docum ents/ ethics/ Gener ative - AI- Pract ical- Guida nce. pdf.",
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/ideal_lemur777/n/n9104eb127f37",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/naruhiko_007/n/ncf71d402cd8e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/naruhiko_007/n/nb2c9b76a22d8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shimonoda/n/nabf5556de092",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/brainy_mango830/n/nf2fb1f55943e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://japan.mdpi.com/post/ai-citation",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/Professors/comments/1mpr20e/checking_citations_and_references_to_counter_ai/?tl=ja",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://note.com/wxlabo/n/ncc5d6ef57d09",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/genkaijokyo/n/nb47cb52b2341",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/naruhiko_007/n/n5ad8b8d68046",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.msiism.jp/article/rag.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/YushiYamamoto/items/7c31829449674c9360e5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fintan.jp/page/10301/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.exa-corp.co.jp/column/generative-ai_column-3.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://nocode-sol.co.jp/blog/rag-failure-7-cases/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gaaaon.jp/llmo-papers",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://bulletin.chicagolawlib.org/2025/11/detecting-ai-hallucinations-in-legal-materials/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://servient.com/guides/agentic-legal-research/ai-hallucination-legal-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://onlinelibrary.wiley.com/doi/10.1111/jels.12413",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ailawlibrarians.com/2026/02/19/what-the-science-says-about-hallucinations-in-legal-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://openreview.net/challenge?redirect=%2Fforum%3Fid%3DVnYveglS8f%26referrer%3D%255Bthe%2520profile%2520of%2520Peter%2520Henderson%255D%2528%252Fprofile%253Fid%253D~Peter_Henderson1%2529",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） site:note.com",
-   "results": [
-    "https://note.com/ideal_lemur777/n/n9104eb127f37",
-    "https://note.com/naruhiko_007/n/ncf71d402cd8e",
-    "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "https://note.com/naruhiko_007/n/nb2c9b76a22d8",
-    "https://note.com/shimonoda/n/nabf5556de092",
-    "https://note.com/brainy_mango830/n/nf2fb1f55943e",
-    "https://note.com/kenji_tocho/n/n73f540ff5f95",
-    "https://note.com/naruhiko_007/n/n5ad8b8d68046",
-    "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） note",
-   "results": [
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://www.reddit.com/r/Professors/comments/1mpr20e/checking_citations_and_references_to_counter_ai/?tl=ja",
-    "https://note.com/wxlabo/n/ncc5d6ef57d09",
-    "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "https://note.com/genkaijokyo/n/nb47cb52b2341",
-    "https://note.com/naruhiko_007/n/nb2c9b76a22d8",
-    "https://note.com/naruhiko_007/n/n5ad8b8d68046",
-    "https://qiita.com/YushiYamamoto/items/bc295c7ec066ca0854f9",
-    "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
-    "https://note.com/k314y/n/n89ff199943b6"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） やり方",
-   "results": [
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://www.msiism.jp/article/rag.html",
-    "https://qiita.com/YushiYamamoto/items/7c31829449674c9360e5",
-    "https://zenn.dev/microsoft/articles/rag_textbook",
-    "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "https://fintan.jp/page/10301/",
-    "https://www.youtube.com/watch?v=TLaBtuieAzo",
-    "https://www.exa-corp.co.jp/column/generative-ai_column-3.html",
-    "https://aitc.dentsusoken.com/column/retrieval-augmented_generation/",
-    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） 事例",
-   "results": [
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "https://note.com/wxlabo/n/ncc5d6ef57d09",
-    "https://nocode-sol.co.jp/blog/rag-failure-7-cases/",
-    "https://gaaaon.jp/llmo-papers",
-    "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
-    "https://www.imagazine.co.jp/rag-trend-and-rag-evaluation-02/",
-    "https://note.com/ai_create_sho/n/nc69e649a506a"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "misgrounded citation detection RAG hallucination evaluation legal research",
-   "results": [
-    "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
-    "https://bulletin.chicagolawlib.org/2025/11/detecting-ai-hallucinations-in-legal-materials/",
-    "https://servient.com/guides/agentic-legal-research/ai-hallucination-legal-research",
-    "https://onlinelibrary.wiley.com/doi/10.1111/jels.12413",
-    "https://www.ailawlibrarians.com/2026/02/19/what-the-science-says-about-hallucinations-in-legal-research/",
-    "https://openreview.net/forum?id=VnYveglS8f&referrer=%5Bthe%20profile%20of%20Peter%20Henderson%5D(%2Fprofile%3Fid%3D~Peter_Henderson1)",
-    "https://isps.yale.edu/resource/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools",
-    "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=6945200",
-    "https://www.youtube.com/watch?v=no7EQkOiHQM"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "site:note.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
-   "results": [
-    "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "https://note.com/naruhiko_007/n/ncf71d402cd8e",
-    "https://note.com/naruhiko_007/n/nb2c9b76a22d8",
-    "https://note.com/brainy_mango830/n/nf2fb1f55943e",
-    "https://note.com/shimonoda/n/nabf5556de092",
-    "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
-    "https://note.com/ideal_lemur777/n/n9104eb127f37",
-    "https://note.com/naruhiko_007/n/n5ad8b8d68046",
-    "https://note.com/tasty_dunlin998/n/n92f5983429a3",
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
-   "results": [
-    "https://x.com/shacho_meshi/status/2126838319585599825",
-    "https://x.com/masahirochaen/status/2045730009701400844",
-    "https://x.com/i/trending/2019752813727777053",
-    "https://x.com/hirokima2moto/status/2062375295769104564",
-    "https://x.com/GOROman/status/1918781154788086188",
-    "https://x.com/segavvy",
-    "https://x.com/fujikawa/status/2124659544953696489",
-    "https://x.com/_moto___/status/2116370404612940154",
-    "https://x.com/tka0120/status/1732197596809347312",
-    "https://x.com/fukuikensaku/status/1953601991860793372"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:linkedin.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
-   "results": [
-    "https://jp.linkedin.com/pulse/how-agentic-rag-cut-error-rates-78-real-world-tests-cyfuture-sl5oc?tl=ja",
-    "https://jp.linkedin.com/pulse/rag-evaluation-in-depth-guide-building-reliable-systems-2026-n-ix-ff6nf?tl=ja",
-    "https://jp.linkedin.com/pulse/what-query-fan-out-rag-research-ai-visibility-mean-seo-cheung-x6lkc?tl=ja",
-    "https://jp.linkedin.com/pulse/real-limitations-rag-what-research-actually-shows-yasin-cengiz-qyxsc?tl=ja",
-    "https://jp.linkedin.com/pulse/engineering-trust-how-rag-delivers-reliable-ai-construction-ysw3f?tl=ja",
-    "https://jp.linkedin.com/pulse/rag-triad-guide-evaluating-optimizing-systems-rutam-bhagat-ftukf?tl=ja",
-    "https://jp.linkedin.com/pulse/claim-grounded-rag-reducing-hallucination-separating-from-mukherjee-xotif?tl=ja",
-    "https://jp.linkedin.com/pulse/retrieval-augmented-generation-rag-deep-tutorial-sunil-zarikar-txlef?tl=ja",
-    "https://jp.linkedin.com/pulse/rag-agentic-ai-whats-changing-retrieval-manish-katyan-4dhyc?tl=ja",
-    "https://jp.linkedin.com/pulse/your-ai-tests-lying-you-heres-how-find-truth-imran-ali-0uure?tl=ja"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:facebook.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
-   "results": [
-    "https://www.facebook.com/groups/548266103946448/posts/1460163386090044/",
-    "https://www.facebook.com/groups/548266103946448/posts/1465398508899865/",
-    "https://www.facebook.com/groups/christianrockmetalgroup/posts/4368513893433668/",
-    "https://www.facebook.com/NatGeoHistory/videos/the-franklin-expedition-nat-geo-explorer-lost-in-the-arctic/2841793962675413/",
-    "https://www.facebook.com/groups/903670287751336/posts/1611628283622196/",
-    "https://www.facebook.com/azure.soudancenter/posts/%E7%AC%AC3%E5%9B%9E%E4%BA%9C%E9%B6%B4%E3%81%AE%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E5%B0%8E%E5%85%A5%E5%A5%AE%E9%97%98%E8%A8%98-%E7%84%A1%E4%BA%8Bazure%E3%82%92%E5%88%A9%E7%94%A8%E3%81%97%E3%81%9F%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%82%92%E3%83%AD%E3%83%BC%E3%83%B3%E3%83%81%E3%81%97%E3%81%97%E3%81%B0%E3%81%97%E3%81%AE%E4%BC%91%E6%81%AF%E3%82%92%E6%A5%BD%E3%81%97%E3%82%80%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E9%83%A8%E3%81%AE%E9%9D%A2%E3%80%85-%E4%B8%AD%E3%81%A7%E3%82%82azure%E3%81%AE%E5%B0%8E%E5%85%A5%E3%82%92%E4%B8%BB%E5%BC%B5%E3%81%97%E3%81%A6%E3%81%8D%E3%81%9F%E6%96%B0%E4%BA%BA%E5%B0%8F%E7%94%B0%E4%BA%9C/1530654200320449/",
-    "https://www.facebook.com/groups/246871105516097/posts/3199760036893841/",
-    "https://www.facebook.com/dolice.masakihirokawa/posts/dolice-labs-four-knowledge-bases-on-the-ai-tools-i-work-with-every-day-claude-ge/1777628550618940/",
-    "https://www.facebook.com/iwao111/?locale=ja_JP",
-    "https://www.facebook.com/groups/903670287751336/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） note 社長",
-   "results": [
-    "https://note.com/wxlabo/n/ncc5d6ef57d09",
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://note.com/stoyofuku/n/n1f0dadc33d63",
-    "https://note.com/koki_okino/n/nabbb1fe4d8cb",
-    "https://note.com/aiyoroz/n/nbe2e49bb97c1",
-    "https://qiita.com/YushiYamamoto/items/bc295c7ec066ca0854f9",
-    "https://note.com/naruhiko_007/n/n5ad8b8d68046",
-    "https://forest.watch.impress.co.jp/docs/special/2130448.html",
-    "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
-    "https://note.com/ai_create_sho/n/nc69e649a506a"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） X 投稿",
-   "results": [
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://recruit.group.gmo/engineer/jisedai/blog/evidence-first-rag-grounding/",
-    "https://www.youtube.com/watch?v=DSSwhoj-alM",
-    "https://www.klt.co.jp/reports/ai-search-opt2/",
-    "https://kredo.jp/ax/articles/rag-search-accuracy/",
-    "https://note.com/wxlabo/n/ncc5d6ef57d09",
-    "https://www.i4s.co.jp/latch/news/rag-wrong-answers.html",
-    "https://catalysphere.co.jp/articles/rag-grounding-reliability/",
-    "https://zenn.dev/shogo_h/articles/rag-citation-approaches",
-    "https://alion.jp/posts/rag-hallucination-countermeasures/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "misgrounded citation detection RAG hallucination evaluation legal research site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/pulse/ai-legal-problem-nobody-talking-more-dangerous-than-kalim-ullah-101if",
-    "https://www.linkedin.com/in/davidjgarsia",
-    "https://www.linkedin.com/posts/neillborowski_much-of-the-debate-in-journalism-over-the-activity-7445537572317040640-6ASC",
-    "https://uk.linkedin.com/in/mithunbose",
-    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/rag-evaluation-and-hallucination-tracking/",
-    "https://www.linkedin.com/pulse/eliminating-ai-hallucinations-groundedness-citation-kenny-ogunlowo-ekt7c",
-    "https://ca.linkedin.com/in/hooria-hayat-9a20a5169",
-    "https://pe.linkedin.com/pulse/rag-mitigation-hallucinations-llms-inspiring-lab-wvdhc",
-    "https://www.linkedin.com/pulse/citation-hallucinations-why-ai-verification-new-legal-lisa-brook-agahe",
-    "https://www.linkedin.com/pulse/hidden-dangers-legal-ai-unveiling-hallucinations-rag-systems-singh-wm7ue"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 11
-  }
- ],
- "missing": {},
- "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "その過程で自分もAI由来の数字に何度か振り回されたので、その失敗も含めて手順にしています",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "同じくらいの正答率でも、片方は誤りが3倍近い",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "当てずっぽうは正答率をわずかに底上げしますが、その代わり誤りを大量に増やします",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "論文は「生成の誤り率は、真偽を分類するときの誤り率の2倍以上になる」という下限を示しています",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "正しいか間違いかを判定するより、正しい文をゼロから作るほうが難しい",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "金額と判決がついた失敗、現場の3件",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "5 NotebookLM Mistakes That Are Wasting Your Time",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "」（あなたの時間を無駄にしているNotebookLMの５つの間違い）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※「すべて選択」（Select All）を使い続けることを間違いと指摘し、関連する数個のソースのみにチェックを絞り込むことで回答精度を上げるベストプラクティスを解説したパワーユーザーの記事",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://arslandg.substack.com/p/5-notebooklm-mistakes-that-are-wasting",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "（画像扱い）← OCRが必要な場合も、精度に注意",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ので、誤りに気づきにくい、というデメリットもあります",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※「権利がないドキュメントをアップロードしないでください」と著作権侵害に対する明確な注意喚起が記載されたGoogle公式ヘルプ",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "学術的には、Google Researchのアリー・キャタン（Arie Cattan）氏らが発表した論文「DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs」（矛盾に引きずり込まれた：検索拡張型LLMにおける矛盾する出典の検出と対処：Cattan et al. 2025）における「知識の衝突」（Knowledge Conflict）という概念で厳密に扱われており、AIが矛盾する複数の出典に直面した際、それらを適切に処理できず、単一の視点のみを提示したり、一方の意見に強いバイアスをかけて出力してしまう傾向が報告されています",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "一方で、IBMの研究者らが発表した論文「Blended RAG: Improving RAG Accuracy with Semantic Search and Hybrid Query-Based Retrievers」（ブレンドRAG：意味検索とハイブリッドクエリベース検索によるRetrieval‑Augmented Generationの精度向上）では、複数の検索インデックスやクエリを組み合わせる意図的かつポジティブな手法名として「ブレンディング」という言葉が使われており、文脈によって用語が衝突している点には注意が必要です",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "従来のRAGが検索した資料をそのまま鵜呑みにして回答を作っていたのに対し、CRAGは生成の前に「検索された証拠の品質を自己評価（ダブルチェック）し、必要に応じて修正する」という画期的なプロセスを挟みます",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "AIの応答には、ハルシネーション、作話、ソース汚染、「Misgrounded Citation」（誤った根拠付け）など、さまざまな種類の誤りが含まれる可能性があります",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "の利点は、ひとつの方法では見つけられない誤りも、複数の方法を組み合わせることで発見できる、という点にあります",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "注意点として、査読前論文は「まだ専門家の審査を通っていない」ため、内容の正確性が保証されているわけではありません",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ウェルニッケ・コルサコフ症候群などの作話と、LLMの誤りの構造的・メカニズム的な類似性を論じており、第３章で参照される）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "」（ChatGPTが生成する文献引用における捏造と誤り）− William H. Walters、Esther Isabelle Wilder、Scientific Reports 13, 14045（2023年9月）／DOI:10.1038/s41598-023-41032-5（ChatGPTが生成する文献引用の信頼性を検証し、GPT-3.5では約55%が捏造、GPT-4でも約18%が捏造であることを実証",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「AI は嘘をつくから怖くて使えない」を、「誤りが起きても被害が出ない仕組みになっているから任せられる」へ変えるための手順書として読んでください",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "まずは目の前の誤りがどの種類かを切り分けるところから始めます",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、RAG を入れればハルシネーションがなくなるわけではない点に注意が必要です",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "検索が無関係な文書を引けば誤りの根拠になり、正しい文書を渡してもモデルが無視することがあります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに、出典が提示されていれば、利用者や検証側が「本当にその文書にそう書いてあるか」を後から確認でき、誤りを検知する手がかりになります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "一発で答えさせるより、生成と検証を分けるほうが誤りに気づきやすくなります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "誤りのうち機械で検出できる部分を外部チェックに任せ、判断が必要な部分を自己検証や人間に委ねる、という役割分担が効率的です",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "検証に失敗したら、再生成させる、人間に委ねる、あるいは「確認中」として出力を保留する、といった分岐をあらかじめ用意します",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "だからこそ、誤りが許容できない場面では人間が確認して止める設計、いわゆる Human-in-the-Loop を最終確認の工程として組み込みます",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "一方、顧客への回答、契約や金額に関わる算出、医療・法務・会計のように誤りが直接損害につながる高リスク用途では、AI 単独で確定させず、人間のレビューを必須にします",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらに重要なのが、運用で実際に出た失敗を評価セットに取り込む循環です",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "本番でユーザーが投げた質問と、そこで起きた誤回答のログを定期的に振り返り、典型的な失敗ケースを評価セットに追加していきます",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "生成 AI を業務に入れたいが誤回答のリスクが怖い、PoC は動いたが本番で誤りを止められる設計に作り込めていない、といった課題があれば、発注検討の前に",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そのため業務利用での目標は「根絶」ではなく「許容できる水準まで抑え、誤りが起きても被害が出ない設計にする」ことになります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "一方で、検索が誤った文書を引いてきた場合や、正しい文書を渡しても LLM がその内容を無視して推測で答えてしまう場合には、依然として誤りが起こります",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Anthropicの検証では、チャンクへの文脈付与・BM25・再ランクを重ねると、関連情報のうち上位20件に入らない割合（検索失敗率）が5.7％から1.9％へ67％下がりました",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その結果、文書にない条件が混ざったもっともらしい誤答になり、生成側の誤りに見えます",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "同社は、関連する情報のうち上位20件に入らなかった割合（1−Recall@20）を失敗率とし、コードや論文などのデータで測りました",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "失敗率は5.7％から3.7％に下がり",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
    }
   ],
   "突き合わせ・推定": [
@@ -5898,591 +4298,1214 @@
     "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
     "pass": 3,
     "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "エクサの生成AIブランド「ai with」のプラットフォームを活用し、短期間で効果検証を実現するトライアルプログラム",
+    "url": "https://www.exa-corp.co.jp/column/generative-ai_column-3.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "仮説思考の3ステップ",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ2：仮説の立案――なぜ失敗するのかを想像する",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "仮説思考の３ステップ",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "仮説思考にもとづいた精度改善のアプローチは、以下の３ステップに沿って進められます",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ２：仮説の立案――なぜ失敗するのかを想像する",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ステップ１の観察にもとづいて、「精度が出ていないのは RAG のこの部分が原因ではないか」という仮説を立てます",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この仮説にもとづいて、次のステップでは精度改善の策を考えていきます",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ここまで、成功した「仮説」のみを紹介してきましたが、もちろん当たらなかった仮説も多くあります",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "として扱うアプローチも検証しましたが、それだけでは期待した水準には届きませんでした",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "なぜ「使えない」出力になっているのか仮説を一つずつ検証していき、AI と対話しつつプロンプトやRAGの仕組みを見直し、気力で改善を積み重ねました",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "最終的な成果は「設計 → 検証 → 改良」という反復の質と量に強く依存します",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "これさえ使えば万事解決、といった「銀の弾丸」に期待するのではなく、失敗例を収集し、仮説を立て、測定で確かめる——この当たり前を着実に回すことが、「動く」を「使える」へ転換する最短経路だと考えます",
+    "url": "https://www.msiism.jp/article/rag-practical-example.html",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "この研究では、取得情報がある場合でも、LLMが根拠のない主張や取得内容と矛盾する主張を生成することが確認されています",
+    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "企業側では、AIサービスの内部的な検証機能だけに依存せず、回答結果を継続的に確認します",
+    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "検証が必要な主張に、必要な引用が付いている割合です",
+    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "強み03｜AIへの表示で終わらせず、指名・問い合わせ・商談まで検証",
+    "url": "https://note.com/amour_llmo/n/n7c14f5328089",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "検証済みの取得文書に生成プロセスを固定する",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ノイズが多い、または矛盾するコンテキストの場合に持続するハルシネーション",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "LLMがクエリ改良や仮説文書生成をする際、既に応答に有用な情報種別を「考慮」します",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "これは、RAGの中核的な目標である、ハルシネーションを削減し検証可能性を確保するためです",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、検索結果の中からどの情報を重視するか、情報をどのように組み合わせるか、あるいは矛盾する情報がある場合にどのように対処するかといった点について、複数の仮説（思考の枝）を立て、それぞれの妥当性を評価します",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "RAGの中核的なメカニズム、つまり取得された検証可能な文書に応答を基づかせることは、ハルシネーションを削減するための基本的な技術です",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "LLMによる自身の生成コンテンツ内主張の真実性評価、およびこの検証のためのRAG自体の潜在的使用",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "取得された検索エンジンの結果とのクロスチェックによる、根拠付けの奨励",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "誤解を招く情報、無関係な情報、または矛盾する情報を取得すること",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "コンテキストとの矛盾や、コンテキスト外情報創作の有無",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "回答内主張の特定と、それらのコンテキストからの推論可能性検証による計算",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ノイズの多い文書や矛盾する文書を処理する能力の評価",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "回答内主張の特定、各主張のコンテキストからの推論可能性のLLM検証",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "本報告では、RAGシステムの精度を向上させるための多岐にわたる戦略を検証しました",
+    "url": "https://zenn.dev/suwash/articles/rag_accuracy_20250516",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "というモデルは、「質問とチャンクを1個ずつ突き合わせて、これは本当に関係あるか？」を丁寧に採点するのが得意",
+    "url": "https://qiita.com/akira_papa_AI/items/17a11305fc1d2fa8557f",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実際の業務で活用するには、多様なファイル形式（PDF、Word、PowerPoint等）への対応、検索精度の調整、ユーザーごとのアクセス権限管理など、利用環境に応じた設計と検証が必要です",
+    "url": "https://my-soft.co.jp/posts/local-llm-rag-introduction/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "3．出典を開き、主張と原文を照合する",
+    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "引用文もAIが生成したものなら、原文に実際に存在するかを照合します",
+    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIにもう一度「正しい？」と聞くことは点検の補助にはなりますが、外部の根拠との照合を代替するものではありません",
+    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "重要な主張は、人が原文と照合します",
+    "url": "https://note.com/amity_ai_lab/n/n4eb1b4355c6b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "引用先を開けず、検証できない",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "答えがない、矛盾している、正式版が不明なら、根拠層の問題です",
+    "url": "https://note.com/aiyoroz/n/nbe2e49bb97c1",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIはもっともらしい嘘をつく｜ハルシネーションから論文を守る3つの検証法｜臨床AIラボ｜現役医師のAI研究",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIはもっともらしい嘘をつく｜ハルシネーションから論文を守る3つの検証法",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "研究でAIの誤りを減らすための具体的な検証方法",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "見た目では区別できないからこそ、検証が要ります",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIが挙げた文献を検証する3つの手順",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "逆に言えば、検証さえ徹底すれば、AIは恐れる道具ではなく、頼れる道具になります",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIが示した引用を検証する方法と、研究上の倫理については、別の記事でさらに踏み込んで扱う予定です",
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "プロンプトで「引用してください」とお願いする実装と、APIが構造化された引用を返す実装では、後から検証できるかどうかが変わってくる、という整理です",
+    "url": "https://note.com/shigyoai/n/nc722ae05f766",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "当社のRAGツール「OfficeAI社員®」の導入企業である大手自動車部品メーカーでは、過去のトラブル対応記録が表形式で蓄積されていたため、複数の生成AIツールを同条件で比較検証しました",
+    "url": "https://officebot.jp/columns/basic-knowledge/rag-assignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このプロセスにおいて的を射た仮説を立てるためには、RAGの仕組みを理解することにくわえて、現場が抱える業務課題とデータに対する理解も求められます",
+    "url": "https://www.msiism.jp/article/rag.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "より高度なRAGアーキテクチャの提案・実装・精度検証",
+    "url": "https://www.msiism.jp/article/rag.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "チャンク化の効果を検証 (Recall@50)",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "・検証／評価（質問・回答のセットを事前に準備）・課題把握（×× サイクル）・本番構築への意思決定",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "クエリのトークンとインデックスを照合し“どれだけ一致したか”を点数化",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ベクトル検索: 仮説的文書埋め込み（HyDE）やクエリ拡張を実施する",
+    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3. RAGの評価手法の検証",
+    "url": "https://business.ntt-east.co.jp/content/cloudsolution/column-631.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "大規模言語モデルは近年急速な進歩を遂げていますが、これらの進歩にもかかわらず、裏付けのない情報や矛盾した内容を生成する点においては依然として課題があります",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "これらの戦略の中には、筆者が日本語のデータセットを使って検証した結果を含めて紹介しているものもあります",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "検証時に用いたデータセットやプロンプトなどの詳細については付録に記載したため、詳細が知りたい場合はそちらを参照してください",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "以下に、多言語E5をファインチューニングして得られたモデルを検索に使うことで、検索性能がどのように変化するかを検証した結果を示します",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "また、学習用のデータセットとして、人間が作成した質問と回答のペアとLLMが作成したペアのそれぞれを使った場合の性能を検証しています",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "自分で機械学習モデルを用意する場合は学習・検証・評価用データセットを用意し、LLMを使う場合はプロンプトのチューニング用と評価用のデータセットを用意して、性能を検証しながら進めるとよいでしょう",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "以降では、日本語の質問応答データセットを利用して、クエリ変換をしたときの検索性能の検証結果を紹介します",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "そこで、日本語の質問応答データセットを利用して、ハイブリッド検索をしたときの検索性能の検証結果を紹介します",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "今回は、この内の80%を学習用、20%を検証用として利用",
+    "url": "https://fintan.jp/page/10301/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特に検索エンジンから情報を選定する場合、信頼性の低いサイトや虚偽の内容、矛盾する結果などが参照元とされる可能性もあるためです",
+    "url": "https://amie-ai.com/contents/rag-assignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "RAGとは？仕組みや検証した回答精度をわかりやすく紹介 | アスピック｜SaaS比較サイト",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本記事ではRAGの仕組みやできること、回答精度を高める方法などについて、実際の検証結果もふまえてわかりやすく解説します",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "どれだけの回答精度が実現できるのか、アスピック編集部が実際に検証してみました",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "今回の検証は、以下の環境のもとで行いました",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "どのような失敗があり、それぞれどのような方法を使えば回答精度を高められるのか、実際の検証結果をもとにご紹介します",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アスピック編集部の検証でも、2列までの簡易的な表に関する情報は回答できましたが、3〜4列の表や、セルが結合されている表に関しては、うまく回答することができませんでした",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "検証の際も同社のリランクモデルを使うことで、より精度の高い回答を出力できました",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「自社のリソースを割きたくない」「プロの手で環境を構築してほしい」「導入後の検証作業や社内浸透まで伴走してほしい」という場合は、アウトソーシングがおすすめです",
+    "url": "https://www.aspicjapan.org/asu/article/41052",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIの出典を検証する7つの方法｜架空の論文・引用を見抜く - 知って得する研究所",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事では、初心者でも取り組みやすい7つの検証方法を解説します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "さらに、論文や参考文献の検索方法、具体的な確認例、AIに検証を手伝わせる質問文、公開前のチェックリストも紹介します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIが提示した出典を検証する7つの方法",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "方法3：資料名・著者・発行年を照合する",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ステップ3：検証結果を整理する",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "これは、今回紹介する検証方法の中でも特に重要です",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "※これは検証方法を説明するための架空の例です",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "実際のアプリや検証実験の結果ではありません",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "必要に応じて第三者による検証記事も参考にします",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "論文タイトル、著者、DOIなどを利用して文献情報を照合するサービスです",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ここでは、実在するOpenAIの公式資料を使って、AIの主張と根拠を照合する方法を説明します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "※以下の主張は検証手順を説明するために設定したものです",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "検証作業を終えたら、確認できた範囲を記録します",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "元資料とAIの説明が矛盾している、数値が異なる、別資料を誤って引用しているなどの状態",
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIファクトチェックの方法｜生成AIの回答が正しいかを、根拠提示と自動検証で確かめる | Beekle",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "生成AIの回答が正しいかを、根拠提示と自動検証で確かめる",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この記事では、人が毎回確認するのではなく、AIに根拠（引用元）を必ず示させ、回答を事実と突き合わせて検証するやり方を扱います",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "「どの資料のどこに基づくか」が回答に付いていれば、人はその一箇所を見るだけで裏取りできます",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この回答後の検証（Evidence Verification）を挟むと、プロンプトの指示が破られても、最後の関門で誤答を減らせます",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "リンク先に回答の根拠が実際に書かれているか、版と適用条件が合っているかを照合する仕組みがあって、初めて効く",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "は、Bing Chatなど商用4サービスの回答を人手で照合し、生成された文のうち引用で完全に裏付けられていたものは平均51.5%だったと報告した",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2年後、対象を医療に絞った検証が出た",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "は、医療の質問800問への7つのLLMの回答から約5万8,000組の「文と出典」の対を照合し、モデルにより50%から90%の回答が、引用した出典に完全には支えられていなかったと報告している",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "添付があっても、金額の転記が合っているかは突き合わせないと分からない",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "リンク先には確かにその金額が書いてあるから、回答とリンク先だけを照合すると「一致」に見える",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "文書の鮮度管理の問題であって、照合では見つからない",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "第一の型は回答と文書の突き合わせで見つかる",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "金額・解約・契約条件のように誤案内が直接の損害になる用件に絞って照合を業務フローに組み込み、それ以外は事後の抜き取りで監査する",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "表示は入り口にすぎず、誰がいつ照合するかの工程表までが仕組みである",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "照合の仕組みにはテストセットも人手もかかる",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "すべてのセンターに同じ重さの照合工程を勧める話ではない",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "金額・契約・解約・本人確認のように、誤案内が損害や苦情に直結する用件へAIの回答を使うなら、参照元の表示を「あるか」ではなく「照合されているか」で見る",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "高リスク用件の照合は業務フローのどこに置かれているか",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "表示を効かせるには、引用の正確さの指標、参照元の鮮度と版の管理、照合を組み込んだ業務動線の3つが要る",
+    "url": "https://ccai-lab.com/articles/2026-10-13-ai-answer-citation-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "生成した回答を引用元と突き合わせて検証する",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "人が目視で確認する方法と、AIに引用元を示させて回答後に自動照合する方法があります",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "金額や規程など、誤答が損失につながる業務ほど、検証の仕組みが欠かせません",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "回答に引用元を必ず添え、資料にないことは答えない設計にしたうえで、生成した回答を引用元と突き合わせて検証する工程を挟みます",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "プロンプトが破られても、この照合で誤答を止められます",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "根拠提示、資料外は答えない設計、回答後の照合を重ねると、誤答は大きく減り、残った誤りも根拠をたどって人が見抜けます",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "回答を出したあとにも根拠と突き合わせて検証する工程を挟み、それらしいだけの誤答を大きく減らしています",
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "which lawyers turn to generative AI. Our estimate of the hal -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "lucination rate is not meant to be an unbiased estimate of the",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/ai_create_sho/n/nc69e649a506a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/k314y/n/n89ff199943b6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mtta61124/n/n61612ba5dd1b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/life_assist7/n/n2fde87183751",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ai_side_lab_jp/n/n1f1084e50008",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mudakezuri/n/n483f084e0b88",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://beekle.jp/column/ai-factcheck",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.mdpi.com/post/ai-citation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://citely.ai/ja/posts/how-to-check-if-an-ai-generated-citation-is-real-2026-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rebranding.co.jp/media/ai-citation-context-audit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arxiv.org/abs/2610.10971",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://servient.com/guides/agentic-legal-research/ai-hallucination-legal-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.catalyzex.com/paper/when-citations-mislead-a-claim-level",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://towardsdatascience.com/benchmarking-hallucination-detection-methods-in-rag-6a03c555f063/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ca.linkedin.com/in/hooria-hayat-9a20a5169",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） site:note.com",
+   "results": [
+    "https://note.com/ai_create_sho/n/nc69e649a506a",
+    "https://note.com/k314y/n/n89ff199943b6",
+    "https://note.com/mtta61124/n/n61612ba5dd1b",
+    "https://note.com/life_assist7/n/n2fde87183751",
+    "https://note.com/ai_side_lab_jp/n/n1f1084e50008",
+    "https://note.com/mudakezuri/n/n483f084e0b88",
+    "https://note.com/k314y/n/n4878d6bd440f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） note",
+   "results": [
+    "https://note.com/ai_create_sho/n/nc69e649a506a",
+    "https://note.com/k314y/n/n89ff199943b6",
+    "https://beekle.jp/column/ai-factcheck",
+    "https://japan.mdpi.com/post/ai-citation",
+    "https://citely.ai/ja/posts/how-to-check-if-an-ai-generated-citation-is-real-2026-guide",
+    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） やり方",
+   "results": [
+    "https://beekle.jp/column/ai-factcheck",
+    "https://note.com/ai_create_sho/n/nc69e649a506a",
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "https://japan.mdpi.com/post/ai-citation",
+    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "https://rebranding.co.jp/media/ai-citation-context-audit/",
+    "https://note.com/life_assist7/n/n2fde87183751"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） 事例",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "misgrounded citation detection RAG hallucination evaluation legal research",
+   "results": [
+    "https://arxiv.org/abs/2610.10971",
+    "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
+    "https://servient.com/guides/agentic-legal-research/ai-hallucination-legal-research",
+    "https://law.stanford.edu/wp-content/uploads/2024/05/Legal_RAG_Hallucinations.pdf",
+    "https://www.catalyzex.com/paper/when-citations-mislead-a-claim-level",
+    "https://towardsdatascience.com/benchmarking-hallucination-detection-methods-in-rag-6a03c555f063/",
+    "https://aclanthology.org/2026.acl-long.1492/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
+   "results": [
+    "https://note.com/ai_create_sho/n/nc69e649a506a",
+    "https://note.com/k314y/n/n89ff199943b6",
+    "https://note.com/mudakezuri/n/n483f084e0b88",
+    "https://note.com/mtta61124/n/n61612ba5dd1b",
+    "https://note.com/life_assist7/n/n2fde87183751",
+    "https://note.com/neko_dogu_gaku/n/nc073c31aa64d",
+    "https://note.com/k314y/n/n4878d6bd440f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
+   "results": [
+    "https://x.com/AIAlchemyLab/status/2091805210242879616",
+    "https://x.com/ai_database/status/2116716956225360043",
+    "https://x.com/belajar_ai_noob/status/2105640952744546757",
+    "https://x.com/hikari_aid/status/2113830575215878199",
+    "https://x.com/dansyu_callenge/status/2049960495218921859",
+    "https://x.com/compacii/status/2123159312834900161",
+    "https://x.com/ishikawahidekaz/status/2117395088901083392"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
+   "results": [
+    "https://www.linkedin.com/pulse/keeping-conversations-real-linkedin-laura-lorenzetti-9821e",
+    "https://business.linkedin.com/learn/elearning-solutions-contact-us",
+    "https://jp.linkedin.com/pulse/notebooklmで出力された内容の参照元を確認する-憲孝-田村-vlsrc",
+    "https://jp.linkedin.com/pulse/battling-ai-hallucinations-can-we-trust-citations-gaburro-phd-ccc-vuenf?tl=ja",
+    "https://jp.linkedin.com/posts/daisuke-oda-25766941_基準は決めたでは何で裏づけるか-根拠は主張の隣に置く-office-activity-7506860899387936768-eR7e",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7273124485833089026/",
+    "https://jp.linkedin.com/posts/hiroshi-shibata-b0036443_判断の根拠を言葉にして記録に残す-講演の要点-activity-7530783221358452736-ng15"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）",
+   "results": [
+    "https://www.facebook.com/kininaruneta/posts/実在しない都道府県は/1433205482250211/",
+    "https://www.facebook.com/thomson.reuters.japan/videos/無料トライアル実施中リーガルリサーチをaiでもっとシンプルに-長年にわたり法律実務を支えてきたwestlaw-japanが信頼はそのままにaiとともに進化しまし/2173240833586344/",
+    "https://www.facebook.com/chikenroku/posts/投げかけられた問いに対して主張と根拠をセットで考えてみましょう実際のコミュニケーションで忘れがちな根拠を意識することが大切ですhttpsglobisjparti/2277641659152950/",
+    "https://www.facebook.com/yoshiaki.saito.31/posts/どうも世間では誤解や中国の工作を受けたと思われる左翼脳達による天皇女性論が湧いているようだが現在国会で審議されている-皇室典範改正案-では秋篠宮悠仁親王までの皇/27730953486514034/",
+    "https://www.facebook.com/mainichishimbun/posts/実在しない名所を紹介-生成aiで誤情報作成の福岡観光サイト閉鎖へ実在しない観光名所やご当地グルメが紹介された問題でキャンペーンサイト福岡つながり応援が閉鎖される/955359019959786/",
+    "https://www.facebook.com/takedachcut/videos/そこまで言って委員会の龍崎さんなど政治的主張の根拠に天皇を利用するヤバい人達そこまで言って委員会の〇〇さんとか天皇の政治利用をしようとする人たち/1784076915933322/",
+    "https://www.facebook.com/wordvicejapan/posts/9割の人が知らない学術論文の画像引用ルールapamlaシカゴバンクーバースタイルのフォーマット引用例を確認して自信を持って論文を提出しましょう-４つのスタイル-/1133426775471737/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） note 社長",
+   "results": [
+    "https://note.com/ai_create_sho/n/nc69e649a506a",
+    "https://note.com/k314y/n/n89ff199943b6",
+    "https://beekle.jp/column/ai-factcheck",
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "https://japan.mdpi.com/post/ai-citation",
+    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "https://citely.ai/ja/posts/how-to-check-if-an-ai-generated-citation-is-real-2026-guide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価） X 投稿",
+   "results": [
+    "https://beekle.jp/column/ai-factcheck",
+    "https://note.com/ai_create_sho/n/nc69e649a506a",
+    "https://www.studioglobal.ai/ja/blog-post/fact-check-ai-answers",
+    "https://japan.mdpi.com/post/ai-citation",
+    "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "https://rebranding.co.jp/media/ai-citation-context-audit/",
+    "https://note.com/life_assist7/n/n2fde87183751"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "misgrounded citation detection RAG hallucination evaluation legal research site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/rag-evaluation-and-hallucination-tracking/",
+    "https://www.linkedin.com/pulse/hidden-dangers-legal-ai-unveiling-hallucinations-rag-systems-singh-wm7ue",
+    "https://ca.linkedin.com/in/hooria-hayat-9a20a5169",
+    "https://pe.linkedin.com/pulse/rag-mitigation-hallucinations-llms-inspiring-lab-wvdhc",
+    "https://ua.linkedin.com/pulse/ai-hallucinations-why-does-artificial-intelligence-give-surya-sachith-wd9ef?tl=uk",
+    "https://www.linkedin.com/pulse/eliminating-ai-hallucinations-groundedness-citation-kenny-ogunlowo-ekt7c",
+    "https://www.linkedin.com/pulse/ai-legal-problem-nobody-talking-more-dangerous-than-kalim-ullah-101if/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {},
+ "new_this_run": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hooria Hayat - AI Evaluator | RAG & Hallucination Evaluation ...RAG & Mitigation of Hallucinations in LLMs - LinkedIn PerúAI Hallucinations: Why Does Artificial Intelligence Sometimes ...Reducing AI Hallucinations with Citation Validation - LinkedInThe AI Legal Problem Nobody Is Talking About - LinkedIn Before moving into AI evaluation, I built that foundation through legal training, an LL.B. (Uni",
+    "url": "https://ca.linkedin.com/in/hooria-hayat-9a20a5169",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ],
   "実例": [
    {
-    "quote": "モデルが「自分は知らない」と気づいていないケースでは、許可を出しても堂々と答えます",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "quote": "nificant levels. To offer one simple example, shown in the top left",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Vectara のモデル別スコアも、検索結果の要約（Gemini-2.0-Flash 7.6% など）とブログ本文の記述（Gemini-3-pro 13.6%、Claude Sonnet 4.5 は10%超 など）で食い違いました",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "quote": "FIGURE 2 | Top left: Example of a hallucinated response by Westlaw's AI- Assisted Research product. The system makes up a statement in the",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "要旨に定量的な結果は含まれていない」と返ってきました",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "quote": "Federal Rules of Bankruptcy Procedure that does not exist. Top right : Example of a hallucinated response by LexisNexis's Lexis+ AI. Casey and its",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "無料版の上限（50ソース）が、結果的に良い品質を保つ目安になっていると言えます",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "swer is rational basis review. Bottom left : Example of a hallucinated response by Thomson Reuters's Ask Practical Law AI. The system fails to correct",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "無料版で20〜50本のソースを丁寧に管理するほうが、500本を雑に詰め込むより、ずっと良い結果が得られます",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "additional false information about the case. Bottom right : Example of a hallucinated response from GPT- 4, which generates a statutory provision that",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "コツとして、AIを使う前に「この件の重要度」を意識すること、重要度の高い案件ではAIの結果に「仮の結論」というラベルを付けて、ファクトチェックを完了した部分だけ「確定」とすること、この区分を自分の中ではっきりさせること、をおすすめします",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "multiple high- profile cases, lawyers have been reprimanded for",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "専門用語、論文、事例、対策、心得",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "submitting filings to courts citing nonexistent case law halluci -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "ただ、「上手に使う」というのは、ツールの限界を知り、限界を補う仕組みを自分で持ち、結果を自分の目で確かめる、という３つの行為を組み合わせることなんです",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "For example, suppose that an LLM is asked to state the year",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "※Gemini Notebookでは、最新のGeminiモデルを採用した結果、全プランで100万トークン規模のコンテキストウィンドウが標準化されました",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "edge learned during training—but a more obscure case might",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Notebookに特化したコミュニティ用語であり、ひとつのノートブックの中にテーマがバラバラな資料を詰め込んだ結果、AI全体の応答品質が低下してしまう現象",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "triever would first look up the case name in a legal database, re -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "RAGはユーザーがアップロードした資料やインターネット検索結果などの外部情報を取り込み、それを根拠に回答",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "the relevant documents (e.g., Supreme Court cases); and (2) generation (right), where the retrieved texts are fed to the language model to generate",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "相反する意見や研究結果（Conflicting opinions or research outcomes）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実験の結果、LLM（大規模言語モデル）はこれらの矛盾を適切に解決できず、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "例えば、ソース資料の中では",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "として断定的に書き換えられてしまう、というケースです",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "（2026年2月のGemini 3.1 Pro更新の事例）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "これは、AIから良い結果を引き出すための技術として、近年急速に注目を集めています",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "（少数事例学習）：例を示して回答方法を学ばせる",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ユーザメッセージに検索結果をどのような形式で含めるかを検討する",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "平均逆数順位(MRR@N): 検索結果において最初に正解が出現する順位の逆数の平均",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "nDCG@N: 検索結果の順位に基づいて関連性の高い結果が上位であるほど高いスコアを得る指標",
-    "url": "https://zenn.dev/microsoft/articles/rag_textbook",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "テストセットが、基礎となるデータの広範なサブセットを網羅していて、実際のユースケースに一致する表現や質問の複雑さについてバリエーションを備えていることを確認します",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "つの側面を変更して一連のテストを実行し、機能を適応させてまったく同じ一連のテストを再度実行することで、テスト結果がどのように変化したかを確認することです",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フレームワークは、特定のユースケースにも適応できる事前構築済みの指標を提供することで、プロセスを高速化するように設計されています",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "エンジニアリング、ファインチューニングをサポートしており、ユーザーは指標の定義、データの準備、評価の実行、結果の確認を行えます",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "システムが対処することを意図した主なユースケースを正確に反映する必要があります",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そのような場合は、ユースケースに基づいて、この指標をチューニングすることをおすすめします",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "を比較するだけで、プロンプト設計をファインチューニングしたりモデル構成を調整したりするのに特に役立ち、開発者が特定のユースケースに合わせてモデルとプロンプトを最適化できるようになります",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "をテストします（シンプルで、測定可能な結果を生成できます）",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "その過程で自分もAI由来の数字に何度か振り回されたので、その失敗も含めて手順にしています",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "quote": "AIファクトチェックの方法｜生成AIの回答が正しいかを、根拠提示と自動検証で確かめる | Beekle",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "小型モデルに論文PDFから数値を出させたら「該当なし",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "quote": "この記事では、人が毎回確認するのではなく、AIに根拠（引用元）を必ず示させ、回答を事実と突き合わせて検証するやり方を扱います",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "AIに出させた出典URLを一括で開いて、生きているか・主張を支えているかを機械的にふるいにかける、手元のチェック手順です",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
+    "quote": "やり方は大きく2つに分かれます",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "【対策】「引用が正確に対応していない」はソース汚染の典型的な兆候",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "人が確認する方法と、仕組みで自動化する方法です",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "目安としては、用途によって、ファクトチェックの深さを変えるのが現実的かつ効果的なやり方です",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "担当者がAIの回答を目視で確かめる方法です",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "コツとして、AIを使う前に「この件の重要度」を意識すること、重要度の高い案件ではAIの結果に「仮の結論」というラベルを付けて、ファクトチェックを完了した部分だけ「確定」とすること、この区分を自分の中ではっきりさせること、をおすすめします",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "人が目視で確認する方法と、AIに引用元を示させて回答後に自動照合する方法があります",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "How to Use NotebookLM: Step-by-Step Guide",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "生成AI導入の完全ガイド｜何から始めるか・進め方・費用・セキュリティ・失敗回避まで",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "」（NotebookLMの使い方：ステップバイステップガイド）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "業務の属人化を解消する方法｜原因・進め方・AIでの解決と部門別のポイント",
+    "url": "https://beekle.jp/column/ai-factcheck",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "https://wursta.com/how-to-use-notebooklm-step-by-step-guide-2/",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "stakes domains. Recently, certain legal research providers have touted methods such as retrieval- augmented generation (RAG) as",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "NotebookLM: How to try Google's experimental AI-first notebook",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "proposes a framework for evaluating hallucinations in a legal RAG",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "🙋【質問１０】 ハルシネーションを完全になくす方法はないんですか?",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "ports a proposition. Section 5 details our methodology to evaluate",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "現時点（2026年5月）では、完全になくす方法はありません",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "promise significant efficiency gains over traditional methods. As",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "」なんて、もはや古典的な使い方になっているかもしれません",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "As depicted in Figure 3, RAG comprises two primary steps to",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "最新の情報を追うこと、自分の使い方を定期的に見直すこと、それ自体が、AI時代に必要な「リテラシー」だからです",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "With the retrieved documents in hand, the second step of gener-",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "学術的には、Google Researchのアリー・キャタン（Arie Cattan）氏らが発表した論文「DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs」（矛盾に引きずり込まれた：検索拡張型LLMにおける矛盾する出典の検出と対処：Cattan et al. 2025）における「知識の衝突」（Knowledge Conflict）という概念で厳密に扱われており、AIが矛盾する複数の出典に直面した際、それらを適切に処理できず、単一の視点のみを提示したり、一方の意見に強いバイアスをかけて出力してしまう傾向が報告されています",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "steps: (1) retrieval (middle), where the query is embedded with natural language processing and a retrieval system takes embeddings and retrieves",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "」（needle-in-a-haystack）型の単一事実検索タスクにおいてはこの問題を克服したと報告されています",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "the response to the user query. Any of the subsidiary steps may introduce errors and hallucinations into the generated response. (Icons are credited",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "初頭効果と親近効果によって描かれる「U字型の精度低下カーブ」",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "RAG system in Figure 3, each of the subsidiary steps (the em -",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "2024年にShi-Qi Yanらが発表した論文「Corrective Retrieval Augmented Generation」で提案された、RAG（検索拡張生成）の信頼性を向上させるための最新フレームワーク",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
+    "quote": "grounded in retrieved documents. We expand the framework",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "システム内の問題を特定し、透明性の高い自動評価フレームワークを使用して修正するための一連のベスト",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
+    "quote": "5 | Methodology",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "テストとイテレーションを迅速に行うための重要な前提条件は、成功の定義として一連の指標を決定し、それらを自動化された厳密かつ反復可能な方法で計算することです",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
+    "quote": "be reflected in future conversations about how to responsibly",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "フレームワークは、次の",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
+    "quote": "lyze situations with an IRAC framework—first identify the issue",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "フレームワークによってスコア付けされた評価出力",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
+    "quote": "ical step prior to querying its database, thereby ending up with",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "フレームワークは、特定のユースケースにも適応できる事前構築済みの指標を提供することで、プロセスを高速化するように設計されています",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
+    "quote": "framework for chat- based interfaces, the evaluation for more",
+    "url": "https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "は、モデルベースと計算ベースの両方の評価方法を使用して、",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "このフレームワークを使用すると、開発者は複数のテスト指標を迅速に実装し、最小限のセットアップでモデルのパフォーマンスに関する複数のテストを実行できます",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フレームワークを設定する目的は、",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フレームワークによって作成された定量的指標から得られるデータは貴重ですが、実際のユーザーによる定性的フィードバックも重要です",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "フレームワークを通じて評価指標を最適化し、ベースラインの回答品質が安定したレベルに達した後に実行します",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "前述のテストと同様に、人間のテスターは構造化された手順に従って特定のシステム機能に焦点を当てることも、アプリケーション全体を評価して包括的な定性的フィードバックを提供することもできます",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ここでは、事前構築された評価方法とカスタム評価方法の両方を作成して、",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "KDDI と Google Cloud、AI の祭典「KDDI AI Agent Day」を今年も開催：自律型 AI エージェントの社会実装と「循環型イノベーション」への挑戦",
-    "url": "https://cloud.google.com/blog/ja/products/ai-machine-learning/optimizing-rag-retrieval",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "AIに「この分野の統計を出典つきで」と頼んで、返ってきたURLを開いたら404だった",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "いずれも一次情報（判決文や当局発表）まで辿れるものです",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "元ページが直接取得できなかったので、日付が明記された数字（2026年6月時点1,598件）だけを採用し、残りは「その後増加」とだけ書いています",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "小型モデルに論文PDFから数値を出させたら「該当なし",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "契約書のレビュー、統計を載せる資料、法令や判例に触れる文章など、外に出て人が判断材料にするものに絞ってかけるのが現実的です",
-    "url": "https://note.com/clever_ruff7786/n/nd27016bd9a7b",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "🙋【質問４】 PDFと文字起こしテキスト、どちらが精度がいい?",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "PDFは、見た目には文字が並んでいますが、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "特に、スキャンしたPDFや、複雑なレイアウト(複数段組み、図表など)が混じったPDFは、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※GoogleドキュメントとPDFの解析精度の違いを実証した最新研究",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公的な文書、論文の引用",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "技術的・理論的に、「統計的な次トークン予測」という生成AIの仕組みそのものに、ハルシネーション・作話の可能性が組み込まれているからです",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※LLMの仕組み上、ハルシネーションは統計的に避けられない（statistical inevitability）という学術界のコンセンサスを論じた最新研究です",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "（意訳）ハルシネーションは統計的に避けられない",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "あなたがアップロードした資料（論文・PDF・Webページ・Googleドキュメント・YouTube動画・音声ファイルなど）だけを参照して答える",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "※Gemini Notebookでは、最新のGeminiモデルを採用した結果、全プランで100万トークン規模のコンテキストウィンドウが標準化されました",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Projectsなどで広く採用されており、基本的には、",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "PDF、Word、テキストファイル、Googleドキュメントに加え、ウェブページ、YouTube動画、音声、画像など多様なマルチモーダル形式を取り込むことができます（※一部のMicrosoft Officeファイルの直接読み込み制限は、プランやアップデート状況により変動する場合があります）",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "」だけを取り出して配置する設計が採用されています",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "数学・統計学・機械学習の分野において1957年にリチャード・ベルマン（Richard Bellman）氏が著書『DYNAMIC PROGRAMMING』で提唱した古典的な概念（元々は変数の増加による計算の爆発的困難さを指す言葉）であり、現在のAI分野においては主に",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ひとつひとつの主張を「一次資料」（原典、primary source）と照合する必要",
-    "url": "https://note.com/tomohiko_naba/n/nadf414935ef3",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "学習データの中で統計的にありそうな並びを再現しているのであって、その内容が事実かどうかを照合する機能を内部に持っているわけではありません",
-    "url": "https://fixit.co.jp/insights/hallucination-countermeasures/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "検索側で外れる質問では、PDFの表の崩れや、本文と例外条項を分ける分割が原因になっていることがあります",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "本番移行と運用で止まった、または問題が明らかになった事例は、Amazonの採用AI、マクドナルドの音声注文、Epic Systemsの敗血症予測、Zillowの住宅買取、ニューヨーク市のチャットボット、オランダ税務当局のリスク判定の6件です",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1. Amazon：性別に偏った採用AIを修正しきれず開発チームを解散",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "参照元：CNBC（Reuters配信）「Amazon採用AIの廃止」（2018年10月）／NBC News「マクドナルドのAI注文テスト終了」（2024年6月）／JAMA Internal Medicine「敗血症予測モデルの外部検証」（2021年6月）／Zillow Group「2021年第3四半期決算とZillow Offers撤退」（2021年11月）／The Markup「市のAIチャットボットの誤回答」（2024年3月）、「チャットボットの停止」（2026年1月）／ニューヨーク市「NYC Chatbot」／NOS「税務当局への制裁金」（2021年12月）",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "日鉄ソリューションズの支援で機械学習基盤「DataRobot」を採用し、約6か月で立ち上げています",
-    "url": "https://eques.co.jp/column/rag-accuracy-improvement/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "MITスローン経営大学院のカーラ・ポディマタ助教授（オペレーションズ・リサーチ／統計学）が、政治学のアダム・ベリンスキー教授、チャールズ・スチュワート三世教授とともに率いるプロジェクトだ",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "なお研究チーム自身は、体系的な偏りや正確性について確定的な結論を下すのは早いとし、統計的に厳密な分析手法を開発中であると明言している",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "自社の製品・企業姿勢・採用条件・財務・過去の不祥事・競合との比較について、固定の質問群を定める",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "日本には、日本語でのLLMの応答を選挙期間を通じて体系的に記録する公的・学術的な仕組みが、筆者の知る限り存在しない",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "同じ構造は、企業の意思決定、採用、投資判断、行政の窓口対応にも等しく存在する",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "NISTが「ソフトウェアおよびAIエージェントのアイデンティティと認可の採用加速」に関する概念文書を公表",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "あるエージェントが、DataUSAという統計サイトを使う課題について、こう書き込む",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "課題の一つに、OECDの教育格差に関する公開ダッシュボード（Power BI製）から統計値を小数第2位まで読み取る、というものがあった",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "統計的推論より、仲間からの中継のほうが確実だった",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ヘデン教授は特定の理論を採用することは避け、選択肢を整理している（論文§3）",
-    "url": "https://sites.mit.edu/fujisue/category/uncategorized/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 13,
+ "runs": 14,
  "first_researched_at": "2026-11-06T17:59:52.513452+00:00"
 }

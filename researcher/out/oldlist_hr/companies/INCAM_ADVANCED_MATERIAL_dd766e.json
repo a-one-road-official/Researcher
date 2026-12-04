@@ -1,0 +1,722 @@
+{
+ "name": "INCAM ADVANCED MATERIAL",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-04T04:37:57.868785+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "technicians & professors",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The company specializes in the R&D, manufacturing, and sales of high-performance composite molding auxiliary materials, special resins and adhesives, and functional films.It is an innovative high-tech enterprise capable of full-chain development from material formulations to manufacturing processes.",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "By adopting advanced management concepts and scientific, standardized operational mechanisms, the company leverages strong R&D capabilities, rigorous quality control and assurance systems, and efficient cost-control measures to ensure high-quality products and optimally meet customer needs.",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The company fosters a work environment based on respect, understanding, and communication. It encourages innovation and reform, aiming to create a win-win situation for employees, customers, and the enterprise.",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The company focuses on the R&D,manufacturing,and sales of high -performancecomposite molding auxiliary materials,special resins and adhesives,and functionalfilms.It is an innovative high -tech company that conducts full -scale development frommaterial formulations to manufacturing processes.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "Woven roving, used in pipes and boats, winding and pultrusion process",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "M 3700 is designed to provide excellent release properties, dimensional stability, and temperature resistance, it is ideal for aerospace components, automotive parts, marine structures, and wind turbine blades.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "M3900 release film is used in composite molding processes to prevent bonding between the laminate and other materials, ideal for high-temperature applications in aerospace, automotive, and industrial sectors.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "M4000 release film is used in high-temperature composite manufacturing processes to provide easy release from cured resins, making it ideal for aerospace, automotive, and wind energy applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "MR400 release film is designed for high-temperature composite molding processes, providing excellent non-stick properties and durability, commonly used in aerospace, automotive, and industrial composite manufacturing.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "Peel Ply is a high temperature fabric that is used in the vacuum bagging process. It is an ideal release material used directly against the laminate where a textured surface is required.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "ZN10-HT breathers & bleeders are used in high-temperature composite vacuum bagging processes to allow uniform vacuum pressure distribution and efficient air and resin evacuation, ideal for aerospace, wind energy, and automotive applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "GZKF series high temperature resistant vacuum joint base is used in vacuum bagging systems for composite manufacturing, providing a reliable, heat-resistant connection point for vacuum lines during high-temperature curing processes in aerospace, automotive, and industrial applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "Vacuum tube series are used in composite vacuum bagging systems to connect vacuum sources with molds or bagging assemblies, ensuring stable vacuum pressure during curing processes in industries like aerospace, automotive, marine, and wind energy.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "High temperature resistant vacuum quick change connectors are used in composite manufacturing to provide fast, secure, and leak-proof connections between vacuum lines and molds, ensuring reliable performance during high-temperature curing processes in aerospace, automotive, and industrial applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "Check out all your interests and recommended products and sellers in My Briefcase.",
+    "url": "https://linkonbiz.com/en/seller/7269/products",
+    "pass": 3
+   },
+   {
+    "quote": "· Products of interest",
+    "url": "https://linkonbiz.com/en/seller/7269/products",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "technicians & professors",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The company specializes in the R&D, manufacturing, and sales of high-performance composite molding auxiliary materials, special resins and adhesives, and functional films.It is an innovative high-tech enterprise capable of full-chain development from material formulations to manufacturing processes.",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "The company focuses on the R&D,manufacturing,and sales of high -performancecomposite molding auxiliary materials,special resins and adhesives,and functionalfilms.It is an innovative high -tech company that conducts full -scale development frommaterial formulations to manufacturing processes.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "Widely used in aerospace, automotive, marine, and wind energy industries for high-temperature composite part fabrication.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "M 3700 is designed to provide excellent release properties, dimensional stability, and temperature resistance, it is ideal for aerospace components, automotive parts, marine structures, and wind turbine blades.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "M3900 release film is used in composite molding processes to prevent bonding between the laminate and other materials, ideal for high-temperature applications in aerospace, automotive, and industrial sectors.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "M4000 release film is used in high-temperature composite manufacturing processes to provide easy release from cured resins, making it ideal for aerospace, automotive, and wind energy applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "MR400 release film is designed for high-temperature composite molding processes, providing excellent non-stick properties and durability, commonly used in aerospace, automotive, and industrial composite manufacturing.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "Vacuum sealing tape is developed for blade and aerospace industry, yacht industry, etc.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "ZN10-HT breathers & bleeders are used in high-temperature composite vacuum bagging processes to allow uniform vacuum pressure distribution and efficient air and resin evacuation, ideal for aerospace, wind energy, and automotive applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "ZN350 breather & bleeder is used in vacuum bagging for composite manufacturing to ensure even vacuum distribution and effective air and volatiles removal, suitable for medium to high-temperature applications in aerospace, marine, and automotive industries.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "GZKF series high temperature resistant vacuum joint base is used in vacuum bagging systems for composite manufacturing, providing a reliable, heat-resistant connection point for vacuum lines during high-temperature curing processes in aerospace, automotive, and industrial applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "Vacuum tube series are used in composite vacuum bagging systems to connect vacuum sources with molds or bagging assemblies, ensuring stable vacuum pressure during curing processes in industries like aerospace, automotive, marine, and wind energy.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "High temperature resistant vacuum quick change connectors are used in composite manufacturing to provide fast, secure, and leak-proof connections between vacuum lines and molds, ensuring reliable performance during high-temperature curing processes in aerospace, automotive, and industrial applications.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The company fosters a work environment based on respect, understanding, and communication. It encourages innovation and reform, aiming to create a win-win situation for employees, customers, and the enterprise.",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@evergreenchemicals.cn",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "inCAM Chemicals & Advanced Materials | Authorized Distributor ... — inCAM Advanced Material Co.,Ltd.was jointly founded by several doctors majoring inmaterials and technical experts from relevant materials research institutions.",
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - incamtech.com — inCAM Advanced Materials Co., Ltd. is a company founded by several Ph.D. graduates in materials science and technical experts from relevant material research institutions. Currently, the company employs over 150 staff, including more than 40 full-time R&D and process technicians. It has also engaged 7 professors as external advisors.The company is headquartered in the Ji",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "inCAM Advanced Material CO.,Ltd - Company Introduction — inCAM Advanced Material CO.,Ltd MESSE ESANG Representative : Won-Pyo Cho Company Registration Number : 372-81-02557 Address : ES Tower, World Cup buk-ro 58-gil 9, Mapo-gu, Seoul",
+    "url": "https://linkonbiz.com/en/seller/7269/products",
+    "pass": 3
+   },
+   {
+    "quote": "inCAM Advanced Material Co. Ltd, Changzhou, China — inCAM Advanced Material Co. Ltd, Changzhou, China stand 1M14 Exhibitor of the 17th International Exhibition Composite-Expo 2025 March 25 - 27, 2025 / Pavilions 1, 5, 8, Expocentre Fairgrounds, Moscow, Russia Exhibitor information: inCAM Advanced Material Co., Ltd. was established in 2017. It is a high-tech enterprise integrating R&D, design, manu",
+    "url": "https://www.composite-expo.com/25-incam.html",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - incamtech.com — inCAM Advanced Materials Co., Ltd. is a company founded by several Ph.D. graduates in materials science and technical experts from relevant material research institutions. Currently, the company employs over 150 staff, including more than 40 full-time R&D and process technicians.",
+    "url": "https://incamtech.com/pages/about-us",
+    "pass": 3
+   },
+   {
+    "quote": "INCAM — Should you have any questions or require further information, please email us at sales@incamtech.com. We will reply to your email within 1-2 working days. Copyright © 2026 INCAM ADVANCED MATERIAL CO., LTD. All Rights Reserved.",
+    "url": "https://incamtech.com/",
+    "pass": 3
+   },
+   {
+    "quote": "inCAM Advanced Material CO.,Ltd - Company Introduction — specialty resins, specialty adhesives, and composite auxiliary materials Contact for pricing 1",
+    "url": "https://linkonbiz.com/en/seller/7269/products",
+    "pass": 3
+   },
+   {
+    "quote": "Alfred Wang (inCAM Advanced Material Co. Ltd, China ... - YouTubeApplied Materials - WikipediaWhat is CAM in the PCB Manufacturing Industry?Nucor Steel Case Study | Domestic Steel for New Construction — Jun 15, 2025 · Alfred Wang Regional Sales Director inCAM Advanced Material Co. Ltd, Changzhou, China Report on the last exhibition Composite-Expo 2025: http://composite-expo.com/about/exhib... …...",
+    "url": "https://www.youtube.com/watch?v=rSWWs0kJgPQ",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "0 Incam Advanced Material jobs in United States - LinkedIn Today's top 0 Incam Advanced Material jobs in United States. Leverage your professional network, and get hired. New Incam Advanced Material jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/incam-advanced-material-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "386 Incam+advanced+material jobs in India (9 new) Feb 26, 2026 · Today’s top 386 Incam+advanced+material jobs in India. Leverage your professional network, and get hired. New Incam+advanced+material jobs added daily.",
+    "url": "https://in.linkedin.com/jobs/incam+advanced+material-jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "INCAM - Batstateu Lemery - FacebookMitsubishi Chemical Advanced Materials - FacebookFacebook - log in or sign upLog Into FacebookINCAM - Batstateu Lemery added... - INCAM - Batstateu LemeryINCAM - Batstateu Lemery added... - INCAM - Batstateu LemeryInCaM | Dhaka - Facebook 4 days ago · Through this gesture, INCAM extends its sincere appreciation for the knowledge they impart, the encouragement the",
+    "url": "https://www.facebook.com/INCAMBSULem/",
+    "pass": 3
+   },
+   {
+    "quote": "Mitsubishi Chemical Advanced Materials - FacebookFacebook - log in or sign upLog Into FacebookINCAM - Batstateu Lemery added... - INCAM - Batstateu LemeryINCAM - Batstateu Lemery added... - INCAM - Batstateu LemeryInCaM | Dhaka - Facebook Sep 4, 2024 · This concept uses recycled and bio-based materials, advanced battery technology, and lightweight components to reduce life cycle CO2 emissions by u",
+    "url": "https://www.facebook.com/MCAMconnect/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://incamtech.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.icam-online.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Applied_Materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://linkonbiz.com/en/seller/7269/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://linkonbiz.com/en/seller/7269/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mcam.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Applied_Materials",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.componentsource.com/resellers",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/support/partners",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incamtech.com/pages/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/amat/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/incam-b-v",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/appliedmaterials-santaclara-ca/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/incam-advanced-material-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/jobs/incam+advanced+material-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/INCAMBSULem/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/MCAMconnect/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "INCAM ADVANCED MATERIAL",
+   "results": [
+    "https://incamtech.com/",
+    "https://incamtech.com/pages/about-us",
+    "https://www.icam-online.org/",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://www.mcam.com/en",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.incamsys.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社INCAM ADVANCED MATERIAL",
+   "results": [
+    "https://www.composite-expo.com/25-incam.html",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.evergreenchemicals.cn/product_category/65360.html",
+    "https://incamtech.com/pages/about-us",
+    "https://www.kanematsu-am.com/english/",
+    "https://incamtech.com/",
+    "https://www.incamsys.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL 株式会社",
+   "results": [
+    "https://incamtech.com/pages/about-us",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://www.incamsys.com/",
+    "https://www.kanematsu-am.com/english/",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.evergreenchemicals.cn/product_category/65360.html",
+    "https://incamtech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＩＮＣＡＭ　ＡＤＶＡＮＣＥＤ　ＭＡＴＥＲＩＡＬ",
+   "results": [
+    "https://incamtech.com/",
+    "https://incamtech.com/pages/about-us",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://www.icam-online.org/",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.evergreenchemicals.cn/product_category/65360.html",
+    "https://www.incamsys.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAMADVANCEDMATERIAL",
+   "results": [
+    "http://www.advancedmaterials.us/",
+    "https://icamem.org/",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.astm.org/news/press-releases/icam-2026",
+    "https://www.thecamx.org/home-page/",
+    "https://www.nafems.org/events/industry-events/icam-26/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL 日本",
+   "results": [
+    "https://incamtech.com/pages/about-us",
+    "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "https://incamtech.com/",
+    "https://www.mcam.com/ja",
+    "https://www.amjc.co.jp/en/",
+    "https://www.amjc.co.jp/",
+    "https://www.yepc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL K.K.",
+   "results": [
+    "https://incamtech.com/",
+    "https://incamtech.com/pages/about-us",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "https://www.europages.co.uk/companies/incam-advanced-material-co.html",
+    "https://linkonbiz.com/en/seller/7269/product/13529"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL 日本 導入",
+   "results": [
+    "https://incamtech.com/pages/about-us",
+    "https://www.icam-online.org/",
+    "https://www.evergreenchemicals.cn/product_category/inCAM.html",
+    "https://incamtech.com/",
+    "https://www.incam.jp/",
+    "https://www.amjc.co.jp/en/",
+    "http://www.amjc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Applied_Materials",
+    "https://incamtech.com/",
+    "https://incamtech.com/pages/about-us",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://www.jec-world.events/exhibitors/incam-advanced-material-co",
+    "https://www.evergreenchemicals.cn/product_category/65360.html",
+    "https://ja.wikipedia.org/wiki/日本の法人の種類の一覧",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://www.yincae.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL Japan",
+   "results": [
+    "https://incamtech.com/pages/about-us",
+    "https://incamtech.com/",
+    "https://linkonbiz.com/en/seller/7269/products",
+    "https://www.mcam.com/en",
+    "https://www.amjc.co.jp/en/",
+    "https://amti.co.jp/en/company/",
+    "https://www.amjc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Applied_Materials",
+    "https://incamtech.com/",
+    "https://incamtech.com/pages/about-us",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.youtube.com/watch?v=rSWWs0kJgPQ",
+    "https://hilelectronic.com/what-is-cam/",
+    "https://nucor.com/case-study/advanced-manufacturing-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.componentsource.com/resellers",
+    "https://www.autodesk.com/support/partners",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.progress.com/partners?instrck=eyJhIjoiNjdjYmU2YzMtZDYyYi01MjZkLTNjN2ItZDczNmEwY2Q3OTA0IiwicyI6IjE3OTI2NTg2NDUwMjQtYjNjYTA4MzItMWZhMy00Mzk4LTk0NGUtMWU1ZjU2YjJhMDhlIiwiZCI6IldlYnNpdGUiLCJ0IjoxNzkyNjU4NjUyMzg0LCJzaSI6IjE3OTI2NTg2NDUwMjgtNDk0ZWM1MzMtOTk3OC00ZWJkLWI1NWItYjU5NDczMzljMjQyIn0=",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL founded funding employees revenue",
+   "results": [
+    "https://incamtech.com/pages/about-us",
+    "https://stockanalysis.com/stocks/amat/financials/",
+    "https://www.crunchbase.com/organization/incam-b-v",
+    "https://incfact.com/company/appliedmaterials-santaclara-ca/",
+    "https://inc42.com/company/discovered-materials/",
+    "https://tracxn.com/d/companies/amd/__fwyiOptL3Stsxv1-fiN0X0QBNAymC3ylFvabx6tLFRk",
+    "https://www.thecompanycheck.com/company/b/applied-materials/hzz5f8nlftp9l68f6"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com INCAM ADVANCED MATERIAL",
+   "results": [
+    "https://note.com/toinomori",
+    "https://note.com/trend",
+    "https://note.com/scenario_video/all",
+    "https://note.com/brave_raven4464",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/ready_gnu3180/n/n21c00537d782"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com INCAM ADVANCED MATERIAL",
+   "results": [
+    "https://x.com/IncamResearch",
+    "https://x.com/Incam",
+    "https://help.x.com/en/using-x/x-advanced-search",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://x.com/studio_inCam",
+    "https://x.com/INCAM_Abogados",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com INCAM ADVANCED MATERIAL",
+   "results": [
+    "https://www.linkedin.com/jobs/incam-advanced-material-jobs",
+    "https://www.linkedin.com/products/frontline-pcb-solutions-incam-pro-advanced-pcb-cam-system/",
+    "https://in.linkedin.com/jobs/incam+advanced+material-jobs",
+    "https://ca.linkedin.com/company/incam-network",
+    "https://es.linkedin.com/company/incam-ingenier-a-civil",
+    "https://tw.linkedin.com/in/威瑀-曾-a17055225",
+    "https://mx.linkedin.com/showcase/mcam-mexico/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com INCAM ADVANCED MATERIAL",
+   "results": [
+    "https://www.facebook.com/INCAMBSULem/",
+    "https://www.facebook.com/MCAMconnect/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/INCAMBSULem/photos/1015520830989935/",
+    "https://www.facebook.com/INCAMBSULem/photos/1018747560667262/",
+    "https://www.facebook.com/incamofficial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL note 社長",
+   "results": [
+    "https://incamtech.com/pages/about-us",
+    "https://www.youtube.com/watch?v=rSWWs0kJgPQ",
+    "https://www.icam-online.org/",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://incamtech.com/",
+    "https://www.chinacompositesexpo.com/en/netshow.php?head=I&kind_id=60",
+    "http://www.icloudam.cn/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "INCAM ADVANCED MATERIAL X 投稿",
+   "results": [
+    "https://incamtech.com/pages/about-us",
+    "https://www.jec-world.events/exhibitors/incam-advanced-material-co",
+    "https://advanced.onlinelibrary.wiley.com/hub/journal/15214095/author-guidelines",
+    "https://muchong.com/html/201709/2812662.html",
+    "https://www.icam-online.org/",
+    "https://www.composite-expo.com/25-incam.html",
+    "https://incamtech.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）"
+ }
+}

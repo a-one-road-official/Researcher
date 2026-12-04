@@ -1,0 +1,874 @@
+{
+ "name": "ISOJET EQUIPEMENTS",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-04T04:45:21.952857+00:00",
+ "official_url": "https://www.isojet.com/",
+ "identified_by": "search:ddgs:google:ISOJET EQUIPEMENTS",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "14 bd des nations, Corbas, 69960, FR",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "With more than 30 years’ experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy …).",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "The demands of the professional market impose a flawless responsiveness. Thus, the availability of our teams and the fact of responding quickly to your requests are at the heart of our commitments.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "It is essential for us to understand your constraints in order to respond to them in the best possible way, which is why we jointly draw up the initial specifications and remain at your disposal throughout the manufacturing process.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "Defense is now a priority for each country, helping to create…",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "is a coating process that protects a component, an electronic card or an electronic assembly against shocks and vibrations, but also against environmental stresses (thermal shocks , moisture, chemical aggressions, salt spray, …).The most widely used materials are polyurethanes, epoxy and / or silicones.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "Our machines use products / resins from:",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "The important progress made in the",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "The casting or molding process is a duplicating technique used to make limited series of functional parts, because it allows the accurate reproduction of your pieces using a open silicone mold or open light metal alloy mold.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "is a molding process for making plastic parts. This process consists in injecting into a closed mold a mixture of two liquid components, polyol (base) and isocyanate (hardener) which, by reacting with each other, gives a polymer / resin.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "or low pressure molding involves injecting a liquid resin ( LRI or Infusion resin) , charged or not, into the closed cavity of a mold and a counter-mold previously filled with dry reinforcements.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "Our methodology is based on a simple principle of partnership, which is why we remain in constant contact with you in order to best meet your needs.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "that will answer your problems of production and implantation thanks to an expertise acquired for more than 30 years.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "It is crucial for ISOJET EQUIPEMENTS to reassure you in the installation of your new equipment, which is why we propose the realization of test in our premises before the delivery of your machine.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "on your production line with the provision of our technicians to train your teams.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "After-sales service is provided",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "L’accès ou le stockage technique est nécessaire dans la finalité d’intérêt légitime de stocker des préférences qui ne sont pas demandées par l’abonné ou l’internaute.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "Le stockage ou l’accès technique est nécessaire pour créer des profils d’utilisateurs afin d’envoyer des publicités, ou pour suivre l’utilisateur sur un site web ou sur plusieurs sites web ayant des finalités marketing similaires.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "Enregistrer les préférences",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "iSpecc have teamed up with the worlds leading manufacturers, people who have real expertise, outstanding high quality products and services, proven track records of delivery and most importantly ‘innovative solutions’.",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Aluminium and PVC Profiles Vertical Carousels",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Print Cylinder Vertical Carousels",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Spotlights and Projectors Vertical Carousels",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "AI Production Scheduler",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "iSpecc ISOJET Provide the National Composites Centre with Innovative, Cutting-Edge, High-Temperature Resin Transfer Moulding Technology",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "injection of resins at up to 300°C and at pressures of 30 bar into a specialist self-heated mould capable of curing to 435°C",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": ", controls the whole process, including both the RTM equipment and the innovative heated mould. The equipment also communicates directly with the state-of-the-art PEI press.",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "The control system will control each stage of the process including:",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "precision control to +/-3°C temperature uniformity and will reach temperatures as high as 435°C",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "We are really pleased to be back at the NCC and providing this innovative equipment which will be available for UK composite companies to learn new cutting-edge methods for RTM technologies of the future",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Battlefield Enterprise Park",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "With more than 30 years' experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy ...).",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our injection & mixing machines with static mixer allow us to propose adapted solution for Injection RTM - Injection RIM - Potting - Encapsulation - Bonding - Casting - Infusion - Molding.",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- PISTON for injection of one component resin RTM / RIM under pressure 0 to 30 bars.",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- PRESS for RTM injection /infusion",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are present today in the followings markets:",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Prototyping,",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Our technology and know-how allow us to be present at many customers such as:",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Association of Swiss Private Banks",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Arthemis Servicios Y Proteccion Sl",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements has approximately",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "It is essential for us to understand your constraints in order to respond to them in the best possible way, which is why we jointly draw up the initial specifications and remain at your disposal throughout the manufacturing process.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "The perpetual transformation of the automotive sector for over…",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "that will answer your problems of production and implantation thanks to an expertise acquired for more than 30 years.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "2. MANUFACTURING",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "on your production line with the provision of our technicians to train your teams.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "NCC HT RTM Case Study - iSpecc Limited",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "iSpecc have teamed up with the worlds leading manufacturers, people who have real expertise, outstanding high quality products and services, proven track records of delivery and most importantly ‘innovative solutions’.",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Large Scales Additive Manufacturing",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Ovens & Furnaces",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Optimization",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "A1 Case Study",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "iSpecc Aerospace Consultancy",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Microwave Drying Case Study",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "NCC HT RTM Case Study",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Aerospace, Aeronautic",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Automotive,",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Main actor in the field of the implementation of synthetic resin for over 25 years we have acquired a unique know-how who enable us to face the challenges that you will offer us.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "that will answer your problems of production and implantation thanks to an expertise acquired for more than 30 years.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 1
+   },
+   {
+    "quote": "ISOJET Equipements Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements Revenue",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ISOJET Equipements",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ISOJET Equipements?",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ISOJET Equipements have?",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Resin injection and infusion machines - ISOJET Équipements — It is crucial for ISOJET EQUIPEMENTS to reassure you in the installation of your new equipment, which is why we propose the realization of test in our premises before the delivery of your machine.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET EQUIPEMENTSのすべてのカタログとパンフレット — この会社のカタログと技術パンフレット内を検索するISOJET EQUIPEMENTS",
+    "url": "https://pdf.nauticexpo.com/ja/pdf/isojet-equipements-64159.html",
+    "pass": 3
+   },
+   {
+    "quote": "縦型インジェクションプレス機 - RTM / SQRTM - ISOJET EQUIPEMENTS -... — ISOJET EQUIPEMENTS社の製品: 縦型インジェクションプレス機 RTM / SQRTM に関するすべての情報をご覧ください。 価格、見積もり、お近くの販売店を知るにはメーカーまたは本社に直接お問い合わせください。",
+    "url": "https://www.aeroexpo.online/ja/prod/isojet-equipements/product-182490-32176.html",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET EQUIPEMENTS :造船 - NauticExpo — ISOJET EQUIPEMENTSの全製品 樹脂ドーザー攪拌機DPE COMPACT 歯車ポンプ付造船所用 樹脂ドーザー攪拌機DPE Industry 歯車ポンプ付電子式造船所用 樹脂ドーザー攪拌機DPE HV 歯車ポンプ付電子式造船所用 RTM用射出機Piston 造船所用",
+    "url": "https://www.nauticexpo.com/ja/prod/isojet-equipements-64159.html",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements - LinkedIn — With more than 30 years' experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your ...",
+    "url": "https://www.linkedin.com/company/isojet-equipements",
+    "pass": 3
+   },
+   {
+    "quote": "English – ISOJET Équipements — Isojet Equipements took part in the JISTES KYOTO 2023 organised by SAMPE JAPAN, which took place on 20 and 21 July 2023. JISTES is a seminar focusing on composites for the aerospace and automotive markets, and now for carbon neutrality.",
+    "url": "https://www.isojet.com/en/?Itemid=107&appli=2&option=com_isojet_machines&search=1&view=machines",
+    "pass": 3
+   },
+   {
+    "quote": "Resin injection and infusion machines - ISOJET Équipements — Isojet Equipements offers injection and dosing machines with static mixer for encapsulation / potting. The important progress made in the field of adhesives (generic term for adhesives, sealants and coating) allows the assembly of almost all materials.",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET EQUIPEMENTS :製造・材料・計測 - AeroExpo — ISOJET EQUIPEMENTSの全製品と販売店をご覧ください。 見積もりをご希望の際は、製造元に直接お問い合わせ下さい。",
+    "url": "https://www.aeroexpo.online/ja/prod/isojet-equipements-182490.html",
+    "pass": 3
+   },
+   {
+    "quote": "Resin injection and infusion machines - ISOJET Équipements — With more than 30 years’ experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy …).",
+    "url": "https://www.isojet.com/en/homepage/",
+    "pass": 3
+   },
+   {
+    "quote": "About us - ISOJET Équipements — With more than 30 years’ experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy …).",
+    "url": "https://www.isojet.com/en/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "NCC HT RTM Case Study - iSpecc Limited — iSpecc with ISOJET Equipements and Compose, have supplied the UK National Composites Centre (NCC) with innovative high-temperature resin transfer moulding injection equipment.",
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements Revenue, Funding & Valuation — With more than 30 years' experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy ...).",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Isojet Équipement 2026 Company Profile: Valuation, Funding ...ISOJET Equipements - Crunchbase Company Profile & FundingISOJET Equipements: Contact Details and Business ProfileISOJET - Injection & Infusion machine- 1K & 2K InformationIsojet Equipements - Overview, News & Similar companies ...Société ISOJET EQUIPEMENTS : Chiffre d'affaires, statuts ... — Information on valuation, funding, acquisitio",
+    "url": "https://pitchbook.com/profiles/company/98771-68",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements - Crunchbase Company Profile & FundingISOJET Equipements: Contact Details and Business ProfileISOJET - Injection & Infusion machine- 1K & 2K InformationIsojet Equipements - Overview, News & Similar companies ...Société ISOJET EQUIPEMENTS : Chiffre d'affaires, statuts ... — ISOJET Equipements distributes reinforced and resin materials, mold releases, and other composite products.",
+    "url": "https://www.crunchbase.com/organization/isojet-equipements",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements: Contact Details and Business Profile — ISOJET Equipements is a Machinery Manufacturing, Manufacturing General, and RTM injection company_reader located in Corbas, Auvergne-Rhone-Alpes with $6 million in revenue and 15 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/isojet-equipements-profile_b453576ffc812042",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Techni Modul Eng (@TechniModulEng) / Posts / X May 9, 2016 · At INNOTOOL 4.0, a consortium formed by TECHNI-MODUL ENGINEERING, the coordinator, and ISOJET EQUIPEMENTS will look to develop advanced tooling and injection system for composite manufacturing.",
+    "url": "https://x.com/technimoduleng",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ISOJET Equipements - LinkedIn With more than 30 years' experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in...",
+    "url": "https://www.linkedin.com/company/isojet-equipements",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements’ Post - LinkedIn Clap de fin imminent pour le salon JEC World 2026 à Paris ! Ces derniers jours au JEC World ont été particulièrement intenses pour les équipes d'ISOJET.",
+    "url": "https://www.linkedin.com/posts/isojet-equipements_jecworld-composites-innovation-activity-7437827950936219649-Xz00",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements on LinkedIn: Toute l'équipe d ISOJET ... Toute l'équipe d ISOJET Equipements vous souhaite de bonnes fêtes de fin d'année et remercie le père Noël🎅 pour sa visite surprise d hier soir.",
+    "url": "https://in.linkedin.com/posts/isojet-equipements_toute-léquipe-d-isojet-equipements-vous-activity-7011970264804515840-QbIi",
+    "pass": 3
+   },
+   {
+    "quote": "#camx2023 | ISOJET Equipements - LinkedIn The ISOJET Equipements ' team composed with Henri pierre Hiblot , Zouhair Ajjour and John Melilli will be delighted to welcome you to our booth M49 to show you our 2K and 1K machines for...",
+    "url": "https://www.linkedin.com/posts/isojet-equipements_camx2023-activity-7125127059038728192-VXW4",
+    "pass": 3
+   },
+   {
+    "quote": "ISOJET Equipements - 领英 With more than 30 years' experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in...",
+    "url": "https://cn.linkedin.com/company/isojet-equipements",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.isojet.com/en/homepage/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/isojet-equipments-55244.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pdf.nauticexpo.com/ja/pdf/isojet-equipements-64159.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aeroexpo.online/ja/prod/isojet-equipements/product-182490-32176.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/isojet-equipements",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aeroexpo.online/ja/prod/isojet-equipements-182490.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.directindustry.com/prod/isojet-equipments-55244.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/isojet-equipements-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/98771-68",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/isojet-equipements",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/isojet-equipements-profile_b453576ffc812042",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/technimoduleng",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/isojet-equipements",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/isojet-equipements_jecworld-composites-innovation-activity-7437827950936219649-Xz00",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/posts/isojet-equipements_toute-léquipe-d-isojet-equipements-vous-activity-7011970264804515840-QbIi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/isojet-equipements_camx2023-activity-7125127059038728192-VXW4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/isojet-equipements",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ISOJET EQUIPEMENTS",
+   "results": [
+    "https://www.isojet.com/en/homepage/",
+    "https://www.isojet.com/",
+    "https://matdatabase.com/suppliers/isojet-equipements/",
+    "https://www.linkedin.com/company/isojet-equipements",
+    "https://www.directindustry.com/prod/isojet-equipments-55244.html",
+    "https://www.youtube.com/channel/UCgIMKZu7xOwCc0TZNetTrhA",
+    "https://www.societe.com/societe/isojet-equipements-385023734.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS 日本 導入",
+   "results": [
+    "https://www.isojet.com/en/homepage/",
+    "https://pdf.directindustry.com/ja/pdf/isojet-equipments-55244.html",
+    "https://pdf.nauticexpo.com/ja/pdf/isojet-equipements-64159.html",
+    "https://www.aeroexpo.online/ja/prod/isojet-equipements/product-182490-32176.html",
+    "https://www.nauticexpo.com/ja/prod/isojet-equipements-64159.html",
+    "https://www.aeroexpo.online/ja/prod/isojet-equipements-182490.html",
+    "https://www.isojet.com/en/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.isojet.com/en/about-us/",
+    "https://www.linkedin.com/company/isojet-equipements",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.isojet.com/en/homepage/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.airbnb.com/ja/countrymanager"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS Japan",
+   "results": [
+    "https://www.isojet.com/en/?Itemid=107&appli=2&option=com_isojet_machines&search=1&view=machines",
+    "https://www.isojet.com/en/homepage/",
+    "https://www.aeroexpo.online/ja/prod/isojet-equipements-182490.html",
+    "https://www.directindustry.com/prod/isojet-equipments-55244.html",
+    "https://www.aeroexpo.online/ja/prod/isojet-equipements/product-182490-32176.html",
+    "https://pdf.directindustry.com/ja/pdf/isojet-equipments-55244.html",
+    "https://pdf.nauticexpo.com/ja/pdf/isojet-equipements-64159.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS manufacturing customer case study",
+   "results": [
+    "https://www.isojet.com/en/homepage/",
+    "https://www.isojet.com/",
+    "https://www.isojet.com/en/about-us/",
+    "https://ispecc.com/case-studies/ncc-ht-rtm-case-study/",
+    "https://www.isojet.com/en/machines/",
+    "https://ispecc.com/case-studies/",
+    "https://www.isojet.com/en/news/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.seoreseller.com/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.canva.com/partners/reseller/",
+    "https://www.fortinet.com/partners/partner-program/become-a-fortinet-partner"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/isojet-equipements-revenue",
+    "https://pitchbook.com/profiles/company/98771-68",
+    "https://www.crunchbase.com/organization/isojet-equipements",
+    "https://rocketreach.co/isojet-equipements-profile_b453576ffc812042",
+    "https://rocketreach.co/isojet-injection-infusion-machine-1k-2k-profile_b453576ffc812042",
+    "https://www.zoominfo.com/c/isojet-equipements/346393110",
+    "https://www.pappers.fr/entreprise/isojet-equipements-385023734"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ISOJET EQUIPEMENTS",
+   "results": [
+    "https://note.com/tag/生徒会",
+    "https://note.com/dashboard",
+    "https://note.com/brave_raven4464",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/calm_borage76/n/nc5f8e3edb9f7",
+    "https://note.com/cccvvv1/n/nd3d08f13d90e",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ISOJET EQUIPEMENTS",
+   "results": [
+    "https://x.com/",
+    "https://x.com/technimoduleng",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/jcohenap/status/2127488579702288423",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/Reuters/status/2127297828753977615",
+    "https://x.com/tokkianami"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ISOJET EQUIPEMENTS",
+   "results": [
+    "https://www.linkedin.com/company/isojet-equipements",
+    "https://www.linkedin.com/posts/isojet-equipements_jecworld-composites-innovation-activity-7437827950936219649-Xz00",
+    "https://in.linkedin.com/posts/isojet-equipements_toute-léquipe-d-isojet-equipements-vous-activity-7011970264804515840-QbIi",
+    "https://fr.linkedin.com/posts/isojet-equipements_isojet-europeanrotors-composites-activity-7533486418904674304-NeiV",
+    "https://fr.linkedin.com/in/pascal-julien-8a2585169",
+    "https://in.linkedin.com/posts/isojet-equipements_tradefair-activity-6987668378110832640-WcBh",
+    "https://de.linkedin.com/posts/isojet-equipements_jecworld2023-jecworld-composite-activity-7047184779053522944-7kAg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ISOJET EQUIPEMENTS",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS note 社長",
+   "results": [
+    "https://www.isojet.com/en/about-us/",
+    "https://www.isojet.com/en/homepage/",
+    "https://rocketreach.co/isojet-equipements-management_b453576ffc812042",
+    "https://www.crunchbase.com/person/henri-pierre-hiblot",
+    "https://www.linkedin.com/company/isojet-equipements",
+    "https://fr.linkedin.com/in/henri-pierre-hiblot-63a42041",
+    "https://matdatabase.com/suppliers/isojet-equipements/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ISOJET EQUIPEMENTS X 投稿",
+   "results": [
+    "https://www.isojet.com/en/homepage/",
+    "https://www.isojet.com/",
+    "https://www.linkedin.com/posts/isojet-equipements_camx2023-activity-7125127059038728192-VXW4",
+    "https://cn.linkedin.com/company/isojet-equipements",
+    "https://pdf.directindustry.com/ja/pdf/isojet-equipments-55244.html",
+    "https://www.youtube.com/@isojetequipements3472",
+    "https://www.linkedin.com/posts/isojet-equipements_here-we-are-in-san-diego-california-the-activity-7239358258128318465-QnRn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）"
+ }
+}

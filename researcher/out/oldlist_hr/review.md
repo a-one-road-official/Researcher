@@ -3297,6 +3297,12 @@
 - 「Expanded collaboration establishes Mitsubishi Chemical as a primary U.S. supplier of specialty carbon fiber materials, with technical and R&D support from its Japanese operations.」（https://www.compositesworld.com/products/ilium-composites-launches-industrial-grade-amplify-surface-veil）
 - 「as a wholly owned subsidiary of BFG International」（https://www.bfginternational.com/about-us/ilium-composites）
 
+## KUKDO（http://www.kukdo.com/）
+- 「日本映画学校（現日本映画大学）を卒業後、フリーランスのカメラアシスタントを務め、」（https://note.com/fromopuesto/n/n7ad60eb92145）
+- 「『coso』には、日本語を話せるスタッフもいます！」（https://note.com/fromopuesto/n/n7ad60eb92145）
+- 「Affordable Japanese-style chain → ④ Toyoko Inn Seoul Dongdaemun No.2 (from 11,552 yen)」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en）
+- 「Kukdo Chemicalは26日、子会社のKukdo InternationalがLG化学の忠南・大山にあるBPAの生産・販売事業一切と運営に必要な資産などを譲り受けることを決定したと公示した」（https://biz.chosun.com/jp/jp-industry/2026/10/26/GDLRFSUHZ5D4HPFIK4XKS5NPFY/）
+
 ## LANGZAUNER（https://langzauner.at/）
 - 「Langzauner 産業サービス | Machineryline 日本」（https://machineryline.jp/-/industrial-services/Langzauner--c3724tm12687）
 
@@ -3788,6 +3794,9 @@
 - 「Start OEM for KIRA（Japan）」（http://ffg-dmc.com/eng/company/history.html）
 - 「Start OEM for KIRIU（Japan）」（http://ffg-dmc.com/eng/company/history.html）
 
+## GDS Präzisionszerspanungs GmbH（https://gds-germany.com/）
+- 「Saitama-Ken, Japan」（https://gds-germany.com/kontakt/handelspartner/）
+
 ## GREENLEAF CORPORATION（https://greenleafcorporation.com/）
 - 「6728033 — Japan」（https://www.greenleafcorporation.com/intellectual-property.php）
 
@@ -3809,6 +3818,9 @@
 - 「アジア太平洋地域では、中国、日本、韓国の製造業を中心に、多軸加工機や旋盤向けのCNC主軸が需要を牽引しており、Luoyang ZYS や Guangzhou Haozhi Industrial などの企業が市場を支えている」（https://note.com/yhresearch_news/n/nc7961fb5c59c）
 - 「TEL：050-5840-2692（日本）；0081-5058402692（グローバル）」（https://note.com/yhresearch_news/n/nc7961fb5c59c）
 - 「First spindle enterprise listed on the market」（https://haozhispindle.com/）
+
+## GURUTZPE（https://gurutzpe.com/）
+- 「スペインからのGurutzpe SUPER-A 金属用旋盤販売用 Barcelona, JJ51797 - Machineryline 日本」（https://machineryline.jp/-/sale/metal-lathes/Gurutzpe/SUPER-A--26073116493189279200）
 
 ## HAN SONG（https://official.website.test.hansonggroup.com/）
 - 「・Song Kang Japan Official Site: "My Demon" appearance information」（https://note.com/kpop_sonosaki/n/n3e5741b2d18d?hl=en）
@@ -3938,6 +3950,10 @@
 - 「Registered by IHI Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
 - 「Registered KUBOTA Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
 
+## SHOWA TOOL（）
+- 「Our products are being used widely not only in Japan but also overseas such as Europe, Asia, Oceania.」（https://www.showatool.com/english/）
+- 「We will continue to respond to the severe movement of the Japanese machinery industry, which is at the forefront of the world, and will work on tool development that satisfies you.」（https://www.showatool.com/english/）
+
 ## SICHUAN RONGGE PRECISION TOOLS CO., LTD（https://www.ronggeprecisiontools.com/）
 - 「Established in November 2025, Sichuan Rongge CNC Cutting Tools Manufacturing Factory is backed by over 20 years of OEM manufacturing experience in the CNC cutting tool industry. Our team has served leading brands in Japan, South Korea, Europe, and the United States.」（https://www.ronggeprecisiontools.com/about/）
 - 「automated production lines, we are a long-term OEM partner fortop-tier brands from Japan, South Korea, Europe, and the UnitedStates.」（https://www.maktekfuari.com/en/product-detail/brand/sichuan-rongge-precision-tools-co-ltd）
@@ -3945,6 +3961,10 @@
 ## SILMAX（https://www.silmax.it/）
 - 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
+
+## Sodick Europe Ltd.（https://sodick.eu/）
+- 「Japanese engineering. European expertise. A shared commitment to advancing manufacturing.」（https://sodick.eu/about-sodick）
+- 「About Sodick Europe | Japanese engineering & European support」（https://sodick.eu/about-sodick）
 
 ## SUNMASTER（https://www.sunmasterinc.com/）
 - 「Toffy Sunmaster Instant UV Protector Parasol and Umbrella | Japan Trend Shop」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
@@ -3982,6 +4002,10 @@
 - 「日本では無名であっても、なかなかいい製品を作っているのです」（https://weekly.ascii.jp/elem/000/001/543/1543560/）
 - 「いつの日か日本で「ゾポの新製品買った？」なんて声が聞かれる日がくるようになるかもしれません」（https://weekly.ascii.jp/elem/000/001/543/1543560/）
 - 「上海ZOPO智能設備有限公司は、ZOPO智能設備有限公司（1928年設立の上海第七工作機械廠を前身とする）の子会社です」（https://www.shanghaizopo.com/ja/about-us/）
+
+## 長崎県金属工業協同組合（）
+- 「求職活動を公的にサポートしてくれる窓口として、正規雇用、パート、契約社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/4310005004291）
+- 「長崎県金属工業協同組合 is a cooperative with its head office in Isahaya, Nagasaki Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/4310005004291）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

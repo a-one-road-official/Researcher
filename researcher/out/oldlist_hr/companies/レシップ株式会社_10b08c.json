@@ -1,0 +1,1264 @@
+{
+ "name": "レシップ株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T04:05:31.005678+00:00",
+ "official_url": "https://www.lecip.co.jp/",
+ "identified_by": "search:ddgs:google:レシップ",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "〒501-0401 岐阜県本巣市上保1260番地の2",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "〒501-0401 岐阜県本巣市上保1260番地の2",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：2010年10月1日（※） ※2010年10月1日、旧レシップ株式会社は、会社分割による純粋持株会社体制への移行に伴い、レシップホールディングス株式会社に商号を変更し、\n               レシップ株式会社を新たに設立しました。 ※2011年4月1日、新設分割により、レシップエンジニアリング株式会社を新たに設立しました。",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：2010年10月1日（※） ※2010年10月1日、旧レシップ株式会社は、会社分割による純粋持株会社体制への移行に伴い、レシップホールディングス株式会社に商号を変更し、\n               レシップ株式会社を新たに設立しました。 ※2011年4月1日、新設分割により、レシップエンジニアリング株式会社を新たに設立しました。",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "509人（2026年3月末日現在）",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "509人（2026年3月末日現在）",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "レシップ株式会社｜企業情報TOP｜会社概要",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社（LECIP CORPORATION）",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "※2010年10月1日、旧レシップ株式会社は、会社分割による純粋持株会社体制への移行に伴い、レシップホールディングス株式会社に商号を変更し、",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "※2011年4月1日、新設分割により、レシップエンジニアリング株式会社を新たに設立しました",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "9,800万円 [レシップホールディングス株式会社100％出資子会社]",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社｜企業情報TOP｜基本方針",
+    "url": "https://www.lecip.co.jp/lecip/company/company_07.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都豊島区東池袋1丁目17番8号NBF池袋シティビル4階",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京第1開発センター",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都豊島区東池袋3-13-2MUPRE東池袋2階",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京第2開発センター",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都豊島区東池袋3-13-2MUPRE東池袋3階",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップエンジニアリング株式会社にて承ります",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社｜企業情報｜レシップグループ",
+    "url": "https://www.lecip.co.jp/lecip/company/company_03.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社｜企業情報｜アクセスマップ",
+    "url": "https://www.lecip.co.jp/lecip/company/company_04.html",
+    "pass": 1
+   },
+   {
+    "quote": "〒170-0013 東京都豊島区東池袋1丁目17番8号NBF池袋シティビル４階",
+    "url": "https://www.lecip.co.jp/lecip/company/company_04.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京メトロ丸の内線、有楽町線、副都心線 池袋駅（東口）より徒歩3分",
+    "url": "https://www.lecip.co.jp/lecip/company/company_04.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社｜企業情報TOP｜ISO認証",
+    "url": "https://www.lecip.co.jp/lecip/company/company_06.html",
+    "pass": 1
+   },
+   {
+    "quote": "本社事業場（レシップホールディングス株式会社、レシップ株式会社、レシップエンジニアリング株式会社、レシップ電子株式会社）、",
+    "url": "https://www.lecip.co.jp/lecip/company/company_06.html",
+    "pass": 1
+   },
+   {
+    "quote": "札幌営業所、仙台営業所、東京営業所、中部営業所、金沢営業所、大阪営業所、広島営業所、福岡営業所、レシップ東京第1開発センター、レシップ東京第２開発センター",
+    "url": "https://www.lecip.co.jp/lecip/company/company_06.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社、レシップエンジニアリング株式会社 （岐阜県本巣市上保1260番地の2）",
+    "url": "https://www.lecip.co.jp/lecip/company/company_06.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社開発本部、ビジネス開発センター、製造本部、品質保証本部及びレシップエンジニアリング株式会社における輸送機器（バス・鉄道・自動車用電装機器）及び周辺機器に関するシステムのマーケティング・設計・開発・製造（第3工場）及びメンテナンス業務",
+    "url": "https://www.lecip.co.jp/lecip/company/company_06.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社｜企業情報TOP｜品質への取り組み",
+    "url": "https://www.lecip.co.jp/lecip/company/company_08.html",
+    "pass": 1
+   },
+   {
+    "quote": "NECA TR-28(日本電気制御機器工業会)",
+    "url": "https://www.lecip.co.jp/lecip/company/company_08.html",
+    "pass": 1
+   },
+   {
+    "quote": "JEM TR177(日本電機工業会)",
+    "url": "https://www.lecip.co.jp/lecip/company/company_08.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社｜HOME | お問い合わせ",
+    "url": "https://www.lecip.co.jp/inq/inq_lcp/inq.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社｜企業情報TOP｜会社概要",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "レシップ株式会社（LECIP CORPORATION）",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "※2010年10月1日、旧レシップ株式会社は、会社分割による純粋持株会社体制への移行に伴い、レシップホールディングス株式会社に商号を変更し、",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "※2011年4月1日、新設分割により、レシップエンジニアリング株式会社を新たに設立しました",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "9,800万円 [レシップホールディングス株式会社100％出資子会社]",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "LECIP HOLDINGS CORPORATION |レシップホールディングス株式会社｜HOME",
+    "url": "https://www.lecip.com/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "AWS 導入事例：レシップ株式会社 | AWS",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "バスや鉄道用の電装機器、産業用機械・自動車部品の製造販売を行うレシップ株式会社",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "路線バスやワンマン鉄道などの運賃収受システムで日本有数のシェアを誇ります",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "岐阜県本巣市に本社を構えるレシップ株式会社は、これらの電装品をはじめ、新幹線の照明、電動フォークリフト用バッテリー充電器など、産業用機械・自動車部品の製造販売を手がけています",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "親会社のレシップホールディングス株式会社では、2016 年から 2020 年の中期計画「Challenge Again 2020」における重点課題として、「MaaS の実現に向けた新しい価値の創造」を推進しています",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "そのため、よい人材に出会えるよう数年前から東京に開発センターを設置しました」と語るのは東京池袋の開発センターにオフィスがあるサーバ・プラットフォーム開発部 部長 佐野高信氏です",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "『QUICK RIDE』 は 2020 年冬には 1 日乗車券の取り扱いを開始、養老鉄道、東京ベイシティ交通などで採用されています",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ株式会社 サーバ・プラットフォーム開発部 部長",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "設立年月：1953 年 3 月（レシップホールディングス株式会社）",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "LECIP HOLDINGS CORPORATION |レシップホールディングス株式会社｜HOME",
+    "url": "https://www.lecip.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Many tourists from both inside and outside Japan visit the Wakasa Bay area in Fukui Prefecture. Since \"QUICK TRIP Ticket\" supports Japanese and English, customers from overseas can also purchase and use tickets with peace of mind. This will reduce the hassle of multilingual explanations and lead to the promotion of demand taxi usage.",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "観光DXソリューション QUICK TRIP 導入事例",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 1, 2025 (Saturday),レシップ株式会社 (LECIP CORPORATION) began offering mobile tickets that can be used for sightseeing taxis operating in Nachikatsuura Town, Wakayama Prefecture, utilizing the \"QUICK TRIP Ticket\" mobile ticketing system for tourism and events.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "○ Supports display in 7 languages (Japanese, English, Chinese (Simplified/Traditional), Korean, Vietnamese, Thai, and Indonesian). Designed to be friendly to inbound tourists.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "観光DXソリューション QUICK TRIP 導入事例",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "お客様の「困った」を「できた！」に変えた導入事例やインタビュー",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "割安株スクリーナー｜決算データで探す日本株",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "地方観光の最新トレンド！2024年（令和6年）観光庁データから見る日本の旅行トレンド：訪問者数と消費単価の都道府県別分析",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "改札とスマホ決済から考える、日本の交通インフラ株のゆるい見方",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】冬の美瑛をスマホ1つで満喫！大人気「青い池」ライトアップや絶景バスツアーに新チケットが登場",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】富士山静岡空港からスマホ1台で出発！新チケットで「手ぶら観光」を満喫しよう",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】ことでんバスの新チケットで香川・高松観光を遊び尽くそう！",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】スマホ片手にお得に岐阜を満喫！「楽しすぎるぞ 岐阜！割引特典キャンペーン」で周遊マップ＆クーポンの提供がスタート！",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】スマホ片手に下呂温泉で「はしご酒」温泉街のデジタル化をサポートするモバイルチケットの販売がスタート！",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】フェスの移動を、もっとスマートに",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】加賀温泉郷をスムーズに回遊！アプリ不要のWEBチケット「キャン・バス1日乗車券」販売開始",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】1,000円で身軽に！手荷物配送＋市電24時間乗車券のお得なセット券で熊本観光を快適に",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】屋島観光を、もっとスマートに",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "観光DXソリューション QUICK TRIP 導入事例",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "9,800万円 [レシップホールディングス株式会社100％出資子会社]",
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "9,800万円 [レシップホールディングス株式会社100％出資子会社]",
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "pass": 1
+   },
+   {
+    "quote": "In the past, using a taxi could be troublesome, such as searching for a taxi stand or arranging one by phone. By using \"QUICK TRIP Ticket,\" customers can easily purchase tickets for",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative is also a co-creation model demonstration operation project adopted as part of the 2025 \"Transportation Gap\" Resolution and Re-design Full-Scale Deployment Project implemented by the Ministry of Land, Infrastructure, Transport and Tourism.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "頭の片隅シリーズ：Moody'sによる米国債格下げの影響やIPO銘柄の通信簿など",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "東京都豊島区東池袋3-13-2MUPRE東池袋2階",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "東京都豊島区東池袋3-13-2MUPRE東池袋3階",
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "pass": 1
+   },
+   {
+    "quote": "1.エミッション(発生ノイズ測定)【VCCIなどとCISPR25のコンパチ測定可能】",
+    "url": "https://www.lecip.co.jp/lecip/company/company_08.html",
+    "pass": 1
+   },
+   {
+    "quote": "CISPR25 Ed.3.0 CLASS 5の限度値 －6dB以下",
+    "url": "https://www.lecip.co.jp/lecip/company/company_08.html",
+    "pass": 1
+   },
+   {
+    "quote": "CISPR 11,13,14,15,22,25,32, IEC 61000-6-3, IEC 61000-6-4, FCC Part15, FCC part18, ECE R10 R4/R5, ISO 11452-2, ISO 11452-4, IEC 61000-4-3, IEC 61000-4-6",
+    "url": "https://www.lecip.co.jp/lecip/company/company_08.html",
+    "pass": 1
+   },
+   {
+    "quote": "[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket｜ レシップ 観光DX",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Starting Monday, August 4, 2025, LECIP Corporation has begun handling tourist demand taxis operating between Obama City and Oi Town in Fukui Prefecture, utilizing the mobile ticket system for tourism and events,",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Making sightseeing in the Wakasa Bay area of Fukui Prefecture more convenient",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "pre-booked tourist taxis",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Promoting regional consumption with digital coupons",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The tickets sold this time come with digital coupons. This is expected to build a mechanism that promotes shopping and dining at local stores in conjunction with taxi use, and enhances regional mobility alongside the sightseeing experience. As a result, we believe we can contribute to maximizing the economic ripple effect on the region.",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many tourists from both inside and outside Japan visit the Wakasa Bay area in Fukui Prefecture. Since \"QUICK TRIP Ticket\" supports Japanese and English, customers from overseas can also purchase and use tickets with peace of mind. This will reduce the hassle of multilingual explanations and lead to the promotion of demand taxi usage.",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "About the tickets provided",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We hope that this case study will serve as a reference for other regional transportation operators and tourist facilities regarding new forms of digital-based mobility services and improving user satisfaction.",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.lecip.co.jp/lecip/products/product_tourism_top.html",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "On November 1, 2025 (Saturday),レシップ株式会社 (LECIP CORPORATION) began offering mobile tickets that can be used for sightseeing taxis operating in Nachikatsuura Town, Wakayama Prefecture, utilizing the \"QUICK TRIP Ticket\" mobile ticketing system for tourism and events.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This initiative is also a co-creation model demonstration operation project adopted as part of the 2025 \"Transportation Gap\" Resolution and Re-design Full-Scale Deployment Project implemented by the Ministry of Land, Infrastructure, Transport and Tourism.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "○ Users of each course can receive store visit benefits at partner facilities within Nachikatsuura Town. This maximizes the economic ripple effect on the region and leads to the revitalization of the local community.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Analyze needs to improve services",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "○ We will analyze user needs from surveys conducted at the time of ticket purchase and use them for future service improvements and the planning of tourism policies.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Price: 500 yen one-way for each course (per person / tax included / capacity up to 4 people)",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "○ We provide a web app dedicated to each operator and area. There is no need for troublesome downloads.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "LECIP will continue to collaborate with travel agencies and local transport operators to provide a digital infrastructure that supports the development of travel environments in tourist destinations, contributing to the improvement of tourist transport convenience and the revitalization of local economies.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "1 Yishun Industrial Street 1, #05-09 A'Posh Bizhub, Singapore 768160",
+    "url": "https://www.lecip.co.jp/lecip/company/company_03.html",
+    "pass": 1
+   },
+   {
+    "quote": "[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket｜ レシップ 観光DX",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "We hope that this case study will serve as a reference for other regional transportation operators and tourist facilities regarding new forms of digital-based mobility services and improving user satisfaction.",
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Go straight to the World Heritage site \"Nachi Falls\" with your smartphone! \"QUICK TRIP Ticket\" makes sightseeing in Nachikatsuura even more convenient!｜ レシップ 観光DX",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Go straight to the World Heritage site \"Nachi Falls\" with your smartphone! \"QUICK TRIP Ticket\" makes sightseeing in Nachikatsuura even more convenient!",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "LECIP will continue to collaborate with travel agencies and local transport operators to provide a digital infrastructure that supports the development of travel environments in tourist destinations, contributing to the improvement of tourist transport convenience and the revitalization of local economies.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "レシップ - Wikipedia — ICカード 導入を機に 小田原機器 製の運賃箱からレシップ製の運賃箱へ乗り換える事業者も多く、 EG1CARD（後のナイスパス） を導入した 遠州鉄道 、 nimoca を導入した 西鉄バス を始め、 PASMO や manaca を導入した多くの事業者もそうである。",
+    "url": "https://ja.wikipedia.org/wiki/レシップ",
+    "pass": 3
+   },
+   {
+    "quote": "LECIP - レシップ株式会社｜HOME — 2026年11月4日 レシップ、バス事業者向けソリューションブランド「MoveLe」を本格展開 2026年10月20日 モバイルチケットシステム「QUICK TRIP Ticket」および観光周遊マップ「QUICK TRIP Map」を活用！ 富士山静岡空港発「手ぶら観光」モバイル3点セット券の販売を開始",
+    "url": "https://www.lecip.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "LECIP HOLDINGS CORPORATION |レシップホールディングス株式会社｜HOM... — 2026年11月4日 レシップ、バス事業者向けソリューションブランド「MoveLe」を本格展開 2026年10月20日 モバイルチケットシステム「QUICK TRIP Ticket」および観光周遊マップ「QUICK TRIP Map」を活用！ 富士山静岡空港発「手ぶら観光」モバイル3点セット券の販売を開始",
+    "url": "https://www.lecip.com/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "AWS 導入事例：レシップ株式会社 — 事業者から、紙のチケット販売にかかる人件費や材料費、制作費などのコストもヒアリングし、ビジネスを設計しました。 そして、サービス開始に向けた事業者側のポータルサイトにおいても営業担当の協力を得て、設計・導入につなげていきました。",
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "pass": 3
+   },
+   {
+    "quote": "レシップエンジニアリング株式会社 - LECIP — 導入支援・実績 当社は、バスの運行に必要なあらゆる電装機器の取付・修理・保守等を行ってまりました。 これまで培ってきた技術を生かし、他業種でもサービス提供いたします。",
+    "url": "https://www.lecip.co.jp/leg/",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ - Wikipedia — レシップ ... レシップ株式会社 （英: Lecip Corporation）は、日本の産業向け電装品製造会社。 レシップホールディングス株式会社の完全子会社。 本社は 岐阜県 本巣市。",
+    "url": "https://ja.wikipedia.org/wiki/レシップ",
+    "pass": 3
+   },
+   {
+    "quote": "LECIP HOLDINGS CORPORATION |レシップホールディングス株式会社｜HOM... — 2026年11月4日 レシップ、バス事業者向けソリューションブランド「MoveLe」を本格展開 2026年10月20日 モバイルチケットシステム「QUICK TRIP Ticket」および観光周遊マップ「QUICK TRIP Map」を活用！ 富士山静岡空港発「手ぶら観光」モバイル3点セット券の販売を開始",
+    "url": "https://www.lecip.com/",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ株式会社｜企業情報TOP - LECIP — レシップグループ 国内・海外のグループ会社をご紹介します。 アクセスマップ 交通アクセスをご紹介いたします。 資材調達 新規購入先の開拓を積極的に展開しております。 メーカー・商社を問わずお気軽にお問い合わせ下さい。 ISO認証",
+    "url": "https://www.lecip.co.jp/lecip/company/company_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "レシップホールディングス株式会社｜企業情報TOP — 企業情報 トップメッセージ レシップグループは、1948年の創業以来、時代の変化やさまざまなニーズに応えながら、お客様にご満足いただける製品づくりに努めてまいりました。",
+    "url": "https://www.lecip.com/company/company_top.html",
+    "pass": 3
+   },
+   {
+    "quote": "[Case Study] Go straight to the World Heritage site \"Nachi ... — Nov 28, 2025 · On November 1, 2025 (Saturday),レシップ株式会社 (LECIP CORPORATION) began offering mobile tickets that can be used for sightseeing taxis operating in Nachikatsuura Town, Wakayama Prefecture, utilizing the \"QUICK TRIP Ticket\" mobile ticketing system for tourism and events.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ電子株式会社 - LECIP — レシップ電子ニュース Vol.13 2024年4月4日 レシップ電子ニュース Vol.12 を更新しました。 2024年2月6日 レシップ電子、新工場を建設 2023年2月21日 レシップ電子ニュース Vol.11 を更新しました。 2022年10月1日 レシップ電子ニュース Vol.10 を更新しました。",
+    "url": "https://www.lecip.co.jp/denshi/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "LECIP will continue to collaborate with travel agencies and local transport operators to provide a digital infrastructure that supports the development of travel environments in tourist destinations, contributing to the improvement of tourist transport convenience and the revitalization of local economies.",
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【潜入レポ】 なぜ「レシップ」が？運賃箱メーカーとバス会社が組んだ... Dec 22, 2025 · 私たちレシップは機器メーカーですが、単に機械を作っているわけではありません。 その機械の先にある、「バスに乗る楽しさ」や「快適な移動」を支えているんだと、ファンの皆様の笑顔から改めて教えていただきました。",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ 観光DX 公式note、はじめます。 Jun 22, 2025 · 皆さん、はじめまして！ この度、レシップは「観光DX」をテーマにした公式noteを開設しました。 レシップって、どんな会社？ 私たちレシップは、1953年の創業以来、主にバスや鉄道といった公共交通機関向けのソリューション開発に70年近く携わってきまし ...",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "レシップホールディングス（7213）最新株価・配当情報と今後の見通し ... レシップホールディングス（7213）の最新株価、配当情報、業績動向を徹底解説！ 今後の見通しや投資のポイントを専門家視点でわかりやすく紹介。 初心者から上級者まで役立つnoteの記事が満載！",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ 観光DX｜note レシップ 観光DX 公式note、はじめます。 【観光DXのネタ帳💡】「リピーターを呼べば地方に来る」の罠。 ～観光庁データで判明した「国別ターゲット設計」の最適解 ～ 【導入事例】冬の美瑛をスマホ1つで満喫！",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【潜入レポ】 なぜ「レシップ」が？運賃箱メーカーとバス会社が組んだら、濃すぎるツアーが爆誕した話。｜ レシップ 観光DX",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "【潜入レポ】 なぜ「レシップ」が？運賃箱メーカーとバス会社が組んだら、濃すぎるツアーが爆誕した話。",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "先日、2025年12月13日。 山梨交通様とレシップによる初のコラボ、「？？？×レシップ」という謎の告知から始まり 、ついにその全貌が明らかになった今回のツアー。",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "「山梨交通×レシップ バスファン向けツアー ～1005でGO！～」",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "当日は、私たちの予想を遥かに超える盛り上がりとなりました。 バスファンの皆様と共に過ごした、熱気あふれる1日の様子をレポートします！",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "スタートは甲府駅から！特別な「1005号車」がお出迎え",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "9:30、甲府駅南口。 今回の主役である山梨交通「B489号車（いすゞ・エルガ)」、通称「1005」が登場！ 往年のファンにはたまらないこの車両に乗り込み、期待に胸を膨らませてツアーがスタートしました。",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "午前中は、山梨交通様が管理する温泉施設の樹園へ。ここでは普段のバス旅では絶対に体験できない「レシップ」ならではの企画を実施しました。",
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ 観光DX 公式note、はじめます。｜ レシップ 観光DX",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ 観光DX 公式note、はじめます。",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "この度、レシップは「観光DX」をテーマにした公式noteを開設しました。",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "私たちレシップは、1953年の創業以来、主に",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "バスや鉄道といった公共交通機関向けのソリューション開発",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "に70年近く携わってきました。運賃箱や表示器、車両情報システムなど、皆さんの日常の移動を支える様々な機器やシステムを提供し、安全で快適な公共交通の実現に貢献しています。",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "長年培ってきた技術とノウハウは、日々の暮らしに密着した課題解決から生まれました。私たちは、常に現場の声に耳を傾け、変化するニーズに応えることで、信頼を築いてきたと自負しています。",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "公共交通の世界で培った私たちの知見は、実は「観光」の分野にも大きな貢献ができると考えています。",
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "pass": 3
+   },
+   {
+    "quote": "レシップホールディングス（7213）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "注釈: 26/11 第2四半期の決算発表、26/8 第1四半期の決算発表",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "なぜ今レシップホールディングス（7213）なのか。バスと電車の「行先表示器」に眠る買い替え特需",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "定点観測レポート｜レシップホールディングス（7213）（📈 高値圏の銘柄を公開数字で点検）",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "特需剥落後のレシップHD（7213）、AIが財務5年・シグナル推移・3つのリスクを数値で検証した結果",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "【AI分析】レシップＨＤ(7213) 決算分析 - SmartIR",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "【増配の本質】レシップHDは“ただの配当修正”ではない｜投資家が見逃している3つのシグナル",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "新紙幣特需が剥がれても、会社は終わっていない。レシップホールディングス（7213）は“反動減で沈む銘柄”ではなく、北米AFCとEMSで次を作る再評価候補だ",
+    "url": "https://money.note.com/companies/7213",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ 観光DX 公式note、はじめます。",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【観光DXのネタ帳💡】季節波動を攻略せよ！2026年データで見えた「冬・春・夏に狙うべき海外市場」の法則",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【観光DXのネタ帳💡】「リピーターを呼べば地方に来る」の罠。～観光庁データで判明した「国別ターゲット設計」の最適解 ～",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【導入事例】冬の美瑛をスマホ1つで満喫！大人気「青い池」ライトアップや絶景バスツアーに新チケットが登場",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【観光DXのネタ帳💡】日帰り客の「1割」が泊まるだけでいい ～地方観光を劇的に変える滞在設計～",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【観光DXのネタ帳💡】データで見る訪日外国人観光客の本音",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   },
+   {
+    "quote": "【観光DXのネタ帳💡】旅先の「ちょっと買いたい」を止めない。～ブラウザ完結型チケットが現場を救う理由～",
+    "url": "https://note.com/lecip",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "レシップ【公式】 (@lecipjp) / X レシップグループの公式アカウントです。 主に乗り物（バス・鉄道）に関する製品・システムをつくっています。 みなさんにお届けしたい内容をゆるくつぶやきます。 ※個別の質問・お問い合わせは、弊社ホームページまでお願いします。",
+    "url": "https://x.com/lecipjp",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ【公式】 on X: \"「JR東日本トレインシミュレータ 八高線DLC... 「JR東日本トレインシミュレータ 八高線DLC」に、レシップの自動音声音源を提供しました！ JR東日本の運転士も訓練で使用する業務用シミュレータを活用した、リアルな運転体験ができます。 限りなく本物に近いこだわりを、ご家庭でぜひお楽しみください。",
+    "url": "https://x.com/lecipjp/status/2056533986873364866",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ【公式】 on X: \"万代シテイバスまつり2026にレシップが参戦 ... 万代シテイバスまつり2026にレシップが参戦🚍🌈 当日限定デザインの来場記念整理券をゲットしよう！ ！ 一同、ご来場お待ちしております。 日時：10月24日 (土)10：00～15：30 niigata-kotsu.co.jp/~noriai/news/i…",
+    "url": "https://x.com/lecipjp/status/2103031694290788545",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ【公式】 on X: \"レシップでは国内向けだけでなく、海外向け... レシップでは国内向けだけでなく、海外向け運賃箱もつくっています。 こちらはアメリカで使われている運賃箱です。 アメリカの路線バスは距離に関わらず均一料金で、お釣りが出ない＆両替機能がないのが一般的。 ステンレス製で頑丈かつシンプルです。",
+    "url": "https://x.com/lecipjp/status/1404987219706671109",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "レシップ（株） | LinkedIn レシップ（株） トラック輸送 本巣市、岐阜県 13人のフォロワー",
+    "url": "https://jp.linkedin.com/company/レシップ（株）",
+    "pass": 3
+   },
+   {
+    "quote": "レシップホールディングス（株） | LinkedIn レシップホールディングス（株） 自動車製造業 本巣市、岐阜県 7人のフォロワー 概要 ウェブサイト http://www.lecip.co.jp/hd/ レシップホールディングス（株）の外部リンク",
+    "url": "https://jp.linkedin.com/company/レシップホールディングス（株）",
+    "pass": 3
+   },
+   {
+    "quote": "0 レシップ株式会社 Yusuke Okumura jobs in United States Today's top 0 レシップ株式会社 Yusuke Okumura jobs in United States. Leverage your professional network, and get hired. New レシップ株式会社 Yusuke Okumura jobs added daily.",
+    "url": "https://www.linkedin.com/jobs/レシップ株式会社-yusuke-okumura-jobs",
+    "pass": 3
+   },
+   {
+    "quote": "杉本眞ー淡青会 杉本 眞 - レシップホールディングス (株) - 代表取締...レシップHD：役員一覧 | 社長・取締役の合計7名レシップ HD（7213）の役員一覧 - 杉本眞 | IRBANK経営チーム｜note株式会社レシップHDの歴代社長 - the-shashi.com杉本眞 - レシップホールディングス株式会社 (2022年3月期) 役員の略... レシップホールディングス (株) - 代表取締役社長 · 職歴: レシップホールディングス (株) · 場所: 岐阜 · LinkedInのつながり5人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで杉本眞ー淡青会 杉本 眞さんのプロフィールを閲覧しましょう。 Nov 1, 2026 · 杉本眞 代表取締役社長 1975年4月 丸紅㈱入社 1989年11月 レシップホールディングス入社 1990年",
+    "url": "https://jp.linkedin.com/in/杉本-眞-杉本眞ー淡青会-448532a2",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "レシップ 観光DX - Facebook レシップ株式会社は、2025年8月1日（金）から、観光 ・イベント向けモバイルチケットシステム「QUICK TRIP Ticket」を活用し、美しい石垣島に寄港するクルーズ船 の乗客向けバスチケットの取り扱いを開始しました。",
+    "url": "https://www.facebook.com/lecipkankodx/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ルーシップ | Chiyoda-ku Tokyo - FacebookFacebook - log in or sign upレシップ株式会社 - FacebookReship A-RE | Saga-shi Saga - FacebookL'ÉCHOPPE｜レショップ - FacebookLӓ-ppisch (レピッシュ) - Facebook Sep 24, 2025 · 株式会社ルーシップ, Chiyoda. 228 likes · 1 was here. 採用エントリーお問い合わせはこちらから https://linktr.ee/rootship Create an account or log into Facebook. Connect with friends, family and other people you know. Share photos and vi",
+    "url": "https://www.facebook.com/Rootship.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "レシップ株式会社 - Facebook レシップ株式会社",
+    "url": "https://www.facebook.com/レシップ株式会社-114911713275354/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.lecip.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_top.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_07.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_03.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_04.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_05.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_06.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/lecip/company/company_08.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp/inq/inq_lcp/inq.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_top.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.co.jp:443/lecip/company/company_01.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%B7%E3%83%83%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.com/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%B7%E3%83%83%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lecip.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://botpenguin.com/blogs/white-label-reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/ripple.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vcmarketcap.com/company/ripple",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/56502-19",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/ripple/__RI5NqNB2xmmrUkf5iftdStz97omfcqLLEWHh-AydmF8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/lecip/n/nf48ea7dafb42",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lecip/n/n81a29e5b1e5a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://money.note.com/companies/7213",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/lecip",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/lecipjp",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lecipjp/status/2056533986873364866",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lecipjp/status/2103031694290788545",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lecipjp/status/1404987219706671109",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/レシップ（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/レシップホールディングス（株）",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/レシップ株式会社-yusuke-okumura-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lecipkankodx/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Rootship.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/レシップ株式会社-114911713275354/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/杉本-眞-杉本眞ー淡青会-448532a2",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "レシップ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/レシップ",
+    "https://www.lecip.co.jp/",
+    "https://www.lecip.com/index.html",
+    "https://www.lecip.co.jp/lecip/company/company_01.html",
+    "https://www.lecip.com/company/company_top.html",
+    "https://finance.yahoo.co.jp/quote/7213.T/profile",
+    "https://finance.yahoo.co.jp/quote/7213.T"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レシップ 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/レシップ",
+    "https://www.lecip.co.jp/",
+    "https://www.lecip.com/index.html",
+    "https://aws.amazon.com/jp/solutions/case-studies/lecip/",
+    "https://www.lecip.co.jp/leg/",
+    "https://prtimes.jp/main/html/rd/p/000000117.000075727.html",
+    "https://news.yahoo.co.jp/articles/170d49cf6765c4c383870086af7564bda35e7e47"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レシップ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "レシップ Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/レシップ",
+    "https://www.lecip.co.jp/",
+    "https://www.lecip.com/",
+    "https://www.lecip.co.jp/lecip/company/company_top.html",
+    "https://www.lecip.com/company/company_top.html",
+    "https://mono.ipros.com/en/company/detail/2007940/",
+    "https://www.rep.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レシップ manufacturing customer case study",
+   "results": [
+    "https://note.com/lecip/n/n5f96e6d8fb78?hl=en",
+    "https://note.com/lecip/n/nc067683c7047?hl=en",
+    "https://www.lecip.co.jp/",
+    "https://www.lecip.co.jp/denshi/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.lecip.com/",
+    "https://aws.amazon.com/jp/solutions/case-studies/lecip/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レシップ white label OR reseller OR partner program",
+   "results": [
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://botpenguin.com/blogs/white-label-reseller-program",
+    "https://www.personizely.net/blog/white-label-saas",
+    "https://dataimpulse.com/blog/best-proxy-reseller-programs/",
+    "https://getzendo.io/blog/best-white-label-software-to-resell/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レシップ founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/ripple.com",
+    "https://vcmarketcap.com/company/ripple",
+    "https://pitchbook.com/profiles/company/56502-19",
+    "https://tracxn.com/d/companies/ripple/__RI5NqNB2xmmrUkf5iftdStz97omfcqLLEWHh-AydmF8",
+    "https://www.cbinsights.com/company/ripple-labs/financials",
+    "https://www.owler.com/company/ripple",
+    "https://compworth.com/company/ripple"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com レシップ",
+   "results": [
+    "https://note.com/lecip/n/nf48ea7dafb42",
+    "https://note.com/lecip/n/n81a29e5b1e5a",
+    "https://money.note.com/companies/7213",
+    "https://note.com/lecip",
+    "https://note.com/lecip/all",
+    "https://note.com/lecip/n/n1c504bbbec90",
+    "https://note.com/lecip/n/nacad628d6806"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com レシップ",
+   "results": [
+    "https://x.com/lecipjp",
+    "https://x.com/lecipjp/status/2056533986873364866",
+    "https://x.com/lecipjp/status/2103031694290788545",
+    "https://x.com/lecipjp/status/1404987219706671109",
+    "https://x.com/lecipjp/status/1448472284654542849",
+    "https://x.com/lecipjp/status/2103032265630683316",
+    "https://x.com/lecipjp/status/1409725242843361282"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com レシップ",
+   "results": [
+    "https://jp.linkedin.com/company/レシップ（株）",
+    "https://jp.linkedin.com/company/レシップホールディングス（株）",
+    "https://www.linkedin.com/login/",
+    "https://www.linkedin.com/jobs/レシップ株式会社-yusuke-okumura-jobs",
+    "https://in.linkedin.com/company/prodapt",
+    "https://in.linkedin.com/company/linkedin",
+    "https://za.linkedin.com/company/linkedin"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com レシップ",
+   "results": [
+    "https://www.facebook.com/lecipkankodx/",
+    "https://www.facebook.com/Rootship.co.jp/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/レシップ株式会社-114911713275354/",
+    "https://www.facebook.com/reshipare/",
+    "https://www.facebook.com/lechoppe.jp/",
+    "https://www.facebook.com/lappisch.official/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レシップ note 社長",
+   "results": [
+    "https://kigyo-scope.jp/company/7213/ceo/",
+    "https://jp.linkedin.com/in/杉本-眞-杉本眞ー淡青会-448532a2",
+    "https://the-shashi.com/tse/7213/executives/",
+    "https://irbank.net/E02105/officer?m=杉本眞",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/7213/ceo/",
+    "https://donburi.accountant/history/?ds=104585&do=0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "レシップ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）"
+ }
+}

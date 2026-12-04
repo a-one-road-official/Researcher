@@ -1,0 +1,450 @@
+{
+ "name": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T03:53:29.322255+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ | Import Data ... — PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ was included in the global trader database of NBD Trade Data on2022-06-20. It is the first time for PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ to appear in the customs data of theTURKEY and at present, NBD Customs Data system has included 229 customs import and export records related ",
+    "url": "https://en.nbd.ltd/trader/info/NBDX1H139586820",
+    "pass": 3
+   },
+   {
+    "quote": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ | Machineer — Oct 13, 2026 · PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ - Yardımcı Ekipmanlar ve Makineler - Dilovası, Kocaeli. Metal işleme ve yan sanayi firmalarını, ürünlerini ve s...",
+    "url": "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "pass": 3
+   },
+   {
+    "quote": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ — Ağaç İşleme Makineleri, Kesici Takımlar, El Aletleri gibi ürünlerin en prestijli tedarik noktası, ağaç işleme alanındaki en kapsamlı fuar İstanbul - Tüyap’ta.",
+    "url": "https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ — Perko Sanayi Ürünleri ve Ticaret A.Ş. metal işleme endüstrisinde ihtiyaç duyulan bütün kesim operasyonları ile alakalı mühendislik çözümleri sunmaktayız. 1993 yılından bu yana edindiğimiz tecrübe ve alanlarında uzmanlardan oluşan kadromuz ile hizmet vermekteyiz. Demir-çelik, otomotiv, kalıpçılık, savunma sanayi, çelik konstrüksüyon ve makine gibi bir",
+    "url": "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "pass": 3
+   },
+   {
+    "quote": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Perko_Sanayi_Urunleri_Ticareti_AS_en_3343564.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/perko-sanayi-urunleri-ticareti-as-profile_b45a7eeafc65b7fc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://perko.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://perko.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://perko.com.tr/avantajlar.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://perko.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://perko.com.tr/endustriyel-cozumler.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://perko.com.tr/kurumsal.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://perko.com.tr/avantajlar.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nextcloud.com/channel-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/List_of_companies_of_Turkey",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/perko-sanayi-urunleri-ticareti-as-profile_b45a7eeafc65b7fc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/perko-sanayi-urunleri-tic-ltd-sti-profile_b45a7eeafc65b7fc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/perko-sanayi-%C3%BCr%C3%BCnleri",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ",
+   "results": [
+    "https://perko.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://perko.com.tr/avantajlar.html",
+    "https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://woodtechistanbul.com/en/product-detail/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ",
+   "results": [
+    "https://perko.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://perko.com.tr/kurumsal.html",
+    "https://woodtechistanbul.com/en/product-detail/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.emis.com/php/company-profile/TR/Perko_Sanayi_Urunleri_Ticareti_AS_en_3343564.html",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ 株式会社",
+   "results": [
+    "https://perko.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://perko.com.tr/kurumsal.html",
+    "https://woodtechistanbul.com/en/product-detail/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.facebook.com/profile.php/?id=61582921841243",
+    "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＰＥＲＫＯ　ＳＡＮＡＹİ　ÜＲÜＮＬＥＲİ　ＴİＣＡＲＥＴİ　ＡＮＯＮİＭ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://perko.com.tr/",
+    "https://perko.com.tr/iletisim.html",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.facebook.com/profile.php/?id=61582921841243",
+    "https://woodtechistanbul.com/en/product-detail/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.aratsana.com/firma/perko-sanayi-urunleri-ticareti-anonim-sirketi-d5pf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKOSANAYİÜRÜNLERİTİCARETİANONİMŞİRKETİ",
+   "results": [
+    "https://xpert.digital/tr/kultur-ticaretinde-otomasyon/",
+    "https://www.perrigo.com.tr/",
+    "https://www.yugioh-card.com/en/events/specialevents/hce-2026-locations/",
+    "https://marketvisuals.net/perakende_satis.html",
+    "http://www.kozmetikdunyasi.com/",
+    "https://fintables.com/sektorler/toptan-ve-perakende-ticaret",
+    "https://treysan.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ Japan",
+   "results": [
+    "https://perko.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://perko.com.tr/avantajlar.html",
+    "https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.facebook.com/profile.php/?id=61582921841243",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ 日本",
+   "results": [
+    "https://perko.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://perko.com.tr/avantajlar.html",
+    "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://woodtechistanbul.com/en/product-detail/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ K.K.",
+   "results": [
+    "https://perko.com.tr/",
+    "https://perko.com.tr/kurumsal.html",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://www.emis.com/php/company-profile/TR/Perko_Sanayi_Urunleri_Ticareti_AS_en_3343564.html",
+    "https://www.facebook.com/profile.php/?id=61582921841243",
+    "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://www.emis.com/php/company-profile/TR/Perko_Sanayi_Urunleri_Ticareti_AS_en_3343564.html",
+    "https://rocketreach.co/perko-sanayi-urunleri-ticareti-as-profile_b45a7eeafc65b7fc",
+    "https://perko.com.tr/",
+    "https://en.nbd.ltd/trader/info/NBDX1H139586820",
+    "https://www.tendata.com/en/buyer/perko-sanayi-urunleri-ticareti-anonim-sirketi-TURI9b559a17746f4fa428499c8e43261eb6.html",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ Japan",
+   "results": [
+    "https://perko.com.tr/",
+    "https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti",
+    "https://perko.com.tr/avantajlar.html",
+    "https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.facebook.com/profile.php/?id=61582921841243",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://perko.com.tr/",
+    "https://perko.com.tr/endustriyel-cozumler.html",
+    "https://perko.com.tr/kurumsal.html",
+    "https://perko.com.tr/avantajlar.html",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://www.linkedin.com/posts/perko-sanayi-ürünleri-132a14236_perko-cuttingtechnology-sawingtechnology-activity-7447908913644982272-3UBt",
+    "https://perko.com.tr/uygulamalar.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://nextcloud.com/channel-partner-program/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi",
+    "https://woodtechistanbul.com/en/product-detail/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/List_of_companies_of_Turkey",
+    "https://rocketreach.co/perko-sanayi-urunleri-ticareti-as-profile_b45a7eeafc65b7fc",
+    "https://rocketreach.co/perko-sanayi-urunleri-tic-ltd-sti-profile_b45a7eeafc65b7fc",
+    "https://www.crunchbase.com/organization/perko-sanayi-ürünleri",
+    "https://www.emis.com/php/company-profile/TR/Perko_Sanayi_Urunleri_Ticareti_AS_en_3343564.html",
+    "https://www.crunchbase.com/organization/perko-sanayi-ürünleri/org_similarity_overview",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/pure_shrew6292/n/n99578aaae1ed",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/tsuda_michitaka/n/n6bbc96263e29",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/social_explorer/n/n24f98246eddb",
+    "https://note.com/hippo1/n/n7efeb77c4fc7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ",
+   "results": [
+    "https://x.com/gooksel/status/2119874726453449018",
+    "https://x.com/kmtso_tr/status/2112527341670768976",
+    "https://about.x.com/tr",
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://jf.x.com/images/media-preview/2122511096590540979",
+    "https://x.com/trhaber_com/status/1773763612055576885",
+    "https://x.com/hashtag/PERKOM?f=user"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/company/perko-sanayi-urunleri",
+    "https://tr.linkedin.com/in/perko-sanayi-ürünleri-132a14236",
+    "https://www.linkedin.com/posts/perko-sanayi-ürünleri-132a14236_activity-7519032856761856000-CvpZ",
+    "https://www.linkedin.com/posts/perko-sanayi-ürünleri-132a14236_activity-7440362878714519552-DAOH",
+    "https://tr.linkedin.com/in/murathan-sarıçayır-6935131a2",
+    "https://tr.linkedin.com/posts/perko-sanayi-ürünleri-132a14236_perko-kesimteknolojileri-şerittestere-activity-7528742035340619776-f3wC",
+    "https://tr.linkedin.com/in/caferdemir"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/profile.php/?id=61582921841243",
+    "https://www.facebook.com/p/Perko-Sanayi-Ürünleri-Ticareti-AŞ-61582921841243/",
+    "https://www.facebook.com/p/Perko-Sanayi-Ürünleri-ve-Ticaret-Limited-Şti-100068060040453/",
+    "https://www.facebook.com/people/Perko/100066663698155/",
+    "https://www.facebook.com/breatech/",
+    "https://www.facebook.com/61582921841243/posts/2026ya-girerkenzorlu-koşullarda-doğru-ürünü-doğru-yerde-kullanmak-her-zamankinde/122112020529097394/",
+    "https://www.facebook.com/61582921841243/posts/maktek-avrasya-2026ya-sayılı-günler-kaldı-️28-eylül3-ekim-tarihleri-arasında-şer/122142712713097394/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

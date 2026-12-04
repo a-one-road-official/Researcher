@@ -1,0 +1,794 @@
+{
+ "name": "Kroeplin",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信失敗",
+ "researched_at": "2026-12-04T03:51:19.504328+00:00",
+ "official_url": "https://www.kroeplin.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "WIN_20200917_13_03_05_Pro.jpg",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "Learn in this video how an application with the Kroeplin Measurement Robot (KMR) can look!",
+    "url": "https://www.youtube.com/watch?v=W9KN2_CSLws",
+    "pass": 3
+   },
+   {
+    "quote": "In this example, precision turned parts with holes and key surfaces are fully automatically measured by a robot (in this case, a U",
+    "url": "https://www.youtube.com/watch?v=W9KN2_CSLws",
+    "pass": 3
+   },
+   {
+    "quote": "In this example, precision turned parts with holes and key surfaces are fully automatically measured by a robot (in this case, a UR5e from Universal Robots) and sorted into acceptable (i.O.) and defective (n.i.O.) parts.",
+    "url": "https://www.youtube.com/watch?v=W9KN2_CSLws",
+    "pass": 3
+   },
+   {
+    "quote": "Maximum productivity through automated quality control!",
+    "url": "https://www.youtube.com/watch?v=W9KN2_CSLws",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin, S.R.O. Company Profile - Czech Republic | Financials & Key Executives | EMIS",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Computer and Electronic Product Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Net Profit/Loss for the Period",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Operating Profit Margin",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Power search is only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about the North Data Premium Service",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "This feature is only available to our premium service subscribers.",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "A dossier provides comprehensive company details as a PDF, together",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Premium plans starting from",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "our premium service subscribers.",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Current legal representatives",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Legal form information · Proxy policies",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock the full potential of processed company data with our",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Premium + Ownership & Flags add-on",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "30 Apr 2004",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Reg­is­tra­tion · Managing Director (1) · Authorized signatory (ppa) (1) · Capital: €275,000 · Seat: Schlüchtern · Legal form: GmbH · Name: Kroeplin GmbH · Proxy policy · Corporate Purpose",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "23 Apr 2024",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "have errors, and is provided on an \"as is\" basis with no guarantees of",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Printing is only available to North Data premium service",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "D450 Kroeplin | 日本",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "D450 Kroeplin 日本での販売",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "は、日本において",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "日本 で Kroeplin の D450 を購入するにはどこで買えばいいですか？",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは 日本 全域のお客様に競争力のある価格と信頼できるサービスを提供しています",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "日本 における Kroeplin の公式販売代理店または販売者は誰ですか？",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは Kroeplin の公式販売代理店または販売者ではありませんが、信頼できるルートから製品を調達し、競争力のある価格でオリジナルの Kroeplin 製品を提供しています",
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "pass": 3
+   },
+   {
+    "quote": "日本で ユサキオートメーション合同会社 からKroeplinのの販売",
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "日本でのKroeplinの競争力のある販売価格",
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "日本でKroeplinの製品を提供しています",
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "ユサキオートメーション合同会社はたくさんの海外メーカーを取り扱う日本の商社です",
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、このブランドの公認卸売業者または代理店ではありません",
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Kroeplin | 日本 - yusaki.jp — Kroeplin製品は日本にてユサキ・オートメーション合同会社が販売中。正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。",
+    "url": "https://www.yusaki.jp/Kroeplin-製品販売_日本-119913",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin | ユサキオートメーション / 日本 | ユサキ・オートメーショ... — Kroeplin Germany · 圧力削減バルブ 01 — ブランド 製品 Kroeplin の販売 日本 ユサキオートメーション-日本から提供される製品 Kroeplin は、過去7年間に渡り最良の価格と配送期日で 世界各国の製品市場から弊社の顧客に提供され続けてきました。",
+    "url": "https://www.yusaki-japan.com/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "D450 Kroeplin | 日本 — 日本でKroeplin D450の最高の価格と最速の配送をユサキ・オートメーション合同会社から取得。 専門的なサポートと個別見積もりのために今すぐお問い合わせください。",
+    "url": "https://www.yusaki.ne.jp/商品名/d450",
+    "pass": 3
+   },
+   {
+    "quote": "日本で ユサキオートメーション合同会社 からKroeplinのの販売 — ユサキオートメーション合同会社はたくさんの海外メーカーを取り扱う日本の商社です。その海外メーカーの1つはKroeplinです。修理や新規設置のためにパーツ部品が必要な場合、Kroeplinの製品はお客様のニーズにお応え致します。",
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin - A2100 | ユサキ・オートメーション合同会社 日本 — 日本 で Kroeplin の A2100 を購入するにはどこで買えばいいですか？ ユサキ・オートメーション合同会社 で Kroeplin の A2100 を購入できます。 私たちは 日本 全域のお客様に競争力のある価格と信頼できるサービスを提供しています。 A2100 の価格はいくらですか？",
+    "url": "https://www.yusaki-japan.com/a2100?product_name=a2100&brand_id=19913",
+    "pass": 3
+   },
+   {
+    "quote": "The measure of all things - Kroeplin GmbH — The measure of all things. Kroeplin Längenmesstechnik: Innovative and precise measuring instruments for exact measurement of lengths, diameters and thicknesses. The measure of all things worldwide.",
+    "url": "https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Vertriebspartner weltweit | KROEPLIN — Finden Sie Ihren KROEPLIN Vertriebspartner weltweit. Unser internationales Partnernetzwerk berät Sie kompetent zu Schnelltastern, Präzisionsmessgeräten und individuellen Messlösungen.",
+    "url": "https://kroeplin.com/vertriebspartner/",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin | 日本 — Kroeplin製品は日本にてユサキ・オートメーション合同会社が販売中。正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。",
+    "url": "https://www.yusaki.jp/Kroeplin-製品販売_日本-119913",
+    "pass": 3
+   },
+   {
+    "quote": "日本で ユサキオートメーション合同会社 からKroeplinのの販売 — 日本でKroeplinの製品を提供しています。 ユサキオートメーション合同会社はたくさんの海外メーカーを取り扱う日本の商社です。その海外メーカーの1つはKroeplinです。",
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "The measure of all things - Kroeplin GmbH — Careful observation and analysis of the market, flexible realization of requirements, convincing measuring concepts - that is the philosophy that makes Kroeplin successful.",
+    "url": "https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Kataloge - KROEPLIN GmbH – Schnelltaster & Präzisionsmessgeräte — Explore Kroeplin GmbH's catalogues featuring innovative precision measurement devices and accessories. Find the perfect tools for accurate length and dimension measurements.",
+    "url": "https://www.kroeplin.com/en/downloads/catalogues/",
+    "pass": 3
+   },
+   {
+    "quote": "The Kroeplin-Measuring-Robot | Example application - YouTube10 Manufacturing Case Studies [Detailed Review] [2026]Anwenderbericht: Kroeplin Längenmesstechnik | GAIN SoftwarePretty proud of this one. | Ben Kroeplin - LinkedInERP Customer Success Stories & Case Studies | Syspro — Mar 31, 2025 · Learn in this video how an application with the Kroeplin Measurement Robot (KMR) can look!In this example,",
+    "url": "https://www.youtube.com/watch?v=W9KN2_CSLws",
+    "pass": 3
+   },
+   {
+    "quote": "Anwenderbericht: Kroeplin Längenmesstechnik | GAIN Software — Sep 6, 2024 · How GAIN Collaboration supports the manufacturing of length measurement devices When Heinrich Carl Kröplin set up his own business as a master watchmaker in 1883, he probably had no idea that he would be laying the foundation for a highly specialized company with global renown: over 125 years later, Kroeplin measuring prob",
+    "url": "https://gain.de/en/pdm/anwenderbericht-kroeplin-laengenmesstechnik/",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin - Crunchbase Company Profile & FundingKroeplin, S.R.O. Company Profile - Czech Republic ... - EMISKroeplin GmbH, Schlüchtern, Germany - North DataKroeplin - 2026 Company Profile - TracxnKroeplin Ag Service 2026 Company Profile: Valuation ...Organisationsentwicklung Kröplin - Overview, News ...Ocrolus Revenue 2025: $91.6M Est., $127M Raised — Kroeplin manufactures measuring devices for the",
+    "url": "https://www.crunchbase.com/organization/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin, S.R.O. Company Profile - Czech Republic ... - EMIS — Oct 9, 2026 · Kroeplin, S.R.O. is based in Czech Republic, with the head office in Marianske Lazne. The company operates in the Semiconductor and Other Electronic Component Manufacturing sector. The company was established on August 27, 1996. It currently has a total number of 20 - 24 (2026) employees. There was a net sales revenue dro",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin GmbH, Schlüchtern, Germany - North Data — Kroeplin GmbH, Schlüchtern, Germany, District Court of Hanau HRB 90749: Network, Financial information Financials Key Performance IndicatorsFinancial · Mktg & TechPremium Premium Base/share capital Total assets Earnings Revenue Revenue CAGR Return on sales Equity Equity ratio Return on equity Employee number Revenue per employee Cash on hand Recei",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schlüchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin - 2026 Company Profile - Tracxn — Kroeplin - About the company Kroeplin is an unfunded company based in Germany, founded in 1997. It operates as a Manufacturer of precision length measurement instruments. Kroeplin has not raised any funding yet.",
+    "url": "https://tracxn.com/d/companies/kroeplin/__sMKIqjK3UdFfAPrE1J5gdKLFEQE_Uku8WmvGuacmWxQ",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin Ag Service 2026 Company Profile: Valuation ... — Information on acquisition, funding, investors, and executives for Kroeplin Ag Service. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/154705-69",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Computer and Electronic Product Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor and Other Electronic Component Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Other Electronic Component Manufacturing",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Revenue numbers are only available to",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   },
+   {
+    "quote": "For this company, Employees numbers are only available to",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you put a company on your watch list, we'll notify you on your email",
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Dustin Kroeplin on X: \"Yes! This could be amazing! Finally ... Dustin Kroeplin on X: \"Yes! This could be amazing! Finally they chose someone worthy! #Netflix #dbz #robertpattinson\"",
+    "url": "https://x.com/tremault187/status/2126880153322074120",
+    "pass": 3
+   },
+   {
+    "quote": "Jennifer Kroeplin (@jennymkroeplin) / X The #SafeStepAct (H.R.2630/S.52) would be life-changing for people with Crohn’s disease or ulcerative colitis. @ lisamurkowski @ SenBillCassidy @ cathymcmorris @ frankpallone @ SenSchumer please keep fighting to include it in the EOY healthcare bill. #StepUpforIBD @ CrohnsColitisFN",
+    "url": "https://x.com/jennymkroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "toni kroeplin (@tkroeplin) / X fine arts supporter and huge sports fan, gardener, designer, freelance wine taster, honey boy lover.",
+    "url": "https://x.com/tkroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "Elizabeth Kroeplin (@Catturd63) / X belive in god @Catturd63 belive in god Tampa, FL Joined May 2025 1,037Following 21Followers Mention Follow RepliesRepliesRepostsRepostsMediaMedia",
+    "url": "https://x.com/Catturd63",
+    "pass": 3
+   },
+   {
+    "quote": "Michael Kroeplin (@KroeplinMichael) / X Jul 1, 2014 · 1 followers · 0 following. Joined Jul 2014. See the latest conversations with @KroeplinMichael",
+    "url": "https://x.com/KroeplinMichael",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "100+ \"Kroeplin\" profiles | LinkedIn View the profiles of professionals named \"Kroeplin\" on LinkedIn. There are 100+ professionals named \"Kroeplin\", who use LinkedIn to exchange information, ideas, and opportunities.",
+    "url": "https://www.linkedin.com/pub/dir/+/Kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "Ben Kroeplin - Actus Nutrition | LinkedInNoah Kroeplin - Student at Carleton University | LinkedInNoah Kroeplin - Sales Administrator and Analyst at Lou’s ...Bjoern Kroeplin - floatness® energetic relaxation BV | LinkedInLars Kroeplin – Head of Corporate Responsibility Development ...Uwe Kroeplin – Steuerberater bei Kröplin & Partner | LinkedIn I lead high-performing teams, end-to-end marketing st",
+    "url": "https://www.linkedin.com/in/kroeplin",
+    "pass": 3
+   },
+   {
+    "quote": "Noah Kroeplin - Student at Carleton University | LinkedIn Student at Carleton University · Education: Carleton University · Location: Burlington. View Noah Kroeplin’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://ca.linkedin.com/in/noah-kroeplin-545205230",
+    "pass": 3
+   },
+   {
+    "quote": "Noah Kroeplin - Sales Administrator and Analyst at Lou’s ... Sales Administrator and Analyst at Lou’s Kitchen · Experience: Lou's Kitchen · Education: Carleton University · Location: Burlington · 11 connections on LinkedIn. View Noah Kroeplin’s profile on LinkedIn, a professional community of 1 billion members.",
+    "url": "https://ca.linkedin.com/in/noah-kroeplin",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "William Kroeplin - Facebook William Kroeplin. 957 followers · 58 talking about this. Digital creator",
+    "url": "https://www.facebook.com/william.kroeplin/",
+    "pass": 3
+   },
+   {
+    "quote": "Kroeplin Air Service, LLC - Facebook Nov 17, 2026 · Kroeplin Air Service, LLC. 1,862 followers · 14 talking about this. South Dakota Aerial Applicator | Locations: Highmore, Miller, Pierre",
+    "url": "https://www.facebook.com/profile.php/?id=61572886756996",
+    "pass": 3
+   },
+   {
+    "quote": "Kota Kroeplin - Facebook Nov 18, 2026 · Kota Kroeplin. 723 followers · 23 talking about this. I can’t change the direction of the wind, but I can adjust my sails to always reach my destination.",
+    "url": "https://www.facebook.com/kota.kroeplin/",
+    "pass": 3
+   },
+   {
+    "quote": "Peter Kroeplin (@peter.kroeplin) • Facebook, Connect with friends Peter Kroeplin is on Facebook. Join Facebook to connect with Peter Kroeplin and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/peter.kroeplin/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kroeplin.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.yusaki.jp/Kroeplin-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-119913",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/kroeplin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://kroeplin.com/vertriebspartner/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.jp/Kroeplin-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-119913",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=W9KN2_CSLws",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/kroeplin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/kroeplin/__sMKIqjK3UdFfAPrE1J5gdKLFEQE_Uku8WmvGuacmWxQ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tremault187/status/2126880153322074120",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/jennymkroeplin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tkroeplin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Catturd63",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/+/Kroeplin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/kroeplin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/noah-kroeplin-545205230",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/in/noah-kroeplin",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/william.kroeplin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61572886756996",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kota.kroeplin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/peter.kroeplin/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KroeplinMichael",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kroeplin 日本 導入",
+   "results": [
+    "https://www.yusaki.jp/Kroeplin-製品販売_日本-119913",
+    "https://www.yusaki-japan.com/kroeplin",
+    "https://www.yusaki.ne.jp/商品名/d450",
+    "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "https://www.yusaki-japan.com/a2100?product_name=a2100&brand_id=19913",
+    "https://www.yusaki.jp/1530_01-製品販売_日本-Kroeplin-0-119913",
+    "https://www.ishida-p.jp/?maker=kroeplin"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kroeplin 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kroeplin Japan",
+   "results": [
+    "https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf",
+    "https://kroeplin.com/vertriebspartner/",
+    "https://www.yusaki.jp/Kroeplin-製品販売_日本-119913",
+    "https://www.ontrium.com/ja/japan/brands/kroeplin",
+    "https://www.yusaki-japan.com/kroeplin",
+    "https://www.kroeplin.com.cn/aboutus/partner/",
+    "https://www.ishida-p.jp/?maker=kroeplin"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kroeplin manufacturing customer case study",
+   "results": [
+    "https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf",
+    "https://www.kroeplin.com/en/downloads/catalogues/",
+    "https://www.youtube.com/watch?v=W9KN2_CSLws",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://gain.de/en/pdm/anwenderbericht-kroeplin-laengenmesstechnik/",
+    "https://www.linkedin.com/posts/kroeplin_pretty-proud-of-this-one-activity-6999492740493307904-CGLo",
+    "https://www.syspro.com/customer-success/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kroeplin white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.cohesity.com/partners/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kroeplin founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/kroeplin",
+    "https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html",
+    "https://www.northdata.com/Kroeplin+GmbH,+Schlüchtern/Amtsgericht+Hanau+HRB+90749",
+    "https://tracxn.com/d/companies/kroeplin/__sMKIqjK3UdFfAPrE1J5gdKLFEQE_Uku8WmvGuacmWxQ",
+    "https://pitchbook.com/profiles/company/154705-69",
+    "https://getlatka.com/companies/ocrolus.com",
+    "https://www.zoominfo.com/c/organisationsentwicklung-kroplin/557931359"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Kroeplin",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Kroeplin",
+   "results": [
+    "https://x.com/tremault187/status/2126880153322074120",
+    "https://x.com/jennymkroeplin",
+    "https://x.com/tkroeplin",
+    "https://x.com/Catturd63",
+    "https://help.x.com/en/using-x",
+    "https://x.com/tkroeplin/status/2114046430650216836",
+    "https://help.x.com/en/using-x/create-x-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Kroeplin",
+   "results": [
+    "https://www.linkedin.com/pub/dir/+/Kroeplin",
+    "https://www.linkedin.com/in/kroeplin",
+    "https://ca.linkedin.com/in/noah-kroeplin-545205230",
+    "https://ca.linkedin.com/in/noah-kroeplin",
+    "https://nl.linkedin.com/in/bjoern-kroeplin-3b95004a/en",
+    "https://de.linkedin.com/in/lars-kroeplin-584433170",
+    "https://de.linkedin.com/in/uwe-kroeplin-866147146"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Kroeplin",
+   "results": [
+    "https://www.facebook.com/william.kroeplin/",
+    "https://www.facebook.com/profile.php/?id=61572886756996",
+    "https://www.facebook.com/kota.kroeplin/",
+    "https://www.facebook.com/peter.kroeplin/",
+    "https://www.facebook.com/Kroeplin.GmbH/",
+    "https://www.facebook.com/public/Jennifer+Kroeplin/",
+    "https://www.facebook.com/p/Kroeplin-Irrigation-Landscaping-61579631217058/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kroeplin note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/ncc37a1d4aa0b",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/koala_president",
+    "https://note.com/kuroganebase"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kroeplin X 投稿",
+   "results": [
+    "https://x.com/KroeplinMichael",
+    "https://www.kroeplin.com.cn/",
+    "https://www.instagram.com/sofiakroeplin/",
+    "https://www.instagram.com/drew.kroeplin/",
+    "https://x.com/tkroeplin",
+    "https://x.com/kingkroep",
+    "https://x.com/KeroTRPG/status/2128083195753288157"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）"
+ }
+}

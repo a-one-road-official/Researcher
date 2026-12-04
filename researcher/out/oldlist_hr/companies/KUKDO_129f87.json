@@ -1,0 +1,1266 @@
+{
+ "name": "KUKDO",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced materials / Composite ecosystem｜未接触",
+ "researched_at": "2026-12-04T04:51:40.575004+00:00",
+ "official_url": "http://www.kukdo.com/",
+ "identified_by": "search:ddgs:bing:KUKDO",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "61, Gasan digital 2-ro, Geumcheon-gu, KUKDO KOREA HQ, Seoul, KR",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1972",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "3D-PRINTING 소재 등 적용처를 확대해",
+    "url": "http://www.kukdo.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Value(종합 가치)를 극대화하는 것을 의미합니다.",
+    "url": "http://www.kukdo.com/company/valueSystem.do",
+    "pass": 1
+   },
+   {
+    "quote": "인도법인 Kukdo Chemical India Private",
+    "url": "http://www.kukdo.com/company/history.do",
+    "pass": 1
+   },
+   {
+    "quote": "- 생산품목 : Acrylate, 3D Printing Materials, UV System Resin, High Purity &",
+    "url": "http://www.kukdo.com/company/businessPlace.do",
+    "pass": 1
+   },
+   {
+    "quote": "KUKDO CHEMICAL Products",
+    "url": "https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical",
+    "pass": 3
+   },
+   {
+    "quote": "\",\"bFile\":\"\",\"bExposure\":\"Y\",\"bTitle\":\"Kukdo Chemical Achieved EcoVadis Silver Medal, and now officially ranked in the Top 6 worldwide\",\"bImage\":\"/upload/news/202611/b635d48a-6598-40bb-bef8-442ece4c5c94.png\",\"bId\":114,\"oImage\":\"이미지2_메달.png\"},{\"NUMBER\":13,\"bSimpContent\":\"Recently, Kukdo obtained anti-bribery management system certification.\",\"bSite\":\"en\",\"bDate\":\"2024-08-27\",\"bContent\":\"",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "ISO 37001 certification is an international standard granted to companies that have established a management system to systematically prevent corruption, minimize risks, and ensure an anti-bribery framework within the organization. Through this certification, Kukdo Chemical has proven its establishment of a globally recognized management system.",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "Since its founding, Kukdo Chemical has adhered to social ethics and morality while conducting fair business practices. Moving forward, we reaffirm our commitment to becoming a trusted partner for our customers in the global business environment, practicing transparent management, meeting stakeholder expectations, strengthening ESG management, and solidifying our growth as a sustainable company.",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical has achieved ISCC PLUS certification for epoxy products in recognition of the of low-carbon production processes using raw materials derived from biomass and biowaste.",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "By obtaining ISCC PLUS certification, Kukdo Chemical has demonstrated the sustainability and eco-friendly competitiveness of its products. We will provide more eco-friendly products to our customers and society as a whole.",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "\"\"By using Brity Messenger and the mobile app, active global networking and system accessibility have improved, and the time required for approval work has been reduced by applying the integrated approval process.\"\"",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical is has been working for produces chemical materials such as epoxy and high-functioning polyurethane.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical is currently pursuing a broad and powerful digital transformation, including consulting for digital transformation, company-wide business management, innovation in production and manufacturing, and introduction of groupware.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Previous groupware had the inconvenience of having to process mail and payment in different systems. Also, there was no mobile support, so employees were constantly asking for inconvenience and improvement.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Brity Works provides various functions for collaboration such as mail, payment, posting, scheduling, and messenger in an integrated form. If you use the integrated function, the inconvenience caused by the distribution of mail and payment systems will be solved.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Brity Works not only provides seamless connection between functions, but also security features such as encrypted storage of all data, virus detection of incoming emails, and spam filters made it possible to collaborate more safely.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Finally, by providing linkage with business systems such as ERP and MES based on various Open APIs, it is now possible to check key information more quickly and easily.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Private Subnet : Instance, MariaDB master",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Private Subnet : Instance, MariaDB alternate, MariaDB slave",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Increase Business processing speed and efficiency",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "All-in-one business portal securely provides the essential tools",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Enterprise Data Protection",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Securing safety with enterprise security level",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is KRW",
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is KRW",
+    "url": "https://stockanalysis.com/quote/krx/007690/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Adhesives, Specialty Chemicals, Corrosion Protection, Sustainable Materials, High Performance Coatings, Epoxy Resin, Polyurethane Systems, Composites Technology, Polymer Modification, Advanced Material Solutions",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Extensive global production and R&D network",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Expansion of bio-based and eco-friendly product lines",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical has approximately",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Detailed information about hotels can be surprisingly hard to find when traveling in South Korea. I recently stayed at \"Hotel Kukdo,\" located in the area between Myeong-dong and Dongdaemun, so I am recording the details here to serve as a reference for those planning to visit!",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "三代史子さんのProfile、CVは・・・",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "2014年にカメラマンとして独立し多くのMusic Video、TVCMの撮影に携わる",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "Music Video作品は下記の通りです",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "*This article contains PR",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hotels in Seoul range from 10,000 yen per room to over 50,000 yen for 5-star properties. Also, the area you choose to stay in significantly changes the ease of getting around. In this article, I have narrowed it down to 8 hotels based on budget and purpose.",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "▶ Check availability on Rakuten Travel (PR)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recommended for: Those who prioritize being close to the station / Those with a lot of luggage / Those moving around during a short stay",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Approx. 1-minute walk from Euljiro 4-ga Station / Review Score 4.57 / Lowest rate from 13,361 yen per room",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nearest Station: Approx. 1-minute walk from Exit 10 of Euljiro 4-ga Station on Subway Lines 2 & 5 (Rakuten Travel)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nearest Station: Approx. 0-minute walk from Exit 4 of Dongdaemun History & Culture Park Station on Subway Lines 2, 4, & 5 (Rakuten Travel)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nearest station: Approx. 3-minute walk from Exit 12 of Seoul Station (Subway Lines 1 & 4), approx. 5-minute walk from KTX Seoul Station (Rakuten Travel)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nearest station: Approx. 5-minute walk from Exit 8 of Dongdaemun Station (Line 4), approx. 6-minute walk from Exit 14 of Dongdaemun History & Culture Park Station (Line 2) (Rakuten Travel)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Selected based on official information and review ratings. It has over 1,100 reviews and a score exceeding 4.5. Few hotels have both a high number of reviews and a high score, so if you don't want to make a mistake in Dongdaemun, this is the one. Dongdaemun has good access to everywhere, and the town itself is not noisy at night, so it is surprisingly convenient and comfortable.",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recommended for: First-time visitors to Korea who want Japanese-language service / Family trips / People who prioritize reviews",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Comparison table of 8 hotels (in order of price, as of 2026/10/06)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "▶ View a list of hotels in Seoul on Rakuten Travel (can also be sorted by lowest price)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "▶ Check the Rakuten Travel \"Autumn SALE\" (until 9:59 on 2026/10/20) (PR)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Threads/Instagram: @sora_hack",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "pim.indonesia.contact.email",
+    "url": "https://www.dkshdiscover.com/ja/supplier/kukdo-chemical",
+    "pass": 3
+   },
+   {
+    "quote": "Brity Works not only provides seamless connection between functions, but also security features such as encrypted storage of all data, virus detection of incoming emails, and spam filters made it possible to collaborate more safely.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Kukdo Chemicalは26日、子会社のKukdo InternationalがLG化学の忠南・大山にあるBPAの生産・販売事業一切と運営に必要な資産などを譲り受けることを決定したと公示した",
+    "url": "https://biz.chosun.com/jp/jp-industry/2026/10/26/GDLRFSUHZ5D4HPFIK4XKS5NPFY/",
+    "pass": 3
+   },
+   {
+    "quote": "Following last year’s acquisition of ISO 37301 (Compliance Management System) certification, Kukdo Chemical obtained ISO 37001 (Anti-Bribery Management System) certification in August of this year, once again demonstrating its commitment to the core management philosophy of \\\"legitimacy and justice\\\"",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "Previous groupware had the inconvenience of having to process mail and payment in different systems. Also, there was no mobile support, so employees were constantly asking for inconvenience and improvement.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "By introducing AWS Cloud-based BrityWorks(Mail, Messenger) as a company-wide standard collaboration tool, collaboration among employees has become more effective.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical (KRX:007690) Revenue",
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical Revenue",
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical had revenue of 439.86B KRW in the quarter ending September 30, 2026, with 24.08% growth. This brings the company's total for the last twelve months to 1.76T, up 30.58% year-over-year. In the year 2025, Kukdo Chemical had annual revenue of 1.40T with 6.88% growth. That makes Kukdo Chemical the 6,445th largest company in the world by revenue and 286th in South Korea.",
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical Revenue",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Kukdo Chemical",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Kukdo Chemical?",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Kukdo Chemical have?",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "You cannot make reservations. It is a first-come, first-served style when the bus arrives.",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hotels in Seoul range from 10,000 yen per room to over 50,000 yen for 5-star properties. Also, the area you choose to stay in significantly changes the ease of getting around. In this article, I have narrowed it down to 8 hotels based on budget and purpose.",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recommended for: Those traveling by KTX to Busan or other cities for business / Those who want to rest immediately after arriving via the Airport Railroad",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mobile battery (Check airline rules for carry-on luggage)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "KUKDO CHEMICAL | Partner Supplier of DKSH — DKSHは、KUKDO CHEMICALの正規ディストリビューターとして、各種産業向けに高品質なスペシャルティケミカルおよび原材料を提供しています。 BtoBのお客様に最適なソリューションをお届けします。",
+    "url": "https://www.dkshdiscover.com/ja/supplier/kukdo-chemical",
+    "pass": 3
+   },
+   {
+    "quote": "KUKDO — Electrical & Electronic Materials Kukdo is leading the industrial revolution with materials in all areas of electrical and electronics industries from advanced semiconductors to AI field.",
+    "url": "http://www.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "KUKDO CHEMICAL Products - dkshdiscover.com — DKSHは、KUKDO CHEMICALの正規ディストリビューターとして、各種産業向けに高品質なスペシャルティケミカルおよび原材料を提供しています。 BtoBのお客様に最適なソリューションをお届けします。",
+    "url": "https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical",
+    "pass": 3
+   },
+   {
+    "quote": "LG化学がBPA事業をKukdo Chemicalに売却 - ChosunBiz — Oct 26, 2026 · Kukdo Chemicalは26日、子会社のKukdo InternationalがLG化学の忠南・大山にあるBPAの生産・販売事業一切と運営に必要な資産などを譲り受けることを決定し ...",
+    "url": "https://biz.chosun.com/jp/jp-industry/2026/10/26/GDLRFSUHZ5D4HPFIK4XKS5NPFY/",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical America Inc. | エポキシ樹脂および化学材料... — ククド・ケミカル・アメリカ社 Kukdo Chemical America Inc.は、エポキシ樹脂および特殊化学材料のリーディングサプライヤーであり、高度な製造能力とグローバルな流通能力により、北米全域の多様な産業にサービスを提供しています。",
+    "url": "https://www.unisco.com/ja/importers/kukdo-chemical-america-inc",
+    "pass": 3
+   },
+   {
+    "quote": "KUKDO — Acrylate Acrylate is an eco-friendly resin that widely used as coating or electronic materials. Recently, its applicable ares are being expanded such as high-end automotive coating and 3D printing materials.",
+    "url": "http://www.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "KUKDO — Kukdo is leading the industrial revolution with materials in all areas of electrical and electronics industries from advanced semiconductors to AI field.",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "Global Network | KUKDO — Half of our products are manufactured at the Iksan Production site, KUKDO’s main factory. The products manufactured here are exported to the world market and utilized for various industrial materials.",
+    "url": "http://m.kukdo.com/en/company/businessPlace.do",
+    "pass": 3
+   },
+   {
+    "quote": "KUKDO — Recently, Kukdo obtained anti-bribery management system certification. Epoxy, which can be easily found in our everyday life, is a resin used throughout the industry and is an indispensable material for modern society.",
+    "url": "http://www.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "Value System | KUKDO — We have been standing by customer as a trusted partner who contributes their success. Our long standing partnership seeking to maximize customer’s satisfaction is the foundation for realizing differentiated customer value.",
+    "url": "http://www.kukdo.com/en/company/valueSystem.do",
+    "pass": 3
+   },
+   {
+    "quote": "Trustworthy partner to digital transformation, Brity Works ...KUKDO10 Manufacturing Case Studies [Detailed Review] [2026]Kukdo Chemical: Materials Science | Dassault SystèmesKUKDO — Kukdo Chemical is has been working for produces chemical materials such as epoxy and high-functioning polyurethane. Established in 1972, Kukdo Chemical is the world's No. 1 company in the field of epoxy, a thermosettin",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "KUKDO — Recently, Kukdo obtained anti-bribery management system certification. Kukdo promotes ESG management by joining the UN Global Compact. Epoxy, which can be easily found in our everyday life, is a resin used throughout the industry and is an indispensable material for modern society.",
+    "url": "http://m.kukdo.com/en/index.do",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical (KRX:007690) Revenue - Stock Analysis — 2 days ago · Current and historical revenue information for Kukdo Chemical Co., Ltd. (KRX:007690) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical (KRX:007690) Financials Overview - Stock Analysis — 2 days ago · Financials overview for Kukdo Chemical (KRX:007690) with charts and tables for revenue, profits, cash, debt, cash flow, margins and dividends.",
+    "url": "https://stockanalysis.com/quote/krx/007690/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical Revenue, Funding & Valuation - prospeo.ioKukdo Chemical — Company Profile | The Company CheckKukdo Financials - Craft.co — Kukdo Chemical generates an estimated annual revenue of $13,089,915. This revenue figure reflects the company's market position and business performance in its industry. Kukdo Chemical was founded in 1972 in Seoul, South Korea, and operates in the chemical secto",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical — Company Profile | The Company Check — Kukdo Chemical was founded in 1972 in Seoul, South Korea, and operates in the chemical sector with a focus on epoxy-based materials. Manufacturing facilities are certified under ISO 9002:1994 and ISO 9001:2000 standards.",
+    "url": "https://www.thecompanycheck.com/company/b/kukdo-chemical/7rdah3dtje3p1krvl",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Financials - Craft.co — Kukdo financials data including stock price, CreditSafe score, income statement, balance sheet, cash flow, and acquistions and subsidiaries.",
+    "url": "https://craft.co/kukdo-chemical/financials",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Kukdo Chemical is currently pursuing a broad and powerful digital transformation, including consulting for digital transformation, company-wide business management, innovation in production and manufacturing, and introduction of groupware.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Brity Works provides various functions for collaboration such as mail, payment, posting, scheduling, and messenger in an integrated form. If you use the integrated function, the inconvenience caused by the distribution of mail and payment systems will be solved.",
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "pass": 3
+   },
+   {
+    "quote": "Chemical Manufacturing",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Adhesives, Specialty Chemicals, Corrosion Protection, Sustainable Materials, High Performance Coatings, Epoxy Resin, Polyurethane Systems, Composites Technology, Polymer Modification, Advanced Material Solutions",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Advanced raw materials for electronics, aerospace, coatings, construction",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Focus on industrial and eco-friendly materials",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "* Major Industrial Applications",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "- Electronics and aerospace",
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "[Stay Report] I stayed at Hotel Kukdo in South Korea! A ... Jun 29, 2026 · Detailed information about hotels can be surprisingly hard to find when traveling in South Korea. I recently stayed at \"Hotel Kukdo,\" located in the area between Myeong-dong and Dongdaemun, so I am recording the details here to serve as a reference for those planning to visit!",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "韓国・ソウルの『ホテル国都（Hotel Kukdo）』に宿泊の方々へ オスス... Jul 8, 2026 · 地下鉄2・5号線 乙支路4街駅から徒歩約1分のところにあります、『ホテル国都（Hotel Kukdo）』。 北側に面した部屋に宿泊の方々には、こんな景色が見えると思います。 ※写真は10階から撮影 写真中央の、このビルの3階に 『coso』というギャラリーがあります。",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "[Seoul] 8 Recommended Hotels by Purpose, from 10,000 Yen ... Oct 6, 2026 · If choosing within 15,000 yen per room Right in front of Myeong-dong Station → ② Sejong Hotel (from 11,753 yen) Focusing on reviews → ③ Hotel Kukdo (from 13,361 yen) Affordable Japanese-style chain → ④ Toyoko Inn Seoul Dongdaemun No.2 (from 11,552 yen)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "[Stay Report] I stayed at Hotel Kukdo in South Korea! A thorough report on access and facilities｜mako",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Stay Report] I stayed at Hotel Kukdo in South Korea! A thorough report on access and facilities",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Detailed information about hotels can be surprisingly hard to find when traveling in South Korea. I recently stayed at \"Hotel Kukdo,\" located in the area between Myeong-dong and Dongdaemun, so I am recording the details here to serve as a reference for those planning to visit!",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. Access and Location",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Exactly halfway between Myeong-dong and Dongdaemun. It is located along a main road.",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A 5-minute walk from Euljiro 4-ga Subway Station (to the stair entrance). The path to the station is convenient, with office buildings containing Starbucks and other cafes.",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Within walking distance:",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "It takes about 20 minutes to walk to Myeong-dong. Since it is not a distance you can easily pop out to for breakfast or nightlife, taking the subway or a taxi is essential for getting around.",
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "韓国・ソウルの『ホテル国都（Hotel Kukdo）』に宿泊の方々へ オススメの写真展｜NUE (OPUESTO, A.I.G.B / I.A.C)",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "韓国・ソウルの『ホテル国都（Hotel Kukdo）』に宿泊の方々へ オススメの写真展",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "NUE (OPUESTO, A.I.G.B / I.A.C)",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "地下鉄2・5号線 乙支路4街駅から徒歩約1分のところにあります、",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "北側に面した部屋に宿泊の方々には、こんな景色が見えると思います。",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "『乙支チョンミル（乙支精密：ウルチジョンミル）』",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "夜になると怪しく赤く光っているところです。",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "3階のギャラリー『coso』で7月17日（金）まで三代史子さんの写真展『独り、静かに』を開催しています。",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "[Seoul] 8 Recommended Hotels by Purpose, from 10,000 Yen/Night to 5-Star Luxury | Myeong-dong, Seoul Station, Dongdaemun (October 2026 Edition)｜ソラハック｜出張族の旅の裏ワザ",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "[Seoul] 8 Recommended Hotels by Purpose, from 10,000 Yen/Night to 5-Star Luxury | Myeong-dong, Seoul Station, Dongdaemun (October 2026 Edition)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "*This article contains PR",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Conclusion: If you're unsure, choose \"Sotetsu Hotels The Splaisir Seoul Myeong-dong\".",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is a hotel I actually stayed at in February 2026, and it is within walking distance of Myeong-dong and Namdaemun. The lowest rate on Rakuten Travel is from 15,228 yen per room (as of 2026/10/06).",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "▶ See availability and rates for \"Sotetsu Hotels The Splaisir Seoul Myeong-dong\" on Rakuten Travel",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hotels in Seoul range from 10,000 yen per room to over 50,000 yen for 5-star properties. Also, the area you choose to stay in significantly changes the ease of getting around. In this article, I have narrowed it down to 8 hotels based on budget and purpose.",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "If you're unsure, go here → ① Splaisir Myeong-dong (from 15,228 yen)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本映画学校（現日本映画大学）を卒業後、フリーランスのカメラアシスタントを務め、",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "『coso』には、日本語を話せるスタッフもいます！",
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "pass": 3
+   },
+   {
+    "quote": "Affordable Japanese-style chain → ④ Toyoko Inn Seoul Dongdaemun No.2 (from 11,552 yen)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For peace of mind with Japanese-language service → ⑦ Hotel Gracery Seoul (from 16,073 yen)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese-style hotel within walking distance of Myeong-dong and Namdaemun / Lowest rate from 15,228 yen per room",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "4. Toyoko Inn Seoul Dongdaemun No. 2 [Japanese-style and Affordable]",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recommended for: Those who want to stay with the same comfort as in Japan / Those shopping in Dongdaemun / Solo business travelers",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Selected based on official information and review ratings. It has the lowest rate among these 8 hotels, and its strength is that it is a Japanese business hotel chain, making it easy to understand how things work. As a note of caution, the Rakuten Travel guide mentions that there is no elevator at Exit 4. If you have a large suitcase, it is safer to check routes from other exits.",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "406 guest rooms; Japanese-speaking staff available. Hyundai City Outlet on the lower floors, surrounded by wholesale districts (Rakuten Travel)",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "⑦ Hotel Gracery Seoul [Japanese-owned / Rating-focused]",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese-owned hotel a 3-minute walk from City Hall Station / 4.61 review score / Lowest rate from 16,073 yen per room",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Recommended for: First-time visitors to Korea who want Japanese-language service / Family trips / People who prioritize reviews",
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "국도 (12코예정) on X / X 국도 (12코예정) (@kukdo11) on X See what’s happening and join the conversation",
+    "url": "https://x.com/kukdo11/status/2121535742363283548",
+    "pass": 3
+   },
+   {
+    "quote": "국도(12코CM27) on X 국도 (12코CM27) (@kukdo11) on X See what’s happening and join the conversation",
+    "url": "https://x.com/kukdo11/status/2113264214001524768",
+    "pass": 3
+   },
+   {
+    "quote": "국도 (12코CM27) (@kukdo11) / X 아스오라가 여러분을 AGF에 다시 한번 초대합니다! 🌸 두 번째 기회도 놓치지 말고, 팔로우 & 리포스트로 AGF 초대권을 받아보세요! 참여 방법 ① 『아스트라에 오라티오』 공식 X 계정 팔로우 ② 본 게시물 리포스트 (RT) 🎁 이벤트 경품: AGF 2026 초대권",
+    "url": "https://x.com/kukdo11",
+    "pass": 3
+   },
+   {
+    "quote": "국도 (12코CM27) on X / X - x.com 국도 (12코CM27) (@kukdo11) on X See what’s happening and join the conversation",
+    "url": "https://x.com/kukdo11/status/2113264214001524768",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kukdo Chemical - LinkedIn Kukdo Chemical Chemical Manufacturing KUKDO KOREA HQ, Seoul 7,379 followers Innovating chemical solutions globally, leading epoxy markets, and driving a sustainable future for all. About us",
+    "url": "https://www.linkedin.com/company/kukdochemical",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical | LinkedIn Kukdo Chemical Chemical Manufacturing KUKDO KOREA HQ, Seoul 7,421 followers Innovating chemical solutions globally, leading epoxy markets, and driving a sustainable future for all. About us",
+    "url": "https://in.linkedin.com/company/kukdochemical",
+    "pass": 3
+   },
+   {
+    "quote": "KUKDO Chemical America, INC. - LinkedIn KUKDO Chemical America, INC. | 174 followers on LinkedIn. To contribute to our customers’ success as a trusted partner by providing high-value chemical materials.",
+    "url": "https://www.linkedin.com/company/kukdo-chemical-america-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo Chemical | 领英 - 领英 (中国) 所属行业 化工制造业 规模 501-1,000 人 总部 KUKDO KOREA HQ，Seoul 类型 上市公司 创立 1972 领域 Epoxy Resin、Polyurethane Systems、High Performance Coatings、Industrial Adhesives、Composites Technology、Polymer...",
+    "url": "https://cn.linkedin.com/company/kukdochemical",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kukdoo Koo is a classic example of Hindi Poem or Balgeet ...Kukdo bolene savar pade #morbi #kukdo #markit #reel #viralFacebook - log in or sign upLog Into FacebookKukdoo Koo is a classic example of Hindi Poem or Balgeet ...Hi Kids! Watch this Kukdoo Koo Murga Bole kukdoo koo Hindi ...KUKDO | Seoul - Facebook Kukdoo Koo is a classic example of Hindi Poem or Balgeet. This is a fun animated nursery r",
+    "url": "https://www.facebook.com/kidschannelindia/videos/kukdoo-koo-कुकडू-कू-hindi-rhyme-for-kids-kids-channel-india/393102612247206/",
+    "pass": 3
+   },
+   {
+    "quote": "Kukdo bolene savar pade #morbi #kukdo #markit #reel #viral Oct 12, 2026 · Kukdo bolene savar pade #morbi #kukdo #markit #reel #viral Kukdo bolene savar pade #morbi #kukdo #markit #reel #viral 1 Charmari Dilip https://www.facebook. com/charmaridilip/subscribenow",
+    "url": "https://www.facebook.com/charmaridilip/videos/kukdo-bolene-savar-pade-morbi-kukdo-markit-reel-viral/1945833979812129/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.kukdo.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kukdo.com/company/valueSystem.do",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.kukdo.com/company/history.do",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.kukdo.com/company/ceoMessage.do",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.kukdo.com/company/rnd.do",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.kukdo.com/company/ci.do",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://www.kukdo.com/company/businessPlace.do",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.dkshdiscover.com/ja/supplier/kukdo-chemical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.chosun.com/jp/jp-industry/2026/10/26/GDLRFSUHZ5D4HPFIK4XKS5NPFY/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kkhashi.com/blogs/detail/145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://m.kukdo.com/en/index.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dkshdiscover.com/ja/supplier/kukdo-chemical",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://m.kukdo.com/en/index.do",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.salesforce.com/partners/become-a-partner/?bc=OTH",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.t-mobile.com/business/partner-recruitment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/krx/007690/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/kukdo-chemical-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/kukdo-chemical/7rdah3dtje3p1krvl",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kukdo11/status/2121535742363283548",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kukdo11/status/2113264214001524768",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kukdochemical",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/kukdochemical",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kukdo-chemical-america-inc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/company/kukdochemical",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/kidschannelindia/videos/kukdoo-koo-कुकडू-कू-hindi-rhyme-for-kids-kids-channel-india/393102612247206/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/charmaridilip/videos/kukdo-bolene-savar-pade-morbi-kukdo-markit-reel-viral/1945833979812129/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kukdo11",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kukdo11/status/2113264214001524768",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KUKDO",
+   "results": [
+    "https://grokipedia.com/page/YD-128_Epoxy_Resin",
+    "https://ja.wikipedia.org/wiki/KUDO",
+    "http://www.kukdo.com/en/index.do",
+    "http://m.kukdo.com/en/index.do",
+    "http://m.kukdo.com/en/business/epoxy.do",
+    "http://en.kukdo.com.cn/",
+    "https://www.tri-iso.com/documents/Kukdo_Epoxy_Brochure.pdf",
+    "http://kukdoprecision.com/en/index.php",
+    "http://www.kukdo.com/en/company/businessPlaceOverseas.do"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "KUKDO 日本 導入",
+   "results": [
+    "https://www.dkshdiscover.com/ja/supplier/kukdo-chemical",
+    "http://www.kukdo.com/en/index.do",
+    "https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical",
+    "https://biz.chosun.com/jp/jp-industry/2026/10/26/GDLRFSUHZ5D4HPFIK4XKS5NPFY/",
+    "https://www.unisco.com/ja/importers/kukdo-chemical-america-inc",
+    "http://m.kukdo.com/en/business/epoxy.do",
+    "https://car.watch.impress.co.jp/docs/news/2161803.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KUKDO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.kkhashi.com/blogs/detail/145/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "http://www.kukdo.com/en/index.do",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KUKDO Japan",
+   "results": [
+    "http://www.kukdo.com/en/index.do",
+    "https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical",
+    "http://m.kukdo.com/en/index.do",
+    "https://www.dkshdiscover.com/ja/supplier/kukdo-chemical",
+    "http://m.kukdo.com/en/company/businessPlace.do",
+    "https://en.kukdo.com.cn/",
+    "https://www.kukdo.com/en/business/poly.do"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KUKDO manufacturing customer case study",
+   "results": [
+    "http://www.kukdo.com/en/index.do",
+    "http://www.kukdo.com/en/company/valueSystem.do",
+    "https://www.samsungsds.com/en/case-study/brityworks-kukdo.html",
+    "http://m.kukdo.com/en/index.do",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.3ds.com/insights/customer-stories/kukdo-chemicals-materials-science",
+    "http://kukdoprecision.com/en/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KUKDO white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.salesforce.com/partners/become-a-partner/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://upcloud.com/partner-program/",
+    "https://www.autodesk.com/support/partners",
+    "https://www.qualys.com/partners"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KUKDO founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/quote/krx/007690/revenue/",
+    "https://stockanalysis.com/quote/krx/007690/financials/",
+    "https://prospeo.io/c/kukdo-chemical-revenue",
+    "https://www.thecompanycheck.com/company/b/kukdo-chemical/7rdah3dtje3p1krvl",
+    "https://craft.co/kukdo-chemical/financials",
+    "http://www.kukdo.com/en/invest/financialHighlight.do",
+    "http://www.kukdo.com/en/invest/financialIndicators.do"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com KUKDO",
+   "results": [
+    "https://note.com/bold_eider6128/n/n13fa986c65c3?hl=en",
+    "https://note.com/fromopuesto/n/n7ad60eb92145",
+    "https://note.com/sora__hack/n/n40c13c23f1ac?hl=en",
+    "https://note.com/",
+    "https://note.com/seigo77",
+    "https://note.com/aki922/n/nf42cf40916cd?hl=en",
+    "https://note.com/tabidane_travel/n/nc7b645de5d86"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KUKDO",
+   "results": [
+    "https://x.com/kukdo11/status/2121535742363283548",
+    "https://x.com/kukdo11/status/2113264214001524768",
+    "https://help.x.com/en",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/kukdo11/status/2110196455155867655",
+    "https://x.com/kukdo11/status/2121877048348348768",
+    "https://x.com/kukdo11/status/2119069648729866506"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KUKDO",
+   "results": [
+    "https://www.linkedin.com/company/kukdochemical",
+    "https://in.linkedin.com/company/kukdochemical",
+    "https://www.linkedin.com/company/kukdo-chemical-america-inc",
+    "https://cn.linkedin.com/company/kukdochemical",
+    "https://de.linkedin.com/company/kukdochemical",
+    "https://kr.linkedin.com/company/kukdochemical",
+    "https://kr.linkedin.com/in/선호-오-881b34147"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com KUKDO",
+   "results": [
+    "https://www.facebook.com/kidschannelindia/videos/kukdoo-koo-कुकडू-कू-hindi-rhyme-for-kids-kids-channel-india/393102612247206/",
+    "https://www.facebook.com/charmaridilip/videos/kukdo-bolene-savar-pade-morbi-kukdo-markit-reel-viral/1945833979812129/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/kidschannelindia/videos/kukdoo-koo-कुकडू-कू-hindi-rhyme-and-song-for-kids/309188938289444/",
+    "https://www.facebook.com/kidstvindiahindirhymes/videos/kukdoo-koo-animals-sounds-in-hindi-कुकड़ू-कु-hindi-nursery-rhymes-kids-tv-india/1486677405263324/",
+    "https://www.facebook.com/kukdochem/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KUKDO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "http://www.kukdo.com/en/invest/council.do",
+    "https://note.com/sadaaki",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "KUKDO X 投稿",
+   "results": [
+    "http://www.kukdo.com/en/index.do",
+    "http://www.kukdo.com/",
+    "https://x.com/kukdo11",
+    "https://x.com/kukdo11/status/2113264214001524768",
+    "https://note.com/kudo_notes/n/ndff070065341",
+    "https://ske48matomember.blogspot.com/2026/12/ske48x622175.html",
+    "https://note.com/anyverselab/n/n04e092a52465"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部33頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部33頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部33頁・検索13回）"
+ }
+}

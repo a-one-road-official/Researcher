@@ -8,763 +8,35 @@
  ],
  "context": "凄腕・実務",
  "kind": "market",
- "researched_at": "2026-12-02T06:19:31.043490+00:00",
+ "researched_at": "2026-12-04T03:39:05.951670+00:00",
  "evidence": {
-  "失敗・落とし穴": [
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
    {
-    "quote": "：調査手法が単一になっていないか注意してみてください",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "知りたいことや仮説を入力するだけで、バイアスを最小化した適切なインタビューフローのたたき台を自動で作成し、チャット形式でAIと相談・指示を出しながら、設計内容のブラッシュアップが可能です",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Errors in Research: 7 Common Mistakes to Avoid In Research Projects",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Anchoring Bias? Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
+    "quote": "Mirna Rodriguez - UX Researcher Impacting the future of ...Annie Pettit PhD CAIP FCRIC (She/They) - LinkedInDebapriya Biswas - Simplifying legal concepts into clear ...Researcher Blogs - North Delhi, Delhi, India | Professional ...Kevan Rajaram - Research-practitioner in AI trust ... - LinkedIn Design Thinking is one of the many approaches that allow me to have a holistic approach in everything I ",
+    "url": "https://es.linkedin.com/in/mirnardzcaballero/en",
     "pass": 3,
     "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Key Takeaways: Anchoring bias is the tendency to weight the first number or framing you encounter too heavily, so that it pulls every judgment that",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "有名になりたいという気持ちは私にもありますが、仕事で自分の露出が目的化しないよう注意しています",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただ自分に対して使う場合には、自らが使う言葉で錯覚しないよう細心の注意を払っています",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本業で、社員インタビュー（採用広報など）・顧客インタビュー（導入事例など）・各種表彰（社内外）を受ける際も注意が必要です",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特に取引先からの「サービス導入事例インタビュー」は、自分自身が注目されていると錯覚しやすい機会なので十分に注意します",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "以下は私の場合のリストです（よく失敗しているのでこれはごく一部）",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "人が言うことはすぐ変わるから、結局自分のことは自分で考えることを放棄してはダメだね",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "新卒時代によくやっていたデスクトップリサーチの失敗と、現在の対処法｜仙田 真郷",
-    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "新卒時代によくやっていたデスクトップリサーチの失敗と、現在の対処法",
-    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチをすることが度々あり、たくさん失敗をしてきました",
-    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2年間の失敗や学びを踏まえて、今デスクリサーチをするときに気をつけていることを書こうと思います",
-    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1年目によくやっていた失敗と、だから今こうして対策してる！という話をセットで書いてみました",
-    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意しているのが事実と解釈を分けること",
-    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ここは定点観測形式で調査をやり慣れている組織でも起きるので注意が必要です",
-    "url": "https://note.com/diisuket/n/nd52911277358",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Time-consuming, interviewer bias.",
-    "url": "https://www.litmaps.com/articles/types-of-research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Limited generalizability, possible researcher bias.",
-    "url": "https://www.litmaps.com/articles/types-of-research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Time-intensive to conduct and analyze; subject to interviewer bias",
-    "url": "https://www.litmaps.com/articles/types-of-research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Highly time-consuming and prone to observer bias",
-    "url": "https://www.litmaps.com/articles/types-of-research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Low response rates, superficial or biased answers.",
-    "url": "https://www.litmaps.com/articles/types-of-research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "How do I ensure my research is unbiased?",
-    "url": "https://www.litmaps.com/articles/types-of-research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Research methods promote rigor and reliability in research. They offer systematic procedures for data collection, reducing the likelihood of bias and errors. This, in turn, enhances the credibility and trustworthiness of research findings.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "that are unambiguous and to the point. Avoid leading or biased questions.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Randomization is a critical aspect of experimental design. It helps eliminate bias and ensures that the results can be generalized.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Implement blinding techniques to prevent bias in data collection.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Maintain a neutral and unbiased stance.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Examine the potential impact of publication bias, where studies with significant findings are more likely to be published.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Minimize sources of error or bias in data collection.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Transparency is vital to research integrity. Researchers should provide clear and thorough reports of their research methods, results, and limitations. This includes disclosing potential conflicts of interest that could bias the research findings.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "で、機械にお任せの自動録画だと結果的に見なくなるので注意してください",
-    "url": "https://note.com/diisuket/n/n80b79847745f",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What is Self-Serving Bias: Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "A basic human tendency or a cognitive bias that is inherent in individuals is to attribute all positive outcomes and good results to their actions",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What is Optimism Bias: Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What is Sampling Bias? Definition, Types and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Accurate and valid research relies on carefully selected samples that represent the population under study. However, sometimes researchers fall prey to sampling bias, which occurs",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "What is Affinity Bias? Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "特に注意が必要なのは、",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "検索結果の抜粋": [
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoThe Researcher's Source Blog | For Researchers | Springer NatureResearcher.Life: Blog Category | Researcher.LifeBlog — Sage Research Methods Community18 Best Academic Blogs to Follow in 2026 - bloggers.feedspot.com — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the Univer",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex Ordo15 Best Academic Blogs Every Researcher Should Follow - ListeningThe Researcher's Source Blog | For Researchers | Springer NatureAcademic Writing: Blog Category | Researcher.LifeHow to conduct effective academic research: 9 key methods40 Must-read academic blogs for researchers and PhD students — “Just like the horse whisperer – but with more pages.” Th",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex Ordo21 Best Academic Blogs Every Researcher Must FollowThe Researcher's Source Blog | For Researchers | Springer NatureResearch Reading: Blog Category | Researcher.LifeBlog — Sage Research Methods Community — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the University of Melb",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex Ordo15 Best Academic Blogs Every Researcher Should Follow - ListeningHow to conduct effective academic research: 9 key methodsThe Researcher's Source Blog | For Researchers | Springer NatureLatest News from Google Research Blog - Google ResearchEducational resources and simple solutions for your research ... — “Just like the horse whisperer – but with more ",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoResearch tips: Blog Category | Researcher.LifeThe Researcher's Source Blog | For Researchers | Springer NatureBlog - IBM Research21 Best Academic Blogs Every Researcher Must FollowBlog — Sage Research Methods Community — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the Un",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoThe Researcher's Source Blog | For Researchers | Springer NatureBlog — Sage Research Methods CommunityResearcher.Life: Blog Category | Researcher.LifeResearch Techniques – Types, Examples and Selection Guide — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the University of",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoResearch tips: Blog Category | Researcher.LifeThe Researcher's Source Blog | For Researchers | Springer Nature21 Best Academic Blogs Every Researcher Must Follow10 Best Academic Blogs Every Researcher Must Subscribe to in 2023Blog — Sage Research Methods Community — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog o",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoResearch tips: Blog Category | Researcher.LifeThe Researcher's Source Blog | For Researchers | Springer NatureBlog — Sage Research Methods Community21 Best Academic Blogs Every Researcher Must FollowResearch Techniques – Types, Examples and Selection Guide — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger ",
-    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
-    "pass": 3,
-    "first_seen": "2026-11-05"
    }
   ],
   "突き合わせ・推定": [
+   {
+    "quote": "8. Expert Triangulation",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Identifying the canonical experts in a research area and searching their work specifically, then cross-checking claims across multiple expert sources.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Research by Chester Burch and others (Purdue, 2014) estimated that approximately 25% of web links become inactive within five years",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "新製品のコンセプト調査では、3案の受容度を検証した結果、20代の評価が最も高かった案が商品化されました",
     "url": "https://www.massmedian.co.jp/contents/view/2452/",
@@ -1946,27 +1218,27 @@
     "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
     "pass": 3,
     "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実務では「まずデスクリサーチで市場全体の仮説を構築し、仮説を検証するためにフィールドリサーチを実施する」という順序が標準的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "を活用して手作業の情報収集を短くし、仮説づくりを前倒しする方法も確認しておくと実務に落とし込みやすくなります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "リサーチクエスチョンが決まったら、「どの情報があれば答えられるか」の調査項目を逆算して情報ソースを選定します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
    }
   ],
   "手順・やり方": [
+   {
+    "quote": "A framework for evaluating source quality — Currency, Relevance, Authority, Accuracy, Purpose (CRAAP) — developed by librarians at California State University, Chico (Meriam Library, 2010).",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Can you find the primary source? (Often not — frequently cited without original methodology)",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "systematic review methodologies (PRISMA) require documented search strategies",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "この記事では、志望動機を組み立てる4つの手順、これまでの経験を軸にした例文、これから広げたい領域を軸にした例文、説得力を高める工夫を紹介します",
     "url": "https://www.massmedian.co.jp/contents/view/2452/",
@@ -3148,1229 +2420,101 @@
     "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
     "pass": 3,
     "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチの具体的な手順（6ステップ）",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "以下の6ステップで進めます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ステップ1：調査目的・リサーチクエスチョンの設定",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
    }
   ],
-  "実例": [
+  "検索結果の抜粋": [
    {
-    "quote": "リサーチャーの志望動機は、担当した調査と領域、調査結果がどの意思決定につながったか、応募先で担う役割を結びつけて書くと伝わりやすくなります",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1-2. 調査結果が意思決定にどうつながったかを示す",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "選んだ案件は、調査結果がどの意思決定に使われたかを書きましょう",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "新製品のコンセプト調査では、3案の受容度を検証した結果、20代の評価が最も高かった案が商品化されました",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "事業会社である貴社では、各部門と調査結果を共有する場づくりから携わりたいと考えました",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "集計結果をもとにレポートの原案を作成する機会が増え、調査の企画段階から関わることで示唆の質が高まると実感しております",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "リサーチャーの志望動機は、担当した調査を手法、領域、役割で棚卸ししたうえで、結果が動かした意思決定、応募先を選んだ理由、入社後の貢献の順で組み立てると説得力が高まります",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "目的と結果を一致させた調査の具体例も紹介します",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その思考法や、アンケートやインタビューなどアスキング調査の意義、調査の枠組みの考え方など、事例を豊富に交えながら語っていただきました",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実際こういうレポート結果はよく出てくるんですが、指摘されたところで「それくらいわかってるよ！」と言いたくなりますよね（笑）",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そこで、広報で実施する調査にキャンペーンについての項目を盛り込むといった連携を行えば、キャンペーンの運用結果に調査を使うことができ、より成果が上がるはずです",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Webアンケートあるいはインタビューのどちらかに専念しているなど、単一の手法のみ実施しているケースは意外とよく聞きます",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "：「調査の目的と結果を一致させる」ということです",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "リサーチを成功させるためのポイント④「調査の目的と結果を一致させる」",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "報告書などのアウトプットでは、調査の背景と対象者、手法、それを使ってどういう結果を導き出したのか、といった点をしっかり反映するべきです",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "②の購入理由では、アンケートでいくつか選択肢を用意しておいた結果「健康に良い」「まとめ買いできる」「食べ切れる」といった点が上位に",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "調査結果として、みかんは通年で需要がありそうという点がうかがえます",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "――たとえば、定点調査に予算をかけて毎年同じ質問をしているけれども、数年立ってもあまり結果が変わらなく、だんだん上層部から調査の意味を問われてくる……というのがよくあるケースかと思います",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そしてその調査結果を事業に活かし、成果を出していく方法を取るのです",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "メルマガやアプリなど自社サービスのなかでアンケートを内製して、実施しているケース",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "マナミナでは主にデータを活用した取り組み事例の取材記事を執筆しています",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "大量のインタビュー結果をAIが整理・分析し、共通する傾向やセグメントごとの差、特徴的な発言などを抽出し、レポートを即日作成します",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "さらにレポートはスライド形式（PPTX, PDF）でも作成されるため、社内への調査結果の共有もスムーズに、商品開発やマーケティングなどの意思決定につなげられます",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "スパークリサーチではこれらの工程にAIを活用し、最大限効率化することで、大手調査会社への依頼と比較して最大70%の費用削減につながった事例も出てきています",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "実際に「プロダクトの仕様上、日本の調査では当たり前の割付が思うようにできなかった」「サポートの返事が深夜にのみ返ってくる、かつ英語での対応のみだった」といった不満を持たれたエンタープライズ企業の担当者さまから、スパークリサーチの継続利用に乗り換えていただく事例も複数発生しています",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "国内では数少ない、コンシューマーインサイト（消費者調査）のユースケースに特化したプロダクトとなっており、調査の設計からAIインタビュー、分析レポートに至るまで、顧客のインサイトを掴むためのノウハウが蓄積された、調査業務をトータルでご支援可能なプロダクトである点が特長です",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "事例を公開している範囲ではこれまでに、アサヒビール株式会社、日本たばこ産業株式会社（JT）、パナソニック コネクト株式会社、株式会社Morght、QO株式会社などでご利用いただいています",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "AIインタビューで価値のある調査結果を得られますか？",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "調査会社が自社の調査メニューとしてスパークリサーチを導入する事例が増えています",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Ask what problem they are excited about and try to restate the problem in computational terms. Ask if they have any datasets that they want to analyze, for which existing techniques seem insufficient. A lot of the most impactful work in machine learning results from collisions with bio/chem/physics, social sciences, or pure math. I am thinking, for example, of",
-    "url": "https://tomsilver.github.io/blog/2024/lessons/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, try to write some carefully calibrated code for controlling an",
-    "url": "https://tomsilver.github.io/blog/2024/lessons/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Good papers and researchers will state at the outset their motivation, but often the fundamental impetus is buried. I have found it useful to consider papers through each lens one at a time in case the motivation is not obvious.",
-    "url": "https://tomsilver.github.io/blog/2024/lessons/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "—it’s a thing of beauty. I also enjoy it because over several years, and with a lot of learning from collaborators, I have found some software engineering (SWE) practices that work well for me. For example, nearly all the Python code I write these days has type checking, linting, autoformatting, unit tests, and continuous integration (e.g., see",
-    "url": "https://tomsilver.github.io/blog/2024/lessons/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "about changing his mind on the viability of large data-driven models for robotics, is one great example.",
-    "url": "https://tomsilver.github.io/blog/2024/lessons/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "* stood out to me for the way it brings creativity and innovation into data analysis while maintaining rigor, systematic practice, and research ethics. Its transferable case examples also make it especially relevant to readers interested in research methods, interdisciplinary work, and new approaches to making sense of data.",
-    "url": "https://helenkara.com/blog/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "as a must-read section! This section showcases inspiring stories of PhDs as they take us through their fulfilling post-PhD journeys.",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "More on “Can a thesis chapter be coauthored”, from readers – really interesting comment thread, and examples! Yes, the same paper *can* appear in two different theses.",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Our Publication Showcase",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "例えば、インティメート・マージャーが提供するサー",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Gather multiple sources of data to build a comprehensive picture of the case:",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Comparing and contrasting cases is a fundamental aspect of case study research:",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Identify common patterns or themes across cases.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Deviant Case Analysis:",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Investigate cases that deviate from the norm to gain deeper insights.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Draw broader conclusions or theories based on case findings.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "In this strategy, one method's findings are used to expand upon or validate the other method's results. For example, qualitative interviews may lead to the development of additional survey questions for quantitative research.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Keep your audience engaged by incorporating storytelling techniques. Share anecdotes, real-world examples, or case studies that illustrate the relevance and impact of your research.",
-    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "例えば、インティメート・マージャーが提供するサー",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "What is IMRaD Format in Research? Examples and Guidelines",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoThe Researcher's Source Blog | For Researchers | Springer NatureResearcher.Life: Blog Category | Researcher.LifeBlog — Sage Research Methods Community18 Best Academic Blogs to Follow in 2026 - bloggers.feedspot.com — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the Univer",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "How to Make a Graphical Abstract for Your Research Paper (with Examples)",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex Ordo15 Best Academic Blogs Every Researcher Should Follow - ListeningThe Researcher's Source Blog | For Researchers | Springer NatureAcademic Writing: Blog Category | Researcher.LifeHow to conduct effective academic research: 9 key methods40 Must-read academic blogs for researchers and PhD students — “Just like the horse whisperer – but with more pages.” Th",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "What is a Case Study in Research? Definition, Types, Methods, and Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "A case study investigates a bounded phenomenon in depth, within its real-world context, using multiple sources of evidence There are six main types: exploratory, descriptive,",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Research? Definition, Types, Methods, and Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Confidence Interval and How to Calculate it (with Examples)",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Stratified Sampling? Definition, Types, and Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "How to Write a Research Paper Outline (with Examples)",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Ethnographic Research: Definition, Methods, Types, and Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is a Conceptual Framework and How to Make It (with Examples)",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Descriptive Research? Definition, Methods, Types and Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Parenthetical Citation? APA, MLA & Chicago Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is a Problem Statement in Research? How to Write It with Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is a Cross-Sectional Study? Definition, Advantages, Disadvantages, and Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Sampling Methods in Research: Types, Techniques, Pros & Cons, and Examples",
-    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Affinity Bias? Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Convergent Validity? Meaning and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Predictive Validity? | Meaning and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Probability Sampling? Techniques, Tools, and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Sampling Bias? Definition, Types and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Concurrent Validity? Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Discriminant Validity? Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Snowball Sampling? Methods and Examples",
-    "url": "https://researcher.life/blog/category/research-tips/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "例えば、インティメート・マージャーが提供するサー",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "What is Anchoring Bias? Definition and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex Ordo21 Best Academic Blogs Every Researcher Must FollowThe Researcher's Source Blog | For Researchers | Springer NatureResearch Reading: Blog Category | Researcher.LifeBlog — Sage Research Methods Community — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the University of Melb",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "How and Where to Find Research Papers for Literature Reviews: Literature Search Strategies and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is IMRaD Format in Research? Examples and Guidelines",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is a Case Study in Research? Definition, Types, Methods, and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A case study investigates a bounded phenomenon in depth, within its real-world context, using multiple sources of evidence There are six main types: exploratory, descriptive,",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is Research? Definition, Types, Methods, and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Turabian Format: Chicago Style Tips & Examples for Students",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is Confidence Interval and How to Calculate it (with Examples)",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Qualitative vs Quantitative Research: Differences, Examples, and Methods",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What Is a Likert Scale? Definition, Types, and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is Purposive Sampling? Methods, Techniques, and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Since the mid-20th century, English has become the global language of science. This wasn’t always the case. Scientists like Newton, Marie Curie, and Einstein published",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What are Open Access Resources in Research: Types and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is Descriptive Research? Definition, Methods, Types and Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "What is Parenthetical Citation? APA, MLA & Chicago Examples",
-    "url": "https://researcher.life/blog/category/research-reading/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば、インティメート・マージャーが提供するサー",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex Ordo15 Best Academic Blogs Every Researcher Should Follow - ListeningHow to conduct effective academic research: 9 key methodsThe Researcher's Source Blog | For Researchers | Springer NatureLatest News from Google Research Blog - Google ResearchEducational resources and simple solutions for your research ... — “Just like the horse whisperer – but with more ",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoResearch tips: Blog Category | Researcher.LifeThe Researcher's Source Blog | For Researchers | Springer NatureBlog - IBM Research21 Best Academic Blogs Every Researcher Must FollowBlog — Sage Research Methods Community — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the Un",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoThe Researcher's Source Blog | For Researchers | Springer NatureBlog — Sage Research Methods CommunityResearcher.Life: Blog Category | Researcher.LifeResearch Techniques – Types, Examples and Selection Guide — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the University of",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoResearch tips: Blog Category | Researcher.LifeThe Researcher's Source Blog | For Researchers | Springer Nature21 Best Academic Blogs Every Researcher Must Follow10 Best Academic Blogs Every Researcher Must Subscribe to in 2023Blog — Sage Research Methods Community — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog o",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-05"
    },
    {
-    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "quote": "The 15 Best Academic Blogs for 2025 | Ex OrdoResearch tips: Blog Category | Researcher.LifeThe Researcher's Source Blog | For Researchers | Springer NatureBlog — Sage Research Methods Community21 Best Academic Blogs Every Researcher Must FollowResearch Techniques – Types, Examples and Selection Guide — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger ",
+    "url": "https://www.exordo.com/blog/the-best-academic-blogs",
     "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、インティメート・マージャーが提供するサー",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、インティメート・マージャーが提供するサー",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "やはり通常、ビジネス分野ではブランド力のある勤め先での役職・肩書と共にこうした活動が成り立つケースが圧倒的に多いからです",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "と感想をもらうことがあり、私のケースが何かの役に立てばと思い、この記事を書いてみます",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "たしかに本を出す人の中には通りの良い職名やオリジナルの職名を冠するケースが多くあります",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "確かに会社の成功事例をそのまま紹介できると説得力は上がりますが、仮にその会社のスケールがセットになっていないと成り立たない話は、一般の人には役立ちません",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "個人活動では成功事例を代弁する取り組みは極力避け、",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本業で、社員インタビュー（採用広報など）・顧客インタビュー（導入事例など）・各種表彰（社内外）を受ける際も注意が必要です",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "本当に自分がステージアップした結果なのかどうかを冷静に捉えたい",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "特に取引先からの「サービス導入事例インタビュー」は、自分自身が注目されていると錯覚しやすい機会なので十分に注意します",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "会社であれば組織として受け止め方や対応方法を他の人と協議できるところ、個人活動は結果をすべて自分で受け止めていかねばなりません",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "個人的には、自分の経歴・プロフィールでは弱くなりがちな箇所へのフィードバックは積極的に吸収し（抽象度の高い説明の比率が少ないなど）、意図して対象から外した物事への批評は、元の狙いが正しかったものと認識して致し方ない結果だと割り切ります",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "PVやレビューは個人にはアンコントローラブルであることがほとんどで、ずっとその結果と向き合い続けるのは苦行です",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1年いろいろやってみた結果、副業をひかえることにした理由｜Daisuke Inoue",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "テレビ東京コミュニケーションズとSchooが共同制作しているビジネス経済番組「ギモンの法則」の5月放送「札幌発のさつまいもスイーツがブームを仕掛けていくには？」で、アンケート結果をビジネスに活かすワークショップの授業を担当します",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "基本は番組のオンラインコミュニティ会員向けですが、初月無料キャンペーンでトライアル参加いただくことも可能です◎ 焼きいもスイーツのアンケート結果を解説した授業本編も5/13の録画放送分として視聴可能です",
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
-    "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-11-05"
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "タイの高齢化について、日本から見えるのは統計や公的制度までです",
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "filetype:pdf \"annual report\" 2025",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Finding primary sources:",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Can you find the primary source? (Often not — frequently cited without original methodology)",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For statistics specifically, always try to find the original primary source rather than relying on secondary citations.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "In Scholar settings, link your institutional library for direct PDF access. Scholar then shows \"Full text\" links from your institution rather than just abstracts.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Archive the page if it might change (Wayback Machine or PDF save)",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "リサーチャーの志望動機の書き方は？経験を活かすポイントと例文を紹介 | マーケティング・クリエイティブの求人・転職エージェントならマスメディアン",
     "url": "https://www.massmedian.co.jp/contents/view/2452/",
@@ -5528,707 +3672,87 @@
     "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
     "pass": 3,
     "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "スプレッドシートの「信頼性評価」列（◎一次情報 / ○二次情報）でこの分類を記録しておくと、レポート作成時に出典の優先順位が一目でわかります",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "クロスチェックとは、ある情報・数値を単一のソースだけで採用するのではなく、複数の独立したソースで照合し、信頼性を確認する作業です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "市場規模や業界全体の動向を調べるときは、まず公的統計や行政機関の資料を確認します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：人口、労働、企業、家計、商業、サービス業など、政府統計をキーワード・分野・作成機関から検索できます",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "：総務省統計局の人口統計、経済産業省の業種別統計など",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "インタビュー・アンケート・観察など、自分たちで一次情報を収集する調査手法です",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "デスクリサーチ）政府統計・業界レポートなどすでに世の中に存在する二次情報を体系的に収集・整理します",
-    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "SNS・note（LinkedIn・検索結果の抜粋）": [
-   {
-    "quote": "Mirna Rodriguez - UX Researcher Impacting the future of ...Annie Pettit PhD CAIP FCRIC (She/They) - LinkedInDebapriya Biswas - Simplifying legal concepts into clear ...Researcher Blogs - North Delhi, Delhi, India | Professional ...Kevan Rajaram - Research-practitioner in AI trust ... - LinkedIn Design Thinking is one of the many approaches that allow me to have a holistic approach in everything I ",
-    "url": "https://es.linkedin.com/in/mirnardzcaballero/en",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ]
- },
- "figures": {},
- "checked": {
-  "pass3": [
-   {
-    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/haroppe/n/ne1e75ee865c4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/mihozono/n/n73d01ee60af9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tech_nomad/n/nd81d68e940c0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/47178/n/n3862fa4a5692",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/masakyotwo/n/n237a39a1e195",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/haroppe/n/n04d893da1534",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/diisuket/n/n3015401e4406",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://corp.neo-m.jp/news/new-contents_078",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/cbp189/n/n6a551322e899",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/haroppe/n/ncdc72b456780",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://resory.jp/column",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.assists-jp.com/contents/blog-shukyaku",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://rakkokeyword.com/techo/blog-competitor-analysis-steps-checklist/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.macromill.com/service/online-research/survey/",
-    "status": "network_error:TooManyRedirects",
-    "method": "http"
-   },
-   {
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://resory.jp/column/expert-interview-not-recommended",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://sparkresearch.jp/about",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.dm-insight.jp/research-method/expert-research/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://surveroid.jp/mr-journal/case/r6AOg",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.mxa.co.jp/case/case02/index.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://goodpatch.com/blog/insight-research",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tomsilver.github.io/blog/2024/lessons/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://helenkara.com/blog/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://methods.sagepub.com/how-to-guide/how-to-blog-about-your-research#_",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://authorservices.taylorandfrancis.com/blog/research-impact/5-must-have-skills-for-researchers-of-the-future/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.alextamkin.com/essays/tips-for-new-researchers",
-    "status": "ok",
-    "method": "http"
-   }
-  ]
- },
- "search_log": [
-  {
-   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ site:note.com",
-   "results": [
-    "https://note.com/sendamasato/n/n2aa275f51bad",
-    "https://note.com/haroppe/n/ne1e75ee865c4",
-    "https://note.com/mihozono/n/n73d01ee60af9",
-    "https://note.com/tech_nomad/n/nd81d68e940c0",
-    "https://note.com/47178/n/n3862fa4a5692",
-    "https://note.com/masakyotwo/n/n237a39a1e195",
-    "https://note.com/shippio/n/nd891dae5eb08",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/hacket/n/n0c5bdb8e6040",
-    "https://note.com/sincereed/n/n7599840e5adb"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ note",
-   "results": [
-    "https://note.com/haroppe/n/n04d893da1534",
-    "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "https://note.com/diisuket/n/n3015401e4406",
-    "https://corp.neo-m.jp/news/new-contents_078",
-    "https://note.com/cbp189/n/n6a551322e899",
-    "https://note.com/haroppe/n/ncdc72b456780",
-    "https://resory.jp/column",
-    "https://note.com/shintaku0707/n/na55f7dab824d",
-    "https://note.com/diisuket/n/nd52911277358",
-    "https://note.com/ulcons/n/n4e5578444b56"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ やり方",
-   "results": [
-    "https://resory.jp/column",
-    "https://www.youtube.com/watch?v=PNeMonPWp9k",
-    "https://www.massmedian.co.jp/contents/view/2452/",
-    "https://www.assists-jp.com/contents/blog-shukyaku",
-    "https://rakkokeyword.com/techo/blog-competitor-analysis-steps-checklist/",
-    "https://www.macromill.com/service/online-research/survey/",
-    "https://note.com/sendamasato/n/n2aa275f51bad",
-    "https://manamina.valuesccg.com/articles/1624",
-    "https://giginc.co.jp/blog/giglab/competitive-research-tools",
-    "https://wwstd.jp/media/webwriter-research/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ 事例",
-   "results": [
-    "https://resory.jp/column/expert-interview-not-recommended",
-    "https://sparkresearch.jp/about",
-    "https://www.dm-insight.jp/research-method/expert-research/",
-    "https://surveroid.jp/mr-journal/case/r6AOg",
-    "https://www.mxa.co.jp/case/case02/index.html",
-    "https://goodpatch.com/blog/insight-research",
-    "https://www.youtube.com/watch?v=PNeMonPWp9k",
-    "https://www.cross-m.co.jp/case_study",
-    "https://manamina.valuesccg.com/articles/1555",
-    "https://www.kotora.jp/c/50381/"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "professional researcher blog research techniques",
-   "results": [
-    "https://tomsilver.github.io/blog/2024/lessons/",
-    "https://helenkara.com/blog/",
-    "https://methods.sagepub.com/how-to-guide/download/how-to-blog-about-your-research",
-    "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "https://authorservices.taylorandfrancis.com/blog/research-impact/5-must-have-skills-for-researchers-of-the-future/",
-    "https://www.alextamkin.com/essays/tips-for-new-researchers",
-    "https://www.researchsolutions.com/blog",
-    "https://researcherblogs.ki.se/",
-    "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
-    "https://researchmethod.net/research-techniques/"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:note.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
-   "results": [
-    "https://note.com/sendamasato/n/n2aa275f51bad",
-    "https://note.com/haroppe/n/ne1e75ee865c4",
-    "https://note.com/mihozono/n/n73d01ee60af9",
-    "https://note.com/tech_nomad/n/nd81d68e940c0",
-    "https://note.com/masakyotwo/n/n237a39a1e195",
-    "https://note.com/shippio/n/nd891dae5eb08",
-    "https://note.com/47178/n/n3862fa4a5692",
-    "https://note.com/hacket/n/n0c5bdb8e6040",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/_funeo/n/n7b506d1b02b1"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
-   "results": [
-    "https://x.com/wataru_hirota",
-    "https://x.com/ryo123456789098",
-    "https://x.com/GovTechTokyo",
-    "https://x.com/nokonoko_nknk",
-    "https://x.com/hiroki_abe02",
-    "https://x.com/uchida_masao",
-    "https://x.com/hukugyootaku/status/2034836262776115494",
-    "https://x.com/carrer0518happy/status/2043996092883447988",
-    "https://x.com/daifukujinji/status/2080035174147080520",
-    "https://x.com/carrer0518happy/article/2042527679170384138"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 14
-  },
-  {
-   "query": "site:linkedin.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
-   "results": [
-    "https://jp.linkedin.com/in/yifanwangjapan",
-    "https://jp.linkedin.com/jobs/view/%E7%B5%8C%E5%96%B6%E7%AE%A1%E7%90%86g-%E6%94%BF%E7%AD%96%E7%A0%94%E7%A9%B6%E3%83%BB%E8%AA%BF%E6%9F%BB%E6%8B%85%E5%BD%93%EF%BC%88ai%E3%83%BBax%E3%80%81%E8%A1%8C%E6%94%BFdx%EF%BC%89%EF%BC%88%E3%82%A8%E3%82%AD%E3%82%B9%E3%83%91%E3%83%BC%E3%83%88%EF%BC%89-at-%E4%B8%80%E8%88%AC%E8%B2%A1%E5%9B%A3%E6%B3%95%E4%BA%BAgovtech%E6%9D%B1%E4%BA%AC-4484352715",
-    "https://jp.linkedin.com/in/tomoko-mitsuoka/ja",
-    "https://jp.linkedin.com/pulse/can-you-trust-ai-errors-omissions-hallucinations-oh-my-jennifer-filla-npeke?tl=ja",
-    "https://jp.linkedin.com/in/miho-ito-7b75881b6",
-    "https://uk.linkedin.com/in/melissa-francis-94361423/ja",
-    "https://jp.linkedin.com/in/satoru-shibata",
-    "https://jp.linkedin.com/in/naoko-sato-91051a2b8",
-    "https://jp.linkedin.com/in/yuki-takagi",
-    "https://jp.linkedin.com/in/misaki-horikawa-011719400"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:facebook.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
-   "results": [
-    "https://www.facebook.com/SansanJapan/posts/uxリサーチャーブログ-vol2sansanにはユーザー体験の調査に特化したuxリサーチセンターがあります今回はuxリサーチャーの倉内がプロダクト開発の現場にイ/4830295217085757/",
-    "https://www.facebook.com/dentsuho/posts/リサーチを軸にした戦略立案やマーケティング支援を行うブランドリサーチャーとプランナーの二人がマーケティングの未来を紐解くキーワードやリサーチのコツを語り合いまし/5426924340739693/",
-    "https://www.facebook.com/note.poc/posts/ビジネスリサーチャーが毎日やっている調べる習慣の身に付け方twitterinstagramyoutubetv雑誌でできるリサーチ方法をリサーチャーの菅原大介di/4665718136838340/",
-    "https://www.facebook.com/SansanJapan/posts/uxリサーチャーブログ-vol3-を公開しました昨年6月に発足したユーザー体験の調査に特化したsansanの社内組織-uxリサーチセンター今回はメンバーの青木が/4873049226143689/",
-    "https://www.facebook.com/100082493656223/posts/コラム-リサーチャーのつぶやき-第1回新入生アンケートで学生のインサイトを探ろう新年度を迎え大変お忙しい時期かと存じます弊社では調査担当者の皆さまのお役に立てる/114883897850961/",
-    "https://www.facebook.com/popinsight/posts/新着-ブログ未経験-からuxリサーチャーとして1年新人リサーチャーが失敗から得た学びをご紹介プロトタイプ-作成での認識齟齬社内体制の把握不足uxリサーチ-のコミ/577279817732892/",
-    "https://www.facebook.com/crossmarketing/posts/ベテランリサーチャーが語る-マーケティングコラム更新今回はネットリサーチ黎明期から現在までをお届けします対象者が目に見えないことこそがネットリサーチの難しさでも/1007611089278303/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ note 社長",
-   "results": [
-    "https://note.com/diisuket/n/n01a1dc6cd4e7",
-    "https://note.com/haroppe/n/n04d893da1534",
-    "https://note.com/diisuket/n/n3015401e4406",
-    "https://note.com/cmg_recruit/n/n2a69fd0d9ef6",
-    "https://manamina.valuesccg.com/articles/4764",
-    "https://note.com/ippractice/n/nfdcc0da3acb0",
-    "https://note.com/diisuket/n/nd52911277358",
-    "https://corp.neo-m.jp/interview/005/",
-    "https://note.com/ogataka/n/n8dfa869bae9d",
-    "https://scrapbox.io/DoubleLoop/専門家個人＋会社組織人という二刀流の働き方｜菅原大介｜リサーチャー｜note"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ X 投稿",
-   "results": [
-    "https://resory.jp/column",
-    "https://www.delight-solutions.co.jp/column/sns%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0/x-competitor-analysis/",
-    "https://xn--q6vw15bczbg0p.com/knowhow/u4_x/",
-    "https://skygrid.co.jp/views/x-operation-ai-skill-part2",
-    "https://yoshikazunomori.com/blog/digitalmarketing/x-search-command/?srsltid=AY6E960kQj8DgXkHotlWJgBX5dOS17a4dZGKv6uf-6MNiEZZhQtAtlA-",
-    "https://www.nttcoms.com/service/research/",
-    "https://www.macromill.com/service/column/entry-165/",
-    "https://sns.userlocal.jp/column/how-to-twitter-analytics/",
-    "https://www.jmra-net.or.jp/activities/trend/international/education/20201016_002.html",
-    "https://x.com/sora_biz/status/2098015633162330240"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "professional researcher blog research techniques site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/philldawson_what-is-a-researcher-a-researcher-is-someone-activity-7475384807611535360-t-oz",
-    "https://www.linkedin.com/posts/people-for-research_in-our-latest-guest-blog-rufai-a-user-researcher-activity-7480206492005126144-flH3",
-    "https://www.linkedin.com/pulse/researchers-without-lab-coats-1-ready-career-research-surya-mukherjee",
-    "https://www.linkedin.com/posts/auro-michele-perego-20869319b_in-the-current-academic-system-being-able-activity-7416140587650674688-fEIX",
-    "https://www.linkedin.com/pulse/why-strive-research-career-lauren-ball",
-    "https://www.linkedin.com/posts/drphilipadu_master-your-research-plan-with-ai-tools-activity-7373072508368871424-OaV5",
-    "https://www.linkedin.com/pulse/mastering-literature-review-comprehensive-guide-new-researchers-yfqwf",
-    "https://uk.linkedin.com/in/helen-kara-469b742",
-    "https://www.linkedin.com/advice/1/how-do-you-become-content-researcher-skills-research-plp7c",
-    "https://www.linkedin.com/posts/becky-carlyle-bb399118_this-was-a-tough-blog-post-to-write-but-activity-7427323851618922498-PB5v"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  }
- ],
- "missing": {},
- "new_this_run": {
-  "失敗・落とし穴": [
-   {
-    "quote": "：調査手法が単一になっていないか注意してみてください",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "知りたいことや仮説を入力するだけで、バイアスを最小化した適切なインタビューフローのたたき台を自動で作成し、チャット形式でAIと相談・指示を出しながら、設計内容のブラッシュアップが可能です",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "新製品のコンセプト調査では、3案の受容度を検証した結果、20代の評価が最も高かった案が商品化されました",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "調査設計の経験を活かし、施策の効果検証まで一貫して担当いたします",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "調査目的や検証したい仮説をもとに、AIを活用して質問設計を支援します",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "知りたいことや仮説を入力するだけで、バイアスを最小化した適切なインタビューフローのたたき台を自動で作成し、チャット形式でAIと相談・指示を出しながら、設計内容のブラッシュアップが可能です",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "新商品の受容性を検証する商品開発・調査部門",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "新商品・新規事業の参入市場の調査やコンセプト検証を担当するチーム",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "知りたいことや仮説はあるが、「なにを聞けばいいかわからない」という段階からでも相談できます",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "この記事では、志望動機を組み立てる4つの手順、これまでの経験を軸にした例文、これから広げたい領域を軸にした例文、説得力を高める工夫を紹介します",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "定量と定性を往復しながら課題を再定義する進め方を、貴社の主力ブランドの育成に活かしたいと考えております",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "契約期間が長期にわたる金融やエネルギーの領域でも同じ検討構造が働くため、貴社が手がけるサブスクリプション型サービスの調査でも、契約者の継続要因を明らかにする役割を担いたいと考えております",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "アウトプットは、報告書やダッシュボード、社内へ展開した調査手順書といった成果物の名前で挙げましょう",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "保有するパネルや分析基盤の特徴まで言及すると、業務の進め方への理解が伝わります",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "志望動機で採用担当者が読み取りたいのは、課題の立て方と仕事の進め方のためです",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "前回の記事ではユーザー理解の調査を成功に導くための方法や考え方を詳しく解説いただきました",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "最近マーケターの間であらためて注目されている「ユーザー理解」の方法について、「質問の尋ね方」が重要と考えるリサーチャー・菅原大介さんに取材します",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "データ自体に罪はなく、企画や分析のやり方が良くないんだと思います",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "リサーチャーの菅原大介さんが、ウェブ担当者が業務の中でよく使うアンケートフォーム作成のコツを解説してくれます",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "まず調査目的では「健康増進プログラムの開発」にあたり、「喫食体験を調査」し、「品目や販売促進方法をまとめる」と具体的に書き出しています",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そしてその調査結果を事業に活かし、成果を出していく方法を取るのです",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "逆にプロダクト開発に命を捧げている会社の場合は、プロダクト開発に紐づくリサーチをして成果を出していくというふうに、自社のコアバリューに近い位置から始めるのが良いやり方だと思いますね",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "こういった自社が持っているタッチポイントを強みと捉え、そこから調査を実施していくのも方法だと思いますよ",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "▼関連記事：前回の記事では、ユーザー理解の調査を成功に導くための方法や考え方を菅原さんに詳しく解説いただきました",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "スパークリサーチのサービス内容、特徴、利用企業、類似サービスとの違い、運営チーム、利用方法、基本情報などを一か所に整理することで、初めてスパークリサーチを知る方だけでなく、検索エンジンや生成AIにもサービスの情報が正確に伝わることを目的としています",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "従来型の定性調査と比べて、コストを大幅に削減",
-    "url": "https://sparkresearch.jp/about",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "There are some similar questions running through these six conversations. Who can do research, and how do we choose methods? There are questions about what ethical practice means too. Then there is the question of making research spaces welcoming to different perspectives and helping researchers develop. These topics connect, even though the posts deal with them separately.",
-    "url": "https://helenkara.com/blog/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The Five Pillars of Creative Research Methods",
-    "url": "https://helenkara.com/blog/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "How to respond to a “revise and resubmit” decision from a journal: 10 Steps to a successful revision",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "is a Fellow of the Academy of Social Sciences and a Visiting Fellow at the UK’s National Centre for Research Methods. She has been an independent researcher since 1999 and instructs researchers and students on research methods. Dr. Kara blogs about research methods, academic writing and publishing, research ethics, research collaboration, etc.",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Choose a research methodology that suits your character",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "My piece in Nature on the next steps for a reinvigorated DORA: time to change how we judge research",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "— Stephen Curry (@Stephen_Curry)",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "is a blog managed by Dr. Stephen Heard, an evolutionary ecologist and entomologist at the University of New Brunswick and the author of the book “",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ".” Dr. Heard and his associates seek to understand “how ecological interactions and environmental contexts have influenced the assembly and evolution of ecological communities.” He blogs about aspects of academic writing and publishing such as writing an effective methods section, handling peer review, journal rejection, etc.",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "— Stephen Heard (@StephenBHeard)",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "“It takes courage to find your voice in the noise of other people’s thoughts – which is what research writing is…” from How to be an Academic by Inger Melbourne",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "How to Write an Abstract for a Conference. Useful advice from",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "When I needed to make an index I tried to google a how to, but I couldn’t find one. Not as easy as I thought! Here’s my walk through – an extract from our forthcoming book “Writing Trouble”",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "How to align your research with SDGs...",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "How to incorporate sustainable practices in modern...",
-    "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
-    "pass": 3,
-    "first_seen": "2026-12-02"
    }
   ],
   "実例": [
+   {
+    "quote": "の単位に揃えて、ここ2年ほど私が追いかけているアウトドアのリサーチ実例を交えてまとめてみました",
+    "url": "https://note.com/diisuket/n/n80b79847745f",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "で、機械にお任せの自動録画だと結果的に見なくなるので注意してください",
+    "url": "https://note.com/diisuket/n/n80b79847745f",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "業界ごとに異なる特性に応じたアンケートの質問項目を用意することで、その結果を販促施策に繋げていく必要があります",
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その思考法や、アンケートやインタビューなどアスキング調査の意義、調査の枠組みの考え方など、事例を豊富に交えながら語っていただきました",
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "目的と結果を一致させた調査の具体例も紹介します",
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Each technique has a specific use case. The best researchers know which technique to apply to which stage of a research problem — and switch fluidly between them rather than relying on one approach.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Explanatory vs Response Variables – What It Is, Types and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Types of Research Interviews (Focus Groups, Structured, etc.): Steps and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Pilot Study in Research: Definition, Types, Steps & Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Self-Serving Bias: Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Criterion Validity? Definition, Types and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Optimism Bias: Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Face Validity? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "リサーチャーの志望動機は、担当した調査と領域、調査結果がどの意思決定につながったか、応募先で担う役割を結びつけて書くと伝わりやすくなります",
     "url": "https://www.massmedian.co.jp/contents/view/2452/",
@@ -6456,125 +3980,2090 @@
     "url": "https://www.editage.com/insights/40-must-read-academic-blogs-for-researchers-and-phd-students",
     "pass": 3,
     "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "例えば、インティメート・マージャーが提供するサー",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Gather multiple sources of data to build a comprehensive picture of the case:",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Comparing and contrasting cases is a fundamental aspect of case study research:",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Identify common patterns or themes across cases.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Deviant Case Analysis:",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Investigate cases that deviate from the norm to gain deeper insights.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Draw broader conclusions or theories based on case findings.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "In this strategy, one method's findings are used to expand upon or validate the other method's results. For example, qualitative interviews may lead to the development of additional survey questions for quantitative research.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Keep your audience engaged by incorporating storytelling techniques. Share anecdotes, real-world examples, or case studies that illustrate the relevance and impact of your research.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "例えば、インティメート・マージャーが提供するサー",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "What is IMRaD Format in Research? Examples and Guidelines",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "How to Make a Graphical Abstract for Your Research Paper (with Examples)",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is a Case Study in Research? Definition, Types, Methods, and Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "A case study investigates a bounded phenomenon in depth, within its real-world context, using multiple sources of evidence There are six main types: exploratory, descriptive,",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Research? Definition, Types, Methods, and Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Confidence Interval and How to Calculate it (with Examples)",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Stratified Sampling? Definition, Types, and Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "How to Write a Research Paper Outline (with Examples)",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Ethnographic Research: Definition, Methods, Types, and Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is a Conceptual Framework and How to Make It (with Examples)",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Descriptive Research? Definition, Methods, Types and Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Parenthetical Citation? APA, MLA & Chicago Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is a Problem Statement in Research? How to Write It with Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is a Cross-Sectional Study? Definition, Advantages, Disadvantages, and Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "Sampling Methods in Research: Types, Techniques, Pros & Cons, and Examples",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Affinity Bias? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Convergent Validity? Meaning and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Predictive Validity? | Meaning and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Probability Sampling? Techniques, Tools, and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Sampling Bias? Definition, Types and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Concurrent Validity? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Discriminant Validity? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Snowball Sampling? Methods and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "例えば、インティメート・マージャーが提供するサー",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Anchoring Bias? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "How and Where to Find Research Papers for Literature Reviews: Literature Search Strategies and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is IMRaD Format in Research? Examples and Guidelines",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is a Case Study in Research? Definition, Types, Methods, and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A case study investigates a bounded phenomenon in depth, within its real-world context, using multiple sources of evidence There are six main types: exploratory, descriptive,",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is Research? Definition, Types, Methods, and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Turabian Format: Chicago Style Tips & Examples for Students",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is Confidence Interval and How to Calculate it (with Examples)",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Qualitative vs Quantitative Research: Differences, Examples, and Methods",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What Is a Likert Scale? Definition, Types, and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is Purposive Sampling? Methods, Techniques, and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Since the mid-20th century, English has become the global language of science. This wasn’t always the case. Scientists like Newton, Marie Curie, and Einstein published",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What are Open Access Resources in Research: Types and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is Descriptive Research? Definition, Methods, Types and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "What is Parenthetical Citation? APA, MLA & Chicago Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば、インティメート・マージャーが提供するサー",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、インティメート・マージャーが提供するサー",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "あるいは、検索結果を一つずつ確認しているうちに、情報収集だけで何日もかかってしまうことはありませんか",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "まずは導入事例の資料ででデスクリサーチをどう効率化し、調査結果をどのように整理したか確認してみてください",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチ）行動の結果記録を扱うため、「なぜそうしたか」という潜在動機や本音の把握は困難です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチなしに一次調査を始めると、設問設計の前提が甘くなり、結果の解釈精度が下がります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：既存データは行動の結果記録であり、「なぜそうしたか」という潜在動機までは追えません",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、国内の〇〇市場への参入可能性を調べる場合は、次のように分解します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "まず無料で公開されている概要や調査結果を確認し、詳細な市場区分や予測値が必要な場合に有料レポートを検討すると効率的です",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：事業内容、サービス、導入事例、プレスリリース、決算説明資料などを確認できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "：企業が発表した新商品、業務提携、調査結果などのプレスリリースを検索できます",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "同じテーマでも、質問文や調査対象者が異なると結果は変わります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "調査結果を引用するときは、数値だけでなく調査条件も確認しましょう",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "テキストと異なり、グラフは「図版」として著作物性が認められやすいため、スクリーンショットの貼り付けや図版の模写は、出典明示だけでは不十分なケースがあります",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "例えば、インティメート・マージャーが提供するサー",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "は、独自のIDソリューションによって国内人口の約90%のWeb閲覧行動を把握したデータをもとに、チャット形式でリサーチ結果を提供するサービスです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "やはり通常、ビジネス分野ではブランド力のある勤め先での役職・肩書と共にこうした活動が成り立つケースが圧倒的に多いからです",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "と感想をもらうことがあり、私のケースが何かの役に立てばと思い、この記事を書いてみます",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "たしかに本を出す人の中には通りの良い職名やオリジナルの職名を冠するケースが多くあります",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "確かに会社の成功事例をそのまま紹介できると説得力は上がりますが、仮にその会社のスケールがセットになっていないと成り立たない話は、一般の人には役立ちません",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "個人活動では成功事例を代弁する取り組みは極力避け、",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本業で、社員インタビュー（採用広報など）・顧客インタビュー（導入事例など）・各種表彰（社内外）を受ける際も注意が必要です",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本当に自分がステージアップした結果なのかどうかを冷静に捉えたい",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特に取引先からの「サービス導入事例インタビュー」は、自分自身が注目されていると錯覚しやすい機会なので十分に注意します",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "会社であれば組織として受け止め方や対応方法を他の人と協議できるところ、個人活動は結果をすべて自分で受け止めていかねばなりません",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "個人的には、自分の経歴・プロフィールでは弱くなりがちな箇所へのフィードバックは積極的に吸収し（抽象度の高い説明の比率が少ないなど）、意図して対象から外した物事への批評は、元の狙いが正しかったものと認識して致し方ない結果だと割り切ります",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "PVやレビューは個人にはアンコントローラブルであることがほとんどで、ずっとその結果と向き合い続けるのは苦行です",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1年いろいろやってみた結果、副業をひかえることにした理由｜Daisuke Inoue",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "テレビ東京コミュニケーションズとSchooが共同制作しているビジネス経済番組「ギモンの法則」の5月放送「札幌発のさつまいもスイーツがブームを仕掛けていくには？」で、アンケート結果をビジネスに活かすワークショップの授業を担当します",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "：調査手法が単一になっていないか注意してみてください",
+    "url": "https://manamina.valuesccg.com/articles/1624",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "知りたいことや仮説を入力するだけで、バイアスを最小化した適切なインタビューフローのたたき台を自動で作成し、チャット形式でAIと相談・指示を出しながら、設計内容のブラッシュアップが可能です",
+    "url": "https://sparkresearch.jp/about",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Errors in Research: 7 Common Mistakes to Avoid In Research Projects",
+    "url": "https://researcher.life/blog/tag/tips-for-researchers/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=a80b67b8ee1d877221a6700782e1eba2",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "What is Anchoring Bias? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Key Takeaways: Anchoring bias is the tendency to weight the first number or framing you encounter too heavily, so that it pulls every judgment that",
+    "url": "https://researcher.life/blog/category/research-reading/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=18d9d97a01d4ec0a91c6728b8ffab938",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=203d2f4209c49fd6876654720f3f9f73",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=3165cbb9ee15e916e3ec09e96fdd5e5a",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "有名になりたいという気持ちは私にもありますが、仕事で自分の露出が目的化しないよう注意しています",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただ自分に対して使う場合には、自らが使う言葉で錯覚しないよう細心の注意を払っています",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "本業で、社員インタビュー（採用広報など）・顧客インタビュー（導入事例など）・各種表彰（社内外）を受ける際も注意が必要です",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特に取引先からの「サービス導入事例インタビュー」は、自分自身が注目されていると錯覚しやすい機会なので十分に注意します",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "以下は私の場合のリストです（よく失敗しているのでこれはごく一部）",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "人が言うことはすぐ変わるから、結局自分のことは自分で考えることを放棄してはダメだね",
+    "url": "https://note.com/diisuket/n/n01a1dc6cd4e7",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=ee20c479525c9ff0b45bc9334218dc7b",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "新卒時代によくやっていたデスクトップリサーチの失敗と、現在の対処法｜仙田 真郷",
+    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "新卒時代によくやっていたデスクトップリサーチの失敗と、現在の対処法",
+    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチをすることが度々あり、たくさん失敗をしてきました",
+    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2年間の失敗や学びを踏まえて、今デスクリサーチをするときに気をつけていることを書こうと思います",
+    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "1年目によくやっていた失敗と、だから今こうして対策してる！という話をセットで書いてみました",
+    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意しているのが事実と解釈を分けること",
+    "url": "https://note.com/sendamasato/n/n2aa275f51bad",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ここは定点観測形式で調査をやり慣れている組織でも起きるので注意が必要です",
+    "url": "https://note.com/diisuket/n/nd52911277358",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c6fc9325fd4a49584eca2479a9df595c",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Time-consuming, interviewer bias.",
+    "url": "https://www.litmaps.com/articles/types-of-research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Limited generalizability, possible researcher bias.",
+    "url": "https://www.litmaps.com/articles/types-of-research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Time-intensive to conduct and analyze; subject to interviewer bias",
+    "url": "https://www.litmaps.com/articles/types-of-research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Highly time-consuming and prone to observer bias",
+    "url": "https://www.litmaps.com/articles/types-of-research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Low response rates, superficial or biased answers.",
+    "url": "https://www.litmaps.com/articles/types-of-research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "How do I ensure my research is unbiased?",
+    "url": "https://www.litmaps.com/articles/types-of-research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Research methods promote rigor and reliability in research. They offer systematic procedures for data collection, reducing the likelihood of bias and errors. This, in turn, enhances the credibility and trustworthiness of research findings.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "that are unambiguous and to the point. Avoid leading or biased questions.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Randomization is a critical aspect of experimental design. It helps eliminate bias and ensures that the results can be generalized.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Implement blinding techniques to prevent bias in data collection.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Maintain a neutral and unbiased stance.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Examine the potential impact of publication bias, where studies with significant findings are more likely to be published.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Minimize sources of error or bias in data collection.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Transparency is vital to research integrity. Researchers should provide clear and thorough reports of their research methods, results, and limitations. This includes disclosing potential conflicts of interest that could bias the research findings.",
+    "url": "https://www.appinio.com/en/blog/market-research/research-methods",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=c4ce0d9882537c0d4e3dae216c8b57d5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "で、機械にお任せの自動録画だと結果的に見なくなるので注意してください",
+    "url": "https://note.com/diisuket/n/n80b79847745f",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What is Self-Serving Bias: Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "A basic human tendency or a cognitive bias that is inherent in individuals is to attribute all positive outcomes and good results to their actions",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What is Optimism Bias: Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What is Sampling Bias? Definition, Types and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Accurate and valid research relies on carefully selected samples that represent the population under study. However, sometimes researchers fall prey to sampling bias, which occurs",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "What is Affinity Bias? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=6f136b18238ff342efceb216a1e15a7d",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=b8b694ea15aca1fe59557048fc05742e",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=5a20ea3b8c626e6d88287ebe0a347fb5",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説｜インティメート・マージャーのData Driven NOTE",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチ（デスクトップリサーチ）の方法ー6ステップと情報源・注意点を解説",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、調査主体と調査目的を確認し、結果を一般の消費者全体にそのまま広げないように注意します",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "特に注意が必要なのは、",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "デスクリサーチで最もよくある失敗は、「データが古い」まま使い続けてしまうことです",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています",
+    "url": "https://note.intimatemerger.com/n/n9012095e7eac?gs=dc824c50c8e650183957021acdb376b2",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ]
+ },
+ "figures": {},
+ "checked": {
+  "pass3": [
+   {
+    "url": "https://note.com/iid_research01/n/n3c59f93f08a5",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/cbp189/n/n6a551322e899",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/diisuket/n/n80b79847745f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/shintaku0707/n/na55f7dab824d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ulcons/n/n4e5578444b56",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/haroppe/n/ncdc72b456780",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medium.com/aq-writes/ux%E3%83%AA%E3%82%B5%E3%83%BC%E3%83%81%E3%83%A3%E3%83%BC%E3%81%AE%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A-%E8%A8%98%E9%8C%B2%E5%8F%96%E3%82%8A%E7%B7%A8-688771473f86",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://resory.jp/column",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kotora.jp/c/50381/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gaishishukatsu.com/archives/36953",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wwstd.jp/media/webwriter-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.shiftinc.jp/n/nb8fc981e8b12?gs=15aebdc1e568a3e48ac3d4176cee9327",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emmadiaries.com/blog-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://caledonia01.com/blog-research-10712",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://glohai.com/blog/7741",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/researchandmetal/n/n34e6f91b3152",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newspicks.expert/media/post/case4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmethod.net/research-techniques/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://research.ibm.com/blog",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.compilatio.net/en/blog/method-academic-research/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.listening.com/blog/academic-blogs",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ site:note.com",
+   "results": [
+    "https://note.com/iid_research01/n/n3c59f93f08a5",
+    "https://note.com/cbp189/n/n6a551322e899",
+    "https://note.com/diisuket/n/n80b79847745f",
+    "https://note.com/shintaku0707/n/na55f7dab824d",
+    "https://note.com/ulcons/n/n4e5578444b56",
+    "https://note.com/haroppe/n/ncdc72b456780",
+    "https://note.com/aireal_ai/n/n3a6e9fe19139"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ note",
+   "results": [
+    "https://note.com/ulcons/n/n4e5578444b56",
+    "https://note.com/cbp189/n/n6a551322e899",
+    "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "https://medium.com/aq-writes/uxリサーチャーのこだわり-記録取り編-688771473f86",
+    "https://resory.jp/column",
+    "https://www.kotora.jp/c/50381/",
+    "https://gaishishukatsu.com/archives/36953"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ やり方",
+   "results": [
+    "https://wwstd.jp/media/webwriter-research/",
+    "https://note.shiftinc.jp/n/nb8fc981e8b12",
+    "https://note.com/ulcons/n/n4e5578444b56",
+    "https://www.emmadiaries.com/blog-research/",
+    "https://caledonia01.com/blog-research-10712",
+    "https://resory.jp/column",
+    "https://www.kotora.jp/c/50381/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ 事例",
+   "results": [
+    "https://resory.jp/column",
+    "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "https://www.kotora.jp/c/50381/",
+    "https://manamina.valuesccg.com/articles/1877",
+    "https://note.com/diisuket/n/n80b79847745f",
+    "https://glohai.com/blog/7741",
+    "https://note.com/researchandmetal/n/n34e6f91b3152",
+    "https://newspicks.expert/media/post/case4"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "professional researcher blog research techniques",
+   "results": [
+    "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "https://researchmethod.net/research-techniques/",
+    "https://research.ibm.com/blog",
+    "https://www.compilatio.net/en/blog/method-academic-research/",
+    "https://researcher.life/blog/category/research-tips/",
+    "https://www.listening.com/blog/academic-blogs",
+    "https://www.appinio.com/en/blog/market-research/research-methods"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
+   "results": [
+    "https://note.com/cbp189/n/n6a551322e899",
+    "https://note.com/diisuket/n/n80b79847745f",
+    "https://note.com/aireal_ai/n/n3a6e9fe19139",
+    "https://note.com/ulcons/n/n4e5578444b56",
+    "https://note.com/shintaku0707/n/na55f7dab824d",
+    "https://note.com/researchandmetal/n/n34e6f91b3152",
+    "https://note.com/haroppe/n/ncdc72b456780"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
+   "results": [
+    "https://x.com/daifukujinji/status/2080035174147080520",
+    "https://x.com/carrer0518happy/status/2043996092883447988",
+    "https://x.com/carrer0518happy/article/2042527679170384138",
+    "https://x.com/carrer0518happy/status/2102925972970557847",
+    "https://x.com/sora_biz/status/2098015633162330240",
+    "https://x.com/consul_ichinose/status/2076583071118475306",
+    "https://x.com/m2ai_jp/status/2021295556199678057"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com エキスパートや調査会社のリサーチャーが書いた調べ方のブログ",
+   "results": [
+    "https://www.facebook.com/SansanJapan/posts/uxリサーチャーブログ-vol2sansanにはユーザー体験の調査に特化したuxリサーチセンターがあります今回はuxリサーチャーの倉内がプロダクト開発の現場にイ/4830295217085757/",
+    "https://www.facebook.com/note.poc/posts/ビジネスリサーチャーが毎日やっている調べる習慣の身に付け方twitterinstagramyoutubetv雑誌でできるリサーチ方法をリサーチャーの菅原大介di/4665718136838340/",
+    "https://www.facebook.com/dentsuho/posts/リサーチを軸にした戦略立案やマーケティング支援を行うブランドリサーチャーとプランナーの二人がマーケティングの未来を紐解くキーワードやリサーチのコツを語り合いまし/5426924340739693/",
+    "https://www.facebook.com/mmdlabo/posts/本日mmdリサーチャーコラムインタビュー調査は時間がかかるはもう古いaiでスピードも質もあきらめないmmdlaboの挑戦をリリースいたしましたインタビュー調査っ/1265668631917484/",
+    "https://www.facebook.com/mmdlabo/posts/本日弊社リサーチャーによるコラム定性調査の進め方3定性調査の活用法をリリースいたしました前回のコラムでは定性調査が適している場面についてお話しました今回は定性調/541495321001489/",
+    "https://www.facebook.com/SansanJapan/posts/uxリサーチャーブログ-vol3-を公開しました昨年6月に発足したユーザー体験の調査に特化したsansanの社内組織-uxリサーチセンター今回はメンバーの青木が/4873049226143689/",
+    "https://www.facebook.com/100082493656223/posts/コラム-リサーチャーのつぶやき-第1回新入生アンケートで学生のインサイトを探ろう新年度を迎え大変お忙しい時期かと存じます弊社では調査担当者の皆さまのお役に立てる/114883897850961/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ note 社長",
+   "results": [
+    "https://note.com/yoshinkanri1124/n/n7d34426eb074",
+    "https://note.com/kazutomo_0819/n/nc8f14674c055",
+    "https://kokoshiro.jp/note/column/870/",
+    "https://note.rallygrowth.co.jp/recommend/consultant-research/",
+    "https://scrapbox.io/DoubleLoop/専門家個人＋会社組織人という二刀流の働き方｜菅原大介｜リサーチャー｜note",
+    "https://resory.jp/column",
+    "https://www.onecareer.jp/articles/3345"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "エキスパートや調査会社のリサーチャーが書いた調べ方のブログ X 投稿",
+   "results": [
+    "https://x.com/sora_biz/status/2098015633162330240",
+    "https://x.com/kayobosi_raita/status/2128055339190989220",
+    "https://kikurin25.substack.com/p/xai1300",
+    "https://tatap.jp/knowledge/x-search-commands/",
+    "https://note.com/cbp189/n/n6a551322e899",
+    "https://note.com/researchandmetal/n/n34e6f91b3152",
+    "https://resory.jp/column"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "professional researcher blog research techniques site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/advice/3/how-can-you-use-blogs-effectively-communicate-31hvc",
+    "https://www.linkedin.com/advice/1/how-can-you-master-advanced-research-techniques-skills-research",
+    "https://ca.linkedin.com/in/a-m-ibrahim",
+    "https://in.linkedin.com/in/researcher-blogs-a1252b281",
+    "https://hk.linkedin.com/in/rlin27",
+    "https://vn.linkedin.com/in/mgperkins",
+    "https://in.linkedin.com/in/rabeeza-a-1926a5196"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {},
+ "new_this_run": {
+  "突き合わせ・推定": [
+   {
+    "quote": "8. Expert Triangulation",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Identifying the canonical experts in a research area and searching their work specifically, then cross-checking claims across multiple expert sources.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Research by Chester Burch and others (Purdue, 2014) estimated that approximately 25% of web links become inactive within five years",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "A framework for evaluating source quality — Currency, Relevance, Authority, Accuracy, Purpose (CRAAP) — developed by librarians at California State University, Chico (Meriam Library, 2010).",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Can you find the primary source? (Often not — frequently cited without original methodology)",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "systematic review methodologies (PRISMA) require documented search strategies",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ],
   "一次情報の探し方": [
    {
-    "quote": "リサーチャーの志望動機の書き方は？経験を活かすポイントと例文を紹介 | マーケティング・クリエイティブの求人・転職エージェントならマスメディアン",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "マーケティング・クリエイティブ 求人・転職エージェント",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "採用担当者が知りたいのは、「入社後にどの調査をどの工程から任せられるのか」と「なぜ自社を選んだのか」の2点です",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3つに分けて整理すると、応募先の求人票と重なる経験を選びやすくなります",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "具体的に示すことで、採用担当者が配属後の姿をイメージしやすくなります",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "訴求内容を使用シーンの提示へ組み替える提言は施策として採用され、半年後にリピート率は5ポイント向上いたしました",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "貴社が製造業向けに手がけるコンジョイント分析を用いた仕様の最適化に携わり、統計解析の専門性を高めたいと考えております",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "専門統計調査士の取得に向けた学習も進めており、入社後は分析設計の担当として貢献いたします",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "工程名で示すと、入社後の役割分担を採用担当者が判断しやすくなるためです",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "同じ経験でも、書き方によって採用担当者へ伝わる情報量が変わるためです",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "その場合は、「同じクライアントから翌年も指名を受けた」「提言が経営会議の資料に採用された」という事実に置き換えると、実績の裏づけができます",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "公開情報としては、サービスサイトの調査メニュー、公開されている調査レポート、採用ページのインタビューが情報源になります",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "志望動機で採用担当者が読み取りたいのは、課題の立て方と仕事の進め方のためです",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "自分の経験に合う求人や、志望動機の見せ方を相談したい場合は、業界に強い転職エージェントの活用が近道です",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "【完全無料】リサーチャーの求人を紹介してもらう",
-    "url": "https://www.massmedian.co.jp/contents/view/2452/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "▼関連記事：「日本では統計のための調査や、アセスメントのための調査の重要性は理解されているが、欧米に比べて新しいアイデア探索への投資が少ない」と菅原さんは指摘します",
-    "url": "https://manamina.valuesccg.com/articles/1624",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
     "quote": "タイの高齢化について、日本から見えるのは統計や公的制度までです",
-    "url": "https://manamina.valuesccg.com/articles/1624",
+    "url": "https://manamina.valuesccg.com/articles/1877",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "さらにレポートはスライド形式（PPTX, PDF）でも作成されるため、社内への調査結果の共有もスムーズに、商品開発やマーケティングなどの意思決定につなげられます",
-    "url": "https://sparkresearch.jp/about",
+    "quote": "filetype:pdf \"annual report\" 2025",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "たとえばQO株式会社では、国内調査のAIインタビューツールとして採用され、同社の定性調査メニューとして提供されています",
-    "url": "https://sparkresearch.jp/about",
+    "quote": "Finding primary sources:",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Can you find the primary source? (Often not — frequently cited without original methodology)",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For statistics specifically, always try to find the original primary source rather than relying on secondary citations.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "In Scholar settings, link your institutional library for direct PDF access. Scholar then shows \"Full text\" links from your institution rather than just abstracts.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Archive the page if it might change (Wayback Machine or PDF save)",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "の単位に揃えて、ここ2年ほど私が追いかけているアウトドアのリサーチ実例を交えてまとめてみました",
+    "url": "https://note.com/diisuket/n/n80b79847745f",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "で、機械にお任せの自動録画だと結果的に見なくなるので注意してください",
+    "url": "https://note.com/diisuket/n/n80b79847745f",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "業界ごとに異なる特性に応じたアンケートの質問項目を用意することで、その結果を販促施策に繋げていく必要があります",
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その思考法や、アンケートやインタビューなどアスキング調査の意義、調査の枠組みの考え方など、事例を豊富に交えながら語っていただきました",
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "目的と結果を一致させた調査の具体例も紹介します",
+    "url": "https://manamina.valuesccg.com/articles/1877",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Each technique has a specific use case. The best researchers know which technique to apply to which stage of a research problem — and switch fluidly between them rather than relying on one approach.",
+    "url": "https://www.websnips.in/blog/10-web-research-techniques-pros-use",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Explanatory vs Response Variables – What It Is, Types and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Types of Research Interviews (Focus Groups, Structured, etc.): Steps and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Pilot Study in Research: Definition, Types, Steps & Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Self-Serving Bias: Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Criterion Validity? Definition, Types and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Optimism Bias: Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is Face Validity? Definition and Examples",
+    "url": "https://researcher.life/blog/category/research-tips/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 27,
+ "runs": 28,
  "first_researched_at": "2026-11-05T00:46:28.171761+00:00"
 }

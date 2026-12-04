@@ -1,0 +1,526 @@
+{
+ "name": "OpenTech3D",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T03:36:14.668328+00:00",
+ "official_url": "https://scanner3d.it/",
+ "identified_by": "search:yahoo_jp:OpenTech3D",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Stiamo creando il tuo account e presto ti reindirizzeremo alla cassa.",
+    "url": "https://scanner3d.it/",
+    "pass": 1
+   },
+   {
+    "quote": "Grazie, tra poco riceverai una mail con i dati di accesso oppure le tua registrazione è in fase di approvazione. Ti preghiamo di controllare anche la casella SPAM.",
+    "url": "https://scanner3d.it/",
+    "pass": 1
+   },
+   {
+    "quote": "編集から計測まで対応する付属ソフトウェア『VERTEX PRO』",
+    "url": "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Opentech3D社のスキャナを、期間限定キャンペーン販売！ | 株式会社システムクリエイトのプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社システムクリエイト（本社：大阪府東大阪市荒本新町、代表：川上正義）は、イタリア Opentech社製の3Dスキャナを販売中です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社システムクリエイト メール：customer@systemcreate-inc.co.jp",
+    "url": "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都新宿区市谷本村町２－１１",
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/290363_13B1X10100000100_A_01_01",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Opentech3D 社のスキャナを、期間限定キャンペーン販売！ — Opentech3D 社のスキャナを、期間限定キャンペーン販売！ PR TIMES https://prtimes.jp > キャンペーン",
+    "url": "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "pass": 3
+   },
+   {
+    "quote": "OPENTECH3D - Physimetrics — OPENTECH3D - Physimetrics Physimetrics https://physimetrics.com > opentech3d",
+    "url": "https://physimetrics.com/opentech3d/?srsltid=AY6E9606nT98xXH0Ijij5HiK30_iWSkMvtKrmK7UdK7MaXPd_xw-AkPT",
+    "pass": 3
+   },
+   {
+    "quote": "Open Tech 3D | Homepage — Open Tech 3D | Homepage Open Tech 3D https://scanner3d.it",
+    "url": "https://scanner3d.it/",
+    "pass": 3
+   },
+   {
+    "quote": "Opentech3D Optor スキャナー - PMDA — Opentech3D Optor スキャナー - PMDA 独立行政法人 医薬品医療機器総合機構 PDF https://www.pmda.go.jp > ResultDataSetPDF",
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/290363_13B1X10100000100_A_01_01",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Open Tech 3D | LinkedIn Open Tech 3D | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/open-tech3d/",
+    "pass": 3
+   },
+   {
+    "quote": "ALESSANDRO PATRIOLI - CEO presso Open Tech 3D srl ALESSANDRO PATRIOLI - CEO presso Open Tech 3D srl LinkedIn Italia https://it.linkedin.com > ...",
+    "url": "https://it.linkedin.com/in/alessandro-patrioli-6ba639a1",
+    "pass": 3
+   },
+   {
+    "quote": "Installazione software 2023 gratuito | Open Tech 3D - LinkedIn Installazione software 2023 gratuito | Open Tech 3D - LinkedIn LinkedIn https://www.linkedin.com > posts",
+    "url": "https://www.linkedin.com/posts/open-tech3d_installazione-software-2023-gratuito-activity-7100054083952087040-zQSf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "OpenTech3D | Rezzato - Facebook OpenTech3D | Rezzato - Facebook Facebook https://www.facebook.com > opentech3dscanners",
+    "url": "https://www.facebook.com/opentech3dscanners/",
+    "pass": 3
+   },
+   {
+    "quote": "OpenTech3D - Facebook OpenTech3D - Facebook Facebook https://www.facebook.com > opentech3dscanners > posts",
+    "url": "https://www.facebook.com/opentech3dscanners/posts/1917288472545076/",
+    "pass": 3
+   },
+   {
+    "quote": "Open Tech 3D è specializzazione. Smart Big, NeWay+, Optor ... Open Tech 3D è specializzazione. Smart Big, NeWay+, Optor ... Facebook https://www.facebook.com > ... > OpenTech3D > Videos",
+    "url": "https://www.facebook.com/opentech3dscanners/videos/open-tech-3d-%C3%A8-specializzazione-smart-big-neway-optor-lab-ed-optor-clinic-sono-s/1099377830858379/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://scanner3d.it/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://systemcreate-inc.co.jp/products/opentech3d-brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/metoree55/status/1945367828762386674",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3dprinter.co.jp/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/opentech3d-brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/4374/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.manageengine.jp/pace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/ja-jp/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://physimetrics.com/opentech3d/?srsltid=AY6E9606nT98xXH0Ijij5HiK30_iWSkMvtKrmK7UdK7MaXPd_xw-AkPT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://systemcreate-inc.co.jp/products/opentech3d-brand",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/290363_13B1X10100000100_A_01_01",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962WaVDqMCyEEoxz8DD2hoxDY9FZdcaAc3qvnmmA8Ht4HLYR5GGe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://proto3000.com/resources/case_studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.open.cx/whitelabel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getquantic.com/become-white-label-software-reseller/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/openai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trueup.io/co/openevidence",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theinformation.com/articles/chatgpt-doctors-startup-doubles-valuation-12-billion-revenue-surges",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/open-tech3d/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/alessandro-patrioli-6ba639a1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/open-tech3d_installazione-software-2023-gratuito-activity-7100054083952087040-zQSf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/opentech3dscanners/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/opentech3dscanners/posts/1917288472545076/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/opentech3dscanners/videos/open-tech-3d-%C3%A8-specializzazione-smart-big-neway-optor-lab-ed-optor-clinic-sono-s/1099377830858379/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "OpenTech3D",
+   "results": [
+    "https://scanner3d.it/",
+    "https://physimetrics.com/opentech3d/?srsltid=AY6E961I4A_7kMvnvwiXqXLrjWsTOkJQ11BizKFp3_ot8tLGYimxgTJ_",
+    "https://www.youtube.com/c/OpenTech3D/videos",
+    "https://www.youtube.com/c/OpenTech3D",
+    "https://ja.wikipedia.org/wiki/Open_Technology_Fund"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "OpenTech3D 日本 導入",
+   "results": [
+    "https://systemcreate-inc.co.jp/products/opentech3d-brand",
+    "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "https://x.com/metoree55/status/1945367828762386674",
+    "https://3dprinter.co.jp/news/",
+    "https://www.value-press.com/pressrelease/327687",
+    "https://metoree.com/categories/2121/4374/",
+    "https://www.ehime-np.co.jp/article/prtimes30756",
+    "https://ascii.jp/elem/000/004/211/4211602/",
+    "https://www.youtube.com/watch?v=pVEk3v5y314",
+    "https://systemcreate-inc.co.jp/products/opentech3d-copyt3d-copyt3d-fx"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OpenTech3D 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://systemcreate-inc.co.jp/products/opentech3d-brand",
+    "https://metoree.com/companies/4374/",
+    "https://www.manageengine.jp/pace/",
+    "https://vericut.com/ja-jp/resellers",
+    "https://x.com/metoree55/status/1945367828762386674",
+    "https://www.elysium-global.com/ja/about/resellers/",
+    "https://www.artec3d.com/ja/where-to-buy/japan",
+    "https://www.netskope.com/jp/partners/partner-list",
+    "https://www.genetec.co.jp/news/news-230421/",
+    "https://www.kkhashi.com/blogs/detail/145/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OpenTech3D Japan",
+   "results": [
+    "https://physimetrics.com/opentech3d/?srsltid=AY6E9606nT98xXH0Ijij5HiK30_iWSkMvtKrmK7UdK7MaXPd_xw-AkPT",
+    "https://systemcreate-inc.co.jp/products/opentech3d-brand",
+    "https://scanner3d.it/",
+    "https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/290363_13B1X10100000100_A_01_01",
+    "https://www.artec3d.com/where-to-buy/japan",
+    "https://3dgarage.shop/en/10-scanner?srsltid=AY6E961iNY8qEJVqDisYUGb4ZE3ftt69wxvohjAgzEuJN4IkbWfNliQh",
+    "https://metoree.com/categories/2121/4374/",
+    "https://prtimes.jp/main/html/rd/p/000000055.000140772.html",
+    "https://www.facebook.com/opentech3dscanners/",
+    "https://systemcreate-inc.co.jp/products/opentech3d-ius3d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OpenTech3D manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E962WaVDqMCyEEoxz8DD2hoxDY9FZdcaAc3qvnmmA8Ht4HLYR5GGe",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://proto3000.com/resources/case_studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.youtube.com/watch?v=Up_Vb9nmuwQ",
+    "https://markforged.com/resources/case-studies",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7435946/",
+    "https://www.sculpteo.com/en/resources/customer-stories/",
+    "https://www.opentext.com/customers"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OpenTech3D white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.open.cx/whitelabel",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://webinone.com/reseller-program",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OpenTech3D founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/openai",
+    "https://openai.com/index/accelerating-the-next-phase-ai/",
+    "https://www.trueup.io/co/openevidence",
+    "https://www.theinformation.com/articles/chatgpt-doctors-startup-doubles-valuation-12-billion-revenue-surges",
+    "https://tracxn.com/d/companies/open/__Tivm52sBRTc3OmMupMjS0b0Y_UNU8ragd5vCrnOHqzY",
+    "https://www.crunchbase.com/organization/open-bdb4",
+    "https://getlatka.com/companies/opentech-alliance-inc",
+    "https://www.cnbc.com/2026/01/21/openevidence-chatgpt-for-doctors-doubles-valuation-to-12-billion.html",
+    "https://www.revenuememo.com/p/openai-funding",
+    "https://www.crunchbase.com/organization/opentech3d"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com OpenTech3D",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/winracingclub",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/hiromichi_j/n/n8911982a452d",
+    "https://note.com/tk_ax/n/nde2e4f968dab?hl=en",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com OpenTech3D",
+   "results": [
+    "https://x.com/metoree55/status/1945367828762386674",
+    "https://about.x.com/en",
+    "https://x.com/opentech_com",
+    "https://help.x.com/en",
+    "https://x.com/_OpenTec",
+    "https://x.com/opentechinc",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/OpenTech"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:linkedin.com OpenTech3D",
+   "results": [
+    "https://www.linkedin.com/company/open-tech3d/",
+    "https://it.linkedin.com/in/alessandro-patrioli-6ba639a1",
+    "https://www.linkedin.com/posts/open-tech3d_installazione-software-2023-gratuito-activity-7100054083952087040-zQSf",
+    "https://lt.linkedin.com/in/dentalcad",
+    "https://uk.linkedin.com/in/kristina-vaitelyt%C4%97-06908561",
+    "https://cn.linkedin.com/in/kevin-ping-50701929",
+    "https://it.linkedin.com/in/luca-ferlinghetti-4b2174114",
+    "https://fr.linkedin.com/in/fares-attia-709277171",
+    "https://es.linkedin.com/in/jose-sicilia-tejada-2b2b4b71",
+    "https://www.linkedin.com/company/opentech-designs"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com OpenTech3D",
+   "results": [
+    "https://www.facebook.com/opentech3dscanners/",
+    "https://www.facebook.com/glidewelldental/posts/what-makes-optisplint-different-unlike-other-systems-on-the-market-the-optisplin/958209646830383/",
+    "https://www.facebook.com/opentech3dscanners/posts/1917288472545076/",
+    "https://www.facebook.com/opentech3dscanners/videos/open-tech-3d-%C3%A8-specializzazione-smart-big-neway-optor-lab-ed-optor-clinic-sono-s/1099377830858379/",
+    "https://www.facebook.com/lily.qin.929493/videos/how-fast-the-dentracker-photogrammetry-it-is-the-live-video-tell-the-truth-more-/27851515121146740/",
+    "https://www.facebook.com/opentech3dscanners/posts/exocad-new-release-dentalcad-31-rijeka-is-now-available-for-download-with-extend/5455523151172634/",
+    "https://www.facebook.com/Artec3D/videos/automated-desktop-3d-scanner-for-digitizing-parts-in-5-micron-accuracy-equipped-/1319367713244212/",
+    "https://www.facebook.com/openscan.eu/posts/diy-3d-scan-your-jewelry-with-openscan-mini/1586560793491640/",
+    "https://www.facebook.com/orikamhealthcareindia/posts/one-scanner-an-advanced-digital-workflow-explore-how-helios-integrated-with-the/1122768703587864/",
+    "https://www.facebook.com/opentech3dscanners/posts/il-consolidato-opticalreveng-dental-50-lintuitivo-scanway-15-il-più-flessibile-e/4570845152973776/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "OpenTech3D note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://x.com/sadaaki",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/sadaaki",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://www.nikkei.com/prime/veritas/article/DGXZQOKC111C10R10C26A5000000",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://kitaishihon.com/company/5243/board-of-director",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "OpenTech3D X 投稿",
+   "results": [
+    "https://systemcreate-inc.co.jp/products/opentech3d-brand",
+    "https://robotics-transformer-x.github.io/",
+    "https://tryopenx.com/",
+    "https://x.com/twst_jp/status/1639128176805953538",
+    "https://www.reddit.com/r/ProCreate/comments/1fu8spn/help_with_posting_on_twitterx/?tl=ja",
+    "https://systemcreate-inc.co.jp/products/opentech3d-ius3d",
+    "https://x.com/ymt3d",
+    "https://magnarecta.com/projects",
+    "https://tryopenx.com/docs/overview",
+    "https://www.youtube.com/playlist?list=UUD7Xn3I8eLrAFxWIuya2cDA"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）"
+ }
+}

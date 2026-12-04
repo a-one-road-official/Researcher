@@ -1,0 +1,345 @@
+{
+ "name": "日立造船大阪協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T03:43:26.065726+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "会社概要 | カナデビア株式会社カナデビア株式会社 - 技術の力で、人類と自然の調和に挑むカナデビア - Wikipediaカナデビアの歴史｜造船所から環境プラントメーカーへの発展溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋...日立造船大阪協力会 危険予知訓練 7月10日実施☆日造協☆: < 安全ひ...日本海事新聞 電子版|最新海運ニュースをお届け — カナデビア株式会社のコーポレートサイト、「会社概要」のご紹介。本サイトでは事業紹介、Kanadeviaの技術、企業情報、IR情報、サステナビリティなどについてご紹介しています。 技術の力で、人類と自然の調和に挑む。カナデビア株式会社のコーポレートサイトです。事業紹介、Kanadeviaの技術、企業情報、IR情報、サステナビリティなどについてご紹介しています。 カナデビア株式会社 （英: Kanadevia Co",
+    "url": "https://www.kanadevia.com/company/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "日立造船大阪協力会 危険予知訓練 7月10日実施☆日造協☆: < 安全ひ... — 日立造船大阪協力会のみなさま、ご参加ありがとうございました。 ☆日造協でした☆ 【安全指導事業の最新記事】 溶接ヒュームに関する新規規制の説明会 2.. 熱中症予防管理者講習会 ≪呉会場≫ 20.. 熱中症予防管理者講習会、労災防止ストレッ..",
+    "url": "https://blog.canpan.info/nichizoukyou/archive/218",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%8A%E3%83%87%E3%83%93%E3%82%A2",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kanadevia.com/company/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://blog.canpan.info/nichizoukyou/archive/218",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kanadevia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%AB%8B%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%90%E3%83%AB%E3%83%A9%E3%82%A4%E3%83%95%E3%82%BD%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://global.hitachi-solutions.com/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/en-us/insights/customer-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/products/it/case/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nisso.co.jp/en/service/case/?service=contract",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/hitachi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/jobs/合名会社地引造船所-founded-funding-employees-revenue-jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.adn.com/alaska-news/anchorage/2026/11/30/finding-true-north-the-rise-of-an-alaska-drug-treatment-nonprofit-founded-by-recovering-addicts/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ihi.co.jp/en/ir/financial_performance/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日立造船大阪協力会",
+   "results": [
+    "https://blog.canpan.info/nichizoukyou/archive/218",
+    "https://blog.canpan.info/nichizoukyou/category_7/14",
+    "http://www.nichizou.or.jp/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2023.pdf",
+    "https://www.kanadevia.com/company/outline.html",
+    "https://www.osaka.cci.or.jp/event/seminar/202110/D22211215011.html",
+    "https://www.kanadevia.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社日立造船大阪協力会",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カナデビア",
+    "https://blog.canpan.info/nichizoukyou/archive/218",
+    "https://blog.canpan.info/nichizoukyou/category_7/14",
+    "https://www.kanadevia.com/company/outline.html",
+    "https://www.kanadevia.com/company/office/group.html",
+    "https://www.osaka.cci.or.jp/event/seminar/202110/D22211215011.html",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2023.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日立造船大阪協力会 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カナデビア",
+    "https://www.kanadevia.com/company/outline.html",
+    "https://blog.canpan.info/nichizoukyou/archive/218",
+    "https://www.kanadevia.com/company/office/group.html",
+    "https://machinery.hitachizosen.co.jp/filterpress.hitz.kaisyagaiyou.html",
+    "https://kensetumap.com/company/8889/profile.php",
+    "https://blog.canpan.info/nichizoukyou/category_7/14"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日立造船大阪協力会 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カナデビア",
+    "https://www.kanadevia.com/company/outline.html",
+    "https://blog.canpan.info/nichizoukyou/archive/218",
+    "https://www.kanadevia.com/",
+    "https://the-shashi.com/tse/7004/",
+    "https://shinbun.news/articles/kanadevia-welding-defects-lawsuit/",
+    "https://www.jmd.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日立造船大阪協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日立グローバルライフソリューションズ",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.hitachi-ip.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日立造船大阪協力会 Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "日立造船大阪協力会 manufacturing customer case study",
+   "results": [
+    "https://global.hitachi-solutions.com/customer-stories/",
+    "https://www.hitachi.com/en-us/insights/customer-stories/",
+    "https://www.hitachi.com/products/it/case/index.html",
+    "https://www.nisso.co.jp/en/service/case/?service=contract",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.tcs.com/what-we-do/industries/manufacturing/case-studies",
+    "https://www.hitachi.asia/ict-solutions/resource/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日立造船大阪協力会 white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "日立造船大阪協力会 founded funding employees revenue",
+   "results": [
+    "https://corpdigest.com/company/hitachi",
+    "https://www.linkedin.com/jobs/合名会社地引造船所-founded-funding-employees-revenue-jobs",
+    "https://www.adn.com/alaska-news/anchorage/2026/11/30/finding-true-north-the-rise-of-an-alaska-drug-treatment-nonprofit-founded-by-recovering-addicts/",
+    "https://www.ihi.co.jp/en/ir/financial_performance/",
+    "https://catr.jp/companies/22ec4/8335",
+    "https://gurafu.net/jpn/hitachi-zosen",
+    "https://techcrunch.com/2026/10/19/ai-assistant-startup-town-nabs-unicorn-valuation-four-months-after-launch/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日立造船大阪協力会",
+   "results": [
+    "https://note.com/tanaka_58/n/n8f5e44c59a87",
+    "https://note.com/osaka_takucchi/n/nb3034012bb11",
+    "https://tales.note.com/ready_lotus9892/wlqrpeaat8v1q",
+    "https://note.com/decn_note/n/nfeade3214889",
+    "https://note.com/theruleofoceans/n/nc3d38848a71b",
+    "https://note.com/jyarinnkochie19/n/n727a8caaceed",
+    "https://note.com/honda_tadatoki/n/n59d3aea98d58"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日立造船大阪協力会",
+   "results": [
+    "https://x.com/TTB1997/status/1760162329281667363",
+    "https://x.com/Hitachi_SB/status/2115224525604544588",
+    "https://x.com/gane0527/status/2128440759347286111",
+    "https://x.com/hitachi_forum",
+    "https://x.com/nikkeikansai/status/2050440538877313417",
+    "https://x.com/uramototomoe/status/2128419309424906706",
+    "https://x.com/CirQzlx7UPgIN79/status/2040105682201092125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 日立造船大阪協力会",
+   "results": [
+    "https://jp.linkedin.com/in/浩史-小坂-55525518b",
+    "https://jp.linkedin.com/in/琢也-吉良-82b552167",
+    "https://ph.linkedin.com/company/exeo-group",
+    "https://tw.linkedin.com/in/廠商-日立造船-herman-branch-79328a143",
+    "https://in.linkedin.com/jobs/view/導入済みのaiが使われていない現場に入り、業務そのものを作り変える｜ai導入コンサルタント-at-ゴウリカ株式会社-4427817731",
+    "https://www.linkedin.com/posts/hitachizosen_expo2025-大阪関西万博-join2025-activity-7092404206434734081-0qvC",
+    "https://www.linkedin.com/posts/hitachizosen_hitz-日立造船-大阪鉄工所-activity-7213713438873640961-S90-"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 日立造船大阪協力会",
+   "results": [
+    "https://business.facebook.com/groups/kansai.live/",
+    "https://business.facebook.com/groups/japaneseproperties/",
+    "https://www.facebook.com/people/日造協にちぞうきょう/100087285104439/",
+    "https://www.facebook.com/oskchubunm/posts/令和２年1０月３１日土曜日四條畷市下田原ふれあいの森において日立造船株式会社の皆さんによるアドプトフォレスト活動生駒山系花屏風活動を実施しました活動内容は斜面の/828376914625983/",
+    "https://www.facebook.com/fairfinanceguidejapan/posts/大阪の環境ngoウータンが日立造船の大手株主融資銀行44機関に対して日立造船に舞鶴パーム油発電事業から撤退するようエンゲージメントダイベストメントを求める要請書/2424923431079583/",
+    "https://www.facebook.com/hitachi.energy/posts/日立グループは2025年7月17日にhitachi-social-innovation-forum-2025-japan-osakaをヒルトン大阪で開催します-/1127577276056903/",
+    "https://www.facebook.com/osakaov/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日立造船大阪協力会 note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/カナデビア",
+    "https://jp.linkedin.com/in/yoshihito-kita-625852100",
+    "https://www.kanadevia.com/company/top-message.html",
+    "https://www.kanadevia.com/company/executive.html",
+    "https://www.kaijipress.com/person/logbook/2023/08/177806/",
+    "https://www.hitachi.com/ja-jp/about/officers/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2023.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日立造船大阪協力会 X 投稿",
+   "results": [
+    "https://x.com/Stoneman_ISHIO/status/2128616419382444197",
+    "https://x.com/nikkeikansai/status/2050440538877313417",
+    "https://search.yahoo.co.jp/realtime/search/日立造船/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/00142/02848/",
+    "https://www.youtube.com/watch?v=BzKk8Wn9JG4",
+    "https://www.kanadevia.com/company/outline.html",
+    "https://hzme.hitachizosen.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）"
+ }
+}

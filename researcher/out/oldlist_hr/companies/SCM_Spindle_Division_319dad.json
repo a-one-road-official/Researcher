@@ -1,0 +1,439 @@
+{
+ "name": "SCM Spindle Division",
+ "aliases": [],
+ "context": "旧営業リスト｜Inspection / Quality / Metrology｜AI送信済み",
+ "researched_at": "2026-12-04T03:45:28.331539+00:00",
+ "official_url": "https://www.scmsrl.com/en/spindledivision.html",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "In 2018, SCM started a new production unit, the “SPINDLE DIVISION”.",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "From the initial project to the final tests, except for the heat treatments and chemical coating on materials, we are able to carry out the entire production cycle of the electrospindles in our factory:",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "MACHINING PROCESS performed in-house, allows maximum flexibility in the production",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "FINISHING AND GRINDING where know-how and technology work together to reach the highest precision",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "TESTING the product is tested in compliance with the company's high-quality standards",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "The know-how gained in the various production department, combined with technologies and tools specifically created to increase precision and efficiency, guarantee a product of excellence for accurancy, reliability and functionality..",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "- Fully satisfy customer's expectations, even on complex projects, where high performances, such as high",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "This product is provided by the company SCM TEKNİK ÜRÜN ALETLER İMALAT SAN.LTD.STİ",
+    "url": "https://www.maktekfuari.com/en/product-detail/scm-spindle",
+    "pass": 3
+   },
+   {
+    "quote": "Other Products of the Company",
+    "url": "https://www.maktekfuari.com/en/product-detail/scm-spindle",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/scm-spindle",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "From the initial project to the final tests, except for the heat treatments and chemical coating on materials, we are able to carry out the entire production cycle of the electrospindles in our factory:",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer of Milling and Grinding Electrospindles",
+    "url": "https://www.maktekfuari.com/en/product-detail/scm-spindle",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "From the initial project to the final tests, except for the heat treatments and chemical coating on materials, we are able to carry out the entire production cycle of the electrospindles in our factory:",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SCM Spindle Division | Scmsrl.com — SCM Spindle Division | Scmsrl.com Scm Srl https://www.scmsrl.com > spindledivi...",
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "pass": 3
+   },
+   {
+    "quote": "Products | SCM Spindle Division | Scmsrl.com — Products | SCM Spindle Division | Scmsrl.com Scm Srl https://www.scmsrl.com > spindle_pr...",
+    "url": "https://www.scmsrl.com/en/spindle_product_milling_cylindricalbody.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.scmsrl.com/en/spindledivision.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=gakLJd6nSSA",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/scm-spindle",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scmgroup.com/en_US/scmwood/services/scm-spare-parts",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/81577/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://smd.co.jp/dealers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nxp.jp/support/sample-and-buy/distributor-network:DISTRIBUTORS",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smac-mca.com/distributors?language=jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.nakanishi-spindle.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://motorcityrepair.com/dmg-mori-the-struggles-from-within-japanese-vs-german-spindles/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scmgroup.com/en_US/scmwood/products/joinery-machines.c884/spindle-moulders-shapers.898/class-ti-120.590",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scmgroup.com/en/scmwood/news-events/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monaghantooling.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rugomachineshop.com/rmss-machining-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/scmwoodworking/posts/case-study-digital-insights-for-smarter-production-ivm-office-is-a-leading-itali/1570432645114107/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/spindlelive.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/scm-group/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SCM Spindle Division 日本 導入",
+   "results": [
+    "https://www.scmsrl.com/en/spindledivision.html",
+    "https://www.youtube.com/watch?v=gakLJd6nSSA",
+    "https://www.maktekfuari.com/en/product-detail/scm-spindle",
+    "https://www.scmgroup.com/en_US/scmwood/services/scm-spare-parts",
+    "https://ankatool.com.tr/scm.php",
+    "https://www.scmsrl.com/en/spindle_product_milling_squarebody.html",
+    "https://www.youtube.com/watch?v=GfkAE2gw5y4",
+    "https://technology-products.dksh.jp/brand/scm-group/",
+    "https://www.spindle.co.jp/",
+    "https://www.scmsrl.com/en/spindle_product.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SCM Spindle Division 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/81577/distributors/",
+    "https://smd.co.jp/dealers/",
+    "https://www.nxp.jp/support/sample-and-buy/distributor-network:DISTRIBUTORS",
+    "https://www.smac-mca.com/distributors?language=jp",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=3877",
+    "https://www.hellermanntyton.co.jp/distributer.html",
+    "https://mono.ipros.com/company/detail/2131693/",
+    "https://www.nordicsemi.jp/company/distributors/",
+    "https://www.smcworld.com/support/agency/ja-jp/index.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SCM Spindle Division Japan",
+   "results": [
+    "https://www.scmsrl.com/en/spindledivision.html",
+    "https://en.nakanishi-spindle.com/",
+    "https://motorcityrepair.com/dmg-mori-the-struggles-from-within-japanese-vs-german-spindles/",
+    "https://www.scmgroup.com/en_US/scmwood/products/joinery-machines.c884/spindle-moulders-shapers.898/class-ti-120.590",
+    "https://www.youtube.com/watch?v=PbFs5MOAafM",
+    "https://www.youtube.com/watch?v=fqOyARSKLv0",
+    "https://www.zhonghuajiangspindle.com/top-cnc-spindle-motor-manufacturers-in-japan.html",
+    "https://www.machineseeker.com/mss/scm+spindle+moulders?srsltid=AY6E962zTYhQb1mkOgxtDcIZ7srggw5pi20vixJvja5-aAmnz1FMFyu7",
+    "https://www.spindle.co.jp/en/",
+    "https://www.maktekfuari.com/en/product-detail/scm-spindle-division-1"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SCM Spindle Division manufacturing customer case study",
+   "results": [
+    "https://www.scmgroup.com/en/scmwood/news-events/case-studies",
+    "https://monaghantooling.com/case-studies/",
+    "https://rugomachineshop.com/rmss-machining-case-studies/",
+    "https://www.facebook.com/scmwoodworking/posts/case-study-digital-insights-for-smarter-production-ivm-office-is-a-leading-itali/1570432645114107/",
+    "https://gilmanprecision.com/case-studies",
+    "https://www.loganconsulting.com/resources/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.okuma.com/knowledge-center/case-studies",
+    "https://c3.ai/customers",
+    "https://www.scmsrl.com/en/spindledivision.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SCM Spindle Division white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://wayfront.com/features/resellers",
+    "https://arvani-media.com/blog/white-label-lead-generation-reseller-programs-best-partners-for-agencies-in-2026",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://www.suffdigital.com/partners",
+    "https://www.mycompanyworks.com/reseller",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SCM Spindle Division founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/spindlelive.com",
+    "https://www.reveliolabs.com/companies/scm-group/employees",
+    "https://www.scmsrl.com/en/spindle_product_milling_cylindricalbody.html",
+    "https://bullfincher.io/",
+    "https://www.scmgroup.com/en/news-events/news/scm-invests-in-australia.n19994.html",
+    "https://www.youtube.com/watch?v=nhUMgRd136c",
+    "https://stockanalysis.com/stocks/scm/statistics/",
+    "https://www.woodworkingnetwork.com/news/woodworking-industry-news/scm-names-mellon-head-leasing-and-finance",
+    "https://www.digrin.com/stocks/detail/SCM/earnings",
+    "https://compworth.com/company/spindle"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com SCM Spindle Division",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SCM Spindle Division",
+   "results": [
+    "https://x.com/AceMfgSystems",
+    "https://x.com/bobby_s_axelrod"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 2
+  },
+  {
+   "query": "site:linkedin.com SCM Spindle Division",
+   "results": [
+    "https://www.linkedin.com/company/scm-group-spa",
+    "https://it.linkedin.com/in/pierangelo-semeraro-7b8216129",
+    "https://it.linkedin.com/in/matteo-staccoli-72510661",
+    "https://it.linkedin.com/in/stefano-giannini-992905150",
+    "https://it.linkedin.com/in/massimo-paganelli-78920942",
+    "https://www.linkedin.com/company/scm-group-spa/jobs",
+    "https://it.linkedin.com/in/andrea-zavatta-64a8b741",
+    "https://de.linkedin.com/showcase/scm-woodworking-technology?trk=organization-update_share-update_actor-text",
+    "https://ca.linkedin.com/company/scm-group-canada-incorporated",
+    "https://www.linkedin.com/posts/scmsrl_spindle-division-scmspindledivisionmurisengo-activity-7485985482837905408-e0KX"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com SCM Spindle Division",
+   "results": [
+    "https://www.facebook.com/groups/566645900173733/posts/2883232765181690/",
+    "https://www.facebook.com/scmwoodworking/",
+    "https://www.facebook.com/fb-answers/scm-machinery-for-sale-listings/",
+    "https://www.facebook.com/scm.chucks/",
+    "https://www.facebook.com/groups/1379217555795718/",
+    "https://www.facebook.com/scmwoodworking/posts/on-the-leading-edgebanding-excellent-results-at-the-scm-event-the-smart-innovati/2439863392896703/",
+    "https://www.facebook.com/scm.chucks/posts/nel-2018-la-scm-avvia-una-nuova-divisione-produttiva-la-spindle-divisionla-scm-s/4419239821473659/",
+    "https://www.facebook.com/scmspindledivision/videos/scm-spindle-division/234430077480168/",
+    "https://www.facebook.com/scm.chucks/posts/dal-progetto-al-collaudo-realizziamo-tutto-il-ciclo-produttivo-degli-elettromand/4612486405482332/",
+    "https://www.facebook.com/groups/1512233349095897/posts/4257333867919151/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "SCM Spindle Division note 社長",
+   "results": [
+    "https://note.com/tag/SCM",
+    "https://www.scosarg.com/accessories-spares/spare-parts-for/scm-machines?srsltid=AY6E963EwAweLmXSDBZQbPALyj7vlSwlAuPZuD36GQURfph2BgEkXMKR",
+    "https://note.com/v_scm/n/n1b0b9f244722",
+    "https://note.com/buysell_recruit/n/n070c5904e2b8",
+    "https://www.youtube.com/watch?v=WXBS7hk0B7k",
+    "https://industrialmonitordirect.com/blogs/knowledgebase/resolving-scm-record-121-plc1-spindle-not-locked-error?srsltid=AY6E9623sIQ2gBehFKmoEKXJLkZ5ugOHHAeuMaE96R7NwQE2C7ldbB-1",
+    "https://dimension-note.jp/",
+    "https://scmedia.com/jp/who-we-are/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.scmsrl.com/en/spindledivision.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SCM Spindle Division X 投稿",
+   "results": [
+    "https://www.scmsrl.com/en/spindledivision.html",
+    "https://www.scmsrl.com/en/spindle_product_milling_cylindricalbody.html",
+    "https://www.scmsrl.com/en/spindle_product.html",
+    "https://www.giho.mitsubishielectric.co.jp/giho/pdf/2018/1801.pdf",
+    "https://info.hosei-kyoiku.jp/wp-content/uploads/2026/07/33%E7%90%86%E5%B7%A5%E5%AD%A6%E7%A0%94%E7%A9%B6%E7%A7%91.pdf",
+    "https://static.aminer.org/pdf/PDF/000/259/939/lara_localization_of_an_automatized_refueling_machine_by_acoustical_sounding.pdf",
+    "https://www.suzukifound.jp/03public/annualreport/pdf/report2024.pdf",
+    "http://www.rie.kanagawa-u.ac.jp/publication/pdf/syohou030.pdf",
+    "https://www.youtube.com/watch?v=PKtAKHzenhE",
+    "https://www.maktekfuari.com/en/product-detail/scm-spindle-division-1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

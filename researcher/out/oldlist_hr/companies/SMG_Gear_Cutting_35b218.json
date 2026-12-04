@@ -1,0 +1,480 @@
+{
+ "name": "SMG Gear Cutting",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T04:26:48.113494+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "SMG GEAR CUTTINGモデル、販売、オークション、探し求める、販売店、... — SMG GEAR CUTTINGモデル、販売、オークション、探し求める、販売店、販売代理店、サービス、修理, ギア用具一式",
+    "url": "https://www.machinetools.com/ja/brands/smg-gear-cutting",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.machinetools.com/ja/brands/smg-gear-cutting",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.smg.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "http://smgear.co.kr/jpn/product/gear1.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sumogearco.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.smg.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "http://www.thecut.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://smgtgs.co.kr/eng/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.smg.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smg.com/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/croner/case-study/smg-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://smg.com/resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nobeve-tool.com/gear-manufacturing-scrap-reduction-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://reseller.brivo.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/smg",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/smg-fab-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/smg-consulting-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/smgworldcom",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SMG Gear Cutting",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "https://www.machinetools.com/en/brands/smg-gear-cutting",
+    "https://www.machinetools.com/en/brands/smg-gear-cutting/models",
+    "http://smgtgs.co.kr/eng/index.php",
+    "https://www.maktekfuari.com/en/brand/smg-gear-cutting",
+    "https://machinetoolbuilders.com/equipment/8110654-smg-h90-gear-hobbers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SMG Gear Cutting",
+   "results": [
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "https://www.machinetools.com/en/brands/smg-gear-cutting",
+    "https://www.maktekfuari.com/en/brand/smg-gear-cutting",
+    "http://smgtgs.co.kr/eng/index.php",
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "http://en.songma.co.kr/about",
+    "http://smgear.co.kr/eng/main/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting 株式会社",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "http://smgtgs.co.kr/eng/index.php",
+    "http://smgear.co.kr/eng/about/greeting.php",
+    "https://www.machinetools.com/en/brands/smg-gear-cutting",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "https://sugiyama-c.co.jp/en/",
+    "http://en.songma.co.kr/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＭＧ　Ｇｅａｒ　Ｃｕｔｔｉｎｇ",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "https://www.machinetools.com/en/models/smg-gear-cutting-sh210/brochure_view",
+    "http://smgtgs.co.kr/eng/index.php",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "http://en.songma.co.kr/about",
+    "http://smgear.co.kr/eng/main/index.php",
+    "http://smgear.co.kr/eng/about/greeting.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMGGearCutting",
+   "results": [
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "https://www.machinetools.com/en/brands/smg-gear-cutting",
+    "https://www.machinetools.com/en/for-sale/586363-smg-sh410-gear-hobbers",
+    "https://machinetoolbuilders.com/equipment/8110654-smg-h90-gear-hobbers",
+    "https://www.maktekfuari.com/en/brand/smg-gear-cutting",
+    "https://www.steelmachinerygroup.com/product/gear-type-plate-beveling-cutter-to-suit-smg-18g/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting Japan",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "http://smgtgs.co.kr/eng/index.php",
+    "https://jp.smg.com/",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "https://www.machinetools.com/ja/brands/smg-gear-cutting",
+    "http://smgear.co.kr/jpn/product/gear1.php",
+    "https://www.machinetools.com/en/models/smg-gear-cutting-sh210/brochure_view"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting 日本",
+   "results": [
+    "https://www.machinetools.com/ja/brands/smg-gear-cutting",
+    "http://smgtgs.co.kr/eng/index.php",
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "https://jp.smg.com/",
+    "http://smgear.co.kr/jpn/product/gear1.php",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "https://www.smagiclinear.com/?About-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting K.K.",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "http://smgear.co.kr/eng/main/index.php",
+    "http://smgtgs.co.kr/eng/index.php",
+    "http://smgear.co.kr/eng/about/greeting.php",
+    "https://www.machinetools.com/en/brands/smg-gear-cutting",
+    "http://en.songma.co.kr/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting 日本 導入",
+   "results": [
+    "https://www.machinetools.com/ja/brands/smg-gear-cutting",
+    "https://jp.smg.com/",
+    "http://smgear.co.kr/jpn/product/gear1.php",
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "http://smgear.co.kr/eng/about/history.php",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "http://smgtgs.co.kr/eng/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.sumogearco.com/",
+    "https://jp.smg.com/",
+    "http://www.thecut.co.jp/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://atg-global.com/",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting Japan",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "http://smgtgs.co.kr/eng/index.php",
+    "https://jp.smg.com/",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "https://www.machinetools.com/ja/brands/smg-gear-cutting",
+    "http://smgear.co.kr/jpn/product/gear1.php",
+    "https://www.machinetools.com/en/models/smg-gear-cutting-sh210/brochure_view"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting manufacturing customer case study",
+   "results": [
+    "https://smg.com/customer-success-stories",
+    "https://www.casestudies.com/company/croner/case-study/smg-customer-case-study",
+    "https://smg.com/resources",
+    "https://www.nobeve-tool.com/gear-manufacturing-scrap-reduction-case-studies/",
+    "https://www.sabrinamfg.com/case-studies",
+    "https://www.dmgmori.co.jp/en/theme/case/id=7637",
+    "https://smg.team/en-us/case-studies/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://reseller.brivo.com/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements",
+    "https://www.databricks.com/partners/partner-program",
+    "https://aws.amazon.com/partners/programs/",
+    "https://learn.g2.com/what-is-a-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/smg",
+    "https://prospeo.io/c/smg-fab-revenue",
+    "https://prospeo.io/c/smg-consulting-revenue",
+    "https://compworth.com/company/smgworldcom",
+    "https://getlatka.com/companies/smg.com",
+    "https://incfact.com/company/smg-seattle-wa/",
+    "https://www.owler.com/company/synergymg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SMG Gear Cutting",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/arafune/n/n6d730f4b90f7",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SMG Gear Cutting",
+   "results": [
+    "https://x.com/ShimoYvette/status/2063421933845135451",
+    "https://x.com/gearcutting_co",
+    "https://jf.x.com/images/media-preview/2118972847402205319",
+    "https://about.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://business.x.com/en/advertising",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SMG Gear Cutting",
+   "results": [
+    "https://www.linkedin.com/showcase/gear-machine-tool-service",
+    "https://www.linkedin.com/posts/machinetoolbuilders_smg-vertical-hobbing-machines-overview-activity-7352032190244794368-6KYr",
+    "https://mx.linkedin.com/company/machinetoolbuilders",
+    "https://za.linkedin.com/in/divan-steenkamp-380b861b1",
+    "https://za.linkedin.com/jobs/view/mechanical-design-engineer-gearbox-gear-systems-at-executiveplacements-com-4495342567",
+    "https://il.linkedin.com/jobs/view/field-systems-integration-engineer-ddrf-rayzone-group-subsidiary-at-rayzone-group-4480367146",
+    "https://cn.linkedin.com/jobs/view/ml-engineer-at-ultralytics-4439845444"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SMG Gear Cutting",
+   "results": [
+    "https://www.facebook.com/p/Smg-gear-sagarmatha-gear-61552666817298/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/61552666817298/posts/stock-clearance-after-50-off-only-on-1000address-ladenla-road-central-plaza-shop/122142958226088893/",
+    "https://www.facebook.com/reel/1431479578299943/",
+    "https://www.facebook.com/fb-answers/what-is-smg-gearbox/",
+    "https://www.facebook.com/groups/323488128938371/",
+    "https://www.facebook.com/reel/1275579474043667/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting note 社長",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "http://smgtgs.co.kr/eng/index.php",
+    "http://smgear.co.kr/eng/about/greeting.php",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "http://smgear.co.kr/eng/about/history.php",
+    "https://www.maktekfuari.com/en/brand/smg-gear-cutting",
+    "http://en.songma.co.kr/about"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SMG Gear Cutting X 投稿",
+   "results": [
+    "http://smgtgs.co.kr/eng/cate01/page01.php",
+    "https://x.com/Mick01496048/status/2127721565332897810",
+    "https://x.com/SMG_unofficial",
+    "https://www.maktekfuari.com/en/brand/smg-gear-cutting",
+    "https://machinetoolbuilders.com/SMG-Gear-Cutting",
+    "https://x.com/448mo/status/2127696099293196651",
+    "https://x.com/SilAgi__/status/2128481674090742195"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

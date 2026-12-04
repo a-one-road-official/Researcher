@@ -1,0 +1,360 @@
+{
+ "name": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T04:20:19.875689+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. | Machineer — SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. - Machining Machinery - Şişli, İstanbul. A B2B supplier platform for Türkiye's metalworking and supporting industries:...",
+    "url": "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.simted.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simted.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.simted.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.simted.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Sistem_Makina_San_Ve_Tic_Ltd_Sti_en_3335001.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://setmakina.com/",
+    "https://www.simted.com/iletisim/",
+    "https://uzmanmakina.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti",
+    "https://setmakina.com/",
+    "https://www.simted.com/iletisim/",
+    "https://www.perpa.com/company/view/2404/simted-mak-san-ve-mamulleri-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳİＭＴＥＤ　ＭＡＫİＮＡ　ＳＡＮ．ＶＥ　ＭＡＭ．ＴİＣ．ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.simted.com/iletisim/",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti",
+    "https://www.maktekfuari.com/brand/simted-makina-sanve-mamticltdsti",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://setmakina.com/",
+    "https://www.perpa.com.tr/company/view/2404/simted-mak-san-ve-mamulleri-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTEDMAKİNASAN.VEMAM.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://www.simted.com/iletisim/",
+    "https://setmakina.com/",
+    "https://www.maktekfuari.com/brand/simted-makina-sanve-mamticltdsti",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. 日本",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti",
+    "https://setmakina.com/",
+    "https://www.perpa.com.tr/company/view/2404/simted-mak-san-ve-mamulleri-tic-ltd-sti",
+    "https://www.simted.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. K.K.",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.simted.com/iletisim/",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://setmakina.com/",
+    "https://www.otomotivsanayi.com/tr/firmalar/simted-makine-san-ve-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.simted.com/iletisim/",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://setmakina.com/",
+    "https://uzmanmakina.com/en/",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://translate.google.com/",
+    "https://www.murray.senate.gov/senator-murray-launches-public-health-for-america-working-group-to-determine-what-comes-next-after-trump-rfk-jr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://www.simted.com/iletisim/",
+    "https://www.emis.com/php/company-profile/TR/Sistem_Makina_San_Ve_Tic_Ltd_Sti_en_3335001.html",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://hk.kompass.com/c/simted-makine-sanayi-mamu/tr010822/",
+    "https://www.perpa.com/company/view/2404/simted-mak-san-ve-mamulleri-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/isomakinadenizl",
+    "https://x.com/CrommacG",
+    "https://jf.x.com/images/media-preview/2120805486304104565",
+    "https://about.x.com/en",
+    "https://x.com/burcumachine",
+    "https://x.com/neri_ltd",
+    "https://x.com/ozka_makina"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/si̇mted-maki̇na",
+    "https://tr.linkedin.com/company/izmit-makina-ltd",
+    "https://www.linkedin.com/company/matech-maki̇na-san-ve-ti̇c-ltd-şti̇",
+    "https://www.linkedin.com/company/han-makina",
+    "https://tr.linkedin.com/in/uğur-şahin-93a97a79",
+    "https://tr.linkedin.com/in/metod-makina-16a548203",
+    "https://tr.linkedin.com/company/hot-maki̇na-san-ve-ti̇c-ltd-şti̇"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/Simtedmakinaa/reels/",
+    "https://www.facebook.com/sistemmakinaendustriyelfirinlar/",
+    "https://www.facebook.com/mimmakina/",
+    "https://www.facebook.com/sammakinaturkey/",
+    "https://www.facebook.com/sistemmakina2000/",
+    "https://www.facebook.com/smcmakina/",
+    "https://www.facebook.com/Simtedmakinaa/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.simted.com/iletisim/",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://setmakina.com/",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://www.perpa.com/company/view/2404/simted-mak-san-ve-mamulleri-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.simted.com/",
+    "https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam",
+    "https://www.emis.com/php/company-profile/TR/Simted_Makina_Sanayi_Ve_Mamulleri_Ticaret_Ltd_Sti_en_12827749.html",
+    "https://www.maktekfuari.com/en/brand/simted-makina-sanve-mamticltdsti",
+    "https://www.maktekfuari.com/brand/simted-makina-sanve-mamticltdsti",
+    "https://www.perpa.com.tr/company/view/2404/simted-mak-san-ve-mamulleri-tic-ltd-sti",
+    "https://www.simted.com/iletisim/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

@@ -862,10 +862,10 @@
   - fabcross
 - 独立の出どころ2か所以上が数字を持つ品目（突き合わせできる品目）：16件／数字のある品目 18件（89%）。残りは判定の一致を測る前に、別の出どころが同じ問いを扱っていない（選択の不一致）
   - note.com と 調査会社：品目の重なり 5/11（45%）
-  - www.shopowner-support.net と www.itreview.jp：品目の重なり 2/5（40%）
+  - www.shopowner-support.net と www.wantedly.com：品目の重なり 2/5（40%）
   - note.com と www.youtube.com：品目の重なり 3/12（25%）
   - 調査会社 と www.shopowner-support.net：品目の重なり 2/9（22%）
-  - www.youtube.com と www.itreview.jp：品目の重なり 1/6（17%）
+  - www.youtube.com と www.wantedly.com：品目の重なり 1/6（17%）
 
 ## 出どころが1か所だけの欄（裏が薄い。穴埋めの検索の対象・4-23）
 - AI-SCHOLAR｜規模［不明］

@@ -1,0 +1,397 @@
+{
+ "name": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T03:47:02.242712+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. - Maktek Konya — Founded in Istanbul in 2010, GNC CNC Makina Teknolojileri; successfully conducting the distribution business in Turkey of high speed and quality machine tools such as VICTOR Taichung, NAKAMURA-TOME, ROMI, VISION WIDE, VONGHLER and LICO. It advances successfully in this route which it has set sail to benefit to the industry and to create added valu",
+    "url": "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "pass": 3
+   },
+   {
+    "quote": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. - maktekfuari.com — Founded in Istanbul in 2010, GNC CNC Makina Teknolojileri successfully represents high-speed, high-quality machine tool brands that deliver high added value to production, including VICTOR Taichung, NAKAMURA-TOME, ROMI, VISION WIDE, ONA, VONGHLER, and LICO, in Turkey. With its advanced technological infrastructure and authorized service network",
+    "url": "https://www.maktekfuari.com/en/brand/gnc-cnc-makina-teknolojileri-as",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Hatice Tayar - Gnc Cnc Makina Teknolojileri A.Ş. | LinkedInGNC Machine Technologies | LinkedInGNC CNC MAKİNA TEKNOLOJİLERİ ANONİM ŞİRKETİ Satış Uzmanı İş ...GNC Makina LinkedIn‘de: GNC Makina TeknolojileriGökhan Yıldız - GNC MAKINA ' da Yönetim Kurulu Üyesi | LinkedInÖyküm Kara - Gnc Cnc Makina Teknolojileri A.Ş. | LinkedIn Deneyim: Gnc Cnc Makina Teknolojileri A.Ş. · Konum: Türkiye · 500+ bağlant",
+    "url": "https://tr.linkedin.com/in/hatice-tayar-2b2ab7a3",
+    "pass": 3
+   },
+   {
+    "quote": "GNC CNC MAKİNA TEKNOLOJİLERİ ANONİM ŞİRKETİ Satış Uzmanı İş ... Nov 5, 2026 · GNC CNC Makina Teknolojileri A.Ş. olarak büyüyen ekibimize değer katacak, alanında deneyimli Satış Uzmanı arıyoruz! Satış deneyiminizle ekibimize değer katmak ve kariyerinize yeni bir ...",
+    "url": "https://www.linkedin.com/posts/ilayda-gözde-işik-6289a318b_gnc-iaovagniaovlanaft-sataftagnuzmanaft-share-7524082263517446144-cOFF",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://gncmak.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gncmak.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://gncmak.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gncmak.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/gncmakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lightburnsoftware.com/pages/affiliates_resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://devicepartner.microsoft.com/en-us/support",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gncmak.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://gncmak.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.makinaturkiye.com/en/gncmakina/hakkimizda",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/hatice-tayar-2b2ab7a3",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ilayda-gözde-işik-6289a318b_gnc-iaovagniaovlanaft-sataftagnuzmanaft-share-7524082263517446144-cOFF",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.",
+   "results": [
+    "https://gncmak.com/",
+    "https://gncmak.com/en",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://www.maktekfuari.com/en/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://www.makinaturkiye.com/gncmakina",
+    "https://www.turkish-manufacturers.com/companies/gnc-cnc-makina-teknolojileri-limited-sirketi_94688.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.",
+   "results": [
+    "https://gncmak.com/en",
+    "https://gncmak.com/",
+    "https://www.makinaturkiye.com/en/gncmakina/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://www.dnb.com/business-directory/company-profiles.gnc_cnc_makina_teknolojileri_anonim_sirketi.45ada0fec3bdb50565c7c84053bab4d4.html",
+    "https://machineer.com.tr/tr/firmalar/gnc-cnc-makina-teknolojileri",
+    "https://www.turkish-manufacturers.com/companies/gnc-cnc-makina-teknolojileri-limited-sirketi_94688.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. 株式会社",
+   "results": [
+    "https://gncmak.com/",
+    "https://gncmak.com/en",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://www.turkish-manufacturers.com/companies/gnc-cnc-makina-teknolojileri-limited-sirketi_94688.html",
+    "https://www.dnb.com/business-directory/company-profiles.gnc_cnc_makina_teknolojileri_anonim_sirketi.45ada0fec3bdb50565c7c84053bab4d4.html",
+    "https://www.maktekfuari.com/en/brand/gnc-cnc-makina-teknolojileri-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＧＮＣ　ＣＮＣ　ＭＡＫİＮＡ　ＴＥＫＮＯＬＯＪİＬＥＲİ　Ａ．Ş．",
+   "results": [
+    "https://gncmak.com/en",
+    "https://gncmak.com/",
+    "https://www.makinaturkiye.com/en/gncmakina/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://cnc.com.tr/",
+    "https://gnncnc.com/",
+    "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GNCCNCMAKİNATEKNOLOJİLERİA.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. 日本",
+   "results": [
+    "https://gncmak.com/en",
+    "https://gncmak.com/",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://www.makinaturkiye.com/gncmakina",
+    "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://cnc.com.tr/",
+    "https://www.maktekfuari.com/en/brand/gnc-cnc-makina-teknolojileri-as"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. Japan",
+   "results": [
+    "https://gncmak.com/",
+    "https://gncmak.com/en",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://www.maktekfuari.com/en/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://www.makinaturkiye.com/gncmakina",
+    "https://www.turkish-manufacturers.com/companies/gnc-cnc-makina-teknolojileri-limited-sirketi_94688.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. manufacturing customer case study",
+   "results": [
+    "https://gncmak.com/",
+    "https://gncmak.com/en",
+    "https://www.makinaturkiye.com/en/gncmakina/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://gncmachine.com/",
+    "https://gnncnc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://lightburnsoftware.com/pages/affiliates_resellers",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://devicepartner.microsoft.com/en-us/support",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://support.apple.com/aasp-program",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. founded funding employees revenue",
+   "results": [
+    "https://gncmak.com/",
+    "https://gncmak.com/en",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://www.makinaturkiye.com/en/gncmakina/hakkimizda",
+    "https://www.emis.cn/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://www.dnb.com/business-directory/company-profiles.gnc_cnc_makina_teknolojileri_anonim_sirketi.45ada0fec3bdb50565c7c84053bab4d4.html",
+    "https://www.makinaturkiye.com/gncmakina"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.",
+   "results": [
+    "https://x.com/GNC_TEKNOLOJI",
+    "https://x.com/GNC_Akademi",
+    "https://x.com/gncmeccanica",
+    "https://x.com/Gncmakina/status/1926212512552308904",
+    "https://x.com/Gncmakina/status/2000834231644381395",
+    "https://x.com/EkonomimCom/status/2116089019876421963",
+    "https://x.com/Gncmakina/status/1551540848382410753"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.",
+   "results": [
+    "https://tr.linkedin.com/company/gncmakinateknolojileri",
+    "https://tr.linkedin.com/in/hatice-tayar-2b2ab7a3",
+    "https://in.linkedin.com/company/gncmachinetechnologies",
+    "https://www.linkedin.com/posts/ilayda-gözde-işik-6289a318b_gnc-iaovagniaovlanaft-sataftagnuzmanaft-share-7524082263517446144-cOFF",
+    "https://www.linkedin.com/posts/gncmakinateknolojileri_gnc-makina-activity-7026468660449787905-cDTz",
+    "https://tr.linkedin.com/in/gökhan-yıldız-aa1b558b",
+    "https://tr.linkedin.com/in/öyküm-kara-9913091ab"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.",
+   "results": [
+    "https://www.facebook.com/gncmakinateknolojileri/",
+    "https://www.facebook.com/gncmakinateknolojileri/videos/gnc-cnc-makina-teknolojileri/386051002195598/",
+    "https://www.facebook.com/gncmakinateknolojileri/videos/gnc-makina-olarak-cnc-teknolojisinin-gücünü-maktek-konyaya-getiriyoruz-biz-sizle/1096962539317847/",
+    "https://www.facebook.com/p/GNC-Makine-ve-Hırdavat-100090511855122/",
+    "https://www.facebook.com/gncmakinateknolojileri/videos/gnc-ile-çalışan-güçlü-makinelerimizle-işinize-ve-ihtiyacınıza-en-uygun-çözümü-su/1340580876606801/",
+    "https://www.facebook.com/GNC+CNC+Makina+Teknolojileri/videos/4307684549333375/",
+    "https://www.facebook.com/gncmakinateknolojileri/videos/1008117298381855/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. X 投稿",
+   "results": [
+    "https://gncmak.com/",
+    "https://gncmak.com/en",
+    "https://www.makinaturkiye.com/en/gncmakina/hakkimizda",
+    "https://www.emis.com/php/company-profile/TR/Gnc_Cnc_Makina_Teknolojileri_AS_en_21583394.html",
+    "https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as",
+    "https://www.makinaturkiye.com/gncmakina",
+    "https://www.maktekfuari.com/en/brand/gnc-cnc-makina-teknolojileri-as"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）"
+ }
+}

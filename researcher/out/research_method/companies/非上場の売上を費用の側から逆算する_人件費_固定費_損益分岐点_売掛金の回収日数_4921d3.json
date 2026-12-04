@@ -8,11 +8,502 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T06:33:26.781796+00:00",
- "evidence": {},
+ "researched_at": "2026-12-04T03:32:17.973959+00:00",
+ "evidence": {
+  "一次情報の探し方": [
+   {
+    "quote": "10月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "11月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "12月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "2月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "3月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "4月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "5月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "6月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "7月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "8月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "9月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "実務仕訳大全｜決算整理・引当金・経過勘定（142本）｜中小企業の経理・会計処理ガイド",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第5章 決算と税務調整｜中小企業の経理・会計処理ガイド",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "会計事務所 実務ハンドブック｜会計処理・決算・税務・クライアント対応",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "第10章 誤りやすい処理32例（誤→正）｜中小企業の経理・会計処理ガイド",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "札幌・北海道の相続ガイド｜路線価・窓口・北海道の土地の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "弥生会計からマネーフォワードへの乗り換え手順｜移行時期と期首残高の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "雪まつり・オータムフェスト出店の収支をAIで管理する手順と税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Geminiで競合・商圏分析｜札幌の出店判断に使う手順と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Claude Cowork・Projectsを会計事務所で使う実例と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "北海道の宿泊業がGeminiで口コミ返信・料金設計をする方法と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "経営計画の数字づくりをClaudeで時短する｜北海道版の手順と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ClaudeでKPI管理｜中小企業の月次経営に使う4つのシナリオと注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "小売店がClaudeでやる業務効率化｜商品説明・POP・在庫分析と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "特別清算と通常清算・破産の違い｜会社のたたみ方の選び方と税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "属人的株式で議決権を後継者に集中させる定款設計｜決議要件と税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "買収後の口座・支払サイト・経費精算の統一手順｜資金繰りと税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "屋号・ブランド・ドメインの承継｜M&Aで無形資産を引き継ぐ実務と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "持株会社（ホールディングス）化で承継と節税を両立｜仕組み・方法・落とし穴",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Claude CodeとClaude（旧Cowork）の使い方｜導入・安全な設定と実務の実例",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "IT・Webの仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "不動産仲介業の仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "不動産管理業の仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "不動産賃貸業の仕訳事例集【設例つき90本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "中古車販売業の仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "介護・福祉の仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "医療・歯科の仕訳事例集【設例つき90本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "卸売業の仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "士業・コンサルの仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "小売業・ECの仕訳事例集【設例つき90本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "建設業経理の完全ガイド｜仕訳事例90本つき",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "札幌の税理士による会計・税務顧問｜業務内容・対応事例",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "業種別 仕訳事例集【18業種・計1,520本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "水産業の仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "ChatGPTの使い方｜登録・プラン・安全な設定とOpenAI Platform（API）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Claude Consoleの使い方｜画面の場所・APIクレジット・セッション・情報を漏らさない設定",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Geminiの使い方｜始め方・プラン・主な機能・安全な設定とGoogle AI Studio（Gemini API）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Claude CodeとClaude（旧Cowork）の使い方｜導入・安全な設定と実務の実例",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第14章 クライアント対応 — 信頼される担当者の型｜会計事務所 実務ハンドブック",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "相続税の計算と税額控除｜4ステップ・配偶者の税額軽減・2割加算",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "e-Tax送信・書面提出・納付・訂正の手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "iDeCo・小規模企業共済の節税効果の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "iDeCoの拠出限度額の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "S1＋S2方式（株式保有特定会社）の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "アパート建築の相続税評価効果の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "インボイス2割特例の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "インボイス経過措置の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "グループ通算（損益通算）の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ゴルフ会員権・外貨建財産の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "領収書・決算書のAI読み取り精度｜誤読の傾向と自社で検証する手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "札幌の卸売業がGeminiでやる業務効率化｜受発注メモ・与信メモ・請求照合",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "買収予算の決め方｜自己資金と借入余力から上限を逆算する手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "財務DDの店舗別・部門別収益性の検証｜全社黒字でも隠れ赤字を見つける方法",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "後継者育成の進め方｜計画・経験・権限移譲の3ステップと逆算スケジュール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "障害福祉サービスの法人化｜指定申請から逆算する設立時期と法人格の選び方",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "IPO監査の監査法人の探し方｜監査難民を避ける準備と逆算スケジュール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "IPO準備はいつから始める？監査証明から逆算すると申請の3〜4年前",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "財務DDにおける現預金の検証｜通帳・残高証明・ネットバンキングの突合手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "財務DDにおけるITシステム・会計データの信頼性検証｜確認資料と手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "12月決算法人の申告期限と決算対策｜10月から逆算するスケジュール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "固定資産台帳の現物照合の進め方｜ズレの原因・手順・除却の処理",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "貸倒引当金の妥当性検証｜滞留債権の年齢調べと財務DDの確認手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算・法人税申告のみの依頼の流れと所要日数｜必要資料と期限からの逆算",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "準確定申告の代行の流れと所要日数｜期限4か月から逆算する依頼の手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
+ },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://www.sapporotax.com/site-map/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/202609282102.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://manaque.net/itp-app",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://asahi-int.com/oyakudachi/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://info.nano.globis.ac.jp/r/digital-glossary/article/1584",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://96ut.com/ipo/statement/mokuromi/2026037.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
    {
     "url": "https://biz.moneyforward.com/accounting/basic/47169/",
     "status": "http_403",
@@ -44,42 +535,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.fsa.go.jp/common/law/kaiji/04.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.diffferk.net/blog/sonieki-bunkiten",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.javada.or.jp/jigyou/gino/business/r08e022B01x.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.motenashio.com/sonekibunkiten-template/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://curiosity-biz.co.jp/insights/soneki-bunkiten-bunseki/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ayusawa-partners.jp/column/soneki-bunki-ten-genkai-rieki",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tochigibank.co.jp/investment/settlement/pdf/h21-09/notabilia.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://shokuryu.co.jp/wp-content/uploads/2024/06/%E7%AC%AC75%E6%9C%9F-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%83%BB%E6%90%8D%E7%9B%8A%E8%A8%88%E7%AE%97%E6%9B%B8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.logitri.com/pdf/58rd-financial-announcement-tohoku.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -99,27 +560,37 @@
     "method": "pdf"
    },
    {
-    "url": "https://fdk.co.jp/ir/stock/public-notices/pdf/76_bspl.pdf",
+    "url": "https://pdf.irpocket.com/C3099/OtX6/thL7/B2uD.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
+    "url": "https://www.fsa.go.jp/common/law/kaiji/04.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.diffferk.net/blog/sonieki-bunkiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://accomp.jp/column/sonekibunki-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motenashio.com/sonekibunkiten-template/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kmp.or.jp/soneki-bunkiten-keisan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://hospital.co.jp/management/%E6%90%8D%E7%9B%8A%E5%88%86%E5%B2%90%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%BF%E3%83%BC/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://wheat-biz.com/acc/break-even-point-excel-keiri-daiko/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ysk-tax.com/post/%E6%90%8D%E7%9B%8A%E5%88%86%E5%B2%90%E7%82%B9%E5%88%86%E6%9E%90%E3%81%A7%E3%82%8F%E3%81%8B%E3%82%8B%E5%A3%B2%E4%B8%8A%E7%9B%AE%E6%A8%99%E3%81%AE%E7%AB%8B%E3%81%A6%E6%96%B9-%E3%80%8C%E6%84%9F%E8%A6%9A%E3%81%AE%E7%9B%AE%E6%A8%99%E3%80%8D%E3%81%8B%E3%82%89%E3%80%8C%E6%A0%B9%E6%8B%A0%E3%81%82%E3%82%8B%E6%95%B0%E5%AD%97%E3%80%8D%E3%81%B8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ishii-cpatax.com/profit-plan-reverse-calculation/",
     "status": "ok",
     "method": "http"
    },
@@ -140,12 +611,12 @@
    },
    {
     "url": "https://www.tekodaaccounting.com/break-even-analysis-for-service-businesses/",
-    "status": "ok",
+    "status": "network_error:ConnectionError",
     "method": "http"
    },
    {
-    "url": "https://www.netsuite.com/portal/resource/articles/financial-management/break-even-analysis.shtml",
-    "status": "http_403",
+    "url": "https://agilebk.com/blog/posts/how-to-calculate-your-break-even-point-a-guide-for-small-businesses",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -159,16 +630,16 @@
   {
    "query": "非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合 site:note.com",
    "results": [
-    "https://biz.moneyforward.com/accounting/basic/47169/",
-    "https://j-net21.smrj.go.jp/solution/qa/accounting/Q0240.html",
-    "https://www.mof.go.jp/pri/reference/ssc/japan/japan02_15.pdf",
-    "https://betrading.jp/contents/accounts-receivable/receivables-type/",
-    "https://www.mjs.co.jp/topics/keieisense/20170123/",
-    "https://www.obc.co.jp/special/ipo/column/list/119",
-    "https://www.fsa.go.jp/common/law/kaiji/04.pdf",
-    "https://www.diffferk.net/blog/sonieki-bunkiten",
-    "https://www.javada.or.jp/jigyou/gino/business/r08e022B01x.pdf",
-    "https://note.com/pythonddd/n/na1cbd8cebca1"
+    "https://www.sapporotax.com/site-map/",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/202609282102.pdf",
+    "https://manaque.net/itp-app",
+    "https://asahi-int.com/oyakudachi/",
+    "https://nano.globis.ac.jp/r/digital-glossary/article/1584",
+    "https://96ut.com/ipo/statement/mokuromi/2026037.pdf",
+    "https://keiri-tools.com/column/",
+    "http://www.profit21.co.jp/aif/images/daily/2016.pdf",
+    "https://huggingface.co/local-politics-jp/bert-base-japanese-minutes-scratch/resolve/main/vocab.txt?download=true",
+    "https://note.com/acct_kanehira/n/nd8ec41836031"
    ],
    "engines": [
     "ddgs:google",
@@ -187,11 +658,11 @@
     "https://www.obc.co.jp/special/ipo/column/list/119",
     "https://www.fsa.go.jp/common/law/kaiji/04.pdf",
     "https://www.diffferk.net/blog/sonieki-bunkiten",
-    "https://www.javada.or.jp/jigyou/gino/business/r08e022B01x.pdf",
-    "https://www.motenashio.com/sonekibunkiten-template/"
+    "https://accomp.jp/column/sonekibunki-2",
+    "https://kmp.or.jp/soneki-bunkiten-keisan/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -200,18 +671,18 @@
    "query": "非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合 やり方",
    "results": [
     "https://biz.moneyforward.com/accounting/basic/47169/",
-    "https://www.tochigibank.co.jp/investment/settlement/pdf/h21-09/notabilia.pdf",
     "https://shokuryu.co.jp/%E7%AC%AC75%E6%9C%9F-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%83%BB%E6%90%8D%E7%9B%8A%E8%A8%88%E7%AE%97%E6%9B%B8/",
+    "https://www.logitri.com/pdf/58rd-financial-announcement-tohoku.pdf",
     "https://www.brhd.co.jp/ja/ir/announce/main/01/teaserItems1/0/linkList/018/link/23BS-PL.pdf",
     "https://www.nisseijushi.co.jp/uploaded/20050629.pdf",
     "https://www.irjapan.net/koukoku/pdf/koukoku-20170627-10.pdf",
+    "https://pdf.irpocket.com/C3099/OtX6/thL7/B2uD.pdf",
+    "https://www.yonkei.co.jp/ir/088kessan.pdf",
     "https://fdk.co.jp/ir/stock/public-notices/pdf/76_bspl.pdf",
-    "https://www.dgft.jp/company/pdf/19_koukoku.pdf",
-    "https://www.daimaru.co.jp/plbs/119plbs.pdf",
-    "https://curiosity-biz.co.jp/insights/soneki-bunkiten-bunseki/"
+    "https://kmp.or.jp/soneki-bunkiten-keisan/"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -227,8 +698,8 @@
     "https://www.obc.co.jp/special/ipo/column/list/119",
     "https://www.fsa.go.jp/common/law/kaiji/04.pdf",
     "https://www.diffferk.net/blog/sonieki-bunkiten",
-    "https://www.javada.or.jp/jigyou/gino/business/r08e022B01x.pdf",
-    "https://curiosity-biz.co.jp/insights/soneki-bunkiten-bunseki/"
+    "https://accomp.jp/column/sonekibunki-2",
+    "https://www.motenashio.com/sonekibunkiten-template/"
    ],
    "engines": [
     "ddgs:google",
@@ -243,43 +714,49 @@
     "https://www.investopedia.com/terms/b/breakevenanalysis.asp",
     "https://som.yale.edu/sites/default/files/2025-04/A%20Primer%20on%20Breakeven%20Analysis.pdf",
     "https://www.tekodaaccounting.com/break-even-analysis-for-service-businesses/",
-    "https://www.netsuite.com/portal/resource/articles/financial-management/break-even-analysis.shtml",
+    "https://agilebk.com/blog/posts/how-to-calculate-your-break-even-point-a-guide-for-small-businesses",
     "https://payproglobal.com/answers/what-are-days-to-break-even/",
     "https://taxstra.com/tools/break-even-calculator/",
-    "https://www.sba.gov/counseling/plan-your-business/break-even-point-calculator/",
-    "https://agilebk.com/blog/posts/how-to-calculate-your-break-even-point-a-guide-for-small-businesses"
+    "https://www.netsuite.com/portal/resource/articles/financial-management/break-even-analysis.shtml",
+    "https://www.1stcommercialcredit.com/blog/conducting-break-even-analysis-small-businesses",
+    "https://www.omnicalculator.com/finance/break-even"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "site:note.com 非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合",
    "results": [
-    "https://note.com/pythonddd/n/n02d347b6554a",
-    "https://note.com/tad_shimizu/n/nf7cb43f5bc5b",
-    "https://note.com/shijochosa_labo/n/neb7202c7e2e7",
-    "https://note.com/royal_yak5583/n/n0df1d85b033e",
-    "https://note.com/shingeki_saisei/n/nc1130c8745a9",
-    "https://note.com/acct_kanehira/n/nd8ec41836031",
-    "https://note.com/sghr_tkn/n/nb39bbf62d9ce"
+    "https://note.com/ryoyaohira/n/nd17106e844e3",
+    "https://note.com/takayuki_smec/n/n345b4fb0e48f",
+    "https://note.com/ryoyaohira/n/ne2443875b0bb",
+    "https://note.com/coolangel/n/n82120ea6f909",
+    "https://note.com/bookkeeping_1/n/n1d24c22d8226",
+    "https://note.com/kens_reading1/n/n15d0b67dcc26",
+    "https://note.com/nautical_note/n/n98b653afa664",
+    "https://note.com/tech_athletes/n/nb2344afd9260",
+    "https://note.com/nazonoshindanshi/n/n2ffc23b93e38",
+    "https://note.com/clarity_core/n/n6d334068ead1"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合",
    "results": [
+    "https://x.com/fumi_beyond/status/2121460842554081567",
     "https://x.com/tout_ab/status/2113350656862118217",
     "https://x.com/fumi_beyond/status/2104473918564102208",
-    "https://x.com/issi_com/status/2124277182877012332",
-    "https://x.com/ono_taxcpa/status/2124488136885486052",
     "https://x.com/JIRO_S03/status/2126446720363950149",
     "https://x.com/shobai_genba/status/2107753670838559217",
-    "https://x.com/settakick/status/2078225262978732039"
+    "https://x.com/ono_taxcpa/status/2124488136885486052",
+    "https://x.com/ryukyu_group/status/2104043686120067337"
    ],
    "engines": [
     "ddgs:google"
@@ -289,24 +766,38 @@
   {
    "query": "site:linkedin.com 非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合",
    "results": [
-    "https://jp.linkedin.com/pulse/xpa-area-fixed-costs-tomasz-klimek?tl=ja",
+    "https://jp.linkedin.com/learning/practical-finance-and-accounting-insights/28256031",
+    "https://jp.linkedin.com/learning/accounting-foundations-4/2287063",
+    "https://jp.linkedin.com/learning/building-financial-models-for-decision-making/10308007",
+    "https://jp.linkedin.com/in/satoru-nakashima-80b337128",
+    "https://jp.linkedin.com/posts/美映-遠藤-440178350_採用や一括投資のリスクを排除して売上を逆算する動線構造を整える-朝の投稿-activity-7482365711948869632-EL8-",
+    "https://www.linkedin.com/posts/yosuke-yoshida_妻の友人が飲食店を起ち上げるということで面白そうなので手伝っております-検討ポイント-activity-7274921316946735105-fUvr",
     "https://jp.linkedin.com/posts/takahiro-sawada-99a598261_利益率を伸ばしながら売上を伸ばす方法-利益率を最大化するために不可欠な変動費と固定費-activity-7394158251002691584-Aupi",
-    "https://jp.linkedin.com/posts/義道-渡邉-820883175_飲食店の価格設定は売上と利益のバランスを数値で確認して行うことが大切です例えば-activity-7373945426770612227-2qfm",
     "https://jp.linkedin.com/learning/building-financial-models-for-decision-making/10309003",
     "https://www.linkedin.com/posts/真二-山内-b5288844_計数計画の策定5計数計画の作成手順とは-事業再生シリーズno76-計数計画-activity-7245556425823846401--AnG",
-    "https://jp.linkedin.com/posts/美映-遠藤-440178350_採用や一括投資のリスクを排除して売上を逆算する動線構造を整える-朝の投稿-activity-7482365711948869632-EL8-",
-    "https://www.linkedin.com/posts/yosuke-yoshida_妻の友人が飲食店を起ち上げるということで面白そうなので手伝っております-検討ポイント-activity-7274921316946735105-fUvr"
+    "https://jp.linkedin.com/posts/義道-渡邉-820883175_飲食店の価格設定は売上と利益のバランスを数値で確認して行うことが大切です例えば-activity-7373945426770612227-2qfm"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 11
   },
   {
    "query": "site:facebook.com 非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/1listmarketing/videos/リストルの営業板書損益分岐点とは売上がいくらあれば黒字になるのかをやさしく解説-100万円売れたのに社長が渋い顔-売上と費用がちょうど同じになる地点が損益分岐点/1147595071534693/",
+    "https://www.facebook.com/shogo.takeya.0711/videos/出店時に絶対に見ないといけない数字はこれ固定費固定費を全部書き出して損益分岐点売上を計算️これをやらずに契約書にハンコは絶対ダメです食を通じて社会課題の解決をと/1564297311917374/",
+    "https://www.facebook.com/balanceblog/posts/ブログ更新しました毎月の固定費や借入の返済額将来の設備投資への積立額などから逆算で必要な目標売上を確認できた目標が決まったからといって安心できませんその数字を件/3043611189183946/",
+    "https://www.facebook.com/zei.eikoh/videos/損益分岐点比率会社の収益性を見る指標です-損益分岐点比率-固定費-粗利益-会社の収益性を測る指標で数字が低いほど利益の出やすい体質と言えますあといくら売れば黒字/1634159497774755/",
+    "https://www.facebook.com/watch/?v=4056513087937954",
+    "https://www.facebook.com/TripleWin.HorieKaikei/videos/連載の第４回目月刊税理９月号p250257に記事が掲載されました今回は利益計画にも役立つ損益分岐点の応用式について説明しています損益分岐点とは売上高と費用がプラ/1385866015237363/",
+    "https://www.facebook.com/bk.partner/videos/オーナー必見日商によって課題や戦略は異なる/1193903702359969/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合 note 社長",
@@ -319,8 +810,8 @@
     "https://www.obc.co.jp/special/ipo/column/list/119",
     "https://www.fsa.go.jp/common/law/kaiji/04.pdf",
     "https://www.diffferk.net/blog/sonieki-bunkiten",
-    "https://www.javada.or.jp/jigyou/gino/business/r08e022B01x.pdf",
-    "https://www.motenashio.com/sonekibunkiten-template/"
+    "https://accomp.jp/column/sonekibunki-2",
+    "https://kmp.or.jp/soneki-bunkiten-keisan/"
    ],
    "engines": [
     "ddgs:google",
@@ -332,18 +823,18 @@
    "query": "非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合 X 投稿",
    "results": [
     "https://biz.moneyforward.com/accounting/basic/47169/",
-    "https://www.tochigibank.co.jp/investment/settlement/pdf/h21-09/notabilia.pdf",
-    "https://shokuryu.co.jp/%E7%AC%AC75%E6%9C%9F-%E8%B2%B8%E5%80%9F%E5%AF%BE%E7%85%A7%E8%A1%A8%E3%83%BB%E6%90%8D%E7%9B%8A%E8%A8%88%E7%AE%97%E6%9B%B8/",
-    "https://www.nisseijushi.co.jp/uploaded/20050629.pdf",
-    "https://www.brhd.co.jp/ja/ir/announce/main/01/teaserItems1/0/linkList/018/link/23BS-PL.pdf",
-    "https://www.irjapan.net/koukoku/pdf/koukoku-20170627-10.pdf",
-    "https://pdf.irpocket.com/C3099/OtX6/thL7/B2uD.pdf",
-    "https://fdk.co.jp/ir/stock/public-notices/pdf/76_bspl.pdf",
-    "https://www.daimaru.co.jp/plbs/119plbs.pdf",
+    "https://j-net21.smrj.go.jp/solution/qa/accounting/Q0240.html",
+    "https://www.mof.go.jp/pri/reference/ssc/japan/japan02_15.pdf",
+    "https://betrading.jp/contents/accounts-receivable/receivables-type/",
+    "https://www.mjs.co.jp/topics/keieisense/20170123/",
+    "https://www.obc.co.jp/special/ipo/column/list/119",
+    "https://www.fsa.go.jp/common/law/kaiji/04.pdf",
+    "https://www.diffferk.net/blog/sonieki-bunkiten",
+    "https://accomp.jp/column/sonekibunki-2",
     "https://www.motenashio.com/sonekibunkiten-template/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -351,32 +842,487 @@
   {
    "query": "estimate private company revenue from cost structure break-even accounts receivable days site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/connor-abene_ive-met-a-shocking-number-of-smb-owners-activity-7506706383510118400-8WsX",
-    "https://www.linkedin.com/posts/dr-bhoomi_what-happens-when-accounts-receivable-increases-activity-7404001654532038656-fWRb",
-    "https://www.linkedin.com/posts/carlseidman_a-13-week-cash-flow-built-100-with-copilot-activity-7437117231647465472-BDJa",
-    "https://www.linkedin.com/pulse/navigating-tempest-key-financial-indicators-business-distress-paolo-iophe",
-    "https://www.linkedin.com/posts/gyandeep-singh-7b03b216_net-present-value-npv-should-we-do-this-activity-7419651562291167232-iqyP",
-    "https://www.linkedin.com/posts/dividendschool_today-we-are-going-to-learn-how-to-calculate-activity-7427683011174756352-8VA-",
-    "https://www.linkedin.com/top-content/finance/analyzing-financial-statements/analyzing-financial-statements-during-due-diligence/",
-    "https://www.linkedin.com/top-content/finance/business-finance-basics/core-concepts-in-bookkeeping-and-finance/",
-    "https://www.linkedin.com/posts/chris-reilly-mission-capital_hate-to-call-it-a-cheat-sheet-but-this-activity-7516849294226833409-HyJ7",
-    "https://www.linkedin.com/in/n4kc"
+    "https://www.linkedin.com/pulse/how-conduct-break-even-analysis-pradip-shah-xzmhf",
+    "https://www.linkedin.com/posts/taxbooks-bookkeeping_do-you-know-how-much-revenue-your-business-activity-7503451096544079872-vVrN",
+    "https://www.linkedin.com/posts/tomsamlaska_breaking-even-and-beyondthe-value-of-a-activity-7416891642332278784-3QBx",
+    "https://www.linkedin.com/posts/ashikandco_virtualcfo-breakeven-startupfinance-activity-7515615151954231296-gIz9",
+    "https://www.linkedin.com/pulse/break-even-analysis-definition-how-calculate-udqlf",
+    "https://www.linkedin.com/pulse/break-even-analysis-formulas-inputs-actually-x1gqe",
+    "https://www.linkedin.com/posts/srvenkatasandeep_break-even-point-analysis-where-revenue-activity-7349831314537148416-81b2",
+    "https://www.linkedin.com/posts/ahmed-hamdi-finance_break-even-analysis-cheatsheet-1-activity-7229732302036107264-xCqd",
+    "https://www.linkedin.com/posts/investopedia-ulc_a-break-even-analysis-compares-income-from-activity-7376979051451920384-OCwE",
+    "https://www.linkedin.com/posts/maryna-kontsevych-4326bb8a_break-even-point-why-businesses-need-to-activity-7525521129533554688-NySw"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
   }
  ],
- "missing": {
-  "手順・やり方": "記載なし（読んだ28頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ28頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ28頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ28頁・検索12回）",
-  "実例": "記載なし（読んだ28頁・検索12回）"
+ "missing": {},
+ "new_this_run": {
+  "一次情報の探し方": [
+   {
+    "quote": "10月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "11月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "12月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "2月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "3月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "4月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "5月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "6月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "7月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "8月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "9月決算法人の年間スケジュール（令和8年度版）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "実務仕訳大全｜決算整理・引当金・経過勘定（142本）｜中小企業の経理・会計処理ガイド",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第5章 決算と税務調整｜中小企業の経理・会計処理ガイド",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "会計事務所 実務ハンドブック｜会計処理・決算・税務・クライアント対応",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "第10章 誤りやすい処理32例（誤→正）｜中小企業の経理・会計処理ガイド",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "札幌・北海道の相続ガイド｜路線価・窓口・北海道の土地の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "弥生会計からマネーフォワードへの乗り換え手順｜移行時期と期首残高の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "雪まつり・オータムフェスト出店の収支をAIで管理する手順と税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Geminiで競合・商圏分析｜札幌の出店判断に使う手順と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Claude Cowork・Projectsを会計事務所で使う実例と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "北海道の宿泊業がGeminiで口コミ返信・料金設計をする方法と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "経営計画の数字づくりをClaudeで時短する｜北海道版の手順と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ClaudeでKPI管理｜中小企業の月次経営に使う4つのシナリオと注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "小売店がClaudeでやる業務効率化｜商品説明・POP・在庫分析と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "特別清算と通常清算・破産の違い｜会社のたたみ方の選び方と税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "属人的株式で議決権を後継者に集中させる定款設計｜決議要件と税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "買収後の口座・支払サイト・経費精算の統一手順｜資金繰りと税務の注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "屋号・ブランド・ドメインの承継｜M&Aで無形資産を引き継ぐ実務と注意点",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "持株会社（ホールディングス）化で承継と節税を両立｜仕組み・方法・落とし穴",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Claude CodeとClaude（旧Cowork）の使い方｜導入・安全な設定と実務の実例",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "IT・Webの仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "不動産仲介業の仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "不動産管理業の仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "不動産賃貸業の仕訳事例集【設例つき90本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "中古車販売業の仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "介護・福祉の仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "医療・歯科の仕訳事例集【設例つき90本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "卸売業の仕訳事例集【設例つき85本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "士業・コンサルの仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "小売業・ECの仕訳事例集【設例つき90本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "建設業経理の完全ガイド｜仕訳事例90本つき",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "札幌の税理士による会計・税務顧問｜業務内容・対応事例",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "業種別 仕訳事例集【18業種・計1,520本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "水産業の仕訳事例集【設例つき80本】",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "ChatGPTの使い方｜登録・プラン・安全な設定とOpenAI Platform（API）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Claude Consoleの使い方｜画面の場所・APIクレジット・セッション・情報を漏らさない設定",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Geminiの使い方｜始め方・プラン・主な機能・安全な設定とGoogle AI Studio（Gemini API）",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Claude CodeとClaude（旧Cowork）の使い方｜導入・安全な設定と実務の実例",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第14章 クライアント対応 — 信頼される担当者の型｜会計事務所 実務ハンドブック",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "相続税の計算と税額控除｜4ステップ・配偶者の税額軽減・2割加算",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "e-Tax送信・書面提出・納付・訂正の手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "iDeCo・小規模企業共済の節税効果の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "iDeCoの拠出限度額の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "S1＋S2方式（株式保有特定会社）の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "アパート建築の相続税評価効果の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "インボイス2割特例の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "インボイス経過措置の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "グループ通算（損益通算）の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ゴルフ会員権・外貨建財産の計算方法｜自動計算ツール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "領収書・決算書のAI読み取り精度｜誤読の傾向と自社で検証する手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "札幌の卸売業がGeminiでやる業務効率化｜受発注メモ・与信メモ・請求照合",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "買収予算の決め方｜自己資金と借入余力から上限を逆算する手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "財務DDの店舗別・部門別収益性の検証｜全社黒字でも隠れ赤字を見つける方法",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "後継者育成の進め方｜計画・経験・権限移譲の3ステップと逆算スケジュール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "障害福祉サービスの法人化｜指定申請から逆算する設立時期と法人格の選び方",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "IPO監査の監査法人の探し方｜監査難民を避ける準備と逆算スケジュール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "IPO準備はいつから始める？監査証明から逆算すると申請の3〜4年前",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "財務DDにおける現預金の検証｜通帳・残高証明・ネットバンキングの突合手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "財務DDにおけるITシステム・会計データの信頼性検証｜確認資料と手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "12月決算法人の申告期限と決算対策｜10月から逆算するスケジュール",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "固定資産台帳の現物照合の進め方｜ズレの原因・手順・除却の処理",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "貸倒引当金の妥当性検証｜滞留債権の年齢調べと財務DDの確認手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算・法人税申告のみの依頼の流れと所要日数｜必要資料と期限からの逆算",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "準確定申告の代行の流れと所要日数｜期限4か月から逆算する依頼の手順",
+    "url": "https://www.sapporotax.com/site-map/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
  },
- "new_this_run": {},
- "runs": 11,
+ "runs": 12,
  "first_researched_at": "2026-11-07T03:22:31.042707+00:00"
 }

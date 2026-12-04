@@ -1,0 +1,504 @@
+{
+ "name": "大西造船関連工業協同組合",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T03:47:06.970693+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "戦後、県内の休止した一造船所に過ぎず、三一年にようやく来島型四九九標準船と称する第一船を送り出した来島どっくが、三〇年後の現在、建造能力日本一の大グループに急成長した",
+    "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "pass": 3
+   },
+   {
+    "quote": "※本ページの施設情報は、株式会社ナビットから提供を受けています",
+    "url": "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ONE COMPATH（ワン・コンパス）はこの情報に基づいて生じた損害についての責任を負いません",
+    "url": "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "pass": 3
+   },
+   {
+    "quote": "越智今治農業協同組合 株式会社ジェイエイ越智・今治Ａコープ・波方",
+    "url": "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "0898532407は 大西造船関連工業協同組合 の電話番号 — 0898532407は 大西造船関連工業協同組合 の電話番号 IVRy https://ivry.jp > Home > 0898",
+    "url": "https://ivry.jp/telsearch/0898532407/",
+    "pass": 3
+   },
+   {
+    "quote": "大西造船関連工業協同組合 - 今治市 - マピオン — 大西造船関連工業協同組合 - 今治市 - マピオン 地図マピオン https://www.mapion.co.jp > phonebook",
+    "url": "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "pass": 3
+   },
+   {
+    "quote": "大西造船関連工業協同組合 | 4500005004743 | Gビズインフォ — 大西造船関連工業協同組合 | 4500005004743 | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran",
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "pass": 3
+   },
+   {
+    "quote": "大西造船関連工業協同組合 ｜iタウンページ — 大西造船関連工業協同組合 ｜iタウンページ タウンページ https://itp.ne.jp > ... > 団体 > 組合・団体 > 組合・団体",
+    "url": "https://itp.ne.jp/info/384079896400000899/",
+    "pass": 3
+   },
+   {
+    "quote": "大西造船関連工業協同組合 ｜法人番号 4500005004743 — 大西造船関連工業協同組合 ｜法人番号 4500005004743 法律人 LawPlayer https://lawplayer.com > 日本法令検索 > 法人情報",
+    "url": "https://lawplayer.com/jp/company/4500005004743",
+    "pass": 3
+   },
+   {
+    "quote": "大西造船関連工業協同組合 の企業情報 | バフェット・コード — 大西造船関連工業協同組合 の企業情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company",
+    "url": "https://www.buffett-code.com/company/aww9lzwy5b/",
+    "pass": 3
+   },
+   {
+    "quote": "安全衛生アドバイザー相談会≪ 大西造船関連工業協同組合 ... — 安全衛生アドバイザー相談会≪ 大西造船関連工業協同組合 ... Canpanブログ https://blog.canpan.info > nichizoukyou > archive",
+    "url": "https://blog.canpan.info/nichizoukyou/archive/966",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ivry.jp/telsearch/0898532407/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2021_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://itp.ne.jp/info/384079896400000899/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.skdy.co.jp/group/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nichizou.or.jp/pdf/yakuinmeibo_2021_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://lawplayer.com/jp/company/4500005004743",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.buffett-code.com/company/aww9lzwy5b/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://thed2mco.com/case-study",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unionfab.com/ja/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.daifukuia.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sce.com/ja/partners/partner-resources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wwwtb.mlit.go.jp/tohoku/content/000338449.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.yolo-japan.com/en/login?callbackUrl=%2Fwork%2Fcompany%2F5520",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://wrs.nedo.go.jp/en/outline/wre/exhibitor.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sumitomocorp.com/en/easia/news/topics/2023/group/20230106",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onishibit.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=tOhp97krmXI",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.imarinenews.com/28976.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "大西造船関連工業協同組合",
+   "results": [
+    "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "https://ivry.jp/telsearch/0898532407/",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "https://www.buffett-code.com/company/aww9lzwy5b/",
+    "https://lawplayer.com/jp/company/4500005004743",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2021_06.pdf",
+    "https://www.navitime.co.jp/bus/aroundBusStop/?spt=00011.070514888",
+    "https://map.yahoo.co.jp/v3/place/U7sJr8VeAxo",
+    "https://companydata.tsujigawa.com/company2/4500005004743/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "株式会社大西造船関連工業協同組合",
+   "results": [
+    "https://ivry.jp/telsearch/0898532407/",
+    "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2021_06.pdf",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "https://lawplayer.com/jp/company/4500005004743",
+    "https://www.buffett-code.com/company/aww9lzwy5b/",
+    "https://blog.canpan.info/nichizoukyou/archive/966",
+    "https://itp.ne.jp/info/384079896400000899/",
+    "https://data-link-plus.com/jp/corporation/4500005004743"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "大西造船関連工業協同組合 株式会社",
+   "results": [
+    "https://ivry.jp/telsearch/0898532407/",
+    "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2021_06.pdf",
+    "https://lawplayer.com/jp/company/4500005004743",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "https://www.buffett-code.com/company/aww9lzwy5b/",
+    "https://itp.ne.jp/info/384079896400000899/",
+    "https://blog.canpan.info/nichizoukyou/archive/966",
+    "https://kaisharesearch.com/company/detail/4500005004743/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "大西造船関連工業協同組合 日本 導入",
+   "results": [
+    "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "https://ivry.jp/telsearch/0898532407/",
+    "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2021_06.pdf",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "https://blog.canpan.info/nichizoukyou/archive/966",
+    "https://www.buffett-code.com/company/aww9lzwy5b/",
+    "https://lawplayer.com/jp/company/4500005004743",
+    "https://ja.wikipedia.org/wiki/新来島どっく",
+    "https://companydata.tsujigawa.com/company2/4500005004743/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "大西造船関連工業協同組合 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "https://itp.ne.jp/info/384079896400000899/",
+    "https://www.skdy.co.jp/group/",
+    "https://www.marine-net.com/tanbou_list/",
+    "https://www.jsmea.or.jp/jp/about/outline/document/R7_jigyou_houkokusho.pdf",
+    "https://koba.or.jp/_pdf/2022%E9%A7%90%E6%97%A5%E9%9F%93%E5%9B%BD%E4%BC%81%E6%A5%AD%E5%90%8D%E7%B0%BF%E8%A1%A8_20220316.pdf",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.sendaikyo.org/",
+    "https://kathalo.com/kathalog/import-business/1027/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "大西造船関連工業協同組合 Japan",
+   "results": [
+    "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "http://www.nichizou.or.jp/pdf/yakuinmeibo_2021_06.pdf",
+    "https://lawplayer.com/jp/company/4500005004743",
+    "https://www.buffett-code.com/company/aww9lzwy5b/",
+    "https://blog.canpan.info/nichizoukyou/archive/966",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743",
+    "https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/",
+    "https://www.navitime.co.jp/bus/aroundBusStop/?spt=00011.070514888",
+    "https://data-link-plus.com/jp/corporation/4500005004743",
+    "https://map.yahoo.co.jp/v3/place/U7sJr8VeAxo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "大西造船関連工業協同組合 manufacturing customer case study",
+   "results": [
+    "https://thed2mco.com/case-study",
+    "https://www.unionfab.com/ja/case-studies",
+    "https://www.daifukuia.com/case-studies",
+    "https://www.sekisuichemical.com/en/innovation/research/case/",
+    "https://www.daifuku.com/solution/casestudy/",
+    "https://www.hcltech.com/case-study/manufacturing-redesign-drives-flexible-product-delivery-for-automotive-oem",
+    "https://www.kke.co.jp/en/solution/casestudy/",
+    "https://www.alde.co.jp/en/case_study/analysis/index.html",
+    "https://www.archelis.com/en/casestudy-industrial/",
+    "https://www.nisso.co.jp/en/service/case/?service=contract"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "大西造船関連工業協同組合 white label OR reseller OR partner program",
+   "results": [
+    "https://www.sce.com/ja/partners/partner-resources",
+    "https://wwwtb.mlit.go.jp/tohoku/content/000338449.pdf",
+    "https://www.yolo-japan.com/en/work/company/5520",
+    "https://wrs.nedo.go.jp/en/outline/wre/exhibitor.html",
+    "https://compalyze.co.jp/api/company/9120001189911/export",
+    "https://wasabi-inc.biz/world-switch/case_en/",
+    "https://prod.danawa.com/info/?pcode=20278190",
+    "https://www.yokogawa.com/solutions/featured-topics/future-co-creation-initiative/interviews/leveraging-individuality-while-working-in-tandem-part2/",
+    "https://seaman.group.shiftinc.jp/announce"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "大西造船関連工業協同組合 founded funding employees revenue",
+   "results": [
+    "https://www.sumitomocorp.com/en/easia/news/topics/2023/group/20230106",
+    "https://onishibit.co.jp/en/",
+    "https://www.youtube.com/watch?v=tOhp97krmXI",
+    "https://www.imarinenews.com/28976.html",
+    "https://capitallinkshipping.com/japanese-ship-finance-is-opening-to-international-owners/",
+    "https://www.linkedin.com/posts/japanmaritimedaily_oshimashipbuilding-oshimaofthebulks-bulker-activity-7370629463438458880-33OP",
+    "https://www.usaspending.gov/recipient/6afc9782-4690-665f-6e45-08bee13f5a45-C/latest",
+    "https://akta.pro/company-profiles/00524cm/osy-co-jp",
+    "https://www.shi.co.jp/english/info/2025/6kgpsq0000003rbb.html",
+    "https://www.cbinsights.com/company/daisan-co-ltd/financials"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 大西造船関連工業協同組合",
+   "results": [
+    "https://note.com/kiku_keizai/n/n0d546a8bd66d",
+    "https://note.com/tag/%E9%80%A0%E8%88%B9%E6%A5%AD%E7%95%8C",
+    "https://note.com/100syousetuka/n/n0bef7b3200cc",
+    "https://note.com/joyous_yarrow226/n/naada3eacc898",
+    "https://note.com/aiinveststation/n/na08b27b8a951",
+    "https://note.com/kakonyususyoukai/n/n55fe5201d11b",
+    "https://note.com/z_hortulanus/n/n478301f1e12c",
+    "https://note.com/kakonyususyoukai/n/n76f4f0b4dcfb",
+    "https://note.com/clipcorporation/n/ncac634f36080",
+    "https://note.com/clipcorporation/n/n90d03f3920dd"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 大西造船関連工業協同組合",
+   "results": [
+    "https://x.com/SKDY_SAIYOU",
+    "https://x.com/Kaiji_Press/status/2115220536892793162",
+    "https://x.com/18shinwabank/status/1972595626073547008",
+    "https://x.com/sankituushin",
+    "https://x.com/7q8s1ADXr945163",
+    "https://x.com/Satoppi369/status/2027959473533554722/photo/3",
+    "https://x.com/EbgNDiBplH7QWe2/status/2120919802441347472",
+    "https://x.com/MiyaginoM/status/1850824156616782029",
+    "https://x.com/im9I1DoRLLxFXcc/status/2124111840259244508",
+    "https://x.com/sankei_rss2twee/status/293643887346585600"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com 大西造船関連工業協同組合",
+   "results": [
+    "https://www.linkedin.com/company/fierce-boats-inc/about/",
+    "https://www.linkedin.com/pub/dir/%E9%80%A0%E8%88%B9/%E5%A4%A7%E5%B3%B6?trk=public_profile_samename-see-all",
+    "https://www.linkedin.com/posts/koichiro-hayashi-ph-d-039aa51_%E9%80%A0%E8%88%B9%E5%A4%A7%E5%9B%BD%E3%83%8B%E3%83%83%E3%83%9D%E3%83%B3%E5%86%8D%E8%88%88%E9%BB%84%E9%87%91%E6%9C%9F%E3%81%AF%E3%81%A9%E3%81%86%E7%AF%89%E3%81%8B%E3%82%8C%E3%81%9F%E5%A4%B1%E3%82%8F%E3%82%8C%E3%81%9F%E6%97%A5%E6%9C%AC%E3%81%AE%E5%BC%B7%E3%81%BF%E3%81%A8%E4%B8%AD%E5%9B%BD%E9%9F%93%E5%9B%BD%E3%81%AE%E5%8F%B0%E9%A0%AD-activity-7372201880514424832-rFzj",
+    "https://www.linkedin.com/pub/dir/%E5%BA%83%E5%BF%97/+",
+    "https://www.linkedin.com/posts/hirofumi-yamamoto-maritime-bridge_maritimebridgejapan-japanshipping-shipbuilding-activity-7407981916143988736--BIm",
+    "https://jp.linkedin.com/in/%E5%AE%8F%E6%B2%BB-%E5%A4%A7%E8%A5%BF-854a8395",
+    "https://www.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E5%A4%A7%E5%B3%B6%E9%80%A0%E8%88%B9%E6%89%80",
+    "https://jp.linkedin.com/company/%EF%BC%88%E6%A0%AA%EF%BC%89%E5%A4%A7%E5%B3%B6%E9%80%A0%E8%88%B9%E6%89%80"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com 大西造船関連工業協同組合",
+   "results": [
+    "https://www.facebook.com/9640boxing/photos/%E5%85%88%E6%97%A5%E5%8F%97%E9%A8%93%E3%81%97%E3%81%9F%E3%83%97%E3%83%AD%E3%83%86%E3%82%B9%E3%83%88%E3%81%AE%E5%90%88%E6%A0%BC%E8%A8%BC%E6%9B%B8%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E4%BB%8A%E5%BE%8C%E3%81%AF%E3%83%97%E3%83%AD%E9%81%B8%E6%89%8B%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F%E7%AB%B9%E5%86%85%E5%91%A8%E3%81%AE%E5%BF%9C%E6%8F%B4%E3%82%82%E3%82%88%E3%82%8D%E3%81%97%E3%81%8F%E3%81%8A%E9%A1%98%E3%81%84%E3%81%97%E3%81%BE%E3%81%99/1490129621250545/",
+    "https://www.facebook.com/来島造船-大西工場-小松工業-1425580084353454/",
+    "https://www.facebook.com/people/有限会社大西工業/100090263454399/",
+    "https://www.facebook.com/oonishitosou/",
+    "https://www.facebook.com/1945frank/",
+    "https://www.facebook.com/reel/1421275961873015/",
+    "https://www.facebook.com/reel/1159337001452308/",
+    "https://www.facebook.com/beonestudycircle/photos/モデル-大西工場長-カラー15年ぶりぐらい-担当道上-カラーレシピ-薬剤種類-ヴィラロドラ-オリーブ系-全体新生部-オリーブブラウン8-20-お水-20g-オキ/841096534480352/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "大西造船関連工業協同組合 note 社長",
+   "results": [
+    "https://note.com/deltacf/n/n600ad077278a",
+    "https://note.com/tag/%E9%80%A0%E8%88%B9",
+    "https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752",
+    "https://note.com/cajs_official/n/n274d4e8e280c",
+    "https://note.com/deltacf/n/nef4aadcef86b",
+    "https://www.nikkei.com/article/DGXMZO53558110Z11C19A2XA0000/",
+    "https://onishinote.jp/",
+    "https://www.jmd.co.jp/article.php?no=308225",
+    "https://companydata.tsujigawa.com/company2/4500005004743/",
+    "https://biz-maps.com/item/L3Z7WM74ZO"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "大西造船関連工業協同組合 X 投稿",
+   "results": [
+    "https://x.com/SKDY_SAIYOU",
+    "https://www.tdb.co.jp/report/bankruptcy/flash/3730/",
+    "https://www.youtube.com/watch?v=o8w-hhbxbRY",
+    "https://www.skdy.co.jp/2781/",
+    "https://www.instagram.com/reel/Df8jK1hvKu6/",
+    "https://www.instagram.com/p/Cfdo5D4BEqk/",
+    "https://www.kaijipress.com/news/old/2012/12/88148/",
+    "http://cci.in-no-shima.jp/members/oonishi.html",
+    "https://companydata.tsujigawa.com/company2/4500005004743/",
+    "https://alarmbox.jp/companyinfo/entities/4500005004743"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}

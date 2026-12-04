@@ -1049,6 +1049,11 @@
 ## 非上場企業の売上・従業員数を推定する実務（官報・決算公告・求人）（estimate private company revenue headcount methods）
 - 文脈：凄腕・推定
 - 手順・やり方：
+  - 「決算公告の官報掲載日はいつ？祝日・繁忙期を考慮した計算方法を解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
+  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
+  - 「例えば、競合の伸びが想定より小さければ、価格、対象顧客、販売方法のどれを追加確認するかまで記録します」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
+  - 「新規事業の市場調査のやり方｜調べて終わらない4ステップと具体例」（https://iri-group.jp/knowledge/knowhow/framework/unlisted-company-sales/）
+  - 「JACの職務経歴書｜公式フォーマットの選び方と履歴書・提出方法を徹底解説」（https://rirekisho.jobree.co.jp/how/%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8-%E5%A3%B2%E4%B8%8A%E9%AB%98-%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84-2/）
   - 「会社分割と官報・決算公告の関係を徹底解説｜吸収分割・新設分割の実務手順」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「司法書士会への非司行為(にせ司法書士)取締要請書（ひな型）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「新人司法書士が必ず陥る「誤字脱字などのケアレスミス地獄」からの脱出方法」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
@@ -1059,12 +1064,8 @@
   - 「貸金庫があるときの相続手続（相続した貸金庫の開扉方法）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「遺産分割協議成立後、相続人の漏れに気付いた場合の対応方法［グループ会員限定］」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「遺贈の放棄｜遺言で受けた贈与（遺贈）を放棄する方法は、遺言の書き方によって異なります」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
-  - 「遺言書を探す方法（公正証書遺言、法務局保管自筆証書遺言の探索）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
-  - 「会社設立の出資金の入金方法、通帳コピーの作成方法（出資払込証明）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
-  - 「会社名義の銀行口座が作れない理由と対処方法」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
-  - 「ビジネス（事業目的）の適法性の調査方法（グレーゾーン解消制度、ノーアクションレター制度、新技術等実証制度、新事業特例制度）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
-  - 「会社役員間の利益相反取引「見分け方」と「具体的な対応方法」」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
 - 突き合わせ・推定：
+  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「子が親より（妻が夫より）①先に死亡したとき、②同時に死亡したとき、③死亡の先後が分からないときの相続（同時存在の原則、同時死亡の推定）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「法務部員が知っておくべき「二段の推定」とは？！」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「How to check a revenue estimate from a data provider」（https://nodior.com/private-company-revenue-estimation）
@@ -1079,8 +1080,8 @@
   - 「2. Build Separate Estimates From Operating Proxies」（https://veridion.com/insights/articles/estimate-private-company-revenue）
   - 「When disclosures fall short, estimate revenue from operating proxies. These are the resources a company uses and the customers it serves.」（https://veridion.com/insights/articles/estimate-private-company-revenue）
   - 「Estimate revenue by multiplying headcount by a revenue-per-employee range from similar businesses.」（https://veridion.com/insights/articles/estimate-private-company-revenue）
-  - 「With these in mind, you can decide how much weight to give it in your estimate.」（https://veridion.com/insights/articles/estimate-private-company-revenue）
 - 一次情報の探し方：
+  - 「官報決算データベースで社名を検索すると、貸借対照表などから規模感をつかめる場合があります」（https://rirekisho.jobree.co.jp/how/%E8%81%B7%E5%8B%99%E7%B5%8C%E6%AD%B4%E6%9B%B8-%E5%A3%B2%E4%B8%8A%E9%AB%98-%E3%82%8F%E3%81%8B%E3%82%89%E3%81%AA%E3%81%84-2/）
   - 「「自分で登記できるもん」セルフ登記マンといわれる方々へ」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「登記(会社設立や不動産名義変更)を税理士・行政書士に依頼してはいけない理由」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「不動産取引前に登記情報を閲覧したところ「事件中」と表示された司法書士の対応（司法書士向け）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
@@ -1095,8 +1096,8 @@
   - 「信託登記が入っている不動産の売却時チェックリスト」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「第三者のためにする契約（いわゆる三為契約、新中間省略）の契約実務・取引実務・登記実務」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「外国（海外）在住日本人の不動産登記手続（在留証明書･署名証明書）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
-  - 「不動産登記簿上の住所非表示措置（DV等被害者の特例）」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
 - 失敗・落とし穴：
+  - 「3月決算の逆算スケジュール、繁忙期5〜7月の注意点、2025年電子化後の掲載確認方法まで実務向けに解説」（https://media.denshi-kessan-koukoku.com/columns/kessan-koukoku-uriagedaka-nai/）
   - 「【インサイダー取引規制】上場株式を売買する場合のほか、上場企業から受注する場合にも要注意 - あなたのまちの司法書士事務所グループ」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「融資の完済を受けたので抵当権を抹消する際の抵当権者の注意点」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「拘置所・刑務所など刑事施設への被収容者（被告人・受刑者など）を登記当事者とする場合の注意点」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
@@ -1111,7 +1112,6 @@
   - 「自己株式取得（総株主から買取）の手続と注意点」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「自己株式取得（特定株主から買取）の手続と注意点」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「コロナで延期していた株主総会や社員総会を開催するときに注意すべき事項～基準日を定めるべきか否かの判断基準」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
-  - 「他社株式取得や組織再編の際に注意すべき「独禁法の事前届出」」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
 - 実例：
   - 「｢親族｣＋｢専門職｣複数後見人のススメ【事例紹介（前編）】」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
   - 「｢親族｣＋｢専門職｣複数後見人のススメ【事例紹介（後編）】」（https://www.anamachigroup.com/%E4%BC%81%E6%A5%AD-%E4%BA%8B%E6%A5%AD%E8%80%85%E5%90%91%E3%81%91/%E6%B3%95%E5%8B%99%E9%83%A8%E9%96%80%E6%94%AF%E6%8F%B4/%E3%82%A4%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%80%E3%83%BC%E5%8F%96%E5%BC%95%E8%A6%8F%E5%88%B6-%E4%B8%8A%E5%A0%B4%E4%BC%9A%E7%A4%BE%E3%81%A8%E5%8F%96%E5%BC%95%E3%81%99%E3%82%8B%E9%9A%9B-%E4%B8%8A%E5%A0%B4%E6%A0%AA%E5%BC%8F%E3%82%92%E5%A3%B2%E8%B2%B7%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AB%E3%81%AF%E8%A6%81%E6%B3%A8%E6%84%8F/）
@@ -1134,21 +1134,21 @@
 ## アナリスト・投資家のnoteにある企業分析の型（equity analyst company analysis process blog）
 - 文脈：凄腕・企業分析
 - 手順・やり方：
+  - 「表1 AIフレンドリー開示の主な型（各社の開示をもとに筆者作成）」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「このほか、サイト全体の案内をAIに示す「llms.txt」の設置や、IRサイトに対話型AIを置く取り組みもありますが、本稿では資料そのものの読みやすさに関わる①〜③を中心に見ていきます」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「もう一つの特徴は、資料を置くだけでなく、使い方まで経営トップが説明会で案内していることです」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「各列の定義やデータの階層構造、会計期間と会計基準、フロー・ストック・従量課金からなるタイプ別収益の考え方、セグメント名の変更履歴、調整後販管費の計算方法などが記されています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「定義は決算説明会スライドの記載をそのまま用い、分析の方法を教える資料にはしていません」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「自社の公開情報に基づき、参照元つきで回答するIR特化型AIを設置」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「AI版を作る資料の対象を毎回作る資料に絞ることで、作成の手順を定型化しやすくなります」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「説明資料の内容を見出しと表で整理したマークダウンに作り直す方法（パワーエックス型）と、業績数値を1行に1つの値が入るCSVに整える方法（Finatext型）があります」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「IRサイトの決算資料と同じ場所に置き、説明会やスライドで入手方法を案内します」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「パワーエックスのように毎四半期続けることで、投資家の側にも使い方が根づいていきます」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「IR情報の探索・理解を支援するIR特化型AIエージェントを公開」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
   - 「* 会社経費で購読する際は以下ページで領収書発行方法が案内されています」（https://note.com/_funeo/n/n69bb6ef2ab2f）
   - 「SaaS投資特化型のベンチャーキャピタル UB Venturesにて外部パートナー チーフアナリスト 就任」（https://note.com/_funeo/n/n69bb6ef2ab2f）
   - 「6月末までの1年間に大型株のアクティブ運用ファンドは、85%がS&P500の総収益率を下回った」（https://note.com/alm_sta/n/n7164e2c700c0）
   - 「同じような傾向が中型株、小型株のアクティブ運用ファンドでも明らかになった」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「そのアクティブ運用のなかでも、アプローチ方法は2つあります」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「日本株に関しては10年以上雑誌などで銘柄推奨をするなど、仕事でも見続けてきた面があるので得意な分野としては日本株の中小型株です」（https://mag.minkabu.jp/money/30593/?membership=1）
-  - 「決算のチェックや、セクターごとの大型株のチェック、値動きしている銘柄のチェック、チャートの形状から探すなど地道な作業から銘柄を見つけています」（https://mag.minkabu.jp/money/30593/?membership=1）
-  - 「ーー三井さんは講演なども行われていますが、投資家の方におすすめしている銘柄選びの方法などはありますか？」（https://mag.minkabu.jp/money/30593/?membership=1）
-  - 「プロのやり方を真似るには、知ることが重要」（https://note.com/tsubame_toushi/n/n826a7b9c7c72）
-  - 「How to structure an equity research report?」（https://dataroom-providers.org/blog/equity-research-guide/）
-  - 「. Assumptions, methodologies, and sources should be clearly stated.」（https://dataroom-providers.org/blog/equity-research-guide/）
-  - 「もしかしたら他の方法もあるかもしれないが、いずれにしても無料で読む機会は一般的にごく限られるのだろう」（https://note.com/yozoruhitorigoto/n/n081b07b79a1e）
-  - 「みなさんのお目汚しになることも構わず、そもそも企業分析に関するnoteを書き始めたのも、アナリストレポートとは違う、自分なりの表現方法で企業の姿をなるべく面白く、しかも経営者への敬意を持って伝えたいと思ったからである」（https://note.com/yozoruhitorigoto/n/n081b07b79a1e）
-  - 「In this beginner’s guide, we’ll walk through the key phases of performing equity research step-by-step. You’ll learn how analysts research companies, model financials, calculate valuations, and make investment recommendations.」（https://medium.com/@hadisilver14/demystifying-the-equity-research-process-a-beginners-guide-6fb44f68c22b）
-  - 「Once you’ve analyzed historical performance, the next step is modeling the future.」（https://medium.com/@hadisilver14/demystifying-the-equity-research-process-a-beginners-guide-6fb44f68c22b）
 - 突き合わせ・推定：
   - 「Estimate future free cash flows」（https://medium.com/@hadisilver14/demystifying-the-equity-research-process-a-beginners-guide-6fb44f68c22b）
   - 「DCF analysis is a method used to estimate the value of an investment based on its expected future cash flows. The DCF model is a key tool in valuation, helping analysts determine the present value of expected future earnings.」（https://needl.ai/blogs/mastering-investment-analysis-a-guide-for-analysts）
@@ -1166,22 +1166,23 @@
   - 「（開示がない場合は、業界団体の統計データや、競合他社のデータから逆算して推計します）」（https://note.com/nakanoam/n/nafb26eef1ed8）
   - 「分解して得られたパーツを組み立て直し、「この会社の収益構造はこうなっているはずだ」という自分なりの仮説（モデル）を作り上げます」（https://note.com/nakanoam/n/nafb26eef1ed8）
 - 一次情報の探し方：
-  - 「また、セルサイドほどではないものの、年に4回ある決算シーズンは多忙を極めるそうです」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「しかし、アナリストへの配属が2,3年以内に約束されるような採用ケースはほんの僅かであり、運用部門に行けたとしても、そのなかのどの部署に行くのかは配属ガチャ的な要素が強いです」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「外資アセマネの場合、新卒採用を実施する企業が少ないため超狭き門である上に、入社後は営業部門かミドルバック部門でキャリアを歩み続けるイメージです」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「日系アセマネは、新卒採用をする企業は多いものの、10年以上ジョブローテーションをした後にようやく運用部門への配属希望が通るような企業もあり、新卒段階で先が見通せないこともあります」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「そんななか、下記企業はコース別採用（またはそれに準ずるもの）を実施しています」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「（ニッセイは24卒からのコース別採用であり、自分の力では情報収集できませんでした）」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「配属について、運用調査部での採用となるため、希望職種に就けないことも往々にしてあるとか」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「TMAMは採用人数がとにかく少ないうえに、インターン生だけでほぼ採用枠が埋まるそうなので、興味がある人はインターン参加が必須です」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「そして採用人数が少ない分、部署レベルで配属希望が通るため、株式アナリストに限らず希望部署が明確に決まっている人にはオススメです」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「Oneは総合コース採用ではありますが、ESや面接を通じて希望は聞かれるため、実質コース別採用だと言われています」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「DSは5days運用インターンの採用枠が多い割に、インターン参加の優遇は強いため、日程が合えば可能な限り参加しておきたいところ」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「SMTAMのコース別採用は24卒からの実施なので十分な情報はありませんが、アナリスト希望の新入社員の初期配属は、リサーチ運用部のストラテジックリサーチチームだそうです」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「6時〜7時頃に出社し、帰宅は17時〜21時頃で、決算期は終電間際になることもあれば、人によっては深夜1時や朝5時まで働くこともあるとか」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「ただその繁忙期は、決算期前後や、別部署との連携で仕事が降ってくるときだけであり、勤務時間は自分自身の裁量で決める側面が大きいそう」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「セルサイドアナリストは非常に枠が狭く、採用は各社1〜4名程度です」（https://note.com/alm_sta/n/n7164e2c700c0）
+  - 「昨今、投資家やアナリストの間でAIを用いて決算資料を読み込むことがスタンダードとなっています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「パワーエックスは決算説明資料の「AI対応版」をマークダウン形式で、Finatextホールディングスは決算データをCSVと利用ガイドのセットで公開しています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「一方で、IR資料の主流であるPDFは、AIにとって読みやすい形式とはいえません」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「Finatextは、PDFはレイアウトなどの座標情報を含む複雑なファイルで、AIが読み取りにくく誤認識しやすいと説明しています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「パワーエックスも、長い決算説明資料をそのままAIに取り込むとトークンを多く消費し、誤認が生じうる点を挙げています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「決算説明資料の内容を、見出しと表で整理したテキストに作り直して併載」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「①と②は、人に向けたPDFをやめるのではなく、AI向けの読み口を追加している点が共通しています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「事例① パワーエックス ― 決算説明資料を「AI版」でも配る」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「蓄電池メーカーのパワーエックス（485A）は、2026年5月14日に発表した2026年12月期第1四半期の決算から、決算説明資料の「AI対応版」を公開しています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「伊藤正裕CEOは決算説明会で、長い資料をそのままAIに取り込むとトークンを多く消費し、誤認が生じかねないことからAI専用の資料を作成したと説明し、これを「AIフレンドリーな決算説明資料」と表現しています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「IRサイトの決算説明資料の一覧にも「AI対応決算説明資料（.md）」として並んでいます」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「決算説明会のQRコードから、AI向けの軽い資料へ」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「パワーエックスのAI対応決算説明資料が投資家に届くまで」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「提供の推移（2026年12月期の決算）」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「図2 パワーエックスのAI対応決算説明資料の流れと提供の推移（同社の決算説明会・IRサイトをもとに筆者作成）」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
 - 失敗・落とし穴：
+  - 「AIが誤って読めば、その誤りはそのまま投資家に伝わりかねません」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
   - 「アナリストランキングは捉え方が様々ありますが、いずれにせよ、セルサイドアナリストは個人の名前で戦う世界であり、常に激しい競争に晒されているということには間違いなさそうです」（https://note.com/alm_sta/n/n7164e2c700c0）
   - 「一定程度活躍できていないと、アナリストから外されることも往々にしてある点は注意です」（https://note.com/alm_sta/n/n7164e2c700c0）
   - 「選考締切日は11月末頃と断トツで早かったので要注意です」（https://note.com/alm_sta/n/n7164e2c700c0）
@@ -1196,23 +1197,22 @@
   - 「【ご注意】『みんかぶ』における「買い」「売り」の情報はあくまでも投稿者の個人的見解によるものであり、情報の真偽、株式の評価に関する正確性・信頼性等については一切保証されておりません」（https://mag.minkabu.jp/money/30593/?membership=1）
   - 「. The analysis should be unbiased, providing a balanced view of both positive and negative aspects of the investment.」（https://dataroom-providers.org/blog/equity-research-guide/）
   - 「会社側の公表を鵜呑みにした内容ばかりで深みがない」（https://note.com/yozoruhitorigoto/n/n081b07b79a1e）
-  - 「「情報量と注意力はトレードオフの関係にある」とは誰かの言葉だ」（https://note.com/yozoruhitorigoto/n/n081b07b79a1e）
 - 実例：
+  - 「AIフレンドリーな開示について｜先行企業の事例と始め方 | 株式会社Mutual」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「AIフレンドリーな開示について｜先行企業の事例と始め方」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「本稿では、こうした「AIフレンドリー開示」が求められる背景を整理したうえで、両社を中心に先行事例を読み解き、導入の流れを紹介します」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「統合報告書をAIが読みやすい形でも公開したTBSホールディングスの事例では、公開から9日間でAIや検索エンジンによる取得が1,713回あり、うち196回はChatGPTやClaudeの利用者の質問を受けて、その場で報告書を取りに来たものだったと、提供元のウィルズが報告しています」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「国内の先行事例は、大きく次の3つの手法に分けられます」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「事例① パワーエックス ― 決算説明資料を「AI版」でも配る」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「事例② Finatextホールディングス ― 数値と前提をセットで提供する」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「表2 AIを意識した開示の主な事例（各社の発表・IRサイトをもとに筆者作成）」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「先行事例を見ると、導入は大がかりなシステム投資から始まっているわけではありません」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
+  - 「導入企業がまだ少ない今は、各社の工夫がそのまま「先行事例」として参照されていく段階にあるといえそうです」（https://mutual-inc.co.jp/columns/ai%E3%83%95%E3%83%AC%E3%83%B3%E3%83%89%E3%83%AA%E3%83%BC%E3%81%AA%E9%96%8B%E7%A4%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BD%9C%E5%85%88%E8%A1%8C%E4%BC%81%E6%A5%AD%E3%81%AE%E4%BA%8B%E4%BE%8B%E3%81%A8/）
   - 「企業分析において、それぞれのアナリストが分析対象とする業界（＝セクター）は、ある程度決まっており、例えば自動車業界を担当しているアナリストであれば、トヨタやマツダなどを中心に分析し、高島屋などは分析しません」（https://note.com/alm_sta/n/n7164e2c700c0）
   - 「上記は米国の事例ですが、日本でも同様であり、このような業界課題は他にも沢山あります」（https://note.com/alm_sta/n/n7164e2c700c0）
   - 「しかし、アナリストへの配属が2,3年以内に約束されるような採用ケースはほんの僅かであり、運用部門に行けたとしても、そのなかのどの部署に行くのかは配属ガチャ的な要素が強いです」（https://note.com/alm_sta/n/n7164e2c700c0）
   - 「というのも、他社運用部門やセルアナ内定者であってもNAMには落ちるというケースを多数観測しているからです」（https://note.com/alm_sta/n/n7164e2c700c0）
   - 「例えば、セルサイドでは「笑顔が素敵で、お客様から好かれそう」といった視点から評価されることもあるので、しっかりと意識しましょう」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「私自身、マイナーな職種への就職活動に向けて、人脈や情報網がほとんどないなかでインターンシップやMatcher等を駆使した結果、業界全体で20人程度の枠を頂くことができました」（https://note.com/alm_sta/n/n7164e2c700c0）
-  - 「What Is Return on Invested Capital (ROIC)? Formula + Examples」（https://valuationmasterclass.com/equity-research-guide/）
-  - 「（結果論的ですが、医薬を調べてるときにルネスタというエーザイの薬にお世話になったことがあるのを思い出しました」（https://note.com/tsubame_toushi/n/n826a7b9c7c72）
-  - 「上記の分析を行った結果、エーザイへの投資ポイントは2つです」（https://note.com/tsubame_toushi/n/n826a7b9c7c72）
-  - 「If you need an equity research report template, you can find examples」（https://dataroom-providers.org/blog/equity-research-guide/）
-  - 「Aim to spot important themes and variables that will impact future performance. For example, is the industry ripe for disruption from new technology? Do customers have high switching costs or brand loyalty?」（https://medium.com/@hadisilver14/demystifying-the-equity-research-process-a-beginners-guide-6fb44f68c22b）
-  - 「on best/worst case scenarios.」（https://medium.com/@hadisilver14/demystifying-the-equity-research-process-a-beginners-guide-6fb44f68c22b）
-  - 「Analysts look at the following for example:」（https://www.zerofilter.in/blog/how-equity-research-teaches-business-thinking）
-  - 「This Perspective is Beneficial for Corporate Strategic Planning Decisions for example: new product Launch, New Market Entry Decision, Merger or Acquisition Evaluations, etc.」（https://www.zerofilter.in/blog/how-equity-research-teaches-business-thinking）
-  - 「No matter what type of businesses you run, every successful business must be able to communicate its ideas clearly to be successful. Equity research requires individuals to develop detailed reports, develop and deliver business case presentations, and respond to challenging investor inquiries, as well as being able to clearly present their ideas.」（https://www.zerofilter.in/blog/how-equity-research-teaches-business-thinking）
 - 検索結果の抜粋：
   - 「アナリストが実際に考えている企業分析 ～株価に一喜一憂しないために... — Jul 21, 2023 · さわかみ投信の公式noteです。ここでは、さわかみ投信の考えや日々の活動、社員のお金にまつわる体験談、「投資をはじめたいけどどうしたらいいかわからない、不安！」という方に向けた、お金にまつわる話題を発信しています。」（https://note.com/sawakami_letter/n/ne8e25bd22655）
   - 「5分でサクッと企業分析さん@元証券アナリストの記事一覧｜note（ノー... — 大手証券会社にてアナリストとして7年間勤務。主に国内中小型株・テーマ株の調査レポートを担当し、累計300社以上の企業分析を執筆。 現在は独立し、個人投資家・就活生・営業パーソン向けに「プロが使う企業分析の視点」をわかりやすく発信中。」（https://note.com/investers_notes/all）
@@ -1357,6 +1357,9 @@
 ## エキスパートや調査会社のリサーチャーが書いた調べ方のブログ（professional researcher blog research techniques）
 - 文脈：凄腕・実務
 - 手順・やり方：
+  - 「A framework for evaluating source quality — Currency, Relevance, Authority, Accuracy, Purpose (CRAAP) — developed by librarians at California State University, Chico (Meriam Library, 2010).」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「Can you find the primary source? (Often not — frequently cited without original methodology)」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「systematic review methodologies (PRISMA) require documented search strategies」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
   - 「この記事では、志望動機を組み立てる4つの手順、これまでの経験を軸にした例文、これから広げたい領域を軸にした例文、説得力を高める工夫を紹介します」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「定量と定性を往復しながら課題を再定義する進め方を、貴社の主力ブランドの育成に活かしたいと考えております」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「契約期間が長期にわたる金融やエネルギーの領域でも同じ検討構造が働くため、貴社が手がけるサブスクリプション型サービスの調査でも、契約者の継続要因を明らかにする役割を担いたいと考えております」（https://www.massmedian.co.jp/contents/view/2452/）
@@ -1369,10 +1372,10 @@
   - 「リサーチャーの菅原大介さんが、ウェブ担当者が業務の中でよく使うアンケートフォーム作成のコツを解説してくれます」（https://manamina.valuesccg.com/articles/1624）
   - 「まず調査目的では「健康増進プログラムの開発」にあたり、「喫食体験を調査」し、「品目や販売促進方法をまとめる」と具体的に書き出しています」（https://manamina.valuesccg.com/articles/1624）
   - 「そしてその調査結果を事業に活かし、成果を出していく方法を取るのです」（https://manamina.valuesccg.com/articles/1624）
-  - 「逆にプロダクト開発に命を捧げている会社の場合は、プロダクト開発に紐づくリサーチをして成果を出していくというふうに、自社のコアバリューに近い位置から始めるのが良いやり方だと思いますね」（https://manamina.valuesccg.com/articles/1624）
-  - 「こういった自社が持っているタッチポイントを強みと捉え、そこから調査を実施していくのも方法だと思いますよ」（https://manamina.valuesccg.com/articles/1624）
-  - 「▼関連記事：前回の記事では、ユーザー理解の調査を成功に導くための方法や考え方を菅原さんに詳しく解説いただきました」（https://manamina.valuesccg.com/articles/1624）
 - 突き合わせ・推定：
+  - 「8. Expert Triangulation」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「Identifying the canonical experts in a research area and searching their work specifically, then cross-checking claims across multiple expert sources.」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「Research by Chester Burch and others (Purdue, 2014) estimated that approximately 25% of web links become inactive within five years」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
   - 「新製品のコンセプト調査では、3案の受容度を検証した結果、20代の評価が最も高かった案が商品化されました」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「調査設計の経験を活かし、施策の効果検証まで一貫して担当いたします」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「調査目的や検証したい仮説をもとに、AIを活用して質問設計を支援します」（https://sparkresearch.jp/about）
@@ -1385,10 +1388,14 @@
   - 「本記事では、デスクリサーチの基本から具体的な6ステップ、信頼できる情報ソース、情報の整理・検証方法まで解説します」（https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b）
   - 「さらに、情報収集や仮説づくりを効率化する方法も紹介します」（https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b）
   - 「そのため、デスクリサーチは初期仮説づくりに使い、公開情報で不足する論点は一次調査へ渡します」（https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b）
-  - 「実務では「まずデスクリサーチで市場全体の仮説を構築し、仮説を検証するためにフィールドリサーチを実施する」という順序が標準的です」（https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b）
-  - 「を活用して手作業の情報収集を短くし、仮説づくりを前倒しする方法も確認しておくと実務に落とし込みやすくなります」（https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b）
-  - 「リサーチクエスチョンが決まったら、「どの情報があれば答えられるか」の調査項目を逆算して情報ソースを選定します」（https://note.intimatemerger.com/n/n9012095e7eac?gs=dffb0df8944478b89f9c176aef82437b）
 - 一次情報の探し方：
+  - 「タイの高齢化について、日本から見えるのは統計や公的制度までです」（https://manamina.valuesccg.com/articles/1877）
+  - 「filetype:pdf "annual report" 2025」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「Finding primary sources:」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「Can you find the primary source? (Often not — frequently cited without original methodology)」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「For statistics specifically, always try to find the original primary source rather than relying on secondary citations.」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「In Scholar settings, link your institutional library for direct PDF access. Scholar then shows "Full text" links from your institution rather than just abstracts.」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「Archive the page if it might change (Wayback Machine or PDF save)」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
   - 「リサーチャーの志望動機の書き方は？経験を活かすポイントと例文を紹介 | マーケティング・クリエイティブの求人・転職エージェントならマスメディアン」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「マーケティング・クリエイティブ 求人・転職エージェント」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「採用担当者が知りたいのは、「入社後にどの調査をどの工程から任せられるのか」と「なぜ自社を選んだのか」の2点です」（https://www.massmedian.co.jp/contents/view/2452/）
@@ -1397,13 +1404,6 @@
   - 「訴求内容を使用シーンの提示へ組み替える提言は施策として採用され、半年後にリピート率は5ポイント向上いたしました」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「貴社が製造業向けに手がけるコンジョイント分析を用いた仕様の最適化に携わり、統計解析の専門性を高めたいと考えております」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「専門統計調査士の取得に向けた学習も進めており、入社後は分析設計の担当として貢献いたします」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「工程名で示すと、入社後の役割分担を採用担当者が判断しやすくなるためです」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「同じ経験でも、書き方によって採用担当者へ伝わる情報量が変わるためです」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「その場合は、「同じクライアントから翌年も指名を受けた」「提言が経営会議の資料に採用された」という事実に置き換えると、実績の裏づけができます」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「公開情報としては、サービスサイトの調査メニュー、公開されている調査レポート、採用ページのインタビューが情報源になります」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「志望動機で採用担当者が読み取りたいのは、課題の立て方と仕事の進め方のためです」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「自分の経験に合う求人や、志望動機の見せ方を相談したい場合は、業界に強い転職エージェントの活用が近道です」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「【完全無料】リサーチャーの求人を紹介してもらう」（https://www.massmedian.co.jp/contents/view/2452/）
 - 失敗・落とし穴：
   - 「：調査手法が単一になっていないか注意してみてください」（https://manamina.valuesccg.com/articles/1624）
   - 「知りたいことや仮説を入力するだけで、バイアスを最小化した適切なインタビューフローのたたき台を自動で作成し、チャット形式でAIと相談・指示を出しながら、設計内容のブラッシュアップが可能です」（https://sparkresearch.jp/about）
@@ -1421,21 +1421,21 @@
   - 「アンケートと異なり実際のWeb行動ログを集計するため、「建前で答える」回答バイアスが入らないインサイトを得られる点が特徴とされています」（https://note.intimatemerger.com/n/n9012095e7eac?gs=bd41cb3bc3adb3ef59b3c0b41edcc115）
   - 「Errors in Research: 7 Common Mistakes to Avoid In Research Projects」（https://researcher.life/blog/tag/tips-for-researchers/）
 - 実例：
+  - 「の単位に揃えて、ここ2年ほど私が追いかけているアウトドアのリサーチ実例を交えてまとめてみました」（https://note.com/diisuket/n/n80b79847745f）
+  - 「で、機械にお任せの自動録画だと結果的に見なくなるので注意してください」（https://note.com/diisuket/n/n80b79847745f）
+  - 「業界ごとに異なる特性に応じたアンケートの質問項目を用意することで、その結果を販促施策に繋げていく必要があります」（https://manamina.valuesccg.com/articles/1877）
+  - 「その思考法や、アンケートやインタビューなどアスキング調査の意義、調査の枠組みの考え方など、事例を豊富に交えながら語っていただきました」（https://manamina.valuesccg.com/articles/1877）
+  - 「目的と結果を一致させた調査の具体例も紹介します」（https://manamina.valuesccg.com/articles/1877）
+  - 「Each technique has a specific use case. The best researchers know which technique to apply to which stage of a research problem — and switch fluidly between them rather than relying on one approach.」（https://www.websnips.in/blog/10-web-research-techniques-pros-use）
+  - 「Explanatory vs Response Variables – What It Is, Types and Examples」（https://researcher.life/blog/category/research-tips/）
+  - 「Types of Research Interviews (Focus Groups, Structured, etc.): Steps and Examples」（https://researcher.life/blog/category/research-tips/）
+  - 「Pilot Study in Research: Definition, Types, Steps & Examples」（https://researcher.life/blog/category/research-tips/）
+  - 「What is Self-Serving Bias: Definition and Examples」（https://researcher.life/blog/category/research-tips/）
+  - 「What is Criterion Validity? Definition, Types and Examples」（https://researcher.life/blog/category/research-tips/）
+  - 「What is Optimism Bias: Definition and Examples」（https://researcher.life/blog/category/research-tips/）
+  - 「What is Face Validity? Definition and Examples」（https://researcher.life/blog/category/research-tips/）
   - 「リサーチャーの志望動機は、担当した調査と領域、調査結果がどの意思決定につながったか、応募先で担う役割を結びつけて書くと伝わりやすくなります」（https://www.massmedian.co.jp/contents/view/2452/）
   - 「1-2. 調査結果が意思決定にどうつながったかを示す」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「選んだ案件は、調査結果がどの意思決定に使われたかを書きましょう」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「新製品のコンセプト調査では、3案の受容度を検証した結果、20代の評価が最も高かった案が商品化されました」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「事業会社である貴社では、各部門と調査結果を共有する場づくりから携わりたいと考えました」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「集計結果をもとにレポートの原案を作成する機会が増え、調査の企画段階から関わることで示唆の質が高まると実感しております」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「リサーチャーの志望動機は、担当した調査を手法、領域、役割で棚卸ししたうえで、結果が動かした意思決定、応募先を選んだ理由、入社後の貢献の順で組み立てると説得力が高まります」（https://www.massmedian.co.jp/contents/view/2452/）
-  - 「目的と結果を一致させた調査の具体例も紹介します」（https://manamina.valuesccg.com/articles/1624）
-  - 「その思考法や、アンケートやインタビューなどアスキング調査の意義、調査の枠組みの考え方など、事例を豊富に交えながら語っていただきました」（https://manamina.valuesccg.com/articles/1624）
-  - 「実際こういうレポート結果はよく出てくるんですが、指摘されたところで「それくらいわかってるよ！」と言いたくなりますよね（笑）」（https://manamina.valuesccg.com/articles/1624）
-  - 「そこで、広報で実施する調査にキャンペーンについての項目を盛り込むといった連携を行えば、キャンペーンの運用結果に調査を使うことができ、より成果が上がるはずです」（https://manamina.valuesccg.com/articles/1624）
-  - 「Webアンケートあるいはインタビューのどちらかに専念しているなど、単一の手法のみ実施しているケースは意外とよく聞きます」（https://manamina.valuesccg.com/articles/1624）
-  - 「：「調査の目的と結果を一致させる」ということです」（https://manamina.valuesccg.com/articles/1624）
-  - 「リサーチを成功させるためのポイント④「調査の目的と結果を一致させる」」（https://manamina.valuesccg.com/articles/1624）
-  - 「報告書などのアウトプットでは、調査の背景と対象者、手法、それを使ってどういう結果を導き出したのか、といった点をしっかり反映するべきです」（https://manamina.valuesccg.com/articles/1624）
 - 検索結果の抜粋：
   - 「The 15 Best Academic Blogs for 2025 | Ex OrdoThe Researcher's Source Blog | For Researchers | Springer NatureResearcher.Life: Blog Category | Researcher.LifeBlog — Sage Research Methods Community18 Best Academic Blogs to Follow in 2026 - bloggers.feedspot.com — “Just like the horse whisperer – but with more pages.” The Thesis Whispereris the blog of Inger Mewburn, Associate Professor at the Univer」（https://www.exordo.com/blog/the-best-academic-blogs）
   - 「The 15 Best Academic Blogs for 2025 | Ex Ordo15 Best Academic Blogs Every Researcher Should Follow - ListeningThe Researcher's Source Blog | For Researchers | Springer NatureAcademic Writing: Blog Category | Researcher.LifeHow to conduct effective academic research: 9 key methods40 Must-read academic blogs for researchers and PhD students — “Just like the horse whisperer – but with more pages.” Th」（https://www.exordo.com/blog/the-best-academic-blogs）
@@ -7647,6 +7647,10 @@
 ## 分析の前提の点検（Key Assumptions Check）と変化の兆し（Indicators・Signposts）を企業・市場調査で使う手順（key assumptions check indicators signposts of change structured analytic techniques business research）
 - 文脈：手順・やり方
 - 手順・やり方：
+  - 「Structured Analytical Techniques are simple, repeatable methods that help analysts reduce bias, test alternatives, and show their working. They make reasoning transparent and judgments easier to defend when information is incomplete or moving fast.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「Intelligence analysis is the craft of making sound judgments with imperfect information. SATs provide step-by-step methods that organise thinking, reveal assumptions, and explain how conclusions were reached. They are not extra paperwork. They are the notes and tables that underpin a clear brief and allow others to see the path from evidence to judgment.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「A little structure slows thinking just enough to avoid blind spots. It clarifies what we believe, why we believe it, what would change our view, and how the evidence stacks up across competing explanations. Shared methods also make collaboration smoother. When a team uses the same approach, reviews run faster and briefings are easier to follow.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「step challenges the case and captures any residual risk that decision-makers should hold in mind.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
   - 「Structured Analytic Techniques are procedures that force analysts to externalise reasoning steps that, in unstructured analysis, remain implicit and therefore unauditable. SATs do three things simultaneously: they」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「ACH cannot manufacture hypotheses the team has not considered — its output is bounded by the hypothesis set at step 1. It is also evidence-quality-blind: low-reliability evidence weighted equally with high-reliability evidence produces noise. Mitigation: gate ACH on a prior source-reliability audit (see」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「Source Verification Framework」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
@@ -7658,10 +7662,6 @@
   - 「Professional Development Framework」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「Analysis of Competing Hypotheses step by step」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「The value of SATs is that a colleague can see the assumptions and evidence behind a judgement and disagree with a specific step.」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「The Tradecraft Primer describes four steps: write down the current analytic line; identify all premises, stated and unstated, it depends on; challenge each by asking whether it must be true and whether it holds in all conditions; then reduce the list to assumptions that must be true and identify what information could invalidate them. Applied to a typical incident judgement:」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「ACH is described in Chapter 8 of Heuer's book as an eight-step methodology, and the Tradecraft Primer gives a closely related sequence. In CTI form:」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「Consistent language matters as much as method. Intelligence Community Directive 203,」（https://nhimg.org/structured-analytic-techniques-guide）
-  - 「NIST: Cybersecurity Framework 2.0」（https://nhimg.org/structured-analytic-techniques-guide）
 - 突き合わせ・推定：
   - 「Strategic estimates; long-horizon planning」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「Availability. Probability estimates are」（https://www.stat.berkeley.edu/~aldous/157/Papers/Tradecraft%20Primer-apr09.pdf）
@@ -7692,6 +7692,9 @@
   - 「acaps.org/sites/acaps/files/resources/files/acaps_analysis_spectrum_poster.pdf」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
   - 「apr09.pdf」（https://www.jips.org/uploads/2021/10/JIPS-JointStructuredAnalysisTechniques-JSAT-Oct2021-1.pdf）
 - 失敗・落とし穴：
+  - 「Structured Analytical Techniques are simple, repeatable methods that help analysts reduce bias, test alternatives, and show their working. They make reasoning transparent and judgments easier to defend when information is incomplete or moving fast.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「Across government and industry, analysts studied why assessments go wrong and found patterns in bias, groupthink, and overconfidence. Richard Heuer’s」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「Bias shows up in assumptions, habits, and group dynamics. SATs expose assumptions, require written alternatives, and emphasise evidence that would change the view. This combination does not remove bias, but it makes it visible and manageable. It also creates an audit trail that improves reviews and strengthens confidence language in briefings.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
   - 「(1999) and Kahneman-Tversky’s heuristics-and-biases program, is that unstructured expert judgment is systematically biased in identifiable ways (see」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「Cognitive Biases in Intelligence Analysis」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
   - 「). SATs are procedural countermeasures whose efficacy derives precisely from their structural friction — they slow the analyst down at the moments where bias operates fastest.」（https://intelligencenotes.com/08-Guides--and--Manuals/Analytical-Frameworks/Structured-Analytic-Techniques）
@@ -7704,10 +7707,10 @@
   - 「The biases that show up most often in cyber assessments, and the technique that counters each:」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「employing SATs and compile lessons learned on best practices and pitfalls of their use in intelligence」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「the probability of errors caused by numerous cognitive biases」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「tive bias and reducing it. Chief among such biases often seen in」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「* confirmation bias—a tendency to search for or interpret」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「In addition to their significant debiasing capabilities, SATs」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 実例：
+  - 「builds the best possible counter-case and requires a written response that records residual risks.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「flips a core premise and explores its consequences, often revealing hidden dependencies and edge cases worth tracking.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
+  - 「step challenges the case and captures any residual risk that decision-makers should hold in mind.」（https://intelprofession.com/institute-of-intelligence-professionalisation-blog/structured-analytical-techniques-a-practical-guide-to-better-judgments）
   - 「assuming the adversary values what you would value, for example that a criminal group would never sit quietly for months. Counter with Red Team Analysis.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「the case is "solved" before scoping is complete. Counter with Indicators of Change and a scheduled re-test.」（https://nhimg.org/structured-analytic-techniques-guide）
   - 「Builds the best case against the prevailing view」（https://nhimg.org/structured-analytic-techniques-guide）
@@ -7720,9 +7723,6 @@
   - 「Figure 4: Illustrative Example of Roles」（https://www.sans.org/blog/helping-cti-analysts-approach-and-report-on-emerging-technology-threats-and-trends-part-2）
   - 「For example, various SATs address mindset bias; “satisficing”」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
   - 「can be misapplied in individual cases. Proponents of SATs」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「reexamination of assumptions and, in some cases, height-」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「have otherwise been the case. In some cases, this may be」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
-  - 「on factors other than its analytic quality. For example, whether」（https://www.rand.org/content/dam/rand/pubs/research_reports/RR1400/RR1408/RAND_RR1408.pdf）
 - 検索結果の抜粋：
   - 「Improving your Intelligence Analysis with Structured Analytic ... — Jun 22, 2023 · KEY POINTS: 🔗︎ Structured Analytic Techniques (SATs), such as the Key Assumptions Check (KAC) and Red Team Analysis (RTA), assist analysts in critically examining information and mitigating biases amid the growing challenges posed by threat actors. The effectiveness of the KAC lies in its ability to yield immediate 」（https://www.maltego.com/blog/improving-your-intelligence-analysis-with-structured-analytic-techniques/）
   - 「structured-analytic-techniques — May 20, 2026 · Key assumptions check Quality of information check Indicators or signposts of change Analysis of competing hypotheses (ach) Contrarian Techniques (Explicitly challenge current thinking) Devil’s advocacy team b High Impact low Probability analysis What if? analysis Imaginative Thinking Techniques (Develop new insights, perspectives, and ...」（https://mattdot.github.io/sats4llms/concepts/structured-analytic-techniques）
@@ -9045,21 +9045,21 @@
 ## 引用が実在しても主張を支えていない（根拠のずれ）を見つける点検（AI検索・RAGの誤りの評価）（misgrounded citation detection RAG hallucination evaluation legal research）
 - 文脈：検証
 - 手順・やり方：
-  - 「その過程で自分もAI由来の数字に何度か振り回されたので、その失敗も含めて手順にしています」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
-  - 「小型モデルに論文PDFから数値を出させたら「該当なし」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
-  - 「AIに出させた出典URLを一括で開いて、生きているか・主張を支えているかを機械的にふるいにかける、手元のチェック手順です」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
-  - 「【対策】「引用が正確に対応していない」はソース汚染の典型的な兆候」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「目安としては、用途によって、ファクトチェックの深さを変えるのが現実的かつ効果的なやり方です」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「コツとして、AIを使う前に「この件の重要度」を意識すること、重要度の高い案件ではAIの結果に「仮の結論」というラベルを付けて、ファクトチェックを完了した部分だけ「確定」とすること、この区分を自分の中ではっきりさせること、をおすすめします」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「How to Use NotebookLM: Step-by-Step Guide」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「」（NotebookLMの使い方：ステップバイステップガイド）」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「https://wursta.com/how-to-use-notebooklm-step-by-step-guide-2/」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「NotebookLM: How to try Google's experimental AI-first notebook」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「🙋【質問１０】 ハルシネーションを完全になくす方法はないんですか?」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「現時点（2026年5月）では、完全になくす方法はありません」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「」なんて、もはや古典的な使い方になっているかもしれません」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「最新の情報を追うこと、自分の使い方を定期的に見直すこと、それ自体が、AI時代に必要な「リテラシー」だからです」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「学術的には、Google Researchのアリー・キャタン（Arie Cattan）氏らが発表した論文「DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs」（矛盾に引きずり込まれた：検索拡張型LLMにおける矛盾する出典の検出と対処：Cattan et al. 2025）における「知識の衝突」（Knowledge Conflict）という概念で厳密に扱われており、AIが矛盾する複数の出典に直面した際、それらを適切に処理できず、単一の視点のみを提示したり、一方の意見に強いバイアスをかけて出力してしまう傾向が報告されています」（https://note.com/tomohiko_naba/n/nadf414935ef3）
+  - 「AIファクトチェックの方法｜生成AIの回答が正しいかを、根拠提示と自動検証で確かめる | Beekle」（https://beekle.jp/column/ai-factcheck）
+  - 「この記事では、人が毎回確認するのではなく、AIに根拠（引用元）を必ず示させ、回答を事実と突き合わせて検証するやり方を扱います」（https://beekle.jp/column/ai-factcheck）
+  - 「やり方は大きく2つに分かれます」（https://beekle.jp/column/ai-factcheck）
+  - 「人が確認する方法と、仕組みで自動化する方法です」（https://beekle.jp/column/ai-factcheck）
+  - 「担当者がAIの回答を目視で確かめる方法です」（https://beekle.jp/column/ai-factcheck）
+  - 「人が目視で確認する方法と、AIに引用元を示させて回答後に自動照合する方法があります」（https://beekle.jp/column/ai-factcheck）
+  - 「生成AI導入の完全ガイド｜何から始めるか・進め方・費用・セキュリティ・失敗回避まで」（https://beekle.jp/column/ai-factcheck）
+  - 「業務の属人化を解消する方法｜原因・進め方・AIでの解決と部門別のポイント」（https://beekle.jp/column/ai-factcheck）
+  - 「stakes domains. Recently, certain legal research providers have touted methods such as retrieval- augmented generation (RAG) as」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「proposes a framework for evaluating hallucinations in a legal RAG」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「ports a proposition. Section 5 details our methodology to evaluate」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「promise significant efficiency gains over traditional methods. As」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「As depicted in Figure 3, RAG comprises two primary steps to」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「With the retrieved documents in hand, the second step of gener-」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「steps: (1) retrieval (middle), where the query is embedded with natural language processing and a retrieval system takes embeddings and retrieves」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
 - 突き合わせ・推定：
   - 「私はこの記事を書くために、OpenAIとAnthropicの一次資料、査読前論文、実際に制裁が出た裁判例を開いて突き合わせました」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
   - 「裏取りを省いた瞬間に、確率的に一定数まぎれ込む作り話が、そのまま外に出ます」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
@@ -9109,73 +9109,80 @@
   - 「学術的には、Google Researchのアリー・キャタン（Arie Cattan）氏らが発表した論文「DRAGged into Conflicts: Detecting and Addressing Conflicting Sources in Search-Augmented LLMs」（矛盾に引きずり込まれた：検索拡張型LLMにおける矛盾する出典の検出と対処：Cattan et al. 2025）における「知識の衝突」（Knowledge Conflict）という概念で厳密に扱われており、AIが矛盾する複数の出典に直面した際、それらを適切に処理できず、単一の視点のみを提示したり、一方の意見に強いバイアスをかけて出力してしまう傾向が報告されています」（https://note.com/tomohiko_naba/n/nadf414935ef3）
   - 「一方で、IBMの研究者らが発表した論文「Blended RAG: Improving RAG Accuracy with Semantic Search and Hybrid Query-Based Retrievers」（ブレンドRAG：意味検索とハイブリッドクエリベース検索によるRetrieval‑Augmented Generationの精度向上）では、複数の検索インデックスやクエリを組み合わせる意図的かつポジティブな手法名として「ブレンディング」という言葉が使われており、文脈によって用語が衝突している点には注意が必要です」（https://note.com/tomohiko_naba/n/nadf414935ef3）
 - 実例：
+  - 「nificant levels. To offer one simple example, shown in the top left」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「FIGURE 2 | Top left: Example of a hallucinated response by Westlaw's AI- Assisted Research product. The system makes up a statement in the」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「Federal Rules of Bankruptcy Procedure that does not exist. Top right : Example of a hallucinated response by LexisNexis's Lexis+ AI. Casey and its」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「swer is rational basis review. Bottom left : Example of a hallucinated response by Thomson Reuters's Ask Practical Law AI. The system fails to correct」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「additional false information about the case. Bottom right : Example of a hallucinated response from GPT- 4, which generates a statutory provision that」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「multiple high- profile cases, lawyers have been reprimanded for」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「submitting filings to courts citing nonexistent case law halluci -」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「For example, suppose that an LLM is asked to state the year」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「edge learned during training—but a more obscure case might」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「triever would first look up the case name in a legal database, re -」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
+  - 「the relevant documents (e.g., Supreme Court cases); and (2) generation (right), where the retrieved texts are fed to the language model to generate」（https://dho.stanford.edu/wp-content/uploads/Legal_RAG_Hallucinations.pdf）
   - 「モデルが「自分は知らない」と気づいていないケースでは、許可を出しても堂々と答えます」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
   - 「Vectara のモデル別スコアも、検索結果の要約（Gemini-2.0-Flash 7.6% など）とブログ本文の記述（Gemini-3-pro 13.6%、Claude Sonnet 4.5 は10%超 など）で食い違いました」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
   - 「要旨に定量的な結果は含まれていない」と返ってきました」（https://note.com/clever_ruff7786/n/nd27016bd9a7b）
   - 「無料版の上限（50ソース）が、結果的に良い品質を保つ目安になっていると言えます」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「無料版で20〜50本のソースを丁寧に管理するほうが、500本を雑に詰め込むより、ずっと良い結果が得られます」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「コツとして、AIを使う前に「この件の重要度」を意識すること、重要度の高い案件ではAIの結果に「仮の結論」というラベルを付けて、ファクトチェックを完了した部分だけ「確定」とすること、この区分を自分の中ではっきりさせること、をおすすめします」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「専門用語、論文、事例、対策、心得」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「ただ、「上手に使う」というのは、ツールの限界を知り、限界を補う仕組みを自分で持ち、結果を自分の目で確かめる、という３つの行為を組み合わせることなんです」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「※Gemini Notebookでは、最新のGeminiモデルを採用した結果、全プランで100万トークン規模のコンテキストウィンドウが標準化されました」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「Notebookに特化したコミュニティ用語であり、ひとつのノートブックの中にテーマがバラバラな資料を詰め込んだ結果、AI全体の応答品質が低下してしまう現象」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「RAGはユーザーがアップロードした資料やインターネット検索結果などの外部情報を取り込み、それを根拠に回答」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「相反する意見や研究結果（Conflicting opinions or research outcomes）」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「実験の結果、LLM（大規模言語モデル）はこれらの矛盾を適切に解決できず、」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「例えば、ソース資料の中では」（https://note.com/tomohiko_naba/n/nadf414935ef3）
-  - 「として断定的に書き換えられてしまう、というケースです」（https://note.com/tomohiko_naba/n/nadf414935ef3）
 
 ## 市場規模の食い違いを対象・地域・時点・取引段階・単位・推計方法で横に並べる比較表の作り方（公的統計から2経路で推計して差を検証する工程）（market sizing reconcile top-down bottom-up comparison table transaction stage definition）
 - 文脈：市場規模の推計
 - 手順・やり方：
-  - 「市場規模の調べ方・算出方法は？具体例および情報ソースなどを紹介 - 【公式】| 市場調査・マーケティングリサーチ会社のアスマーク」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「市場規模の調べ方・算出方法は？具体例および情報ソースなどを紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「3つの算出方法」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「ご自身で算出可能な方法は、既存データで調査する（購入が必要な場合もある）手法とご自身で推計する方法の2つです」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「もう1つの方法は、消費者調査を専門とする調査会社に依頼する方法です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「まず「市場規模」に関わる基本的な部分から、ご自身で推計する際の具体的なアプローチである「トップダウン」「ボトムアップ」「フェルミ推定」などの算出方法、消費者調査を専門とする調査会社に依頼する推計方法、市場規模を調査する上での注意点などについて解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この数値は、対象とする製品や地域といった「市場の範囲」のほか、「集計方法（出荷ベースか販売ベースか、あるいはメーカー売上か小売売上か）」や「期間の設定」によって大きく変動します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この記事では、マーケティングにおける商品開発とは何かについて、その進め方や活用できるフレームワーク、さらには成功に導くための重要ポイントなどを解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「＜関連コラム＞ 商品開発のフェーズとは？事例と各フェーズの進め方を解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この記事では、商品開発における主要なフェーズの進め方について、具体的な事例を交えながら解説します」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「短期間で実施しやすく、同じ方法で再検証しやすい」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「しかし、参照する統計やレポートによって対象範囲や集計方法が異なる場合があるため、数値を扱う際は」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「官公庁が公表する統計や行政資料には、調査目的や対象、抽出・集計方法といった調査設計が詳細に明記されており、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「調査データやレポートを活用する際は、製品範囲や地域などの定義、回答の集計方法、輸出入の扱いを必ずチェックしましょう」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「＜関連コラム＞ 市場調査の依頼方法は？相場（費用感）や成功させるためのポイントなど紹介」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「市場規模の調べ方｜新規事業の判断に使える7項目と計算手順｜FREE LABO｜新規事業の市場調査・事業開発」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「市場規模の調べ方｜新規事業の判断に使える7項目と計算手順」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「ただし、対象顧客、購入場面、提供方法が曖昧なまま大きな数字を出しても、自社が参入すべきかは決まりません」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「公開情報の探し方や出典の品質は、別記事「市場調査のやり方」で詳しく扱います」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「は、統計や業界資料の全体数字から対象地域・業種・条件へ絞る方法です」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「は、見込顧客数、単価、商談化率、供給能力から積み上げる方法です」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「この数値は計算方法を示す完全な仮想例で、実在企業・顧客・FREE LABOの実績ではありません」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「市場全体の規模より、最初の10社へ届く方法を決めたい場面もあります」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「新商品が解決する前にも、顧客は何らかの方法で対処しています」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「市場規模は、対象範囲、集計地点、基準年、通貨、推計方法、将来予測の前提によって変わります」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「理由6：情報源と推計方法が違う」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「一つの方法が常に優れているわけではありません」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「Report Oceanでは、既成レポートで確認できる範囲と、追加の情報収集・一次調査が必要な範囲を整理し、目的に合った進め方をご提案します」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「自社に合う市場規模の整理方法を無料で相談する」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「海外市場調査全体の進め方は、こちらで解説しています」（https://note.com/jpreportocean/n/n9ad285aab3dc）
 - 突き合わせ・推定：
-  - 「短期間で実施しやすく、同じ方法で再検証しやすい」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「まずは信頼できるデータを集め、定義や対象範囲を整理しながら、複数の情報源を突き合わせて検証するのが基本です」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「資料内には出荷量や生産量、事業所数、売上高など、市場規模の推計に直結する指標が数多く掲載されています」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「これらの公開データを土台にして前提条件を整理すれば、推計の客観的な根拠を明確に示せるようになります」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「し、他の情報源と突き合わせることでデータの信頼性をさらに高めることができます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「産業調査を専門とする調査会社の調査データや民間データベースの強みは、市場規模の推計だけでなく、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「どの企業やチャネルを対象にしているのか、どのような推計ロジックを用いているのか、単なる二次引用が重なったデータではないか、といった点を確認しなければ、見た目は精密でも「根拠の薄い引用」になってしまいます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「市場規模の算出方法（専門調査会社に依頼して推計する）」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「自社の課題や目的に合わせた「オーダーメイドの市場規模推計」が可能」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「ネットリサーチ（Webアンケート）を用いた市場規模の推計」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「この調査手法を用いた市場規模の推計では、主に需要側（消費者・ユーザー起点）のアプローチを活用し、以下のような計算式で市場規模を拡大推計」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法｜ヘンザップ梅山」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「・トップダウンとボトムアップで推計し、数字を照合する実務」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「・数値の根拠・仮定・未確認事項を残す市場規模推計表の作り方」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
+  - 「対象者が多くても、自社から連絡できなければ検証は進みません」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「個別の市場規模推計や競合分析をご検討の方は、」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「市場規模は、対象範囲、集計地点、基準年、通貨、推計方法、将来予測の前提によって変わります」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「理由4：基準年・調査時点・実績／推計が違う」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「2025年市場と書かれていても、暦年か年度か、実績値か推計値かで意味が異なります」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「実績、速報、推計、予測のどれか」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「理由6：情報源と推計方法が違う」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「市場規模は、公的統計、企業開示、業界団体資料、貿易統計、販売データ、専門家インタビューなどを組み合わせて推計されます」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「対象市場の特性と利用できるデータに合っているか、複数の情報源で検証しているかを見ます」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「市場規模の推計に必要な「対象者の割合」や「利用頻度」などを調査したい場合にも、アンケート調査を活用できます」（http://www.rjc.co.jp/column/262）
+  - 「トップダウンアプローチは、大きなマクロデータを起点として、対象地域や顧客属性などの条件を絞り込み、市場規模を推計する方法です」（http://www.rjc.co.jp/column/262）
+  - 「ボトムアップアプローチは、顧客数や客単価、購買頻度など、現場に近いデータを積み上げて市場規模を推計する方法です」（http://www.rjc.co.jp/column/262）
+  - 「例えば、月間の市場規模を推計する場合は、「月間顧客数 × 客単価 × 月間購入頻度」のように、対象期間の単位をそろえて計算します」（http://www.rjc.co.jp/column/262）
+  - 「ただし、調査対象者から得られた結果を市場全体に当てはめる場合には、対象者の条件やサンプル数、調査方法などを確認し、推計の前提を明確にすることが重要です」（http://www.rjc.co.jp/column/262）
+  - 「データがない場合の「フェルミ推定」による算出ステップ」（http://www.rjc.co.jp/column/262）
 - 一次情報の探し方：
-  - 「これらは官公庁の統計とは異なる独自の製品カテゴリや用途区分で集計されていることが多いため、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「代表的な業界団体・協会の調査データを下表にまとめました」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「業況調査集計結果では、有料職業紹介事業の常用求人数、新規求職申込件数、常用就職件数、手数料額について、会員企業の実績を集計したデータが確認できます」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「生産統計（数字でわかる！見て学ぶ！2026」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「既存の統計データや業界レポートが存在しない新しい市場やニッチなカテゴリ、あるいは自社独自のターゲット定義で市場規模を把握したい場合は、」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「※実在する市場統計と仮想ケースの計算を明確に分けます」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「金額で示す際は、「どの取引が含まれ、含まれないか」を定義しないと、異なる統計を比較して誤った結論になります」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「企業の売上は会計上の収益認識や返品控除等の基準で集計される一方、市場調査は別の取引額定義を採用することがあります」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「特に重要なのは、最初に見つけた公的統計を、そのまま自社のTAMと呼ばないことです」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「「衣類・服装雑貨等」全体の統計には、A社が扱わない低価格帯や顧客層も入っています」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「3．公開統計の正しい使い方｜実在データと推計の境界」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
-  - 「次に、公的統計から母集団、支出、販売額を取り、同じ年次・単位・範囲へそろえます」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「この記事では、市場規模の推計に必要な基礎数値を無料の公的統計からどう探し、どうそろえ、2つの経路で計算して差を検証するところまでを追います」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「市場規模の算定方法は、大きな統計から対象分を絞るトップダウンと、顧客数・購入頻度・単価を積み上げるボトムアップの2系統です」（https://media.spready.co.jp/how-to-estimate-market-size/）
-  - 「トップダウンが大きすぎるなら、上位統計に対象外の用途が混ざっている可能性があります」（https://media.spready.co.jp/how-to-estimate-market-size/）
+  - 「は、統計や業界資料の全体数字から対象地域・業種・条件へ絞る方法です」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「二つの計算が大きく離れたら、どちらかを採用して終わりにせず、対象定義・単価・到達率の仮定を見直します」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「公的統計や貿易統計は、産業分類や品目分類に基づいて集計されます」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「総務省統計局は、日本標準産業分類の改定により分類内容が変わり、長期間の時系列データをそのまま接続できない場合があると説明しています」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「速報値と確報値、新しい統計を反映した改定値が併存する場合もあります」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「市場規模は、公的統計、企業開示、業界団体資料、貿易統計、販売データ、専門家インタビューなどを組み合わせて推計されます」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「総務省統計局「経済構造実態調査 用語の解説」」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「官公庁統計（e-Stat）や白書からマクロな統計データを収集する」（http://www.rjc.co.jp/column/262）
+  - 「市場規模を調べる際は、まず国や公的機関が公開している統計データを確認する方法があります」（http://www.rjc.co.jp/column/262）
+  - 「」では、人口統計や家計調査、経済センサスなど、さまざまな政府統計を検索・閲覧できます」（http://www.rjc.co.jp/column/262）
+  - 「こうした公的な情報は、市場の全体像や基礎的なデータを把握する際に役立ちます」（http://www.rjc.co.jp/column/262）
+  - 「まずは自社の事業領域に関連する統計や白書を確認し、市場全体の規模や動向を把握しましょう」（http://www.rjc.co.jp/column/262）
+  - 「業界団体・民間調査会社のレポートを活用した効率的なリサーチ」（http://www.rjc.co.jp/column/262）
+  - 「その際は、業界団体が公開している統計資料や、民間調査会社が発表している市場調査レポートを活用する方法があります」（http://www.rjc.co.jp/column/262）
+  - 「業界団体では、業界の動向や加盟企業に関する統計などを公開している場合があります」（http://www.rjc.co.jp/column/262）
 - 失敗・落とし穴：
+  - 「全体像をつかみやすい一方、実際に購入できない対象まで含みやすい点に注意します」（https://note.com/shijochosa_labo/n/n8cac054490c1）
+  - 「海外市場調査の進め方｜失敗を減らす7ステップ」（https://note.com/jpreportocean/n/n9ad285aab3dc）
+  - 「精度を高めるために！市場規模調査・算出時の注意点」（http://www.rjc.co.jp/column/262）
+  - 「参照するデータの「鮮度」にも注意しましょう」（http://www.rjc.co.jp/column/262）
+  - 「また、一つの情報源だけを鵜呑みにせず、複数の機関が発表しているデータを比較する「クロスチェック」も重要です」（http://www.rjc.co.jp/column/262）
+  - 「海外調査（Webアンケート）を失敗しないための注意点」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
+  - 「check whether Year 3 revenue implies an unrealistic share of SAM, more deals than your sales team can close, or scope mistakes in unit revenue.」（https://soreno.ai/articles/top-down-and-bottom-up-approach-in-market-sizing）
   - 「逆に、このプロセスを軽視すると、立ち上げ初期での失敗リスクが高まります」（https://nvs.nikkei.co.jp/research/20251014-column/）
   - 「・確証バイアスやフィルターバブルの影響を受けやすい」（https://nvs.nikkei.co.jp/research/20251014-column/）
   - 「社内の認識だけで判断するとバイアスが入りやすく、客観性を担保するには外部データの裏付けも考慮する必要があります」（https://nvs.nikkei.co.jp/research/20251014-column/）
@@ -9184,29 +9191,22 @@
   - 「TAMだけが大きくても意味がない？戦略設計の落とし穴」（https://ozlink.co.jp/ozmedia/tam-sam-som/）
   - 「ブランドを立ち上げる方法とは？成功するためのステップと失敗しないためのコツ」（https://ozlink.co.jp/ozmedia/tam-sam-som/）
   - 「実務でありがちな失敗や、注意すべきポイントを解説します」（https://ozlink.co.jp/ozmedia/tam-sam-som/）
-  - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=8b3794ac98b4fbf4fc805c844df3892a）
-  - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=8b3794ac98b4fbf4fc805c844df3892a）
-  - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=55815be65594f5e62a49c83e0671c733）
-  - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=55815be65594f5e62a49c83e0671c733）
-  - 「富裕層とは？富裕層へのリサーチ（調査）での注意点や定義、特徴など解説」（https://www.asmarq.co.jp/column/column-cat/how_to/market_size_analysis/）
-  - 「TAM・SAM・SOMを売上目標へ移すときの注意」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=b8d7df357daf04abf3aa0f7f50ef7a63）
-  - 「デスクリサーチの方法ー6ステップと情報源・注意点を解説」（https://note.intimatemerger.com/n/n8e62c0d1f2ed?gs=b8d7df357daf04abf3aa0f7f50ef7a63）
 - 実例：
-  - 「市場分析とは何か？目的・手法・フレームワークから成功事例まで体系的に解説 | 日経バリューサーチ」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「当記事では、市場分析の基本的な意義、実務に役立つ分析手法、定量的なアプローチによる戦略立案のポイントまで、具体事例を交えて解説します」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「第8章：日経バリューサーチを活用した市場分析の実践事例」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「導入効果や利用事例が、PDFでご覧になれます」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「市場分析で扱う「市場情報」は、市場調査によるアンケート結果や購買意向といった個別データではなく、市場の構造・規模・成長性・競合の状況といった定量的・定性的に俯瞰した情報です」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「その統合結果をもとに市場の実態を明確化し、事前に立てた仮説と照合して妥当性を検証します」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「一方で、現在の市場規模が小さくても将来の成長が確実視される領域であれば、早期参入によって競合優位を築けるケースもあります」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「例えば、日経バリューサーチに収録されている」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「は、新興市場や成長領域に関するデータや事例を幅広く取り上げており、データに基づいた戦略的参入判断を下す際の有力な参考材料となります」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「例えば、規制の強化・新技術の登場・顧客の嗜好の変化といった外部環境の変化は、既存の事業モデルや業界の勢力図を一気に塗り替える可能性を秘めています」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「例えば、家電や住宅のようにライフイベントを契機に購買が集中するケース、食品や日用品のように日時によって購買が偏るケースがあります」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「例えば、以下のような方法が考えられます」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「例えば、以下のような情報源が活用できます」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「自社の基準で市場規模や成長予測を行った結果をレポートにて提供しています」（https://nvs.nikkei.co.jp/research/20251014-column/）
-  - 「双方の手法で算出した結果をクロス検証し、もし大きな乖離があれば、その要因を特定することが重要です」（https://nvs.nikkei.co.jp/research/20251014-column/）
+  - 「［1］経済産業省「令和7年度電子商取引に関する市場調査の結果を取りまとめました」（2026年10月21日）」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
+  - 「［3］経済産業省「令和6年度電子商取引に関する市場調査の結果を取りまとめました」（2025年8月26日）」（https://note.com/jgiajfid_5293/n/nfff6807ef5ed）
+  - 「上振れケースだけで投資が成立する計画は、まだGOではありません」（https://note.com/shijochosa_labo/n/n7648b1cfab60）
+  - 「どの仮定を検証すれば、保守ケースから基準ケースへ移れるかを決めます」（https://note.com/shijochosa_labo/n/n7648b1cfab60）
+  - 「GO：基準ケースで必要粗利を満たし、供給体制も準備できる」（https://note.com/shijochosa_labo/n/n7648b1cfab60）
+  - 「同時に提供できる上限が5件なら、上振れケースも5件で止まります」（https://note.com/shijochosa_labo/n/n7648b1cfab60）
+  - 「72万円の基準ケースで検証費用を回収できるか」（https://note.com/shijochosa_labo/n/n7648b1cfab60）
+  - 「この記事では、市場規模の基本的な定義から、信頼性の高い調べ方、具体的な算出方法、そして調査結果を事業戦略に活かす方法まで、体系的に解説します」（https://www.dm-insight.jp/column/market-size/）
+  - 「調査結果を活かすための、市場規模の分析と活用方法」（https://www.dm-insight.jp/column/market-size/）
+  - 「例えば、「日本の飲料市場の規模は年間約」（https://www.dm-insight.jp/column/market-size/）
+  - 「例えば、経済産業省が実施する「経済構造実態調査」（」（https://www.dm-insight.jp/column/market-size/）
+  - 「例えば、一般社団法人日本自動車工業会や日本建設業連合会などは、それぞれの業界動向や市場規模に関するデータを定期的に公表しています」（https://www.dm-insight.jp/column/market-size/）
+  - 「例えば、日本の飲料市場規模を算出する場合、「日本の総人口」」（https://www.dm-insight.jp/column/market-size/）
+  - 「例えば、ある地域でのカフェの市場規模を算出する場合、「店舗数」」（https://www.dm-insight.jp/column/market-size/）
+  - 「例えば、「自動車市場」という大きな括りではなく、「国内の軽自動車市場」や「」（https://www.dm-insight.jp/column/market-size/）
 
 ## 聞き方・検索語に置いた数字が答えを引き寄せるアンカリングを調査で防ぐ実務（共通の偏りは差で読む）（anchoring bias research question design avoid numeric anchors common-mode bias trust the delta）
 - 文脈：偏り
@@ -10377,11 +10377,86 @@
 
 ## 非上場の売上を費用の側から逆算する（人件費・固定費・損益分岐点・売掛金の回収日数）と決算公告の貸借対照表での照合（estimate private company revenue from cost structure break-even accounts receivable days）
 - 文脈：推定
-- 手順・やり方：記載なし（読んだ28頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
-- 実例：記載なし（読んだ28頁・検索12回）
+- 手順・やり方：
+  - 「ChatGPTの使い方｜登録・プラン・安全な設定とOpenAI Platform（API）」（https://www.sapporotax.com/site-map/）
+  - 「Claude Consoleの使い方｜画面の場所・APIクレジット・セッション・情報を漏らさない設定」（https://www.sapporotax.com/site-map/）
+  - 「Geminiの使い方｜始め方・プラン・主な機能・安全な設定とGoogle AI Studio（Gemini API）」（https://www.sapporotax.com/site-map/）
+  - 「Claude CodeとClaude（旧Cowork）の使い方｜導入・安全な設定と実務の実例」（https://www.sapporotax.com/site-map/）
+  - 「第14章 クライアント対応 — 信頼される担当者の型｜会計事務所 実務ハンドブック」（https://www.sapporotax.com/site-map/）
+  - 「相続税の計算と税額控除｜4ステップ・配偶者の税額軽減・2割加算」（https://www.sapporotax.com/site-map/）
+  - 「e-Tax送信・書面提出・納付・訂正の手順」（https://www.sapporotax.com/site-map/）
+  - 「iDeCo・小規模企業共済の節税効果の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+  - 「iDeCoの拠出限度額の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+  - 「S1＋S2方式（株式保有特定会社）の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+  - 「アパート建築の相続税評価効果の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+  - 「インボイス2割特例の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+  - 「インボイス経過措置の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+  - 「グループ通算（損益通算）の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+  - 「ゴルフ会員権・外貨建財産の計算方法｜自動計算ツール」（https://www.sapporotax.com/site-map/）
+- 突き合わせ・推定：
+  - 「領収書・決算書のAI読み取り精度｜誤読の傾向と自社で検証する手順」（https://www.sapporotax.com/site-map/）
+  - 「札幌の卸売業がGeminiでやる業務効率化｜受発注メモ・与信メモ・請求照合」（https://www.sapporotax.com/site-map/）
+  - 「買収予算の決め方｜自己資金と借入余力から上限を逆算する手順」（https://www.sapporotax.com/site-map/）
+  - 「財務DDの店舗別・部門別収益性の検証｜全社黒字でも隠れ赤字を見つける方法」（https://www.sapporotax.com/site-map/）
+  - 「後継者育成の進め方｜計画・経験・権限移譲の3ステップと逆算スケジュール」（https://www.sapporotax.com/site-map/）
+  - 「障害福祉サービスの法人化｜指定申請から逆算する設立時期と法人格の選び方」（https://www.sapporotax.com/site-map/）
+  - 「IPO監査の監査法人の探し方｜監査難民を避ける準備と逆算スケジュール」（https://www.sapporotax.com/site-map/）
+  - 「IPO準備はいつから始める？監査証明から逆算すると申請の3〜4年前」（https://www.sapporotax.com/site-map/）
+  - 「財務DDにおける現預金の検証｜通帳・残高証明・ネットバンキングの突合手順」（https://www.sapporotax.com/site-map/）
+  - 「財務DDにおけるITシステム・会計データの信頼性検証｜確認資料と手順」（https://www.sapporotax.com/site-map/）
+  - 「12月決算法人の申告期限と決算対策｜10月から逆算するスケジュール」（https://www.sapporotax.com/site-map/）
+  - 「固定資産台帳の現物照合の進め方｜ズレの原因・手順・除却の処理」（https://www.sapporotax.com/site-map/）
+  - 「貸倒引当金の妥当性検証｜滞留債権の年齢調べと財務DDの確認手順」（https://www.sapporotax.com/site-map/）
+  - 「決算・法人税申告のみの依頼の流れと所要日数｜必要資料と期限からの逆算」（https://www.sapporotax.com/site-map/）
+  - 「準確定申告の代行の流れと所要日数｜期限4か月から逆算する依頼の手順」（https://www.sapporotax.com/site-map/）
+- 一次情報の探し方：
+  - 「10月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「11月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「12月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「1月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「2月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「3月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「4月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「5月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「6月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「7月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「8月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「9月決算法人の年間スケジュール（令和8年度版）」（https://www.sapporotax.com/site-map/）
+  - 「実務仕訳大全｜決算整理・引当金・経過勘定（142本）｜中小企業の経理・会計処理ガイド」（https://www.sapporotax.com/site-map/）
+  - 「第5章 決算と税務調整｜中小企業の経理・会計処理ガイド」（https://www.sapporotax.com/site-map/）
+  - 「会計事務所 実務ハンドブック｜会計処理・決算・税務・クライアント対応」（https://www.sapporotax.com/site-map/）
+- 失敗・落とし穴：
+  - 「第10章 誤りやすい処理32例（誤→正）｜中小企業の経理・会計処理ガイド」（https://www.sapporotax.com/site-map/）
+  - 「札幌・北海道の相続ガイド｜路線価・窓口・北海道の土地の注意点」（https://www.sapporotax.com/site-map/）
+  - 「弥生会計からマネーフォワードへの乗り換え手順｜移行時期と期首残高の注意点」（https://www.sapporotax.com/site-map/）
+  - 「雪まつり・オータムフェスト出店の収支をAIで管理する手順と税務の注意点」（https://www.sapporotax.com/site-map/）
+  - 「Geminiで競合・商圏分析｜札幌の出店判断に使う手順と注意点」（https://www.sapporotax.com/site-map/）
+  - 「Claude Cowork・Projectsを会計事務所で使う実例と注意点」（https://www.sapporotax.com/site-map/）
+  - 「北海道の宿泊業がGeminiで口コミ返信・料金設計をする方法と注意点」（https://www.sapporotax.com/site-map/）
+  - 「経営計画の数字づくりをClaudeで時短する｜北海道版の手順と注意点」（https://www.sapporotax.com/site-map/）
+  - 「ClaudeでKPI管理｜中小企業の月次経営に使う4つのシナリオと注意点」（https://www.sapporotax.com/site-map/）
+  - 「小売店がClaudeでやる業務効率化｜商品説明・POP・在庫分析と注意点」（https://www.sapporotax.com/site-map/）
+  - 「特別清算と通常清算・破産の違い｜会社のたたみ方の選び方と税務の注意点」（https://www.sapporotax.com/site-map/）
+  - 「属人的株式で議決権を後継者に集中させる定款設計｜決議要件と税務の注意点」（https://www.sapporotax.com/site-map/）
+  - 「買収後の口座・支払サイト・経費精算の統一手順｜資金繰りと税務の注意点」（https://www.sapporotax.com/site-map/）
+  - 「屋号・ブランド・ドメインの承継｜M&Aで無形資産を引き継ぐ実務と注意点」（https://www.sapporotax.com/site-map/）
+  - 「持株会社（ホールディングス）化で承継と節税を両立｜仕組み・方法・落とし穴」（https://www.sapporotax.com/site-map/）
+- 実例：
+  - 「Claude CodeとClaude（旧Cowork）の使い方｜導入・安全な設定と実務の実例」（https://www.sapporotax.com/site-map/）
+  - 「IT・Webの仕訳事例集【設例つき85本】」（https://www.sapporotax.com/site-map/）
+  - 「不動産仲介業の仕訳事例集【設例つき80本】」（https://www.sapporotax.com/site-map/）
+  - 「不動産管理業の仕訳事例集【設例つき80本】」（https://www.sapporotax.com/site-map/）
+  - 「不動産賃貸業の仕訳事例集【設例つき90本】」（https://www.sapporotax.com/site-map/）
+  - 「中古車販売業の仕訳事例集【設例つき85本】」（https://www.sapporotax.com/site-map/）
+  - 「介護・福祉の仕訳事例集【設例つき85本】」（https://www.sapporotax.com/site-map/）
+  - 「医療・歯科の仕訳事例集【設例つき90本】」（https://www.sapporotax.com/site-map/）
+  - 「卸売業の仕訳事例集【設例つき85本】」（https://www.sapporotax.com/site-map/）
+  - 「士業・コンサルの仕訳事例集【設例つき80本】」（https://www.sapporotax.com/site-map/）
+  - 「小売業・ECの仕訳事例集【設例つき90本】」（https://www.sapporotax.com/site-map/）
+  - 「建設業経理の完全ガイド｜仕訳事例90本つき」（https://www.sapporotax.com/site-map/）
+  - 「札幌の税理士による会計・税務顧問｜業務内容・対応事例」（https://www.sapporotax.com/site-map/）
+  - 「業種別 仕訳事例集【18業種・計1,520本】」（https://www.sapporotax.com/site-map/）
+  - 「水産業の仕訳事例集【設例つき80本】」（https://www.sapporotax.com/site-map/）
 
 ## 調査の判断記録（決める問い・持ち主・見直しの日・撤回の条件）を分析の報告に付ける実務（情報機関・コンサル・投資）（decision log review date reversal trigger analysis assumptions）
 - 文脈：手順
@@ -15379,11 +15454,11 @@
 
 ## 出す前の数字の点検の手順（書いた人と別の点検者・元の表との照合・直した後の再点検・Pew Research Center の decoded・GIJN のデータ報道の誤り）（pre-publication number check fact check procedure independent checker Pew decoded GIJN data journalism errors）
 - 文脈：検証・点検
-- 手順・やり方：記載なし（読んだ25頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ25頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ25頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
-- 実例：記載なし（読んだ25頁・検索12回）
+- 手順・やり方：記載なし（読んだ20頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ20頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ20頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ20頁・検索12回）
+- 実例：記載なし（読んだ20頁・検索12回）
 
 ## 悪いデータの型と直し方の一覧（Quartz の bad-data-guide の GitHub 版・ProPublica の Guide to bulletproofing your data・既定の日付・先頭のゼロ・合計の不一致・4-108）（Quartz bad data guide github ProPublica bulletproofing data guide checklist）
 - 文脈：検証

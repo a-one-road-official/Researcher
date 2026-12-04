@@ -1,0 +1,371 @@
+{
+ "name": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T03:33:35.787731+00:00",
+ "official_url": "https://form-teknik.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "規模・親会社": [
+   {
+    "quote": "Deneyimli teknik elemanlarımız ile müşterilerimizin üretim zamanını verimli hale getirmek yeni üretim metotlarını paylaşarak maliyet tasarrufu sağlamak ana hedefimizdir",
+    "url": "https://form-teknik.com/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://form-teknik.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/brand/form-teknik-hirdsan-ve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.form-ltd.co.jp/en/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.formteknik.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.formtechnologies.com/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.formfactor.com/blog/speaker/jack-de-grave/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pakkens.com/ja/dealers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.form-ltd.co.jp/en/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/form-teknik-hirdsan-ve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.formtechnologies.com/locations",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phillipscorp.com/india/case-study/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stratasys.com/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://formlabs.com/blog/formlabs-wenext-advanced-manufacturing-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://markforged.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/features/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ciwebgroup.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/form3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/51280-12",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.formtechnologies.com/about-us/company-overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newmarketpitch.com/blogs/news/hr-tech-top-startups-fundraising",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://form-teknik.com/",
+    "https://www.maktekfuari.com/brand/form-teknik-hirdsan-ve-ticltdsti",
+    "https://www.form-ltd.co.jp/en/company/index.html",
+    "https://www.formteknik.com.tr/",
+    "https://www.guventeknikmakina.com/en",
+    "https://formtrade.com.tr/TR/",
+    "https://pr.www.ipros.com/en/fwj/product/detail/2000223987/",
+    "https://formkesici.com/",
+    "https://formmaksan.com/en/",
+    "https://form-teknik.com/hakkimizda/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://form-teknik.com/",
+    "https://www.formtechnologies.com/ja-jp",
+    "https://www.formfactor.com/ja/",
+    "https://www.pakkens.com/ja/dealers",
+    "https://formlabs.com/jp/company/partners/",
+    "https://www.form-ltd.co.jp/en/",
+    "https://www.wt-park.com/2019/exhibitor/detail.php-l=jp&company=7869.html",
+    "https://www.machining.com/",
+    "https://www.formtekgroup.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.form-ltd.co.jp/en/company/index.html",
+    "https://www.maktekfuari.com/brand/form-teknik-hirdsan-ve-ticltdsti",
+    "https://form-teknik.com/",
+    "https://www.formtechnologies.com/locations",
+    "https://www.hyprex.co.jp/en/product/form/index.html",
+    "http://benerteknik.com/en/mumessillik/",
+    "https://www.guventeknikmakina.com/en",
+    "https://www.formteknikvarnamo.se/en/",
+    "https://www.formteknik.com.tr/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.phillipscorp.com/india/case-study/",
+    "https://www.stratasys.com/en/resources/case-studies/",
+    "https://formlabs.com/blog/formlabs-wenext-advanced-manufacturing-case-study/",
+    "https://markforged.com/resources/case-studies",
+    "https://www.creat3d.solutions/case-studies",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.form.com/case-studies/",
+    "https://solidprint-3d.com/tag/case-study/",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://www.formteknik.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://resources.rework.com/libraries/partnership-management/white-label-partnership",
+    "https://wayfront.com/features/resellers",
+    "https://www.mastercard.com/europe/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://ciwebgroup.com/white-label",
+    "https://www.airstride.ai/platform/whitelabelling",
+    "https://www.form.com/partnerships/",
+    "https://361.com.tr/en/partners/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.makeitapp.com/en/reseller",
+    "https://www.rubrik.com/partners"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/form3",
+    "https://pitchbook.com/profiles/company/51280-12",
+    "https://www.formtechnologies.com/about-us/company-overview",
+    "https://newmarketpitch.com/blogs/news/hr-tech-top-startups-fundraising",
+    "https://reforms-investments.ec.europa.eu/technical-support-instrument-0/tsi-how-it-works_en",
+    "https://www.linkedin.com/posts/nicbaird_some-companies-raise-100m-and-make-yc-headlines-activity-7409253968838750208-9C9F",
+    "https://finance.yahoo.com/news/form-technologies-acquired-ares-management-023700360.html",
+    "https://www.clay.com/dossier",
+    "https://www.oerlikon.com/ecoma/files/Oerlikon_Annual_Report_2025.pdf?download=true"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/goto_finance",
+    "https://note.com/shiny_1129/n/n01766aca0e2c",
+    "https://note.com/nitaco/n/n393af193609c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "site:x.com FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/TeknikHis",
+    "https://x.com/agtteknikcom",
+    "https://jf.x.com/images/media-preview/2102223653710750199",
+    "https://x.com/dizayntekteknik",
+    "https://x.com/formdanismanlik",
+    "https://x.com/hirdygurdy",
+    "https://x.com/hirdylifting",
+    "https://jf.x.com/images/media-preview/2106090680841810362",
+    "https://x.com/teknikseramik"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/meltem-arslan-karamustafao%C4%9Flu-a3974a220",
+    "https://tr.linkedin.com/in/y%C4%B1lmaz-atay-0650b680",
+    "https://uk.linkedin.com/company/gcoofficial",
+    "https://tr.linkedin.com/company/i%CC%87l-tek-tekni%CC%87k",
+    "https://tr.linkedin.com/in/emre-palit-4b939756/en",
+    "https://tr.linkedin.com/in/serdar-erkut-55605a48",
+    "https://tr.linkedin.com/company/formsirketlergrubu",
+    "https://tr.linkedin.com/in/salih-akyol-322535271",
+    "https://tr.linkedin.com/in/esef-peky%C3%BCrek-64163b96"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/FORM.ENDUSTRI/about/",
+    "https://www.facebook.com/formtasarimuygulama/?locale=zh_CN",
+    "https://www.facebook.com/formservis/",
+    "https://www.facebook.com/formtasarimuygulama/",
+    "https://www.facebook.com/gtform.makina/",
+    "https://www.facebook.com/Formmaksan/videos/tomruk-kesim-hatt%C4%B1-y%C3%BCksek-verim-kesintisiz-otomasyon-%EF%B8%8Fform-makina-olarak-tomruk-/1729545321770345/",
+    "https://www.facebook.com/Altuncivata/posts/ceta-form-auto-s%C3%BCper-maxi-350par%C3%A7a-tak%C4%B1m-dolab%C4%B1-yeti%C5%9Fen-al%C4%B1yorrstoklarla-s%C4%B1n%C4%B1rl%C4%B1/3738780016222713/",
+    "https://www.facebook.com/formhirdavat/",
+    "https://www.facebook.com/100054481329017/photos/wwwteknikformcomtr/1262307037219776/?locale=tr_TR",
+    "https://www.facebook.com/Formmakinatr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://form-teknik.com/",
+    "https://www.form-ltd.co.jp/en/company/index.html",
+    "https://www.form-muhendislik.com.tr/en",
+    "https://www.maktekfuari.com/brand/form-teknik-hirdsan-ve-ticltdsti",
+    "https://www.demaform.com/icerik/company/our-founder",
+    "https://www.lodamaster.com/en/lodamaster-group/general-terms-of-purchase",
+    "https://formmaksan.com/en/about-us/",
+    "https://www.tymform.com/En",
+    "https://www.exportgenius.in/company/formsan-teknik-hirdavat/177559aea7283411bbffcdf790d39b97",
+    "https://www.formteknik.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://form-teknik.com/",
+    "https://www.maktekfuari.com/brand/form-teknik-hirdsan-ve-ticltdsti",
+    "https://formkesici.com/",
+    "https://www.formteknik.com.tr/",
+    "https://yandex.com.tr/maps/org/form_teknik_bileme_kesici_takim/62710594474/",
+    "https://www.romai.de/tr/canli-takimlar/form-s-2/teknik-detaylar",
+    "https://reforms-investments.ec.europa.eu/technical-support-instrument-0/tsi-how-it-works_en",
+    "https://www.koerber.com/en/contact",
+    "https://tr.linkedin.com/company/formmakine"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

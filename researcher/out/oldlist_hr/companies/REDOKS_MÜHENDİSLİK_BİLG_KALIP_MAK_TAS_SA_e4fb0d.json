@@ -1,0 +1,409 @@
+{
+ "name": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T04:36:15.028929+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Redoks Engineering was established in order to increase the quality, efficiency and profitability of the enterprises by offering solutions based on the most advanced products widely used in the world in the fields of design, engineering and manufacturing for the benefit of our country.",
+    "url": "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "For this purpose, it carries out the Turkey representation of many leading brands and solutions in their fields. With its experienced staff, it provides project and consultancy services in design, engineering, reverse engineering and machining. Redoks Engineering continues its activities in Bursa and Istanbul offices.",
+    "url": "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Bu amaç doğrultusunda başta Tebis olmak üzere konularında lider birçok marka ve çözümün Türkiye temsilciliğini yürütmektedir. Tecrübeli kadrosu ile tasarım, mühendislik, tersine mühendislik ve talaşlı imalat konularında proje ve danışmanlık hizmetleri vermektedir. Redoks Mühendislik faaliyetlerini Bursa ve İstanbul ofislerinde sürdürmektedir.",
+    "url": "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Redoks Engineering was established in order to increase the quality, efficiency and profitability of the enterprises by offering solutions based on the most advanced products widely used in the world in the fields of design, engineering and manufacturing for the benefit of our country.",
+    "url": "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "For this purpose, it carries out the Turkey representation of many leading brands and solutions in their fields. With its experienced staff, it provides project and consultancy services in design, engineering, reverse engineering and machining. Redoks Engineering continues its activities in Bursa and Istanbul offices.",
+    "url": "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. — Redoks Mühendislik tasarım, mühendislik ve imalat alanlarında dünyada yaygın olarak kullanılan en gelişmiş ürünlere dayalı çözümleri ülkemiz yararına kullanıma sunarak işletmelerde kalite, verimlilik ve karlılığın artırılması amacıyla kurulmuştur. Bu amaç doğrultusunda başta Tebis olmak üzere konularında lider birçok marka ve çözümün Tü",
+    "url": "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.redoks.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://redoks.com.tr/en/corporate/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redoks.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://redoks.com.tr/en/corporate/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.redoks.com.tr/kurumsal/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redoks.com.tr/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/CDW",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://maps.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://images.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dor.wa.gov/businesses",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.redokslab.com/",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/tr/firma/redoks-muhendislik-ltd-sti/b2b",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.zoominfo.com/c/redoks-mühendislik-bilgisayar-tic/426955505",
+    "https://www.sahaistanbul.org.tr/firma/redoks-muhendislik-ltd-sti",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti",
+    "https://www.zoominfo.com/c/redoks-mühendislik-bilgisayar-tic/426955505",
+    "https://www.sahaistanbul.org.tr/tr/firma/redoks-muhendislik-ltd-sti/b2b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＲＥＤＯＫＳ　ＭÜＨＥＮＤİＳＬİＫ　ＢİＬＧ．　ＫＡＬＩＰ　ＭＡＫ．　ＴＡＳ．　ＳＡＮ．ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.redokslab.com/",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/redoks-muhendislik-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKSMÜHENDİSLİKBİLG.KALIPMAK.TAS.SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/San_San_Ve_Tic_Ltd_Sti_en_3914028.html",
+    "https://ermakmuhendislik.com/",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://kmskalip.com.tr/",
+    "https://www.emis.com/php/company-profile/TR/Arge_Bilisim_Otomasyon_Projeleri_Yazilim_Gelistirme_Donanim_Tasarimi_Muhendislik_Ve_Danismanlik_Sanayi_Ticaret_Ltd_Sti_en_5448584.html",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti",
+    "https://www.zoominfo.com/c/redoks-mühendislik-bilgisayar-tic/426955505",
+    "https://www.sahaistanbul.org.tr/firma/redoks-muhendislik-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.maktekfuari.com/en/katilimci-listesi/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti-145170-3162",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti",
+    "https://www.sahaistanbul.org.tr/firma/redoks-muhendislik-ltd-sti",
+    "https://tr.linkedin.com/company/redoks-engineering-ltd.",
+    "https://www.redoks.com.tr/kurumsal/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.zoominfo.com/c/redoks-mühendislik-bilgisayar-tic/426955505",
+    "https://www.sahaistanbul.org.tr/firma/redoks-muhendislik-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.sahaistanbul.org.tr/en/firma/redoks-muhendislik-ltd-sti",
+    "https://www.zoominfo.com/c/redoks-mühendislik-bilgisayar-tic/426955505",
+    "https://www.sahaistanbul.org.tr/firma/redoks-muhendislik-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.redoks.com.tr/",
+    "http://redoks.com.tr/en/corporate/",
+    "https://www.redoks.com.tr/kurumsal/",
+    "https://www.redoks.com.tr/iletisim/",
+    "https://www.redoks.com.tr/hizmetlerimiz/",
+    "https://www.maktekfuari.com/en/product-detail/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti",
+    "https://www.redoks.com.tr/sektorler/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/CDW",
+    "https://maps.google.com/",
+    "https://images.google.com/",
+    "https://dor.wa.gov/businesses",
+    "https://wa.me/",
+    "https://translate.google.com/",
+    "https://partners.databricks.com/s/login?ec=302&startURL=/s/",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/narumi/n/ne938182aae5b",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/nakura__/n/n0ad68bc081ee",
+    "https://note.com/cgbeginner/n/n5856d402f125",
+    "https://note.com/draft_candidate/n/n3f745f0d4543",
+    "https://note.com/reading_monkey/n/n0dac1aa682b2",
+    "https://note.com/social_explorer/n/n7abe50fb1883"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.",
+   "results": [
+    "https://jf.x.com/images/media-preview/2097868316526198994",
+    "https://x.com/havid91316/status/2106145314491248667",
+    "https://x.com/Redokseng",
+    "https://x.com/hashtag/madentek?f=live"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 4
+  },
+  {
+   "query": "site:linkedin.com REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/redoks-engineering-ltd.",
+    "https://tr.linkedin.com/company/redokslab",
+    "https://www.linkedin.com/company/fasamak-mühendi̇sli̇k-maki̇na-kalip-san-ti̇c-ltd-şti̇",
+    "https://www.linkedin.com/company/erezkalipmaki̇namühendi̇sli̇koto.sanveti̇c.ltdşti̇",
+    "https://ba.linkedin.com/company/ermaks-mühendi̇sli̇k",
+    "https://in.linkedin.com/company/hidromes-m-hendislik-mak-otom-imal-san-ve-tic-ltd-ti-",
+    "https://fr.linkedin.com/company/emka-proje-enj-müh-elk-i̇nş-mak-bi̇lg-san-ve-ti̇c-ltd-şti̇"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/redoksmuhendislik/",
+    "https://www.facebook.com/redokslab/",
+    "https://www.facebook.com/redoksmuhendislik/posts/maktek-izmir-fuarı-yarın-başlıyor-4-gün-sürecek-fuarda-salon-b-234c-numaralı-sta/1944375255828591/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/fanarma.makina.kalip/",
+    "https://www.facebook.com/isikoglu.group/",
+    "https://www.facebook.com/people/EREZ-KALIP-MAKİNA-MÜHENDİSLİK-OTOMOTİV-SANAYİ-TİC-LTD-ŞT/100063656342903/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

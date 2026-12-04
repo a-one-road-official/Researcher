@@ -1,4 +1,4 @@
-# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・4335社）
+# 旧営業リスト全社 採用・広告・現場研修のサービス×製造業の実績×日本の担い手×再販条件（事実のみ・4398社）
 
 ## 1000Kelvin
 - 公式URL：https://www.1000kelvin.com（given）
@@ -65651,18 +65651,18 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 
 ## DİRİNLER MAKİNA SAN.VE TİCARET A.Ş.
 - 公式URL：https://www.dirinler.com.tr/（given）
-- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 採用・広告の製品：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
-- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索12回）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部19頁・検索12回）
 
 ## E2M Solutions
 - 公式URL：https://www.e2msolutions.com（given）
@@ -68602,6 +68602,68 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索12回）
+
+## EUROCARBON
+- 公式URL：https://eurocarbon.com/（search:yahoo_jp:EUROCARBON）
+- 採用・広告の製品：
+  - 「Production & Manufacturing」（https://eurocarbon.com/・1回目）
+  - 「From braids and woven tapes to overbraided preforms , we deliver reliable, high-performance reinforcements for your composite applications.」（https://eurocarbon.com/・1回目）
+  - 「Browse our standard product programmes and get immediate availability.」（https://eurocarbon.com/・1回目）
+  - 「Go to our standard programmes」（https://eurocarbon.com/・1回目）
+  - 「Eurocarbon is a producer of braided and woven reinforcements, primarily used in the composites industry. These braids and woven tapes are made from high-performance reinforcement fibers such as: glass, aramid, carbon, and thermoplastics.」（https://eurocarbon.com/・1回目）
+  - 「Quick and professional service. They are thinking in Solutions」（https://eurocarbon.com/・1回目）
+  - 「They provide the correct product advise for my application」（https://eurocarbon.com/・1回目）
+  - 「Check Out Our Standard Programs Below」（https://eurocarbon.com/・1回目）
+  - 「Our braiding consultancy offers a complete range of standard programs designed to cover the majority of customer needs. These programs are available directly from stock and can be shipped immediately, ensuring minimal lead times. For tailor-made reinforcement solutions, please refer to the “minimum requirements” section for braided and woven constructions.」（https://eurocarbon.com/・1回目）
+  - 「Our sister company Eurobraider is specialised in the series production of overbraided preforms. All production is carried out on Eurocarbon-designed equipment and supported by highly automated processes, ensuring consistent, high-quality results.」（https://eurocarbon.com/・1回目）
+  - 「Overbraiding can be the ideal way to outsource your preforming activities, offering repeatability, efficiency and cost-effective manufacturing. Discover what overbraiding can do for your products in our dedicated」（https://eurocarbon.com/・1回目）
+  - 「tailored to your specific application, our braiding consultancy is here to support you with decades of expertise and innovation in composite braiding. Explore our programs, consult our team and discover how our high-performance braided and woven products can enhance your next composite project.」（https://eurocarbon.com/・1回目）
+- 製造業の実績：
+  - 「Production & Manufacturing」（https://eurocarbon.com/・1回目）
+  - 「Overbraiding can be the ideal way to outsource your preforming activities, offering repeatability, efficiency and cost-effective manufacturing. Discover what overbraiding can do for your products in our dedicated」（https://eurocarbon.com/・1回目）
+  - 「Production & Manufacturing」（https://eurocarbon.com/about/・1回目）
+  - 「Production & Manufacturing – Braids, Woven Tapes & Overbraided Preforms | EurocarbonProduction & Manufacturing - Eurocarbon B.V.」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「Production & Manufacturing」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「Industrial production of advanced fibre reinforcements and braided preforms」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「Eurocarbon provides industrial-scale」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「production and manufacturing」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「Our manufacturing capabilities cover」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「, supporting customers across defence, aerospace, automotive and industrial markets.」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「Our Manufacturing Capabilities」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「2. Overbraided Preform Manufacturing」（https://eurocarbon.com/production-manufacturing/・1回目）
+- 再販・ホワイトラベル：
+  - 「Reliable long-term supply for OEM programmes」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「We collaborate closely with OEMs, Tier-1 suppliers, universities, and research institutes to develop new reinforcement concepts—including multi-layered braid architectures, hybrid fibre systems, and advanced woven tapes with enhanced drape behaviour.」（https://compositesnl.nl/en/members/eurocarbon-bv/・3回目）
+- 規模・親会社：
+  - 「Our sister company Eurobraider is specialised in the series production of overbraided preforms. All production is carried out on Eurocarbon-designed equipment and supported by highly automated processes, ensuring consistent, high-quality results.」（https://eurocarbon.com/・1回目）
+  - 「If the chemistry is right, we sell turn key overbraiding solutions for our customers. The biggest example is the 288/192 carrier overbraider delivered turn-key to National Compostes Centre NCC in Bristol.」（https://eurocarbon.com/about/・1回目）
+  - 「Technical woven tapes and narrow fabrics」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「Narrow woven tapes in various widths」（https://eurocarbon.com/production-manufacturing/・1回目）
+  - 「Same weight, finer braid: why more carriers make the difference」（https://eurocarbon.com/composite-reinforcement/case-studies/・1回目）
+  - 「The same areal weight can be reached on braiding machines with a different number of carriers. A small machine uses thicker bundles and has fewer crossings. A large machine spreads the same fibre over more carriers, thinner bundles and many more crossings. The result is a finer, more stable and more uniform braid.」（https://eurocarbon.com/composite-reinforcement/case-studies/・1回目）
+  - 「See the calculations behind 346 g/m² on 48, 96 and 192 carriers.」（https://eurocarbon.com/composite-reinforcement/case-studies/・1回目）
+  - 「High-carrier overbraiders (up to 288-carriers)」（https://compositesnl.nl/en/members/eurocarbon-bv/・3回目）
+  - 「In 2023, Verbio acquired the rights to carbon credits from an oilfield in」（https://www.dw.com/en/how-a-chinese-firm-ran-a-billion-euro-carbon-credit-scam/a-71010148・3回目）
+  - 「A risk-free deal, Schreiber thought. Except that, it turned out to be too good to be true. Today, Schreiber is convinced that the project his company paid for was part of a billion-euro fraud.」（https://www.dw.com/en/how-a-chinese-firm-ran-a-billion-euro-carbon-credit-scam/a-71010148・3回目）
+  - 「"We have three employees who deal with these projects," Dirk Messner, the agency's president, told us. He said those employees don't have the capacity to review all the projects.」（https://www.dw.com/en/how-a-chinese-firm-ran-a-billion-euro-carbon-credit-scam/a-71010148・3回目）
+  - 「Müller-BBM Cert said it was sure that "no criminal offense has been committed by employees of our company."」（https://www.dw.com/en/how-a-chinese-firm-ran-a-billion-euro-carbon-credit-scam/a-71010148・3回目）
+- 連絡先：
+  - 「Contact us to discuss your production requirements.」（https://eurocarbon.com/production-manufacturing/・1回目）
+- 検索結果の抜粋：
+  - 「Eurocarbon B.V.: Advanced Braiding and Weaving Company — Eurocarbon B.V.: Advanced Braiding and Weaving Company Eurocarbon B.V. https://eurocarbon.com」（https://eurocarbon.com/・3回目）
+  - 「About Eurocarbon — About Eurocarbon Eurocarbon B.V. https://eurocarbon.com > about」（https://eurocarbon.com/about/・3回目）
+  - 「Eurocarbon BV - CompositesNL — Eurocarbon BV - CompositesNL CompositesNL https://compositesnl.nl > eurocarbon-bv」（https://compositesnl.nl/en/members/eurocarbon-bv/・3回目）
+  - 「Eurocarbon B.V. - LinkedIn — Eurocarbon B.V. - LinkedIn LinkedIn https://www.linkedin.com > company」（https://www.linkedin.com/company/eurocarbon-b.v./・3回目）
+  - 「Eurocarbon BV - Carbon Fibre - Braiding - Weaving - Preform — Eurocarbon BV - Carbon Fibre - Braiding - Weaving - Preform Knowde https://www.knowde.com > stores > e...」（https://www.knowde.com/stores/eurocarbon-bv・3回目）
+  - 「Case studies - Eurocarbon B.V. — Case studies - Eurocarbon B.V. Eurocarbon B.V. https://eurocarbon.com > case-studies」（https://eurocarbon.com/composite-reinforcement/case-studies/・3回目）
+  - 「How a Chinese firm ran a billion- euro carbon credit scam — How a Chinese firm ran a billion- euro carbon credit scam DW.com https://www.dw.com > how-a-chinese...」（https://www.dw.com/en/how-a-chinese-firm-ran-a-billion-euro-carbon-credit-scam/a-71010148・3回目）
+- 創業年度：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索13回）
+- 株主：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索13回）
+- 料金：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部24頁・検索13回）
 
 ## EUROSERVO MOTOR TAMİR HİZMETLERİ SAN VE TİC. A.Ş.
 - 公式URL：https://euroservo.com.tr/（given）
@@ -77150,6 +77212,21 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部24頁・検索12回）
 
+## FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ.
+- 公式URL：https://www.flio.com.tr/tr/（given）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
+
 ## FMB MASCHINENBAUGESELLSCHAFT GMBH UND CO.KG
 - 公式URL：https://www.northdata.com/FMB+Maschinenbaugesellschaft+mbH+%26+Co.+KG,+Faulbach/HRA_3185（given）
 - 採用・広告の製品：
@@ -77462,6 +77539,22 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 
+## FORM TEKNİK HIRD.SAN. VE TİC.LTD.ŞTİ.
+- 公式URL：https://form-teknik.com/（given）
+- 規模・親会社：
+  - 「Deneyimli teknik elemanlarımız ile müşterilerimizin üretim zamanını verimli hale getirmek yeni üretim metotlarını paylaşarak maliyet tasarrufu sağlamak ana hedefimizdir」（https://form-teknik.com/・1回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+
 ## FOSHAN HUIBAISHENG LASER TECHNOLOGY CO. LTD.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -77481,6 +77574,89 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）
+
+## FOTHERGILL
+- 公式URL：https://mr-fothergills.co.uk/（search:yahoo_jp:FOTHERGILL）
+- 採用・広告の製品：
+  - 「Veg Seeds To Sow In Spring」（https://mr-fothergills.co.uk/・1回目）
+  - 「Spring Harvesting Veg」（https://mr-fothergills.co.uk/・1回目）
+  - 「Spring Planting Onion, Shallots & Garlic」（https://mr-fothergills.co.uk/・1回目）
+  - 「Spring Planting Flower Bulbs」（https://mr-fothergills.co.uk/・1回目）
+  - 「Flower Seeds To Sow In Spring」（https://mr-fothergills.co.uk/・1回目）
+  - 「Protection & Pest Control」（https://mr-fothergills.co.uk/・1回目）
+  - 「Shop all Protection & Pest Control」（https://mr-fothergills.co.uk/・1回目）
+  - 「Propagators and Heat Mats」（https://mr-fothergills.co.uk/・1回目）
+  - 「Protecting Daffodils From Pests」（https://mr-fothergills.co.uk/・1回目）
+  - 「What To Do With Spring Bulbs After Flowering」（https://mr-fothergills.co.uk/・1回目）
+  - 「Get Ahead For Your Best Spring Yet」（https://mr-fothergills.co.uk/・1回目）
+  - 「Saving Over £3 vs Individual Prices」（https://mr-fothergills.co.uk/・1回目）
+- 製造業の実績：
+  - 「Fothergill's | Fothergill's Seeds, Plants and Garden equipment」（https://mr-fothergills.co.uk/・1回目）
+  - 「Trending Plants This Autumn」（https://mr-fothergills.co.uk/・1回目）
+  - 「Pepper (Sweet & Hot) Plants」（https://mr-fothergills.co.uk/・1回目）
+  - 「Spring Planting Onion, Shallots & Garlic」（https://mr-fothergills.co.uk/・1回目）
+  - 「Autumn Planting Onion, Shallots & Garlic」（https://mr-fothergills.co.uk/・1回目）
+  - 「Autumn Planting Onions」（https://mr-fothergills.co.uk/・1回目）
+  - 「Autumn Planting Shallots」（https://mr-fothergills.co.uk/・1回目）
+  - 「Autumn Planting Garlic」（https://mr-fothergills.co.uk/・1回目）
+  - 「Trending Flower Plants」（https://mr-fothergills.co.uk/・1回目）
+  - 「Companion Planting Flower Seeds」（https://mr-fothergills.co.uk/・1回目）
+  - 「Hanging Basket & Container Plants」（https://mr-fothergills.co.uk/・1回目）
+  - 「Perennial Flower Plants」（https://mr-fothergills.co.uk/・1回目）
+- 再販・ホワイトラベル：
+  - 「53/20 Phoemsin45, Phoemsin Road Saimai」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+- 日本の担い手：
+  - 「販売代理店ネットワーク | X Shift Gearboxes」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「Subaru 製品の主要販売代理店（アメリカ）」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「Subaru 製品の主要販売代理店（英国）」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「XSHIFT 独占販売代理店（アラブ首長国連邦、ヨルダン、オマーン、レバノン、エジプト、サウジアラビア、クウェート、バーレーン、イラク、パレスチナ）」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「X SHIFT 販売代理店（ベルギー、オランダ）」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「XSHIFT 主要販売代理店（フィンランド）」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「Racing Passion Links Japan」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「102-0084 Tokyo」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「Toyota GR Yaris/Corolla 販売代理店（パラグアイ、ブラジル、アルゼンチン）」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「X SHIFT 販売代理店（オランダ、ベルギー）」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「PORCHER INDUSTRIES JAPAN K.K.」（https://www.porcher-ind.com/en/group/worldwide-presence/fothergill・3回目）
+  - 「Japanese Tokyo Cross F1 Turnip Seeds | Mr Fothergill's Seeds NZ」（https://www.mrfothergills.co.nz/products/turnip-japanese-tokyo-cross?srsltid=AY6E961frVooB36kc3AspcvlJGFQs7wYa5apZuvufCwcnkAzptx16o1-・3回目）
+- 規模・親会社：
+  - 「Potato Arran Pilot (First Early Seed Potato)」（https://mr-fothergills.co.uk/・1回目）
+  - 「We take great pride in our selection of seeds and plants, so if any plants arrive in poor condition or if you have seed that suffers from poor germination, we will happily arrange a replacement or refund.」（https://mr-fothergills.co.uk/pages/about-us・1回目）
+  - 「Rio Pinto, Jarrio」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「Roller conveyors are versatile and relatively low cost so they make up the main part of many unit load conveyor systems. They can be either free running relying on gravity to move the load or powered where the rollers provide the motive force.」（https://www.amber-industries.ltd.uk/amber-install-overhead-solution-for-moving-rubber・3回目）
+  - 「As part of its ongoing programme of investment and continuous improvement, Fothergill Polycom relocated to new premises a short distance from its previous site. This maintained a convenient location for its workforce while retaining access to the Greater Manchester road network.」（https://www.amber-industries.ltd.uk/amber-install-overhead-solution-for-moving-rubber・3回目）
+  - 「using standard conveyor components, including straight track sections, curves and chain. A specially designed supporting frame carried a bucket positioned beneath the mixer to receive the rubber.」（https://www.amber-industries.ltd.uk/amber-install-overhead-solution-for-moving-rubber・3回目）
+  - 「for challenging industrial applications where conventional conveyor arrangements may be unsuitable.」（https://www.amber-industries.ltd.uk/amber-install-overhead-solution-for-moving-rubber・3回目）
+- 連絡先：
+  - 「info@xshiftgearboxes.com」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@gpperformance.eu」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@rolandalsop.co.uk」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「sales@tensaituning.com」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@alldrivesubaroo.com.au」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「sales@amplauto.com.au」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@fourstrokeperformance.be」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@azeperformance.com」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@fourstarmotorsport.com」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「sales@ubergarage.com.sg」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@sportcompeticion.com」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+  - 「info@yellow-speed.com」（https://www.xshiftgearboxes.com/ja/dealers-network・3回目）
+- 検索結果の抜粋：
+  - 「Easton Fothergill (@eastonfothergillfish ) 昨年度バスマスター ... — Easton Fothergill (@eastonfothergillfish ) 昨年度バスマスター ... Instagram https://www.instagram.com > reel」（https://www.instagram.com/reel/DHnYElPJ2gX/・3回目）
+  - 「FOTHERGILL - Porcher Industries — FOTHERGILL - Porcher Industries Porcher Industries https://www.porcher-ind.com > group」（https://www.porcher-ind.com/en/group/worldwide-presence/fothergill・3回目）
+  - 「Japanese Tokyo Cross F1 Turnip Seeds — Japanese Tokyo Cross F1 Turnip Seeds Mr Fothergill's Seeds NZ https://www.mrfothergills.co.nz > tur...」（https://www.mrfothergills.co.nz/products/turnip-japanese-tokyo-cross?srsltid=AY6E961frVooB36kc3AspcvlJGFQs7wYa5apZuvufCwcnkAzptx16o1-・3回目）
+  - 「Fothergill Engineered Fabrics Ltd - LinkedIn — Fothergill Engineered Fabrics Ltd - LinkedIn LinkedIn https://uk.linkedin.com > company」（https://uk.linkedin.com/company/fothergill-engineered-fabrics-limited・3回目）
+  - 「THE ROGER FOTHERGILL LIFE STORY - YouTube — THE ROGER FOTHERGILL LIFE STORY - YouTube YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=igEoV5dQb7w・3回目）
+  - 「Alastair Fothergill : "Our Planet is stronger than any series I've ... — Alastair Fothergill : "Our Planet is stronger than any series I've ... Wanderlust Travel Magazine https://www.wanderlustmagazine.com > ...」（https://www.wanderlustmagazine.com/inspiration/alastair-fothergill-our-planet-interview/・3回目）
+  - 「Fothergill Polycom - Conveyor System - Amber Industries — Fothergill Polycom - Conveyor System - Amber Industries Amber Industries https://www.amber-industries.ltd.uk > ...」（https://www.amber-industries.ltd.uk/amber-install-overhead-solution-for-moving-rubber・3回目）
+  - 「Fothergill Coated Fabrics | LinkedIn — Fothergill Coated Fabrics | LinkedIn LinkedIn https://uk.linkedin.com > company」（https://uk.linkedin.com/company/fothergill-coated-fabrics-limited・3回目）
+  - 「Mr Fothergill's Seeds - FRP Advisory — Mr Fothergill's Seeds - FRP Advisory FRP Advisory https://www.frpadvisory.com > deals」（https://www.frpadvisory.com/what-we-do/corporate-finance/deals/mr-fothergills-seeds/・3回目）
+  - 「Mr. Fothergill's Seeds 2026 Company Profile - PitchBook — Mr. Fothergill's Seeds 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company」（https://pitchbook.com/profiles/company/97298-11・3回目）
+  - 「Mr Fothergill's Seeds - Overview, News & Similar companies — Mr Fothergill's Seeds - Overview, News & Similar companies ZoomInfo https://www.zoominfo.com > mr-foth...」（https://www.zoominfo.com/c/mr-fothergills-seeds-pty-ltd/50152710・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部37頁・検索13回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部37頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部37頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部37頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部37頁・検索13回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部37頁・検索13回）
 
 ## FRANCE ADDITIVE - FILIERE IMPRESSION 3D
 - 公式URL：https://www.franceadditive.tech（given）
@@ -86723,6 +86899,59 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
+## GDS Präzisionszerspanungs GmbH
+- 公式URL：https://gds-germany.com/（search:ddgs:bing:GDS Präzisionszerspanungs GmbH）
+- 採用・広告の製品：
+  - 「Klicken Sie hier um mehr zu erfahren und den Precision Liner zu buchen」（https://gds-germany.com/・1回目）
+  - 「GDS Präzisionszerspanungs GmbH gehört zu den professionellen Anbietern von Produkten rund um Werkzeugschleifmaschinen.」（https://gds-germany.com/・1回目）
+  - 「Produktbroschüre herunterladen」（https://gds-germany.com/・1回目）
+  - 「Vollautomatisch und präzise」（https://gds-germany.com/・1回目）
+  - 「Innovative Schneidkantenpräparation」（https://gds-germany.com/・1回目）
+  - 「Das letzte Quäntchen einer präzisen Fertigung」（https://gds-germany.com/・1回目）
+  - 「Fischer Präzisionswerkzeug-Maschinen GmbH & Co. KG」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「GDS Präzisionszerspanungs GmbH」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「arnold@awm-precision.com」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「AWM Precision GmbH,」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「Province, China 215316」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「Province, China」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+- 日本の担い手：
+  - 「INFO-JAPAN@VOLLMER-GROUP.COM」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「Saitama-Ken, Japan」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+- 規模・親会社：
+  - 「ANCA (UK) Ltd 2 Eastwood Business Village, Harry Weston Road, CV3 2UB Coventry, UK」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「In this company's full profile: revenue estimate, multi-year financial figures, representation rules, LEI, and 2 more. A free account opens 20 full profiles to start with and 5 every month.」（https://app.implisense.com/en/companies/gds-praezisionszerspanungs-gmbh-ofterdingen--DE2IBWXZEN78・3回目）
+  - 「Revenue, result, equity and the multi-year history are in the full profile.」（https://app.implisense.com/en/companies/gds-praezisionszerspanungs-gmbh-ofterdingen--DE2IBWXZEN78・3回目）
+  - 「A revenue estimate is on file for this company, in the full profile.」（https://app.implisense.com/en/companies/gds-praezisionszerspanungs-gmbh-ofterdingen--DE2IBWXZEN78・3回目）
+  - 「Revenue, result and equity across every available year」（https://app.implisense.com/en/companies/gds-praezisionszerspanungs-gmbh-ofterdingen--DE2IBWXZEN78・3回目）
+- 連絡先：
+  - 「info@balletshofer.com」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「info@planb4u.com」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「info@szerszamtechnika.hu」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「info@deltalegen.co.il」（https://gds-germany.com/kontakt/handelspartner/・1回目）
+  - 「AI-powered research for publicly available contacts: name, role, phone, email, LinkedIn.」（https://app.implisense.com/en/companies/gds-praezisionszerspanungs-gmbh-ofterdingen--DE2IBWXZEN78・3回目）
+  - 「The tasks work without an account; the assistant then sees only the public information. With a free account you connect Implisense directly to Claude or ChatGPT, and it also gets e-mail, VAT ID and financials. 100 Implicents to start.」（https://app.implisense.com/en/companies/gds-praezisionszerspanungs-gmbh-ofterdingen--DE2IBWXZEN78・3回目）
+- 検索結果の抜粋：
+  - 「Home - GDS Präzisionszerspanungs GmbH — Perfection in detail GDS Präzisionszerspanungs GmbH is one of the leading suppliers of tool grinding products.」（https://gds-germany.com/en/・3回目）
+  - 「GDS Präzisionszerspanungs GmbH — Perfektion im Detail GDS Präzisionszerspanungs GmbH gehört zu den professionellen Anbietern von Produkten rund um Werkzeugschleifmaschinen.」（https://gds-germany.com/・3回目）
+  - 「GDS Praezisionszerspanungs GmbH - Company Profile and NewsGDS Präzisionszerspanungs GmbH - LinkedIn 日本GDS ItaliaGDS-Präzisionszerspanungs GmbH / TECMA 2025GDS Präzisionszerspanungs 2026 Company Profile: Valuation ... — Sep 1, 1998 · GDS Praezisionszerspanungs GmbH manufactures precision components for tool grinding machines. The Company produces grinding wheel adapters and accessories, balancing a」（https://www.bloomberg.com/profile/company/0157530D:GR・3回目）
+  - 「GDS Präzisionszerspanungs GmbH - LinkedIn 日本 — GDS Präzisionszerspanungs GmbH | LinkedInのフォロワー数1,227人。Grinding deserves solutions | GDS Präzisionszerspanungs GmbH gehört zu den professionellen Anbietern von Produkten rund um Werkzeugschleifmaschinen.」（https://jp.linkedin.com/company/gds-präzisionszerspanungs-gmbh/・3回目）
+  - 「GDS Italia — GDS Präzisionszerspanungs GmbH Endelbergstraße 8 72131 Ofterdingen +49 (0) 74 73 / 70 20 0 info@gds-germany.com Quicklinks Products Catalogs Company Videos News Contact Trading partners Products GDS Grinding wheel adapter GDS SHARK GDS µGrind booster GDS VIPER GDS ALLIGATOR GDS COBRA GDS xGrind GDS High precision collets FIRETIGER tool ...」（https://gds-italia.com/・3回目）
+  - 「Handelspartner - GDS Präzisionszerspanungs GmbH — location_on Fischer Präzisionswerkzeug-Maschinen GmbH & Co. KG Burghaldenstraße 2 71065 Sindelfingen」（https://gds-germany.com/kontakt/handelspartner/・3回目）
+  - 「GDS Präzisionszerspanungs GmbH — GDS Präzisionszerspanungs GmbH Endelbergstraße 8 72131 Ofterdingen +49 (0) 74 73 / 70 20 0 info@gds-germany.com Quicklinks Produkte Kataloge Unternehmen Videos Aktuelles Kontakt Handelspartner Produkte GDS Schleifscheibenaufnahmen GDS SHARK GDS µGrind booster GDS VIPER GDS ALLIGATOR GDS COBRA GDS xGrind GDS Hochpräzisionsspannzangen ...」（https://gds-germany.com/・3回目）
+  - 「GDS Praezisionszerspanungs GmbH - Company Profile and NewsGDS Präzisionszerspanungs GmbH - LinkedInGDS ItaliaPhilosophy - GDS Präzisionszerspanungs GmbHHome - GDS Präzisionszerspanung — Sep 1, 1998 · GDS Praezisionszerspanungs GmbH manufactures precision components for tool grinding machines. The Company produces grinding wheel adapters and accessories, balancing and dressing components, and ... G」（https://www.bloomberg.com/profile/company/0157530D:GR・3回目）
+  - 「GDS Präzisionszerspanungs GmbH - LinkedIn — GDS Präzisionszerspanungs GmbH | 1,307 followers on LinkedIn. Grinding deserves solutions | GDS Präzisionszerspanungs GmbH gehört zu den professionellen Anbietern von Produkten rund um ...」（https://www.linkedin.com/company/gds-präzisionszerspanungs-gmbh・3回目）
+  - 「GDS Italia — Perfection in detail GDS Präzisionszerspanungs GmbH is one of the leading suppliers of tool grinding products.」（https://gds-italia.com/・3回目）
+  - 「GDS Präzisionszerspanungs 2026 Company Profile: Valuation ...GDS Präzisionszerspanungs GmbH - ImplisenseHistory - GDS Präzisionszerspanungs GmbHGDS Präzisionszerspanungs Stock Price, Funding, Valuation ...GDS Präzisionszerspanungs - Products, Competitors, Financials ...Home - GDS Präzisionszerspanungs GmbHGDS Praezisionszerspanungs GmbH - Company Profile and News — Information on valuation, fundin」（https://pitchbook.com/profiles/company/432469-90・3回目）
+  - 「GDS Präzisionszerspanungs GmbH - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements. The last published balance sheet total of the GDS Präzisionszerspanungs GmbH is 2023 at 6 M €. The difference compared to the previous year is -11.2%. See all 6 entries」（https://implisense.com/en/companies/gds-praezisionszerspanungs-gmbh-ofterdingen-DE2IBWXZEN78・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部21頁・検索13回）
+
 ## GEFERTEC GmbH
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 採用・広告の製品：
@@ -87051,6 +87280,77 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索20回）
 
+## GEORG SAHM
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「From Reactive to Proactive: How Georg Sahm GmbH & Co. KG Transformed Service into a Strategic Growth Engine with Si2 Group - Si2 Group」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Components and Product Manufacturers」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「From Reactive to Proactive: How Georg Sahm GmbH & Co. KG Transformed Service into a Strategic Growth Engine with Si2 Group」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「April 9, 2026」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Precision Winding at the Heart of Customer Success」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Its winding technologies operate at extremely high speeds and process advanced materials such as silver-coated threads used in banknotes and carbon fibre strands used in protective equipment and technical textiles. In these applications, uptime is not simply a performance metric — it is a critical success factor for SAHM’s customers.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「If the process runs too fast, yarns may tear. If it runs too slowly, thread quality may suffer. In both cases, customer productivity and profitability are directly affected. Moreover, high-speed production environments pose potential safety risks if failures occur, making preventive maintenance and process stability essential.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「This case study is Georg Sahm service transformation story so far and provides four perspectives:」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Customers called when there was a problem」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Complex service problems escalated to experts in German Technical Centre.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Revenue from service was unpredictable」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Service propositions were not standardised」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+- 製造業の実績：
+  - 「Components and Product Manufacturers」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Industrial and Technical Services」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「This case study is Georg Sahm service transformation story so far and provides four perspectives:」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「– Technicians knew exactly what was included.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「He was trusted by customers.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Field technicians were not turned into salespeople. Instead, they remained trusted advisors — identifying opportunities and feeding them into the sales process.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Here, Si2 provided targeted sparring and coaching, drawing on years of experience in service sales across industrial organisations. The focus was pragmatic:」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「If technicians were to act as trusted advisors rather than emergency responders, they needed to:」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「SAHM’s transformation demonstrates that even mid-sized industrial companies can:」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Benchmarking Industrial Services: A Methodology Outline」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Deep Dive into the industrial service business.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Be used by other groups such as engineering to improve and enhance product quality.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+- 日本の担い手：
+  - 「米国サウスカロライナと中国・広州にあるサービスオフィス、および専門代理店の世界的なネットワークにより迅速な対応を可能にしています」（https://www.itcmt.co.jp/products/2022/03/sahm.html・3回目）
+  - 「現ユニプラス株式会社の前身である中部機械商事を資本金100万円にて設立」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「株式会社中部化学機械製作所と販売に関する業務提携を行う」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「株式会社中部化学機械製作所との販売に関する業務提携を円満解消」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「ユニチカ株式会社の技術および指導(技術提供)を受けて、編網機に供給しうるナイロン原糸製造装置を開発」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「日綿実業株式会社が、ユニチカ株式会社および当社との三社契約に基づき、ナイロンモノフィラメント製造装置の輸出を行う」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「関連会社としてユニプラス株式会社を資本金500万円にて設立」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「当社設計のポリエステル原糸製造装置を開発、関連会社のユニプラス株式会社にて、原糸製造を開始する」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「中部機械商事株式会社をユニプラス株式会社に、関連会社のユニプラス株式会社をユニプラス滋賀株式会社に改名」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「丸紅株式会社とソ連技術機械輸入公団および当社との三社契約に基づき、ナイロンモノフィラメントのプラント輸出を行う」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「中国瀋陽にて日本軽工業展覧会に当社機械を出品し好評を博す」（https://www.uniplas.co.jp/about/history.html・3回目）
+  - 「東京インキ株式会社とマヤプラスチックおよび当社との三社共同で、シンガポールにカラーマスターバッチプラントを設立」（https://www.uniplas.co.jp/about/history.html・3回目）
+- 規模・親会社：
+  - 「Georg Sahm GmbH & Co. KG, part of the €450 million Starlinger Group, is a global specialist in the design and development of winding technology for high performance fibers, carbon fibers and slit film tapes for the converting industry. With around 200 employees, SAHM serves demanding industries where quality, speed and reliability are non-negotiable.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Revenue from service was unpredictable」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Opportunities for recurring revenue were largely untapped」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Create recurring revenue streams」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Here, Si2 provided targeted sparring and coaching, drawing on years of experience in service sales across industrial organisations. The focus was pragmatic:」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Greater revenue visibility」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「3. The Results: From Zero to Recurring Revenue」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「€200,000 of additional recurring revenue generated」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Recurring revenue improved financial predictability. Proactive maintenance strengthened customer relationships. Field service scheduling became more stable.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Beyond Revenue: Organisational Impact」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「The measurable financial outcomes tell only part of the story.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「SLA packages included defined spare parts components, strengthening aftermarket revenue streams.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+- 検索結果の抜粋：
+  - 「Georg Sahm GmbH & Co. KG | LinkedIn — After ITMA ASIA, I'll be heading to Japan, where Georg Sahm GmbH & Co. KG will be represented at IPF at the booth of our local partner Itochu Machine Technos. I'm looking forward to meeting...」（https://jp.linkedin.com/company/georg-sahm-gmbh-&-co-kg・3回目）
+  - 「Georg Sahm（SAHM Winding Solutions）｜出展展示会・製品情報｜BizEx... — 高性能繊維・炭素繊維・フィルムテープ向けの巻取機TWINSTAR IIやSAHM 411XE、ボビンの自動搬送システム、デジタルのサービスプラットフォームを提供しており、糸やテープの巻取工程の改善を検討する来場者に向けた企業である。」（https://bizexpo.jp/companies/sahmwinder・3回目）
+  - 「From Reactive to Proactive: How Georg Sahm GmbH & Co. KG ... — Apr 9, 2026 · Through disciplined execution and partnership with Si2 Group, Georg Sahm GmbH & Co. KG has demonstrated how service can evolve from reactive necessity to strategic differentiator — and from cost centre to growth engine.」（https://www.si2-group.com/2026/04/09/from-reactive-to-proactive-how-georg-sahm-gmbh-co-kg-transformed-service-into-a-strategic-growth-engine-with-si2-group/・3回目）
+  - 「Fit for the Future – Take a step towards paperless ...SAHM Winding SolutionsFrom Reactive to Proactive: How Georg SAHM Turned Service ...Customer story SAHM - Franke GmbHFit für die Zukunft – Mit Connected Manufacturing in die ...SAHM Winding Solutions - STARLINGER - SAHM — Aug 18, 2023 · Our customer, Georg Sahm GmbH, wanted to best position themselves for a future of paperless manufacturing, so 」（https://www.youtube.com/watch?v=190YTR9CTtM・3回目）
+  - 「From Reactive to Proactive: How Georg SAHM Turned Service ... — Apr 9, 2026 · Working with Harald Wassermann from Si2 Group, SAHM set out to transform service into a proactive, structured business.」（https://www.linkedin.com/pulse/from-reactive-proactive-how-georg-sahm-turned-service-growth-vmwye?tl=en・3回目）
+  - 「SAHM - Crunchbase Company Profile & FundingSahm Consulting Revenue, Funding & ValuationSahm: Revenue, Profit, Employees & Net Worth | Helgi LibraryGeorg Sahm - Overview, News & Similar companies | ZoomInfo.comSAHM Company Profile - Office Locations, Competitors, Revenue ...SAHM Company Profile - Office Locations, Competitors, Revenue ... — SAHM is a winding solution company that offers fibers, car」（https://www.crunchbase.com/organization/sahm-aac0・3回目）
+  - 「Georg Sahm - Overview, News & Similar companies | ZoomInfo.com — Georg Sahm GmbH & Co. KG develops and manufactures precision winding machines and peripheral systems. Headquartered in Eschwege, Germany, the company was founded in 1945 and has been part of the Starlinger Gruppe since 2002.」（https://www.zoominfo.com/c/georg-sahm-gmbh--co/430032053・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部33頁・検索20回）
+
 ## GEO Nation Co. Ltd
 - 公式URL：特定できず（not_found）
 - 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
@@ -87065,6 +87365,21 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
+## GERARDİ
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索19回）
 
 ## GESKO CNC TAKIM TEZGAHLARI SANAYI VE TICARET LIMITED SIRKETI
 - 公式URL：特定できず（not_found）
@@ -87654,6 +87969,24 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索19回）
+
+## GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş.
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. - Maktek Konya — Founded in Istanbul in 2010, GNC CNC Makina Teknolojileri; successfully conducting the distribution business in Turkey of high speed and quality machine tools such as VICTOR Taichung, NAKAMURA-TOME, ROMI, VISION WIDE, VONGHLER and LICO. It advances successfully in this route which it has set sail to benefit to the industry and to create added valu」（https://maktekkonya.com/en/product-detail/brand/gnc-cnc-makina-teknolojileri-as・3回目）
+  - 「GNC CNC MAKİNA TEKNOLOJİLERİ A.Ş. - maktekfuari.com — Founded in Istanbul in 2010, GNC CNC Makina Teknolojileri successfully represents high-speed, high-quality machine tool brands that deliver high added value to production, including VICTOR Taichung, NAKAMURA-TOME, ROMI, VISION WIDE, ONA, VONGHLER, and LICO, in Turkey. With its advanced technological infrastructure and authorized service network」（https://www.maktekfuari.com/en/brand/gnc-cnc-makina-teknolojileri-as・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
 
 ## GNN CNC TAKIM TEZGAHLARI SAN. LTD. ŞTİ.
 - 公式URL：特定できず（not_found）
@@ -88339,6 +88672,51 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 
+## GRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「GRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Company Profile · Kim Üretir」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Demo dataset: company profiles are fictional and illustrate the product.」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「81th percentile in Metal Cutting & Precision Machining」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「99th percentile in Metal Cutting & Precision Machining」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Indices are computed from profile data and are not a quality rating.」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Each row is a process the company performs; columns show which materials are covered and the verification level of the evidence.」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Product families the company supplies, with Harmonized System codes for customs and sourcing.」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「No products registered yet.」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Profile updated within 12 months」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Rates the evidence published on this profile — not the quality of parts.」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Special-process approvals」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Approvals per special-process family」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+- 製造業の実績：
+  - 「Request a factory visit」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Similar manufacturers」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「· İvedik Organised Industrial Zone」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Manufacturer · since 1978」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Manufacturer · since 1987」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Industrial Automation & System Integration」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Our Key solution Partners operate in advanced industrial sectors such as General Manufacturing, Hydraulics, Tool Production, Aerospace, Medical, Automotive, and Defense.」（https://www.maktekfuari.com/en/brand/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「• Cutting Tool Manufacturing and Resharpening: ROLLOMATIC / STRAUSAK•Cylindrical External / Internal / Vertical / Centerless Grinding: DANOBAT」（https://www.maktekfuari.com/en/brand/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+- 検索結果の抜粋：
+  - 「GRINDTEC MAKINA SANAYI VE TICARET LIMITED SIRKETIİletişim - GrindtecGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Company ProfileGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Firma ProfiliGrindtec Makina Sanayi ve Ticaret Limited Şirketi — IstanbulGrindtec Makina Sanayi ve Ticaret Limited Şirketi — Find company research, competitor information, contact details & financial data for GRINDTEC MAKINA SANAYI VE TICARET 」（https://www.dnb.com/business-directory/company-profiles.grindtec_makina_sanayi_ve_ticaret_limited_sirketi.61260f18ed2aa06afd3f8a3e8ba16c71.html・3回目）
+  - 「İletişim - GrindtecGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Company ProfileGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Firma ProfiliGrindtec Makina Sanayi ve Ticaret Limited Şirketi — IstanbulGrindtec Makina Sanayi ve Ticaret Limited Şirketi — Grindtec Makina San. ve Tic. Ltd. Şti. Grindtec Makina San. ve Tic. Ltd. Şti. Adres: Küçükbakkalköy Mah. Şerif Ali Yolu Cad. Çetin Sok. No:15 Posta Kodu: 34750 Ataşehi」（https://grindtec.com.tr/iletisim/・3回目）
+  - 「GRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Company Profile — GRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ in İstanbul: verified machines, processes, materials and certificates.」（https://kimuretir.com/en/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「GRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Firma Profili — Oct 2, 2026 · GRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ (İstanbul): makine parkı, prosesler, malzemeler ve sertifikalar.」（https://kimuretir.com/tr/company/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「GRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ - maktekfuari.com — GRINDTEC was established in 2007, building upon extensive experience and expertise in the grinding sector gained in Switzerland since 1993. Our company delivers top-quality process applications and solutions by partnering with premier Swiss, German, and Spanish brands specializing in grinding technology.」（https://www.maktekfuari.com/en/brand/grindtec-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Satış Sonrası Destek - GrindtecGRINDTEC MAKINA SANAYI VE TICARET LIMITED SIRKETIGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Company ProfileGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ - maktekfuari.comGrindtec Makina San Ve Tic Ltd Sti | International Fairs ... — Satış Sonrası Destek Grindtec 2007 yılında kurulduğundan bu yana; artan makina talebi ve müşteri memnuniyetini göz önünde bulundurarak, onceki yıllarda m」（https://grindtec.com.tr/ssd/・3回目）
+  - 「GRINDTEC MAKINA SANAYI VE TICARET LIMITED SIRKETIGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Company ProfileGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ - maktekfuari.comGrindtec Makina San Ve Tic Ltd Sti | International Fairs ... — Find company research, competitor information, contact details & financial data for GRINDTEC MAKINA SANAYI VE TICARET LIMITED SIRKETI of Istanbul (Anatolia), Istanbul (Anatolia). Get t」（https://www.dnb.com/business-directory/company-profiles.grindtec_makina_sanayi_ve_ticaret_limited_sirketi.61260f18ed2aa06afd3f8a3e8ba16c71.html・3回目）
+  - 「GRINDTEC MAKINA SANAYI VE TICARET LIMITED SIRKETIGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Company ProfileAbout Us - GrindtecGrindtec Makina San Ve Tic Ltd Sti | International Fairs ...Grindtec Makina San Ve Tic Ltd Sti, - USD 13.1 Thousand ExportsGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ - maktekfuari.comGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Firma Profili — Find company research, competitor information, conta」（https://www.dnb.com/business-directory/company-profiles.grindtec_makina_sanayi_ve_ticaret_limited_sirketi.61260f18ed2aa06afd3f8a3e8ba16c71.html・3回目）
+  - 「About Us - GrindtecGrindtec Makina San Ve Tic Ltd Sti | International Fairs ...Grindtec Makina San Ve Tic Ltd Sti, - USD 13.1 Thousand ExportsGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ - maktekfuari.comGRİNDTEC MAKİNA SAN VE TİC LTD ŞTİ — Firma Profili — About Us GRINDTEC was established in 2007 as a result of the experience and knowledge gained in the field of grinding in Switzerland since 1993. Grindtec」（https://grindtec.com.tr/about-us/?lang=en・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## GSM
 - 公式URL：https://www.gsmarena.com/（search:ddgs:google:GSM）
 - 採用・広告の製品：
@@ -88801,6 +89179,70 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 所在地：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部20頁・検索12回）
 
+## GUARNIFLON
+- 公式URL：https://www.guarniflon.com/（search:ddgs:google:GUARNIFLON）
+- 採用・広告の製品：
+  - 「Esplora la nostra eccezionale selezione di prodotti in PTFE, dove l'innovazione」（https://www.guarniflon.com/it/・1回目）
+  - 「HPF - ETFE/FEP Film e nastri ad alte prestazioni」（https://www.guarniflon.com/it/・1回目）
+  - 「Scoprite la vasta gamma di soluzioni di alta qualità per le vostre esigenze」（https://www.guarniflon.com/it/・1回目）
+  - 「industriali proposta da Guarniflon® S.p.A.」（https://www.guarniflon.com/it/・1回目）
+  - 「L'intera gamma produttiva può essere processata con i seguenti materiali:」（https://www.guarniflon.com/it/・1回目）
+  - 「In aggiunta a questa gamma di prodotti, Guarniflon® è in grado di effettuare al suo interno il trattamento di Cementazione (defluorizzazione superficiale) per rendere il PTFE incollabile ad ogni superficie.」（https://www.guarniflon.com/it/・1回目）
+  - 「Scopri tutti i prodotti」（https://www.guarniflon.com/it/・1回目）
+  - 「Un’ampia gamma di tubi estrusi in PTFE per soddisfare le più diverse esigenze. Accanto alle produzioni in PTFE vergine, vengono proposti articoli in compound standard o speciali...」（https://www.guarniflon.com/it/・1回目）
+  - 「I Film ad Alte Prestazioni di Guarniflon sono prodotti in fluoropolimeri ottenuti per processi di sfogliatura e/o estrusione, sviluppati dall’ R&D di Guarniflon Spa....」（https://www.guarniflon.com/it/・1回目）
+  - 「Le sempre più specifiche esigenze nel settore delle tenute idrauliche, della trasmissione del moto, delle applicazioni nel settore della meccanica hanno creato i presupposti...」（https://www.guarniflon.com/it/・1回目）
+  - 「Lastre con superfici alveolate o lisce in PTFE vergine oppure della serie GNV in PTFE caricato con speciali fillers. Grazie alla particolare conformazione delle superfici, dette lastre si prestano per particolari applicazioni....」（https://www.guarniflon.com/it/・1回目）
+  - 「La soluzione ai problemi di tenuta Risultato diretto delle attività di Ricerca e Sviluppo di Guarniflon®, la Serie SC si presta ad impieghi nel settore delle guarnizioni...」（https://www.guarniflon.com/it/・1回目）
+- 製造業の実績：
+  - 「Area estrusione PTFE riservata per settore automotive」（https://www.guarniflon.com/it/・1回目）
+  - 「industriali proposta da Guarniflon® S.p.A.」（https://www.guarniflon.com/it/・1回目）
+  - 「Guarniflon is taking PTFE large-scale manufacturing to a new dimension.」（https://www.guarniflon.com/zh・3回目）
+  - 「Guarniflon is taking PTFE large-scale manufacturing to a new dimension.」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「IoT e integrazione industriale」（https://www.smeup.com/blog/case-study/guarniflon-processo-produttivo-distributivo/・3回目）
+  - 「Tra i principali mercati serviti dall’azienda si trovano: automotive, alimentare, telecomunicazioni, petrolchimici e farmaceutici.」（https://www.smeup.com/blog/case-study/guarniflon-processo-produttivo-distributivo/・3回目）
+  - 「Il management delle aziende del Gruppo Mazza è impegnato nella ridefinizione e ottimizzazione dei processi industriali. In particolare, nel corso del 2019 si è fortemente dedicato all’implementazione di connessioni logiche tra gli impianti di produzione e il sistema informativo, come previsto nel Piano Industria 4.0.」（https://www.smeup.com/blog/case-study/guarniflon-processo-produttivo-distributivo/・3回目）
+  - 「IoT e Integrazione Industriale」（https://www.smeup.com/blog/case-study/guarniflon-processo-produttivo-distributivo/・3回目）
+  - 「IOT E INTEGRAZIONE INDUSTRIALE」（https://www.smeup.com/blog/case-study/guarniflon-processo-produttivo-distributivo/・3回目）
+  - 「IoT e integrazione industriale」（https://www.smeup.com/blog/case-study/guarniflon-iisp-integrare-dati-di-fabbrica/・3回目）
+  - 「Industrial IoT smeup Platform」（https://www.smeup.com/blog/case-study/guarniflon-iisp-integrare-dati-di-fabbrica/・3回目）
+  - 「Europarts: ottimizzazione della logistica per un futuro all’avanguardia nell’automotive」（https://www.smeup.com/blog/case-study/guarniflon-iisp-integrare-dati-di-fabbrica/・3回目）
+- 日本の担い手：
+  - 「両社とも完成PTFE素材を供給するメーカーであり、樹脂原料メーカーや販売代理店のみの企業として掲載しているものではありません」（https://www.jushiplastic.com/ptfe-sheet-plate-manufacturers/・3回目）
+  - 「公開寸法は日本での即納在庫を意味しますか？」（https://www.jushiplastic.com/ptfe-sheet-plate-manufacturers/・3回目）
+  - 「生産可能寸法、メーカー在庫、国内代理店在庫は別です」（https://www.jushiplastic.com/ptfe-sheet-plate-manufacturers/・3回目）
+- 規模・親会社：
+  - 「We are proud to announce that two breathers from the AIRBR413 class, specifically AIRBR413-1 and AIRBR413-3, have been approved and listed in three key Boeing specifications: BAC5657, BAC5578 and BAC5317.」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「a) Processing is necessary to perform under a contract to which you are privy, or for the carrying out of any pre-contractual measures implemented at your request;」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「Provided no interest, right, or fundamental liberty on the part of Data Subject, and requiring the protection of any personal data, trumps the same.」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「Company carries out processing directly through parties within its own organisation, or in outsourcing.」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「a) Data Controller employees or associates duly authorised by the same to process data;」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「Vendor agrees to properly advise its own employees and associates with respect to such processing, including but not limited to by providing the instant policy to them, and by recording their signature in acknowledgement whereof.」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「Il sistema di connessione ai dati di campo è stato potenziato con l’introduzione di due tipologie di dashboard di consultazione.」（https://www.smeup.com/blog/case-study/guarniflon-iisp-integrare-dati-di-fabbrica/・3回目）
+  - 「L’utilizzo di una piattaforma di integrazione autonoma e indipendente, tanto dalle tecnologie presenti sul campo quanto dal software utilizzato per implementare le logiche applicative, permette di avere un repository di tutti i dati in arrivo dalla fisicità in un unico punto dal quale tutti possono attingere.」（https://www.smeup.com/blog/case-study/guarniflon-iisp-integrare-dati-di-fabbrica/・3回目）
+- 連絡先：
+  - 「To exercise your rights - and for more detailed information regarding the parties or categories of parties to whom data might be disclosed, or who might have access to the same as data processors or authorised persons - please contact Company’s Data Protection Officer and/or via email at privacy@guarniflon.com.」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+- 検索結果の抜粋：
+  - 「Guarniflon® — For the heaviest applications in the hydraulic field, motion control and mechanical field, Guarniflon® developed a new family of products, made by special PTFE compounds and devoted technologies...」（https://www.guarniflon.com/en/・3回目）
+  - 「GUARNIFLON SPA - LinkedIn 日本 — High Performance Films and Tapes from Guarniflon® are skived, melt/blow, extruded fluoropolymer and polyolefin technical films and tapes engineered by Guarniflon® R&D Department to allow the...」（https://jp.linkedin.com/company/guarniflon-spa・3回目）
+  - 「Guarniflon S.p.A. | Capitale Sociale Euro 10.000.000 I.V ... — Guarniflon is taking PTFE large-scale manufacturing to a new dimension. We are proud to announce a major new project aimed at expanding our capabilities in the moulding and sintering of large-diameter PTFE tubes, with diameters of up to 3 meters.」（https://www.guarniflon.cn/zh/・3回目）
+  - 「PTFEシート・板の主要メーカー比較｜ナフロン・Guarniflonの用途別選... — PTFEシート・板は、ニチアス「ナフロン」とGuarniflonの成形板を比較候補にし、純PTFEか充填材入りか、型押しかスカイブドか、素材公差と加工後の変形までそろえて選びます。 ガスケット、電気絶縁板、摺動部品では必要な性能が異なります。」（https://www.jushiplastic.com/ptfe-sheet-plate-manufacturers/・3回目）
+  - 「温室用フィルム - PATILITE - Guarniflon SpA - PATI Division - EVA ... — Guarniflon SpA - PATI Division社の製品: 温室用フィルム PATILITEに関するすべての情報をご覧ください。 価格、見積もり、お近くの販売店を知るにはメーカーまたは本社に直接お問い合わせください。」（https://www.agriexpo.online/ja/prod/guarniflon-spa-pati-division/product-188885-133703.html・3回目）
+  - 「Guarniflon® — PTFE Products Explore our outstanding selection of PTFE products, where innovationfuses with versatility to bring you excellent solutions. Discover more High Performance Films & Tapes HPF - ETFE/FEP…」（https://www.guarniflon.com/en/・3回目）
+  - 「Flontech - Home — About us A dynamic company working in the fluoropolymers and technopolymers business Guarniflon Spa - Flontech division is playing a significant role in the market area of Fluoropolymers and Fluorothermoplastics and has recently extended its FLOMELT range of unreinforced and reinforced products, becoming rapidly well known for its high-quality level and one of the main market-lea」（https://www.flontech.com/・3回目）
+  - 「Home [www.guarniflon.com] — For the heaviest applications in the hydraulic field, motion control and mechanical field, Guarniflon® developed a new family of products, made by special PTFE compounds and devoted technologies...」（https://www.guarniflon.com/en/?start=0・3回目）
+  - 「GUARNIFLON SPA | LinkedIn — High Performance Films and Tapes from Guarniflon® are skived, melt/blow, extruded fluoropolymer and polyolefin technical films and tapes engineered by Guarniflon® R&D Department to allow the...」（https://jp.linkedin.com/company/guarniflon-spa・3回目）
+  - 「Guarniflon S.p.A. | Capitale Sociale Euro 10.000.000 I.V ... — Guarniflon is taking PTFE large-scale manufacturing to a new dimension. We are proud to announce a major new project aimed at expanding our capabilities in the moulding and sintering of large-diameter PTFE tubes, with diameters of up to 3 meters.」（https://www.guarniflon.co.kr/materials/ptfe-standard-compound・3回目）
+  - 「Guarniflon S.p.A. | Capitale Sociale Euro 10.000.000 I.V ... — Offshore platforms and extraction wells, with all that follows in terms of transportation and storage systems, require components with very high quality and totally reliable. Guarniflon ® offers a wide range of products and materials specifically designed and tested for these applications.」（https://www.guarniflon.co.kr/applications・3回目）
+  - 「Guarniflon® — High Performance Films from Guarniflon are skived and melt extruded fluoropolymer films engineered by Guarniflon Spa R&D Department to allow the customers to select the right film for their application requirements...」（https://www.guarniflon.com/en/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）
+
 ## GUNNAR AG
 - 公式URL：https://gunnar-int.com/（given）
 - 採用・広告の製品：
@@ -88848,6 +89290,50 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+
+## GURUTZPE
+- 公式URL：https://gurutzpe.com/（search:ddgs:bing:GURUTZPE）
+- 採用・広告の製品：
+  - 「GURUTZPE presents its new range of」（https://gurutzpe.com/en・1回目）
+  - 「GURUTZPE machines are designed and built to meet the most demanding machining needs, standing out for their robustness, precision, and reliability.」（https://gurutzpe.com/en・1回目）
+  - 「Enhancing workspaces with optimized comfort, safety, and efficiency in turning processes.」（https://gurutzpe.com/en・1回目）
+  - 「Tackling complex and challenging parts with precision and tailored turning solutions.」（https://gurutzpe.com/en・1回目）
+  - 「Gurutzpe - Products, Competitors, Financials, Employees, Headquarters Locations」（https://www.cbinsights.com/company/gurutzpe・3回目）
+  - 「permits us to improve and customize your experience. You can read more about your」（https://www.cbinsights.com/company/gurutzpe・3回目）
+- 製造業の実績：
+  - 「Advanced machine design for increased flexibility and adaptability in manufacturing.」（https://gurutzpe.com/en・1回目）
+  - 「Gurutzpe specializes in CNC multifunction lathes for the manufacturing sector. The company offers a range of horizontal flat-bed lathes, hydrostatic lathes, and slant-bed turnmills. Gurutzpe machines are tailored to meet the specific needs of industries such as aerospace, oil & gas, and energy. It was founded in 1961 and is based in Itziar, Spain. In June 2026, Gurutzpe was acquired by INZU Group.」（https://www.cbinsights.com/company/gurutzpe・3回目）
+  - 「Polígono Industrial Q8」（https://www.cbinsights.com/company/gurutzpe・3回目）
+  - 「Gurutzpe's headquarters is located at Polígono Industrial Q8, Itziar.」（https://www.cbinsights.com/company/gurutzpe・3回目）
+- 日本の担い手：
+  - 「スペインからのGurutzpe SUPER-A 金属用旋盤販売用 Barcelona, JJ51797 - Machineryline 日本」（https://machineryline.jp/-/sale/metal-lathes/Gurutzpe/SUPER-A--26073116493189279200・3回目）
+- 規模・親会社：
+  - 「Rollers guides on carriage」（https://gurutzpe.com/en・1回目）
+  - 「Diámetro sobre carro: 820mm」（https://machineryline.jp/-/sale/metal-lathes/Gurutzpe/SUPER-A--26073116493189279200・3回目）
+  - 「Gurutzpe - Products, Competitors, Financials, Employees, Headquarters Locations」（https://www.cbinsights.com/company/gurutzpe・3回目）
+  - 「Gurutzpe specializes in CNC multifunction lathes for the manufacturing sector. The company offers a range of horizontal flat-bed lathes, hydrostatic lathes, and slant-bed turnmills. Gurutzpe machines are tailored to meet the specific needs of industries such as aerospace, oil & gas, and energy. It was founded in 1961 and is based in Itziar, Spain. In June 2026, Gurutzpe was acquired by INZU Group.」（https://www.cbinsights.com/company/gurutzpe・3回目）
+  - 「Gurutzpe's latest funding round is Acquired.」（https://www.cbinsights.com/company/gurutzpe・3回目）
+- 検索結果の抜粋：
+  - 「Gurutzpe | CNC multifunction lathe — GURUTZPE machines are designed and built to meet the most demanding machining needs, standing out for their robustness, precision and reliability.」（https://gurutzpe.com/en・3回目）
+  - 「About us | Gurutzpe — With over 60 years’ experience in the industrial sector, GURUTZPE offers its customers highly customised and innovative solutions. Mission To be a European technology benchmark in advanced horizontal turning solutions, with emphasis on “turnkey” projects. Vision Engineering and systems construction, to manufacture rotating parts, focusing on worldwide solutions. To be an inte」（http://gurutzpe.com/en/company・3回目）
+  - 「スペインからのGurutzpe SUPER-A 金属用旋盤販売用 Barcelona, JJ5179... — Oct 19, 2026 · 販売会社に連絡 追加の写真をリクエストする 1/5 PDF 共有する 苦情を言う Facebook WhatsApp Viber Telegram ￥9,754,000 €55,000 ≈ $61,680 価格が変更されたら知らせてください 販売会社に連絡 ブランド: Gurutzpe モデル: SUPER-A タイプ: 金属用旋盤 場所:スペインBarcelonaそこから10413 km 販売会社在庫ID: 210525M-1 ...」（https://machineryline.jp/-/sale/metal-lathes/Gurutzpe/SUPER-A--26073116493189279200・3回目）
+  - 「GURUTZPE - LinkedIn 日本 — GURUTZPE | LinkedInのフォロワー数6,267人。#SmartTurningSolutions | From the beginning of its journey in 1957, with the manufacture of the "M1" conventional lathe, to the latest generation CNC lathes, GURUTZPE has sold more than 6,000 machines all over the world. Throughout these years, GURUTZPE has been able to adapt to different circumstances and demands of the market ...」（https://jp.linkedin.com/company/gurutzpe・3回目）
+  - 「GURUTZPE - LinkedIn — GURUTZPE adapts each machine to the particular needs of its clients. In this way it manages to obtain the desired workpiece, optimizing production cycles and reducing costs drastically.」（https://www.linkedin.com/company/gurutzpe/?s=1・3回目）
+  - 「GURUTZPE | LinkedIn — GURUTZPE | 6,518 followers on LinkedIn. #SmartTurningSolutions | From the beginning of its journey in 1957, with the manufacture of the "M1" conventional lathe, to the latest generation CNC lathes, GURUTZPE has sold more than 6,000 machines all over the world. Throughout these years, GURUTZPE has been able to adapt to different circumstances and demands of the market, becomin」（https://in.linkedin.com/company/gurutzpe・3回目）
+  - 「Gurutzpe | IMD Supplier Directory — Gurutzpe is a specialized machine tool manufacturer that designs and builds advanced turning solutions for demanding machining applications. The company focuses on developing CNC lathes and TurnMill machines that are recognized for their robustness, precision, and reliability in industrial manufacturing environments.」（https://industrialmachinerydigest.com/directory/company/gurutzpe・3回目）
+  - 「GURUTZPE Information - RocketReach — GURUTZPE is a Machinery Manufacturing company located in ES with $6.7 million in revenue and 57 employees. Find top employees, contact details and business statistics at RocketReach.」（https://rocketreach.co/gurutzpe-profile_b453d80afc85b643・3回目）
+  - 「GURUTZPE - Crunchbase Company Profile & Funding — GURUTZPE designs and manufactures CNC multi-tasking horizontal lathes.」（https://www.crunchbase.com/organization/gurutzpe・3回目）
+  - 「Gurutzpe - Products, Competitors, Financials, Employees ... — Gurutzpe Frequently Asked Questions (FAQ) When was Gurutzpe founded? Gurutzpe was founded in 1961. Where is Gurutzpe's headquarters? Gurutzpe's headquarters is located at Polígono Industrial Q8, Itziar. What is Gurutzpe's latest funding round? Gurutzpe's latest funding round is Acquired. Who are the investors of Gurutzpe? Investors of G」（https://www.cbinsights.com/company/gurutzpe・3回目）
+  - 「Gurutzpe - Overview, News & Similar companies | ZoomInfo.com — View Gurutzpe (www.gurutzpe.com) location in Minnesota, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.」（https://www.zoominfo.com/c/gurutzpe/406670764・3回目）
+  - 「About us | Gurutzpe — GURUTZPE supplies horizontal lathes for machining strategic parts in the most demanding industrial sectors.」（http://gurutzpe.com/en/company・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
 
 ## GUZTEC POLYMERS SRL
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -96638,6 +97124,43 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）
 
+## GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. — Firma Profili · Kim Üretir」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Demo veri seti: firma profilleri kurgusaldır ve ürünü tanıtmak içindir.」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Endeksler profil verisinden hesaplanır ve kalite puanı değildir.」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Profil son 12 ayda güncellenmiş」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Bu profilde yayımlanan kanıtları puanlar — parça kalitesini değil.」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Özel proses ailesi başına onay」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Proses yeterliliği (SPC)」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Kim Üretir profili · 27.11.2026 tarihinde alındı · https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Kim Üretir profili · 04.12.2026 tarihinde alındı · https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. — Company Profile · Kim Üretir」（https://kimuretir.com/en/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Demo dataset: company profiles are fictional and illustrate the product.」（https://kimuretir.com/en/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「82th percentile in Metal Cutting & Precision Machining」（https://kimuretir.com/en/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+- 製造業の実績：
+  - 「Request a factory visit」（https://kimuretir.com/en/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Similar manufacturers」（https://kimuretir.com/en/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「Conveyor System Manufacturing」（https://kimuretir.com/en/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+- 検索結果の抜粋：
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. — Firma Profili — Oct 2, 2026 · GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. (İstanbul): makine parkı, prosesler, malzemeler ve sertifikalar.」（https://kimuretir.com/tr/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. | Machineer — GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. - Machining Machinery - Başakşehir, İstanbul. A B2B supplier platform for Türkiye's metalworking and supporting industries: c...」（https://www.machineer.com.tr/en/firmalar/guvenal-mak・3回目）
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. - maktekfuari.com — 2003 yılında kurulan GÜVENAL MAKİNA TİCARET VE SANAYİ LTD. ŞTİ. 13 yıldır üniversal takım tezgahları ve CNC tezgahlarının satışı konusunda siz değerli müşterilerimize hizmet vermektedir. Firmamız her geçen gün kendini geliştirerek ve tecrübe kazanarak sizlere daha hizmet verebilmek için şubeleşmeye başlamıştır.」（https://www.maktekfuari.com/brand/guvenal-makticve-sanltdsti・3回目）
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. — Company Profile — GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. in İstanbul: verified machines, processes, materials and certificates.」（https://kimuretir.com/en/company/guvenal-mak-tic-ve-san-ltd-sti・3回目）
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. - maktekfuari.com — 2003 yılında kurulan GÜVENAL MAKİNA TİCARET VE SANAYİ LTD. ŞTİ. 13 yıldır üniversal takım tezgahları ve CNC tezgahlarının satışı konusunda siz değerli müşterilerimize hizmet vermektedir. Firmamız her geçen gün kendini geliştirerek ve tecrübe kazanarak sizlere daha hizmet verebilmek için şubeleşmeye başlamıştır. Bu kapsamda İkitelli bölgesinde 200」（https://www.maktekfuari.com/brand/guvenal-makticve-sanltdsti・3回目）
+  - 「GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. | Machineer — Oct 13, 2026 · GÜVENAL MAK.TİC.VE SAN.LTD.ŞTİ. - Takım Tezgahları - Başakşehir, İstanbul. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma taleplerini kateg...」（https://www.machineer.com.tr/tr/firmalar/guvenal-mak・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## Gühring KG
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
 - 採用・広告の製品：
@@ -97694,6 +98217,23 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 所在地：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索13回）
 - 料金：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部34頁・検索13回）
+
+## HAİPAWA KESİCİ TAKIMLAR METİN AYDIN
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「HAİPAWA KESİCİ TAKIMLAR METİN AYDIN - maktekfuari.com — HAIPAWA KESİCİ TAKIMLAR: Talaşlı İmalatta Güç ve Hassasiyetin Merkezi Haipawa Kesici Takımlar, sektördeki 25 yıllık köklü tecrübenin getirdiği birikimle, 2020 yılından bu yana sanayicilerimize yüksek performanslı çözümler sunmaktadır.」（https://www.maktekfuari.com/brand/haipawa-kesici-takimlar-metin-aydin・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
 
 ## HBS TECH.,CO.
 - 公式URL：特定できず（not_found）
@@ -99255,6 +99795,52 @@ USA（https://prtimes.jp/main/html/rd/p/000000141.000043150.html・3回目）
 - 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
+## HOS-TECHNIK
+- 公式URL：https://hos-tec.lookchem.com/（search:ddgs:bing:HOS-TECHNIK）
+- 所在地：A-9431 St. Stefan Austria（https://hos-tec.lookchem.com/・1回目）
+- 所在地：A-9431 St. Stefan Austria（https://hos-tec.lookchem.com/About.html・1回目）
+- 所在地：A-9431 St. Stefan Austria（https://hos-tec.lookchem.com/Photo_1.html・1回目）
+- 採用・広告の製品：
+  - 「HOS-Technik GmbH was established in 1988 and is aprivately owned chemicals factory. We can draw on many years of experience in development of high-performance polymers and also have ISO 9001:2008 certification.」（https://hos-tec.lookchem.com/・1回目）
+  - 「Our product spectrum spans a range from maleimides and its derivatives, to thermoset and thermoplastic resins for high-temperature applications, as well as metal-organic catalysts. In addition, we offer our production facilities for contract manufacturing in the chemical industry.」（https://hos-tec.lookchem.com/・1回目）
+  - 「HOS-Technik GmbH was established in 1988 and is aprivately owned chemicals factory. We can draw on many years of experience in development of high-performance polymers and also have ISO 9001:2008 certification.」（https://hos-tec.lookchem.com/About.html・1回目）
+  - 「Our product spectrum spans a range from maleimides and its derivatives, to thermoset and thermoplastic resins for high-temperature applications, as well as metal-organic catalysts. In addition, we offer our production facilities for contract manufacturing in the chemical industry.」（https://hos-tec.lookchem.com/About.html・1回目）
+  - 「http://www.hos-tec.com/cms/ HOS Technik - Production of High-Temperature Resins - Polybenzimidazole, Bismaleimide, Catalysts - Home」（https://en-academic.com/dic.nsf/enwiki/7638115・3回目）
+  - 「At the JEC Composites Show in April 2007, HOS-Technik displayed HOZOLE, a linear high-performance polymer manufactured using a polybenzimidazole (PBI) base. [」（https://en-academic.com/dic.nsf/enwiki/7638115・3回目）
+  - 「http://www.wnibonline.com/pages/PRdetail.aspx?articleId=6936 In preview of the JEC Composites Show 2007 by JEC Group」（https://en-academic.com/dic.nsf/enwiki/7638115・3回目）
+  - 「http://www.hos-tec.com/cms/index.php?option=com_content&task=view&id=11&Itemid=18 HOS Technik - Production of High-Temperature Resins - Polybenzimidazole, Bismaleimide, Catalysts - High-temperature Resins」（https://en-academic.com/dic.nsf/enwiki/7638115・3回目）
+  - 「WordPress, MODx.」（https://en-academic.com/dic.nsf/enwiki/7638115・3回目）
+- 製造業の実績：
+  - 「HOS-Technik GmbH was established in 1988 and is aprivately owned chemicals factory. We can draw on many years of experience in development of high-performance polymers and also have ISO 9001:2008 certification.」（https://hos-tec.lookchem.com/・1回目）
+  - 「Our product spectrum spans a range from maleimides and its derivatives, to thermoset and thermoplastic resins for high-temperature applications, as well as metal-organic catalysts. In addition, we offer our production facilities for contract manufacturing in the chemical industry.」（https://hos-tec.lookchem.com/・1回目）
+  - 「HOS-Technik GmbH was established in 1988 and is aprivately owned chemicals factory. We can draw on many years of experience in development of high-performance polymers and also have ISO 9001:2008 certification.」（https://hos-tec.lookchem.com/About.html・1回目）
+  - 「Our product spectrum spans a range from maleimides and its derivatives, to thermoset and thermoplastic resins for high-temperature applications, as well as metal-organic catalysts. In addition, we offer our production facilities for contract manufacturing in the chemical industry.」（https://hos-tec.lookchem.com/About.html・1回目）
+  - 「manufacturing company. It was established in 1988. [」（https://en-academic.com/dic.nsf/enwiki/7638115・3回目）
+- 連絡先：
+  - 「HOS-Technik GmbHTel:+43 4352 52587 Email:hos@hos-technik.at」（https://hos-tec.lookchem.com/・1回目）
+  - 「HOS-Technik GmbHTel:+43 4352 52587 Email:hos@hos-technik.at」（https://hos-tec.lookchem.com/About.html・1回目）
+  - 「HOS-Technik GmbHTel:+43 4352 52587 Email:hos@hos-technik.at」（https://hos-tec.lookchem.com/Photo_1.html・1回目）
+- 検索結果の抜粋：
+  - 「HOS Technik — The GreenOP 2025 project optimizes processes at HOS-Technik GmbH through investments in emission reduction, process optimization, digitization, and ergonomics. It promotes sustainability, reduces energy consumption, and strengthens the economy of our region.」（https://hos-tec.com/・3回目）
+  - 「HOS-Technik GmbH | LinkedIn — The product spectrum of HOS-Technik spans a range from maleimides and its derivatives, to thermoset and thermoplastic resins for high-temperature applications, as well as metal-organic...」（https://jp.linkedin.com/company/hos-technik-gmbh・3回目）
+  - 「HOS-Technik GmbH of St. Stefan at K 2025 in Düsseldorf — Visit HOS-Technik GmbH from St. Stefan at K 2025 in Düsseldorf in Hall 5 / F30-12」（https://www.k-online.com/vis/v1/en/exhprofiles/1lK6jjzmTIKXBFD8IvkpiQ・3回目）
+  - 「HOS-Technik GmbH - Facebook — HOS-Technik GmbH. 366 likes · 1 talking about this. HOS was established in 1988 as a privately owned chemicals factory. We can draw on many years of...」（https://www.facebook.com/HOSTechnik/about/・3回目）
+  - 「HOS-Technik GmbH - Chemical Manufacturing Company — With a focus on identifying and catering to customer needs, HOS-Technik emphasizes quality in its operations. Their offerings include a variety of value-added processes such as synthesis, mixing, vacuum drying, grinding, sieving, filling, and packaging, supported by a well-equipped R&D lab.」（https://www.environmental-expert.com/companies/hos-technik-gmbh-157011・3回目）
+  - 「HOS Technik — HOS-Technik is a medium-sized chemical company located in the south of Austria. We have many years of experience in the development of high-performance polymers, are a long-standing and reliable partner for contract manufacturing/outsourcing for renowned European and international chemical companies, and carry out customer-specific research and ...」（https://hos-tec.com/・3回目）
+  - 「HOS-Technik - Academic Dictionaries and Encyclopedias — HOS-Technik GmbH is a private Austria n chemical manufacturing company. It was established in 1988. [ [http://www.hos-tec.com/cms/ HOS Technik - Production of High-Temperature Resins - Polybenzimidazole, Bismaleimide, Catalysts - Home ] ]」（https://en-academic.com/dic.nsf/enwiki/7638115・3回目）
+  - 「HOS-Technik - Overview, News & Similar companies | ZoomInfo.com — HOS-Technik serves renowned European and international chemical companies, providing customer-specific research and development in their state-of-the-art laboratory.」（https://www.zoominfo.com/c/hos-technik-gmbh/352213313・3回目）
+  - 「HOS-Technik - Overview, News & Similar companies | ZoomInfo.com — HOS-Technik GmbH is a medium-sized chemical company based in southern Austria, specializing in the development of high-performance polymers and offering contract manufacturing services.」（https://www.zoominfo.com/c/hos-technik-gmbh/352213313・3回目）
+  - 「hOS Company Profile - Office Locations, Competitors, Revenue ...HOS-Technik - Crunchbase Company Profile & FundingHOS-Technik - Growth Outlook - CrunchbaseHOS-Technik GmbH Information - RocketReach — hOS has 5 employees at their 1 location and $12.8 m in total funding,. See insights on hOS including office locations, competitors, revenue, financials, executives, subsidiaries and more at Craft. HOS」（https://craft.co/hos・3回目）
+  - 「HOS-Technik - Crunchbase Company Profile & Funding — HOS-Technik GmbH is a privately owned chemicals factory. HOS was established in Austria in 1988. In the early days, HOS provided job-order production for large European chemicals companies. A separate product line was introduced for polymide production.」（https://www.crunchbase.com/organization/hos-technik・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
 
 ## HOWFIT SCIENCE AND TECHNOLOGY CO.LTD.
 - 公式URL：https://www.howfit-press.com/（given）
@@ -107986,6 +108572,56 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 日本の担い手：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部20頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部20頁・検索12回）
 
+## INCAM ADVANCED MATERIAL
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「technicians & professors」（https://incamtech.com/pages/about-us・3回目）
+  - 「The company specializes in the R&D, manufacturing, and sales of high-performance composite molding auxiliary materials, special resins and adhesives, and functional films.It is an innovative high-tech enterprise capable of full-chain development from material formulations to manufacturing processes.」（https://incamtech.com/pages/about-us・3回目）
+  - 「By adopting advanced management concepts and scientific, standardized operational mechanisms, the company leverages strong R&D capabilities, rigorous quality control and assurance systems, and efficient cost-control measures to ensure high-quality products and optimally meet customer needs.」（https://incamtech.com/pages/about-us・3回目）
+  - 「The company fosters a work environment based on respect, understanding, and communication. It encourages innovation and reform, aiming to create a win-win situation for employees, customers, and the enterprise.」（https://incamtech.com/pages/about-us・3回目）
+  - 「The company focuses on the R&D,manufacturing,and sales of high -performancecomposite molding auxiliary materials,special resins and adhesives,and functionalfilms.It is an innovative high -tech company that conducts full -scale development frommaterial formulations to manufacturing processes.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「Woven roving, used in pipes and boats, winding and pultrusion process」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「M 3700 is designed to provide excellent release properties, dimensional stability, and temperature resistance, it is ideal for aerospace components, automotive parts, marine structures, and wind turbine blades.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「M3900 release film is used in composite molding processes to prevent bonding between the laminate and other materials, ideal for high-temperature applications in aerospace, automotive, and industrial sectors.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「M4000 release film is used in high-temperature composite manufacturing processes to provide easy release from cured resins, making it ideal for aerospace, automotive, and wind energy applications.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「MR400 release film is designed for high-temperature composite molding processes, providing excellent non-stick properties and durability, commonly used in aerospace, automotive, and industrial composite manufacturing.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「Peel Ply is a high temperature fabric that is used in the vacuum bagging process. It is an ideal release material used directly against the laminate where a textured surface is required.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「ZN10-HT breathers & bleeders are used in high-temperature composite vacuum bagging processes to allow uniform vacuum pressure distribution and efficient air and resin evacuation, ideal for aerospace, wind energy, and automotive applications.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+- 製造業の実績：
+  - 「technicians & professors」（https://incamtech.com/pages/about-us・3回目）
+  - 「The company specializes in the R&D, manufacturing, and sales of high-performance composite molding auxiliary materials, special resins and adhesives, and functional films.It is an innovative high-tech enterprise capable of full-chain development from material formulations to manufacturing processes.」（https://incamtech.com/pages/about-us・3回目）
+  - 「The company focuses on the R&D,manufacturing,and sales of high -performancecomposite molding auxiliary materials,special resins and adhesives,and functionalfilms.It is an innovative high -tech company that conducts full -scale development frommaterial formulations to manufacturing processes.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「Widely used in aerospace, automotive, marine, and wind energy industries for high-temperature composite part fabrication.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「M 3700 is designed to provide excellent release properties, dimensional stability, and temperature resistance, it is ideal for aerospace components, automotive parts, marine structures, and wind turbine blades.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「M3900 release film is used in composite molding processes to prevent bonding between the laminate and other materials, ideal for high-temperature applications in aerospace, automotive, and industrial sectors.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「M4000 release film is used in high-temperature composite manufacturing processes to provide easy release from cured resins, making it ideal for aerospace, automotive, and wind energy applications.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「MR400 release film is designed for high-temperature composite molding processes, providing excellent non-stick properties and durability, commonly used in aerospace, automotive, and industrial composite manufacturing.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「Vacuum sealing tape is developed for blade and aerospace industry, yacht industry, etc.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「ZN10-HT breathers & bleeders are used in high-temperature composite vacuum bagging processes to allow uniform vacuum pressure distribution and efficient air and resin evacuation, ideal for aerospace, wind energy, and automotive applications.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「ZN350 breather & bleeder is used in vacuum bagging for composite manufacturing to ensure even vacuum distribution and effective air and volatiles removal, suitable for medium to high-temperature applications in aerospace, marine, and automotive industries.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「GZKF series high temperature resistant vacuum joint base is used in vacuum bagging systems for composite manufacturing, providing a reliable, heat-resistant connection point for vacuum lines during high-temperature curing processes in aerospace, automotive, and industrial applications.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+- 規模・親会社：
+  - 「The company fosters a work environment based on respect, understanding, and communication. It encourages innovation and reform, aiming to create a win-win situation for employees, customers, and the enterprise.」（https://incamtech.com/pages/about-us・3回目）
+- 連絡先：
+  - 「info@evergreenchemicals.cn」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+- 検索結果の抜粋：
+  - 「inCAM Chemicals & Advanced Materials | Authorized Distributor ... — inCAM Advanced Material Co.,Ltd.was jointly founded by several doctors majoring inmaterials and technical experts from relevant materials research institutions.」（https://www.evergreenchemicals.cn/product_category/inCAM.html・3回目）
+  - 「About Us - incamtech.com — inCAM Advanced Materials Co., Ltd. is a company founded by several Ph.D. graduates in materials science and technical experts from relevant material research institutions. Currently, the company employs over 150 staff, including more than 40 full-time R&D and process technicians. It has also engaged 7 professors as external advisors.The company is headquartered in the Ji」（https://incamtech.com/pages/about-us・3回目）
+  - 「inCAM Advanced Material CO.,Ltd - Company Introduction — inCAM Advanced Material CO.,Ltd MESSE ESANG Representative : Won-Pyo Cho Company Registration Number : 372-81-02557 Address : ES Tower, World Cup buk-ro 58-gil 9, Mapo-gu, Seoul」（https://linkonbiz.com/en/seller/7269/products・3回目）
+  - 「inCAM Advanced Material Co. Ltd, Changzhou, China — inCAM Advanced Material Co. Ltd, Changzhou, China stand 1M14 Exhibitor of the 17th International Exhibition Composite-Expo 2025 March 25 - 27, 2025 / Pavilions 1, 5, 8, Expocentre Fairgrounds, Moscow, Russia Exhibitor information: inCAM Advanced Material Co., Ltd. was established in 2017. It is a high-tech enterprise integrating R&D, design, manu」（https://www.composite-expo.com/25-incam.html・3回目）
+  - 「About Us - incamtech.com — inCAM Advanced Materials Co., Ltd. is a company founded by several Ph.D. graduates in materials science and technical experts from relevant material research institutions. Currently, the company employs over 150 staff, including more than 40 full-time R&D and process technicians.」（https://incamtech.com/pages/about-us・3回目）
+  - 「INCAM — Should you have any questions or require further information, please email us at sales@incamtech.com. We will reply to your email within 1-2 working days. Copyright © 2026 INCAM ADVANCED MATERIAL CO., LTD. All Rights Reserved.」（https://incamtech.com/・3回目）
+  - 「inCAM Advanced Material CO.,Ltd - Company Introduction — specialty resins, specialty adhesives, and composite auxiliary materials Contact for pricing 1」（https://linkonbiz.com/en/seller/7269/products・3回目）
+  - 「Alfred Wang (inCAM Advanced Material Co. Ltd, China ... - YouTubeApplied Materials - WikipediaWhat is CAM in the PCB Manufacturing Industry?Nucor Steel Case Study | Domestic Steel for New Construction — Jun 15, 2025 · Alfred Wang Regional Sales Director inCAM Advanced Material Co. Ltd, Changzhou, China Report on the last exhibition Composite-Expo 2025: http://composite-expo.com/about/exhib... …...」（https://www.youtube.com/watch?v=rSWWs0kJgPQ・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部28頁・検索20回）
+
 ## INCOM
 - 公式URL：https://incomusa.com/（search:ddgs:yahoo:INCOM）
 - 採用・広告の製品：
@@ -109196,6 +109832,71 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
+## ISOJET EQUIPEMENTS
+- 公式URL：https://www.isojet.com/（search:ddgs:google:ISOJET EQUIPEMENTS）
+- 株主：No funding（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+- 売上高：$86,000（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+- 所在地：14 bd des nations, Corbas, 69960, FR（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+- 採用・広告の製品：
+  - 「With more than 30 years’ experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy …).」（https://www.isojet.com/en/homepage/・1回目）
+  - 「The demands of the professional market impose a flawless responsiveness. Thus, the availability of our teams and the fact of responding quickly to your requests are at the heart of our commitments.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「It is essential for us to understand your constraints in order to respond to them in the best possible way, which is why we jointly draw up the initial specifications and remain at your disposal throughout the manufacturing process.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「Defense is now a priority for each country, helping to create…」（https://www.isojet.com/en/homepage/・1回目）
+  - 「is a coating process that protects a component, an electronic card or an electronic assembly against shocks and vibrations, but also against environmental stresses (thermal shocks , moisture, chemical aggressions, salt spray, …).The most widely used materials are polyurethanes, epoxy and / or silicones.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「Our machines use products / resins from:」（https://www.isojet.com/en/homepage/・1回目）
+  - 「The important progress made in the」（https://www.isojet.com/en/homepage/・1回目）
+  - 「The casting or molding process is a duplicating technique used to make limited series of functional parts, because it allows the accurate reproduction of your pieces using a open silicone mold or open light metal alloy mold.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「is a molding process for making plastic parts. This process consists in injecting into a closed mold a mixture of two liquid components, polyol (base) and isocyanate (hardener) which, by reacting with each other, gives a polymer / resin.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「or low pressure molding involves injecting a liquid resin ( LRI or Infusion resin) , charged or not, into the closed cavity of a mold and a counter-mold previously filled with dry reinforcements.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「Our methodology is based on a simple principle of partnership, which is why we remain in constant contact with you in order to best meet your needs.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「that will answer your problems of production and implantation thanks to an expertise acquired for more than 30 years.」（https://www.isojet.com/en/homepage/・1回目）
+- 製造業の実績：
+  - 「It is essential for us to understand your constraints in order to respond to them in the best possible way, which is why we jointly draw up the initial specifications and remain at your disposal throughout the manufacturing process.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「The perpetual transformation of the automotive sector for over…」（https://www.isojet.com/en/homepage/・1回目）
+  - 「that will answer your problems of production and implantation thanks to an expertise acquired for more than 30 years.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「2. MANUFACTURING」（https://www.isojet.com/en/homepage/・1回目）
+  - 「on your production line with the provision of our technicians to train your teams.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「NCC HT RTM Case Study - iSpecc Limited」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+  - 「iSpecc have teamed up with the worlds leading manufacturers, people who have real expertise, outstanding high quality products and services, proven track records of delivery and most importantly ‘innovative solutions’.」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+  - 「Large Scales Additive Manufacturing」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+  - 「Industrial Ovens & Furnaces」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+  - 「Manufacturing Optimization」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+  - 「A1 Case Study」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+  - 「iSpecc Aerospace Consultancy」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+- 規模・親会社：
+  - 「Main actor in the field of the implementation of synthetic resin for over 25 years we have acquired a unique know-how who enable us to face the challenges that you will offer us.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「that will answer your problems of production and implantation thanks to an expertise acquired for more than 30 years.」（https://www.isojet.com/en/homepage/・1回目）
+  - 「ISOJET Equipements Revenue, Funding & Valuation」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「ISOJET Equipements Revenue」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「View Financials And Employees At ISOJET Equipements」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「Employees by Department」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「What are the revenues of ISOJET Equipements?」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「ISOJET Equipements generates an estimated annual revenue of」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「. This revenue figure reflects the company's market position and business performance in its industry.」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+  - 「. This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+- 連絡先：
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+- 検索結果の抜粋：
+  - 「Resin injection and infusion machines - ISOJET Équipements — It is crucial for ISOJET EQUIPEMENTS to reassure you in the installation of your new equipment, which is why we propose the realization of test in our premises before the delivery of your machine.」（https://www.isojet.com/en/homepage/・3回目）
+  - 「ISOJET EQUIPEMENTSのすべてのカタログとパンフレット — この会社のカタログと技術パンフレット内を検索するISOJET EQUIPEMENTS」（https://pdf.nauticexpo.com/ja/pdf/isojet-equipements-64159.html・3回目）
+  - 「縦型インジェクションプレス機 - RTM / SQRTM - ISOJET EQUIPEMENTS -... — ISOJET EQUIPEMENTS社の製品: 縦型インジェクションプレス機 RTM / SQRTM に関するすべての情報をご覧ください。 価格、見積もり、お近くの販売店を知るにはメーカーまたは本社に直接お問い合わせください。」（https://www.aeroexpo.online/ja/prod/isojet-equipements/product-182490-32176.html・3回目）
+  - 「ISOJET EQUIPEMENTS :造船 - NauticExpo — ISOJET EQUIPEMENTSの全製品 樹脂ドーザー攪拌機DPE COMPACT 歯車ポンプ付造船所用 樹脂ドーザー攪拌機DPE Industry 歯車ポンプ付電子式造船所用 樹脂ドーザー攪拌機DPE HV 歯車ポンプ付電子式造船所用 RTM用射出機Piston 造船所用」（https://www.nauticexpo.com/ja/prod/isojet-equipements-64159.html・3回目）
+  - 「ISOJET Equipements - LinkedIn — With more than 30 years' experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your ...」（https://www.linkedin.com/company/isojet-equipements・3回目）
+  - 「English – ISOJET Équipements — Isojet Equipements took part in the JISTES KYOTO 2023 organised by SAMPE JAPAN, which took place on 20 and 21 July 2023. JISTES is a seminar focusing on composites for the aerospace and automotive markets, and now for carbon neutrality.」（https://www.isojet.com/en/?Itemid=107&appli=2&option=com_isojet_machines&search=1&view=machines・3回目）
+  - 「Resin injection and infusion machines - ISOJET Équipements — Isojet Equipements offers injection and dosing machines with static mixer for encapsulation / potting. The important progress made in the field of adhesives (generic term for adhesives, sealants and coating) allows the assembly of almost all materials.」（https://www.isojet.com/en/homepage/・3回目）
+  - 「ISOJET EQUIPEMENTS :製造・材料・計測 - AeroExpo — ISOJET EQUIPEMENTSの全製品と販売店をご覧ください。 見積もりをご希望の際は、製造元に直接お問い合わせ下さい。」（https://www.aeroexpo.online/ja/prod/isojet-equipements-182490.html・3回目）
+  - 「Resin injection and infusion machines - ISOJET Équipements — With more than 30 years’ experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy …).」（https://www.isojet.com/en/homepage/・3回目）
+  - 「About us - ISOJET Équipements — With more than 30 years’ experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy …).」（https://www.isojet.com/en/about-us/・3回目）
+  - 「NCC HT RTM Case Study - iSpecc Limited — iSpecc with ISOJET Equipements and Compose, have supplied the UK National Composites Centre (NCC) with innovative high-temperature resin transfer moulding injection equipment.」（https://ispecc.com/case-studies/ncc-ht-rtm-case-study/・3回目）
+  - 「ISOJET Equipements Revenue, Funding & Valuation — With more than 30 years' experience in dosing, mixing and injection machines, ISOJET EQUIPEMENTS has become one of the leaders in France and in Europe in these technologies and support you in your project to install mono or bi-component resins (PU, Silicone, Epoxy ...).」（https://prospeo.io/c/isojet-equipements-revenue・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索13回）
 
 ## ISOMATEX
 - 公式URL：特定できず（not_found）
@@ -118548,18 +119249,18 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 
 ## KAO FONG MACHINERY CO, LTD
 - 公式URL：特定できず（not_found）
-- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
-- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## KAR METAL MAKİNE SANAYİ VE TİCARET ANONİM ŞİRKETİ
 - 公式URL：特定できず（not_found）
@@ -119512,6 +120213,40 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）
 
+## KIホールディングス株式会社
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Each year is shown as filed in that year's own report; restatements of past years in later reports are not applied. Year-over-year changes compare with the prior year as the current year's report restates it.」（https://hachiquant.com/companies/6747・3回目）
+- 日本の担い手：
+  - 「当社、コイト電工株式会社、KPS N.A.,INC.及び常州小糸今創交通設備有限公司が製造・販売するほか、丘山産業株式会社が製造しております」（https://hachiquant.com/companies/6747・3回目）
+  - 「関係会社 (製造、販売) コイト電工株式会社、KPS N.A.,INC.、丘山産業株式会社、常州小糸今創交通設備有限公司 (電気機器関連事業) 当部門の主要製品は、道路照明、トンネル照明、スポーツ・空港施設照明、道路情報表示システム、トンネル非常警報システム、交通管理システム、交通信号機器及び各種工事であります」（https://hachiquant.com/companies/6747・3回目）
+  - 「コイト電工株式会社が製造しており、ランプ等の一部を親会社の株式会社小糸製作所より仕入れております」（https://hachiquant.com/companies/6747・3回目）
+  - 「また、交通信号保安関係等の納入機器の保守・修理・工事の一部を子会社のミナモト通信株式会社に委託しております」（https://hachiquant.com/companies/6747・3回目）
+  - 「関係会社 (製造、販売) 株式会社小糸製作所、コイト電工株式会社 (保守・修理・工事) ミナモト通信株式会社 (住設環境関連事業) 当部門の主要製品は、自動洗面器、ベビーシート、バイオ関連システム、空気調和設備及び各種工事であり、コイト電工株式会社が製造・販売しております」（https://hachiquant.com/companies/6747・3回目）
+  - 「関係会社 (製造、販売) コイト電工株式会社 事業系統図 以上述べた事項を事業系統図によって示すと次のとおりであります」（https://hachiquant.com/companies/6747・3回目）
+  - 「また、2020年の東京オリンピック・パラリンピック競技大会に向けた各種インフラやスポーツ施設の整備、インバウンド需要などに対し、引き続きグループを挙げて取り組んでまいります」（https://hachiquant.com/companies/6747・3回目）
+- 規模・親会社：
+  - 「1,658 employees」（https://hachiquant.com/companies/6747・3回目）
+  - 「In FY2017 (ended Sep 30, 2018), KI HOLDINGS CO., LTD. (6747) reported revenue of ¥46.8B (+4.4% YoY), operating income of ¥4.9B (+39.8%) and net income to owners of ¥3.1B (+54.4%). Figures are consolidated, J-GAAP.」（https://hachiquant.com/companies/6747・3回目）
+  - 「What is revenue growth?」（https://hachiquant.com/companies/6747・3回目）
+  - 「当社及び当社の関係会社(当社、親会社、子会社６社(平成30年９月30日現在)により構成)においては、輸送機器関連事業、電気機器関連事業、住設環境関連事業の３部門に関係する事業を主として行っており、その製品は多種類にわたっております」（https://hachiquant.com/companies/6747・3回目）
+  - 「また、交通信号保安関係等の納入機器の保守・修理・工事の一部を子会社のミナモト通信株式会社に委託しております」（https://hachiquant.com/companies/6747・3回目）
+  - 「また、海外市場における事業展開は、当社グループの経営戦略にとって重要な要素であり、世界的に拡大が見込まれる鉄道需要に対し、海外子会社とともに積極的に対応いたします」（https://hachiquant.com/companies/6747・3回目）
+- 検索結果の抜粋：
+  - 「Kiホールディングス - 100 Maedacho, Totsuka Ward, Yokohama, Kanaga... — 約 Kiホールディングスは横浜市, 神奈川県に所在しています。 このビジネスは以下の業界で活動しています：車体部品製造業者。 カテゴリー： 車体部品製造業者. ISICコード: 4530.」（https://ja.cybo.com/JP-biz/kiホールディングス・3回目）
+  - 「KI Holdings Co Ltd (6747) について - Investing.com 日本 — KIホールディングス株式会社の会社情報ページです。一般的概要を含めたプロファイルを提供します。」（https://jp.investing.com/equities/ki-holdings-co-ltd-company-profile・3回目）
+  - 「Ki Revenue, Funding & Valuation - prospeo.ioKi Stock Price, Funding, Valuation, Revenue & Financial ...KI: Revenue, Competitors, Alternatives - GrowjoKI HOLDINGS CO., LTD. (6747) KIホールディングス株式会社 — Financi...KI – Company Profile & Market Insights – 2026 – Green BayKi Insurance 2026 Company Profile: Valuation, Funding ...Ki 13 2026 Company Profile: Valuation, Funding & Investors ... — Ki is a design-」（https://prospeo.io/c/ki-revenue・3回目）
+  - 「KI HOLDINGS CO., LTD. (6747) KIホールディングス株式会社 — Financi... — KI HOLDINGS CO., LTD.（KIホールディングス株式会社） (6747) financial overview: revenue, operating and net income trends, margins, ROE, EPS, and ten years of statements from official Japanese (EDINET) filings.」（https://hachiquant.com/companies/6747・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索19回）
+
 ## KNOLL Maschinenbau GmbH
 - 公式URL：https://www.knoll-mb.de/en/（given）
 - 採用・広告の製品：
@@ -120219,6 +120954,81 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 売上高：記載なし（3回確認済み：公式20頁／PDF・画像5件／外部33頁・検索12回）
 - 所在地：記載なし（3回確認済み：公式20頁／PDF・画像5件／外部33頁・検索12回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像5件／外部33頁・検索12回）
+
+## KUKDO
+- 公式URL：http://www.kukdo.com/（search:ddgs:bing:KUKDO）
+- 創業年度：Founded：1972（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+- 株主：No funding（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+- 売上高：$86,000（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+- 所在地：61, Gasan digital 2-ro, Geumcheon-gu, KUKDO KOREA HQ, Seoul, KR（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+- 採用・広告の製品：
+  - 「3D-PRINTING 소재 등 적용처를 확대해」（http://www.kukdo.com/・1回目）
+  - 「Comprehensive Value(종합 가치)를 극대화하는 것을 의미합니다.」（http://www.kukdo.com/company/valueSystem.do・1回目）
+  - 「인도법인 Kukdo Chemical India Private」（http://www.kukdo.com/company/history.do・1回目）
+  - 「- 생산품목 : Acrylate, 3D Printing Materials, UV System Resin, High Purity &」（http://www.kukdo.com/company/businessPlace.do・1回目）
+  - 「KUKDO CHEMICAL Products」（https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical・3回目）
+  - 「","bFile":"","bExposure":"Y","bTitle":"Kukdo Chemical Achieved EcoVadis Silver Medal, and now officially ranked in the Top 6 worldwide","bImage":"/upload/news/202611/b635d48a-6598-40bb-bef8-442ece4c5c94.png","bId":114,"oImage":"이미지2_메달.png"},{"NUMBER":13,"bSimpContent":"Recently, Kukdo obtained anti-bribery management system certification.","bSite":"en","bDate":"2024-08-27","bContent":"」（http://m.kukdo.com/en/index.do・3回目）
+  - 「ISO 37001 certification is an international standard granted to companies that have established a management system to systematically prevent corruption, minimize risks, and ensure an anti-bribery framework within the organization. Through this certification, Kukdo Chemical has proven its establishment of a globally recognized management system.」（http://m.kukdo.com/en/index.do・3回目）
+  - 「Since its founding, Kukdo Chemical has adhered to social ethics and morality while conducting fair business practices. Moving forward, we reaffirm our commitment to becoming a trusted partner for our customers in the global business environment, practicing transparent management, meeting stakeholder expectations, strengthening ESG management, and solidifying our growth as a sustainable company.」（http://m.kukdo.com/en/index.do・3回目）
+  - 「Kukdo Chemical has achieved ISCC PLUS certification for epoxy products in recognition of the of low-carbon production processes using raw materials derived from biomass and biowaste.」（http://m.kukdo.com/en/index.do・3回目）
+  - 「By obtaining ISCC PLUS certification, Kukdo Chemical has demonstrated the sustainability and eco-friendly competitiveness of its products. We will provide more eco-friendly products to our customers and society as a whole.」（http://m.kukdo.com/en/index.do・3回目）
+  - 「""By using Brity Messenger and the mobile app, active global networking and system accessibility have improved, and the time required for approval work has been reduced by applying the integrated approval process.""」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+  - 「Kukdo Chemical is has been working for produces chemical materials such as epoxy and high-functioning polyurethane.」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+- 製造業の実績：
+  - 「Kukdo Chemical is currently pursuing a broad and powerful digital transformation, including consulting for digital transformation, company-wide business management, innovation in production and manufacturing, and introduction of groupware.」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+  - 「Brity Works provides various functions for collaboration such as mail, payment, posting, scheduling, and messenger in an integrated form. If you use the integrated function, the inconvenience caused by the distribution of mail and payment systems will be solved.」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+  - 「Chemical Manufacturing」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「Industrial Adhesives, Specialty Chemicals, Corrosion Protection, Sustainable Materials, High Performance Coatings, Epoxy Resin, Polyurethane Systems, Composites Technology, Polymer Modification, Advanced Material Solutions」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「- Advanced raw materials for electronics, aerospace, coatings, construction」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「- Focus on industrial and eco-friendly materials」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「* Major Industrial Applications」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「- Electronics and aerospace」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+- 日本の担い手：
+  - 「日本映画学校（現日本映画大学）を卒業後、フリーランスのカメラアシスタントを務め、」（https://note.com/fromopuesto/n/n7ad60eb92145・3回目）
+  - 「『coso』には、日本語を話せるスタッフもいます！」（https://note.com/fromopuesto/n/n7ad60eb92145・3回目）
+  - 「Affordable Japanese-style chain → ④ Toyoko Inn Seoul Dongdaemun No.2 (from 11,552 yen)」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「For peace of mind with Japanese-language service → ⑦ Hotel Gracery Seoul (from 16,073 yen)」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「Japanese-style hotel within walking distance of Myeong-dong and Namdaemun / Lowest rate from 15,228 yen per room」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「4. Toyoko Inn Seoul Dongdaemun No. 2 [Japanese-style and Affordable]」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「Recommended for: Those who want to stay with the same comfort as in Japan / Those shopping in Dongdaemun / Solo business travelers」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「Selected based on official information and review ratings. It has the lowest rate among these 8 hotels, and its strength is that it is a Japanese business hotel chain, making it easy to understand how things work. As a note of caution, the Rakuten Travel guide mentions that there is no elevator at Exit 4. If you have a large suitcase, it is safer to check routes from other exits.」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「406 guest rooms; Japanese-speaking staff available. Hyundai City Outlet on the lower floors, surrounded by wholesale districts (Rakuten Travel)」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「⑦ Hotel Gracery Seoul [Japanese-owned / Rating-focused]」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「Japanese-owned hotel a 3-minute walk from City Hall Station / 4.61 review score / Lowest rate from 16,073 yen per room」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+  - 「Recommended for: First-time visitors to Korea who want Japanese-language service / Family trips / People who prioritize reviews」（https://note.com/sora__hack/n/n40c13c23f1ac?hl=en・3回目）
+- 規模・親会社：
+  - 「Kukdo Chemicalは26日、子会社のKukdo InternationalがLG化学の忠南・大山にあるBPAの生産・販売事業一切と運営に必要な資産などを譲り受けることを決定したと公示した」（https://biz.chosun.com/jp/jp-industry/2026/10/26/GDLRFSUHZ5D4HPFIK4XKS5NPFY/・3回目）
+  - 「Following last year’s acquisition of ISO 37301 (Compliance Management System) certification, Kukdo Chemical obtained ISO 37001 (Anti-Bribery Management System) certification in August of this year, once again demonstrating its commitment to the core management philosophy of \"legitimacy and justice\"」（http://m.kukdo.com/en/index.do・3回目）
+  - 「Previous groupware had the inconvenience of having to process mail and payment in different systems. Also, there was no mobile support, so employees were constantly asking for inconvenience and improvement.」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+  - 「By introducing AWS Cloud-based BrityWorks(Mail, Messenger) as a company-wide standard collaboration tool, collaboration among employees has become more effective.」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+  - 「Kukdo Chemical (KRX:007690) Revenue」（https://stockanalysis.com/quote/krx/007690/revenue/・3回目）
+  - 「Kukdo Chemical Revenue」（https://stockanalysis.com/quote/krx/007690/revenue/・3回目）
+  - 「Kukdo Chemical had revenue of 439.86B KRW in the quarter ending September 30, 2026, with 24.08% growth. This brings the company's total for the last twelve months to 1.76T, up 30.58% year-over-year. In the year 2025, Kukdo Chemical had annual revenue of 1.40T with 6.88% growth. That makes Kukdo Chemical the 6,445th largest company in the world by revenue and 286th in South Korea.」（https://stockanalysis.com/quote/krx/007690/revenue/・3回目）
+  - 「Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of」（https://stockanalysis.com/quote/krx/007690/revenue/・3回目）
+  - 「Kukdo Chemical Revenue, Funding & Valuation」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「Kukdo Chemical Revenue」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「View Financials And Employees At Kukdo Chemical」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+- 連絡先：
+  - 「pim.indonesia.contact.email」（https://www.dkshdiscover.com/ja/supplier/kukdo-chemical・3回目）
+  - 「Brity Works not only provides seamless connection between functions, but also security features such as encrypted storage of all data, virus detection of incoming emails, and spam filters made it possible to collaborate more safely.」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/kukdo-chemical-revenue・3回目）
+- 検索結果の抜粋：
+  - 「KUKDO CHEMICAL | Partner Supplier of DKSH — DKSHは、KUKDO CHEMICALの正規ディストリビューターとして、各種産業向けに高品質なスペシャルティケミカルおよび原材料を提供しています。 BtoBのお客様に最適なソリューションをお届けします。」（https://www.dkshdiscover.com/ja/supplier/kukdo-chemical・3回目）
+  - 「KUKDO — Electrical & Electronic Materials Kukdo is leading the industrial revolution with materials in all areas of electrical and electronics industries from advanced semiconductors to AI field.」（http://www.kukdo.com/en/index.do・3回目）
+  - 「KUKDO CHEMICAL Products - dkshdiscover.com — DKSHは、KUKDO CHEMICALの正規ディストリビューターとして、各種産業向けに高品質なスペシャルティケミカルおよび原材料を提供しています。 BtoBのお客様に最適なソリューションをお届けします。」（https://www.dkshdiscover.com/ja/supplier/products/kukdo-chemical・3回目）
+  - 「LG化学がBPA事業をKukdo Chemicalに売却 - ChosunBiz — Oct 26, 2026 · Kukdo Chemicalは26日、子会社のKukdo InternationalがLG化学の忠南・大山にあるBPAの生産・販売事業一切と運営に必要な資産などを譲り受けることを決定し ...」（https://biz.chosun.com/jp/jp-industry/2026/10/26/GDLRFSUHZ5D4HPFIK4XKS5NPFY/・3回目）
+  - 「Kukdo Chemical America Inc. | エポキシ樹脂および化学材料... — ククド・ケミカル・アメリカ社 Kukdo Chemical America Inc.は、エポキシ樹脂および特殊化学材料のリーディングサプライヤーであり、高度な製造能力とグローバルな流通能力により、北米全域の多様な産業にサービスを提供しています。」（https://www.unisco.com/ja/importers/kukdo-chemical-america-inc・3回目）
+  - 「KUKDO — Acrylate Acrylate is an eco-friendly resin that widely used as coating or electronic materials. Recently, its applicable ares are being expanded such as high-end automotive coating and 3D printing materials.」（http://www.kukdo.com/en/index.do・3回目）
+  - 「KUKDO — Kukdo is leading the industrial revolution with materials in all areas of electrical and electronics industries from advanced semiconductors to AI field.」（http://m.kukdo.com/en/index.do・3回目）
+  - 「Global Network | KUKDO — Half of our products are manufactured at the Iksan Production site, KUKDO’s main factory. The products manufactured here are exported to the world market and utilized for various industrial materials.」（http://m.kukdo.com/en/company/businessPlace.do・3回目）
+  - 「KUKDO — Recently, Kukdo obtained anti-bribery management system certification. Epoxy, which can be easily found in our everyday life, is a resin used throughout the industry and is an indispensable material for modern society.」（http://www.kukdo.com/en/index.do・3回目）
+  - 「Value System | KUKDO — We have been standing by customer as a trusted partner who contributes their success. Our long standing partnership seeking to maximize customer’s satisfaction is the foundation for realizing differentiated customer value.」（http://www.kukdo.com/en/company/valueSystem.do・3回目）
+  - 「Trustworthy partner to digital transformation, Brity Works ...KUKDO10 Manufacturing Case Studies [Detailed Review] [2026]Kukdo Chemical: Materials Science | Dassault SystèmesKUKDO — Kukdo Chemical is has been working for produces chemical materials such as epoxy and high-functioning polyurethane. Established in 1972, Kukdo Chemical is the world's No. 1 company in the field of epoxy, a thermosettin」（https://www.samsungsds.com/en/case-study/brityworks-kukdo.html・3回目）
+  - 「KUKDO — Recently, Kukdo obtained anti-bribery management system certification. Kukdo promotes ESG management by joining the UN Global Compact. Epoxy, which can be easily found in our everyday life, is a resin used throughout the industry and is an indispensable material for modern society.」（http://m.kukdo.com/en/index.do・3回目）
+- 従業員数：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部33頁・検索13回）
+- 料金：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部33頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部33頁・検索13回）
 
 ## KUKDO CHEMICAL CO., LTD.
 - 公式URL：https://inchem92.tradekorea.com/（search:ddgs:google:KUKDO CHEMICAL CO., LTD.）
@@ -123258,6 +124068,66 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 連絡先：記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式15頁／PDF・画像2件／外部20頁・検索12回）
 
+## Kroeplin
+- 公式URL：https://www.kroeplin.com/（given）
+- 採用・広告の製品：
+  - 「WIN_20200917_13_03_05_Pro.jpg」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「Learn in this video how an application with the Kroeplin Measurement Robot (KMR) can look!」（https://www.youtube.com/watch?v=W9KN2_CSLws・3回目）
+  - 「In this example, precision turned parts with holes and key surfaces are fully automatically measured by a robot (in this case, a U」（https://www.youtube.com/watch?v=W9KN2_CSLws・3回目）
+  - 「In this example, precision turned parts with holes and key surfaces are fully automatically measured by a robot (in this case, a UR5e from Universal Robots) and sorted into acceptable (i.O.) and defective (n.i.O.) parts.」（https://www.youtube.com/watch?v=W9KN2_CSLws・3回目）
+  - 「Maximum productivity through automated quality control!」（https://www.youtube.com/watch?v=W9KN2_CSLws・3回目）
+  - 「Kroeplin, S.R.O. Company Profile - Czech Republic | Financials & Key Executives | EMIS」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「Computer and Electronic Product Manufacturing」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「Net Profit/Loss for the Period」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「Operating Profit Margin」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「Power search is only available to our premium service subscribers.」（https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749・3回目）
+  - 「Learn more about the North Data Premium Service」（https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749・3回目）
+- 製造業の実績：
+  - 「Computer and Electronic Product Manufacturing」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「Semiconductor and Other Electronic Component Manufacturing」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「Other Electronic Component Manufacturing」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+- 日本の担い手：
+  - 「D450 Kroeplin | 日本」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「D450 Kroeplin 日本での販売」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「は、日本において」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「日本 で Kroeplin の D450 を購入するにはどこで買えばいいですか？」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「私たちは 日本 全域のお客様に競争力のある価格と信頼できるサービスを提供しています」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「日本 における Kroeplin の公式販売代理店または販売者は誰ですか？」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「私たちは Kroeplin の公式販売代理店または販売者ではありませんが、信頼できるルートから製品を調達し、競争力のある価格でオリジナルの Kroeplin 製品を提供しています」（https://www.yusaki.ne.jp/%E5%95%86%E5%93%81%E5%90%8D/d450・3回目）
+  - 「日本で ユサキオートメーション合同会社 からKroeplinのの販売」（https://www.ontrium.com/ja/japan/brands/kroeplin・3回目）
+  - 「日本でのKroeplinの競争力のある販売価格」（https://www.ontrium.com/ja/japan/brands/kroeplin・3回目）
+  - 「日本でKroeplinの製品を提供しています」（https://www.ontrium.com/ja/japan/brands/kroeplin・3回目）
+  - 「ユサキオートメーション合同会社はたくさんの海外メーカーを取り扱う日本の商社です」（https://www.ontrium.com/ja/japan/brands/kroeplin・3回目）
+  - 「当社は、このブランドの公認卸売業者または代理店ではありません」（https://www.ontrium.com/ja/japan/brands/kroeplin・3回目）
+- 規模・親会社：
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「Total Operating Revenue」（https://www.emis.com/php/company-profile/CZ/Kroeplin_SRO_en_4871676.html・3回目）
+  - 「For this company, Revenue numbers are only available to」（https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749・3回目）
+  - 「For this company, Employees numbers are only available to」（https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749・3回目）
+- 連絡先：
+  - 「If you put a company on your watch list, we'll notify you on your email」（https://www.northdata.com/Kroeplin+GmbH,+Schl%C3%BCchtern/Amtsgericht+Hanau+HRB+90749・3回目）
+- 検索結果の抜粋：
+  - 「Kroeplin | 日本 - yusaki.jp — Kroeplin製品は日本にてユサキ・オートメーション合同会社が販売中。正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。」（https://www.yusaki.jp/Kroeplin-製品販売_日本-119913・3回目）
+  - 「Kroeplin | ユサキオートメーション / 日本 | ユサキ・オートメーショ... — Kroeplin Germany · 圧力削減バルブ 01 — ブランド 製品 Kroeplin の販売 日本 ユサキオートメーション-日本から提供される製品 Kroeplin は、過去7年間に渡り最良の価格と配送期日で 世界各国の製品市場から弊社の顧客に提供され続けてきました。」（https://www.yusaki-japan.com/kroeplin・3回目）
+  - 「D450 Kroeplin | 日本 — 日本でKroeplin D450の最高の価格と最速の配送をユサキ・オートメーション合同会社から取得。 専門的なサポートと個別見積もりのために今すぐお問い合わせください。」（https://www.yusaki.ne.jp/商品名/d450・3回目）
+  - 「日本で ユサキオートメーション合同会社 からKroeplinのの販売 — ユサキオートメーション合同会社はたくさんの海外メーカーを取り扱う日本の商社です。その海外メーカーの1つはKroeplinです。修理や新規設置のためにパーツ部品が必要な場合、Kroeplinの製品はお客様のニーズにお応え致します。」（https://www.ontrium.com/ja/japan/brands/kroeplin・3回目）
+  - 「Kroeplin - A2100 | ユサキ・オートメーション合同会社 日本 — 日本 で Kroeplin の A2100 を購入するにはどこで買えばいいですか？ ユサキ・オートメーション合同会社 で Kroeplin の A2100 を購入できます。 私たちは 日本 全域のお客様に競争力のある価格と信頼できるサービスを提供しています。 A2100 の価格はいくらですか？」（https://www.yusaki-japan.com/a2100?product_name=a2100&brand_id=19913・3回目）
+  - 「The measure of all things - Kroeplin GmbH — The measure of all things. Kroeplin Längenmesstechnik: Innovative and precise measuring instruments for exact measurement of lengths, diameters and thicknesses. The measure of all things worldwide.」（https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf・3回目）
+  - 「Vertriebspartner weltweit | KROEPLIN — Finden Sie Ihren KROEPLIN Vertriebspartner weltweit. Unser internationales Partnernetzwerk berät Sie kompetent zu Schnelltastern, Präzisionsmessgeräten und individuellen Messlösungen.」（https://kroeplin.com/vertriebspartner/・3回目）
+  - 「Kroeplin | 日本 — Kroeplin製品は日本にてユサキ・オートメーション合同会社が販売中。正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。」（https://www.yusaki.jp/Kroeplin-製品販売_日本-119913・3回目）
+  - 「日本で ユサキオートメーション合同会社 からKroeplinのの販売 — 日本でKroeplinの製品を提供しています。 ユサキオートメーション合同会社はたくさんの海外メーカーを取り扱う日本の商社です。その海外メーカーの1つはKroeplinです。」（https://www.ontrium.com/ja/japan/brands/kroeplin・3回目）
+  - 「The measure of all things - Kroeplin GmbH — Careful observation and analysis of the market, flexible realization of requirements, convincing measuring concepts - that is the philosophy that makes Kroeplin successful.」（https://kroeplin.com/wp-content/uploads/Kataloge/Katalog_EN.pdf・3回目）
+  - 「Kataloge - KROEPLIN GmbH – Schnelltaster & Präzisionsmessgeräte — Explore Kroeplin GmbH's catalogues featuring innovative precision measurement devices and accessories. Find the perfect tools for accurate length and dimension measurements.」（https://www.kroeplin.com/en/downloads/catalogues/・3回目）
+  - 「The Kroeplin-Measuring-Robot | Example application - YouTube10 Manufacturing Case Studies [Detailed Review] [2026]Anwenderbericht: Kroeplin Längenmesstechnik | GAIN SoftwarePretty proud of this one. | Ben Kroeplin - LinkedInERP Customer Success Stories & Case Studies | Syspro — Mar 31, 2025 · Learn in this video how an application with the Kroeplin Measurement Robot (KMR) can look!In this example,」（https://www.youtube.com/watch?v=W9KN2_CSLws・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+
 ## Kumho Petrochemical
 - 公式URL：https://www.kkpc.com/eng/（given）
 - 創業年度：Founded：Dec 28. 1970（https://www.kkpc.com/eng/company/intro/intro/・1回目）
@@ -123537,6 +124407,33 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式20頁／PDF・画像4件／外部22頁・検索12回）
+
+## KÖPRÜ METAL SAN. VE TİC. A.Ş.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Exhibitors & Products」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+  - 「KÖPRÜ METAL SAN. VE TİC. A.Ş.」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+  - 「Metal - sheet metal processing machines」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+  - 「https://koprumetal.com/」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+  - 「Protection of Personal Data」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+- 検索結果の抜粋：
+  - 「KÖPRÜ METAL SAN. VE TİC. A.Ş. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+  - 「KÖPRÜ METAL SAN. VE TİC. A.Ş. - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/brand/kopru-metal-san-ve-tic-as・3回目）
+  - 「KÖPRÜ METAL SAN. VE TİC. A.Ş. - LinkedIn — KÖPRÜ METAL SAN. VE TİC. A.Ş. | 545 followers on LinkedIn. Alüminyum Levha Ürünleri Ticaretin de 32.yıl | Alüminyum Levha ürünleri pazarına 35 yıldır hizmet veren bir firmayız ...」（https://www.linkedin.com/company/k-pr-metal-san-ve-tic-a-・3回目）
+  - 「KÖPRÜ METAL SAN. VE TİC. A.Ş. - LinkedIn — KÖPRÜ METAL SAN. VE TİC. A.Ş. | 546 followers on LinkedIn. Alüminyum Levha Ürünleri Ticaretin de 32.yıl | Alüminyum Levha ürünleri pazarına 35 yıldır hizmet veren bir firmayız ...」（https://www.linkedin.com/company/k-pr-metal-san-ve-tic-a-・3回目）
+  - 「KÖPRÜ METAL SAN. VE TİC. A.Ş. Information - RocketReachKöprü Metal - Overview, News & Similar companies | ZoomInfo.comKÖPRÜ METAL SAN. VE TİC. A.Ş. - LinkedInKöprü Metal - turkishaluminium365.comAbout Us – Köprü MetalKÖPRÜ METAL SAN. VE TİC. A.Ş. Overview - SignalHire — KÖPRÜ METAL SAN. VE TİC. A.Ş. is a Mining company located in TR with 11 employees. Find top employees, contact details and busine」（https://rocketreach.co/kopru-metal-san-ve-tic-as-profile_b421628afedab58b・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部21頁・検索20回）
 
 ## LAIZHOU XINYUE MACHINERY CO.,LTD.
 - 公式URL：特定できず（not_found）
@@ -124160,6 +125057,21 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）
 
+## LEADYANG PRECISION TECHNOLOGY CO.LTD
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## LEAM Technologies GmbH
 - 公式URL：https://www.leam.tech（given）
 - 採用・広告の製品：
@@ -124453,6 +125365,70 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 株主：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部32頁・検索13回）
 - 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部32頁・検索13回）
 - 料金：記載なし（3回確認済み：公式20頁／PDF・画像1件／外部32頁・検索13回）
+
+## LINDAU CHEMICALS
+- 公式URL：https://www.lindau.net/（search:ddgs:bing:LINDAU CHEMICALS）
+- 採用・広告の製品：
+  - 「Our anhydride and copolymer products are used by companies across the globe.」（https://www.lindau.net/・1回目）
+  - 「Anhydride based curing agents, low viscosity resins, catalysts and promoters.」（https://www.lindau.net/・1回目）
+  - 「Acrylic copolymer coatings formulated as clear or pigmented products.」（https://www.lindau.net/・1回目）
+  - 「Lindau Chemicals, Inc. was formed in 1967 as a producer of specialty organic chemicals. The company produces the Lindride family of anhydrides, Lindron copolymer coatings and Maldene reactive copolymers. Our chemical products are produced at our state of the art production facility in Columbia, South Carolina and sold worldwide.」（https://www.lindau.net/・1回目）
+  - 「Lindau Chemicals, Inc. was formed in 1967 as a producer of specialty organic compounds. The company's founders, experienced in industrial chemistry and chemical production, first set out in toll and custom manufacturing.」（https://www.lindau.net/about-lindau.htm・1回目）
+  - 「However, before long Lindau was directing more and more attention to its proprietary products. Before the end of its first year, the company was producing Methyltetrahydrophthalic Anhydride - today marketed under the name LINDRIDE - as a curing agent for epoxy resins.」（https://www.lindau.net/about-lindau.htm・1回目）
+  - 「We have a thorough Process Safety Management Program to help prevent accidental releases and fires. The program includes procedures for analyses of manufacturing processes, called Process Hazard Analysis which is a systematic approach to identifying, evaluating, and controlling the hazards of process and the use, storage and handling of all hazardous chemicals.」（https://www.lindau.net/about-lindau.htm・1回目）
+  - 「Privately Held Businesses」（https://gracematthews.com/transactions/lindau/・3回目）
+  - 「Private Equity Groups」（https://gracematthews.com/transactions/lindau/・3回目）
+  - 「Securities are offered through GM Securities, LLC, which is indirectly owned by Grace Matthews, Inc., and a registered broker dealer and member of the Financial Industry Regulatory Authority and Securities Investor Protection Corporation.」（https://gracematthews.com/transactions/lindau/・3回目）
+  - 「Lindau Chemicals Revenue, Growth & Competitor Profile」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Company Profile & Annual Report for Lindau Chemicals」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+- 製造業の実績：
+  - 「Our anhydride and copolymer products are used by companies across the globe.」（https://www.lindau.net/・1回目）
+  - 「Lindau Chemicals, Inc. was formed in 1967 as a producer of specialty organic compounds. The company's founders, experienced in industrial chemistry and chemical production, first set out in toll and custom manufacturing.」（https://www.lindau.net/about-lindau.htm・1回目）
+  - 「We have a thorough Process Safety Management Program to help prevent accidental releases and fires. The program includes procedures for analyses of manufacturing processes, called Process Hazard Analysis which is a systematic approach to identifying, evaluating, and controlling the hazards of process and the use, storage and handling of all hazardous chemicals.」（https://www.lindau.net/about-lindau.htm・1回目）
+  - 「325 Chemical Manufacturing」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「3251 Basic Chemical Manufacturing」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Lindau Chemicals is classified as operating in the Chemical Manufacturing industry, NAICS Code 325.」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「SYNTHETIC POLYMERS FOR USE IN THE INDUSTRIAL ARTS」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「These companies are in the same general field as Lindau Chemicals and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+- 規模・親会社：
+  - 「has been acquired by Platform Partners’ portfolio company」（https://gracematthews.com/transactions/lindau/・3回目）
+  - 「Securities are offered through GM Securities, LLC, which is indirectly owned by Grace Matthews, Inc., and a registered broker dealer and member of the Financial Industry Regulatory Authority and Securities Investor Protection Corporation.」（https://gracematthews.com/transactions/lindau/・3回目）
+  - 「Annual Revenue, Growth & Competitor Analysis Report for Lindau Chemicals - IncFact」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Lindau Chemicals Revenue, Growth & Competitor Profile」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「See Exact Annual Revenue」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Note: Revenues for privately held companies are statistical evaluations.」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「What is the company's size? (Annual sales and employees)」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Lindau Chemicals's annual revenues are $10 - $100 million」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「(see exact revenue data)」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Lindau Chemicals Annual Revenue and Growth Rate」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Note: Lindau Chemicals's revenues are gauged from an analysis of company filings.」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+- 連絡先：
+  - 「For questions or orders, please contact us.」（https://www.lindau.net/・1回目）
+  - 「info@gracematthews.com」（https://gracematthews.com/transactions/lindau/・3回目）
+  - 「B2B email lists」（https://growjo.com/company/Lindau_Chemicals・3回目）
+  - 「B2B Email Finder」（https://growjo.com/company/Lindau_Chemicals・3回目）
+- 検索結果の抜粋：
+  - 「Lindau Chemicals – Grace Matthews — Featuring a portfolio of branded products, including Lindron, LS Series, and Lindride, Lindau serves a diverse range of end markets such as electrical components, infrastructure, aerospace and defense, medical devices, sporting goods, and industrial coatings.」（https://gracematthews.com/transactions/lindau/・3回目）
+  - 「Lindau Chemicals - RBH Group — Lindau Chemicals supplies specialty organic chemicals including epoxy curing agents, coating resins and adhesion promoters for use in resin, coating and composite systems. Its Lindride epoxy curing agents are widely used to deliver controlled curing performance, durability and adhesion in demanding industrial applications.」（https://www.rbhltd.com/en/partners/lindau-chemicals/・3回目）
+  - 「South Coast Terminals acquires Lindau Chemicals to expand ... — Aug 5, 2025 · South Coast Terminals LLC has acquired Lindau Chemicals Inc., a Columbia, S.C.-based supplier of additives used in composites and coatings, for an undisclosed price.」（https://www.plasticsnews.com/news/south-coast-terminals-acquires-lindau-chemicals-expand-specialty-additives-business/・3回目）
+  - 「Lindau Chemicals - Overview, News & Similar companies ... — View Lindau Chemicals (www.lindau.net) location in South Carolina, United States , revenue, industry and description. Find related and similar companies as well as employees by title and much more.」（https://www.zoominfo.com/c/lindau-chemicals-inc/69502985・3回目）
+  - 「Lindau Chemical | Specialty Organic Chemical Company ... — Lindau Chemicals, Inc. was formed in 1967 as a producer of specialty organic chemicals. The company produces the Lindride family of anhydrides, Lindron copolymer coatings and Maldene reactive copolymers.」（https://www.lindau.net/・3回目）
+  - 「Lindau Chemicals | Organic Acids and Anhydrides — Lindau Chemicals manufactures epoxy curing agents, copolymers and coatings. Explore its product range, applications, manufacturing background and contact details.」（https://www.matilogistics.com/supplier/lindau-chemicals-inc・3回目）
+  - 「Lindau Chemicals, Inc. - LookChem — Lindau Chemicals, Inc. was formed in 1967 as a producer of specialty organic compounds. The company's founders, experienced in industrial chemistry and chemical production, first set out in toll and custom manufacturing.」（https://www.lookchem.com/firm/lindau-chemicals-inc--108509.html・3回目）
+  - 「Lindau Chemicals Inc. | BBB Reviews | Better Business Bureau — View BBB customer reviews of Lindau Chemicals Inc.. Leave a review and share your experience with the BBB and Lindau Chemicals Inc..」（https://www.bbb.org/us/sc/columbia/profile/producers/lindau-chemicals-inc-0663-11000210/customer-reviews・3回目）
+  - 「Lindau Chemicals Revenue, Growth & Competitor ProfileLindau Chemicals – Strategic Position & Company Metrics – 2026Lindau Chemicals: Revenue, Competitors, AlternativesLindau Chemicals Information - RocketReachLindau Chemicals - Overview, News & Similar companies ...Linde Financial Statements 2016-2026 | LIN - MacrotrendsLindau Chemicals - Crunchbase Company Profile & Funding — Nov 16, 2026 · Linda」（https://incfact.com/company/lindauchemicals-columbia-sc/・3回目）
+  - 「Lindau Chemicals – Strategic Position & Company Metrics – 2026 — Discover Lindau Chemicals's estimated revenue, valuation, funding history, employee data, and top competitors.」（https://compworth.com/company/lindau-chemicals・3回目）
+  - 「Lindau Chemicals: Revenue, Competitors, Alternatives — Lindau Chemicals is a chemicals company based out of United States. Lindau Chemicals top competitors are FCT Water Treatment, Solvay USA and Fleurchem and they have annual revenue of $3.9M and 28 employees.」（https://growjo.com/company/Lindau_Chemicals・3回目）
+  - 「Lindau Chemicals Information - RocketReachLindau Chemicals - Overview, News & Similar companies ...Linde Financial Statements 2016-2026 | LIN - MacrotrendsLindau Chemicals - Crunchbase Company Profile & Funding — Lindau Chemicals is a Chemical Manufacturing, Chemicals, and Chemicals, Petrochemicals, Glass & Gases company located in Columbia, South Carolina with $10 million in revenue and 31 employ」（https://rocketreach.co/lindau-chemicals-profile_b44469c1fa939927・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部31頁・検索13回）
 
 ## LINEMEDIA BİLİŞİM LTD. ŞTİ.
 - 公式URL：特定できず（not_found）
@@ -125805,6 +126781,21 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部39頁・検索13回）
 - 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部39頁・検索13回）
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部39頁・検索13回）
+
+## LV INTERNATIONAL CO. LTD.
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）
 
 ## LX Cutting Machine
 - 公式URL：特定できず（not_found）
@@ -130234,6 +131225,57 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式9頁／PDF・画像4件／外部28頁・検索12回）
 
+## Litz Hitech Corporation
+- 公式URL：https://www.litzhitech.com/（search:ddgs:google:Litz Hitech）
+- 株主：No funding（https://prospeo.io/c/litz-hitech-revenue・3回目）
+- 売上高：$7,714,000（https://prospeo.io/c/litz-hitech-revenue・3回目）
+- 所在地：Taichung City, Taichung City, Taiwan, Province of China（https://prospeo.io/c/litz-hitech-revenue・3回目）
+- 採用・広告の製品：
+  - 「Processing Equipments」（https://www.litzhitech.com/msg/company-profile.html・1回目）
+  - 「Company Profile - Litz Hitech Corp.」（https://www.litzhitech.com/msg/company-profile.html・1回目）
+  - 「A machining center and a professional manufacturing company of CNC machine tools, precision machinery and ultrasonic processing machine」（https://www.litzhitech.com/msg/company-profile.html・1回目）
+  - 「Precision CNC boring and milling machine」（https://www.tysia.org/en/product/member/litz-hitech-corporation・3回目）
+  - 「Taichung City, Taichung City, Taiwan, Province of China」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「View contact profiles from」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「Litz Hitech has approximately」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「employees. The company continues to grow its workforce to support its business operations and expansion.」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「Get Targeted Leads for free」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+- 製造業の実績：
+  - 「A machining center and a professional manufacturing company of CNC machine tools, precision machinery and ultrasonic processing machine」（https://www.litzhitech.com/msg/company-profile.html・1回目）
+  - 「LITZ HITECH CORPORATION | CNC Machine Tool Manufacturer | TYSIA」（https://www.tysia.org/en/product/member/litz-hitech-corporation・3回目）
+- 規模・親会社：
+  - 「Litz Hitech Revenue, Funding & Valuation」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「View Financials And Employees At Litz Hitech」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「industry and current estimated revenues」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「Employees by Management Level」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「What are the revenues of Litz Hitech?」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「Litz Hitech generates an estimated annual revenue of」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「. This revenue figure reflects the company's market position and business performance in its industry.」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「. This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「How many employees does Litz Hitech have?」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「employees. The company continues to grow its workforce to support its business operations and expansion.」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+- 連絡先：
+  - 「Build leads list with verified emails & mobiles」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+- 検索結果の抜粋：
+  - 「Litz Hitech Corp. — A machining center and a professional manufacturing company of CNC machine tools, precision machinery and ultrasonic processing machine, Litz Hitech Corp. was established in 1987. After establishment, we have been devoting to the development and manufacture of CNC machine tools. The main products are vertical machining centers, horizontal machining centers, CNC lathes, drilling」（https://www.litzhitech.com/・3回目）
+  - 「Litz Hitech Corp. — All the photos contained herein are for reference only. In case of any discrepancy with the actual machine parts, the actual machine shall prevail. LITZ reserves the right to modify the product specifications, appearance, equipment or discontinue the products.」（https://www.litzhitech.com/product.html・3回目）
+  - 「LITZ HITECHモデル、販売、オークション、募集、営業所、販売代理店、... — established in 1987, litz is located at yu shing indstry park, taichung, taiwan. except its own brand, litz also provides oem and odm products to the customers. customers cover everywhere around the world. in 2004, litz extended its production base to jiaxiang economic development zone, china. the main focus is the manufacturing of machining center.」（https://www.machinetools.com/ja/brands/litz-hitech・3回目）
+  - 「LITZ HITECH CORPORATION :: LITZ HITECH CORPORATION — A machining center and a professional manufacturing company of CNC machine tools, precision machinery and ultrasonic processing machine Litz Hitech Corp. was established in 1987. After establishment, we have been devoting to the development and manufacture of CNC machine tools. The main products are vertical machining centers, horizontal machini」（https://industry.meettaiwan.com/smartmachinery/en-us/suppliers/detail?id=159・3回目）
+  - 「Litz Hitech Corp. — Litz Hitech Corp. ADD : No. 18, You 9th Rd., Dajia Dist., Taichung City 437, Taiwan TEL: + 886-4-2681 5711 FAX: + 886-4-2681 5108」（https://www.litzhitech.com/webls-en-us/contact/contact.html・3回目）
+  - 「LITZ HITECH CORPORATION :: LITZ HITECH CORPORATION — Litz Hitech Corp. was established in 1987. After establishment, we have been devoting to the development and manufacture of CNC machine tools. The main products are vertical machining centers, horizontal machining centers, CNC lathes, drilling and tapping machines, five-axis machining centers, turning and milling machines and precision boring ma」（https://industry.meettaiwan.com/smartmachinery/en-us/suppliers/detail?id=159・3回目）
+  - 「LITZ HITECH CORPORATION | TYSIA Industrial Association — LITZ HITECH CORPORATION is a TYSIA member. Find its company profile, product information, services, and contact details to support your sourcing and business partnership needs.」（https://www.tysia.org/en/product/member/litz-hitech-corporation・3回目）
+  - 「Litz Hitech Corp - JBM Technologies — Litz’s core products include CNC Vertical Machining Centers, 5 Axes High-Precision Machines, CNC Turning Centers, CNC Horizontal Milling Centers, High-Speed Tapping Centers, Boring Centers and Ultrasonic Applications. Today, Litz Hitech outputs more than 2,000 machines annually and is aggressively expanding year after year.」（https://www.jbmtechnologies.com/litz-hitech-corp・3回目）
+  - 「Litz Hitech Corp. — About LITZ A machining center and a professional manufacturing company of CNC machine tools, precision machinery and ultrasonic processing machine, Litz Hitech Corp. was established in 1987. After establishment, we have been devoting to the development and manufacture of CNC machine tools.」（https://www.litzhitech.com/・3回目）
+  - 「Litz Hitech Corp. — In case of any discrepancy with the actual machine parts, the actual machine shall prevail. LITZ reserves the right to modify the product specifications, appearance, equipment or discontinue the products.」（https://www.litzhitech.com/product.html・3回目）
+  - 「Litz Hitech Revenue, Funding & Valuation - prospeo.io — Litz Hitech has revenue of $23,200,000, estimated valuation of $74,100,000. Find contacts and company information on Prospeo.」（https://prospeo.io/c/litz-hitech-revenue・3回目）
+  - 「Litz Hitech - Crunchbase Company Profile & FundingLitz Hitech Corp.Litz Hitech Corp Information - RocketReachLitz Hitech Corp.:Financial,Market Cap,Revenue & Financial ...LITZ Tech - Crunchbase Company Profile & FundingHi-Tech Solutions – Industry Ranking & Company Valuation – 2026 — Litz Hitech manufactures CNC machine tools, precision machinery, and ultrasonic processing machines. A machining ce」（https://www.crunchbase.com/organization/litz-hitech・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部22頁・検索13回）
+
 ## Livefeather
 - 公式URL：https://www.livefeather.com（given）
 - 採用・広告の製品：
@@ -133157,6 +134199,83 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部40頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部40頁・検索12回）
 
+## MAKINO
+- 公式URL：https://www.makino.com/（search:ddgs:google:MAKINO）
+- 採用・広告の製品：
+  - 「Preventative Maintenance」（https://www.makino.com/・1回目）
+  - 「Promise of Performance」（https://www.makino.com/・1回目）
+  - 「Produce higher quality parts with less waste and repair.」（https://www.makino.com/・1回目）
+  - 「Makino Support and Training」（https://www.makino.com/・1回目）
+  - 「At every stage of setup and operation, you’re backed by highly skilled engineering, training and repair professionals. Our service team is local, available 24/7 and is passionate about your success.」（https://www.makino.com/・1回目）
+  - 「Makino employees are diverse, creative professionals committed to solving the unique challenges that fall under their expertise. They believe in Makino and we believe in them.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「Makino employees are diverse, creative professionals committed to solving the unique challenges that fall under their expertise. They use their skills to create a customer service experience unlike any other. They believe in Makino—and we believe in them.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「As the industry leader in CNC machine design and digital innovation, Makino introduces game-changing solutions for premium performance. We produce the world’s most accurate and highest quality metal-cutting and EDM machines.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「Manufacturing Is No Longer Just a Physical Process.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「How you program, control and manage metal cutting machines is changing forever. Digital connectivity is transforming manufacturing and how we all see the world, right before our eyes. Makino is at the digital edge working to provide more information,...」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「Makino is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to age, race, color, religion, sex, sexual orientation, gender identity, national origin, disability or protected veterans status. For our EEO Policy statement, please」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「The EPPA prohibits most private employers from using lie detector tests, either for pre-employment screening or during the course of employment. For our Policy please click here.」（https://www.makino.com/en-us/about-us/careers・1回目）
+- 製造業の実績：
+  - 「CNC Machine Tool Manufacturer & Machining Centers」（https://www.makino.com/・1回目）
+  - 「Manufacturing Is No Longer Just a Physical Process.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「How you program, control and manage metal cutting machines is changing forever. Digital connectivity is transforming manufacturing and how we all see the world, right before our eyes. Makino is at the digital edge working to provide more information,...」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「Discover how easy it will be to shape your business with a Makino machine on your shop floor.」（https://www.makino.com/en-us/about-us/request-a-quote・1回目）
+  - 「Makino machines and technology provide precision and flexibility for manufacturing medical parts.」（https://www.makino.com/en-us/machine-technology/industries・1回目）
+  - 「Semiconductor product manufacturing requires unique capabilities. Makino meets the need.」（https://www.makino.com/en-us/machine-technology/industries・1回目）
+  - 「Exploring possibilities for Automated Machining for Automotive and Industrial Engine Blocks with BluePrint Engines. Learn about what it's like working with Makino. This customer story provides a first hand perspective of what it is like to work with Makino from one of our customers - BluePrint Engines....」（https://www.makino.com/en-us/machine-technology/industries・1回目）
+  - 「New machine doubles rough machining rates without increasing manufacturing costs」（https://www.makino.com/en-us/machine-technology/industries・1回目）
+  - 「To be competitive in the marketplace manufacturers must continuously identify opportunities to improve efficiency and increase capacity while maintaining the highest level of quality. Makino, the industry leader in low...」（https://www.makino.com/en-us/machine-technology/industries・1回目）
+  - 「Makino Partners with Miami University and Butler Tech to Launch Advanced Manufacturing Workforce and Innovation Hub」（https://www.makino.com/en-us/machine-technology/industries・1回目）
+  - 「MASON, OH, FEBRUARY 16, 2026 – Makino, a global leader in advanced machining solutions, has announced a new partnership with Miami University and Butler Tech to establish the Advanced Manufacturing Workforce and...」（https://www.makino.com/en-us/machine-technology/industries・1回目）
+  - 「/en-us/machine-technology/industries/aerospace」（https://www.makino.com/en-us/machine-technology/industries/aerospace%20・1回目）
+- 日本の担い手：
+  - 「With headquarters in Tokyo and facilities all over the globe, Makino connects the world to the latest developments in CNC machining technology.」（https://www.makino.com/en-us/about-us/global-overview・1回目）
+  - 「3-19, Nakane 2-chome, Meguro-ku, Tokyo 152, Japan」（https://www.makino.com/en-us/about-us/global-overview・1回目）
+  - 「Develops Japan's first NC milling machine.」（https://ir.makino.co.jp/en/company/history/・3回目）
+  - 「Makino is listed on the Second Section of the Tokyo Stock Exchange, capitalized at 200 million yen.」（https://ir.makino.co.jp/en/company/history/・3回目）
+  - 「Develops Japan's first machining center.」（https://ir.makino.co.jp/en/company/history/・3回目）
+  - 「Makino is listed on the First Section of the Tokyo Stock Exchanges, capitalized at 1 billion yen.」（https://ir.makino.co.jp/en/company/history/・3回目）
+  - 「マキノ（Makino）の軌跡：日本初のNCフライス盤とマシニングセンタを開拓した80余年の革新」（https://ja.mfgrobots.com/equipment/cnc/1007013234.html・3回目）
+  - 「日本工作機械業界の代表・牧野常三郎氏がインドを訪問し、インド政府に「2年でNC工作機械を開発する」と約束」（https://ja.mfgrobots.com/equipment/cnc/1007013234.html・3回目）
+  - 「富士通子会社と協業し、日本でNC工作機械を創出」（https://ja.mfgrobots.com/equipment/cnc/1007013234.html・3回目）
+  - 「「クラブにゴルフをさせるな」というなんともクラブメーカーらしかぬフィロソフィーの元、かつて日本一の生産量を誇った国産アイアンヘッドのメッカ、兵庫県市川町から世界に向けて発信をするクラブメーカーです」（https://www.makinogolf.jp/・3回目）
+  - 「Note: US dollar amounts have been translated from yen, for convenience only, at the rate of ¥151.41=US$1, the approximate Tokyo foreign exchange」（https://ir.makino.co.jp/en/library/annual-report/pdf/2024/makino_ar2024_3.pdf・3回目）
+  - 「mission is to contribute to the development of industry in Japan and around the world by quickly discerning and」（https://ir.makino.co.jp/en/library/annual-report/pdf/2024/makino_ar2024_3.pdf・3回目）
+- 規模・親会社：
+  - 「Makino employees are diverse, creative professionals committed to solving the unique challenges that fall under their expertise. They believe in Makino and we believe in them.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「Makino employees are diverse, creative professionals committed to solving the unique challenges that fall under their expertise. They use their skills to create a customer service experience unlike any other. They believe in Makino—and we believe in them.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「o recognizes that there may be occasions where employees need to take a leave for reasons covered by the Family and Medical Leave Act of 1993 (FMLA) as amended. For our Policy Statement, please click here.」（https://www.makino.com/en-us/about-us/careers・1回目）
+  - 「Makino is a multinational company hiring the very best people from around the globe. Shaping the future through manufacturing can be quite an adventure. We’re looking for passionate professionals to be part of that adventure.」（https://www.makino.com/en-us/about-us・1回目）
+  - 「or contact Kimberly Carroll, director of marketing, Makino Inc.」（https://www.makino.com/en-us/newsroom/press-releases/makino-partners-with-miami-university-and-butler-t・1回目）
+  - 「Makino is listed on the Second Section of the Tokyo Stock Exchange, capitalized at 200 million yen.」（https://ir.makino.co.jp/en/company/history/・3回目）
+  - 「Makino is listed on the First Section of the Tokyo Stock Exchanges, capitalized at 1 billion yen.」（https://ir.makino.co.jp/en/company/history/・3回目）
+  - 「富士通子会社と協業し、日本でNC工作機械を創出」（https://ja.mfgrobots.com/equipment/cnc/1007013234.html・3回目）
+  - 「Corporate Backed or Acquired」（https://pitchbook.com/profiles/company/170859-16・3回目）
+  - 「Acquisitions (1)」（https://pitchbook.com/profiles/company/170859-16・3回目）
+  - 「Makino’s most recent deal was a Merger/Acquisition with」（https://pitchbook.com/profiles/company/170859-16・3回目）
+  - 「To view Makino’s complete acquisitions history, request access »」（https://pitchbook.com/profiles/company/170859-16・3回目）
+- 連絡先：
+  - 「Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.」（https://pitchbook.com/profiles/company/170859-16・3回目）
+- 検索結果の抜粋：
+  - 「Makino - Wikipedia — Makino Milling Machine Co., Ltd. (株式会社牧野フライス製作所, Kabushiki-gaisha Makino Furaisu Seisakusho), commonly known as Makino, is a machine tool builder with global sales and service, headquartered in Japan.」（https://en.wikipedia.org/wiki/Makino・3回目）
+  - 「Global Overview - Makino — From there, Makino distributes cutting-edge machines, tools and solutions throughout Japan, Korea and Taiwan. Makino’s Tokyo Research and Development department introduced the first commercially viable horizontal machining center.」（https://www.makino.com/en-us/about-us/global-overview・3回目）
+  - 「History | Company | Investor Relations | MAKINO MILLING ... — History Company about MAKINO. September Purchases LeBlond Machine Tool Company in the U.S., changes the name to LeBlond Makino Machine Tool Company (currently MAKINO INC.).」（https://ir.makino.co.jp/en/company/history/・3回目）
+  - 「マキノ（Makino）の軌跡：日本初のNCフライス盤とマシニングセンタを... — マキノの歴史と業績 マキノ（牧野フライス製作所） は、1958年に牧野常三郎氏により 日本初の数値制御（NC）フライス盤 を開発。1937年5月1日設立、1966年には 日本初のマシニングセンタ を確立しました。本社は東京。当初は「牧野鉄工所」として1930年に小さな機械工場からスタート。北米部門 ...」（https://ja.mfgrobots.com/equipment/cnc/1007013234.html・3回目）
+  - 「Makino - 株式会社牧野フライス製作所 — 牧野フライス製作所は、幅広い製品ラインナップ（切削加工機・形彫放電加工機・ワイヤ放電加工機・レーザ加工機・CAD/CAM）と 独自の加工技術により、金型・一般部品・航空機部品加工をトータルでサポートいたします。」（https://www.makino.co.jp/・3回目）
+  - 「Makino Golf — Don’t let the clubs take over your golf。 「クラブにゴ ルフをさせるな」というなんともクラブメーカーらしかぬフィ ロソフィーの元、かつて日本一の生産量を誇った国産アイア ンヘッドのメッカ、兵庫県市川町から世界に向けて発信をす るクラブメーカーです。」（https://www.makinogolf.jp/・3回目）
+  - 「CNC Machine Tool Manufacturer & Machining Centers — Makino is one of the largest CNC machine tool manufacturers in the world - specializing in CNC Machining Centres - Vertical Machining Centres, Horizontal Machining Centres, wire EDM, Ram EDM, graphite other types of CNC machining centres and tools. Milling Machines, Machine Centre, Machine Tools, cnc machines.」（https://www.makino.eu/・3回目）
+  - 「Global Overview - Makino — Japan In 1930, Tsunezo Makino set up his first machine shop in Tokyo, Japan. Nearly a century later, Tokyo still hosts the world headquarters of Makino Milling Machine Company. From there, Makino distributes cutting-edge machines, tools and solutions throughout Japan, Korea and Taiwan.」（https://www.makino.com/en-us/about-us/global-overview・3回目）
+  - 「Makino - CNC Machine Tool Manufacturer & Machining Centers — Makino is a US and global leader in machine manufacturing with horizontal and vertical CNC machining centers, graphite machining and a full range of EDM technologies.」（https://www.makino.com/・3回目）
+  - 「Makino J Co., Ltd. — Oct 30, 2020 · Makino J proposes a turnkey solution for starting up a production line in a short period of time with a machining center, machining technology, and automation system.」（https://www.makinoj.co.jp/en/・3回目）
+  - 「Case Studies - Makino — Apr 25, 2022 · Makino Machining Complex (MMC2) Improves Flexibility and Productivity at Cast Technologies Cast Technologies is a family-owned-and-operated foundry and machine shop that got its start 120 years ago making brass plumbing products.」（https://www.makino.com/en-us/resources/content-library/case-studies・3回目）
+  - 「Flexible Manufacturing System | Case Study - Makino — The company wanted to expand through a flexible manufacturing system in order to reduce setups and run lean processes domestically that would be competitive with global production and be more responsive to customer needs.」（https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624・3回目）
+- 創業年度：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部35頁・検索13回）
+- 株主：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部35頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部35頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部35頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部35頁・検索13回）
+- 料金：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部35頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式20頁／PDF・画像2件／外部35頁・検索13回）
+
 ## MAKPA MAKİNA PAZARLAMA LTD ŞTİ
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -133436,6 +134555,21 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索13回）
+
+## MARKSMAN JEIL MTECH CO.,LTD. Republic Of Korea
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 
 ## MARK Metallwarenfabrik GmbH
 - 公式URL：https://www.mark.at（given）
@@ -134623,6 +135757,21 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+
+## METALİX CAD/CAM LTD Israel
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## METROM Mechatronische Maschinen GmbH
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -136623,6 +137772,64 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）
+
+## M.TORRES
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「M.torres America Revenue, Growth & Competitor Profile」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Company Profile & Annual Report for M.torres America」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Access the complete profile.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Note: Revenues for privately held companies are statistical evaluations.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「M.torres America's Annual Report & Profile shows critical firmographic facts:」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Details in Premium Report」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Competitive advantage comes from offering better pricing or superior products/service.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「These companies are in the same general field as M.torres America and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「MTorres Company Profile - Office Locations, Competitors, Revenue, Financials, Employees, Subsidiaries | Craft.co」（https://craft.co/mtorres・3回目）
+  - 「Share price data provided by IEX」（https://craft.co/mtorres・3回目）
+- 製造業の実績：
+  - 「5軸複合工作機械 - TORRESDRILL - M.TORRES DISEÑOS INDUSTRIALES S.A.U. - 横型 / 航空用 / CNC」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau/product-169232-23339.html・3回目）
+  - 「M.TORRES DISEÑOS INDUSTRIALES S.A.U.」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau/product-169232-23339.html・3回目）
+  - 「Total Solution for Carbon Fiber Manufacturing」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau/product-169232-23339.html・3回目）
+  - 「Total Solution for Metallic Components Manufacturing」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau/product-169232-23339.html・3回目）
+  - 「M.TORRES DISEÑOS INDUSTRIALES S.A.U.のその他の関連商品」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau/product-169232-23339.html・3回目）
+  - 「M.TORRES DISEÑOS INDUSTRIALES S.A.U.のすべてのカタログと技術パンフレット」（https://pdf.aeroexpo.online/ja/pdf/mtorres-disenos-industriales-sau-169232.html・3回目）
+  - 「M.TORRES DISEÑOS INDUSTRIALES S.A.U.」（https://pdf.aeroexpo.online/ja/pdf/mtorres-disenos-industriales-sau-169232.html・3回目）
+  - 「Total Solution for Metallic Components Manufacturing」（https://pdf.aeroexpo.online/ja/pdf/mtorres-disenos-industriales-sau-169232.html・3回目）
+  - 「Total Solution for Carbon Fiber Manufacturing」（https://pdf.aeroexpo.online/ja/pdf/mtorres-disenos-industriales-sau-169232.html・3回目）
+  - 「These companies are in the same general field as M.torres America and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Manufacturing & Industrial」（https://craft.co/mtorres・3回目）
+  - 「manufacturing equipment」（https://craft.co/mtorres・3回目）
+- 規模・親会社：
+  - 「Annual Revenue, Growth & Competitor Analysis Report for M.torres America - IncFact」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「M.torres America Revenue, Growth & Competitor Profile」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「See Exact Annual Revenue」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Note: Revenues for privately held companies are statistical evaluations.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「What is the company's size? (Annual sales and employees)」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「M.torres America's annual revenues are $1 - $10 million」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「(see exact revenue data)」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「M.torres America Annual Revenue and Growth Rate」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「Note: M.torres America's revenues are gauged from an analysis of company filings.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「These companies are in the same general field as M.torres America and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+- 検索結果の抜粋：
+  - 「5軸複合工作機械 - TORRESDRILL - M.TORRES ... - AeroExpo — M.TORRES DISEÑOS INDUSTRIALES S.A.U.社の製品: 5軸複合工作機械 TORRESDRILL に関するすべての情報をご覧ください。 価格、見積もり、お近くの販売店を知るにはメーカーまたは本社に直接お問い合わせください。」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau/product-169232-23339.html・3回目）
+  - 「M.TORRES DISEÑOS INDUSTRIALES S.A.U. :製造・材料・計測 - AeroExpo — M.TORRES DISEÑOS INDUSTRIALES S.A.U.の全製品と販売店をご覧ください。 見積もりをご希望の際は、製造元に直接お問い合わせ下さい。」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau-169232.html・3回目）
+  - 「MTORRESモデル、販売、オークション、募集、営業所、販売代理店、サー... — 会社 M. Torres Diseños Industriales, S.A.U. 位置 Ctra.Pamplona - Huesca, Km. 9 Torres de Elorz Navarra 31119 スペイン 現地時間 この場所の地図を見る」（https://www.machinetools.com/ja/brands/mtorres・3回目）
+  - 「M.TORRES DISEÑOS INDUSTRIALES S.A.U.のすべてのカタログと技術パン... — M.TORRES DISEÑOS INDUSTRIALES S.A.U.のカタログと技術パンフレット内を検索する」（https://pdf.aeroexpo.online/ja/pdf/mtorres-disenos-industriales-sau-169232.html・3回目）
+  - 「5軸複合工作機械 - TORRESDRILL - M.TORRES ... - AeroExpo — TORRESDRILLは、部品/ツールのハンドリングに関するお客様の特定の要件を満たすために、さまざまなソリューションと統合することができます。 TORRESDRILLと統合/インターフェースされた完全に自動化されたパレタイズシステムは、ハードツーリングの自動管理を可能にします。 しかし、部品加工のための最も柔軟なソリューションは、TORRESDRILLとフレキシブルなツーリングシステムであるTORRESTOOL®を統合することです。 TORRESDRILLは、翼/中央翼ボックスジョイント、胴体アセンブリなどの航空機構造アセンブリでの穴あけ/カウンターシンク加工に成功している。」（https://www.aeroexpo.online/ja/prod/mtorres-disenos-industriales-sau/product-169232-23339.html・3回目）
+  - 「Annual Revenue, Growth & Competitor Analysis Report for M ...Arcads Revenue 2026: $15M, $16M Raised - getlatka.comMTorres’s Competitors, Revenue, Number of Employees, Funding ...MTorres Company Profile - Office Locations, Competitors ...MTorres America: Revenue, Competitors, AlternativesMTorres America – Estimated Net Worth, Growth & Competitor Ove…MTorres America Information - RocketReach — Nov 2」（https://incfact.com/company/mtorresamerica-bothell-wa/・3回目）
+  - 「MTorres’s Competitors, Revenue, Number of Employees, Funding ... — MTorres’s Profile, Revenue and Employees. M.Torres designs, manufactures and installs special machine tools for manufacturing of aerospace components. MTorres’s primary competitors include Capture 3D, Fabio Perini North America, Direct Dimensions and 15 more.」（https://www.owler.com/company/mtorres・3回目）
+  - 「MTorres Company Profile - Office Locations, Competitors ...MTorres America: Revenue, Competitors, AlternativesMTorres America – Estimated Net Worth, Growth & Competitor Ove…MTorres America Information - RocketReach — MTorres (also known as M.Torres Diseños Industriales) is a company that designs and manufactures industrial automation systems. Its products include lamination and rewinding equipment」（https://craft.co/mtorres・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索19回）
 
 ## MacLean Additive
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -157074,6 +158281,42 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 料金：記載なし（3回確認済み：公式5頁／PDF・画像3件／外部15頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式5頁／PDF・画像3件／外部15頁・検索12回）
 
+## OTR MAKİNA SAN VE TİC LTD ŞTİ
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「OTR MAKİNA SAN VE TİC LTD ŞTİ — Company Profile · Kim Üretir」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Demo dataset: company profiles are fictional and illustrate the product.」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「81th percentile in Metal Cutting & Precision Machining」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「99th percentile in Metal Cutting & Precision Machining」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Indices are computed from profile data and are not a quality rating.」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Each row is a process the company performs; columns show which materials are covered and the verification level of the evidence.」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Product families the company supplies, with Harmonized System codes for customs and sourcing.」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「No products registered yet.」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Profile updated within 12 months」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Rates the evidence published on this profile — not the quality of parts.」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Special-process approvals」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Process capability (SPC)」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+- 製造業の実績：
+  - 「Request a factory visit」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「Similar manufacturers」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+- 検索結果の抜粋：
+  - 「Otr Makina Sanayi Tic. Ltd. Şti. — Istanbul | Otomotiv SanayiHAKKIMIZDA // OTR Makina Sanayi ve Ticaret Ltd. ŞTİ.Otr Makina Sanayi Tic. Ltd. Şti. - Otomotiv Sanayi RehberiOTR MAKİNA SAN VE TİC LTD ŞTİ — Company ProfileŞirket Profili // OTR Makina Sanayi ve Ticaret Ltd. ŞTİ.Otr Makina Sanayi ve Ticaret Limited Şti. (Okuma Türkiye)Makersan - Smart electronic & software systems for mobile ... — Otr M」（https://www.otomotivsanayi.com/tr/firmalar/otr-makina-sanayi-tic-ltd-sti・3回目）
+  - 「Otr Makina Sanayi Tic. Ltd. Şti. - Otomotiv Sanayi RehberiOTR MAKİNA SAN VE TİC LTD ŞTİ — Company ProfileŞirket Profili // OTR Makina Sanayi ve Ticaret Ltd. ŞTİ.Otr Makina Sanayi ve Ticaret Limited Şti. (Okuma Türkiye)Makersan - Smart electronic & software systems for mobile ... — Takım tezgahları üretimine geçtikten bir asır sonra, Okuma’nın son teknolojiye sahip CNC makinaları, havacılık ve otom」（https://www.otomotivsanayi.com/tr/companies/otr-makina-sanayi-tic-ltd-sti・3回目）
+  - 「OTR MAKİNA SAN VE TİC LTD ŞTİ — Company Profile — OTR MAKİNA SAN VE TİC LTD ŞTİ in İstanbul: verified machines, processes, materials and certificates.」（https://kimuretir.com/en/company/otr-makina-san-ve-tic-ltd-sti・3回目）
+  - 「OTR MAKİNA SAN VE TİC LTD ŞTİ — OTR Makina Sanayi ve Ticaret Ltd. Sti. was established in 2009 by Okuma Europe GmbH in Istanbul, and with its 40 employees, it provides service to Okuma customers in Turkey with machinery installation, commissioning, training and all kinds of technical service support. In addition, turnkey projects are successfully carried out by an experienced application team. All」（https://www.maktekfuari.com/en/exhibitor-list/otr-makina-san-ve-tic-ltd-sti-148160-3162・3回目）
+  - 「OTR MAKİNA SAN VE TİC LTD ŞTİ — Metalworking Machinery — OTR MAKİNA SAN VE TİC LTD ŞTİ Based in Turkey, at OTR Makina, we support industrial buyers with CNC machine tools and production technologies. We work with production teams, maintenance departments and procurement managers who need clear technical information before requesting a quotation.」（https://firmapanel.com/vendors/otr-makina-san-ve-tic-ltd-sti-GxmgPS?categories[0]=330・3回目）
+  - 「OTR MAKİNA SAN VE TİC LTD ŞTİ - maktekfuari.com — OTR Makina Sanayi ve Ticaret Ltd. Şti. 2009 yılında Okuma Europe GmbH tarafından İstanbul’da kurulmuş olup, 40 çalışanıyla Türkiye’de Okuma müşterilerine makinaların kurulumu, işletmeye alınması, eğitimi ve her türlü teknik servis desteği ile hizmet vermektedir. Bunun yanında tecrübeli aplikasyon ekibiyle anahtar teslim projeler de başarıyla ifa ed」（https://www.maktekfuari.com/brand/otr-makina-san-ve-tic-ltd-sti・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
 ## Oaky
 - 公式URL：https://oaky.com（given）
 - 創業年度：Founded：2013（https://prospeo.io/c/oaky-revenue・3回目）
@@ -159484,6 +160727,33 @@ JPタワー14F（https://prtimes.jp/main/html/rd/p/000000010.000041324.html・3�
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+
+## OpenTech3D
+- 公式URL：https://scanner3d.it/（search:yahoo_jp:OpenTech3D）
+- 採用・広告の製品：
+  - 「Stiamo creando il tuo account e presto ti reindirizzeremo alla cassa.」（https://scanner3d.it/・1回目）
+  - 「Grazie, tra poco riceverai una mail con i dati di accesso oppure le tua registrazione è in fase di approvazione. Ti preghiamo di controllare anche la casella SPAM.」（https://scanner3d.it/・1回目）
+  - 「編集から計測まで対応する付属ソフトウェア『VERTEX PRO』」（https://prtimes.jp/main/html/rd/p/000000055.000140772.html・3回目）
+- 日本の担い手：
+  - 「Opentech3D社のスキャナを、期間限定キャンペーン販売！ | 株式会社システムクリエイトのプレスリリース」（https://prtimes.jp/main/html/rd/p/000000055.000140772.html・3回目）
+  - 「株式会社システムクリエイト（本社：大阪府東大阪市荒本新町、代表：川上正義）は、イタリア Opentech社製の3Dスキャナを販売中です」（https://prtimes.jp/main/html/rd/p/000000055.000140772.html・3回目）
+  - 「株式会社システムクリエイト メール：customer@systemcreate-inc.co.jp」（https://prtimes.jp/main/html/rd/p/000000055.000140772.html・3回目）
+  - 「東京都新宿区市谷本村町２－１１」（https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/290363_13B1X10100000100_A_01_01・3回目）
+- 検索結果の抜粋：
+  - 「Opentech3D 社のスキャナを、期間限定キャンペーン販売！ — Opentech3D 社のスキャナを、期間限定キャンペーン販売！ PR TIMES https://prtimes.jp > キャンペーン」（https://prtimes.jp/main/html/rd/p/000000055.000140772.html・3回目）
+  - 「OPENTECH3D - Physimetrics — OPENTECH3D - Physimetrics Physimetrics https://physimetrics.com > opentech3d」（https://physimetrics.com/opentech3d/?srsltid=AY6E9606nT98xXH0Ijij5HiK30_iWSkMvtKrmK7UdK7MaXPd_xw-AkPT・3回目）
+  - 「Open Tech 3D | Homepage — Open Tech 3D | Homepage Open Tech 3D https://scanner3d.it」（https://scanner3d.it/・3回目）
+  - 「Opentech3D Optor スキャナー - PMDA — Opentech3D Optor スキャナー - PMDA 独立行政法人 医薬品医療機器総合機構 PDF https://www.pmda.go.jp > ResultDataSetPDF」（https://www.pmda.go.jp/PmdaSearch/kikiDetail/ResultDataSetPDF/290363_13B1X10100000100_A_01_01・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索13回）
 
 ## Openchip
 - 公式URL：https://openchip.com/（given）
@@ -162920,6 +164190,27 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索13回）
 - 規模・親会社：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部23頁・検索13回）
 
+## PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ | Import Data ... — PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ was included in the global trader database of NBD Trade Data on2022-06-20. It is the first time for PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ to appear in the customs data of theTURKEY and at present, NBD Customs Data system has included 229 customs import and export records related 」（https://en.nbd.ltd/trader/info/NBDX1H139586820・3回目）
+  - 「PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ | Machineer — Oct 13, 2026 · PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ - Yardımcı Ekipmanlar ve Makineler - Dilovası, Kocaeli. Metal işleme ve yan sanayi firmalarını, ürünlerini ve s...」（https://machineer.com.tr/tr/firmalar/perko-sanayi-urunleri-ticareti・3回目）
+  - 「PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ — Ağaç İşleme Makineleri, Kesici Takımlar, El Aletleri gibi ürünlerin en prestijli tedarik noktası, ağaç işleme alanındaki en kapsamlı fuar İstanbul - Tüyap’ta.」（https://woodtechistanbul.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi・3回目）
+  - 「PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ — Perko Sanayi Ürünleri ve Ticaret A.Ş. metal işleme endüstrisinde ihtiyaç duyulan bütün kesim operasyonları ile alakalı mühendislik çözümleri sunmaktayız. 1993 yılından bu yana edindiğimiz tecrübe ve alanlarında uzmanlardan oluşan kadromuz ile hizmet vermekteyiz. Demir-çelik, otomotiv, kalıpçılık, savunma sanayi, çelik konstrüksüyon ve makine gibi bir」（https://www.maktekfuari.com/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi・3回目）
+  - 「PERKO SANAYİ ÜRÜNLERİ TİCARETİ ANONİM ŞİRKETİ — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/brand/perko-sanayi-urunleri-ticareti-anonim-sirketi・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
 ## PERS-GROUP
 - 公式URL：https://www.pers-group.com（given）
 - 検索結果の抜粋：
@@ -163506,6 +164797,93 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索13回）
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部41頁・検索13回）
 
+## PRECISION TSUGAMI
+- 公式URL：https://www.tsugamiamerica.com/（search:ddgs:google:PRECISION TSUGAMI）
+- 採用・広告の製品：
+  - 「Abile Programming Software」（https://www.tsugamiamerica.com/・1回目）
+  - 「Training is included in your Tsugami purchase.」（https://www.tsugamiamerica.com/・1回目）
+  - 「We are the exclusive North American source for Precision Tsugami machine tools.」（https://www.tsugamiamerica.com/・1回目）
+  - 「Abile Programming Software」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「Since 1978, Tsugami America has been the exclusive source for Precision Tsugami CNC machine tools in North America. Tsugami CNC lathes and CNC Milling Machines are known around the world for their machining and positioning accuracy, exacting construction techniques, flexible designs, high speed, and reliability.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「Most Tsugami CNC lathes utilize sliding headstock technology (also referred to as “Swiss type” turning) to machine high precision parts quickly and accurately. This technology delivers unmatched precision, speed, and accuracy due to the ability to complete multiple metal cutting operations in a single set-up.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「In addition to delivering all of the benefits of classic “Swiss type” manufacturing, the Tsugami product line also offers customers unique options and flexibility. Many of Tsugami's CNC machines may be operated as both a CNC Swiss type lathe and traditional turning center with the quick installation of an optional “chucker” kit.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「Our application engineers help customers tackle and solve the toughest high-precision manufacturing challenges, on-time and on-budget. We have a 35-year history and reputation of serving the needs of small parts manufacturers in North America with the highest level of expertise and customer care.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「Our industry-respected, knowledgeable staff is comprised of both long-time employees and fresh faces all who share a commitment to provide you, our customers, with the competitive advantage to “do more with less” every day.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「We are the exclusive North American source for Precision Tsugami machine tools.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「Precision Tsugami - Tsugami America」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「Abile Programming Software」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+- 製造業の実績：
+  - 「In addition to delivering all of the benefits of classic “Swiss type” manufacturing, the Tsugami product line also offers customers unique options and flexibility. Many of Tsugami's CNC machines may be operated as both a CNC Swiss type lathe and traditional turning center with the quick installation of an optional “chucker” kit.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「Our application engineers help customers tackle and solve the toughest high-precision manufacturing challenges, on-time and on-budget. We have a 35-year history and reputation of serving the needs of small parts manufacturers in North America with the highest level of expertise and customer care.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「, headquartered in Tokyo, Japan, specializes in manufacturing high-precision CNC Lathes, Turning Centers, Machining Centers, and Multi-Tasking Machines for the machining of small parts around the world.」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「Current industries served: aerospace, automotive, optical, medical, surgical implant, optics, camera, and office automation.」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「Precision Tsugami was founded in Japan in 1923 as a manufacturer of gauge blocks. In the machine tool industry, gauge blocks are used to measure and benchmark the overall accuracy of parts machined on various machine tools. Incredible accuracy is required to manufacture them, and the fledgling company delivered it with their first product!」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「Today, Tsugami Precision is the global leader specializing in CNC machine tools which make high-precision small parts (.5 to 38mm). In addition to its headquarters in Tokyo, Japan, Precision Tsugami operates modern manufacturing plants in Japan (3) and China (1).」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「Nagaoka Factory is situated at northern industrial zone of Nagaoka-shi」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「leading manufacturer at machine tool industry.」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「The factory has kept on expanding the activity with fully advanced」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「Plot No. G-118, SIPCOT Industrial Park, Vallam Vadagal, Budhanur Village,」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「Plot No. G-118, SIPCOT Industrial Park,」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「Shanghai Industrial Holdings」（https://stockanalysis.com/quote/hkg/1651/revenue/・3回目）
+- 日本の担い手：
+  - 「, headquartered in Tokyo, Japan, specializes in manufacturing high-precision CNC Lathes, Turning Centers, Machining Centers, and Multi-Tasking Machines for the machining of small parts around the world.」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「Precision Tsugami was founded in Japan in 1923 as a manufacturer of gauge blocks. In the machine tool industry, gauge blocks are used to measure and benchmark the overall accuracy of parts machined on various machine tools. Incredible accuracy is required to manufacture them, and the fledgling company delivered it with their first product!」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「Today, Tsugami Precision is the global leader specializing in CNC machine tools which make high-precision small parts (.5 to 38mm). In addition to its headquarters in Tokyo, Japan, Precision Tsugami operates modern manufacturing plants in Japan (3) and China (1).」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「12-20, Tomizawa-cho, Nihonbashi, Chuo-ku,Tokyo 103-0006, JAPAN」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「1-1, Higashizao 1-chome, Nagaoka-shi, Niigata, 940-8630, JAPAN」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「1-1, Higashizao 1-chome, Nagaoka-shi, Niigata, 940-0029, JAPAN」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「The Stronghold of 'Small and Precision' That Overcomes China Risk: A Thorough Dissection of Tsugami (6101), and the Light and Shadow Lurking Behind Its Excellent Upward Revision｜日本個別株デューデリジェンスセンター」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+  - 「Tsugami's roots are deeply intertwined with the history of Japan's precision industry itself. Understanding its origins and corporate culture is essential to understanding the company's strengths and risks.」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+  - 「The history of Tsugami Corporation dates back to 1923 (Taisho 12). The founder, Taisuke Tsugami, was truly one of the pioneers of Japanese precision measuring instruments. He was the first in Japan to succeed in domesticating 'block gauges' (precision metal blocks that serve as standards for measurement), which had previously relied on imports.」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+  - 「Why was Tsugami able to capture the top market share (company estimate) for small automatic lathes in the massive Chinese market, which is crowded with Japanese, European, and local Chinese manufacturers? Beyond mere product strength (high precision, high speed, and high rigidity), there was a clever strategy at play.」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+  - 「In 2003, Tsugami established a production base in Zhejiang Province, China, at an early stage for a Japanese machine tool manufacturer. This was not just an assembly plant, but a system built to handle everything from the processing of major components.」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+  - 「This not only reduced tariffs and transportation costs but also achieved overwhelming cost competitiveness by utilizing the local supply chain. Being able to provide machines with quality equivalent to (or comparable to) those made in Japan at a price range close to that of local manufacturers was one of the biggest factors that allowed them to sweep the market.」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+- 規模・親会社：
+  - 「Customer Service is a vital part of doing business with Tsugami America, and we're always just a phone call or email away.」（https://www.tsugamiamerica.com/・1回目）
+  - 「Our industry-respected, knowledgeable staff is comprised of both long-time employees and fresh faces all who share a commitment to provide you, our customers, with the competitive advantage to “do more with less” every day.」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「Notice of Status of Acquisition of Treasury Shares」（https://www.tsugami.co.jp/eng/・3回目）
+  - 「Notice of Completion and Result of Acquisition of Treasury Shares, and Decision on Matters Relating to Acquisition of Treasury Shares」（https://www.tsugami.co.jp/eng/・3回目）
+  - 「Notice of Status of Acquisition of Treasury Shares（102KB）」（https://www.tsugami.co.jp/eng/ir/・3回目）
+  - 「Revenue (Million yen)」（https://www.tsugami.co.jp/eng/ir/financial/・3回目）
+  - 「Precision Tsugami (China) Corporation (HKG:1651) Revenue」（https://stockanalysis.com/quote/hkg/1651/revenue/・3回目）
+  - 「HKG:1651 Revenue」（https://stockanalysis.com/quote/hkg/1651/revenue/・3回目）
+  - 「Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of」（https://stockanalysis.com/quote/hkg/1651/revenue/・3回目）
+  - 「Revenue Structure: A High-Profit Model Driven by Automatic Lathes」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+  - 「Tsugami's revenue structure is very simple and powerful. According to the Annual Securities Report for the fiscal year ended March 2025, out of 107.4 billion yen in revenue, the core 'automatic lathes' accounted for approximately 84% (90.2 billion yen).」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+  - 「Geographic Revenue Structure: 'Hyper' Concentration on the Chinese Market」（https://note.com/tatsuya_sabato/n/n27a8d773fd78?hl=en・3回目）
+- 連絡先：
+  - 「Customer Service is a vital part of doing business with Tsugami America, and we're always just a phone call or email away.」（https://www.tsugamiamerica.com/・1回目）
+  - 「info@tsugamiamerica.com」（https://www.tsugamiamerica.com/・1回目）
+  - 「info@tsugamiamerica.com」（https://www.tsugamiamerica.com/about/tsugami-america/・1回目）
+  - 「info@tsugamiamerica.com」（https://www.tsugamiamerica.com/about/precision-tsugami/・1回目）
+  - 「info@tsugamiamerica.com」（https://www.tsugamiamerica.com/about/morris-group/・1回目）
+  - 「Complete name and email address for each owner, then click on “Begin Signing”」（https://www.tsugamiamerica.com/financing/・1回目）
+  - 「If applicable, Owner 2 and Owner 3 will receive an email notification to complete their portion of the application.」（https://www.tsugamiamerica.com/financing/・1回目）
+  - 「All owners will receive an email notification confirming the application has been completed (all entered information will be visible to all owners).」（https://www.tsugamiamerica.com/financing/・1回目）
+  - 「Your application will be immediately routed to our finance team. You will be contacted within 24 hours of submission. Please email」（https://www.tsugamiamerica.com/financing/・1回目）
+  - 「info@tsugamifinance.com」（https://www.tsugamiamerica.com/financing/・1回目）
+  - 「info@tsugamiamerica.com」（https://www.tsugamiamerica.com/financing/・1回目）
+- 検索結果の抜粋：
+  - 「PRECISION TSUGAMI — This is TSUGAMI official site.We provide high-precision, high-speed and high-rigidity products in line with customers' needs, underpinned by the precision technologies we have been developing ever since TSUGAMI was first established.」（https://www.tsugami.co.jp/eng/・3回目）
+  - 「株式会社ツガミProducts｜PRECISION TSUGAMIPrecision Tsugami - Tsugami Americaツガミ｜スイス型自動旋盤向けCAM｜ESPRIT | ESPRITCAMTsugami corporation, Japan - Komachine Supplier Profile and ...小型超精密加工技術でミクロン単位の加工を手掛けるツガミ — 株式会社ツガミの公式ホームページです。ツガミは小型超精密工作機械の総合メーカーとして、精密技術を基礎に「高精度・高速・高剛性」の製品を提供します。 Products.This is TSUGAMI official site.We provide high-precision, high-speed and high-rigidity products in line with customers' n」（https://tsugami.co.jp/・3回目）
+  - 「Products｜PRECISION TSUGAMI — Products.This is TSUGAMI official site.We provide high-precision, high-speed and high-rigidity products in line with customers' needs, underpinned by the precision technologies we have been developing ever since TSUGAMI was first established.」（https://pop.tsugami.co.jp/eng/product/・3回目）
+  - 「Precision Tsugami - Tsugami America — Precision Tsugami is a world leader in Swiss lathe technology. They provide innovative solutions for various industries, including automotive, aerospace, medical, and more.」（https://www.tsugamiamerica.com/about/precision-tsugami/・3回目）
+  - 「Investor Relations｜PRECISION TSUGAMI — Investor Relations.This is TSUGAMI official site.We provide high-precision, high-speed and high-rigidity products in line with customers' needs, underpinned by the precision technologies we have been developing ever since TSUGAMI was first established.」（https://www.tsugami.co.jp/eng/ir/・3回目）
+  - 「TSUGAMI Group｜PRECISION TSUGAMIPrecision Tsugami - Tsugami AmericaTsugami | CNC MachinesTsugami | Japanese turning technology since 1923Tsugami – SPT CNC Makina SanayiTsugami corporation, Japan - Komachine Supplier Profile and ... — Nagaoka Factory is situated at northern industrial zone of Nagaoka-shi Niigata Prefecture and is proud for excellent technology as the leading manufacturer at machine 」（https://www.tsugami.co.jp/eng/company/network/・3回目）
+  - 「Precision Tsugami - Tsugami America — Precision Tsugami, headquartered in Tokyo, Japan, specializes in manufacturing high-precision CNC Lathes, Turning Centers, Machining Centers, and Multi-Tasking Machines for the machining of small parts around the world.」（https://www.tsugamiamerica.com/about/precision-tsugami/・3回目）
+  - 「Tsugami | Japanese turning technology since 1923 — Precision Tsugami is a Japanese machine tool manufacturer, known for its CNC lathes and turning centers, especially in the production of small components.」（https://www.camcut-group.com/en-us/support/machine-shop-glossary/tsugami・3回目）
+  - 「Integrated Report｜PRECISION TSUGAMI — Dec 22, 2023 · Integrated Report.This is TSUGAMI official site.We provide high-precision, high-speed and high-rigidity products in line with customers' needs, underpinned by the precision technologies we have been developing ever since TSUGAMI was first established.」（https://www.tsugami.co.jp/eng/ir/integrated-report/・3回目）
+  - 「Business Performance｜PRECISION TSUGAMI — Business Performance.This is TSUGAMI official site.We provide high-precision, high-speed and high-rigidity products in line with customers' needs, underpinned by the precision technologies we have been developing ever since TSUGAMI was first established.」（https://www.tsugami.co.jp/eng/ir/financial/・3回目）
+  - 「Financial Results｜PRECISION TSUGAMI — May 13, 2025 · Financial Results.This is TSUGAMI official site.We provide high-precision, high-speed and high-rigidity products in line with customers' needs, underpinned by the precision technologies we have been developing ever since TSUGAMI was first established.」（https://www.tsugami.co.jp/eng/ir/earnings/・3回目）
+  - 「Precision Tsugami (China) Corporation (HKG:1651) Revenue — 2 days ago · Precision Tsugami (China) Corporation had revenue of 3.02B CNY in the half year ending September 30, 2026, with 52.62% growth. This brings the company's total for the last twelve months to 5.71B, up 19.37% year-over-year. In the fiscal year ending March 31, 2026, Precision Tsugami (China) Corporation had annual revenue of 5.18」（https://stockanalysis.com/quote/hkg/1651/revenue/・3回目）
+- 創業年度：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索13回）
+- 株主：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索13回）
+- 料金：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式5頁／PDF・画像0件／外部33頁・検索13回）
+
 ## PRF Composite Materials
 - 公式URL：https://www.prfcomposites.com/（given）
 - 採用・広告の製品：
@@ -163976,6 +165354,24 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）
+
+## PROMAK PRES OTOMASYON MAK. SAN VE TIC. LTD. ŞTİ
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「PROMAK PRES OTOMASYON MAKINA SANAYI VE TICARET LIMITED ...Promak Pres Otomasyon Makine San. Ve Tic. Ltd. Şti AboutPROMAK PROSES MAK. VE İMALAT VE TİC. LTD. ŞTİ.Promak İstanbul | makinaturkiye.comPROMAK PRES OTOMASYON MAK. SAN VE TIC. LTD. ŞTİPromak Pres Otom. Mak. San. Ve Ti̇c. Ltd. Şti̇. » Perpa ... — Find company research, competitor information, contact details & financial data for PROMAK PRES 」（https://www.dnb.com/business-directory/company-profiles.promak_pres_otomasyon_makina_sanayi_ve_ticaret_limited_sirketi.f4eb66006e5d36623b1817af049e69b6.html・3回目）
+  - 「PROMAK PRES OTOMASYON MAKINA SANAYI VE TICARET LIMITED ...Promak Pres Otomasyon Makine San. Ve Tic. Ltd. Şti AboutPROMAK PROSES MAK. VE İMALAT VE TİC. LTD. ŞTİ.Promak Makina Web Sitesine HoşgeldinizPROMAK PRES OTOMASYON MAK. SAN VE TIC. LTD. ŞTİPromak Pres Otom. Mak. San. Ve Ti̇c. Ltd. Şti̇. » Perpa ... — Find company research, competitor information, contact details & financial data for PROMAK PR」（https://www.dnb.com/business-directory/company-profiles.promak_pres_otomasyon_makina_sanayi_ve_ticaret_limited_sirketi.f4eb66006e5d36623b1817af049e69b6.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）
 
 ## PRONOMIC GmbH
 - 公式URL：https://formnext.mesago.com/frankfurt/en/exhibitor-search.html（given）
@@ -165959,6 +167355,79 @@ VORT AOYAMAⅡ 7F（https://prtimes.jp/main/html/rd/p/000000221.000038322.html�
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像1件／外部29頁・検索12回）
+
+## Paul Dümmel Werkzeugfabrik GmbH
+- 公式URL：https://www.duemmel.de/（search:ddgs:google:株式会社Paul Dümmel Werkzeugfabrik GmbH）
+- 採用・広告の製品：
+  - 「Verbessern Sie jetzt Präzision, Qualität und Effizienz bei der Fertigbearbeitung kleinster Bohrungen.」（https://www.duemmel.de/・1回目）
+  - 「Produkterweiterung MINICUT 2026」（https://www.duemmel.de/・1回目）
+  - 「Diese langjährige Erfahrung verschafft uns einen wichtigen Wettbewerbsvorteil, von dem unsere Kunden profitieren. „Im Kleinen die Größten“: das war und ist unser Anspruch.」（https://www.duemmel.de/・1回目）
+  - 「44 Springwood Drive Springwood」（https://www.duemmel.de/・1回目）
+  - 「10400 Praha 114」（https://www.duemmel.de/・1回目）
+  - 「OKRET d.o.o. za proizvodnju i trgovinu」（https://www.duemmel.de/・1回目）
+  - 「PROMPT TOOLINGS INDIA PVT. LTD.」（https://www.duemmel.de/・1回目）
+  - 「Prashant Building, 1st Floor, Kalanagar Chowk, Savedi」（https://www.duemmel.de/・1回目）
+  - 「pushkar.joshi@prompttooling.com, puneoffice@prompttooling.in」（https://www.duemmel.de/・1回目）
+  - 「www.prompttooling.com」（https://www.duemmel.de/・1回目）
+  - 「Ever Bright Precision Ltd.」（https://www.duemmel.de/・1回目）
+  - 「Promishlennaya, 5 198099 St. Petersburg」（https://www.duemmel.de/・1回目）
+- 製造業の実績：
+  - 「CAP DO INDUSTRIAL EQUIPMENT CO., LTD」（https://www.duemmel.de/・1回目）
+  - 「Jamal Majid Al Guhrair Warehouse Shed#60 AL Quoz Industrial#3」（https://www.duemmel.de/・1回目）
+  - 「KV.VOYNOVO,INDUSTRIAL AREA」（https://www.duemmel.de/・1回目）
+  - 「CIS Carillon Industrial Services Ltd」（https://www.duemmel.de/・1回目）
+  - 「CAP DO INDUSTRIAL EQUIPMENT CO., LTD」（https://www.duemmel.de/de/partners-int.php・1回目）
+  - 「Jamal Majid Al Guhrair Warehouse Shed#60 AL Quoz Industrial#3」（https://www.duemmel.de/de/partners-int.php・1回目）
+  - 「KV.VOYNOVO,INDUSTRIAL AREA」（https://www.duemmel.de/de/partners-int.php・1回目）
+  - 「CIS Carillon Industrial Services Ltd」（https://www.duemmel.de/de/partners-int.php・1回目）
+  - 「Specialist Talk - Jochen Dümmel from Paul Dümmel Tool Factory」（https://www.zerspanungstechnik.de/en/blog/2026/07/07/spezialisten-talk-jochen-duemmel-von-der-paul-duemmel-werkzeugfabrik/・3回目）
+  - 「The Paul Dümmel Werkzeugfabrik GmbH in Hü lben is established as a manufacturer of precise miniature tools in the world of machining. In an interview with zerspanungstechnik.de, Managing Director Jochen Dümmel talks about tradition, supply security, bureaucracy, the female quota, and explains the Swabian-sustainable principle.」（https://www.zerspanungstechnik.de/en/blog/2026/07/07/spezialisten-talk-jochen-duemmel-von-der-paul-duemmel-werkzeugfabrik/・3回目）
+  - 「The Dümmel company also has a long tradition. Founded in 1928 and known for over 70 years as a manufacturer of solid carbide cutting tools in the industry. Can you name some highlights of the company's development?」（https://www.zerspanungstechnik.de/en/blog/2026/07/07/spezialisten-talk-jochen-duemmel-von-der-paul-duemmel-werkzeugfabrik/・3回目）
+  - 「Currently, the situation for manufacturing carbide tools is very difficult. Raw material prices, availability, recycling, and dependence on China are significantly challenging the industry. How does Dümmel handle this?」（https://www.zerspanungstechnik.de/en/blog/2026/07/07/spezialisten-talk-jochen-duemmel-von-der-paul-duemmel-werkzeugfabrik/・3回目）
+- 日本の担い手：
+  - 「2-17-17 CHIYODA-KU TOKYO」（https://www.duemmel.de/・1回目）
+  - 「2-17-17 CHIYODA-KU TOKYO」（https://www.duemmel.de/de/partners-int.php・1回目）
+- 規模・親会社：
+  - 「Carrefour , Ring Road」（https://www.duemmel.de/・1回目）
+  - 「Carrefour , Ring Road」（https://www.duemmel.de/de/partners-int.php・1回目）
+  - 「I am fundamentally not an advocate of state support. I rather advocate for significantly less state intervention. I am convinced that our companies and especially their employees would be much better off with less state involvement.」（https://www.zerspanungstechnik.de/en/blog/2026/07/07/spezialisten-talk-jochen-duemmel-von-der-paul-duemmel-werkzeugfabrik/・3回目）
+  - 「You are probably referring to a post on social media. Here, it is humorously reported that all our machines have names for easier differentiation. These are chosen by the employees, and as of today, they are all female. When looking at our entire team, we have a significant proportion of about one-third of the workforce, which is not insignificant for a technical company.」（https://www.zerspanungstechnik.de/en/blog/2026/07/07/spezialisten-talk-jochen-duemmel-von-der-paul-duemmel-werkzeugfabrik/・3回目）
+  - 「In this company's full profile: revenue estimate, multi-year financial figures, representation rules, LEI, and 3 more. A free account opens 20 full profiles to start with and 5 every month.」（https://app.implisense.com/en/companies/paul-duemmel-werkzeugfabrik-gmbh-huelben--DE0VXZA7OF88・3回目）
+  - 「Revenue, result, equity and the multi-year history are in the full profile.」（https://app.implisense.com/en/companies/paul-duemmel-werkzeugfabrik-gmbh-huelben--DE0VXZA7OF88・3回目）
+  - 「A revenue estimate is on file for this company, in the full profile.」（https://app.implisense.com/en/companies/paul-duemmel-werkzeugfabrik-gmbh-huelben--DE0VXZA7OF88・3回目）
+  - 「Revenue, result and equity across every available year」（https://app.implisense.com/en/companies/paul-duemmel-werkzeugfabrik-gmbh-huelben--DE0VXZA7OF88・3回目）
+- 連絡先：
+  - 「sales@kildaretooling.ie」（https://www.duemmel.de/・1回目）
+  - 「info@houliaras-tools.gr」（https://www.duemmel.de/・1回目）
+  - 「sales@act-group.co.uk」（https://www.duemmel.de/・1回目）
+  - 「info@markettool.com.ru」（https://www.duemmel.de/・1回目）
+  - 「info@schroeder-produktionstechnik.de」（https://www.duemmel.de/・1回目）
+  - 「info@eichinger-stelzl.de」（https://www.duemmel.de/・1回目）
+  - 「info@r-a-werkzeuge.de」（https://www.duemmel.de/・1回目）
+  - 「info@ag-werkzeugtechnik.de」（https://www.duemmel.de/・1回目）
+  - 「info@klassen-werkzeuge.de」（https://www.duemmel.de/・1回目）
+  - 「sales@samudrametalindo.com」（https://www.duemmel.de/・1回目）
+  - 「info@creative-tools.cz」（https://www.duemmel.de/・1回目）
+  - 「sales@rabbanitrading.co」（https://www.duemmel.de/・1回目）
+- 検索結果の抜粋：
+  - 「Paul Dümmel Werkzeugfabrik GmbH - Toolmanufactorer Paul ... — Access verified B2B intelligence for Paul Dümmel Werkzeugfabrik GmbH. Discover decision-maker contacts, firmographic data, and company insights to target the right accounts and accelerate your sales pipeline with Deepenrich.」（https://deepenrich.com/company/ca70/paul-dummel-werkzeugfabrik-0011gucds・3回目）
+  - 「Specialist Talk - Jochen Dümmel from Paul Dümmel ... — Jul 7, 2026 · The Paul Dümmel Werkzeugfabrik GmbH in Hü lben is established as a manufacturer of precise miniature tools in the world of machining. In an interview with zerspanungstechnik.de, Managing Director Jochen Dümmel talks about tradition, supply security, bureaucracy, the female quota, and explains the Swabian-sustainable principle.」（https://www.zerspanungstechnik.de/en/blog/2026/07/07/spezialisten-talk-jochen-duemmel-von-der-paul-duemmel-werkzeugfabrik/・3回目）
+  - 「Paul Dümmel Werkzeugfabrik - www.dümmel.de — Die Paul Dümmel Werkzeugfabrik GmbH ist ein mittelständisches Unternehmen, das mittlerweile in der dritten und vierten Generation familiengeführt wird. Auf dem rasch wachsenden Industriesegment der Mini-Bohrungsbearbeitung belegen wir einen eindeutigen Spitzenplatz unter den Hartmetall-Werkzeugherstellern.」（https://www.duemmel.de/・3回目）
+  - 「Paul Dümmel Werkzeugfabrik GmbH - LinkedIn — Paul Dümmel Werkzeugfabrik GmbH | 812 followers on LinkedIn. Toolmanufactorer Paul Dümmel The origin of the carbide tool factory Paul Dümmel GmbH goes back four generations. Our company was ...」（https://www.linkedin.com/company/paul-dümmel-werkzeugfabrik-gmbh・3回目）
+  - 「Paul Dümmel Werkzeugfabrik | Hülben - FacebookHome DemmelProduct document - Manuals+バルメット - Wikipedia — 6 days ago · Paul Dümmel Werkzeugfabrik, Hülben. 2,853 followers · 88 talking about this · 104 were here. Die Paul Dümmel Werkzeugfabrik GmbH ist seit nunmehr 4 Generation Hersteller von Hartmetallwerkzeug Our passion is to give products a unique identity. We give different materials such as alu」（https://www.facebook.com/people/Paul-Dümmel-Werkzeugfabrik/100063745351935/・3回目）
+  - 「Paul Dümmel Werkzeugfabrik GmbH - LinkedIn — Toolmanufactorer Paul Dümmel The origin of the carbide tool factory Paul Dümmel GmbH goes back four generations. Our company was established in 1928. The development and production of high ...」（https://www.linkedin.com/company/paul-dümmel-werkzeugfabrik-gmbh・3回目）
+  - 「Paul Dümmel Werkzeugfabrik | Hülben - FacebookPaul Dümmel Werkzeugfabrik GmbH - Toolmanufactorer Paul ...Paul Dümmel Werkzeugfabrik GmbH - LinkedIn DeutschlandHome - Paul Dümmel Werkzeugfabrik — 6 days ago · Paul Dümmel Werkzeugfabrik, Hülben. 2,853 followers · 88 talking about this · 104 were here. Die Paul Dümmel Werkzeugfabrik GmbH ist seit nunmehr 4 Generation Hersteller von Hartmetallwerkzeug」（https://www.facebook.com/people/Paul-Dümmel-Werkzeugfabrik/100063745351935/・3回目）
+  - 「Paul Dümmel Werkzeugfabrik GmbH - Implisense — The key figures on balance sheet total, revenue, profit and number of employees were generated by a fully automatic extraction from published annual financial statements. The last published balance sheet total of the Paul Dümmel Werkzeugfabrik GmbH is 2023 at 20 M €. The difference compared to the previous year is +11.9%. See all 6 entries」（https://implisense.com/en/companies/paul-duemmel-werkzeugfabrik-gmbh-huelben-DE0VXZA7OF88・3回目）
+  - 「Paul Dümmel Werkzeugfabrik GmbH, Hülben | FirmenData — Oct 13, 2026 · Die Paul Duemmel Werkzeugfabrik GmbH entwickelt, fertigt und vertreibt Produkte, Systeme und Die… Paul Dümmel Werkzeugfabrik GmbH ist ein Familienunternehmen.」（https://firmendata.com/de/unternehmen/stuttgart/HRB735252/paul-duemmel-werkzeugfabrik-gmbh・3回目）
+  - 「Paul Dümmel Tool Factory - Crunchbase Company Profile & FundingPaul Dümmel Werkzeugfabrik - www.dümmel.dePaul Dümmel Werkzeugfabrik GmbH, Hülben | OpenRegisterPaul Dümmel Werkzeugfabrik GmbH | RegistercheckPaul Mueller Company (MUEL) Revenue - Stock Analysis — Paul Dümmel Tool Factory is a machinery manufacturing.They services include cutting tools, miniature machining, carbide turning milling bro」（https://www.crunchbase.com/organization/paul-dümmel-tool-factory・3回目）
+  - 「Paul Dümmel Werkzeugfabrik GmbH, Hülben | OpenRegister — Oct 15, 2010 · Paul Dümmel Werkzeugfabrik GmbH, Hülben (HRB 735252, Stuttgart): Geschäftsführung, Gesellschafter, Finanzkennzahlen, Beteiligungen und Netzwerk.」（https://openregister.de/company/DE-HRB-B2609-735252・3回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索14回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索14回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索14回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索14回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索14回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索14回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像0件／外部24頁・検索14回）
 
 ## Paycaddy
 - 公式URL：https://paycaddy.com/（given）
@@ -175798,6 +177267,21 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）
 
+## PİKSAN CNC METAL İŞLEME SAN VE TİC LTD ŞTİ
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+
 ## Pİ DİJİTAL ENDÜSTRİ A.Ş.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -176031,6 +177515,21 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部33頁・検索12回）
+
+## QUIRI HYDROMECANIQUE
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 
 ## Qevlar
 - 公式URL：https://www.qevlar.ai（given）
@@ -177844,6 +179343,30 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）
+
+## REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Redoks Engineering was established in order to increase the quality, efficiency and profitability of the enterprises by offering solutions based on the most advanced products widely used in the world in the fields of design, engineering and manufacturing for the benefit of our country.」（https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+  - 「For this purpose, it carries out the Turkey representation of many leading brands and solutions in their fields. With its experienced staff, it provides project and consultancy services in design, engineering, reverse engineering and machining. Redoks Engineering continues its activities in Bursa and Istanbul offices.」（https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+  - 「Bu amaç doğrultusunda başta Tebis olmak üzere konularında lider birçok marka ve çözümün Türkiye temsilciliğini yürütmektedir. Tecrübeli kadrosu ile tasarım, mühendislik, tersine mühendislik ve talaşlı imalat konularında proje ve danışmanlık hizmetleri vermektedir. Redoks Mühendislik faaliyetlerini Bursa ve İstanbul ofislerinde sürdürmektedir.」（https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+- 製造業の実績：
+  - 「Redoks Engineering was established in order to increase the quality, efficiency and profitability of the enterprises by offering solutions based on the most advanced products widely used in the world in the fields of design, engineering and manufacturing for the benefit of our country.」（https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+- 規模・親会社：
+  - 「For this purpose, it carries out the Turkey representation of many leading brands and solutions in their fields. With its experienced staff, it provides project and consultancy services in design, engineering, reverse engineering and machining. Redoks Engineering continues its activities in Bursa and Istanbul offices.」（https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+- 検索結果の抜粋：
+  - 「REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+  - 「REDOKS MÜHENDİSLİK BİLG. KALIP MAK. TAS. SAN.TİC. LTD. ŞTİ. — Redoks Mühendislik tasarım, mühendislik ve imalat alanlarında dünyada yaygın olarak kullanılan en gelişmiş ürünlere dayalı çözümleri ülkemiz yararına kullanıma sunarak işletmelerde kalite, verimlilik ve karlılığın artırılması amacıyla kurulmuştur. Bu amaç doğrultusunda başta Tebis olmak üzere konularında lider birçok marka ve çözümün Tü」（https://www.maktekfuari.com/brand/redoks-muhendislik-bilg-kalip-mak-tas-santic-ltd-sti・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
 
 ## REGG INSPECTION
 - 公式URL：https://regg-inspection.com（given）
@@ -189385,6 +190908,37 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部23頁・検索12回）
 
+## SCM Spindle Division
+- 公式URL：https://www.scmsrl.com/en/spindledivision.html（given）
+- 採用・広告の製品：
+  - 「In 2018, SCM started a new production unit, the “SPINDLE DIVISION”.」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「From the initial project to the final tests, except for the heat treatments and chemical coating on materials, we are able to carry out the entire production cycle of the electrospindles in our factory:」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「MACHINING PROCESS performed in-house, allows maximum flexibility in the production」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「FINISHING AND GRINDING where know-how and technology work together to reach the highest precision」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「TESTING the product is tested in compliance with the company's high-quality standards」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「The know-how gained in the various production department, combined with technologies and tools specifically created to increase precision and efficiency, guarantee a product of excellence for accurancy, reliability and functionality..」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「- Fully satisfy customer's expectations, even on complex projects, where high performances, such as high」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「This product is provided by the company SCM TEKNİK ÜRÜN ALETLER İMALAT SAN.LTD.STİ」（https://www.maktekfuari.com/en/product-detail/scm-spindle・3回目）
+  - 「Other Products of the Company」（https://www.maktekfuari.com/en/product-detail/scm-spindle・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/product-detail/scm-spindle・3回目）
+- 製造業の実績：
+  - 「From the initial project to the final tests, except for the heat treatments and chemical coating on materials, we are able to carry out the entire production cycle of the electrospindles in our factory:」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+  - 「Manufacturer of Milling and Grinding Electrospindles」（https://www.maktekfuari.com/en/product-detail/scm-spindle・3回目）
+- 規模・親会社：
+  - 「From the initial project to the final tests, except for the heat treatments and chemical coating on materials, we are able to carry out the entire production cycle of the electrospindles in our factory:」（https://www.scmsrl.com/en/spindledivision.html・1回目）
+- 検索結果の抜粋：
+  - 「SCM Spindle Division | Scmsrl.com — SCM Spindle Division | Scmsrl.com Scm Srl https://www.scmsrl.com > spindledivi...」（https://www.scmsrl.com/en/spindledivision.html・3回目）
+  - 「Products | SCM Spindle Division | Scmsrl.com — Products | SCM Spindle Division | Scmsrl.com Scm Srl https://www.scmsrl.com > spindle_pr...」（https://www.scmsrl.com/en/spindle_product_milling_cylindricalbody.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+- 日本の担い手：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）
+
 ## SDRx (Klenty)
 - 公式URL：https://www.klenty.com/（given）
 - 採用・広告の製品：
@@ -189596,6 +191150,28 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
+## SERHAN SAYGIN DERCAN - DEROVER MAKİNA
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Offering high-precision and permanent laser marking solutions on a wide range of materials including metal, plastic, glass, rubber, wood, and composites, Derover Makina prioritizes speed, efficiency, and traceability in its supply processes.」（https://www.maktekfuari.com/en/brand/serhan-saygin-dercan-derover-makina・3回目）
+  - 「With systems tailored to the changing needs of different sectors, it adds value to companies' production lines.」（https://www.maktekfuari.com/en/brand/serhan-saygin-dercan-derover-makina・3回目）
+  - 「Thanks to Derover Makina, our customers experience the quality and reliability of working with European-based manufacturers without having to deal with complex customs, logistics, and operational processes. With local sales, technical support, and consulting services provided in Türkiye, processes are managed quickly, transparently, and sustainably.」（https://www.maktekfuari.com/en/brand/serhan-saygin-dercan-derover-makina・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/brand/serhan-saygin-dercan-derover-makina・3回目）
+- 製造業の実績：
+  - 「Derover Makina is an engineering and solutions partner that brings Europe's leading laser marking machines to the Turkish market, aiming to make technology accessible and sustainable. It combines global quality standards in industrial laser marking with solutions tailored to local needs.」（https://www.maktekfuari.com/en/brand/serhan-saygin-dercan-derover-makina・3回目）
+  - 「With systems tailored to the changing needs of different sectors, it adds value to companies' production lines.」（https://www.maktekfuari.com/en/brand/serhan-saygin-dercan-derover-makina・3回目）
+  - 「Thanks to Derover Makina, our customers experience the quality and reliability of working with European-based manufacturers without having to deal with complex customs, logistics, and operational processes. With local sales, technical support, and consulting services provided in Türkiye, processes are managed quickly, transparently, and sustainably.」（https://www.maktekfuari.com/en/brand/serhan-saygin-dercan-derover-makina・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部18頁・検索20回）
 
 ## SEZGİNLER MAKİNA SAN. VE TİC. A. Ş.
 - 公式URL：特定できず（not_found）
@@ -189817,6 +191393,41 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 連絡先：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部29頁・検索13回）
 
+## SHANDONG HANGRUI PRECISION MACHINERY CO., LTD.
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「SHANDONG HANGRUI PRECISION MACHINERY CO., LTD.」（https://www.maktekfuari.com/en/product-detail/brand/shandong-hangrui-precision-machinery-co-ltd・3回目）
+  - 「Shandong Hangrui Precision Machinery, a high-tech enterprise focused on precision mechanical components. Provides customized high-precision, high-reliability solutions globally.」（https://www.maktekfuari.com/en/product-detail/brand/shandong-hangrui-precision-machinery-co-ltd・3回目）
+  - 「Team: 60+ technical engineers & operators, skilled in process design, programming, and production control.」（https://www.maktekfuari.com/en/product-detail/brand/shandong-hangrui-precision-machinery-co-ltd・3回目）
+  - 「Quality: ISO 9001 certified. Digital inspection (CMM, surface roughness) from raw material to delivery, ensuring high-precision products.」（https://www.maktekfuari.com/en/product-detail/brand/shandong-hangrui-precision-machinery-co-ltd・3回目）
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/product-detail/brand/shandong-hangrui-precision-machinery-co-ltd・3回目）
+  - 「SHANDONG HANGRUI PRECISION MACHINERY CO., LTD - China Mold Supplier | MoldSo」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「SHANDONG HANGRUI PRECISION MACHINERY CO., LTD」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「SHANDONG HANGRUI PRECISION MACHINERY CO.」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「Shandong Hangrui Precision Machinery Co., Ltd. is a Chinese manufacturer specializing in precision machinery and mold components. The company serves the tooling and moldmaking industry with CNC-machined parts and related equipment.」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「Products & Capabilities」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「precision machinery, mold components, CNC machined parts, tooling equipment」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「Custom Precision Mechanical Components」（https://www.maktekfuari.com/en/product-detail/custom-precision-mechanical-components・3回目）
+- 製造業の実績：
+  - 「Team: 60+ technical engineers & operators, skilled in process design, programming, and production control.」（https://www.maktekfuari.com/en/product-detail/brand/shandong-hangrui-precision-machinery-co-ltd・3回目）
+  - 「Factory owners: Claim this factory」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「Shandong Hangrui Precision Machinery Co., Ltd. is a Chinese manufacturer specializing in precision machinery and mold components. The company serves the tooling and moldmaking industry with CNC-machined parts and related equipment.」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+- 検索結果の抜粋：
+  - 「SHANDONG HANGRUI PRECISION MACHINERY CO., LTD. — Shandong Hangrui Precision Machinery, a high-tech enterprise focused on precision mechanical components. Provides customized high-precision, high-reliability solutions globally.」（https://www.maktekfuari.com/en/product-detail/brand/shandong-hangrui-precision-machinery-co-ltd・3回目）
+  - 「SHANDONG HANGRUI PRECISION MACHINERY CO., LTD — Shandong Hangrui Precision Machinery Co., Ltd. is a Chinese manufacturer specializing in precision machinery and mold components. The company serves the tooling and moldmaking industry with CNC-machined parts and related equipment.」（https://www.moldso.com/en/supplier/detail/1859・3回目）
+  - 「Shandong Hangrui Precision Machinery Co., LtdSHANDONG HANGRUI PRECISION MACHINERY CO., LTD山东航睿精密机械有限公司 - 企查查山东滨瑞精密机械有限公司山东鸿瑞精密机械有限公司 - 企查查Shandong Hengrui Precision Machinery Co., Ltd. Company ... — Dec 17, 2020 · General Projects： Manufacturing of machine tool functional components and accessories； Hardware wholesale； Mechanical parts、 Parts processing； Mechanical parts、 Parts Sales； General part」（https://www.cnverify.com/company/Shandong-Hangrui-Precision-Machinery-Co-Ltd・3回目）
+  - 「Shandong Hangrui Precision Machinery Co., Ltd山东航睿精密机械有限公司 - 企查查Company Revenue Lookup | Search Any Company's RevenueSHANDONG HANGRUI PRECISION MACHINERY CO., LTD.Hangrui Technology Stock Price, Funding, Valuation, Revenue ...Shandong Hongyu Precision Machinery Co. Ltd. AShandong Hongyu Precision Machinery (SHE:002890) Revenue — Dec 17, 2020 · Frequently Asked Questions 1.Company information What y」（https://www.cnverify.com/company/Shandong-Hangrui-Precision-Machinery-Co-Ltd・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+
 ## SHANDONG OUNUOWEI NUMERICAL CONTROL TOOLS CO.,LTD
 - 公式URL：特定できず（not_found）
 - 検索結果の抜粋：
@@ -190011,6 +191622,50 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部25頁・検索12回）
+
+## SHE HONG INDUSTRIAL CO. LTD
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Intellectual Property」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Use Real Import Data to See SHE HONG INDUSTRIAL CO. LTD.'s Product-Level Import Prices.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Discover SHE HONG INDUSTRIAL CO. LTD.'s Imported Products with Tendata’s Import Data and See if Their Real Purchasing Needs Align with Yours.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Supplier & Product Research」（https://en.industryarena.com/hartford・3回目）
+  - 「Search Among 500,000 Products」（https://en.industryarena.com/hartford・3回目）
+  - 「Podcasts, Interviews & Success Stories」（https://en.industryarena.com/hartford・3回目）
+  - 「Book Your Video Production Now」（https://en.industryarena.com/hartford・3回目）
+  - 「Advertise with Our Best Price Guarantee」（https://en.industryarena.com/hartford・3回目）
+  - 「Interested in our services? Explore our Media Kit to discover our advertising opportunities.」（https://en.industryarena.com/hartford・3回目）
+  - 「Service Spectrum: Represented in 14 categories」（https://en.industryarena.com/hartford・3回目）
+  - 「{{ product.category_title_singular }}」（https://en.industryarena.com/hartford・3回目）
+  - 「{{ product.categories }}」（https://en.industryarena.com/hartford・3回目）
+- 製造業の実績：
+  - 「SHE HONG INDUSTRIAL CO. LTD. | Global Trade Data Platform | Tendata」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「SHE HONG INDUSTRIAL CO. LTD.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Gain Insights into SHE HONG INDUSTRIAL CO. LTD.'s Buying Schedule, Pinpointing the Ideal Time to Connect and Maximize Your Chances of Successful Engagement.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Use Real Import Data to See SHE HONG INDUSTRIAL CO. LTD.'s Product-Level Import Prices.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Discover SHE HONG INDUSTRIAL CO. LTD.'s Imported Products with Tendata’s Import Data and See if Their Real Purchasing Needs Align with Yours.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Identify SHE HONG INDUSTRIAL CO. LTD.'s Competitors and Examine Their Detailed Trade Data.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Get Direct Access to SHE HONG INDUSTRIAL CO. LTD.'s Decision-Makers—via Email, Phone, Linkedin, Facebook, X, And More—for Faster, More Effective Collaboration.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「Home - She Hong Industrial」（https://en.industryarena.com/hartford・3回目）
+  - 「Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry」（https://en.industryarena.com/hartford・3回目）
+  - 「She Hong Industrial Co. Ltd.」（https://en.industryarena.com/hartford・3回目）
+  - 「No. 6.6th Rd. Industrial Park」（https://en.industryarena.com/hartford・3回目）
+  - 「About She Hong Industrial」（https://en.industryarena.com/hartford・3回目）
+- 連絡先：
+  - 「Get Direct Access to SHE HONG INDUSTRIAL CO. LTD.'s Decision-Makers—via Email, Phone, Linkedin, Facebook, X, And More—for Faster, More Effective Collaboration.」（https://www.tendata.com/en/buyer/she-hong-industrial-co-ltd-TWNI94c7bae7bf3c67a8634068d0f05623b8.html・3回目）
+  - 「{{ errors.first('email') }}」（https://en.industryarena.com/hartford・3回目）
+- 検索結果の抜粋：
+  - 「SHE HONG INDUSTRIAL CO. LTD - maktekfuari.com — Contact +902125655226 No. 6 6th Rd. Taichung Industrial Park. Taichung 40755 https://www.dmscnc.com/ Return to Participant List」（https://www.maktekfuari.com/en/brand/she-hong-industrial-co-ltd・3回目）
+  - 「SHE HONG INDUSTRIAL CO. LTD - maktekfuari.com — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.」（https://www.maktekfuari.com/en/brand/she-hong-industrial-co-ltd・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部31頁・検索20回）
 
 ## SHIJIAZHUANG ANJIE ELECTRIC CO.,LTD.
 - 公式URL：特定できず（not_found）
@@ -190245,6 +191900,55 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部32頁・検索20回）
+
+## SHOWA TOOL
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「Products and catalogs updated」（https://www.showatool.com/english/・3回目）
+  - 「Notice of tool holder price revision」（https://www.showatool.com/english/・3回目）
+  - 「We are answering to questions asked by our company in Q & A format.Please check if you have any questions, such as product and support system.」（https://www.showatool.com/english/・3回目）
+  - 「Our products are being used widely not only in Japan but also overseas such as Europe, Asia, Oceania.」（https://www.showatool.com/english/・3回目）
+  - 「Apr-26」（https://www.showatool.com/english/・3回目）
+  - 「Personal Information Protection Policy」（https://www.showatool.com/english/・3回目）
+  - 「Cutting Tools｜Product Information｜SHOWA TOOL CO., LTD.」（https://www.showatool.com/english/product/?ca=11・3回目）
+  - 「Personal Information Protection Policy」（https://www.showatool.com/english/product/?ca=11・3回目）
+  - 「Company Profile｜SHOWA TOOL CO., LTD.」（https://www.showatool.com/english/company/・3回目）
+  - 「State of the art product development that meets the needs of the times.」（https://www.showatool.com/english/company/・3回目）
+  - 「We are confident with the confidence in the production of tools that can satisfy every cutting process, from machining centers to general purpose machines.」（https://www.showatool.com/english/company/・3回目）
+  - 「President & CEO Naoya Izutani」（https://www.showatool.com/english/company/・3回目）
+- 製造業の実績：
+  - 「Head Office/Tottori Factory」（https://www.showatool.com/english/company/・3回目）
+- 日本の担い手：
+  - 「MECT JAPAN 2019」（https://www.showatool.com/english/・3回目）
+  - 「Our products are being used widely not only in Japan but also overseas such as Europe, Asia, Oceania.」（https://www.showatool.com/english/・3回目）
+  - 「We will continue to respond to the severe movement of the Japanese machinery industry, which is at the forefront of the world, and will work on tool development that satisfies you.」（https://www.showatool.com/english/・3回目）
+  - 「7-4-26 Wakabadai, Minami,Tottori 689-1112 JAPAN」（https://www.showatool.com/english/company/・3回目）
+  - 「Doi Bldg. 3F, 1-7-10 Shonai Higashimachi, Toyonaka-shi, Osaka 561-0831 JAPAN」（https://www.showatool.com/english/company/・3回目）
+  - 「2-21-31 Totsuka,kawaguchi Saitama 333-0811 JAPAN」（https://www.showatool.com/english/company/・3回目）
+  - 「1-2-6 Kanayama, Nagoya ,Aichi 460-0022 JAPAN」（https://www.showatool.com/english/company/・3回目）
+- 連絡先：
+  - 「TEL:+81 857-52-4651 ／ FAX:+81 857-52-1273 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+  - 「／ FAX:+81 857-52-1273 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+  - 「TEL:+81 48-290-2676 ／ FAX:+81 48-290-2678 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+  - 「／ FAX:+81 48-290-2678 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+  - 「TEL:+81 52-323-2575 ／ FAX:+81 52-323-2578 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+  - 「／ FAX:+81 52-323-2578 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+  - 「TEL:+81 6-6866-5711 ／ FAX:+81 6-6866-5710 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+  - 「／ FAX:+81 6-6866-5710 ／ e-mail:」（https://www.showatool.com/english/company/・3回目）
+- 検索結果の抜粋：
+  - 「SHOWA TOOL CO., LTD. — Jun 8, 2018 · Founded in 1973, Showa Tool Co., Ltd. manufactures a wide variety of tools. Our products are being used widely not only in Japan but also overseas such as Europe, Asia, Oceania.」（https://www.showatool.com/english/・3回目）
+  - 「Cutting Tools｜Product Information｜SHOWA TOOL CO., LTD. — Cutting Tools｜At Showa Tool Co., Ltd., we manufacture and sell Micron Chuck high speed, high precision and high rigidity, guaranteeing the shake accuracy precision 1 μm by the original mechanism.」（https://www.showatool.com/english/product/?ca=11・3回目）
+  - 「ニュース・展示会情報｜News｜SHOWA TOOL CO., LTD. — At Showa Tool Co., Ltd., we manufacture and sell Micron Chuck high speed, high precision and high rigidity, guaranteeing the shake accuracy precision 1 μm by the original mechanism.」（https://showatool.com/english/news/・3回目）
+  - 「Company Profile｜SHOWA TOOL CO., LTD. — We are committed to severe movements in the machine industry in the leading world and feel the responsibility to deliver higher quality tools. We are confident with the confidence in the production of tools that can satisfy every cutting process, from machining centers to general purpose machines.」（https://www.showatool.com/english/company/・3回目）
+  - 「Showa Tool - Overview, News & Similar companies | ZoomInfo.com — Showa Tool is a manufacturer and distributor of tool holders, industrial cutting tools and machine parts. The company provides a wide range of quality tools for the advancement of metal cutting engineering, and continues to provide the latest high-performance machine tools to its customers.」（https://www.zoominfo.com/c/showa-tool-co-ltd/347293596・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部29頁・検索20回）
 
 ## SICHUAN RONGGE PRECISION TOOLS CO., LTD
 - 公式URL：https://www.ronggeprecisiontools.com/（search:ddgs:google:SICHUAN RONGGE PRECISION TOOLS CO., LTD 株式会社）
@@ -190901,6 +192605,23 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 所在地：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索13回）
 - 料金：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式7頁／PDF・画像0件／外部29頁・検索13回）
+
+## SMG Gear Cutting
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「SMG GEAR CUTTINGモデル、販売、オークション、探し求める、販売店、... — SMG GEAR CUTTINGモデル、販売、オークション、探し求める、販売店、販売代理店、サービス、修理, ギア用具一式」（https://www.machinetools.com/ja/brands/smg-gear-cutting・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
 ## SMOX Smart Logistics
 - 公式URL：https://www.smox.de/en（given）
@@ -191600,6 +193321,24 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
 
+## SPİNNER TAKIM TEZGAHLARI SAN. VE TİCARET ANONİM ŞİRKETİ
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「The post show report is being prepared and will be available very soon.」（https://www.maktekfuari.com/en/brand/spinner-takim-tezgahlari-san-ve-ticaret-anonim-sirketi・3回目）
+- 検索結果の抜粋：
+  - 「SPİNNER TAKIM TEZGAHLARI SAN. VE TİCARET ANONİM ŞİRKETİ — Since 1992, SPINNER has expanded into CNC machining centers and strengthened its growth with SPINNER Automation in 2002. Today, SPINNER operates 5 production facilities, sales companies in 15 countries, and a global service network in 60 countries, producing 1,200 CNC machines annually.」（https://www.maktekfuari.com/en/brand/spinner-takim-tezgahlari-san-ve-ticaret-anonim-sirketi・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+
 ## SRK OTOMOTİV YAN SAN. VE TİC. A.Ş.
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -191792,6 +193531,60 @@ PMO八丁堀V10階（https://prtimes.jp/main/html/rd/p/000000017.000158245.html�
 - 所在地：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）
 - 料金：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）
 - 日本の担い手：記載なし（3回確認済み：公式9頁／PDF・画像0件／外部18頁・検索12回）
+
+## STRIGON
+- 公式URL：https://strigon.tech/（search:ddgs:google:STRIGON）
+- 採用・広告の製品：
+  - 「Everything that machine tool manufacturing and metalworking incorporates! We are manufacturing brand new milling and turning machines and renovating CNC miling machines, turning machines. We are building also special-purpose machines besides our advanced welding and CNC machining department since several decades. We are working well with huge experience and for favorable prices.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「Our manufacturing department specialised in manufacturing milling machines and turning machines. We are manufacturing with professional and widespread service network across Europe.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「Premium milling machines」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「We are designing and manufacturing CNC miling machines, turning machines in high quality with decades of experience, loads of reference works, and with a widespread service network inside and outside Europe for more favorable prices than our competitors.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「STRIGON Kft. Company Profile - Hungary | Financials & Key Executives | EMIS」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「Net Profit/Loss for the Period」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「Operating Profit Margin」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「Apr 7, 2026 09:59」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+  - 「The subtitle of Ace Combat 6 is "Fires of Liberation," and it is the story of the protagonist (TAC name: Talisman) who played an active role in the "Emmeria-Estovakia War (commonly known as the EE War)" that occurred in the fictional Ace Combat world (called the Strangereal world).」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+  - 「The player becomes the protagonist of the story, Talisman, pilots a fighter jet, and becomes a hero in the EE War.」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+  - 「Two men carrying something to protect」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+- 製造業の実績：
+  - 「Everything that machine tool manufacturing and metalworking incorporates! We are manufacturing brand new milling and turning machines and renovating CNC miling machines, turning machines. We are building also special-purpose machines besides our advanced welding and CNC machining department since several decades. We are working well with huge experience and for favorable prices.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「CNC machine manufacturing」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「Our manufacturing department specialised in manufacturing milling machines and turning machines. We are manufacturing with professional and widespread service network across Europe.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「We are working in our welding hall with huge experience and qualified welders. We are doing welding operations for large West-European multinational factories regularly. Our Long-term collaborations reflect the effectiveness of our work.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「Our company makes the designing and manufacturing of special-purpose machines with huge experience and expertise. From the huge boring machines to the complex transport equipments and mining machines we are manufacturing special-purpose machines for several years.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「We are designing and manufacturing CNC miling machines, turning machines in high quality with decades of experience, loads of reference works, and with a widespread service network inside and outside Europe for more favorable prices than our competitors.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「Machinery Manufacturing」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「Metalworking Machinery Manufacturing」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「Machine Tool Manufacturing」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「This human drama in AC6 is something rarely seen in other works in the series. Let AC5 and 7 handle the overthrow of nations and conspiracies of military-industrial complexes; what you should savor in AC6 is the human drama.」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+- 規模・親会社：
+  - 「EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「Total Operating Revenue」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+  - 「Two men carrying something to protect」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+  - 「On the enemy side, there is Lieutenant Colonel Voychek, who was hit in the first battle and had to move to ground duty due to a leg injury, his successor Major Pasternak, and his subordinate Toscha... they are all people who will carry the future of their country on their shoulders.」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+  - 「After the war, Toscha, one of the members who was kept alive by Pasternak in a prisoner-of-war camp, marries his fiancée Ludmila and builds a new family. Just as Pasternak's dying wish intended, to support the homeland after the war. That was the "thing to protect, the future" that Pasternak obtained in exchange for his own life.」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+  - 「When I played this game, I had just gotten married and was watching the ending movie from Pasternak's perspective (the responsibility of building a new family = the smallest unit of society), but recently I played it again after a long time (I have a son and a daughter now), and I realized I was standing in Shamrock's position (the responsibility of protecting my family).」（https://note.com/hiro_mtb/n/nb1523c8ba20c?hl=en・3回目）
+- 検索結果の抜粋：
+  - 「STRIGON — Unmanned Systems Engineering — STRIGON develops and manufactures unmanned aerial systems for defence and security. Engineering, full-cycle manufacturing and lifecycle support.」（https://strigon.tech/en・3回目）
+  - 「Unmanned Systems Ecosystem — STRIGON — STRIGON platforms, communications, sensors and control in one modular ecosystem.」（https://strigon.tech/en/ecosystem・3回目）
+  - 「Component catalogue | STRIGON — Public STRIGON components for controlled technical integration and procurement enquiry.」（https://strigon.tech/en/catalog・3回目）
+  - 「STRIGON platforms | STRIGON — Five STRIGON unmanned platforms: reconnaissance, multi-role tasks, relay and air defence.」（https://strigon.tech/en/products・3回目）
+  - 「Strigon Team | Acepedia | Fandom — Part of the 370th Aviation Regiment of the Estovakian Air Force 's Central Forces Precinct, the Strigon Team was an elite air unit formed by the Eastern Faction during the Estovakian Civil War, along with the Vampire Team, with Victor Voychek as its leader.」（https://acecombat.fandom.com/wiki/Strigon_Team・3回目）
+  - 「Unmanned Systems Engineering Team | STRIGON — STRIGON is an engineering structure where each functional group is responsible for a specific stage of work: from design and production to quality control, service, and customer coordination. We show functions, not names — because they define the quality of the result.」（https://strigon.tech/en/team・3回目）
+  - 「Controlled Manufacturing | STRIGON — STRIGON builds the production process around customer requirements: preparing the line, controlling critical stages, and providing a traceable handover of the finished product. From build-to-print assembly to process setup and scaling subsequent production runs.」（https://strigon.tech/en/manufacturing・3回目）
+  - 「Strigon|Esztergomi Szerszámgépgyár — We are designing and manufacturing CNC miling machines, turning machines in high quality with decades of experience, loads of reference works, and with a widespread service network inside and outside Europe for more favorable prices than our competitors.」（https://www.strigon.hu/en/strigon-english/・3回目）
+  - 「Strigon Kft. - LinkedIn — Our main activity is machine tool manufacturing, in which we work with 60 years of experience and possess market-leading knowledge. Our machines can be found in numerous locations worldwide.」（https://www.linkedin.com/company/strigon-machine-tools-ltd・3回目）
+  - 「STRIGON Kft. Company Profile - Hungary | Financials & Key ... — Nov 13, 2026 · It was established on March 10, 1998. 77 (2026) employees currently work for STRIGON Kft.. There was a net sales revenue drop of 2.16% reported in STRIGON Kft.’s latest financial highlights for 2025.」（https://www.emis.com/php/company-profile/HU/STRIGON_Kft_en_2418415.html・3回目）
+- 創業年度：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 株主：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 料金：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
+- 日本の担い手：記載なし（3回確認済み：公式3頁／PDF・画像0件／外部28頁・検索13回）
 
 ## SUHNER SCHWEIZ AG.
 - 公式URL：特定できず（not_found）
@@ -205662,6 +207455,63 @@ Tsao Hibiya 8階（https://prtimes.jp/main/html/rd/p/000000073.000037639.html・
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
 
+## Sodick Europe Ltd.
+- 公式URL：https://sodick.eu/（search:ddgs:google:Sodick Europe）
+- 採用・広告の製品：
+  - 「Brochures & downloads」（https://sodick.eu/・1回目）
+  - 「Precision starts with a different way of thinking.」（https://sodick.eu/・1回目）
+  - 「Since 1976, Sodick has pushed the boundaries of electrical discharge machining. Today, our technology brings precision to manufacturing across Europe.」（https://sodick.eu/・1回目）
+  - 「Complex cavities. Fine detail. Precision that starts at the core.」（https://sodick.eu/・1回目）
+  - 「In focus: die-sinking precision.」（https://sodick.eu/・1回目）
+  - 「Supports precision mould and parts machining with linear motor and latest electrical discharge technology.」（https://sodick.eu/・1回目）
+  - 「Explore EDM, automation and software developed around the machining process.」（https://sodick.eu/・1回目）
+  - 「Precision across industries.」（https://sodick.eu/・1回目）
+  - 「Sodick Europe welcomes engineers to Warwick for technical training」（https://sodick.eu/・1回目）
+  - 「Sodick's superior machines offer frictionless, maintenance-free processes for the high-speed production of aerospace and defence parts to extremely high finishing requirements.」（https://sodick.eu/industries・1回目）
+  - 「For leading automotive manufacturers, Sodick's machines are the pinnacle of speed and accuracy, with rigid linear motors providing total precision, every time.」（https://sodick.eu/industries・1回目）
+  - 「With our strong roots in mould and die industries, Sodick has perfected machines for high precision, high capacity and incredibly close tolerance.」（https://sodick.eu/industries・1回目）
+- 製造業の実績：
+  - 「Since 1976, Sodick has pushed the boundaries of electrical discharge machining. Today, our technology brings precision to manufacturing across Europe.」（https://sodick.eu/・1回目）
+  - 「From mould and die to aerospace and medical applications.」（https://sodick.eu/・1回目）
+  - 「Sodick's superior machines offer frictionless, maintenance-free processes for the high-speed production of aerospace and defence parts to extremely high finishing requirements.」（https://sodick.eu/industries・1回目）
+  - 「For leading automotive manufacturers, Sodick's machines are the pinnacle of speed and accuracy, with rigid linear motors providing total precision, every time.」（https://sodick.eu/industries・1回目）
+  - 「Japanese engineering. European expertise. A shared commitment to advancing manufacturing.」（https://sodick.eu/about-sodick・1回目）
+  - 「In the early 1960s, while working for a Tokyo machine tool manufacturer, Toshihiko Furukawa recognised the limitations of existing EDM technology. His breakthrough came in 1963 with the development of Non-Consumable Electrode Circuits and the first Non-Consumable Electrode Transistor Power Supply.」（https://sodick.eu/about-sodick・1回目）
+  - 「Our state-of-the-art research and development facilities testify to our commitment to excellence. They enable us to create groundbreaking solutions that address the most complex manufacturing challenges.」（https://sodick.eu/about-sodick・1回目）
+  - 「Implementing innovative practices to minimise our ecological footprint, such as energy-efficient manufacturing processes and waste reduction programs.」（https://sodick.eu/about-sodick・1回目）
+  - 「At Sodick Europe, we are not just leading the industry; we are redefining it. Join us as we continue to innovate, excel, and champion sustainability. Together, we can shape the future of manufacturing.」（https://sodick.eu/about-sodick・1回目）
+  - 「Efficiency is a cornerstone of the energy industry, and Sodick machines are engineered to elevate it further. Equipped with cutting-edge automation and smart technology, Sodick machines optimise your workflow, minimise downtime, and enhance productivity. From manufacturing essential components to conducting intricate tests, Sodick machines provide the efficiency needed to stay ahead of the curve.」（https://sodick.eu/industries/energy・1回目）
+  - 「Case Study Archives - Sodick Inc.」（https://sodick.com/categories/case-study/・3回目）
+  - 「Additive Manufacturing」（https://sodick.com/categories/case-study/・3回目）
+- 日本の担い手：
+  - 「Japanese engineering. European expertise. A shared commitment to advancing manufacturing.」（https://sodick.eu/about-sodick・1回目）
+  - 「In the early 1960s, while working for a Tokyo machine tool manufacturer, Toshihiko Furukawa recognised the limitations of existing EDM technology. His breakthrough came in 1963 with the development of Non-Consumable Electrode Circuits and the first Non-Consumable Electrode Transistor Power Supply.」（https://sodick.eu/about-sodick・1回目）
+  - 「About Sodick Europe | Japanese engineering & European support」（https://sodick.eu/about-sodick・1回目）
+- 規模・親会社：
+  - 「Kentucky bluegrass at Incheon Stadium in South Korea showed visible signs of recovery after just three days under Sodick’s LED55 turf grow lighting system. The installation was carried out by the…」（https://sodick.eu/・1回目）
+  - 「Hanson has no shortage of applicants. Of course, not everyone has the skillset to become a precision toolmaker. To ensure that there is a good ﬁ t, new employees spend the ﬁ rst six to nine months as general laborer where they are exposed to a manufacturing environment. For those who demonstrate a good work ethic and willingness to」（https://sodick.com/categories/case-study/・3回目）
+  - 「One thing is certain, there is a great ﬁ t between Hanson International and Sodick. Whatever the future holds for Hanson, there is no doubt that Sodick will be a part of that future.」（https://sodick.com/categories/case-study/・3回目）
+  - 「To align with Sodick’s advanced manufacturing profile, we specified a high-grade perforated aluminium gate infill. The premium finish enhances the site’s professional appearance and reinforces the company’s branding from the moment visitors arrive.」（https://www.jpd-services.co.uk/case-studies/sodick-europe/・3回目）
+  - 「, by one of their previous customers. After reviewing our capability statement and credentials online, our team was selected to carry out」（https://www.geogreenpower.com/case-study/sodick/・3回目）
+- 検索結果の抜粋：
+  - 「Sodick Europe | EDM machines, technology & dealer network — Explore Sodick EDM, high-speed milling and injection moulding technology, compare machine specifications and find your regional dealer for sales and support.」（https://sodick.eu/・3回目）
+  - 「About Sodick Europe | Japanese engineering & European support — Discover Sodick’s Japanese engineering heritage, company history and European headquarters, supporting a regional network of machine dealers.」（https://sodick.eu/about-sodick・3回目）
+  - 「ALC600GH | Sodick Europe — Experience enhanced performance with the ALC600GH, a leading choice in Sodick's wire EDM lineup.」（https://sodick.eu/products/wire-edm/alc600gh・3回目）
+  - 「Sodick Europe | JPD Services Case Studies — For Sodick, a global leader in EDM cutting machine manufacturing, seamless access control is essential. Based at their UK head office in Warwick, the company needed a smarter solution for managing busy car park and service yard entrances without compromising on aesthetics or reliability.」（https://www.jpd-services.co.uk/case-studies/sodick-europe/・3回目）
+  - 「Sodick Europe Shines Bright - Geo Green Power — Adding rooftop commercial solar panels in Warwick was another step Sodick took in order for the company to become more sustainable. When it came to deciding which renewable energy company to choose, Geo Green Power was referred to Sodick’s Director, Gregory Kirby, by one of their previous customers.」（https://www.geogreenpower.com/case-study/sodick/・3回目）
+  - 「A Case Study with SABATO GROUP SA - sodick.lu — Sodick Europe is proud to present a new case study, filmed at SABATO GROUP SA, located in the heart of Switzerland’s renowned “Watch Valley.” This region is synonymous with precision, craftsmanship, and innovation—and SABATO exemplifies all three.」（https://sodick.lu/news/precision-at-the-heart-of-watchmaking-a-case-study-with-sabato-group-sa・3回目）
+  - 「Sodick Europe Highlights Ultra-Precision Manufacturing at ... — Feb 13, 2026 · Switzerland — Sodick Europe recently supported a technical visit to SABATO GROUP, located in the heart of Switzerland’s famed Watch Valley, offering insight into the extreme precision required to manufacture components for the luxury horology industry.」（https://mtdcnc.com/case-studies/sodick-europe/sodick-europe-highlights-ultra-precision-manufacturing-at-sabato-group-in-switzerland/・3回目）
+  - 「Sodick Revenue, Funding & ValuationSodick – Financials, Industry Trends & Funding Info – 2026Integrated Report / Annual Report - SodickSodick Europe - Crunchbase Company Profile & FundingSodick - Crunchbase Company Profile & FundingCompany Profile - Sodick — Since 1976, Sodick has manufactured over 60,000 EDM machines and over 35,000 linear motor driven EDM machines. Sodick machines are used for t」（https://prospeo.io/c/sodick-revenue・3回目）
+  - 「Sodick Europe - Crunchbase Company Profile & Funding — Sodick Europe develops and provides machines that incorporate in-house CNC and linear motor components. It supports customers with technical advice, applications support, training, and after-sales service related to EDM machining and associated processes.」（https://www.crunchbase.com/organization/sodick-europe・3回目）
+- 創業年度：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+- 株主：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+- 料金：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部27頁・検索13回）
+
 ## Sola
 - 公式URL：https://www.sola.ai（given）
 - 株主：01-Jul-2023    Completed Generating Revenue（https://pitchbook.com/profiles/company/532981-18・3回目）
@@ -212829,6 +214679,23 @@ Village高輪3F（https://prtimes.jp/main/html/rd/p/000000010.000060254.html・3
 - 所在地：記載なし（3回確認済み：公式12頁／PDF・画像2件／外部36頁・検索12回）
 - 料金：記載なし（3回確認済み：公式12頁／PDF・画像2件／外部36頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式12頁／PDF・画像2件／外部36頁・検索12回）
+
+## SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ.
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. | Machineer — SİMTED MAKİNA SAN.VE MAM.TİC.LTD.ŞTİ. - Machining Machinery - Şişli, İstanbul. A B2B supplier platform for Türkiye's metalworking and supporting industries:...」（https://www.machineer.com.tr/en/firmalar/simted-makina-san-ve-mam・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）
 
 ## SİNTEK MÜHENDİSLİK MAK. SAN. VE TİC. LTD. ŞTİ.
 - 公式URL：特定できず（not_found）
@@ -247302,18 +249169,18 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 
 ## ÖZKA FABRİKA MALZEMELERİ VE TAKIM SANAYİ LTD ŞTİ
 - 公式URL：特定できず（not_found）
-- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
-- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索20回）
 
 ## İBRAHİM ÜMİT MAKİNA SAN. TİC. LTD. ŞTİ.
 - 公式URL：https://www.umitmakina.com.tr/（search:ddgs:google:İBRAHİM ÜMİT MAKİNA SAN. TİC. LTD. ŞTİ.）
@@ -247687,6 +249554,47 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
 - 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部39頁・検索12回）
 
+## モリマープレミックス株式会社
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「https://molymer-premix.jimdosite.com/」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「https://molymer-premix.jimdosite.com/」（https://catr.jp/companies/a5c96/109147/settlements/f95a2/444904・3回目）
+- 日本の担い手：
+  - 「モリマープレミックス株式会社の会社情報・決算公告・子会社・関連会社 | 官報決算データベース」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「モリマープレミックス株式会社の会社情報・決算公告・子会社・関連会社」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「日本モリマー株式会社(17)」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「日本モリマー株式会社の子会社・関連会社一覧」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「東京都中央区日本橋三丁目2番9号」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「モリマープレミックス株式会社の商号または名称変更履歴」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「モリマープレミックス株式会社の本店又は主たる事務所の所在地の変更情報」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「モリマープレミックス株式会社の吸収合併履歴」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「令和８年４月１日岡山県真庭市西河内６９６番地４４モリマープレシジョン株式会社（」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「モリマープレミックス株式会社 第40期決算公告（2025年3月期）・親会社・グループ情報 | 官報決算データベース」（https://catr.jp/companies/a5c96/109147/settlements/f95a2/444904・3回目）
+  - 「日本モリマー株式会社(17)」（https://catr.jp/companies/a5c96/109147/settlements/f95a2/444904・3回目）
+  - 「日本モリマー株式会社の子会社・関連会社一覧」（https://catr.jp/companies/a5c96/109147/settlements/f95a2/444904・3回目）
+- 規模・親会社：
+  - 「モリマープレミックス株式会社の会社情報・決算公告・子会社・関連会社 | 官報決算データベース」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「モリマープレミックス株式会社の会社情報・決算公告・子会社・関連会社」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「日本モリマー株式会社の子会社・関連会社一覧」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「子会社・関連会社一覧を見る(全17社)」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「日本モリマー株式会社の子会社・関連会社一覧」（https://catr.jp/companies/a5c96/109147/settlements/f95a2/444904・3回目）
+  - 「子会社・関連会社一覧を見る(全17社)」（https://catr.jp/companies/a5c96/109147/settlements/f95a2/444904・3回目）
+- 検索結果の抜粋：
+  - 「モリマープレミックス株式会社の決算公告・財務情報 | 開示ワイヤー — 基本情報 法人番号 6190001008729 ふりがな モリマープレミックス 本店所在地 〒 518-1416 三重県伊賀市下阿波2829番地 代表者 岸 健太郎 2026年2月の官報決算公告 資本金 2,000万円（2025年3月期の官報決算公告）」（https://kaijiwire.jp/companies/6190001008729・3回目）
+  - 「モリマープレミックス株式会社 | 決算公告（2026年2月24日掲載） | 開... — Feb 24, 2026 · モリマープレミックス株式会社の決算公告（2025年3月期・第40期）。純利益1.3億円、総資産29.9億円、純資産24.8億円。プラスチック製品の成形・加工の会社。同じ号の官報に合併公告（モリマープレシジョン株式会社を吸収合併）。三重県・製造業。出典: 官報（PDL1.0）」（https://kaijiwire.jp/kokoku/01a07955-9b6d-7e1e-be5b-e45767d3a7e5・3回目）
+  - 「モリマープレミックス株式会社の決算公告・子会社・関連会社情報 | 官... — モリマープレミックス株式会社の子会社・関連会社1社の情報も掲載しています。 親会社は日本モリマー株式会社で、グループ内の子会社17社も確認できます。 所在地は三重県伊賀市下阿波2829番地で、代表者は岸 健太郎さんです。」（https://catr.jp/companies/a5c96/109147・3回目）
+  - 「モリマープレミックス株式会社 第40期決算公告（2025年3月期）・親会... — Mar 31, 2025 · 2026年2月24日に発表されたモリマープレミックス株式会社の第40期決算公告は、純利益1億2590万5000円、利益剰余金24億5667万1000円、総資産29億9137万4000円。親会社は日本モリマー株式会社で、グループ内の子会社17社も確認できます。モリマープレミックス株式会社の子会社・関連会社1社の情報も ...」（https://catr.jp/companies/a5c96/109147/settlements/f95a2/444904・3回目）
+  - 「モリマープレミックス株式会社 | モリマーグループ [ プラスチックの...モリマープレミックス株式会社（三重県）の会社概要・役員 | Compalyz...Primoris Services (PRIM) Revenue 2006-2026 - Stock Analysis — CONTACT モリマーグループに関する お問い合わせをお受け しています。 お問い合わせ モリマープレミックス株式会社は2026年4月にモリマープレシジョン株式会社を吸収合併 モリマープレミックス株式会社は2026年4月1日、モリマープレシジョン株式会社を吸収合併しました。 決算では2025年3月期に1億2,590万5,000円の純利益を計上しています。 7 hours ago · Current and historical revenue information for Primoris Services 」（https://www.molymer.co.jp/company/group/company04・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部14頁・検索15回）
+
 ## ユニバーサル造船津事業所協力会
 - 公式URL：特定できず（not_found）
 - 検索結果の抜粋：
@@ -247726,6 +249634,75 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索15回）
+
+## レシップ株式会社
+- 公式URL：https://www.lecip.co.jp/（search:ddgs:google:レシップ）
+- 創業年度：設立：2010年10月1日（※） ※2010年10月1日、旧レシップ株式会社は、会社分割による純粋持株会社体制への移行に伴い、レシップホールディングス株式会社に商号を変更し、
+               レシップ株式会社を新たに設立しました。 ※2011年4月1日、新設分割により、レシップエンジニアリング株式会社を新たに設立しました。（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+- 創業年度：設立：2010年10月1日（※） ※2010年10月1日、旧レシップ株式会社は、会社分割による純粋持株会社体制への移行に伴い、レシップホールディングス株式会社に商号を変更し、
+               レシップ株式会社を新たに設立しました。 ※2011年4月1日、新設分割により、レシップエンジニアリング株式会社を新たに設立しました。（https://www.lecip.co.jp:443/lecip/company/company_01.html・1回目）
+- 従業員数：509人（2026年3月末日現在）（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+- 従業員数：509人（2026年3月末日現在）（https://www.lecip.co.jp:443/lecip/company/company_01.html・1回目）
+- 所在地：〒501-0401 岐阜県本巣市上保1260番地の2（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+- 所在地：〒501-0401 岐阜県本巣市上保1260番地の2（https://www.lecip.co.jp:443/lecip/company/company_01.html・1回目）
+- 採用・広告の製品：
+  - 「東京都豊島区東池袋3-13-2MUPRE東池袋2階」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+  - 「東京都豊島区東池袋3-13-2MUPRE東池袋3階」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+  - 「1.エミッション(発生ノイズ測定)【VCCIなどとCISPR25のコンパチ測定可能】」（https://www.lecip.co.jp/lecip/company/company_08.html・1回目）
+  - 「CISPR25 Ed.3.0 CLASS 5の限度値 －6dB以下」（https://www.lecip.co.jp/lecip/company/company_08.html・1回目）
+  - 「CISPR 11,13,14,15,22,25,32, IEC 61000-6-3, IEC 61000-6-4, FCC Part15, FCC part18, ECE R10 R4/R5, ISO 11452-2, ISO 11452-4, IEC 61000-4-3, IEC 61000-4-6」（https://www.lecip.co.jp/lecip/company/company_08.html・1回目）
+  - 「[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket｜ レシップ 観光DX」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「Starting Monday, August 4, 2025, LECIP Corporation has begun handling tourist demand taxis operating between Obama City and Oi Town in Fukui Prefecture, utilizing the mobile ticket system for tourism and events,」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「Making sightseeing in the Wakasa Bay area of Fukui Prefecture more convenient」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「pre-booked tourist taxis」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「Promoting regional consumption with digital coupons」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「The tickets sold this time come with digital coupons. This is expected to build a mechanism that promotes shopping and dining at local stores in conjunction with taxi use, and enhances regional mobility alongside the sightseeing experience. As a result, we believe we can contribute to maximizing the economic ripple effect on the region.」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+- 製造業の実績：
+  - 「1 Yishun Industrial Street 1, #05-09 A'Posh Bizhub, Singapore 768160」（https://www.lecip.co.jp/lecip/company/company_03.html・1回目）
+  - 「[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket｜ レシップ 観光DX」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「[Case Study] Tourist Demand Taxi Introduced in Obama City and Oi Town, Fukui Prefecture! Supporting Comfortable Sightseeing with QUICK TRIP Ticket」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「We hope that this case study will serve as a reference for other regional transportation operators and tourist facilities regarding new forms of digital-based mobility services and improving user satisfaction.」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「[Case Study] Go straight to the World Heritage site "Nachi Falls" with your smartphone! "QUICK TRIP Ticket" makes sightseeing in Nachikatsuura even more convenient!｜ レシップ 観光DX」（https://note.com/lecip/n/nc067683c7047?hl=en・3回目）
+  - 「[Case Study] Go straight to the World Heritage site "Nachi Falls" with your smartphone! "QUICK TRIP Ticket" makes sightseeing in Nachikatsuura even more convenient!」（https://note.com/lecip/n/nc067683c7047?hl=en・3回目）
+  - 「LECIP will continue to collaborate with travel agencies and local transport operators to provide a digital infrastructure that supports the development of travel environments in tourist destinations, contributing to the improvement of tourist transport convenience and the revitalization of local economies.」（https://note.com/lecip/n/nc067683c7047?hl=en・3回目）
+- 再販・ホワイトラベル：
+  - 「LECIP will continue to collaborate with travel agencies and local transport operators to provide a digital infrastructure that supports the development of travel environments in tourist destinations, contributing to the improvement of tourist transport convenience and the revitalization of local economies.」（https://note.com/lecip/n/nc067683c7047?hl=en・3回目）
+- 日本の担い手：
+  - 「レシップ株式会社｜企業情報TOP｜会社概要」（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+  - 「レシップ株式会社（LECIP CORPORATION）」（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+  - 「※2010年10月1日、旧レシップ株式会社は、会社分割による純粋持株会社体制への移行に伴い、レシップホールディングス株式会社に商号を変更し、」（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+  - 「※2011年4月1日、新設分割により、レシップエンジニアリング株式会社を新たに設立しました」（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+  - 「9,800万円 [レシップホールディングス株式会社100％出資子会社]」（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+  - 「レシップ株式会社｜企業情報TOP｜基本方針」（https://www.lecip.co.jp/lecip/company/company_07.html・1回目）
+  - 「東京都豊島区東池袋1丁目17番8号NBF池袋シティビル4階」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+  - 「東京第1開発センター」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+  - 「東京都豊島区東池袋3-13-2MUPRE東池袋2階」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+  - 「東京第2開発センター」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+  - 「東京都豊島区東池袋3-13-2MUPRE東池袋3階」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+  - 「レシップエンジニアリング株式会社にて承ります」（https://www.lecip.co.jp/lecip/company/company_02.html・1回目）
+- 規模・親会社：
+  - 「9,800万円 [レシップホールディングス株式会社100％出資子会社]」（https://www.lecip.co.jp/lecip/company/company_01.html・1回目）
+  - 「9,800万円 [レシップホールディングス株式会社100％出資子会社]」（https://www.lecip.co.jp:443/lecip/company/company_01.html・1回目）
+  - 「In the past, using a taxi could be troublesome, such as searching for a taxi stand or arranging one by phone. By using "QUICK TRIP Ticket," customers can easily purchase tickets for」（https://note.com/lecip/n/n5f96e6d8fb78?hl=en・3回目）
+  - 「This initiative is also a co-creation model demonstration operation project adopted as part of the 2025 "Transportation Gap" Resolution and Re-design Full-Scale Deployment Project implemented by the Ministry of Land, Infrastructure, Transport and Tourism.」（https://note.com/lecip/n/nc067683c7047?hl=en・3回目）
+  - 「頭の片隅シリーズ：Moody'sによる米国債格下げの影響やIPO銘柄の通信簿など」（https://money.note.com/companies/7213・3回目）
+- 検索結果の抜粋：
+  - 「レシップ - Wikipedia — ICカード 導入を機に 小田原機器 製の運賃箱からレシップ製の運賃箱へ乗り換える事業者も多く、 EG1CARD（後のナイスパス） を導入した 遠州鉄道 、 nimoca を導入した 西鉄バス を始め、 PASMO や manaca を導入した多くの事業者もそうである。」（https://ja.wikipedia.org/wiki/レシップ・3回目）
+  - 「LECIP - レシップ株式会社｜HOME — 2026年11月4日 レシップ、バス事業者向けソリューションブランド「MoveLe」を本格展開 2026年10月20日 モバイルチケットシステム「QUICK TRIP Ticket」および観光周遊マップ「QUICK TRIP Map」を活用！ 富士山静岡空港発「手ぶら観光」モバイル3点セット券の販売を開始」（https://www.lecip.co.jp/・3回目）
+  - 「LECIP HOLDINGS CORPORATION |レシップホールディングス株式会社｜HOM... — 2026年11月4日 レシップ、バス事業者向けソリューションブランド「MoveLe」を本格展開 2026年10月20日 モバイルチケットシステム「QUICK TRIP Ticket」および観光周遊マップ「QUICK TRIP Map」を活用！ 富士山静岡空港発「手ぶら観光」モバイル3点セット券の販売を開始」（https://www.lecip.com/index.html・3回目）
+  - 「AWS 導入事例：レシップ株式会社 — 事業者から、紙のチケット販売にかかる人件費や材料費、制作費などのコストもヒアリングし、ビジネスを設計しました。 そして、サービス開始に向けた事業者側のポータルサイトにおいても営業担当の協力を得て、設計・導入につなげていきました。」（https://aws.amazon.com/jp/solutions/case-studies/lecip/・3回目）
+  - 「レシップエンジニアリング株式会社 - LECIP — 導入支援・実績 当社は、バスの運行に必要なあらゆる電装機器の取付・修理・保守等を行ってまりました。 これまで培ってきた技術を生かし、他業種でもサービス提供いたします。」（https://www.lecip.co.jp/leg/・3回目）
+  - 「レシップ - Wikipedia — レシップ ... レシップ株式会社 （英: Lecip Corporation）は、日本の産業向け電装品製造会社。 レシップホールディングス株式会社の完全子会社。 本社は 岐阜県 本巣市。」（https://ja.wikipedia.org/wiki/レシップ・3回目）
+  - 「LECIP HOLDINGS CORPORATION |レシップホールディングス株式会社｜HOM... — 2026年11月4日 レシップ、バス事業者向けソリューションブランド「MoveLe」を本格展開 2026年10月20日 モバイルチケットシステム「QUICK TRIP Ticket」および観光周遊マップ「QUICK TRIP Map」を活用！ 富士山静岡空港発「手ぶら観光」モバイル3点セット券の販売を開始」（https://www.lecip.com/・3回目）
+  - 「レシップ株式会社｜企業情報TOP - LECIP — レシップグループ 国内・海外のグループ会社をご紹介します。 アクセスマップ 交通アクセスをご紹介いたします。 資材調達 新規購入先の開拓を積極的に展開しております。 メーカー・商社を問わずお気軽にお問い合わせ下さい。 ISO認証」（https://www.lecip.co.jp/lecip/company/company_top.html・3回目）
+  - 「レシップホールディングス株式会社｜企業情報TOP — 企業情報 トップメッセージ レシップグループは、1948年の創業以来、時代の変化やさまざまなニーズに応えながら、お客様にご満足いただける製品づくりに努めてまいりました。」（https://www.lecip.com/company/company_top.html・3回目）
+  - 「[Case Study] Go straight to the World Heritage site "Nachi ... — Nov 28, 2025 · On November 1, 2025 (Saturday),レシップ株式会社 (LECIP CORPORATION) began offering mobile tickets that can be used for sightseeing taxis operating in Nachikatsuura Town, Wakayama Prefecture, utilizing the "QUICK TRIP Ticket" mobile ticketing system for tourism and events.」（https://note.com/lecip/n/nc067683c7047?hl=en・3回目）
+  - 「レシップ電子株式会社 - LECIP — レシップ電子ニュース Vol.13 2024年4月4日 レシップ電子ニュース Vol.12 を更新しました。 2024年2月6日 レシップ電子、新工場を建設 2023年2月21日 レシップ電子ニュース Vol.11 を更新しました。 2022年10月1日 レシップ電子ニュース Vol.10 を更新しました。」（https://www.lecip.co.jp/denshi/・3回目）
+- 株主：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）
+- 料金：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式13頁／PDF・画像0件／外部30頁・検索13回）
 
 ## 三洋セトテック株式会社
 - 公式URL：https://noumi-kd.or.jp/member（given）
@@ -248267,6 +250244,43 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 連絡先：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部30頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部30頁・検索12回）
 
+## 共栄実業株式会社
+- 公式URL：https://tetsushako.or.jp（given）
+- 日本の担い手：
+  - 「8月1日付で当工業会賛助会員に入会されました：関西ペイント株式会社」（https://tetsushako.or.jp・1回目）
+  - 「一般社団法人 日本鉄道車輌工業会 𠮷川新会長の挨拶を掲載」（https://tetsushako.or.jp・1回目）
+  - 「共栄実業株式会社 鉄道車両部品のトータルサプライヤー」（https://www.kyoto-kyoei.com/・3回目）
+  - 「共栄実業は、1949（昭和24）年の創立以来、日本国有鉄道向けディーゼルエンジン部品の販売をはじめとして、お客様のご要望に真摯に取り組むことを信条に、多種多様な鉄道車両部品を取り扱って参りました」（https://www.kyoto-kyoei.com/・3回目）
+  - 「代理店様の各種商材とコラボレーションし、ご要望に応じて車両内装一式をご提案することも可能です」（https://www.kyoto-kyoei.com/・3回目）
+  - 「事業内容｜共栄実業株式会社 鉄道車両部品のトータルサプライヤー」（https://kyoto-kyoei.com/works/・3回目）
+  - 「代理店をお任せ頂いている有力メーカー様を中心に、全国各地の多くのメーカー様の商品を取り扱っております」（https://kyoto-kyoei.com/works/・3回目）
+  - 「会社概要｜共栄実業株式会社 鉄道車両部品のトータルサプライヤー」（https://www.kyoto-kyoei.com/company/・3回目）
+  - 「商社事業、製造事業といった垣根を超え、製造事業で培ったノウハウを活かして、メーカー様との協業により新製品の開発や、鉄道向け以外で開発された機器を鉄道車両向けに開発設計、代理店メーカー様の製品を組み込んだオリジナル製品の開発を行っています」（https://www.kyoto-kyoei.com/company/・3回目）
+  - 「〒105-0012 東京都港区芝大門1－3－6 喜多ビル6F」（https://www.kyoto-kyoei.com/company/・3回目）
+  - 「京都市南区吉祥院清水町三六にて日本国有鉄道殿へ、国鉄バス用メンテナンス部品の取り扱いを事業内容として個人商店共栄商会を創業」（https://www.kyoto-kyoei.com/company/・3回目）
+  - 「資本金300万円にて共栄実業株式会社に改組」（https://www.kyoto-kyoei.com/company/・3回目）
+- 検索結果の抜粋：
+  - 「共栄実業株式会社 鉄道車両部品のトータルサプライヤー — 共栄実業は、1949（昭和24）年の創立以来、日本国有鉄道向けディーゼルエンジン部品の販売をはじめとして、お客様のご要望に真摯に取り組むことを信条に、多種多様な鉄道車両部品を取り扱って参りました。」（https://www.kyoto-kyoei.com/・3回目）
+  - 「株式会社共栄実業 - — Dec 25, 2025 · 共栄実業はワイヤロープ加工における オンリーワンを目指す会社です。 1972年創業以来、ワイヤロープという素材が秘める可能性と常に向き合い、 研究・開発を積み重ね、数々の新技術・新製品を創出してまいりました。」（https://www.kyoeij.co.jp/・3回目）
+  - 「カタログ - 株式会社共栄実業 — 株式会社共栄実業 会社案内 製品紹介 加工動画 カタログ よくある質問 お知らせ お問い合わせ CATALOG カタログ 製品カタログをオンラインでご覧いただけるデジタルカタログもご用意しております。 ぜひご活用ください。」（https://www.kyoeij.co.jp/catalog/・3回目）
+  - 「事業内容｜共栄実業株式会社 鉄道車両部品のトータルサプライヤー — 燃焼性規格、バリアフリー対応、振動対策、温度変化への対応など、技術的課題を十分考慮した上で、デザインや用途に応じた材料、加工、組み立て方法をご提案し、設計から製作まで一貫してご対応できる体制を整えています。自社製品であるアルミ製複合パネル“共栄パネル”は、多くの ...」（https://kyoto-kyoei.com/works/・3回目）
+  - 「株式会社共栄実業 - — Dec 25, 2025 · 共栄実業はワイヤロープ加工における オンリーワンを目指す会社です。 1972年創業以来、ワイヤロープという素材が秘める可能性と常に向き合い、 研究・開発を積み重ね、数々の新技術・新製品を創出してまいりました。」（http://www.kyoeij.co.jp/・3回目）
+  - 「会社概要｜共栄実業株式会社 鉄道車両部品のトータルサプライヤーHOME - KYOEI-JAPAN｜共栄ジャパンカタログ - 株式会社共栄実業共栄産業株式会社 | 自動車用ハーネス,電装部品,補修部品の輸出入共栄産業株式会社 会社概要 - kyoei-industries.co.jp — 株式会社相澤商会 アルナ車両株式会社 いすみ鉄道株式会社 株式会社五光製作所 WILLER TRAINS株式会社 えちぜん鉄道株式会社 大阪市交通局 大阪ターミナルビル株式会社 小田急電鉄株式会社 川崎車両株式会社 川重車両コンポ株式会社 川重車両テクノ株式会社 関西工機整備株式会社 京都鉄道 ... ホーム / Home コンセプト / Concept パーソナライズ / Personalize メンテナンス / Maintenance ヴァーチュー / Virtue クァンタム・ソレノイド / Qua」（https://www.kyoto-kyoei.com/company/・3回目）
+  - 「共栄実業株式会社 鉄道車両部品のトータルサプライヤー — 鉄道車両部品のトータルサプライヤーとして、デザイン、設計、製作まで一貫してサポート。 共栄実業は、1949（昭和24）年の創立以来、日本国有鉄道向けディーゼルエンジン部品の販売をはじめとして、お客様のご要望に真摯に取り組むことを信条に、多種多様な鉄道車両部品を取り扱って ...」（https://www.kyoto-kyoei.com/・3回目）
+  - 「共栄実業㈱ - YouTube — 共栄実業は鉄道車両内装部品のトータルサプライヤーです。」（https://www.youtube.com/@共栄実業株・3回目）
+  - 「株式会社共栄実業 - — Dec 25, 2025 · 1972年創業以来、ワイヤロープという素材が秘める可能性と常に向き合い、 研究・開発を積み重ね、数々の新技術・新製品を創出してまいりました。 そこにはワイヤロープ製品の「安全性」「効率性」「美観」を高めるという 真直ぐな思いと"オンリーワンのモノづくりを極めるという"熱い思い ...」（http://www.kyoeij.co.jp/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部29頁・検索12回）
+
 ## 勝鵬應用材料有限公司
 - 公式URL：特定できず（not_found）
 - 採用・広告の製品：
@@ -248338,18 +250352,20 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 
 ## 協同組合函館どつく室蘭協力会
 - 公式URL：特定できず（not_found）
-- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
-- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索15回）
+- 検索結果の抜粋：
+  - 「協同組合 函館どつく室蘭協力会 「安全体感教育」9月26日編 — 協同組合 函館どつく室蘭協力会 「安全体感教育」9月26日編 Canpanブログ https://blog.canpan.info > nichizoukyou > archive」（https://blog.canpan.info/nichizoukyou/archive/121・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
 
 ## 南寳樹脂化學工廠股份有限公司
 - 公式URL：https://www.nanpao.com.tw/（search:ddgs:google:株式会社南寳樹脂化學工廠股份有限公司）
@@ -248621,6 +250637,59 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）
 
+## 大同信号株式会社
+- 公式URL：http://www.daido-signal.co.jp/（search:ddgs:google:大同信号）
+- 所在地：〒146-8678 東京都大田区仲池上2-14-12　大同信号池上ビル（https://www.daido-signal.co.jp/company/map.html・1回目）
+- 所在地：〒105-8650 東京都港区新橋6-17-19　新御成門ビル（https://www.daido-signal.co.jp/company/map.html・1回目）
+- 所在地：〒532-0005 大阪府大阪市淀川区三国本町2-1-3　NDK大阪ビル（https://www.daido-signal.co.jp/company/map.html・1回目）
+- 採用・広告の製品：
+  - 「この頃、折から1987年4月の国鉄分割・民営化により、鉄道信号市場は新時代に突入し、信号事業部門では、『汎用PRC』『レーザ式踏切障害物検知装置』を相次いで開発、納入しました」（https://www.daido-signal.co.jp/company/history.html・1回目）
+- 日本の担い手：
+  - 「2027年3月期 第2四半期（中間期）決算短信〔日本基準〕(連結)」（https://www.daido-signal.co.jp/・1回目）
+  - 「〒105-8650 東京都港区新橋6-17-19 新御成門ビル」（https://www.daido-signal.co.jp/・1回目）
+  - 「東京都港区新橋6-17-19 新御成門ビル」（https://www.daido-signal.co.jp/company/about_us.html・1回目）
+  - 「東京証券取引所 スタンダード市場（コードNo6743）」（https://www.daido-signal.co.jp/company/about_us.html・1回目）
+  - 「東京市大森（現・東京都大田区）に鉄道信号保安装置用機器の製造・修理・販売を目的に創業される」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「『戦時統制令』による産業統合の一環として、株式会社京三製作所に合併・吸収される」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「『企業再建整備法』のもと、疎開地であった浅川工場（福島県石川郡浅川町）を譲り受けて株式会社京三製作所から分離・独立し、新生大同信号株式会社が誕生する」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「大森工場を吸収した東京工場（東京都大田区）の新設により生産体制の強化・充実を図る」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「子会社、大同電器株式会社（現・大同信号電器株式会社）を設立」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「東京証券取引所市場第２部に株式上場」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「本社を東京都中央区より東京都大田区に移転、同日東京都中央区に東京事務所を開設」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「子会社、大同化工株式会社（現・大同信号化工株式会社）を設立」（https://www.daido-signal.co.jp/company/history.html・1回目）
+- 規模・親会社：
+  - 「子会社、大同電器株式会社（現・大同信号電器株式会社）を設立」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「東京証券取引所市場第２部に株式上場」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「子会社、大同化工株式会社（現・大同信号化工株式会社）を設立」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「子会社、大同電興株式会社を設立」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「子会社、大同テクノサービス株式会社を設立」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「子会社、株式会社大同システムズを設立」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「株式会社三工社の株式を54.41％取得し、三工社を子会社化したことを、東証発表」（https://www.daido-signal.co.jp/company/history.html・1回目）
+  - 「・建物管理（大同信号および関連子会社の建物）」（https://www.daido-signal.co.jp/company/daido_group_4.html・1回目）
+  - 「・大同信号および関連子会社の所有社宅管理、借り上げ」（https://www.daido-signal.co.jp/company/daido_group_4.html・1回目）
+  - 「大同信号は鉄道信号メーカーで、東証スタンダード市場に上場しています」（https://note.com/pocoa_420/n/nfe61a78863fe・3回目）
+- 検索結果の抜粋：
+  - 「大同信号 - Wikipedia — 昭和40年代に入るとデジタル技術に取り組むようになり、踏切の監視装置などを開発した。 また 日本国有鉄道 （国鉄）の ヨンサントウ （昭和43年10月ダイヤ改正）に向けて継電連動装置の納入も行った。 列車集中制御装置 (CTC) もこの頃から納入している。」（https://ja.wikipedia.org/wiki/大同信号・3回目）
+  - 「大同信号株式会社 — Contact お問い合わせ先 大同信号株式会社 Daido Signal Co., Ltd. 〒105-8650 東京都港区新橋6-17-19 新御成門ビル 03-3438-4111」（http://www.daido-signal.co.jp/・3回目）
+  - 「株式会社大同信号が切り拓く鉄道の未来 安全と効率を実現するビジネス... — Feb 21, 2025 · 大同信号の価値提案は、高い安全性と効率性を両立させた鉄道信号システムを提供する点にあります。 具体的には高速運転が必要な路線でも信頼性を落とさず、しかも運行ダイヤの過密化にも対応できる技術を常に研究開発していることが大きな強みです。」（https://consovation.com/株式会社大同信号が切り拓く鉄道の未来-安全と効/・3回目）
+  - 「沿革 - 大同信号株式会社 — この頃、全社的な改革運動を展開しました。 その1つは「ISO9001認証取得」への挑戦と取得。 そして「JIT（Just In Time）生産体制改革運動」を導入しました。 また「創立50周年」を機に、ドラスティックな“減量経営”を図りました。」（https://www.daido-signal.co.jp/company/history.html・3回目）
+  - 「大同信号 - Wikiwand — 昭和40年代に入るとデジタル技術に取り組むようになり、踏切の監視装置などを開発した。 また 日本国有鉄道 （国鉄）の ヨンサントウ （昭和43年10月ダイヤ改正）に向けて継電連動装置の納入も行った。 列車集中制御装置 (CTC) もこの頃から納入している。」（https://www.wikiwand.com/ja/大同信号・3回目）
+  - 「大同信号 - Wikipedia — 大同信号株式会社 （だいどうしんごう、 英: Daido Signal Co., Ltd.）は、 東京都 港区 に本社を置く 鉄道信号機 や産業機器システムのメーカー。 日本信号 ・ 京三製作所 と並ぶ日本の3大信号メーカーの一つ。」（https://ja.wikipedia.org/wiki/大同信号・3回目）
+  - 「大同信号 - Wikipedia — 大同信号 ... 大同信号株式会社 （だいどうしんごう、 英: Daido Signal Co., Ltd.）は、 東京都 港区 に本社を置く 鉄道信号機 や産業機器システムのメーカー。 日本信号 ・ 京三製作所 と並ぶ日本の3大信号メーカーの一つ。」（https://ja.wikipedia.org/wiki/大同信号・3回目）
+  - 「大同信号 - Wikiwand — 大同信号株式会社 （だいどうしんごう、 英: Daido Signal Co., Ltd.）は、 東京都 港区 に本社を置く 鉄道信号機 や産業機器システムのメーカー。 日本信号 ・ 京三製作所 と並ぶ日本の3大信号メーカーの一つ。」（https://www.wikiwand.com/ja/大同信号・3回目）
+  - 「大同信号(株)【6743】：企業情報（決算時期・代表者名・大株主情報・I...6743.T - | Stock Price & Latest News | Reuters大同信号 (6743) : 株価/予想・目標株価 [Daido Signal] - みんかぶ — 1 day ago · 連結事業 【連結事業】 鉄道信号関連93 (16)、産業用機器関連5 (0)、不動産関連2 (38) (2026.3) ... データの更新頻度については こちら をご覧ください。 企業の強みが業績にどのように表れているか、業績情報よりご確認いただけます。 業績情報を見る Get 大同信号株式会社 (6743.T) real-time stock quotes, news, price and financial information from Reuters to inform your tradi」（https://finance.yahoo.co.jp/quote/6743.T/profile・3回目）
+  - 「大同信号 (6743) : 株価/予想・目標株価 [Daido Signal] - みんかぶ — 大同信号 (6743) 今日の株価、予想（AI株価診断など）、チャート推移、ニュース、その他にも今後の見通しや買い時・売り時の判断に役立つ情報を掲載」（https://minkabu.jp/stock/6743・3回目）
+  - 「大同信号株式会社 — 大同信号株式会社オフィシャルサイト。企業情報、製品情報、株主・投資家情報、サステナビリティ、採用情報などを掲載 ...」（http://www.daido-signal.co.jp/・3回目）
+  - 「Daido Signal 大同信号 (6743): results, shareholders, filings — Electric Appliances · FY ends March · Standard · 917 employees · daido-signal.co.jp Daido Signal 6743 Results Financial position Ownership Shareholder returns Filings Company details」（https://japanfinsight.com/company/6743-daido-signal・3回目）
+- 創業年度：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+- 株主：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+- 料金：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）
+
 ## 大島造船所協力会
 - 公式URL：特定できず（not_found）
 - 検索結果の抜粋：
@@ -248679,6 +250748,33 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部26頁・検索13回）
+
+## 大西造船関連工業協同組合
+- 公式URL：特定できず（not_found）
+- 日本の担い手：
+  - 「戦後、県内の休止した一造船所に過ぎず、三一年にようやく来島型四九九標準船と称する第一船を送り出した来島どっくが、三〇年後の現在、建造能力日本一の大グループに急成長した」（https://www.i-manabi.jp/system/regionals/regionals/ecode:2/33/view/4752・3回目）
+  - 「※本ページの施設情報は、株式会社ナビットから提供を受けています」（https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/・3回目）
+  - 「株式会社ONE COMPATH（ワン・コンパス）はこの情報に基づいて生じた損害についての責任を負いません」（https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/・3回目）
+  - 「越智今治農業協同組合 株式会社ジェイエイ越智・今治Ａコープ・波方」（https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/・3回目）
+- 検索結果の抜粋：
+  - 「0898532407は 大西造船関連工業協同組合 の電話番号 — 0898532407は 大西造船関連工業協同組合 の電話番号 IVRy https://ivry.jp > Home > 0898」（https://ivry.jp/telsearch/0898532407/・3回目）
+  - 「大西造船関連工業協同組合 - 今治市 - マピオン — 大西造船関連工業協同組合 - 今治市 - マピオン 地図マピオン https://www.mapion.co.jp > phonebook」（https://www.mapion.co.jp/phonebook/M16006/38202/23830112713/・3回目）
+  - 「大西造船関連工業協同組合 | 4500005004743 | Gビズインフォ — 大西造船関連工業協同組合 | 4500005004743 | Gビズインフォ info.gbiz.go.jp https://info.gbiz.go.jp > hojin > ichiran」（https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4500005004743・3回目）
+  - 「大西造船関連工業協同組合 ｜iタウンページ — 大西造船関連工業協同組合 ｜iタウンページ タウンページ https://itp.ne.jp > ... > 団体 > 組合・団体 > 組合・団体」（https://itp.ne.jp/info/384079896400000899/・3回目）
+  - 「大西造船関連工業協同組合 ｜法人番号 4500005004743 — 大西造船関連工業協同組合 ｜法人番号 4500005004743 法律人 LawPlayer https://lawplayer.com > 日本法令検索 > 法人情報」（https://lawplayer.com/jp/company/4500005004743・3回目）
+  - 「大西造船関連工業協同組合 の企業情報 | バフェット・コード — 大西造船関連工業協同組合 の企業情報 | バフェット・コード バフェット・コード https://www.buffett-code.com > company」（https://www.buffett-code.com/company/aww9lzwy5b/・3回目）
+  - 「安全衛生アドバイザー相談会≪ 大西造船関連工業協同組合 ... — 安全衛生アドバイザー相談会≪ 大西造船関連工業協同組合 ... Canpanブログ https://blog.canpan.info > nichizoukyou > archive」（https://blog.canpan.info/nichizoukyou/archive/966・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
 
 ## 威山複材科技工業股份有限公司
 - 公式URL：http://www.pulroc.com.tw/（search:ddgs:google:威山複材科技工業股份有限公司）
@@ -249179,6 +251275,39 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 連絡先：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式4頁／PDF・画像1件／外部35頁・検索12回）
 
+## 日立造船大阪協力会
+- 公式URL：特定できず（not_found）
+- 検索結果の抜粋：
+  - 「会社概要 | カナデビア株式会社カナデビア株式会社 - 技術の力で、人類と自然の調和に挑むカナデビア - Wikipediaカナデビアの歴史｜造船所から環境プラントメーカーへの発展溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋...日立造船大阪協力会 危険予知訓練 7月10日実施☆日造協☆: < 安全ひ...日本海事新聞 電子版|最新海運ニュースをお届け — カナデビア株式会社のコーポレートサイト、「会社概要」のご紹介。本サイトでは事業紹介、Kanadeviaの技術、企業情報、IR情報、サステナビリティなどについてご紹介しています。 技術の力で、人類と自然の調和に挑む。カナデビア株式会社のコーポレートサイトです。事業紹介、Kanadeviaの技術、企業情報、IR情報、サステナビリティなどについてご紹介しています。 カナデビア株式会社 （英: Kanadevia Co」（https://www.kanadevia.com/company/outline.html・3回目）
+  - 「日立造船大阪協力会 危険予知訓練 7月10日実施☆日造協☆: < 安全ひ... — 日立造船大阪協力会のみなさま、ご参加ありがとうございました。 ☆日造協でした☆ 【安全指導事業の最新記事】 溶接ヒュームに関する新規規制の説明会 2.. 熱中症予防管理者講習会 ≪呉会場≫ 20.. 熱中症予防管理者講習会、労災防止ストレッ..」（https://blog.canpan.info/nichizoukyou/archive/218・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索15回）
+
+## 旭洋造船協力会
+- 公式URL：特定できず（not_found）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 採用・広告の製品：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）
+
 ## 明安國際企業股份有限公司
 - 公式URL：https://www.adgroup.com.tw/（search:ddgs:google:明安國際企業股份有限公司）
 - 創業年度：Founded：1987（https://craft.co/advanced-international-multitech・3回目）
@@ -249637,6 +251766,72 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 料金：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索12回）
 - 連絡先：記載なし（3回確認済み：公式7頁／PDF・画像1件／外部22頁・検索12回）
 
+## 株式会社Ridge-i
+- 公式URL：https://www.jadi.or.jp/（given）
+- 採用・広告の製品：
+  - 「開発にあたっては、膨大な地球観測データを効率的に処理できる「Microsoft Planetary Computer Pro（以下、Planetary Computer Pro）」と、グローバル規模での安定運用を可能にするクラウド基盤「Microsoft Azure（以下、Azure）」を採用」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「：Planetary Computer Proを通じて、ペタバイト級の観測データに効率的にアクセス可能」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「A Premier Solution that Achieves Both the Pinnacle of」（https://ridge-i.com/en/・3回目）
+  - 「Promotes Digital Transformation.」（https://ridge-i.com/en/・3回目）
+  - 「Ridge-i provides AI solutions, including image analysis, mathematical optimization and generative AI with large language models.」（https://ridge-i.com/en/・3回目）
+  - 「From strategic planning and requirements definition to R&D and operational improvement, we offer comprehensive support. We stay with you every step of the way to ensure practical value.」（https://ridge-i.com/en/・3回目）
+  - 「Our advanced AI technologies are actively deployed to address social challenges, with notable impact in areas such as disaster prevention, national security, and other critical domains.」（https://ridge-i.com/en/・3回目）
+  - 「By integrating cutting-edge technologies, we develop optimized AI and DX solutions, support on-site adoption, provide continuous MLOps (operation and improvement), and even collaborate on new business development offering end-to-end support.」（https://ridge-i.com/en/・3回目）
+  - 「Supporting data utilization to enable quick and appropriate business decisions」（https://ridge-i.com/en/・3回目）
+  - 「We provide a one-stop service, from data utilization planning to infrastructure construction and analysis execution. We also support management and business decision-making with advanced analysis using AI technology to achieve data-driven management.」（https://ridge-i.com/en/・3回目）
+  - 「Ridge-i leverages state-of-the-art large-scale language modeling technology to provide one-stop services, ranging from the establishment of DX strategies for the use of generative AI to the design and development of AI systems, operational setup, and human resource training. We also conduct R&D and fine-tuning of large-scale language models.」（https://ridge-i.com/en/・3回目）
+  - 「-Providing products through joint ventures, licensing, maintenance models, and in-house development.」（https://ridge-i.com/en/・3回目）
+- 製造業の実績：
+  - 「EBARA Environmental Plant Co., Ltd.」（https://ridge-i.com/en/・3回目）
+  - 「Japan Aerospace Exploration Agency（JAXA）」（https://ridge-i.com/en/・3回目）
+- 日本の担い手：
+  - 「株式会社Ridge-i (リッジアイ) ディープラーニングのコンサルティング・開発」（https://ridge-i.com/・3回目）
+  - 「株式会社 Ridge-i(リッジアイ) 英名 Ridge-i Inc.」（https://ridge-i.com/・3回目）
+  - 「〒100-0004 東京都千代田区大手町1-6-1 大手町ビル438」（https://ridge-i.com/・3回目）
+  - 「大手町駅 C7, E2出口直結 JR東京駅より徒歩8分」（https://ridge-i.com/・3回目）
+  - 「東京証券取引所グロース市場（証券コード5572）」（https://ridge-i.com/・3回目）
+  - 「AIコンサルティング・開発（株式会社Ridge-i）の特徴・用途・日本での提供状況 | MFG-AI」（https://mfg-ai.com/vendors/ridge-i-ai-consulting・3回目）
+  - 「株式会社サオスの実務者が、貴社の現場とデータに合わせた進め方をご提案します」（https://mfg-ai.com/vendors/ridge-i-ai-consulting・3回目）
+  - 「2025年8月12日、AI・ディープラーニング技術のコンサルティングと開発を手がける株式会社Ridge-i（以下、リッジアイ）は、日本マイクロソフトと連携し、生成AIと地球観測データを統合した次世代プラットフォームの開発を開始したと発表した」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「リッジアイは今回、JAXAとの共同実証で得た成果を基盤に、日本マイクロソフトと連携した次世代プラットフォームの開発に着手した」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「図1：関東の地表面温度（2020年1月）の解析図 ©株式会社Ridge-i」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「図2：生成AIを活用したシンガポール海域付近の衛星画像（2020年1月） ©株式会社Ridge-i ©株式会社Ridge-i」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「特に災害リスクの高い日本では、防災分野で成果を示すことが事業拡大の突破口となり得るだろう」（https://space-connect.jp/ridgei-ms/・3回目）
+- 規模・親会社：
+  - 「リッジアイは2016年に設立された、AI・ディープラーニング技術を強みとする東証グロース市場上場企業である」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「東証グロース市場への上場企業であることは、資本市場からの信頼や資金調達といったところでも優位性を持っており、中長期的な成長の基盤を支えている」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「Ridge-iが東証グロース市場に上場、衛星データ解析で目指すは国内No.1」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「AIを活用したソリューション事業を提供する株式会社Ridge-iが東証グロース市場に上場」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「競合の存在や収益モデルの確立といった課題は依然として大きいものの、国内での応用実績や上場企業としての信頼を基盤に、社会実装を一歩ずつ積み重ねられるかが、今回のプラットフォームビジネスの決定的要素となるだろう」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「Notice Regarding Status of Treasury Stock Acquisition and Completion of Acquisition」（https://japanir.jp/en/company/company-5572/ir/5572-20261030-01_wp_business_update/・3回目）
+  - 「Notice Regarding Status of Treasury Stock Acquisition」（https://japanir.jp/en/company/company-5572/ir/5572-20261030-01_wp_business_update/・3回目）
+  - 「それが、2023年4月に東証グロース市場へ上場し、大きな注目を集めている**株式会社Ridge-i（リッジアイ、証券コード：5572）**です」（https://note.com/tatsuya_sabato/n/nae7c9ca966a9・3回目）
+  - 「IPO後の業績は力強い成長を示し、市場の期待も高まるRidge-i」（https://note.com/tatsuya_sabato/n/nae7c9ca966a9・3回目）
+  - 「上場後も、技術開発力の強化と、特定ドメインへのソリューション展開を加速」（https://note.com/tatsuya_sabato/n/nae7c9ca966a9・3回目）
+  - 「業績・財務の現状分析：IPO後の成長加速と、収益化への確かな手応え」（https://note.com/tatsuya_sabato/n/nae7c9ca966a9・3回目）
+  - 「2023年4月に上場したRidge-i」（https://note.com/tatsuya_sabato/n/nae7c9ca966a9・3回目）
+- 検索結果の抜粋：
+  - 「株式会社Ridge-i (リッジアイ) ディープラーニングのコンサルティング... — SBI証券とRidge-i、共同開発の生成AIチャットサービスを2026年10月30日より提供開始 ～生成AIを活用した一貫した顧客サポート体験を提供～ 2026.10.19 お知らせ リッジアイ、 JAMSTEC「AI勉強会＋データサイエンス研究プログラム（DSRP）合同セミナー」に登壇 もっと ...」（https://ridge-i.com/・3回目）
+  - 「AIコンサルティング・開発（株式会社Ridge-i）の特徴・用途・日本での... — AIコンサルティング・開発（株式会社Ridge-i／日本（東京都千代田区））はAI受託開発・コンサルに分類される製造業向けAIの製品・サービスです。用途、提供形態、対応業種、価格の公開状況、日本での提供体制を一次情報にもとづき整理しました。」（https://mfg-ai.com/vendors/ridge-i-ai-consulting・3回目）
+  - 「Ridge-i、マイクロソフトと生成AI×地球観測データで協業 | SPACE CONN... — Aug 19, 2025 · 株式会社Ridge-iが、日本マイクロソフトと連携し、生成AIと地球観測データを統合した次世代プラットフォームの開発を開始。今回は両者の取り組みの内容を整理し、強みと課題を踏まえて事業成功の可能性を展望します。」（https://space-connect.jp/ridgei-ms/・3回目）
+  - 「株式会社Ridge-i の導入事例一覧｜デジタル化の窓口 — Jun 29, 2026 · 株式会社Ridge-iのAI導入支援は、『AI SOLUTION COMPANY』を掲げ、AI活用の構想策定から現場でのインパクト創出まで一貫して伴走する専業サービスです。AI活用コンサルと開発、衛星・ドローン画像のAI解析、データアナリテ」（https://digi-mado.jp/products/f0a2c6ee-7b0f-493a-83a2-03f8f01b424f/cases/・3回目）
+  - 「Ridge-i（リッジアイ） | 日本のAI企業 | Postation — Oct 19, 2026 · 企業ごとに一からAIモデルを作る受託開発と、その保守・利用料を柱とするAI企業。画像・動画解析、衛星データ解析、生成AIの業務導入を手がけ、2025年9月にSBIホールディングスの関連会社となった。2026年7月期の連結売上高は29億9,381万円(前期比15.4%増)、営業利益は5億4,716万円。」（https://www.postation.jp/ai/ridge-i・3回目）
+  - 「株式会社Ridge-i (リッジアイ) ディープラーニングのコンサルティング... — SERVICE Ridge-iは、大規模言語モデルを含む生成AI・画像解析・数理最適化などのAIソリューションを提供します。 戦略策定から、要件定義、研究開発、運用改善までトータルでサポート。 狙った効果を実現するまで伴走します。」（https://ridge-i.com/・3回目）
+  - 「English | 株式会社Ridge-i (リッジアイ) ディープラーニングのコンサ... — Ridge-i leverages state-of-the-art large-scale language modeling technology to provide one-stop services, ranging from the establishment of DX strategies for the use of generative AI to the design and development of AI systems, operational setup, and human resource training. We also conduct R&D and fine-tuning of large-scale language models.」（https://ridge-i.com/en/・3回目）
+  - 「Ridge-i Inc. — Founding Mission and Company Overview | FY2026 ... — Oct 30, 2026 · Ridge-i Inc. 4Q results showed significant revenue and profit growth in the Custom AI business. The full-year forecast was revised upward and results exceeded the revised forecast, with gains from the sale of an affiliated company also contributing. Strengthened collaboration with the SBI Group and the start of coop」（https://japanir.jp/en/company/company-5572/ir/5572-20261030-01_wp_business_update/・3回目）
+  - 「Ridge-i (リッジアイ) - LinkedIn — Ridge-i (リッジアイ) | 356 followers on LinkedIn. 【組織コンセプト】 最高峰の先端技術を活用し、ビジネスの最高地点「Ridge」を同僚・クライアントと ...」（https://www.linkedin.com/company/ridge-i・3回目）
+  - 「Ridge-i | Company information | IPROS — Introducing Ridge-i's corporate information, products and services, and related catalogs. Solving social issues with cutting-edge technology! IPROS offers a wealth of B2B information for Information and Communications.」（https://www.ipros.com/en/company/detail/2095294/・3回目）
+  - 「Ridge 2026 Company Profile: Valuation, Funding & Investors ...Ridge-i 2026 Company Profile: Stock Performance & Earnings ...Ridge Revenue, Funding & ValuationRidge-i - 2026 Company Profile, Funding & Competitors - TracxnRidge – Strategic Position & Company Metrics – 2026Ridge-i - 2025 Company Profile, Team, Funding & Competitors ...Ridge-i Stock Price, Funding, Valuation, Revenue & Financial ... —」（https://pitchbook.com/profiles/company/399140-74・3回目）
+  - 「Ridge-i 2026 Company Profile: Stock Performance & Earnings ...Ridge Revenue, Funding & ValuationRidge-i - 2026 Company Profile, Funding & Competitors - TracxnRidge – Strategic Position & Company Metrics – 2026Ridge-i - 2025 Company Profile, Team, Funding & Competitors ...Ridge-i Stock Price, Funding, Valuation, Revenue & Financial ... — Information on stock, financials, earnings, subsidiaries, inv」（https://pitchbook.com/profiles/company/266997-70・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）
+
 ## 株式会社アイチコーポレーション
 - 公式URL：https://aichi-corp.co.jp（given）
 - 創業年度：設立年：1962年（https://www.itochu.co.jp/ja/news/press/2025/250319.html・3回目）
@@ -249692,6 +251887,48 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 連絡先：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）
 - 製造業の実績：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式10頁／PDF・画像0件／外部31頁・検索12回）
+
+## 株式会社ジャバラ
+- 公式URL：https://jabara.co.jp/（search:ddgs:bing:ジャバラ）
+- 採用・広告の製品：
+  - 「「ジャバラ」の代理店・取扱店 - indexPro」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+  - 「「日本ジャバラ工業」の代理店・取扱店 - indexPro」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=677・3回目）
+- 日本の担い手：
+  - 「株式会社ジャバラ｜電車・工業製品などの連結部カバー等に使われるジャバラ製品、テレスコカバーの製造販売」（https://jabara.co.jp/・1回目）
+  - 「会社案内 | 代表あいさつ | 電車・工業製品等の連結部カバー等に使われるジャバラ製品・テレスコカバー等の設計・製造・販売 | 株式会社ジャバラ」（https://jabara.co.jp/company/message/・1回目）
+  - 「導入事例 | 日本ジャバラ株式会社｜神戸発総合ジャバラメーカー、機械用ジャバラの設計・製造」（https://www.jyabara.co.jp/works/・3回目）
+  - 「日本ジャバラ株式会社｜神戸発総合ジャバラメーカー、機械用ジャバラの設計・製造 | 当社製品は全てがオーダーメイド」（https://www.jyabara.co.jp/・3回目）
+  - 「“総合”であることは、私たち日本ジャバラの力であり誇りです」（https://www.jyabara.co.jp/・3回目）
+  - 「【JIMTOF 2026 第33回 日本国際工作機械見本市】に出展します！」（https://www.jyabara.co.jp/・3回目）
+  - 「「ジャバラ」の代理店・取扱店 - indexPro」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+  - 「代理店・取扱店の登録、」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+  - 「「ジャバラ」の代理店・取扱店：10件」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+  - 「〒104-0032 東京都中央区八丁堀4-5-8」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+  - 「〒103-0022 東京都中央区日本橋室町4-1-16 室町フェニックスビル 7F」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+  - 「〒144-0035 東京都大田区南蒲田2-28-1」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+- 検索結果の抜粋：
+  - 「ジャバラ - Wikipedia — ジャバラ （邪払）は、 ムクロジ目 ミカン科 ミカン属 の 柑橘類 の1種で、 ユズ や 九年母（くねんぼ） などの自然交雑種である。原産地は 和歌山県 東牟婁郡 北山村。強烈な酸味と苦味を生かして、北山村が 村おこし に活用している [1]。」（https://ja.wikipedia.org/wiki/ジャバラ・3回目）
+  - 「導入事例 | 日本ジャバラ株式会社｜神戸発総合ジャバラメーカー、機械... — Case Study 導入事例 様々な企業や組織があらゆる場面でジャバラを活用しビジネスを展開しています。 お客様のニーズに合わせた製品を提供し、常に新しい道を切り拓いてまいります。」（https://www.jyabara.co.jp/works/・3回目）
+  - 「日本ジャバラ株式会社｜神戸発総合ジャバラメーカー、機械用ジャバラ... — Recruit 日本ジャバラとともに 新しい世界へ飛び立とう！ これまでに蓄積してきた技術とノウハウを身につけ、可能性に満ちたジャバラの世界を切り開く。 そんな自身の未来を描いてみませんか。 採用情報を見る」（https://www.jyabara.co.jp/・3回目）
+  - 「株式会社ジャバラ｜電車・工業製品などの連結部カバー等に使われるジ... — Strength ジャバラの技術 当社の社名にもなっている「蛇腹（ジャバラ）」とは紙やプラスチック、金属などの材料を山折・谷折の繰り返し（アコーディオン形状）構造にしたものを指します。」（https://jabara.co.jp/・3回目）
+  - 「株式会社長谷川ジャバラ｜ジャバラメーカー 製造 蛇腹 bellows — Feb 6, 2026 · 株式会社長谷川ジャバラは1954年の創業以来、磨き上げてきた技術で新しい価値を生み出し多種多彩な製品を送り出してきました。 常にお客様の立場になって考え、ジャストフィットするジャバラやカバーをご提案・製作いたします。」（https://www.hasegawa-jyabara.com/・3回目）
+  - 「「ジャバラ／JABARA CO.,LTD.」の代理店16社 注目ランキング【2026年... — 代理店注目ランキング導出方法について 代理店注目ランキングは、2026年12月時点でのジャバラ／JABARA CO.,LTD.の代理店ページ内でのクリックシェアを基に算出しています。クリックシェアは、対象期間内の全企業の総クリック数を各企業のクリック数で割った値を指します。」（https://metoree.com/companies/4210/distributors/・3回目）
+  - 「「ジャバラ」の代理店・取扱店 - indexPro — indexProが提供する、代理店検索サイトです。「ジャバラ」の製品を取り扱っている代理店・取扱店の情報をご提供します。」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1597・3回目）
+  - 「代理店はありますか？ | 株式会社ジャバラ — Jun 2, 2022 · 代理店はございます。 お近くの営業所（大阪、東京）へお問合わせください。」（https://jabara.co.jp/faq/1582/・3回目）
+  - 「「日本ジャバラ工業」の代理店・取扱店 - indexPro — indexProが提供する、代理店検索サイトです。「日本ジャバラ工業」の製品を取り扱っている代理店・取扱店の情報をご提供 ...」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=677・3回目）
+  - 「「日本ジャバラ」の代理店5社 注目ランキング【2026年】| Metoree — 日本ジャバラの代理店を全国5社 (角南商事、 タツタ、 藤川伝導機、 三耐工業、 大同精機等) 掲載中。実際の口コミ・ランキング・評価から比較・お選び頂けます。2026年12月時点での日本ジャバラの代理店の注目ランキングは、1位: 藤川伝導機です。」（https://metoree.com/companies/1036137/distributors/・3回目）
+  - 「日本ジャバラ株式会社｜神戸発総合ジャバラメーカー、機械用ジャバラ... — 日本ジャバラ株式会社 神戸市兵庫区水木通9丁目1-16 TEL:078-576-7665 FAX:078-577-1901 各種ジャバラの 設計・開発、製造 及び付帯サービス」（https://www.jyabara.co.jp/・3回目）
+  - 「株式会社ジャバラ｜電車・工業製品などの連結部カバー等に使われるジ... — ジャバラの技術 当社の社名にもなっている「蛇腹（ジャバラ）」とは紙やプラスチック、金属などの材料を山折・谷折の繰り返し（アコーディオン形状）構造にしたものを指します。こういった形状の部品・技術は鉄道の連結部分の他、新幹線の車両や港湾、空港、高速道路、工作機械、工場 ...」（https://jabara.co.jp/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 連絡先：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部33頁・検索13回）
 
 ## 株式会社ナジコ
 - 公式URL：https://www.najico.co.jp/（search:ddgs:google:ナジコ）
@@ -249785,6 +252022,46 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 料金：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）
 - 連絡先：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式8頁／PDF・画像0件／外部22頁・検索13回）
+
+## 株式会社ユタカ製作所
+- 公式URL：https://www.yutaka-ss.com/（search:ddgs:google:ユタカ製作所）
+- 採用・広告の製品：
+  - 「「（ここに貴社独自の強み、主力サービス、取引先・求職者向けPRメッセージ等が企業ページの最上部に常時優先掲載されます）」」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「※ 貴社公式アカウントでオーナー認証（完全無料）を完了すると、「公式認証企業」バッジとPRメッセージが即時掲載されます」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+- 日本の担い手：
+  - 「導入事例 - 株式会社ユタカ製作所 - タカヤ株式会社 ソリューション事業部」（https://www.takaya.co.jp/itsolution/cs/yutaka/・3回目）
+  - 「【2026最新】株式会社ユタカ製作所（群馬県）の会社概要・電話番号・インボイス番号 | Kigyou-list」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所（ユタカセイサクショ）（法人番号: 5010801012320）は、群馬県高崎市剣崎町６８番地に本社を置く、製造業分野の大企業です」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「国税庁長官により13桁の法人番号「5010801012320」が新規指定され、商号「株式会社ユタカ製作所」の公表が行われました」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の電話番号や問い合わせ先・連絡方法は？」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の代表電話番号は【027-343-7522】、FAX番号は【027-343-7527】です」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の法人番号および適格請求書（インボイス制度）の登録状況は？」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の国税庁指定法人番号は【5010801012320】です」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の本店所在地・本社住所はどこですか？」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の本店登記住所は【〒3700883 群馬県高崎市剣崎町６８番地】です」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の売上高・業績・従業員数はどれくらいですか？」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+  - 「株式会社ユタカ製作所の最新の公表従業員数は【177名】、売上高は【非公開】です」（https://kigyoulist.com/ja/company/5010801012320・3回目）
+- 連絡先：
+  - 「各企業宛てのご連絡を当サイト宛てにいただくケースが多くありますが、info@catr.jp は各企業の連絡先ではございません」（https://catr.jp/companies/d9d06/103414・3回目）
+- 検索結果の抜粋：
+  - 「会社沿革 | ユタカ製作所 — ジャンパ・カプラー・コネクタを製造販売する株式会社ユタカ製作所のページです。 主に鉄道車両・製鉄所向けのジャンパ・カプラー・コネクタを製造し、完全防水型の構造が特徴です。 ｜株式会社ユタカ製作所」（https://www.yutaka-ss.co.jp/corporate/history.html・3回目）
+  - 「導入事例 - 株式会社ユタカ製作所 - タカヤ株式会社 ソリューション事... — 鉄道関連製品の開発、製造、販売を行う株式会社ユタカ製作所では、600点以上ある工具・計測器の管理にRFID持出管理パッケージを導入し、業務効率化や品質管理の向上を実現。」（https://www.takaya.co.jp/itsolution/cs/yutaka/・3回目）
+  - 「企業情報 | ユタカ製作所 — ジャンパ・カプラー・コネクタを製造販売する株式会社ユタカ製作所のページです。 主に鉄道車両・製鉄所向けのジャンパ・カプラー・コネクタを製造し、完全防水型の構造が特徴です。 ｜株式会社ユタカ製作所」（https://yutaka-ss.co.jp/corporate/index.html・3回目）
+  - 「巻出し装置・巻取り装置・巻替え機の設計製作｜有限会社ユタカ製作所 — 有限会社ユタカ製作所は、フィルム・ケーブルなどの巻出し装置、巻取り装置、巻替え機を設計・製作する大阪府八尾市のメーカーです。省力化機械・自動機の特注製作、修理・改造にも対応しています。」（https://www.yutaka-ss.com/・3回目）
+  - 「Company history | Yutaka Manufacturing Co., Ltd. — ジャンパ・カプラー・コネクタを製造販売する株式会社ユタカ製作所のページです。 主に鉄道車両・製鉄所向けのジャンパ・カプラー・コネクタを製造し、完全防水型の構造が特徴です。 ｜株式会社ユタカ製作所」（https://www.yutaka-ss.co.jp/en/corporate/history.html・3回目）
+  - 「導入事例 - 有限会社ユタカ製作所 — 大阪府八尾市木の本2－19（アクセスMap） TEL 072-923-7727 / FAX 072-923-7737」（https://www.yutaka-ss.com/case/・3回目）
+  - 「株式会社ユタカ製作所 （群馬県） - 2026 Overview, Corporate Number... — Oct 6, 2026 · 株式会社ユタカ製作所 is a corporation located at 群馬県高崎市剣崎町68番地 with corporate/tax ID 5010801012320. Registered in 1948, Contact phone: 027-343-7522. Employees: 177. This page displays the latest contact details (phone, FAX, email), financial profile, and corporate index history.」（https://kigyoulist.com/en/company/5010801012320・3回目）
+  - 「企業情報 | ユタカ製作所 — 企業概要 資本金、従業員数、経営理念など、ユタカ製作所の会社概要をご紹介します。 経営理念のご説明です。 創業から現在に至るまでの当社の歩みをご紹介します。 海外にある当社の代理店の概要をご案内いたします。」（https://yutaka-ss.co.jp/corporate/index.html・3回目）
+  - 「株式会社ユタカ製作所の会社情報 | 官報決算データベース — 現存する事業所 1件 (株)ユタカ製作所 高崎工場 カブユタカセイサクジヨ タカサキコウジヨウ 所在地 群馬県 高崎市 剣崎町 68 グンマケン タカサキシ ケンザキマチ 68 被保険者数 192人」（https://catr.jp/companies/d9d06/103414・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索13回）
 
 ## 株式会社ヴィ・クルー
 - 公式URL：http://vi-crew.co.jp/（search:ddgs:bing:ヴィ・クルー）
@@ -249940,6 +252217,60 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部19頁・検索12回）
 
+## 株式会社山口製作所
+- 公式URL：https://www.yamaguchi1965.jp/（given）
+- 採用・広告の製品：
+  - 「○DNV：Det Norske Veritas（Approval for Welding）」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「Primetals Technologies Japan（株）、」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「【note pro導入事例】わずか2ヶ月でPV数が10倍増」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「「スキ」数は2.5倍増に！｜note pro公式 | 法人オウンドメディアをかんたん、すぐに立ち上げ」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「note pro公式 | 法人オウンドメディアをかんたん、すぐに立ち上げ」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「note proを導入した「株式会社山口製作所」」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「採用広報や社内報など、さまざまな用途で活用されているnote pro」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「今回は、新たにnote proを導入し始めた株式会社山口製作所を取材しました」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「2024年9月にnote proへ切り替えたところ、PV数が10倍に急増」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「──note proを導入する前は、どのような課題をお持ちだったのですか？」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「より詳細な効果分析を求めてnote pro導入へ」（https://biz.note.com/n/n043644c9c8b5・3回目）
+  - 「──そうした状況からnoteの法人向け高機能プランnote proを導入した決め手は何だったのでしょうか？」（https://biz.note.com/n/n043644c9c8b5・3回目）
+- 製造業の実績：
+  - 「PLOT H4-1, QUE VO INDUSTRIAL ZONE,」（https://www.yamaguchi1965.jp/company/・1回目）
+- 日本の担い手：
+  - 「今後も、セキュリティ対策の継続と適切な保守管理に努めてまいりますので、引き続き、株式会社山口製作所をよろしくお願い申し上げます」（https://www.yamaguchi1965.jp/・1回目）
+  - 「さらに、お客様の納める製品も日本から世界へと広がるとともに、私達も世界に目を向けたサービスの提供が必要と感じたため１９９２年から中国上海地区で製品を製作し、２００1年より中国に独資会社を設立いたしました」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「広島市三篠北町1-6にて株式会社 山口製作所設立」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「日本国内向け風力発電用 風力タワーの製作を開始」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「（株）日本製鋼所、」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「日本製鉄（株）、」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「Primetals Technologies Japan（株）、」（https://www.yamaguchi1965.jp/company/・1回目）
+  - 「マーレエレクトリックドライブズ ジャパン株式会社」（https://yamaguchi-mfg.jp/・3回目）
+  - 「資本金200万円株式会社山口製作所を設立」（https://yamaguchi-mfg.jp/about/history/・3回目）
+  - 「第38回 モノづくりワールド東京に出展させていただきます」（https://yssmfg.co.jp/・3回目）
+  - 「東京駅→山形新幹線「つばさ」: 132分→赤湯」（https://www.y-mgf.co.jp/・3回目）
+  - 「東京 － （東北自動車道3時間）」（https://www.y-mgf.co.jp/・3回目）
+- 連絡先：
+  - 「各企業宛てのご連絡を当サイト宛てにいただくケースが多くありますが、info@catr.jp は各企業の連絡先ではございません」（https://catr.jp/companies/2352b/232023/settlements/7b783/331549・3回目）
+- 検索結果の抜粋：
+  - 「山口製作所 | 公式企業サイト — 株式会社山口製作所 〒410-0001 静岡県沼津市足高292-69 TEL.055-925-2000（代） Googleマップで地図を見る 会社情報 代表メッセージ ブランドコンセプト 会社概要 国内拠点一覧 海外拠点一覧 沿革 取得認証 SDGsの取り組み」（https://yamaguchi-mfg.jp/・3回目）
+  - 「製品 | 株式会社山口製作所 — > トップ > 山口製作所グループ > グループ工場（日本） > グループ工場（海外） > 製品 > リクルート情報 > リクルートに関するお問い合わせ > お問い合せ > 会社概要 > English グループ会社 株式会社 サンヨーレーザー> 山陽鉄工株式会社> 朝日電機株式会社>」（https://www.yamaguchi1965.jp/process_result/・3回目）
+  - 「事例紹介 | 山口製作所 — 事例紹介 のページ。 表面処理装置・電解研磨装置・化学研磨装置の事なら東大阪市にある株式会社山口製作所にお任せ下さい。マレーシアとタイに合弁会社を、中国には新たに協力会社を設立し､現地での製造・販売を可能にしています。」（http://yamaguchi-ss.com/case/・3回目）
+  - 「沿革 - 山口製作所 — 1968年10月 本社工場を沼津市から長泉町へ移転 1976年06月 5D5Bパーツフォーマー （ナショナルマシナリー社製）を 導入し自動車部品の生産開始 1989年09月 （中国進出）中国大連市大連経済開発区に山口制作大連有限公司設立 1990年03月」（https://yamaguchi-mfg.jp/about/history/・3回目）
+  - 「【導入事例】自動車部品の外観検査を自動化：山口製作所 — 導入後6ヶ月が経過し、現在は2名体制で運用。 他部署での展開は未実施だが、NC加工やブランクの自動供給などでの展開も検討中。 KPIとしては検出精度や不具合数の記録を行っている。 導入によって、検査員3名分の人件費（年間約1300万円）を削減。」（https://kawasakirobotics.com/jp/case-studies/case_yamaguchi-mfg/・3回目）
+  - 「会社概要 - 山口製作所株式会社山口製作所山口製作所 | アルミダイカスト精密加工山口製作所｜プレス加工・金型製作｜新潟小千谷Yamaguchi Seisakusho CO.,Ltd | Home山口製作所 — COMPANY PROFILE 会社概要 会社名株式会社山口製作所設立1950年10月本社・工場所在地静岡県沼津市足高292-69代表者代表取締役社長 山口 聖三資本金4,820万円事業内容自動車・航空機における特殊ねじ、精密金属加工、組立 この度、PHPの脆弱性に関する問題を受け、弊社ではホームページサーバー及びホームページにおけるPHPの状況を確認し、サーバーのバージョンアップ及び対策パッチの適用、ホームページのPHP修正及び更新を完了いたしました。現在、システムへの影響は確認されておりません。 今後も ... 試作から機械加工まで、ワンストップの一貫生産 鋳造からプレス加工に」（https://yamaguchi-mfg.jp/about/company/・3回目）
+  - 「山口製作所｜プレス加工・金型製作｜新潟小千谷 — 開発から量産までトータルソリューション 山口製作所では、IT,IOTを駆使し開発、設計から製品実現まで一貫した 社内生産システムとデジタル品質で確かなものづくりを実践しています。」（https://yssmfg.co.jp/・3回目）
+  - 「山口製作所 — 株式会社 山口製作所 〒601-1393 京都府宇治市二尾椿灰谷7-14 TEL：0774-24-4148 FAX：0774-24-9952 E-mail： info@yincs.co.jp」（http://www.yincs.co.jp/・3回目）
+  - 「株式会社山口製作所 — この度、PHPの脆弱性に関する問題を受け、弊社ではホームページサーバー及びホームページにおけるPHPの状況を確認し、サーバーのバージョンアップ及び対策パッチの適用、ホームページのPHP修正及び更新を完了いたしました。現在、システムへの影響は確認されておりません。 今後も ...」（https://www.yamaguchi1965.jp/index.php・3回目）
+  - 「山口製作所 | 公式企業サイト — 山口製作所の公式サイト。特殊ねじ、精密金属加工、組立、樹脂成形などの事業を展開し、国内外に拠点を持つ企業です。」（https://yamaguchi-mfg.jp/・3回目）
+  - 「株式会社山口製作所 — 商号 株式会社 山口製作所 所在地 〒993-0082 山形県長井市舟場25番35号 創立 昭和46年8月 資本金 6,000万円 主要取引銀行 山形銀行 長井支店 決算 年1回12月31日 会社規模 敷地面積 17,037.84㎡、建物面積 6,066.15㎡ 社員数 69名」（https://www.y-mgf.co.jp/・3回目）
+  - 「山口製作所の強み | 山口製作所 — 1950年、日本で初めて冷間圧造の加工機（フォーマー）を導入して以来、 蓄積された研究開発技術とエンジニアのノウハウを活かし、 高品質・低コスト・短納期でお客様のニーズにお応えします。 先端技術と培った技術の融合による、「人」と「ものづくり」の繋がりで、創造性を大切にして ...」（https://yamaguchi-mfg.jp/strategy/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部37頁・検索12回）
+
 ## 株式会社新倉造船所
 - 公式URL：https://kaikoukan.jp/（given）
 - 採用・広告の製品：
@@ -250087,6 +252418,127 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
 - 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）
+
+## 株式会社東芝
+- 公式URL：https://www.jadi.or.jp/（given）
+- 採用・広告の製品：
+  - 「Secure Protection により個人情報ファイルを暗号化し、」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「サプライヤーコミュニケーション基盤となる「ProcureMeister」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「Secure Protection により個人情報ファイルを暗号化し、情報流出・紛失対策を徹底[東芝デジタルエンジニアリング株式会社]」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「サプライヤーコミュニケーション基盤となる「ProcureMeister」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「「東芝デバイス＆ストレージ」の代理店・取扱店 - indexPro」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=2400・3回目）
+  - 「「東芝産業機器システム」の代理店・取扱店 - indexPro」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1898・3回目）
+  - 「[Case Study of Partner Maintenance Service] Shindengen Electric Manufacturing Co., Ltd. 東芝ITサービス | IPROS GMS」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Manufacturing and processing machinery」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Design and production support」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Search for products by classification category」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Manufacturing and processing contract」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Glass and clay products」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+- 製造業の実績：
+  - 「DXを加速しスマートファクトリーを実現する「Meister Factory シリーズ」」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「ものづくりIoTソリューション「Meister Factory シリーズ」」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「アマダのV-factoryを支える「Meister IoT」」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「「Meister Factory シリーズ」」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「スマート工場を実現するものづくりIoTソリューション「Meister Factory シリーズ」」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「アマダのV-factoryを支える「Meister IoT」」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「[Case Study of Partner Maintenance Service] Shindengen Electric Manufacturing Co., Ltd. 東芝ITサービス | IPROS GMS」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Manufacturing and processing machinery」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Manufacturing and processing contract」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Industrial Electrical Equipment」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「[Case Study of Partner Maintenance Service] Shindengen Electric Manufacturing Co., Ltd.」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「This is a case study introduction for Shin-Dengen Industrial Co., Ltd., which provides various products for mobility, energy, industrial equipment, information communication, and home appliances.」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+- 日本の担い手：
+  - 「エイブリック株式会社 様、株式会社レスター 様、株式会社プリバテック 様、」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「日本初*の「AIパーソナル角層解析」を実現した」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「アサヒグループホールディングス株式会社 様」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「株式会社日本能率協会マネジメントセンター 様」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「【コンタクトセンターシステム】お客さま対応ノウハウを満たす基本機能に加え、他国の『お客さま窓口』との連携を目的とした日本語・中国語・英語の多言語化への対応や、データ入力の簡素化、すでに導入しているシステムとの連携など、システムを刷新」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「ご紹介した導入事例や製品に関するお問い合わせはこちら」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「東芝と日本マイクロソフトのデジタル事業現場トップが語る！」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「日本初*の「AIパーソナル角層解析」を実現した東芝アナリティクスAI「SATLYS™」」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「Secure Protection により個人情報ファイルを暗号化し、情報流出・紛失対策を徹底[東芝デジタルエンジニアリング株式会社]」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「アサヒグループホールディングス株式会社 様」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「株式会社日本能率協会マネジメントセンター 様」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「ご紹介した導入事例や製品に関するお問い合わせはこちら」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+- 規模・親会社：
+  - 「・東芝が「栄華」から「没落」へ向かった3つの転機 ・切り売りされた事業の"その後" ・いまも東芝に残る中核企業と、再上場に向けた動き」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「（2023年〜）：非公開化を経て、再上場を目指す」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「旧・東芝メモリは社名をキオクシアに変え、2024年12月に東証プライムへ上場」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「ほかにも、 ・キヤノンメディカルシステムズ（旧・東芝メディカル）はキヤノンの柱の一つに ・芝浦機械（旧・東芝機械）は独立した工作機械メーカーとして上場 ・TVS REGZA（旧・東芝のテレビ事業）はハイセンス傘下で国内上位シェア」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「世界的な原発回帰の流れを受けて、IPOで500億ドル超（約7.8兆円）の企業価値を目指していると報じられています」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「5. 再建：非公開化から、再上場へ」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「2023年、東芝は日本産業パートナーズ（JIP）を中心とする連合による約2兆円の買収を受け入れ、上場廃止となりました」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「さらに2026年10月には、最短で2028年度の再上場を想定していると報じられました」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「・東芝は「世界初」を連発した技術の名門だった ・原発事故、不正会計、WHの破綻という3つの転機で没落し、事業を切り売りした ・手放したキオクシアやWHは、皮肉にも東芝の外で大きく価値を高めている ・残った東芝はインフラとデバイスに絞り込み、AI需要を追い風に再上場を目指している」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「2028年度の再上場で、東芝が再び"主役"に戻れるのか」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「・共同通信「東芝、28年度にも再上場」」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+  - 「・アゴラ「東芝が1ドルで売却したウェスチングハウスが7.8兆円で上場か」」（https://note.com/tomato_ichigon/n/n7f4be11b08bd・3回目）
+- 連絡先：
+  - 「*For more details, please refer to the PDF document or feel free to contact us.」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「For more details, please refer to the PDF document or feel free to contact us.」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「Please contact us for details」（https://mono.ipros.com/en/product/detail/2000416571/・3回目）
+  - 「*For more details, please refer to the PDF document or feel free to contact us.」（https://mono.ipros.com/en/product/detail/2000416579/・3回目）
+  - 「For more details, please refer to the PDF document or feel free to contact us.」（https://mono.ipros.com/en/product/detail/2000416579/・3回目）
+  - 「Please contact us for details」（https://mono.ipros.com/en/product/detail/2000416579/・3回目）
+- 検索結果の抜粋：
+  - 「東芝 - Wikipedia — 株式会社東芝 （とうしば、 英語: TOSHIBA CORPORATION）は、 神奈川県 川崎市 幸区 に本社を置く、エネルギーシステム、インフラシステム、電子機器、デジタルソリューションなどを主要事業とする 日本 の 電機メーカー である。」（https://ja.wikipedia.org/wiki/東芝・3回目）
+  - 「事例一覧 | 事例紹介：デジタル事業 | 東芝 — IoTのパートナーに東芝を選定。 導入から3カ月で生産性が大幅に向上 【IoT次世代ものづくり】 株式会社アマダ 様 モノづくりの現場のリアルタイムな情報収集による生産性向上 アマダのV-factoryを支える「Meister IoT」 【IoT次世代ものづくり】 因幡電機産業 ...」（https://www.global.toshiba/jp/company/digitalsolution/case/articles.html・3回目）
+  - 「事例紹介：デジタル事業 | 東芝 — 東芝と日本マイクロソフトのデジタル事業現場トップが語る！ 真のDXを実現する生成AIソリューションの姿とは インタビュー “データの力”で新しい価値を創造 東芝が描くDX推進の道筋とその先の未来とは 株式会社ファンケル 様」（https://www.global.toshiba/jp/company/digitalsolution/case.html・3回目）
+  - 「導入事例 | 東芝テック株式会社 — 「レーン型セルフ」の導入により、レジ待ちの行列を解消 スタッフの負担軽減が、質の高い接客と顧客満足度向上を実現 ～新チェックアウトシステム導入事例～ 有限会社果樹公園あしがくぼ 量販店・ホームセンター POS・店舗システム 業務効率化」（https://www.toshibatec.co.jp/casestudy/・3回目）
+  - 「「東芝デバイス＆ストレージ」の代理店・取扱店 - indexPro — indexProが提供する、代理店検索サイトです。「東芝デバイス＆ストレージ」の製品を取り扱っている代理店・取扱店の情報 ...」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=2400・3回目）
+  - 「「東芝デバイス&ストレージ」の代理店136社 注目ランキング【2026年】... — 代理店注目ランキング導出方法について 代理店注目ランキングは、2026年12月時点での東芝デバイス&ストレージの代理店ページ内でのクリックシェアを基に算出しています。クリックシェアは、対象期間内の全企業の総クリック数を各企業のクリック数で割った値を指します。」（https://metoree.com/companies/311/distributors/・3回目）
+  - 「「東芝」の代理店238社 注目ランキング【2026年】| Metoree — 東芝の代理店を全国238社 (北川電機商会、 八千代産業、 轍産業、 浜田電機、 誠電子、 岩田伝導機工、 桜田電気工業、 太陽電機、 小泉機器工業、 三和電材、 システナ、 国際興業、 名古屋理研電具、 大洋電機工業、 ラプラス等) 掲載中。実際の口コミ・ランキング・評価から比較・お選び ...」（https://metoree.com/companies/2913/distributors/・3回目）
+  - 「「東芝産業機器システム」の代理店・取扱店 - indexPro — indexProが提供する、代理店検索サイトです。「東芝産業機器システム」の製品を取り扱っている代理店・取扱店の情報をご ...」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=1898・3回目）
+  - 「特約店＆オンラインディストリビューター | 東芝デバイス＆ストレージ... — 半導体製品のオンラインディストリビューター・特約店情報をまとめています。オンラインディストリビューターの在庫 ...」（https://toshiba.semicon-storage.com/jp/semiconductor/where-to-buy.html・3回目）
+  - 「東芝 - 維基百科，自由的百科全書 — 東芝 （日語：株式会社東芝／かぶしきがいしゃとうしば，羅馬化：Kabushiki gaisha Tōshiba，英語： Toshiba Corporation）是總部位於 日本 神奈川縣 川崎市 的跨國企業集團，為電力開發、工業生產、環境保護、商業辦公、 半導體 等領域提供裝置製造和解決方案。」（https://zh.wikipedia.org/zh-tw/东芝・3回目）
+  - 「トップページ | 東芝 — 東芝レビュー最新号 『電力安定供給と脱炭素化でGX実現に貢献するサーマルエナジー発電技術』を公開しました 量子技術由来の先端技術を用いた新たな株式指数の共同開発について」（https://www.global.toshiba/jp/top.html・3回目）
+  - 「東芝ライフスタイル株式会社 - Toshiba Lifestyle US — 東芝ライフスタイル株式会社の公式ウェブサイトです。 東芝ライフスタイル株式会社の会社概要、社会環境活動、採用情報、関係会社といった企業情報と、製品・サービス情報、お客様サポート窓口などについてご紹介します。」（https://www.toshiba-lifestyle.com/jp/・3回目）
+- 創業年度：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 従業員数：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 所在地：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索12回）
+
+## 株式会社江波工作所
+- 公式URL：https://ebakou.co.jp/（given）
+- 創業年度：設立・創業：昭和22年11月 (77期) 企業公式サイト （法人番号指定日：2015年10月5日） 国税庁 法人番号公表サイト（https://prumium.jp/companies/7240001001487・3回目）
+- 従業員数：54人 Gビズインフォ（https://prumium.jp/companies/7240001001487・3回目）
+- 所在地：〒734-0013 広島県広島市南区出島２丁目１１番２１号 国税庁 法人番号公表サイト Google マップで開く（https://prumium.jp/companies/7240001001487・3回目）
+- 所在地：〒734-0013 広島県広島市南区出島2-11-21（https://www.kensetumap.com/company/423550/profile.php・3回目）
+- 日本の担い手：
+  - 「三蓉エンジニアリング株式会社 新規取引開始」（https://ebakou.co.jp/・1回目）
+  - 「グラブバケット 設計（株式会社アスカ）製作 受注決定」（https://ebakou.co.jp/・1回目）
+  - 「株式会社 カナデビアエンジニアリング 新規取引開始」（https://ebakou.co.jp/・1回目）
+  - 「株式会社江波工作所では建機を活用するすべての企業ができる限り持続的に使い続けられるように修理・メンテナンスを請け負っています」（https://ebakou.co.jp/・1回目）
+  - 「株式会社江波工作所の企業情報・会社概要(広島県広島市南区) | プルミアム」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「株式会社江波工作所（法人番号：7240001001487）は、広島県広島市南区に所在します」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「株式会社 アスカ（男性：3名） https://asuka-e.net/」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「株式会社江波工作所（広島県広島市南区）について、プルミアムで確認できた公開求人の件数を雇用形態別・月次で表示しています」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「株式会社江波工作所（広島県広島市南区）の取引・リスク情報は、プルミアムが取得した公的機関等の公開情報のうち、株式会社江波工作所との紐付けを確認できた記録に基づいています」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「情報源によって公開範囲や更新時期が異なるため、株式会社江波工作所に関する情報が未掲載でも、その事実が存在しないことを保証するものではありません」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「株式会社江波工作所（広島県広島市南区）について、プルミアムが現在取得している公的情報のうち、株式会社江波工作所との紐付けが確認できたリスク関連の公開記録は0件です」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「ただし、これは株式会社江波工作所にリスクが存在しないことを保証するものではありません」（https://prumium.jp/companies/7240001001487・3回目）
+- 検索結果の抜粋：
+  - 「江波工作所 広島 金属加工 - EBAKOUSAKUSHO — 株式会社江波工作所では建機を活用するすべての企業ができる限り持続的に使い続けられるように修理・メンテナンスを請け負っています。 運搬に必要な部位は傷んでしまった箇所を修理することでしっかりと使っていただける状態に戻すことが可能です。」（http://ebakou.co.jp/・3回目）
+  - 「会社概要｜江波工作所 広島 金属加工 - EBAKOUSAKUSHOオリジナル製品 | ASUKAASUKA - 1/1000mmの精密な金属加工を活かしたものづくり設備 - 株式会社 江波工作所 出島工場 広島県 広島市南区株式会社江波工作所の企業情報・会社概要 (広島県広島市南区) | プル...株式会社江波工作所（広島県）の企業情報 | Compalyze — 会社概要｜広島市宇品、出島にある金属加工の会社です。江田島にも工場あり 広島市南区に位置する、江波工作所の設計・開発部門ASUKA（アスカ）。 オリジナル設計の重機パーツや中古パーツを販売しています。 設計依頼も無料で承っており、製品化のお手伝いをしています。 広島市南区に位置する、江波工作所の設計・開発部門ASUKA（アスカ）。 オリジナル設計の重機パーツや中古パーツを販売しています。 設計依頼も無料で承っており、製品化のお」（https://ebakou.co.jp/corporate/・3回目）
+  - 「株式会社江波工作所の企業情報・会社概要 (広島県広島市南区) | プル... — 株式会社江波工作所（法人番号：7240001001487）は、広島県広島市南区に所在します。 業種情報では「製造業」に分類されています。 代表者は代表取締役社長 香口 英則 (コウグチ)、設立・創業は昭和22年11月 (77期)、資本金は2,000万円。」（https://prumium.jp/companies/7240001001487・3回目）
+  - 「株式会社江波工作所（広島県）の企業情報 | Compalyze — 〒734-0013 広島県広島市南区に本社を置く株式会社江波工作所の企業情報。 株式会社江波工作所は、1947年創業の70年以上の歴史を持つ金属加工企業です。 MFG (MFG-05)、1947年設立、従業員（被保険者）56名。 代表者 香口英則。 役員1名・登記1件。」（https://compalyze.co.jp/company/7240001001487・3回目）
+  - 「設備 - 株式会社 江波工作所 出島工場 広島県 広島市南区 — Oct 10, 2023 · 昭和22年に設立。出島、能美、2つの工場を拠点とし、材料手配、溶接製缶、機械加工など、広島で金属加工を行なっている製造会社。組立までの作業ができ、溶接製缶のみ、機械加工のみにも対応いたします。ご要望のご依頼などありましたら、お問い合わせください。・大」（https://ja.nc-net.or.jp/company/81583/equipment/・3回目）
+  - 「会社概要｜江波工作所 広島 金属加工 - EBAKOUSAKUSHO江波工作所 - 出島2丁目11-21, 広島市 南区, 広島県, Japan - Yelp会社概要｜株式会社江波工作所株式会社江波工作所の企業情報・会社概要 (広島県広島市南区) | プル...株式会社江波工作所｜広島県広島市南区の建設工事会社江波合金製作所 | — 会社概要｜広島市宇品、出島にある金属加工の会社です。江田島にも工場あり 江波工作所 in 広島市 南区, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in 広島市 南区 and beyond. 株式会社江波工作所 広島県広島市南区出島2-11-21 TEL：082-251-92」（https://ebakou.co.jp/corporate/・3回目）
+  - 「江波工作所 - 出島2丁目11-21, 広島市 南区, 広島県, Japan - Yelp — 江波工作所 in 広島市 南区, reviews by real people. Yelp is a fun and easy way to find, recommend and talk about what’s great and not so great in 広島市 南区 and beyond.」（https://www.yelp.com/biz/江波工作所-広島市-南区・3回目）
+  - 「会社概要｜株式会社江波工作所株式会社江波工作所の企業情報・会社概要 (広島県広島市南区) | プル...株式会社江波工作所｜広島県広島市南区の建設工事会社江波合金製作所 | — 株式会社江波工作所 広島県広島市南区出島2-11-21 TEL：082-251-9245 株式会社江波工作所（法人番号：7240001001487）は、広島県広島市南区に所在します。 業種情報では「製造業」に分類されています。 代表者は代表取締役社長 香口 英則 (コウグチ)、設立・創業は昭和22年11月 (77期)、資本金は2,000万円。 電話番号： 082-251-9245 ご不明な点がございましたら、まずはお気軽にご相談下さい。 Strength 江波合金製作所では、耐蝕性に優れたAC7Aによる耐圧鋳物を得意としています。 町工場の特性を活かし「多品種少量・中量」の生産に対応いたします。 製品重量はアルミ二」（https://www.kensetumap.com/company/423550/profile.php・3回目）
+  - 「主要取引先｜江波工作所 広島 金属加工 - EBAKOUSAKUSHO — 大石ステンレス産業株式会社 大西電機工業株式会社 佐藤商事株式会社（広島支店）（四国支店）（九州支店） 山陽精螺工業株式会社 新菱テクノサービス株式会社 株式会社二上工作所 日鋼テクノ株式会社 株式会社日本製鋼所 菱井商事株式会社 三浦技研工業株式会社 株式会社ミカサ 三島光産 ...」（https://ebakou.co.jp/customer/・3回目）
+  - 「江波工作所 広島 金属加工 - EBAKOUSAKUSHO — 自社エネルギー循環へ 「新工場に自社消費型の太陽光発電（244枚）を設置。20年間で 2,735,573kWh を発電し、未来の子供達のために CO2 排出量 0 を目指し、カーボンニュートラル実現へ。」 これからは環境保全を重視した経営戦略を立て、企業としての社会的責任を果たすことで、企業の持続的な ...」（https://ebakou.co.jp/・3回目）
+- 株主：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 売上高：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 料金：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 連絡先：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 採用・広告の製品：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 製造業の実績：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
+- 規模・親会社：記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索12回）
 
 ## 株式会社由紀精密
 - 公式URL：https://yukiseimitsu.co.jp（given）
@@ -250831,6 +253283,37 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部27頁・検索15回）
 
+## 長崎県金属工業協同組合
+- 公式URL：特定できず（not_found）
+- 採用・広告の製品：
+  - 「企業のPRにも、気軽な応援にも」（https://companydata.tsujigawa.com/company2/4310005004291/・3回目）
+  - 「長崎県金属工業協同組合 is a cooperative with its head office in Isahaya, Nagasaki Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/4310005004291・3回目）
+  - 「can be verified through the Online Registry Information Provision Service」（https://data-link-plus.com/jp/corporation/4310005004291・3回目）
+  - 「We are not responsible for the availability of third-party websites or their contents.」（https://data-link-plus.com/jp/corporation/4310005004291・3回目）
+- 日本の担い手：
+  - 「求職活動を公的にサポートしてくれる窓口として、正規雇用、パート、契約社員募集情報のみならず、日本全国のハローワークに寄せられた豊富な求人情報を、職種、勤務地、賃金などの条件を指定して検索できます」（https://data-link-plus.com/jp/corporation/4310005004291・3回目）
+  - 「長崎県金属工業協同組合 is a cooperative with its head office in Isahaya, Nagasaki Prefecture, Japan.」（https://data-link-plus.com/jp/corporation/4310005004291・3回目）
+- 検索結果の抜粋：
+  - 「長崎県金属工業協同組合 - kaizu.or.jp — 長崎県金属工業協同組合 〒854-0063 長崎県諫早市貝津町2148番地2 TEL.0957-26-1900 FAX.0957-26-0064」（https://www.kaizu.or.jp/home/index.html・3回目）
+  - 「長崎県金属工業協同組合 ｜ ながさき中央会広場 長崎県中小企業団体中...長崎県金属工業協同組合 事業内容 - kaizu.or.jp生産性向上支援訓練活用事例集vol.2 - jeed.go.jp職場の安全衛生について組合全体で取り組んでいる事例 | 長崎労働局長崎県金属工業協同組合（長崎県）の法人概要・役員 | Compalyze長崎県金属工業協同組合の会社概要とプレスリリース — 長崎県金属工業協同組合 ... キャッチフレーズ 企業体として、パンフ営業により販路と受注に成果 互いの設備・技術力を共有することにより1社でできない総合物件の受注から紹介・敢旋を行う。 この受注情報の共有や共同受注の情報交換は、組合間LANで ... 品質方針 「お客様第一」に徹し、法令、基準、規格及び要求事項を満足する製品を提供します お客様の満足度向上を図るために、安全第一及び5Sの徹底を行い生産性の」（https://www.nagasaki-chuokai.or.jp/unioncase/sensin/sensin2003_1・3回目）
+  - 「長崎県金属工業協同組合（長崎県）の法人概要・役員 | Compalyze — 〒854-0063 長崎県諫早市に本社を置く長崎県金属工業協同組合の法人情報。長崎県金属工業協同組合は、長崎県内の金属工業関連企業の経済的地位向上と事業活動の支援を目的として設立された協同組合である。製造業 (鉄鋼・金属)、社会保険被保険者数11名。代表者 光武直哉。役員1名。」（https://compalyze.co.jp/company/4310005004291・3回目）
+  - 「長崎県金属工業協同組合の会社概要とプレスリリース — 長崎県金属工業協同組合（ナガサキケンキンゾクコウギョウ）は、2015年設立の長崎県諫早市貝津町2148番地2に所在する法人 ...」（https://companydata.tsujigawa.com/company2/4310005004291/・3回目）
+  - 「長崎県金属工業協同組合 事業内容 - kaizu.or.jp — 品質方針 「お客様第一」に徹し、法令、基準、規格及び要求事項を満足する製品を提供します お客様の満足度向上を図るために、安全第一及び5Sの徹底を行い生産性の継続的改善を図ります」（https://www.kaizu.or.jp/home/jigyo/index01.html・3回目）
+  - 「長崎県金属工業協同組合 組合概要-ごあいさつ — 長崎県金属工業協同組合の概要と挨拶を紹介しています。」（https://www.kaizu.or.jp/home/gaiyou/index01.html・3回目）
+  - 「長崎県金属工業協同組合 ｜ ながさき中央会広場 長崎県中小企業団体中...長崎県金属工業協同組合（長崎県諫早市） 概要 - 法人情報長崎金属工業センター協同組合の会社概要とプレスリリース長崎県金属工業協同組合（長崎県諫早市）｜電話 0957-26-1900・インボ...全国工場団地協同組合連合会 | 会員一覧 | 会員情報 — 長崎県金属工業協同組合 ... キャッチフレーズ 企業体として、パンフ営業により販路と受注に成果 互いの設備・技術力を共有することにより1社でできない総合物件の受注から紹介・敢旋を行う。 この受注情報の共有や共同受注の情報交換は、組合間LANで ... Oct 5, 2015 · 長崎県金属工業協同組合 （ナガサキケンキンゾクコウギョウ）は長崎県諫早市にある法人です。法人番号は4310005004291、住所は長崎県諫早市貝津町2148番地2です。業種（大分類）は「」（https://www.nagasaki-chuokai.or.jp/unioncase/sensin/sensin2003_1・3回目）
+  - 「長崎県金属工業協同組合（長崎県諫早市） 概要 - 法人情報 — Oct 5, 2015 · 長崎県金属工業協同組合 （ナガサキケンキンゾクコウギョウ）は長崎県諫早市にある法人です。法人番号は4310005004291、住所は長崎県諫早市貝津町2148番地2です。業種（大分類）は「複合サービス事業」に分類されます。この法人は2015年（平成27年）10月5日に法人番号が指定されました。」（https://data-link-plus.com/jp/corporation/4310005004291・3回目）
+  - 「長崎県金属工業協同組合（長崎県諫早市）｜電話 0957-26-1900・インボ... — 長崎県金属工業協同組合（法人番号4310005004291）は、長崎県諫早市貝津町2148番地2に本店を置く製造業の法人です。電話番号は0957-26-1900（ハローワークインターネットサービス（求人）の公開情報）。厚生年金の加入者11人。」（https://b2bportal.jp/4310005004291・3回目）
+- 創業年度：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 株主：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 従業員数：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 売上高：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 所在地：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 料金：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 連絡先：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 製造業の実績：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+- 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部22頁・検索15回）
+
 ## 長野ポンプ株式会社
 - 公式URL：https://www.naganopump.co.jp/（search:ddgs:bing:長野ポンプ）
 - 従業員数：70名（令和5年6月現在）（https://www.naganopump.co.jp/company/overview/・1回目）
@@ -250875,6 +253358,63 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 製造業の実績：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式6頁／PDF・画像0件／外部21頁・検索13回）
 
+## 関西ペイント株式会社
+- 公式URL：https://www.kp-marine.co.jp/（search:ddgs:yahoo:関西ペイント）
+- 創業年度：設立：2001年10月1日（https://www.kp-marine.co.jp/company/outline.html・1回目）
+- 所在地：〒108-0075 東京都港区港南2丁目16-2　太陽生命品川ビル9F 代表：TEL. 03-6758-2210 FAX.03-6758-2213 東京営業所：TEL. 03-6758-2212 FAX.050-3164-7120 (営業時間：午前8時30分〜午後5時　※土日祝を除く) ・ JR 品川駅 港南口から徒歩3分（https://www.kp-marine.co.jp/company/outline.html・1回目）
+- 連絡先：shinichi.ishida@kp-marine.co.jp（https://www.kp-marine.co.jp/news/pdf/20260401/20260401.pdf・2回目）
+- 採用・広告の製品：
+  - 「ビスに対する第三者認証である「Innovation Endorsement For Products ＆ Solutions」を取」（https://www.kp-marine.co.jp/news/pdf/20260401/20260401.pdf・2回目）
+  - 「Bowmans, "COMESA: Competition Commission partially prohibits AkzoNobel's acquisition of Kansai Plascon"（2023年9月）」（https://note.com/africanist/n/nf44d922b9904・3回目）
+  - 「Coatings World、Business Daily Africa、Uganda Business News、Enterprise Africa ほかの報道（2010〜2017年）」（https://note.com/africanist/n/nf44d922b9904・3回目）
+- 日本の担い手：
+  - 「We Bring the World,Happiness Through Paint.人も地球も「笑顔」にする塗料を、日本の世界のあらゆる場所へ」（https://www.kp-marine.co.jp/・1回目）
+  - 「「Paint ソムリエ - QUANTUM PASS」が日本海事協会のInnovation Endorsement」（https://www.kp-marine.co.jp/・1回目）
+  - 「4月22日（水）～24日（金）SEA JAPAN 2026に出展します」（https://www.kp-marine.co.jp/・1回目）
+  - 「「Paint ソムリエ - QUANTUM PASS」が日本海事協会のInnovation Endorsement認証を取得しました」（https://www.kp-marine.co.jp/・1回目）
+  - 「会社概要｜会社情報｜関西ペイントマリン株式会社」（https://www.kp-marine.co.jp/company/outline.html・1回目）
+  - 「関西ペイントマリン株式会社（Kansai Paint Marine Co.,Ltd.)」（https://www.kp-marine.co.jp/company/outline.html・1回目）
+  - 「東京都港区港南2丁目16-2 太陽生命品川ビル9F」（https://www.kp-marine.co.jp/company/outline.html・1回目）
+  - 「事業拠点｜会社情報｜関西ペイントマリン株式会社」（https://www.kp-marine.co.jp/company/network.html・1回目）
+  - 「東京都港区港南2丁目16-2 太陽生命品川ビル9F」（https://www.kp-marine.co.jp/company/network.html・1回目）
+  - 「沿革｜会社情報｜関西ペイントマリン株式会社」（https://www.kp-marine.co.jp/company/history.html・1回目）
+  - 「当社は2001年10月、関西ペイントの船舶塗料事業とBASFコーティングスジャパン（旧 日本油脂BASFコーティングス）の合弁会社としてスタートしました」（https://www.kp-marine.co.jp/company/history.html・1回目）
+  - 「また、2002年4月に世界的にネットワークをもつ、ノルウェーの船舶塗料メーカー、ヨートン社との提携契約（SeaStar Alliance）を締結し、国際的な製品供給体制を整え、2007年4月1日、関西ペイント100%資本の会社に移行、そして2017年1月1日に社名を関西ペイントマリン株式会社に変更しました」（https://www.kp-marine.co.jp/company/history.html・1回目）
+- 規模・親会社：
+  - 「関西ペイントグループとは、関西ペイント株式会社、その子会社及び関西ペイント株式会社が実質的に経営責任を有するその他の関連会社をいいます」（https://www.kp-marine.co.jp/company/jouhoukannri.html・1回目）
+  - 「を取得したシステムであること」、「グループ子会社への横展開がしやすいこと」、「クラウド環境で構築できること」です」（https://www.dentsusoken.com/case_report/case/2021kansaipaint.html・3回目）
+  - 「2019年12月、本社と国内子会社2社への経費精算システム導入プロジェクトがスタートします」（https://www.dentsusoken.com/case_report/case/2021kansaipaint.html・3回目）
+  - 「連結の範囲の変更を伴う子会社株式の取得による支出」（https://the-shashi.com/tse/4613/financials/summary/・3回目）
+  - 「連結の範囲の変更を伴わない子会社株式の取得による支出」（https://the-shashi.com/tse/4613/financials/summary/・3回目）
+  - 「2026年７月29日開催の取締役会において、本件株式取得によりPolisan Kansai Boya Sanayi ve Ticaret A.Ş.を連結子会社化することを決議いたしました」（https://the-shashi.com/tse/4613/financials/summary/・3回目）
+  - 「さらに上場来のチャートを開くと、この会社の株価が何年も同じ天井にぶつかっていることが分かります」（https://note.com/umaki11/n/nd7fcfa388c8c・3回目）
+  - 「上場来の騰落率はプラス1,103.78%で、2000年ごろの200円台から2015年にかけて10倍以上に上がりました」（https://note.com/umaki11/n/nd7fcfa388c8c・3回目）
+  - 「トルコで建築用塗料2位のPolisan Kansai Boya、略してPKBの残り50%を、共同出資相手である現地の創業家系の持株会社から買い取って完全子会社にするという決定です」（https://note.com/umaki11/n/nd7fcfa388c8c・3回目）
+  - 「インドの事業を担っているのは、ボンベイ証券取引所に1968年から上場しているカンサイ・ネロラック・ペインツです」（https://note.com/umaki11/n/nd7fcfa388c8c・3回目）
+  - 「いま残っている上場株の政策保有は14銘柄、113億9,100万円まで減っています」（https://note.com/umaki11/n/nd7fcfa388c8c・3回目）
+  - 「2022年6月：アフリカ2子会社をアクゾ・ノーベルへ4億5,000万ドルで売却すると発表」（https://note.com/africanist/n/nf44d922b9904・3回目）
+- 連絡先：
+  - 「E-mail : shinichi.ishida@kp-marine.co.jp」（https://www.kp-marine.co.jp/news/pdf/20260401/20260401.pdf・2回目）
+- 検索結果の抜粋：
+  - 「関西ペイント - Wikipedia — 前身 である 関西ペイント工業所 が、 玉水弘 により 1917年 に 尼崎市 神崎で創業。玉水は 東京帝国大学 応用化学科 卒の技術者で、先発メーカーであった 日本ペイント や 東亜ペイント の取締役・技師長を経て独立。従業員30人余で顔料・塗料の製造販売をはじめた。化学プラントおよび研究 ...」（https://ja.wikipedia.org/wiki/関西ペイント・3回目）
+  - 「総合塗料メーカー 関西ペイント株式会社 — Nov 25, 2026 · 総合塗料メーカー関西ペイントの企業サイトです。建築用・自動車用塗料をはじめ、環境に配慮した製品や社会貢献に関する情報、IR情報、採用情報などをご紹介します。」（https://www.kansai.co.jp/・3回目）
+  - 「沿革 | 会社情報 | 関西ペイント株式会社 - Kansai — 「沿革」についてご紹介している関西ペイントの企業情報ページです。」（https://www.kansai.co.jp/company/enkaku.html・3回目）
+  - 「関西ペイントの設立 │ 個社でみる歴史 │ 双日歴史館 — 関西ペイントは、尼崎市神崎の大阪繊維工業（現・ダイセル）の隣接地に工場を建設することになった。 非油性塗料で速乾性のあるラッカーの開発に注力した同社は、大正15 (1926)年、業界で初めて国産化を実現した。」（https://www.sojitz.com/history/jp/company/company_post_32.html・3回目）
+  - 「関西ペイントの挑戦に見る、DX成功の鍵となるボトムアップ型アプロー... — Dec 5, 2025 · グローバルに事業を展開する塗料メーカー、関西ペイント。IBMと戦略的パートナーシップを締結し、同社のDXを進めています。プロジェクトを牽引する業績改善分科会は、現場の意見を吸い上げて解決に導くボトムアップ型アプローチを採用。その分科会の活動とIBMとの共創について聞きました。」（https://www.ibm.com/jp-ja/think/insights/kansaipaint-dx-2022・3回目）
+  - 「関西ペイント - kansai.co.jp — 関西ペイントの企業サイトです。建築用、自動車用分野をはじめ各種塗料などの製品情報、会社情報、IR情報、CSR情報、研究・開発情報、採用情報などをご紹介します。」（https://www.kansai.co.jp/%posttype%/1/・3回目）
+  - 「関西ペイントマリン株式会社 — 2026/04/01 4月22日（水）～24日（金）SEA JAPAN 2026に出展します 2025/07/04 夏季休業のお知らせ（物流・出荷体制について） 2025/07/04 夏季休業中のホームページお問合せについて 2025/06/16 代表取締役の異動に関するお知らせ 2025/05/12 弊社 大阪営業所移転のお知らせ ...」（https://www.kp-marine.co.jp/・3回目）
+  - 「関西ペイント株式会社 Ci*X Expenseで経費精算にかかる工数を7割削減 ... — Ci*X Expense の細部にまでこだわった高い操作性とマニュアルレスで使えるユーザーインターフェースによって、経費精算業務にかかる工数を7割削減できました 関西ペイント株式会社 経営推進本部 経営管理部課長 谷明子氏」（https://www.dentsusoken.com/case_report/case/2021kansaipaint.html・3回目）
+  - 「【関西ペイント事例】製造業のDXをMAJOR FLOWが強力にアシスト — 関西ペイント株式会社 【関西ペイント事例】製造業のDXをMAJOR FLOWが強力にアシスト 現場と本社をつなぐ稟議書の電子化を実現。「絶対無理」とまで言われた紙文化から、デジタルシフトを成功させたサクセスストーリーを紹介する。」（https://kn.itmedia.co.jp/coresys/wflow/case/88914/・3回目）
+  - 「塗料の研究 | 研究開発 | 関西ペイント株式会社 — 塗料の研究 133号（1999年10月発行） 塗料の研究 132号（1999年4月発行） 塗料の研究 131号（1998年10月発行） 塗料の研究 130号（1998年4月発行） 関西ペイントTOP 研究開発 塗料の研究 お問い合わせ 関西ペイントの各種お問い合わせ窓口をご案内します。 お問い合わせ」（https://www.kansai.co.jp/rd/paint-study/・3回目）
+  - 「顧客のために社員が団結できるプラットフォームを｜関西ペイントがSal... — Dec 5, 2025 · IBMとの戦略的パートナーシップの下、全社的にDXを推進する関西ペイント。同社の工業塗料事業本部では、全国の営業や渉外技術などの組織が団結し、顧客との信頼関係をより強固にするための共通CRM基盤としてSalesforceの導入を進めています。既存業務の徹底した洗い出しと可視化から始まった ...」（https://www.ibm.com/jp-ja/think/insights/kansaipaint-salesforce-2022・3回目）
+  - 「業績ハイライト | 株主・投資家情報 | 関西ペイント株式会社 — 「業績ハイライト」についてご紹介している関西ペイントの企業情報ページです。」（https://www.kansai.co.jp/ir/financial/・3回目）
+- 株主：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部37頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部37頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部37頁・検索13回）
+- 料金：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部37頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部37頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式9頁／PDF・画像1件／外部37頁・検索13回）
+
 ## 香港商永湖複合材料有限公司
 - 公式URL：特定できず（not_found）
 - 検索結果の抜粋：
@@ -250900,6 +253440,42 @@ YOTSUYA TOWER 7F（https://prtimes.jp/main/html/rd/p/000000121.000050833.html・
 - 再販・ホワイトラベル：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）
 - 日本の担い手：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）
 - 規模・親会社：記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索15回）
+
+## 高雄工業株式会社
+- 公式URL：https://www.takao-net.co.jp/（search:ddgs:bing:高雄工業）
+- 所在地：愛知県 弥富市 楠 3-13-2 アイチケン ヤトミシ クスノキ 3-13-2（https://catr.jp/companies/31697/98047・3回目）
+- 採用・広告の製品：
+  - 「Be Proactive,」（https://www.takao-net.co.jp/・1回目）
+- 日本の担い手：
+  - 「キャリアパス | 採用情報 | 高雄工業株式会社」（https://www.takao-net.co.jp/saiyou/careerstep/・1回目）
+  - 「日本と異なる文化であることが良いこともあり、悪いこともあると学ぶことが多い赴任生活でした」（https://www.takao-net.co.jp/saiyou/careerstep/・1回目）
+  - 「日本へ帰任となり、国内最大の岡山事業所で生産技術課の管理職を任せられ、部下の育成や工場設備計画などを経験しました」（https://www.takao-net.co.jp/saiyou/careerstep/・1回目）
+  - 「高雄工業株式会社の会社情報 | 官報決算データベース」（https://catr.jp/companies/31697/98047・3回目）
+  - 「高雄工業株式会社の本店又は主たる事務所の所在地の変更情報」（https://catr.jp/companies/31697/98047・3回目）
+  - 「東京都 (158927)」（https://catr.jp/companies/31697/98047・3回目）
+- 連絡先：
+  - 「各企業宛てのご連絡を当サイト宛てにいただくケースが多くありますが、info@catr.jp は各企業の連絡先ではございません」（https://catr.jp/companies/31697/98047・3回目）
+- 検索結果の抜粋：
+  - 「高雄工業株式会社 — 未来をつくる上で無限大の可能性を秘めている「開発力、生産技術力、チャレンジする力」は高雄工業の強みです。 枠にとらわれない「新しいものづくり」を私たちは事業として掲げています。」（https://www.takao-net.co.jp/・3回目）
+  - 「会社情報 - 高雄工業株式会社強強合作 光陽攜手豐田通商進軍日本 - TBK鐵駒誌台灣電動機車騎進日本外送圈，光陽結盟TOYOTA通商預計 2027 年正式上...高雄市、高雄に投資する日系企業8社を表彰 : Taiwan Today光陽結盟豐田通商拓展日本市場，瞄準電動機車外送物流商機 — 高雄工業グループは、『ものづくりの生産改革への取り組みは、社員一人一人が自由な発想、柔軟性、スピードを持って、ニーズへのきめ細かい対応で全社一丸となり取り組んでまいります。 』を長年テーマにしてきました。 Nov 19, 2026 · 強強合作 光陽攜手豐田通商進軍日本 光陽工業（KYMCO）今（19）日在高雄總部，與日本綜合商社豐田通商簽署日本電動二輪車代理合約。 豐田通商移動事業本部營運長大塚慎一郎率團來台，與光陽集團董事長柯俊斌共同出席簽約儀式。 Nov 19, 2026 · 台灣機車大廠光陽工」（https://www.takao-net.co.jp/corporate/・3回目）
+  - 「高雄工業株式会社 — Corporate philosophy NEXT 50 “次代をつかみ、自ら行動” 高雄工業は先端技術と適応力で 「新しいものづくり」を創造します。 会社情報へ」（https://www.takao-net.co.jp/・3回目）
+  - 「高雄工業株式会社 — 「技術力」で世界を変える。 高雄工業は総合機械部品メーカーとして、創業以来、高い技術力で世界から厚い信頼をいただいています。 世界で活躍する高雄工業で、自身の思い描く未来にむかって挑戦し、共に成長してみませんか？」（http://www.takao-net.co.jp/・3回目）
+  - 「事業所紹介 | 会社情報 | 高雄工業株式会社 — 高雄工業の事業所についてご紹介します。」（https://www.takao-net.co.jp/corporate/facrtory/・3回目）
+  - 「会社情報 | 高雄工業株式会社 — 高雄工業グループは、『ものづくりの生産改革への取り組みは、社員一人一人が自由な発想、柔軟性、スピードを持って、ニーズへのきめ細かい対応で全社一丸となり取り組んでまいります。 』を長年テーマにしてきました。」（https://ctc-230148001673.kir.jp/corporate/・3回目）
+  - 「高雄工業の強み | 高雄工業株式会社 — その中で高雄工業の強みである精密な技術力は不具合品をおさえ品質の良い製品を造り出す生産力を持ち、ハブベアリング生産量が世界No.1 ※ となりました。 製品および企業へ高い信頼をいただいていることを誇りに思い、さらなる成長をし続けます。」（https://ctc-230148001673.kir.jp/business/・3回目）
+  - 「高雄工業株式会社 | きら☆おか ～きらり輝く☆「おかやま企業情報丸わ... — 高雄工業は、材料から機械加工、熱処理及び研磨工程を行っており、最終の組立（一部）までの製作工程を一貫して行っています。 より良い製品を生み出すために必要な知識と経験を、会社設立当初から現在まで引き継ぎながら、さらに昇華させてきました。」（https://www.kirari-okayama.jp/search/detail.php?no=885・3回目）
+  - 「高雄工業50周年記念対談 モノづくりを変えるイノベーション～3Dプリン... — Oct 30, 2024 · 技術で世界を変える―。自動車向け駆動部品の製造で発展を遂げた高雄工業（愛知県弥富市、下村豊社長）は、創業以来50年にわたり培ってきた経験と技術力を生かし、新たな挑戦の一歩を踏み出した。関連会社のティー...」（https://newswitch.jp/p/43344・3回目）
+  - 「高雄工業株式会社の会社情報 | 官報決算データベース — Jul 6, 2026 · 高雄工業株式会社の会社情報を掲載しています。社会保険被保険者数は642人です。所在地は愛知県弥富市楠3丁目13番地2です。」（https://catr.jp/companies/31697/98047・3回目）
+  - 「高雄工業株式会社の企業情報・財務データ | FUMA（フーマ） — 高雄工業株式会社｜1974年設立｜製造業企業｜売上高19.3億円｜愛知地域TOP1000以内｜従業員965人｜本社愛知県弥富市楠3丁目13番地2｜企業情報・財務データ・ランキングを無料公開中」（https://www.fumadata.com/search/detail/1578376・3回目）
+  - 「会社情報 - 高雄工業株式会社高雄工業 「企業分析」 OpenWork高雄工業株式会社 の企業情報 | バフェット・コード高雄工業株式会社高雄工業の企業概要・売上・業績など｜Yahoo!しごとカタログ — 先端技術と適応力で 「新しいものづくり」を創造する 1974年の創業以来、旋削加工、研磨加工、熱処理加工、組立工程を行う一貫加工を中心とした金属加工メーカーとして、自動車部品、産業用機械部品、精密機械部品などを生産し、グローバル展開して着実に成長してまいりました。 技術 ... 高雄工業株式会社の「企業データ」と「社員クチコミ」を分析。OpenWorkでは、就職・転職前に採用企業「高雄工業」をリサーチするために企業の売上高、平均給与等の業績データと在籍社員による会社評価スコアを分析しています。 高雄工業株式会社は、自動車部品を中心に等速ジョイント、ハブベアリング、中間軸、鉄道車両部品や精」（https://www.takao-net.co.jp/corporate/・3回目）
+- 創業年度：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
+- 株主：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
+- 従業員数：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
+- 売上高：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
+- 料金：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
+- 製造業の実績：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
+- 再販・ホワイトラベル：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
+- 規模・親会社：記載なし（3回確認済み：公式2頁／PDF・画像0件／外部20頁・検索13回）
 
 ## 龍捷工業股份有限公司
 - 公式URL：特定できず（not_found）
