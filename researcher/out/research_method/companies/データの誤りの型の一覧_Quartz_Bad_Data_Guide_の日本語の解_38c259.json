@@ -8,22 +8,8 @@
  ],
  "context": "手法・報道",
  "kind": "market",
- "researched_at": "2026-12-02T14:49:47.274666+00:00",
+ "researched_at": "2026-12-04T19:36:56.911867+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "Examples and discussion points in statistics or spreadsheet based programming classes – or more widely any discipline that uses data to reach conslusions. (eg: science, politics or journalism).",
-    "url": "https://www.merlot.org/merlot/viewCompositeReview.htm?id=1377813",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "The material could be used directly by researchers. As a teaching tool it could be used to provide examples or initiate discussion in statistics, programming or more broadly science or journalism classes. It can also be used by students to write up a critique of any literature that uses statistics to back pu their point.",
-    "url": "https://www.merlot.org/merlot/viewCompositeReview.htm?id=1377813",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   }
-  ],
   "失敗・落とし穴": [
    {
     "quote": "Teaching and learning about common data pitfalls",
@@ -53,11 +39,30 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "実例": [
+   {
+    "quote": "Examples and discussion points in statistics or spreadsheet based programming classes – or more widely any discipline that uses data to reach conslusions. (eg: science, politics or journalism).",
+    "url": "https://www.merlot.org/merlot/viewCompositeReview.htm?id=1377813",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "The material could be used directly by researchers. As a teaching tool it could be used to provide examples or initiate discussion in statistics, programming or more broadly science or journalism classes. It can also be used by students to write up a critique of any literature that uses statistics to back pu their point.",
+    "url": "https://www.merlot.org/merlot/viewCompositeReview.htm?id=1377813",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://note.com/zono_data/n/n0129b271586a",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/tatsuya_sabato/n/n1201982e8d66?hl=en",
     "status": "ok",
@@ -69,53 +74,18 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/zzooii/n/n87be4c73656b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/zealcorp/n/nb3aa0e125d13",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/hirokimiyano/n/nfe47827fa9eb",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kaigian/n/n36d96f7a778d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kyuri_mc/n/nf373eb3c61e4",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yamnor/n/nde66a1f1eca3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/data",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shimonoda/n/nd49d692f55c8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E3%83%93%E3%83%83%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://globis.jp/article/dic_bf23duva1/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://datapreparation.jp/non-structural_data/%E9%9D%9E%E6%A7%8B%E9%80%A0%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A3%E3%81%A6/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://webtan.impress.co.jp/e/2022/09/15/43253",
-    "status": "http_403",
     "method": "http"
    },
    {
@@ -129,22 +99,62 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/mkmkipy/n/nd77e937da8d6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techblog.insightedge.jp/entry/eda-checklist",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://data-viz-lab.com/weather-data-cleansing-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://online.solize.com/blog/data-error",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.alteryx.com/ja/glossary/dirty-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ibm.com/jp-ja/think/topics/dirty-data",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://help.tableau.com/current/pro/desktop/ja-jp/datafields_typesandroles_datatypes.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pro.arcgis.com/ja/pro-app/3.6/help/data/imagery/mosaic-dataset-properties.htm",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://doc.esri.com/ja/arcgis-pro/latest/help/data/imagery/mosaic-dataset-properties.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.integrate.io/jp/blog/how-to-make-bad-data-healthier-ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://metricgate.com/blogs/ja/common-mistakes-in-data-visualization/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.marubun.co.jp/technicalsquare/42559/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.ipa.go.jp/digital/data/jod03a000000a82y-att/data-utilization-and-data-spaces-guidebook.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://data-viz-lab.com/data-dirty",
     "status": "ok",
     "method": "http"
    },
@@ -159,7 +169,7 @@
     "method": "http"
    },
    {
-    "url": "https://svi.nl/Difficulties-Reading-Metadata-Japanese",
+    "url": "https://www.marubun.co.jp/technicalsquare/42559/",
     "status": "ok",
     "method": "http"
    },
@@ -169,24 +179,19 @@
     "method": "http"
    },
    {
+    "url": "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
     "url": "https://flowingdata.com/2015/12/11/guide-for-dealing-with-bad-data/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://handsondataviz.org/bad-data.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.reddit.com/r/dataengineering/comments/16sqakc/how_to_handle_bad_data_quality/",
+    "url": "https://www.reddit.com/r/statistics/comments/5xbubv/the_quartz_guide_to_bad_data_github/",
     "status": "robots_disallowed",
     "method": ""
-   },
-   {
-    "url": "https://www.ibm.com/think/topics/bad-data",
-    "status": "ok",
-    "method": "http"
    },
    {
     "url": "https://onlinejournalismblog.com/2023/04/18/what-is-dirty-data-and-how-do-i-clean-it-a-great-big-guide-for-data-journalists/",
@@ -194,7 +199,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "url": "https://source.opennews.org/articles/totally-incomplete-guide-finding-and-publishing-da/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sites.google.com/view/mj-basic-data-academy/data-state-of-mind/avoiding-pitfalls",
     "status": "ok",
     "method": "http"
    }
@@ -204,164 +214,198 @@
   {
    "query": "データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ） site:note.com",
    "results": [
+    "https://note.com/zono_data/n/n0129b271586a",
     "https://note.com/tatsuya_sabato/n/n1201982e8d66?hl=en",
     "https://note.com/zephel01/n/nc6036585cef3",
-    "https://note.com/hirokimiyano/n/nfe47827fa9eb",
-    "https://note.com/kaigian/n/n36d96f7a778d",
-    "https://note.com/kyuri_mc/n/nf373eb3c61e4",
-    "https://note.com/yamnor/n/nde66a1f1eca3",
-    "https://note.com/zephel01/n/nbc8263123c13",
+    "https://note.com/zzooii/n/n87be4c73656b",
     "https://note.com/zealcorp/n/nb3aa0e125d13",
-    "https://note.com/humble_bobcat51/n/n0e7e702c73c6",
-    "https://note.com/atnote/n/n576270f7c411"
+    "https://note.com/hirokimiyano/n/nfe47827fa9eb",
+    "https://note.com/atnote/n/n576270f7c411",
+    "https://note.com/yamnor/n/nde66a1f1eca3",
+    "https://note.com/kyuri_mc/n/nf373eb3c61e4",
+    "https://note.com/zephel01/n/nbc8263123c13"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 17
   },
   {
    "query": "データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ） note",
    "results": [
-    "https://www.youtube.com/watch?v=EiysY_0ZFmw",
-    "https://data-viz-lab.com/data",
-    "https://note.com/shimonoda/n/nd49d692f55c8",
-    "https://note.com/tag/%E3%83%93%E3%83%83%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF",
-    "https://globis.jp/article/dic_bf23duva1/",
-    "https://datapreparation.jp/non-structural_data/%E9%9D%9E%E6%A7%8B%E9%80%A0%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A3%E3%81%A6/",
-    "https://webtan.impress.co.jp/e/2022/09/15/43253",
-    "https://note.com/daigo_miyoshi/n/n78e0ef647e6a",
-    "https://www.jst.go.jp/moonshot/sympo/20240327/pdf/04_fujii.pdf"
+    "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
+    "https://github.com/Quartz/bad-data-guide",
+    "https://note.com/mkmkipy/n/nd77e937da8d6",
+    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://techblog.insightedge.jp/entry/eda-checklist",
+    "https://data-viz-lab.com/weather-data-cleansing-2",
+    "https://note.com/autumn522aki/n/nf068451f0afc",
+    "https://iret.media/204852",
+    "https://help.salesforce.com/s/articleView?id=platform.notes_on_changing_custom_field_types.htm&language=ja&type=5",
+    "https://www.amazon.co.jp/バッドデータハンドブック-―データにまつわる問題への19の処方箋-Q-Ethan-McCallum/dp/4873116406"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ） やり方",
    "results": [
-    "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "https://github.com/Quartz/bad-data-guide",
-    "https://metricgate.com/blogs/ja/common-mistakes-in-data-visualization/",
-    "https://www.marubun.co.jp/technicalsquare/42559/",
-    "https://www.ipa.go.jp/digital/data/jod03a000000a82y-att/data-utilization-and-data-spaces-guidebook.pdf",
-    "https://data-viz-lab.com/data-dirty",
-    "https://sukyojuku.com/joho1-data-seikei/",
-    "https://uribo.github.io/practical-ds/03/handling-missing-data.html",
-    "https://itpfdoc.hitachi.co.jp/manuals/3000/3000635543/U3550208.HTM"
+    "https://online.solize.com/blog/data-error",
+    "https://www.alteryx.com/ja/glossary/dirty-data",
+    "https://www.ibm.com/jp-ja/think/topics/dirty-data",
+    "https://help.tableau.com/current/pro/desktop/ja-jp/datafields_typesandroles_datatypes.htm",
+    "https://pro.arcgis.com/ja/pro-app/3.6/help/data/imagery/mosaic-dataset-properties.htm",
+    "https://doc.esri.com/ja/arcgis-pro/latest/help/data/imagery/mosaic-dataset-properties.html",
+    "https://help.autodesk.com/view/NINCAD/2027/JPN/?guid=GUID-7E813C63-38F4-44BA-9D85-F4D94EAB709A",
+    "https://notdesignschool.jp/story/print-data-submission",
+    "https://www.gcclabo.com/view/page/3d-data-guide",
+    "https://www.amazon.co.jp/バッドデータハンドブック-―データにまつわる問題への19の処方箋-Q-Ethan-McCallum/dp/4873116406"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ） 事例",
    "results": [
     "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "https://github.com/Quartz/bad-data-guide",
     "https://www.youtube.com/watch?v=EiysY_0ZFmw",
+    "https://www.integrate.io/jp/blog/how-to-make-bad-data-healthier-ja/",
+    "https://github.com/Quartz/bad-data-guide",
     "https://metricgate.com/blogs/ja/common-mistakes-in-data-visualization/",
     "https://data-viz-lab.com/specific-examples-of-data-cleansing",
     "https://sukyojuku.com/joho1-data-seikei/",
     "https://www.marubun.co.jp/technicalsquare/42559/",
-    "https://svi.nl/Difficulties-Reading-Metadata-Japanese",
-    "https://jp.weforum.org/stories/emerging-technologies/quantum-computers-errors-technology"
+    "https://jp.weforum.org/stories/emerging-technologies/quantum-computers-errors-technology",
+    "https://www.amazon.co.jp/バッドデータハンドブック-―データにまつわる問題への19の処方箋-Q-Ethan-McCallum/dp/4873116406"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "Quartz bad data guide problems in real-world data journalism",
    "results": [
     "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
     "https://github.com/Quartz/bad-data-guide",
+    "https://data.journalism.columbia.edu/content/quartz-guide-bad-data",
     "https://flowingdata.com/2015/12/11/guide-for-dealing-with-bad-data/",
-    "https://handsondataviz.org/bad-data.html",
-    "https://www.reddit.com/r/dataengineering/comments/16sqakc/how_to_handle_bad_data_quality/",
-    "https://www.ibm.com/think/topics/bad-data",
+    "https://www.reddit.com/r/statistics/comments/5xbubv/the_quartz_guide_to_bad_data_github/",
     "https://onlinejournalismblog.com/2023/04/18/what-is-dirty-data-and-how-do-i-clean-it-a-great-big-guide-for-data-journalists/",
-    "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php/",
-    "https://www.alation.com/blog/bad-data/"
+    "https://source.opennews.org/articles/totally-incomplete-guide-finding-and-publishing-da/",
+    "https://sites.google.com/view/mj-basic-data-academy/data-state-of-mind/avoiding-pitfalls",
+    "https://uplopen.com/books/1637/files/5a02e8e1-02d2-4e5b-9661-2b85afdc38a9.pdf",
+    "https://qz.com/572338/the-quartz-guide-to-bad-data"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 14
   },
   {
    "query": "site:note.com データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ）",
    "results": [
+    "https://note.com/zono_data/n/n0129b271586a",
+    "https://note.com/zzooii/n/n87be4c73656b",
     "https://note.com/sute_aca/n/n7b9fe27ae4b2",
-    "https://note.com/quad_r_angle/n/naa24edde052a",
-    "https://note.com/rich_hyssop406/n/na9545719f33f",
-    "https://note.com/natty_parrot5639/n/ne724b4870a53",
-    "https://note.com/kokemori_trip/n/n3bd26bd0cd1f",
     "https://note.com/muse_secretary/n/n85334a961882",
-    "https://note.com/saimofusaimo285/n/n2ee59bfe1406",
-    "https://note.com/disclosure/n/n934cb9c263ce",
-    "https://note.com/ryoseiarabic/n/n4c0e610acf08"
+    "https://note.com/igaguri_megane/n/n6992066c888e",
+    "https://note.com/akatsuka_loveu/n/n157598f4a384",
+    "https://note.com/zono_data/n/n832fe2a670ec",
+    "https://note.com/gunboy_ai/n/na6ebb0be0d63",
+    "https://note.com/dapper_lotus3934/n/nb852c560c274",
+    "https://note.com/rika0081/n/n461b26989f56"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 11
   },
   {
    "query": "site:x.com データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ）",
    "results": [
     "https://x.com/harisuke_ai/status/2107042434203124129",
     "https://x.com/MakeAI_CEO/status/2080876212239409212",
+    "https://x.com/KagawaTomo/status/2127886069073051878",
     "https://x.com/KagawaTomo/article/2112667220111401391",
-    "https://x.com/esumii",
     "https://x.com/AIS334407192675",
     "https://x.com/kaztada1203",
     "https://x.com/KagawaTomo/article/2096877985743896782?lang=ar",
     "https://x.com/KYonebayashi",
-    "https://x.com/iidatetsunari/status/2095768343340855372"
+    "https://x.com/iidatetsunari/status/2095768343340855372",
+    "https://x.com/TMS_Japan/status/2051920741197844870"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "site:linkedin.com データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.linkedin.com/posts/mark-farrington_github-quartzbad-data-guide-an-exhaustive-activity-6430474539934765056-yEiY",
+    "https://www.linkedin.com/posts/samer-hayel-36ba68a7_github-quartzbad-data-guide-an-exhaustive-activity-7315609297445359616-fdfX",
+    "https://uk.linkedin.com/company/quartz-data-services-ltd",
+    "https://jp.linkedin.com/pulse/beginners-guide-data-cleaning-zafar-iqbal?tl=ja",
+    "https://jp.linkedin.com/pulse/ultimate-guide-spotting-data-errors-fixing-them-fast-cassamo-jwnpf?tl=ja",
+    "https://jp.linkedin.com/pulse/understanding-root-causes-bad-data-quality-deep-dive-part-abdulhak-11plf?tl=ja",
+    "https://jp.linkedin.com/pulse/what-consequences-bad-data-quality-dextai-ei6xf?tl=ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/GlobalDevelopmentUCPH/posts/2327377167273249/",
+    "https://www.facebook.com/watch/?v=729431319881804",
+    "https://www.facebook.com/opensourceagenda/posts/bad-data-guide-open-source-project/405193144670654/",
+    "https://www.facebook.com/CMCCanada1/posts/a-guide-to-dealing-with-bad-data-httpsgithubcomquartzbad-data-guide-bigdata/721635164634451/",
+    "https://www.facebook.com/groups/3700096413343137/",
+    "https://www.facebook.com/datastars.co/posts/a-comprehensive-list-of-problems-and-techniques-for-data-cleaning-by-quartz-http/1854607891437956/",
+    "https://www.facebook.com/openingsource/posts/開源日報-今日推薦開源項目解決數據問題-bad-data-guide今日推薦英文原文the-3-capacities-of-a-good-manager原文鏈接/1082299382160686/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ） note 社長",
    "results": [
-    "https://gijn.org/stories/the-quartz-guide-to-bad-data/",
-    "https://github.com/Quartz/bad-data-guide",
-    "https://www.ibm.com/jp-ja/think/topics/dirty-data",
-    "https://note.com/mkmkipy/n/nd77e937da8d6",
-    "https://help.tableau.com/current/pro/desktop/ja-jp/datafields_typesandroles_datatypes.htm",
-    "https://techblog.insightedge.jp/entry/eda-checklist",
-    "https://note.com/autumn522aki/n/nf068451f0afc",
-    "https://iret.media/204852",
-    "https://data-viz-lab.com/weather-data-cleansing-2"
+    "https://www.youtube.com/watch?v=EiysY_0ZFmw",
+    "https://data-viz-lab.com/data",
+    "https://note.com/shimonoda/n/nd49d692f55c8",
+    "https://jp.weforum.org/stories/emerging-technologies/quantum-computers-errors-technology",
+    "https://note.com/tag/%E3%83%93%E3%83%83%E3%82%B0%E3%83%87%E3%83%BC%E3%82%BF",
+    "https://www.gixo.jp/blog/4765/",
+    "https://globis.jp/article/dic_bf23duva1/",
+    "https://minato.sip21c.org/swtips/Rnewsarchives5.html",
+    "https://datapreparation.jp/non-structural_data/%E9%9D%9E%E6%A7%8B%E9%80%A0%E3%83%87%E3%83%BC%E3%82%BF%E3%81%A3%E3%81%A6/",
+    "https://www.amazon.co.jp/バッドデータハンドブック-―データにまつわる問題への19の処方箋-Q-Ethan-McCallum/dp/4873116406"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "データの誤りの型の一覧（Quartz Bad Data Guide の日本語の解説・知りえない量・手で編集されたデータ・作り方の見えないデータ） X 投稿",
    "results": [
-    "https://www.braze.com/docs/ja/user_guide/data/activation/custom_data/data_types",
     "https://www.alteryx.com/ja/glossary/dirty-data",
     "https://www.gs1jp.org/standard/gs1/pdf/DM_Guide_JPN.pdf",
     "https://www.ibm.com/jp-ja/think/topics/dirty-data",
@@ -369,38 +413,42 @@
     "https://metricgate.com/blogs/ja/censored-vs-truncated-vs-missing-data/",
     "https://pro.arcgis.com/ja/pro-app/3.6/help/data/imagery/mosaic-dataset-properties.htm",
     "https://developers.google.com/meridian/geox/data-validation-and-quality-checks?hl=ja",
-    "https://docs.aws.amazon.com/ja_jp/quick/latest/userguide/supported-data-types-and-values.html"
+    "https://docs.aws.amazon.com/ja_jp/quick/latest/userguide/supported-data-types-and-values.html",
+    "https://portal.nutanix.com/kb/19070?lang=ja-JP",
+    "https://www.amazon.co.jp/バッドデータハンドブック-―データにまつわる問題への19の処方箋-Q-Ethan-McCallum/dp/4873116406"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "Quartz bad data guide problems in real-world data journalism site:linkedin.com",
    "results": [
     "https://www.linkedin.com/in/youyouz",
+    "https://www.linkedin.com/posts/valiotti_some-data-problems-dont-start-with-bad-data-activity-7408038849177800704-0nEK",
+    "https://www.linkedin.com/posts/sumonigupta_10-common-data-problems-and-how-to-fix-them-activity-7518663829136846848-F0lr",
+    "https://www.linkedin.com/advice/3/what-most-common-data-journalism-pitfalls-avoid-skills-journalism-vmswc",
+    "https://www.linkedin.com/top-content/career/navigating-data-careers/career-growth-through-real-world-data-problems/",
     "https://www.linkedin.com/in/danhirschhorn",
-    "https://uk.linkedin.com/in/joannaskao",
-    "https://www.linkedin.com/in/seanmcminn",
     "https://www.linkedin.com/in/jonkeegan",
-    "https://www.linkedin.com/in/deenazaidi",
-    "https://www.linkedin.com/in/laura-bratton-626477b1",
-    "https://www.linkedin.com/pulse/data-migration-made-simple-step-by-step-guide-2025-quinnoxinc-w1yqc",
-    "https://www.linkedin.com/in/michael-thomas-4b01054a",
-    "https://www.linkedin.com/in/danieljkopf"
+    "https://www.linkedin.com/posts/pooja-jain-898253106_the-data-engineering-reality-check-nobody-activity-7394963697980514304-CM-j",
+    "https://www.linkedin.com/top-content/employee-experience/avoiding-common-professional-pitfalls/common-data-pitfalls-to-avoid/",
+    "https://www.linkedin.com/top-content/engineering/engineering-problem-solving-techniques/real-world-problem-solving-for-dbas/"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 16
   }
  ],
  "missing": {
-  "突き合わせ・推定": "記載なし（読んだ28頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ28頁・検索12回）"
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 6,
+ "runs": 7,
  "first_researched_at": "2026-11-08T10:06:06.737485+00:00"
 }

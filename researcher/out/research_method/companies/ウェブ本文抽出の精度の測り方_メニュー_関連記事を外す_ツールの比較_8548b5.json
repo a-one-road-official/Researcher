@@ -8,9 +8,15 @@
  ],
  "context": "抽出",
  "kind": "market",
- "researched_at": "2026-12-02T14:55:22.887791+00:00",
+ "researched_at": "2026-12-04T19:42:35.915326+00:00",
  "evidence": {
   "失敗・落とし穴": [
+   {
+    "quote": ") (i.e., as an intrinsic evaluation of models of language). A perplexity model indicates how well the data fit into the model distribution. If we assume that the model distribution is correct and unbiased, perplexity allows us to identify noisy data and outliers. In our case, we adopt perplexity as an indicator of potential boilerplate within a webpage.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "[3] under multilingual conditions. We first identified biases in exist-",
     "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
@@ -134,305 +140,121 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "実例": [
-   {
-    "quote": "extend this approach by reformulating the classification problem as a case of sequence labeling where all blocks are jointly tagged. They use conditional random fields to take advantage of correlations between the labels of neighboring content blocks. This method was the most successful in the CleanEval competition",
-    "url": "https://arxiv.org/html/1801.02607v3",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Collapsed DOM procedure example.",
-    "url": "https://arxiv.org/html/1801.02607v3",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "nodes) as the blocks of our sequence. A potential disadvantage of this approach is that a hyperlink in a text paragraph can receive a different label than its neighboring text. Under this scheme, an empirical evaluation of Web2Text shows no cases where parts of a textual paragraph are wrongly labeled as",
-    "url": "https://arxiv.org/html/1801.02607v3",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "We assign unary potentials to each text block to be labeled and pairwise potentials to each pair of neighboring text blocks. In our case, potentials are probabilities as explained below. The unary potentials",
-    "url": "https://arxiv.org/html/1801.02607v3",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "fashion. After all unique snippets are processed, we use dynamic programming to align the remaining splitted parts of the clean text with the corresponding splitted parts of the original Web page blocks. In the end, in the rare case that the content of a block is only partially matched with the cleaned text, we mark it as",
-    "url": "https://arxiv.org/html/1801.02607v3",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "this approach by reformulating the classiﬁcation problem as a case of sequence",
-    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "an empirical evaluation shows no cases where parts of a paragraph are wrongly",
-    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "combination thereof. Examples are the number of characters in the node, number",
-    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "examples use the following binary features:",
-    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "allow you to control which elements of the webpage are extracted. For example, you can select for",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "for Summarization (with Examples),\" Dev.to, 2023. Available: https://dev.to/aws-",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "summarization-with-examples-jjg.",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "https://example.com/page",
-    "url": "https://github.com/Murrough-Foley/web-content-extraction-benchmark",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "depend heavily on human expertise to craft these rules. Examples",
-    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "tag patterns, or word frequencies. For example, Boilerpipe [4]",
-    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "form part of the main content. For example, Readability employs",
-    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "[9] Karl Pearson. 1895. VII. Note on regression and inheritance in the case of two",
-    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "for key, example in ex_iterable:",
-    "url": "https://huggingface.co/datasets/murrough-foley/web-content-extraction-benchmark",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "\"https://example.com/page\"",
-    "url": "https://huggingface.co/datasets/murrough-foley/web-content-extraction-benchmark",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "最長の段落が151文字の文書でスイープした結果がこちらです",
-    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "どれも「ページには主となる散文が1つある」という前提で作られており、商品一覧、検索結果ページ、ダッシュボードはその前提を崩します",
-    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "リストだけの記事、短い段落、プロモーションの兄弟要素、ほぼ空のページ、そして「何も返さないほうがまし」なケースを含めます",
-    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "記事ではないページ――商品一覧、検索結果、ダッシュボード――も未対象です",
-    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "結果は 1 回の呼び出しで",
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "きれいな記事抽出の結果自体は、ローカルの制御されたフィクスチャから得たものです",
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "1 つは、私のテスト結果ではなくそのベンチマーク由来だということ",
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "空っぽか薄い結果が返ってきて、なぜかと首をかしげることになります",
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "カタログが 478 文字のフラットテキストとして返ってきたケースは、まさに",
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This taxonomy emerged empirically from analyzing extraction failures across a web crawl. For example,",
-    "url": "https://arxiv.org/pdf/2605.21097",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "seven page types with emphasis on structural variety within each type — for example, forum pages span",
-    "url": "https://arxiv.org/pdf/2605.21097",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "word bags (lowercased, splitting on non-alphanumeric characters), and precision, recall, and F1 are com-",
-    "url": "https://arxiv.org/pdf/2605.21097",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "listing: 6.6%) have fewer examples. Per-type results for these categories should be interpreted with sample",
-    "url": "https://arxiv.org/pdf/2605.21097",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "specific use case, an individual page’s extraction precision may not",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "deep neural networks. For example, Web2Text [32] uses a hidden",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "scarce. For example, Leonhardt et al . [24] used a dataset of only",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "most cases), Endrédy and Novák [11]’s GoldMiner algorithm learns",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "main—text, the prime example being the OSCAR corpus [2], which",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "71 cases in the same format. The pages were taken from the online",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of 115 test cases with raw HTML pages and cleaned versions with",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "dataset, we had to correct several cases of text duplication in the",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "truth files. There was also one such case in the CleanEval dataset,",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "correct all of these cases (and a browser-based extractor could tech-",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the JVM and the trained model, classification of a single example",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "was the case, we recorded a “vote” for this token. In the end, we",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "simple models may be a better way forward, instead. In any case,",
-    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "https://readability.readthedocs.io/_/downloads/en/latest/pdf/",
-    "url": "https://www.osti.gov/servlets/purl/2429881",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "using a Neural Sequence Labeling Model. https://arxiv.org/pdf/2004.14294",
-    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています",
-    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています",
-    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "Form Submission and Multi-Step Flows",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ". Unlike product scraping, one selector rarely does the job, because an article corpus spans many sites and templates. What follows covers the general-purpose tools, how their heuristics work, how to measure them, and when to write per-site rules instead.",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "tags at all. Good extractors combine signals and fall back to another method when the first yields too little.",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "text), and score every extractor against them. Token overlap is good enough to compare methods:",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "An unsupervised perplexity-based method for boilerplate removal | Natural Language Engineering | Cambridge Core",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "An unsupervised perplexity-based method for boilerplate...",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "An unsupervised perplexity-based method for boilerplate removal",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Our proposal also addresses efficiency issues by reducing execution times and storage requirements. As a non-supervised method, no specific training process is required and the resulting systems are lighter, computationally efficient, but still effective. This is intimately related to the current trend on Green AI solutions. Some authors (Duhart",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A novel unsupervised method for boilerplate removal based on Language Models and perplexity estimation is proposed.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", we explain our unsupervised method for boilerplate removal. Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") utilised the position of HTML tags in web pages to determine a series of heuristics for extracting the main content. However, this method is rather rigid and cannot handle web documents that follow new structural patterns.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Later, some research teams considered DOM trees and HTML pages divided into blocks and employed supervised learning methods to discern between useful and non-useful blocks. Bauer",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Most of these studies have shown the usefulness of their methods in tasks such as IR search, where pre-processing had been classically confined to simple strategies such as stemming or stopword removal (Kannan",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). In this study, we try to go one step further by evaluating the effectiveness and efficiency of our boilerplate removal method not only for a search task but also for document classification and cleaning tasks.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The main novelty of our study lies in the utilisation of perplexity as an indicator of well-formed text. Thus, our method can not only remove unnecessary scraped HTML blocks, but also malformed content. Instead of block segmentation, we propose a more general sentence segmentation technique. We build a Language Model and employ perplexity to estimate sentence likelihood (see Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ". In our method, perplexity is computed on all input sentences and those with",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ")). The first set was used to determine the only parameter that our method requires: the maximum admissible value of perplexity per sentence. This parameter selection was then validated with the second set of test queries. The results are reported in Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "is the precision at a cut-off n. The mean AP (MAP) for a set of queries is the mean of average precision scores for each query. It is a popular method to assess the effectiveness of a ranked set of results.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For the CleanEval shared task, the effectiveness metric measures the similarity between a cleaned version of the file (produced by a given cleaning algorithm, for example, our perplexity-based method) and the gold standard (produced from human annotators). To that end, the task considers",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Modern methods in natural language processing and information retrieval are heavily dependent on large collections of text. The World Wide Web is an inexhaustible source of content for such applications. However, a common problem is that Web pages include not only main content, but also ads, hyperlink lists, navigation, previews of other articles, banners,",
     "url": "https://arxiv.org/html/1801.02607v3",
@@ -982,6 +804,48 @@
   ],
   "突き合わせ・推定": [
    {
+    "quote": "The main novelty of our study lies in the utilisation of perplexity as an indicator of well-formed text. Thus, our method can not only remove unnecessary scraped HTML blocks, but also malformed content. Instead of block segmentation, we propose a more general sentence segmentation technique. We build a Language Model and employ perplexity to estimate sentence likelihood (see Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") also employed perplexity scoring as an evaluation measure to estimate the quality of their entity extraction model. Solorio",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", estimated on a large corpus, the",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "In this study, we also aim at improving computational efficiency, and, thus, we report here some time measures, storage improvements and an estimate of carbon savings (Lacoste",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", we show the estimated carbon emissions for our system. Carbon emission were estimated following the methodology presented in Lacoste",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). We first calculated the equivalent CPU-hours required for the computation in each step and then derived the estimated carbon emissions with the following relation:",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). We estimate that our method could reduce in average 5.58kg of CO",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
     "quote": "ただし、この研究では多言語抽出を検証していません",
     "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
     "pass": 3,
@@ -1065,129 +929,483 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
+  ],
+  "実例": [
+   {
+    "quote": "The examples run against a saved test page,",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "url=\"https://news.example.com/travel/night-trains\",",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "drops known junk first, for example",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "\"news.example.com\": {\"body\": \"main article\", \"drop\": [\".ad-slot\", \"aside.related\", \"p.byline\"]},",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Seminal approaches to boilerplate removal were rule-based. For example, Finn",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") noticed that these models require a large number of hand-crafted features and annotated training data. For this reason, they offered an alternative model that does not require pre-processing and directly classifies sequences of raw HTML from few training examples.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As a final note, observe that we adopted in our study perplexity as our main indicator device, but other language metrics could have been considered. For example, multiple language divergence measures, such as Kullback-Leibler divergence (KLD) (Csiszár",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") (i.e., as an intrinsic evaluation of models of language). A perplexity model indicates how well the data fit into the model distribution. If we assume that the model distribution is correct and unbiased, perplexity allows us to identify noisy data and outliers. In our case, we adopt perplexity as an indicator of potential boilerplate within a webpage.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", the gain produced by each ranked document depends on its position. Gains obtained by relevant documents at higher positions are greater than those from relevant documents at lower ones. For example, a highly relevant document at a low-rank position is substantially penalised. To that end, each gain is penalised by a discounting factor (",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For the CleanEval shared task, the effectiveness metric measures the similarity between a cleaned version of the file (produced by a given cleaning algorithm, for example, our perplexity-based method) and the gold standard (produced from human annotators). To that end, the task considers",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "as the main scoring method. It computes the distance between two strings given the fewest operations required to transform one into the other. The final measure is the percentage of misalignment between files (in our case, considering only text; HTML labels are skipped).",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "), we did cross-validation by always leaving the webpages from one of the universities out. The classification collection is highly imbalanced, and, thus, we followed standard practise to set the error weights from the proportion of cases in each class.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "With the 8K BNC bigrams model, the answer to 10,000 searches requires approximately half carbon emissions of the baseline. Consider, for example, the case of a real-world IR system. Google reported more than 2 million searches per minute in 2012, its latest statistics available",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Demo webpage that showcases the capabilities of the methodology presented in this study.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A thorough experimentation process has been performed. This included evaluation with different test collections and tasks. With perplexity-based removal of sentences, we have managed to improve performance under several web-related tasks, in some cases even significantly.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "extend this approach by reformulating the classification problem as a case of sequence labeling where all blocks are jointly tagged. They use conditional random fields to take advantage of correlations between the labels of neighboring content blocks. This method was the most successful in the CleanEval competition",
+    "url": "https://arxiv.org/html/1801.02607v3",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Collapsed DOM procedure example.",
+    "url": "https://arxiv.org/html/1801.02607v3",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "nodes) as the blocks of our sequence. A potential disadvantage of this approach is that a hyperlink in a text paragraph can receive a different label than its neighboring text. Under this scheme, an empirical evaluation of Web2Text shows no cases where parts of a textual paragraph are wrongly labeled as",
+    "url": "https://arxiv.org/html/1801.02607v3",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "We assign unary potentials to each text block to be labeled and pairwise potentials to each pair of neighboring text blocks. In our case, potentials are probabilities as explained below. The unary potentials",
+    "url": "https://arxiv.org/html/1801.02607v3",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "fashion. After all unique snippets are processed, we use dynamic programming to align the remaining splitted parts of the clean text with the corresponding splitted parts of the original Web page blocks. In the end, in the rare case that the content of a block is only partially matched with the cleaned text, we mark it as",
+    "url": "https://arxiv.org/html/1801.02607v3",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "this approach by reformulating the classiﬁcation problem as a case of sequence",
+    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "an empirical evaluation shows no cases where parts of a paragraph are wrongly",
+    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "combination thereof. Examples are the number of characters in the node, number",
+    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "examples use the following binary features:",
+    "url": "https://health-nlp.com/files/pubs/ecir18a.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "allow you to control which elements of the webpage are extracted. For example, you can select for",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "for Summarization (with Examples),\" Dev.to, 2023. Available: https://dev.to/aws-",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "summarization-with-examples-jjg.",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "https://example.com/page",
+    "url": "https://github.com/Murrough-Foley/web-content-extraction-benchmark",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "depend heavily on human expertise to craft these rules. Examples",
+    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "tag patterns, or word frequencies. For example, Boilerpipe [4]",
+    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "form part of the main content. For example, Readability employs",
+    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "[9] Karl Pearson. 1895. VII. Note on regression and inheritance in the case of two",
+    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "for key, example in ex_iterable:",
+    "url": "https://huggingface.co/datasets/murrough-foley/web-content-extraction-benchmark",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "\"https://example.com/page\"",
+    "url": "https://huggingface.co/datasets/murrough-foley/web-content-extraction-benchmark",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "最長の段落が151文字の文書でスイープした結果がこちらです",
+    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "どれも「ページには主となる散文が1つある」という前提で作られており、商品一覧、検索結果ページ、ダッシュボードはその前提を崩します",
+    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "リストだけの記事、短い段落、プロモーションの兄弟要素、ほぼ空のページ、そして「何も返さないほうがまし」なケースを含めます",
+    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "記事ではないページ――商品一覧、検索結果、ダッシュボード――も未対象です",
+    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "結果は 1 回の呼び出しで",
+    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "きれいな記事抽出の結果自体は、ローカルの制御されたフィクスチャから得たものです",
+    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1 つは、私のテスト結果ではなくそのベンチマーク由来だということ",
+    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "空っぽか薄い結果が返ってきて、なぜかと首をかしげることになります",
+    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "カタログが 478 文字のフラットテキストとして返ってきたケースは、まさに",
+    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This taxonomy emerged empirically from analyzing extraction failures across a web crawl. For example,",
+    "url": "https://arxiv.org/pdf/2605.21097",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "seven page types with emphasis on structural variety within each type — for example, forum pages span",
+    "url": "https://arxiv.org/pdf/2605.21097",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "word bags (lowercased, splitting on non-alphanumeric characters), and precision, recall, and F1 are com-",
+    "url": "https://arxiv.org/pdf/2605.21097",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "listing: 6.6%) have fewer examples. Per-type results for these categories should be interpreted with sample",
+    "url": "https://arxiv.org/pdf/2605.21097",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "specific use case, an individual page’s extraction precision may not",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "deep neural networks. For example, Web2Text [32] uses a hidden",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "scarce. For example, Leonhardt et al . [24] used a dataset of only",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "most cases), Endrédy and Novák [11]’s GoldMiner algorithm learns",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "main—text, the prime example being the OSCAR corpus [2], which",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "71 cases in the same format. The pages were taken from the online",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of 115 test cases with raw HTML pages and cleaned versions with",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "dataset, we had to correct several cases of text duplication in the",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "truth files. There was also one such case in the CleanEval dataset,",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "correct all of these cases (and a browser-based extractor could tech-",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the JVM and the trained model, classification of a single example",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "was the case, we recorded a “vote” for this token. In the end, we",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "simple models may be a better way forward, instead. In any case,",
+    "url": "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF and Document Extraction",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "https://readability.readthedocs.io/_/downloads/en/latest/pdf/",
+    "url": "https://www.osti.gov/servlets/purl/2429881",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "using a Neural Sequence Labeling Model. https://arxiv.org/pdf/2004.14294",
+    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています",
+    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています",
+    "url": "https://thunderbit.com/ja/blog/trafilatura-review",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/suzukiyuto/n/nf8d732e9dbe0",
+    "url": "https://note.com/55clotho/n/n816d179b53ec",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/it_shikaku_lab/n/n2e340abb783a",
+    "url": "https://note.com/53___/n/n0e4a04e4ce5b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kawaidesign/n/n79109f3ac938",
+    "url": "https://note.com/todoonada/n/ne5b21886eec0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/misaki_ai_work/n/ncf3719c7972c",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kiyo_ai_note/n/ne50e512cdabe",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nichesoftmakers/n/n95a6942ffe00",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://chromewebstore.google.com/detail/note-research-tool/pialmmgjeifnkkijgkimiapdlacfjjnf",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/flux_water/n/n9e17fca823a3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.help-note.com/hc/ja/articles/40855099018777-%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9-%CE%B2-%E8%A8%98%E4%BA%8B%E3%82%92%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B",
+    "url": "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://note.com/takane_konbu/n/n4140488717b9",
+    "url": "https://note.com/11210858628/n/nb4f19584078e",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.onamae.com/business/article/122564/",
+    "url": "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://prtimes.jp/main/html/rd/p/000000444.000017890.html",
+    "url": "https://qiita.com/Octoparse_Japan/items/56c2577cb5a7a9ab634a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://it-trend.jp/textmining/article/124-0028",
+    "url": "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.octoparse.jp/blog/top-30-free-web-scraping-software",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://difff.jp/",
+    "url": "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.vext.co.jp/technology/compare/",
+    "url": "https://nititech.jp/blog/trafilatura-content-extraction/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://data.wingarc.com/text-mining-17884",
+    "url": "https://thunderbit.com/ja/blog/best-article-scraper",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://thunderbit.com/ja/blog/best-practices-extract-data-from-any-website",
+    "url": "https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://zenn.dev/chocodogmagic/articles/webpage-diff",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://digi-mado.jp/category/marketing/text-mining-tool/",
+    "url": "https://dl.acm.org/doi/10.1145/3539618.3591920",
     "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://kigyolog.com/service.php?id=393",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.aspicjapan.org/asu/article/12410",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.itreview.jp/categories/textmining",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://bellcurve.jp/statistics/course/8007.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
-    "status": "ok",
     "method": "http"
    },
    {
@@ -1196,23 +1414,13 @@
     "method": "pdf"
    },
    {
-    "url": "https://github.com/Murrough-Foley/web-content-extraction-benchmark",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.scitepress.org/Papers/2023/121620/121620.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://dias.users.greyc.fr/publications/sigir2025.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://huggingface.co/datasets/murrough-foley/web-content-extraction-benchmark",
-    "status": "ok",
+    "url": "https://www.researchgate.net/publication/322328799_Web2Text_Deep_Structured_Boilerplate_Removal",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -1221,188 +1429,457 @@
   {
    "query": "ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較） site:note.com",
    "results": [
-    "https://note.com/suzukiyuto/n/nf8d732e9dbe0",
-    "https://note.com/it_shikaku_lab/n/n2e340abb783a",
-    "https://note.com/kawaidesign/n/n79109f3ac938",
-    "https://note.com/misaki_ai_work/n/ncf3719c7972c",
-    "https://note.com/kiyo_ai_note/n/ne50e512cdabe",
-    "https://note.com/nichesoftmakers/n/n95a6942ffe00",
-    "https://note.com/u_sn_notes/n/nc07670d2e70b",
-    "https://note.com/gtminami/n/nf27073fea479",
-    "https://note.com/lucid_lynx8370/n/n5ad658ff5dd3",
-    "https://note.com/paguinu/n/n18d688521707"
+    "https://note.com/55clotho/n/n816d179b53ec",
+    "https://note.com/53___/n/n0e4a04e4ce5b",
+    "https://note.com/todoonada/n/ne5b21886eec0",
+    "https://note.com/niti_technology/n/nf614a498b089",
+    "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "https://note.com/11210858628/n/nb4f19584078e",
+    "https://note.com/sunup_lab/n/n6e32eb9539a3"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較） note",
    "results": [
-    "https://chromewebstore.google.com/detail/note-research-tool/pialmmgjeifnkkijgkimiapdlacfjjnf",
-    "https://note.com/flux_water/n/n9e17fca823a3",
-    "https://www.help-note.com/hc/ja/articles/40855099018777-%E3%82%A2%E3%83%8A%E3%83%AA%E3%83%86%E3%82%A3%E3%82%AF%E3%82%B9-%CE%B2-%E8%A8%98%E4%BA%8B%E3%82%92%E5%88%86%E6%9E%90%E3%81%99%E3%82%8B",
-    "https://note.com/takane_konbu/n/n4140488717b9",
-    "https://www.onamae.com/business/article/122564/",
-    "https://prtimes.jp/main/html/rd/p/000000444.000017890.html",
-    "https://note.com/yossytech123/n/n1722b2844e3b",
-    "https://kaizode.tdse.jp/post_column/44/",
-    "https://github.com/efcl/efcl.github.io/edit/develop/_posts/2008/2008-05-02-%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%81%AE%E6%96%87%E7%AB%A0%E3%81%AE%E9%9B%A3%E6%98%93%E5%BA%A6%E3%82%92%E6%B8%AC%E3%82%8Bweb%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%80%8C%E5%B8%AF%E3%80%8D.md"
+    "https://note.com/niti_technology/n/nf614a498b089",
+    "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "https://qiita.com/Octoparse_Japan/items/56c2577cb5a7a9ab634a",
+    "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "https://www.octoparse.jp/blog/top-30-free-web-scraping-software",
+    "https://thunderbit.com/ja/blog/article-extraction-libraries-compared"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較） やり方",
    "results": [
-    "https://it-trend.jp/textmining/article/124-0028",
-    "https://www.onamae.com/business/article/122564/",
-    "https://difff.jp/",
-    "https://www.vext.co.jp/technology/compare/",
-    "https://data.wingarc.com/text-mining-17884",
-    "https://thunderbit.com/ja/blog/best-practices-extract-data-from-any-website",
-    "https://zenn.dev/chocodogmagic/articles/webpage-diff",
-    "https://www.diffchecker.com/jp/",
-    "https://digi-mado.jp/category/marketing/text-mining-tool/"
+    "https://note.com/niti_technology/n/nf614a498b089",
+    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "https://nititech.jp/blog/trafilatura-content-extraction/",
+    "https://qiita.com/Octoparse_Japan/items/56c2577cb5a7a9ab634a",
+    "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "https://www.octoparse.jp/blog/top-30-free-web-scraping-software",
+    "https://thunderbit.com/ja/blog/article-extraction-libraries-compared"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較） 事例",
    "results": [
-    "https://it-trend.jp/textmining/article/124-0028",
-    "https://data.wingarc.com/text-mining-17884",
-    "https://www.onamae.com/business/article/122564/",
-    "https://www.vext.co.jp/technology/compare/",
-    "https://digi-mado.jp/category/marketing/text-mining-tool/",
-    "https://kigyolog.com/service.php?id=393",
-    "https://www.aspicjapan.org/asu/article/12410",
-    "https://www.itreview.jp/categories/textmining",
-    "https://bellcurve.jp/statistics/course/8007.html"
+    "https://note.com/niti_technology/n/nf614a498b089",
+    "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "https://qiita.com/Octoparse_Japan/items/56c2577cb5a7a9ab634a",
+    "https://thunderbit.com/ja/blog/article-extraction-libraries-compared",
+    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "https://thunderbit.com/ja/blog/best-article-scraper",
+    "https://www.octoparse.jp/blog/top-30-free-web-scraping-software"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "evaluating web main text extraction boilerplate removal precision recall",
    "results": [
-    "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
-    "https://www.osti.gov/servlets/purl/2429881",
-    "https://github.com/Murrough-Foley/web-content-extraction-benchmark",
-    "https://www.scitepress.org/Papers/2023/121620/121620.pdf",
-    "https://dias.users.greyc.fr/publications/sigir2025.pdf",
-    "https://huggingface.co/datasets/murrough-foley/web-content-extraction-benchmark",
-    "https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf",
+    "https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal",
+    "https://simpleprog.com/topics/web-scraping/article-text-extraction",
     "https://dl.acm.org/doi/10.1145/3539618.3591920",
-    "https://helenagomez-adorno.github.io/publication/viveros-2018-improving/viveros-2018-improving.pdf"
+    "https://www.osti.gov/servlets/purl/2429881",
+    "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "https://www.researchgate.net/publication/322328799_Web2Text_Deep_Structured_Boilerplate_Removal",
+    "https://arxiv.org/pdf/2605.21097"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "site:note.com ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較）",
    "results": [
-    "https://note.com/syou1024/n/ncf1c4a6d55bd",
-    "https://note.com/gtminami/n/nac7ff90798ca",
-    "https://note.com/natsuki_hibi/n/nf40c902df622",
-    "https://note.com/gtminami/n/na2dbc520d7cc",
-    "https://note.com/tsunobuchi/n/ncfedae3684d7",
-    "https://note.com/mxe05064/n/n332de67c26ed",
-    "https://note.com/tokami_kentaro/n/nf6df70d4a115",
-    "https://note.com/tsunobuchi/n/nb8ca80cd6249",
-    "https://note.com/mugi_nasbi/n/n3adc030708cc",
-    "https://note.com/qiqumo/n/n355c3b44f95f"
+    "https://note.com/55clotho/n/n816d179b53ec",
+    "https://note.com/53___/n/n0e4a04e4ce5b",
+    "https://note.com/todoonada/n/ne5b21886eec0",
+    "https://note.com/niti_technology/n/nf614a498b089",
+    "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "https://note.com/11210858628/n/nb4f19584078e",
+    "https://note.com/ai_hexwrench/n/nb44e7016604f"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 10
+   "n_hits": 7
   },
   {
    "query": "site:x.com ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較）",
    "results": [
-    "https://x.com/ginji_aihack/article/2075135455449038909"
+    "https://x.com/sora_biz/status/2058901946845815092",
+    "https://x.com/MGT_maccha/article/2073014053153480914",
+    "https://help.x.com/ja/managing-your-account/how-to-download-your-x-archive",
+    "https://help.x.com/ja/using-x/advanced-xpro-features",
+    "https://x.com/naoki_ninja_/status/2040635035259396423",
+    "https://x.com/i/trending/2117459036543045839",
+    "https://x.com/so_ainsight/status/2063594411582517310"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 1
+   "n_hits": 7
   },
   {
    "query": "site:linkedin.com ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://jp.linkedin.com/learning/topics/web-development-tools",
+    "https://jp.linkedin.com/pulse/5-essential-tools-web-scraping-data-science-yash-amesar-aslqf?tl=ja",
+    "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "https://jp.linkedin.com/pulse/definitive-guide-ocr-accuracy-benchmarks-best-practices-sanjeev-bora-i4agc?tl=ja",
+    "https://jp.linkedin.com/pulse/text-extraction-ai-look-tools-matter-jim-liddle-i4fxe?tl=ja",
+    "https://jp.linkedin.com/pulse/how-extract-information-from-websites-automated-osint-gupta--hfi9c?tl=ja",
+    "https://jp.linkedin.com/posts/裕太郎-戸本-7b611b13a_明細抽出の精度が80から95に向上するなんて技術の進化を感じるこういうアプローチ-activity-7417385319110610944-bCtO"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/silverfamilyfarmlabsiowa/",
+    "https://www.facebook.com/jeol.jp/photos/jason-tipsを更新しました-次世代nmr解析ソフトウェア-jason-の便利な使い方をまとめたコンテンツに新しいトピックを追加しましたhttpswwwj/1321169153360528/",
+    "https://www.facebook.com/relipasoft/photos/正式retailsatori小売業界向け最先端ai搭載webスクレイピングツールをchrome拡張機能としてリリースretailsatoriの強み-精度と効率性/1223679102795227/",
+    "https://www.facebook.com/waca.jp/photos/ウェブ解析士認定試験公式テキスト2026第17版pdf版発売しました生成ai関連など最新の状況に対応するため内容を大幅に改訂しています-主な変更点生成ai関連を/1387957500007623/",
+    "https://www.facebook.com/mentalabo/videos/なぜ一流選手でもpkを外すのかメッシエムバペに見る失敗の心理と技術1gkを見続ける蹴り方はボールの精度を落としやすい2gkに反応しすぎると狙いを途中で変えてしま/3039711926218208/",
+    "https://www.facebook.com/Ryusho.Igarashi/videos/嫌なホールを短くする飛距離に優位性がある選手ほど事件が起こりやすいのがゴルフで海外ツアープロほどのロングショットの精度があれば攻め切れるのでraは飛びすぎに厳し/4003025546660031/",
+    "https://www.facebook.com/reel/950887067793069/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較） note 社長",
    "results": [
-    "https://note.com/jeanjeanjean/n/na008609a3bce",
-    "https://triedge.co.jp/media",
-    "https://www.kakukata.jp/insights",
-    "https://www.relief.jp/sitemap_all.html"
+    "https://note.com/niti_technology/n/nf614a498b089",
+    "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "https://qiita.com/Octoparse_Japan/items/56c2577cb5a7a9ab634a",
+    "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "https://thunderbit.com/ja/blog/best-article-scraper",
+    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "https://www.octoparse.jp/blog/top-30-free-web-scraping-software"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 4
+   "n_hits": 7
   },
   {
    "query": "ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較） X 投稿",
    "results": [
-    "https://it-trend.jp/sns_management_tool/article/884-4999",
-    "https://sns.userlocal.jp/column/how-to-twitter-analytics/",
-    "https://thunderbit.com/ja/blog/twitter-ai-scraping-data-insights",
-    "https://note.com/ogataka/n/n51f144be23b1",
-    "https://comperu.jp/library/twitter-point-3/",
-    "https://www.aspicjapan.org/asu/article/48686",
-    "https://ferret-plus.com/92446",
-    "https://www.shopowner-support.net/customer_attraction_information/online/sns/twitter-analysis-tools/",
-    "https://boxil.jp/mag/a1636/"
+    "https://note.com/niti_technology/n/nf614a498b089",
+    "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
+    "https://qiita.com/yusukesakata75/items/a2d75e965cd5db963a57",
+    "https://nititech.jp/blog/trafilatura-content-extraction/",
+    "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
+    "https://qiita.com/Octoparse_Japan/items/56c2577cb5a7a9ab634a",
+    "https://thunderbit.com/ja/blog/article-extraction-libraries-compared"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "evaluating web main text extraction boilerplate removal precision recall site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/posts/sidmanchkanti_pulse-ultra-2-is-live-our-highest-accuracy-activity-7452395479142785024-hxq2",
-    "https://www.linkedin.com/posts/martijn-schouten_day-19-document-parsing-and-ingestion-activity-7462041839056011265-2jzd",
-    "https://www.linkedin.com/in/vietrov",
-    "https://www.linkedin.com/pulse/building-high-accuracy-rag-chatbot-5000-complex-pdfs-text-akash-singh-e08ic",
-    "https://www.linkedin.com/posts/prashanth-kannadaguli-74298319_genai-indicnlp-kannadaai-activity-7430453660125577216-CBeG",
-    "https://www.linkedin.com/top-content/artificial-intelligence/challenges-of-ai-adoption/enterprise-ai-challenges-with-document-parsing/",
-    "https://ie.linkedin.com/in/omnia-zayed-296b3726",
-    "https://www.linkedin.com/in/lufanw",
-    "https://www.linkedin.com/posts/perplexity-ai_perplexity-context-api-is-live-context-activity-7528850735392849920-q0tM",
-    "https://uk.linkedin.com/in/-muhammad-hassan-mukhtar-"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 10
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   }
  ],
  "missing": {},
- "new_this_run": {},
- "runs": 17,
+ "new_this_run": {
+  "失敗・落とし穴": [
+   {
+    "quote": ") (i.e., as an intrinsic evaluation of models of language). A perplexity model indicates how well the data fit into the model distribution. If we assume that the model distribution is correct and unbiased, perplexity allows us to identify noisy data and outliers. In our case, we adopt perplexity as an indicator of potential boilerplate within a webpage.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "Form Submission and Multi-Step Flows",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ". Unlike product scraping, one selector rarely does the job, because an article corpus spans many sites and templates. What follows covers the general-purpose tools, how their heuristics work, how to measure them, and when to write per-site rules instead.",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "tags at all. Good extractors combine signals and fall back to another method when the first yields too little.",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "text), and score every extractor against them. Token overlap is good enough to compare methods:",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "An unsupervised perplexity-based method for boilerplate removal | Natural Language Engineering | Cambridge Core",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "An unsupervised perplexity-based method for boilerplate...",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "An unsupervised perplexity-based method for boilerplate removal",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Our proposal also addresses efficiency issues by reducing execution times and storage requirements. As a non-supervised method, no specific training process is required and the resulting systems are lighter, computationally efficient, but still effective. This is intimately related to the current trend on Green AI solutions. Some authors (Duhart",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A novel unsupervised method for boilerplate removal based on Language Models and perplexity estimation is proposed.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", we explain our unsupervised method for boilerplate removal. Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") utilised the position of HTML tags in web pages to determine a series of heuristics for extracting the main content. However, this method is rather rigid and cannot handle web documents that follow new structural patterns.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Later, some research teams considered DOM trees and HTML pages divided into blocks and employed supervised learning methods to discern between useful and non-useful blocks. Bauer",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Most of these studies have shown the usefulness of their methods in tasks such as IR search, where pre-processing had been classically confined to simple strategies such as stemming or stopword removal (Kannan",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). In this study, we try to go one step further by evaluating the effectiveness and efficiency of our boilerplate removal method not only for a search task but also for document classification and cleaning tasks.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The main novelty of our study lies in the utilisation of perplexity as an indicator of well-formed text. Thus, our method can not only remove unnecessary scraped HTML blocks, but also malformed content. Instead of block segmentation, we propose a more general sentence segmentation technique. We build a Language Model and employ perplexity to estimate sentence likelihood (see Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ". In our method, perplexity is computed on all input sentences and those with",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ")). The first set was used to determine the only parameter that our method requires: the maximum admissible value of perplexity per sentence. This parameter selection was then validated with the second set of test queries. The results are reported in Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "is the precision at a cut-off n. The mean AP (MAP) for a set of queries is the mean of average precision scores for each query. It is a popular method to assess the effectiveness of a ranked set of results.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For the CleanEval shared task, the effectiveness metric measures the similarity between a cleaned version of the file (produced by a given cleaning algorithm, for example, our perplexity-based method) and the gold standard (produced from human annotators). To that end, the task considers",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "The main novelty of our study lies in the utilisation of perplexity as an indicator of well-formed text. Thus, our method can not only remove unnecessary scraped HTML blocks, but also malformed content. Instead of block segmentation, we propose a more general sentence segmentation technique. We build a Language Model and employ perplexity to estimate sentence likelihood (see Section",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") also employed perplexity scoring as an evaluation measure to estimate the quality of their entity extraction model. Solorio",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", estimated on a large corpus, the",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "In this study, we also aim at improving computational efficiency, and, thus, we report here some time measures, storage improvements and an estimate of carbon savings (Lacoste",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", we show the estimated carbon emissions for our system. Carbon emission were estimated following the methodology presented in Lacoste",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). We first calculated the equivalent CPU-hours required for the computation in each step and then derived the estimated carbon emissions with the following relation:",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "). We estimate that our method could reduce in average 5.58kg of CO",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "The examples run against a saved test page,",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "url=\"https://news.example.com/travel/night-trains\",",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "drops known junk first, for example",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "\"news.example.com\": {\"body\": \"main article\", \"drop\": [\".ad-slot\", \"aside.related\", \"p.byline\"]},",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Seminal approaches to boilerplate removal were rule-based. For example, Finn",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") noticed that these models require a large number of hand-crafted features and annotated training data. For this reason, they offered an alternative model that does not require pre-processing and directly classifies sequences of raw HTML from few training examples.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As a final note, observe that we adopted in our study perplexity as our main indicator device, but other language metrics could have been considered. For example, multiple language divergence measures, such as Kullback-Leibler divergence (KLD) (Csiszár",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ") (i.e., as an intrinsic evaluation of models of language). A perplexity model indicates how well the data fit into the model distribution. If we assume that the model distribution is correct and unbiased, perplexity allows us to identify noisy data and outliers. In our case, we adopt perplexity as an indicator of potential boilerplate within a webpage.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", the gain produced by each ranked document depends on its position. Gains obtained by relevant documents at higher positions are greater than those from relevant documents at lower ones. For example, a highly relevant document at a low-rank position is substantially penalised. To that end, each gain is penalised by a discounting factor (",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For the CleanEval shared task, the effectiveness metric measures the similarity between a cleaned version of the file (produced by a given cleaning algorithm, for example, our perplexity-based method) and the gold standard (produced from human annotators). To that end, the task considers",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "as the main scoring method. It computes the distance between two strings given the fewest operations required to transform one into the other. The final measure is the percentage of misalignment between files (in our case, considering only text; HTML labels are skipped).",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "), we did cross-validation by always leaving the webpages from one of the universities out. The classification collection is highly imbalanced, and, thus, we followed standard practise to set the error weights from the proportion of cases in each class.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "With the 8K BNC bigrams model, the answer to 10,000 searches requires approximately half carbon emissions of the baseline. Consider, for example, the case of a real-world IR system. Google reported more than 2 million searches per minute in 2012, its latest statistics available",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Demo webpage that showcases the capabilities of the methodology presented in this study.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A thorough experimentation process has been performed. This included evaluation with different test collections and tasks. With perplexity-based removal of sentences, we have managed to improve performance under several web-related tasks, in some cases even significantly.",
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF and Document Extraction",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
+ },
+ "runs": 18,
  "first_researched_at": "2026-11-06T03:10:10.811645+00:00"
 }

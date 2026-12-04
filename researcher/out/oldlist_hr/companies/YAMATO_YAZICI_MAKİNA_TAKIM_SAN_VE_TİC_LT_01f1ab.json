@@ -1,0 +1,219 @@
+{
+ "name": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T19:31:50.160908+00:00",
+ "official_url": "https://www.yamato.com.tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "With the improved \"Burnishing Roller\" profile, contact surfaces and burnishing stresses are re-arranged.",
+    "url": "https://www.yamato.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "Proper Rolls - Proper Tools",
+    "url": "https://www.yamato.com.tr/",
+    "pass": 1
+   },
+   {
+    "quote": "The production of ROBUTO® - Roller Burnishing Tool, in Turkey was started in 1985 for inner and external diameters. According to the theoretical basis, today different applications are developed and studied by YAMATO. Special designs are made for the Industry.",
+    "url": "https://www.yamato.com.tr/corporate",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Yamato is one of the few manufacturers with its 32 sizes/types of different Burnishing Rollers",
+    "url": "https://www.yamato.com.tr/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "With the improved \"Burnishing Roller\" profile, contact surfaces and burnishing stresses are re-arranged.",
+    "url": "https://www.yamato.com.tr/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yamato.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yamato.com.tr/corporate",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.yamatoamericas.com/about/global-locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/yamato-yazici-makina-takim-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://reseller.brivo.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.yamatoamericas.com/about/global-locations/",
+    "https://www.yamato.com.tr/iletisim",
+    "https://www.maktekfuari.com/brand/yamato-yazici-makina-takim-san-ve-tic-ltd-sti",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.netapp.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://reseller.brivo.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.progress.com/partners?instrck=eyJhIjoiNjdjYmU2YzMtZDYyYi01MjZkLTNjN2ItZDczNmEwY2Q3OTA0IiwicyI6IjE3OTI2NTg2NDUwMjQtYjNjYTA4MzItMWZhMy00Mzk4LTk0NGUtMWU1ZjU2YjJhMDhlIiwiZCI6IldlYnNpdGUiLCJ0IjoxNzkyNjU4NjUyMzg0LCJzaSI6IjE3OTI2NTg2NDUwMjgtNDk0ZWM1MzMtOTk3OC00ZWJkLWI1NWItYjU5NDczMzljMjQyIn0="
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://note.com/net_life_blog/n/na7b729fa6d86?hl=en",
+    "https://note.com/net_life_blog/n/n36305cdaffef?hl=en",
+    "https://note.com/lucky_owl450/n/n13e613e072c4?hl=en",
+    "https://note.com/sakurin2021/n/n2fd42571a7c6",
+    "https://note.com/hirorohi03/n/n1aa02e7ce276",
+    "https://note.com/ikedanoriyuki/n/na840be877324",
+    "https://note.com/swash_1217/n/n43a95e97ecbc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ",
+   "results": [
+    "https://www.facebook.com/yazicimakinasanayi/",
+    "https://www.facebook.com/YAZICI-SANTICLTDŞTİ-226609647395427/",
+    "https://www.facebook.com/YAZICI-TEKSTİL-SAN-VE-DIŞ-TİC-LTD-ŞTİ-1950206035203138/",
+    "https://www.facebook.com/people/YAMASA-YAZICI-MAK-SAN-VE-TİC-LTD-ŞTİ/100063834923255/",
+    "https://www.facebook.com/yaziciend/",
+    "https://www.facebook.com/YAZICI-İNŞAAT-METAL-SANTİCLTDŞTİ-160097247522917/",
+    "https://www.facebook.com/YAZICI-TEKSTİL-İNŞ-GIDA-SANLTD-ŞTİ-214658005324959/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YAMATO YAZICI MAKİNA TAKIM SAN VE TİC LTD ŞTİ X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部7頁・検索12回）"
+ }
+}

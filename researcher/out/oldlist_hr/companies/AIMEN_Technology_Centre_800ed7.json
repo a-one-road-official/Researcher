@@ -1,0 +1,898 @@
+{
+ "name": "AIMEN Technology Centre",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T19:15:48.462090+00:00",
+ "official_url": "https://www.aimen.es/es/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "C/ Relva 27 36410 O PORRIÑO Spain",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Digitalización de Procesos",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Sensórica y Control de Procesos",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Servicios de Procesos Avanzados de Fabricación",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Programas Certificados",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Somos un centro acreditado por Organismos Oficiales de reconocido prestigio nacional e internacional para la impartición de cursos de Alta Especialización Técnica en distintos ámbitos.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Además, adaptamos nuestra oferta formativa o bien diseñamos un programa a medida atendiendo a las necesidades y requerimientos específicos de cada empresa. Esta formación se puede impartir en nuestras",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "instalaciones o en las instalaciones de la empresa (in company).",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "aliado tecnológico y estratégico para cada uno de nuestros asociados y empresas clientes, contribuyendo a mejorar sus",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Las personas son el activo más valioso con el que contamos y el motor de nuestra actividad. Nuestro equipo se caracteriza por ser multidisciplinar, altamente cualificado, comprometido y con clara vocación al servicio de la industria.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Fundado en 1967, AIMEN es un Centro de Innovación y Tecnología multisectorial que desarrolla actividades de I+D+I y presta servicios tecnológicos a la industria en el ámbito de los materiales, los procesos de fabricación avanzada, la digitalización y sostenibilidad.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "En AIMEN promovemos la innovación a través de nuestras áreas tecnológicas. Con un enfoque multisectorial, desarrollamos soluciones que transforman la industria.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Nuestros servicios se distinguen por ofrecer servicios tecnológicos avanzadas, diferenciadoras e innovadoras que aporten valor a productos y procesos",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "CiPreX dará una nueva vida a los residuos de fibra de carbono mediante fabricación avanzada y trazabilidad digital",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "AIMEN impulsa nuevas tecnologías de fabricación para avanzar hacia una aeronáutica más sostenible a través del proyecto europeo TOSCA",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "AIMEN renueva su Consejo Directivo para los próximos cuatro años y reelige a Antonio Casal como presidente",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Las personas son el activo más valioso con el que contamos y el motor de nuestra actividad. Nuestro equipo se caracteriza por ser multidisciplinar, altamente cualificado, comprometido y con",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "próximos cursos y convocatorias de formación, jornadas y eventos, avances en proyectos de I+D y noticias relevantes para la industria. Te lo enviaremos de forma periódica y solo con contenido de interés.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "AIMEN Technology Centre was set up in 1967 as an initiative of the industry as a non-profit private association. The Centre is focused in developing and strengthening the competitive capacities of companies through the promotion and execution of R&D&i activities, as well as providing technological services of high added value.",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "The goal of the AIMEN is to be a technological and strategic partner, thus contributing to the improvement of their technological capabilities and increasing their competitiveness.",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Associations promoting the contractual Private-Public Partnerships: EFFRA, EuRobotics, Photonics21, Vessels for the Future.",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Laser Processing Centre.",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Process engineering and development: laser based manufacturing, laser micro-nanofabrication",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Process automation and robotics, including machine vision, monitoring and quality assessment",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Proof of concept / Lab testing of basic experimental set-up",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Prototyping (integrated system/ sub-system) development & testing",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Pilot line / demonstration line / preseries",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "High precision processing & high-performance production (flexibility, productivity, precision and zero defect)",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Video / image processing",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Data analytics (predictive analysis, in-memory analytics, network analysis, advanced cluster analysis)",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "TRL 3: Experimental proof of concept",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "TRL 7: System prototype demonstration in operational environment",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Meet our partners: Interview with AIMEN Technology Centre | Better Factory",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet our partners: Interview with AIMEN Technology Centre",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "April 14, 2023",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to our interview series with the",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": ", and their role in the project!",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you for joining us today! Please could you give us a short introduction to Aimen, and explain your activities related to improving the competitiveness and technology know‐how of the manufacturing Industry?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a Spanish Innovation and Technology Centre highly specialized in materials and in advanced manufacturing technologies, in particular joining technologies and laser technologies applied to materials processing, robotics, and automation.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Within the BetterFactory consortium we provide technology to improve interactions between humans and robots. Our computer vision-based technology can detect, track, and recognize the pose of workers in shared spaces. This information can be used for preventing collisions, optimize logistics and increase the options for robots and workers to collaborate.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "The collaboration between the company and the artist will lead to new products or improve existing ones by adding value to them. The collaboration between the company and the technology provider will lead to the modernization of the factory on a technological level, which may include improvements in manufacturing, logistics or monitoring.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Aimen is one of the partners providing tech-based support for the participants as they prepare their proposal for their KTE (Knowledge Transfer Experiment). What are the most common issues that the teams are coming up against?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "On the other hand, it can be difficult for companies with a low level of automation to become industry 4.0 ready. Depending on your technological starting point, it may or may not make sense to invest the effort, cost, and resources to get there in certain areas. What is important is to have a sharp vision of what needs to change to ensure a profitable return.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "For an SME or technology provider that is thinking of applying for the next open call, what advice would you give from a technical perspective?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "How is the technology being developed through Better Factory going to further transform the manufacturing sector in Europe, even after the project has ended?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Transformation will come hand in hand with the modernization of SME facilities and processes. The aim of offering first-class technological solutions on the RAMP platform is to facilitate this transformation process. Introducing all these improvements will have a notable impact on the companies that will hope to expand their market, open to new markets or increase their competitiveness.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "No doubt there will be some readers that are keen to meet you to talk more about the project and your role in it. Which events can people find you at in 2022, 2023, and beyond?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "to read more interviews!",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "This project has received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement 951813.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Advisory and Programming Group",
+    "url": "https://www.aspire2050.eu/member/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Processes4Planet (2021-2027)",
+    "url": "https://www.aspire2050.eu/member/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Processes4Planet SRIA 2050",
+    "url": "https://www.aspire2050.eu/member/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre is a private non-profit research institute focused on material and manufacturing processes. AIMEN develops the following activities in the field of material processing with laser:",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "• Manual and automated cladding processes",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "• Process monitoring and control",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading Lidar Technology Innovator Ommatidia Launches MaPALDA Project: Marking New Era for Automotive LiDAR",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "secpho mobilizes 3 million euros for innovative projects",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Take a look at our job board.",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "The AIMEN Technology Centre is a multi-sector innovation and technology centre with 58 years of history that has established itself as a national benchmark in R&D&I and in the provision of technological services in key areas such as materials, advanced manufacturing processes, digitisation and sustainability.",
+    "url": "https://www.earto.eu/member/aimen-technology-center/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Servicios de Digitalización Industrial",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "industriales y ayuden a nuestros clientes a ser más competitivos.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "AIMEN cierra la XI Semana Internacional Láser tras una semana de jornadas técnicas, encuentros y visitas industriales",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "AIMEN Technology Centre | European Monitor of Industrial Ecosystems",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- European Technology Platforms: MANUFUTURE (subplatforms for Joining and for Additive manufacturing), EuMAT, Photonics21 and WssTP.",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Joining Technology Plant",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "- Process engineering and development: laser based manufacturing, laser micro-nanofabrication",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Manufacturing / Industry 4.0",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial materials (incl. catalysts, membranes, adhesives, filters)",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "TRL 5: Technology validated in relevant industrial environment",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "TRL 6: Technology demonstrated in relevant industrial environment",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Meet our partners: Interview with AIMEN Technology Centre | Better Factory",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "partners running Better Factory",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you for joining us today! Please could you give us a short introduction to Aimen, and explain your activities related to improving the competitiveness and technology know‐how of the manufacturing Industry?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a Spanish Innovation and Technology Centre highly specialized in materials and in advanced manufacturing technologies, in particular joining technologies and laser technologies applied to materials processing, robotics, and automation.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Within the BetterFactory consortium we provide technology to improve interactions between humans and robots. Our computer vision-based technology can detect, track, and recognize the pose of workers in shared spaces. This information can be used for preventing collisions, optimize logistics and increase the options for robots and workers to collaborate.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "Thank you! For someone who has never heard of Better Factory before, how would you describe it in simple terms?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "The collaboration between the company and the artist will lead to new products or improve existing ones by adding value to them. The collaboration between the company and the technology provider will lead to the modernization of the factory on a technological level, which may include improvements in manufacturing, logistics or monitoring.",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "How is the technology being developed through Better Factory going to further transform the manufacturing sector in Europe, even after the project has ended?",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre is a private non-profit research institute focused on material and manufacturing processes. AIMEN develops the following activities in the field of material processing with laser:",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading Lidar Technology Innovator Ommatidia Launches MaPALDA Project: Marking New Era for Automotive LiDAR",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "The AIMEN Technology Centre is a multi-sector innovation and technology centre with 58 years of history that has established itself as a national benchmark in R&D&I and in the provision of technological services in key areas such as materials, advanced manufacturing processes, digitisation and sustainability.",
+    "url": "https://www.earto.eu/member/aimen-technology-center/",
+    "pass": 3
+   },
+   {
+    "quote": ": Foster a sustainable industrial and social development based on talent and innovation.",
+    "url": "https://www.earto.eu/member/aimen-technology-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Civil engineering; Electrical engineering; Electronic engineering; Information engineering; Mechanical engineering; Chemical engineering; Materials engineering; Medical engineering; Environmental engineering; Environmental biotechnology; Industrial Biotechnology; Nano-technology; Other engineering and technologies",
+    "url": "https://www.earto.eu/member/aimen-technology-center/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Únete a nuestro equipo",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Las personas son el activo más valioso con el que contamos y el motor de nuestra actividad. Nuestro equipo se caracteriza por ser multidisciplinar, altamente cualificado, comprometido y con clara vocación al servicio de la industria.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Fundado en 1967, AIMEN es un Centro de Innovación y Tecnología multisectorial que desarrolla actividades de I+D+I y presta servicios tecnológicos a la industria en el ámbito de los materiales, los procesos de fabricación avanzada, la digitalización y sostenibilidad.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "trabajar colaborativa en la que cada uno de los miembros del equipo somos una pieza del puzzle, fundamental para el funcionamiento de nuestro Centro.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "En AIMEN promovemos la innovación a través de nuestras áreas tecnológicas. Con un enfoque multisectorial, desarrollamos soluciones que transforman la industria.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Nuestra misión es contribuir a la mejora competitiva de la industria a través de la Investigación, el Desarrollo y la Innovación Tecnológica.",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "Las personas son el activo más valioso con el que contamos y el motor de nuestra actividad. Nuestro equipo se caracteriza por ser multidisciplinar, altamente cualificado, comprometido y con",
+    "url": "https://www.aimen.es/es/",
+    "pass": 1
+   },
+   {
+    "quote": "AIMEN is involved in many regional, national and international network, the most relevant are listed herein:",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "Data management (acquisition, extraction and integration)",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "AIMEN Technology Centre — Founded in 1967, AIMEN is a multi-sector Innovation and Technology Centre that develops R&D activities and provides technological services to industry in the field of materials, advanced manufacturing processes, digitization and sustainability.",
+    "url": "https://www.aimen.es/en",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre — The Technology Centre The AIMEN Technology Centre is a multi-sector innovation and technology centre with 59 years of history that has established itself as a national benchmark in R&D&I and in the provision of technological services in key areas such as materials, advanced manufacturing processes, digitization and sustainability.",
+    "url": "http://www.aimen.es/en/quienes-somos/el-centro-tecnologico",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre - European Monitor of Industrial ... — 2 days ago · The Centre is focused in developing and strengthening the competitive capacities of companies through the promotion and execution of R&D&i activities, as well as providing technological services of high added value.",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre — AIMEN cuenta con unas instalaciones punteras y singulares, dotadas de un equipamiento de última generación para ofrecer una oferta tecnológica con las máximas garantías.",
+    "url": "http://www.aimen.es/en/instalaciones/sedes",
+    "pass": 3
+   },
+   {
+    "quote": "Meet our partners: Interview with AIMEN Technology Centre — Apr 14, 2023 · Welcome to our interview series with the partners running Better Factory. Today we are lucky to be joined by one of our all-star team to learn more about the AIMEN Technology Centre, and their role in the project!",
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre | A.SPIRE — AIMEN Technology Centre Category: Research members Logo: Web: http://www.aimen.es/",
+    "url": "https://www.aspire2050.eu/member/aimen-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Centro Tecnológico - secpho.org — Sep 11, 2023 · AIMEN Technology Centre is a private non-profit research institute focused on material and manufacturing processes. AIMEN develops the following activities in the field of material processing with laser:",
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre - Techfinders — AIMEN is an Innovation and Technology Centre highly specialized in materials and in advanced manufacturing technologies, especially joining technologies and laser technologies applied to materials processing, robotics and automation.",
+    "url": "https://techfinders.io/project/aimen-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Cailabs CANUNDA | Case study AIMEN improves welding processes ... — Jorge Arias, AIMEN Technology Centre. The CANUNDA-HP Custom Shaper laser head was integrated into a robot arm at AIMEN’s premises to perform gap welding of flat and tubular parts made of 304L stainless steel at a speed of 80 mm/s.",
+    "url": "https://www.cailabs.com/case-studies/industrial-laser-processing/aimen-spain/",
+    "pass": 3
+   },
+   {
+    "quote": "AIMEN Technology Centre | EARTO — Mission: Foster a sustainable industrial and social development based on talent and innovation. Vision: Consolidate AIMEN as an excellent organisation in technological innovation at the service of industry, to contribute to a more sustainable future.",
+    "url": "https://www.earto.eu/member/aimen-technology-center/",
+    "pass": 3
+   },
+   {
+    "quote": "Aimen - Crunchbase Company Profile & FundingAimen - Overview, News & Similar companies | ZoomInfo.comAIMEN Technology CentreAIMEN Technology Centre - Profile on GoPhotonics — Aimen is a techno-center that specializes in the area of researching, especially in laser technologies applied to robotics and automation. Founded in 1967, AIMEN is a multisectoral Innovation and Technology Center that develo",
+    "url": "https://www.crunchbase.com/organization/aimen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "\"#AIMENLaser2025\" - Results on X | Live Posts & Updates Registration is open for the XIX Workshop on Materials Processing with Laser Technology! #aimenlaser2025 🗓️October 15–16, 2025 | AIMEN Technology Centre (O Porriño, Spain).Join us for one of the leading European forums on laser-based manufacturing: 🔗 jornadalaser.aimen.es",
+    "url": "https://x.com/hashtag/AIMENLaser2025",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "AIMEN Centro Tecnológico - LinkedIn Building a sustainable future | AIMEN is a Innovation and Technology Centre founded in 1967 in Vigo on the initiative of a group Galician entrepreneurs.",
+    "url": "https://www.linkedin.com/company/aimenct",
+    "pass": 3
+   },
+   {
+    "quote": "Ambroise Vandewynckèle - R&D Director in AIMEN Technology ...Jesús Angel Lago Gestido - Managing Director-AIMEN Technology ...#aimen #innovation #technology #advancedmanufacturing # ...aimentraining | LinkedInMeet our partners: Interview with AIMEN Technology Centre ...Aimen A. - Software Engineer | LinkedIn R&D Director in AIMEN Technology Centre · Experiencia: AIMEN Centro Tecnológico · Educació",
+    "url": "https://es.linkedin.com/in/ambroise-vandewynckèle-b7b1bb72",
+    "pass": 3
+   },
+   {
+    "quote": "Jesús Angel Lago Gestido - Managing Director-AIMEN Technology ...#aimen #innovation #technology #advancedmanufacturing # ...aimentraining | LinkedInMeet our partners: Interview with AIMEN Technology Centre ...Aimen A. - Software Engineer | LinkedIn Managing Director-AIMEN Technology Centre · Experiencia: AIMEN Centro Tecnológico · Educación: Universidad de Vigo · Ubicación: O Porriño · 388 contact",
+    "url": "https://es.linkedin.com/in/jesús-angel-lago-gestido-2b1a5ab9",
+    "pass": 3
+   },
+   {
+    "quote": "Jesús Angel Lago Gestido - Managing Director-AIMEN Technology ...Ambroise Vandewynckèle - R&D Director in AIMEN Technology ...AIMEN Technology Centre - European Monitor of Industrial ...AIMEN Technology Centre | EARTOAIMEN Technology Centre | Additive Manufacturing Company ... Managing Director-AIMEN Technology Centre · Experiencia: AIMEN Centro Tecnológico · Educación: Universidad de Vigo · Ubica",
+    "url": "https://es.linkedin.com/in/jesús-angel-lago-gestido-2b1a5ab9",
+    "pass": 3
+   },
+   {
+    "quote": "Ambroise Vandewynckèle - R&D Director in AIMEN Technology ...AIMEN Technology Centre - European Monitor of Industrial ...AIMEN Technology Centre | EARTOAIMEN Technology Centre | Additive Manufacturing Company ... R&D Director in AIMEN Technology Centre · Experiencia: AIMEN Centro Tecnológico · Educación: École des Mines de Saint-Étienne · Ubicación: Pontevedra y alrededores · Más de 500 contactos ",
+    "url": "https://es.linkedin.com/in/ambroise-vandewynckèle-b7b1bb72",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aimen.es/es/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aspire2050.eu/member/aimen-technology-centre",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aiden-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.grupopuentes.com/portfolio/aimen-technology-center/?lang=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/makemepulse/case-study/aimen-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/aimen",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-us/asset",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/aimen/8fjkupdeqrazxa6ff",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.earto.eu/member/aimen-technology-center/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/aimen",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/AIMENLaser2025",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/aimenct",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/ambroise-vandewynckèle-b7b1bb72",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/jesús-angel-lago-gestido-2b1a5ab9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/jesús-angel-lago-gestido-2b1a5ab9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/ambroise-vandewynckèle-b7b1bb72",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "AIMEN Technology Centre 日本 導入",
+   "results": [
+    "https://www.aimen.es/en",
+    "http://www.aimen.es/",
+    "http://www.aimen.es/en/quienes-somos/el-centro-tecnologico",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "http://www.aimen.es/en/instalaciones/sedes",
+    "http://www.aimen.es/en/idi/proyectos",
+    "https://digitalpr.jp/r/145038"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIMEN Technology Centre 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://betterfactory.eu/meet-our-partners-interview-with-aimen/",
+    "https://www.aspire2050.eu/member/aimen-technology-centre",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.aiden-jp.com/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.ctc-g.co.jp/en/",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIMEN Technology Centre Japan",
+   "results": [
+    "https://www.aimen.es/en",
+    "https://www.secpho.org/en/socio/aimen-technology-centre/",
+    "https://www.grupopuentes.com/portfolio/aimen-technology-center/?lang=en",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "https://techfinders.io/project/aimen-technology-centre/",
+    "https://h2elios.eu/about/consortium/aimen-technology-centre",
+    "http://www.aimen.es/en/quienes-somos/el-centro-tecnologico"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIMEN Technology Centre manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/makemepulse/case-study/aimen-customer-case-study",
+    "https://www.aimen.es/en",
+    "http://www.aimen.es/",
+    "https://www.casestudies.com/customer/aimen",
+    "https://www.cailabs.com/case-studies/industrial-laser-processing/aimen-spain/",
+    "https://techfinders.io/2024/03/13/use-case-aimen-laser-texturing-technology/",
+    "https://epic-photonics.com/wp-content/uploads/2024/04/02-AIMEN-Pablo-Romero.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIMEN Technology Centre white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.microsoft.com/en-us/asset",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://www.servicenow.com/partners.html",
+    "https://www.verizon.com/business/resources/partner-network/",
+    "https://www.cohesity.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIMEN Technology Centre founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/aimen/8fjkupdeqrazxa6ff",
+    "https://www.aimen.es/en",
+    "https://www.earto.eu/member/aimen-technology-center/",
+    "https://www.crunchbase.com/organization/aimen",
+    "https://www.zoominfo.com/c/aimen/372738181",
+    "https://www.gophotonics.com/companies/4956/aimen-technology-centre",
+    "http://www.aimen.es/en/quienes-somos/el-centro-tecnologico"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com AIMEN Technology Centre",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com AIMEN Technology Centre",
+   "results": [
+    "https://x.com/aimenct",
+    "https://x.com/aimenct/status/2028767994621432054",
+    "https://x.com/aimenct/status/2032348798828019909",
+    "https://x.com/hashtag/AIMENLaser2025",
+    "https://x.com/tryaimen",
+    "https://x.com/aimennhabib",
+    "https://x.com/juan_a_alvarez"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com AIMEN Technology Centre",
+   "results": [
+    "https://www.linkedin.com/company/aimenct",
+    "https://es.linkedin.com/in/ambroise-vandewynckèle-b7b1bb72",
+    "https://es.linkedin.com/in/jesús-angel-lago-gestido-2b1a5ab9",
+    "https://www.linkedin.com/posts/aimenct_aimen-innovation-technology-activity-7427247881453133825-6JxC",
+    "https://je.linkedin.com/showcase/aimentraining",
+    "https://uk.linkedin.com/posts/betterfactory_meet-our-partners-interview-with-aimen-activity-7052685726286532608-Tnnl",
+    "https://pk.linkedin.com/in/aimen-ashraf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com AIMEN Technology Centre",
+   "results": [
+    "https://www.facebook.com/aimenct/",
+    "https://www.facebook.com/AIMEN-Technology-Center-108327781905704/",
+    "https://www.facebook.com/aimenct/posts/-𝐂𝐨𝐧𝐧𝐞𝐜𝐭-𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐞-𝐚𝐧𝐝-𝐬𝐡𝐚𝐩𝐞-𝐭𝐡𝐞-𝐧𝐞𝐱𝐭-𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧-𝐨𝐟-𝐥𝐚𝐬𝐞𝐫-𝐦𝐚𝐧𝐮𝐟𝐚𝐜𝐭𝐮𝐫𝐢𝐧𝐠as-part/1866478178131539/",
+    "https://www.facebook.com/aimenct/photos/-𝐂𝐨𝐧𝐧𝐞𝐜𝐭-𝐜𝐨𝐥𝐥𝐚𝐛𝐨𝐫𝐚𝐭𝐞-𝐚𝐧𝐝-𝐬𝐡𝐚𝐩𝐞-𝐭𝐡𝐞-𝐧𝐞𝐱𝐭-𝐠𝐞𝐧𝐞𝐫𝐚𝐭𝐢𝐨𝐧-𝐨𝐟-𝐥𝐚𝐬𝐞𝐫-𝐦𝐚𝐧𝐮𝐟𝐚𝐜𝐭𝐮𝐫𝐢𝐧𝐠as-part/1866477904798233/",
+    "https://www.facebook.com/aimenct/posts/-programme-now-liveget-ready-for-the-x-laser-international-week-taking-place-fro/1550535826392444/",
+    "https://www.facebook.com/Aimentechnologies/",
+    "https://www.facebook.com/aimenct/posts/-𝗔𝗜𝗠𝗘𝗡-𝗟𝗔𝗦𝗘𝗥-𝟮𝟬𝟮𝟲-𝗪𝗲𝗱𝗻𝗲𝘀𝗱𝗮𝘆-𝗢𝗰𝘁𝗼𝗯𝗲𝗿-𝟮𝟴-𝗮𝗱𝘃𝗮𝗻𝗰𝗶𝗻𝗴-𝗹𝗮𝘀𝗲𝗿-𝗿𝗲𝘀𝗲𝗮𝗿𝗰𝗵-𝗮𝗻𝗱-𝗺𝗶𝗰𝗿𝗼𝗳𝗮𝗯𝗿𝗶𝗰𝗮/1955091285936894/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIMEN Technology Centre note 社長",
+   "results": [
+    "https://www.aimen.es/en",
+    "http://www.aimen.es/",
+    "https://es.linkedin.com/in/jesús-angel-lago-gestido-2b1a5ab9",
+    "https://es.linkedin.com/in/ambroise-vandewynckèle-b7b1bb72",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "https://www.earto.eu/member/aimen-technology-center/",
+    "https://ampulse.online/company/aimen-technology-centre"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "AIMEN Technology Centre X 投稿",
+   "results": [
+    "https://x.com/aimenct",
+    "https://www.aimen.es/en",
+    "http://www.aimen.es/",
+    "https://www.instagram.com/aimen_ct/",
+    "https://www.instagram.com/reel/DP3wduDDj1K/",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aimen-technology-centre",
+    "https://x.com/imaya_minami/status/2128865406253470153"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+ }
+}

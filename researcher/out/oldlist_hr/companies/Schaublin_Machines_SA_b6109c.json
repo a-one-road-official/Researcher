@@ -1,0 +1,765 @@
+{
+ "name": "Schaublin Machines SA",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T19:30:04.958143+00:00",
+ "official_url": "https://smsa.ch/",
+ "identified_by": "search:ddgs:google:Schaublin Machines SA",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Swiss. Precise. Timeless.",
+    "url": "https://smsa.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "L’alliance intemporelle entre technologie et précision!",
+    "url": "https://smsa.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision and innovative technology for timeless performance",
+    "url": "https://smsa.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Brochure présentation d’entreprise",
+    "url": "https://smsa.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Nos prestations en un clin d’œil",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "En tant que constructeur de tours de haute précision, nous sommes le partenaire idéal pour penser, avec vous, à",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": ". L’intégration du robot étant déjà définie lors de la conception des produits, cela nous permet d’optimiser, entre autres, la surface au sol de l’ensemble.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sélection du programme",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Démarrage et la mise en pause du programme robot, reset des alarmes",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Position de la première pièce sur la palette",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Possibilité de réapprendre une position robot et de l’enregistrer",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Avec le dernier contrôleur Fanuc, nous avons développé une fonction permettant le déplacement du robot dans un système de coordonnées cartésien grâce à la manivelle de la machine. Il devient ainsi très aisé de l’ajuster à une position précise.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Nos ingénieurs d’applications analysent la faisabilité de vos pièces ainsi que le calcul des temps d’usinage pour vous proposer la machine la plus adaptée à vos besoins.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Votre projet industriel implique un usinage particulièrement complexe ?",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Les machines de notre programme de vente sont visibles dans notre salle de démonstration, ce qui vous permet, moyennant une demande de rendez-vous, de voir les machines en action et de vous faire une idée précise de votre future acquisition.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Schaublin Machines SA offre un grand nombre de services qui complètent votre expérience de travail avec notre entreprise. La révision de certains composants de machines comme les chariots, poupées, etc., mais aussi des machines complètes avec nouvelle peinture, remplacement de pièces mécaniques, planage, etc. est notre avantage pour vous servir.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Nous proposons aussi le rétrofit, à savoir la remise en état complète avec remplacement de la commande numérique et l’adaptation aux normes CE, de certains de nos anciens produits.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Notre entreprise et particulièrement notre département révision disposent d’une longue expérience et d’un grand savoir-faire. Les révisions des machines se déroulent toujours avec précision en prêtant attention à la construction d’origine. Cela est possible grâce à la conservation des documents depuis la création de l’entreprise ainsi que de tous les dessins originaux.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Nos prestations en un clin d’œil",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "En tant que constructeur de tours de haute précision, nous sommes le partenaire idéal pour penser, avec vous, à",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": ". L’intégration du robot étant déjà définie lors de la conception des produits, cela nous permet d’optimiser, entre autres, la surface au sol de l’ensemble.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Sélection du programme",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Démarrage et la mise en pause du programme robot, reset des alarmes",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Position de la première pièce sur la palette",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Possibilité de réapprendre une position robot et de l’enregistrer",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Avec le dernier contrôleur Fanuc, nous avons développé une fonction permettant le déplacement du robot dans un système de coordonnées cartésien grâce à la manivelle de la machine. Il devient ainsi très aisé de l’ajuster à une position précise.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Nos ingénieurs d’applications analysent la faisabilité de vos pièces ainsi que le calcul des temps d’usinage pour vous proposer la machine la plus adaptée à vos besoins.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Votre projet industriel implique un usinage particulièrement complexe ?",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Les machines de notre programme de vente sont visibles dans notre salle de démonstration, ce qui vous permet, moyennant une demande de rendez-vous, de voir les machines en action et de vous faire une idée précise de votre future acquisition.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Schaublin Machines SA offre un grand nombre de services qui complètent votre expérience de travail avec notre entreprise. La révision de certains composants de machines comme les chariots, poupées, etc., mais aussi des machines complètes avec nouvelle peinture, remplacement de pièces mécaniques, planage, etc. est notre avantage pour vous servir.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Nous proposons aussi le rétrofit, à savoir la remise en état complète avec remplacement de la commande numérique et l’adaptation aux normes CE, de certains de nos anciens produits.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Notre entreprise et particulièrement notre département révision disposent d’une longue expérience et d’un grand savoir-faire. Les révisions des machines se déroulent toujours avec précision en prêtant attention à la construction d’origine. Cela est possible grâce à la conservation des documents depuis la création de l’entreprise ainsi que de tous les dessins originaux.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Swiss. Precise. Timeless.",
+    "url": "https://www.smsa.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "L’alliance intemporelle entre technologie et précision!",
+    "url": "https://www.smsa.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision and innovative technology for timeless performance",
+    "url": "https://www.smsa.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Brochure présentation d’entreprise",
+    "url": "https://www.smsa.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Please note that prices are not fixed and might vary.",
+    "url": "https://shop.schaublinmachines.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin Machines Precision CNC Lathes UAE | FMS",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin Machines: high-precision CNC lathes.",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin Machines SA offers high-precision CNC lathes and machining solutions for industries that require exceptional accuracy.",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Precision and production lathes",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Robot loading for unattended production.",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "02 — Downloads",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "We study your parts, materials and volumes to propose the right solution.",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Machine, tooling and process delivered as one project.",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Planning a Schaublin Machines project?",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Send us your parts and production volumes. We come back with a machine and process proposal.",
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Démarrage et la mise en pause du programme robot, reset des alarmes",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Les machines de notre programme de vente sont visibles dans notre salle de démonstration, ce qui vous permet, moyennant une demande de rendez-vous, de voir les machines en action et de vous faire une idée précise de votre future acquisition.",
+    "url": "https://smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Démarrage et la mise en pause du programme robot, reset des alarmes",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   },
+   {
+    "quote": "Les machines de notre programme de vente sont visibles dans notre salle de démonstration, ce qui vous permet, moyennant une demande de rendez-vous, de voir les machines en action et de vous faire une idée précise de votre future acquisition.",
+    "url": "https://www.smsa.ch/f/solutions",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SCHAUBLINモデル、販売、オークション、募集、営業所、販売代理店、サ...Schaublin | 日本 - yusaki.jpSCHAUBLIN利用可能なモデル - MachineTools.comSchaublin | ユサキオートメーション / 日本 | ユサキ・オートメーシ...取扱製品 | 株式会社エス・ティ・シー日本で ユサキオートメーション合同会社 からSchaublinのの販売SCHAUBLIN MACHINESのすべてのカタログと技術パンフレット — 説明 Swiss supplier of high-precision lathes, production lathes, machines and accessories, vertical machining centers, second hand machines. 日本 で Schaublin の製品を購入す",
+    "url": "https://www.machinetools.com/ja/brands/schaublin",
+    "pass": 3
+   },
+   {
+    "quote": "SCHAUBLIN MACHINES SA — Schaublin Machines SA, a Swiss manufacturer of high-precision, timeless machine tools for turning, milling, and grinding, is the solution to improve your production",
+    "url": "https://smsa.ch/e",
+    "pass": 3
+   },
+   {
+    "quote": "SCHAUBLIN MACHINES SA — Schaublin Machines SA, fabricant suisse de machines-outils haute précision et intemporelles pour le tournage, fraisage, rectifiage est la solution pour améliorer votre production",
+    "url": "https://www.smsa.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "Shop Schaublin Machines SA — Our store offers you to buy online carts and spare parts for SCHAUBLIN machines",
+    "url": "https://shop.schaublinmachines.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Lathes: Schaublin Machines SA - bachofen.ch — Today, Schaublin Machines manufactures CNC lathes configured according to customer specifications and develops tailor-made complete solutions with an ever increasing degree of automation. With remote service concepts, the company is well on its way to offering largely autonomous lathes.",
+    "url": "https://www.bachofen.ch/en/references/schaublin-machines-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin Machines SA Information - RocketReachSchaublin Machines 2026 Company Profile: Valuation, Investors ...Schaublin SA Information - RocketReachSchaublin Machines - Overview, News & Similar companies ...Schaublin Machines - Crunchbase Company Profile & FundingSchaublin Machines Analysis & Market Share Overview | SimilarwebSchaublin Machines SA, Bévilard, Switzerland - North Data — Schaublin ",
+    "url": "https://rocketreach.co/schaublin-machines-sa-profile_b5ce943bf42e09a2",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin SA Information - RocketReachSchaublin Machines - Overview, News & Similar companies ...Schaublin Machines - Crunchbase Company Profile & FundingSchaublin Machines Analysis & Market Share Overview | SimilarwebSchaublin Machines SA, Bévilard, Switzerland - North Data — Schaublin SA is an Industrial Machinery Manufacturing, Industrial Machinery & Equipment, and Industrial Supplies and Parts",
+    "url": "https://rocketreach.co/schaublin-sa-profile_b5eab898f42e7a45",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin Machines - Crunchbase Company Profile & FundingSchaublin Machines Analysis & Market Share Overview | SimilarwebSchaublin Machines SA, Bévilard, Switzerland - North Data — Schaublin Machines is a manufacturer company of precision machinery. Spot growth potential. Prioritize your next move. Discover companies likely to grow with AI-powered predictions built from more than 90 signals, plus ",
+    "url": "https://www.crunchbase.com/organization/schaublin-machines",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Schaublin Machines SA | LinkedIn Schaublin Machines SA, entreprise du Jura bernois, construit particulièrement des tours conventionnels, des tours CNC, ainsi que des centres d'usinage verticaux.",
+    "url": "https://in.linkedin.com/company/schaublinmachinessa",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin Machines SA’s Post - LinkedIn Our mission? To push the boundaries of technology, with precise, personalized machines, to bring your most ambitious projects to life.",
+    "url": "https://www.linkedin.com/posts/schaublinmachinessa_excellence-turnkey-precision-activity-7234213104996302848-ZaU1",
+    "pass": 3
+   },
+   {
+    "quote": "Benoît Zumsteg – CEO - Directeur chez SCHAUBLIN MACHINES SA ...SCHAUBLIN MACHINES SASchaublin Machines SA Management Team | Org Chart - RocketReachSchaublin SA | RBC BearingsSchaublin Machines SA Company Profile | Bévilard, BERNE ...瑞士肖布林机床中文官网 schaublin machines CEO - Directeur chez SCHAUBLIN MACHINES SA · Berufserfahrung: SCHAUBLIN MACHINES SA · Ausbildung: Haute école de gestion Arc · Standort:",
+    "url": "https://ch.linkedin.com/in/benoît-zumsteg-a7542348",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Schaublin Machines SA | Bévilard - Facebook May 12, 2025 · We adapt our know-how to create customized machines, perfectly aligned with your specific needs. Our mission? To push the boundaries of technology, with precise, personalized machines, to bring your most ambitious projects to life.",
+    "url": "https://www.facebook.com/people/Schaublin-Machines-SA/100087641042087/",
+    "pass": 3
+   },
+   {
+    "quote": "Schaublin Machines SA - Facebook Schaublin Machines SA",
+    "url": "https://www.facebook.com/Schaublin-Machines-SA-218537821638903/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://smsa.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smsa.ch/f/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smsa.ch/f/solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smsa.ch/uploads/1500_1500_img_0844.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://smsa.ch/uploads/1500_1500_110cnc_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://smsa.ch/uploads/1500_1500_110_cotae.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://smsa.ch/uploads/1500_1500_bl_273_808_-_2_siteweb.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://smsa.ch/uploads/1500_1500_1791_schaublin_150_c01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.smsa.ch/uploads/1500_1500_img_0844.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.smsa.ch/uploads/1500_1500_110cnc_1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.smsa.ch/uploads/1500_1500_110_cotae.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.smsa.ch/uploads/1500_1500_bl_273_808_-_2_siteweb.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.smsa.ch/uploads/1500_1500_1791_schaublin_150_c01.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.machinetools.com/ja/brands/schaublin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.jp/Schaublin-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-5316",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/schaublin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ontrium.com/ja/japan/brands/schaublin",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.schaublin.ch/eng/pages/index",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smsa.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shop.schaublinmachines.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smsa.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaublin.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/schaublin",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smsa.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schaublin.ch/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/schaublin-machines-sa-profile_b5ce943bf42e09a2",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/619929-55",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/schaublin-sa-profile_b5eab898f42e7a45",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/schaublin-machines-sa/1243401524",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/schaublinmachinessa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/schaublinmachinessa_excellence-turnkey-precision-activity-7234213104996302848-ZaU1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/Schaublin-Machines-SA/100087641042087/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Schaublin-Machines-SA-218537821638903/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/benoît-zumsteg-a7542348",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schaublin Machines SA",
+   "results": [
+    "https://smsa.ch/e",
+    "https://www.smsa.ch/",
+    "https://www.schaublin.ch/",
+    "https://www.machinetools.com/en/companies/4580-schaublin-machines-sa",
+    "https://www.bloomberg.com/profile/company/114840Z:SW",
+    "https://www.schaublin.de/",
+    "https://shop.schaublinmachines.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA 日本 導入",
+   "results": [
+    "https://www.machinetools.com/ja/brands/schaublin",
+    "https://www.yusaki.jp/Schaublin-製品販売_日本-5316",
+    "https://www.yusaki-japan.com/schaublin",
+    "https://www.ontrium.com/ja/japan/brands/schaublin",
+    "https://pdf.directindustry.com/ja/pdf/schaublin-machines-24715.html",
+    "https://www.machinetools.com/ja/brands/schaublin/models",
+    "https://www.stctokyo.co.jp/products.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://smsa.ch/e",
+    "http://www.schaublin.ch/eng/pages/index",
+    "https://www.smsa.ch/",
+    "https://shop.schaublinmachines.com/en/",
+    "https://www.rbcbearings.com/Schaublin-SA",
+    "https://www.schulzsa.com/en/",
+    "https://www.staubli.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA Japan",
+   "results": [
+    "https://smsa.ch/e",
+    "https://www.smsa.ch/",
+    "https://www.schaublin.ch/",
+    "https://www.machinetools.com/ja/brands/schaublin",
+    "https://www.directindustry.com/prod/schaublin-machines-24715.html",
+    "https://www.machinetools.com/ja/brands/schaublin/models",
+    "https://pdf.directindustry.com/ja/pdf/schaublin-machines-24715.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA manufacturing customer case study",
+   "results": [
+    "https://smsa.ch/e",
+    "https://www.smsa.ch/",
+    "https://www.schaublin.ch/",
+    "https://www.fmsmanufacturing.com/schaublin-machines-sa",
+    "https://www.bachofen.ch/en/references/schaublin-machines-sa/",
+    "http://www.schaublin.ch/eng/products/clamps",
+    "https://www.practicalmachinist.com/forum/threads/new-schaublin-vmc.312213/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://reseller.brivo.com/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/schaublin-machines-sa-profile_b5ce943bf42e09a2",
+    "https://pitchbook.com/profiles/company/619929-55",
+    "https://rocketreach.co/schaublin-sa-profile_b5eab898f42e7a45",
+    "https://www.zoominfo.com/c/schaublin-machines-sa/1243401524",
+    "https://www.crunchbase.com/organization/schaublin-machines",
+    "https://www.similarweb.com/company/smsa.ch/",
+    "https://www.northdata.com/Schaublin+Machines+SA,+Bévilard/CHE-105.459.122"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Schaublin Machines SA",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/tag/mentor",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Schaublin Machines SA",
+   "results": [
+    "https://jf.x.com/images/media-preview/2111101219049734593",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/tbtimes_rays/status/2127868551315026060",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/TDavenport_NFL/status/2123151312934084792",
+    "https://x.com/theo_mackie/status/2121354578801340558"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Schaublin Machines SA",
+   "results": [
+    "https://in.linkedin.com/company/schaublinmachinessa",
+    "https://ch.linkedin.com/company/schaublin-sa",
+    "https://www.linkedin.com/company/schaublin-medica",
+    "https://www.linkedin.com/posts/schaublinmachinessa_excellence-turnkey-precision-activity-7234213104996302848-ZaU1",
+    "https://ch.linkedin.com/in/benoît-zumsteg-a7542348",
+    "https://uk.linkedin.com/in/frank-boston-4834622a",
+    "https://www.linkedin.com/pulse/schaublin-sa-when-how-all-started-claude-ballif"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Schaublin Machines SA",
+   "results": [
+    "https://www.facebook.com/people/Schaublin-Machines-SA/100087641042087/",
+    "https://www.facebook.com/Schaublin-Machines-SA-218537821638903/",
+    "https://www.facebook.com/people/Schaublin-machines/100066810090707/",
+    "https://www.facebook.com/groups/2031159540455660/",
+    "https://www.facebook.com/100087641042087/posts/-discover-the-conventional-lathes-from-schaublin-machines-sa-we-are-excited-to-p/549329844665046/",
+    "https://www.facebook.com/100087641042087/posts/-𝗠𝗲𝗲𝘁-𝗢𝘂𝗿-𝗦𝗮𝗹𝗲𝘀-𝗧𝗲𝗮𝗺-𝗮𝘁-𝗦𝗰𝗵𝗮𝘂𝗯𝗹𝗶𝗻-𝗠𝗮𝗰𝗵𝗶𝗻𝗲𝘀-𝗦𝗔-were-excited-to-introduce-our-dedi/474038718860826/",
+    "https://www.facebook.com/100087641042087/posts/-𝗠𝗲𝗲𝘁-𝘁𝗵𝗲-𝗦𝗰𝗵𝗮𝘂𝗯𝗹𝗶𝗻-𝗠𝗮𝗰𝗵𝗶𝗻𝗲𝘀-𝗦𝗔-𝗥𝗗-𝗧𝗲𝗮𝗺at-schaublin-machines-sa-our-research-and/482432998021398/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA note 社長",
+   "results": [
+    "https://smsa.ch/e",
+    "https://ch.linkedin.com/in/benoît-zumsteg-a7542348",
+    "https://www.smsa.ch/",
+    "https://rocketreach.co/schaublin-machines-sa-management_b5ce943bf42e09a2",
+    "https://www.schaublin.ch/",
+    "https://www.dnb.com/business-directory/company-profiles.schaublin_machines_sa.6261202a78f5fa98899ee72dd08fe321.html",
+    "http://www.schaublin-mt.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schaublin Machines SA X 投稿",
+   "results": [
+    "https://smsa.ch/e",
+    "https://smsa.ch/e/machines",
+    "http://www.schaublin.ch/eng/pages/index",
+    "http://www.schaublin-mt.com/",
+    "https://greub.ch/en/schaublin-machines/",
+    "http://www.schaublin-mt.com/equipment.html",
+    "https://shop.schaublinmachines.com/en/contact-us"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部26頁・検索13回）"
+ }
+}

@@ -1,0 +1,983 @@
+{
+ "name": "Heidelberger Druckmaschinen",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T19:35:33.243657+00:00",
+ "official_url": "https://www.heidelberg.com/global/en/index.jsp",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$724,000",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Kurfuersten-Anlage 52-60, Heidelberg, 69115, DE",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1850",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Print and Packaging Solutions | HEIDELBERG",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Commercial print production",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Postpress for digital printing",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Press control systems",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Inline-flexo printing",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Promatrix 106 CS",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Promatrix 106 CSB",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Promatrix 145 CS/CSB",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Promatrix 106 FC",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Duopress Power 106 FCSB",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Square-cut label production",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Training & consulting",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "PMC Germany Training Program",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Alcohol-free printing",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "LE UV & LED UV printing",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Articles of association and rules of procedure",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Procurement/Suppliers",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Heidelberg Procurement",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Reports and presentations",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Graduates & professionals",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "CHINA PRINT 2025",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "WHEREVER SCALE MEETS PRECISION.",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "We need your consent to load the YouTube Video service",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "We use a third party service to embed video content that may collect data about your activity. Please review the details and accept the service to watch this video.",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "10 Years of Prinect Production",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Portal steigert Effektivität um 16 Prozentpunkte",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Vertrag umfasst auch Beratung und Training",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Zum vereinbarten Paket gehören neben der Druckmaschine der Arbeitsablauf, Verbrauchsmaterialien sowie Training, Beratung und Service. Der Leistungsumfang reicht bei diesem Kunden damit von der technischen Ausstattung über die Versorgung mit Materialien bis zur Unterstützung beim Einsatz. Das Vertragsmodell verbindet diese Bestandteile in einer Vereinbarung.",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Beim ebenfalls eingesetzten HEIDELBERG Portal verweist das Unternehmen auf einen messbaren Effekt: Threlights Gesamtanlageneffektivität stieg nach Unternehmensangaben um 16 Prozentpunkte. Diese Kennzahl beschreibt die Wirkung des Portaleinsatzes bei dem japanischen Kunden.",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Wer in Heidelberger Druckmaschinen investiert ist oder einen Einstieg prüft, sollte die Lage jetzt neu bewerten. Die Gratis-Analyse vom 4. Dezember gibt die klare Antwort – und zeigt, warum Abwarten gerade jetzt riskanter sein kann, als es wirkt.",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen AG, established in 1850, is an innovative technology company with a leading position in the global printing industry.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "キヤノン株式会社のグループ会社であるキヤノンプロダクションプリンティング（Canon Production Printing Holding B.V.、本社：オランダ・フェンロー、CEO：吉田智、以下「CPP社」）とHeidelberger Druckmaschinen AG（本社：ドイツ・ハイデルベルグ、CEO：Ludwin Monz.、以下「ハイデルベルグ社」）は、商業印刷分野における枚葉インクジェット印刷機の販売に関するグローバルでの業務提携について2024年5月17日に合意しました",
+    "url": "https://global.canon/ja/news/2024/20240528.html",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、ハイデルベルグ社は商業印刷事業者のニーズに応じて、オフセット印刷・デジタル印刷双方の幅広い製品ポートフォリオを提案できるほか、CPP社の印刷機をハイデルベルグ社の印刷アプリケーション「Prinect」とも連携することで、オフセット印刷とデジタル印刷で異なるワークフローをシームレスに統合したソリューションを提供することができます",
+    "url": "https://global.canon/ja/news/2024/20240528.html",
+    "pass": 3
+   },
+   {
+    "quote": "Zum Hauptinhalt springen",
+    "url": "https://japan.ahk.de/de/mitgliedschaft/mitgliederverzeichnis/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "Press, Sustainability, Workflow, Offset, Printing, Digital Printing, Commercial Printing, Digitalization, Prepress, Label Printing, Consumables, Sheetfed, Postpress, Prinect, Used Presses, Packaging Printing, Hybrid Production",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The company is also focusing on expanding into new business areas such as high-precision plant engineering with integrated control, automation technology and robotics as well as the growing green technologies.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "With a strong international presence in approximately 170 countries, the creative power and expertise of its around 9,500 employees, its own production facilities in Europe, China and the USA and one of the largest global sales and service networks, the company is well-positioned for future growth.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.heidelberg.com/global/en/global_content/legal_notices.jsp",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.heidelberg.com/global/en/global_content/privacy_statement.jsp",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Salesforce Marketing Cloud Account Engagement",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen has approximately",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is EUR",
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Print & Packaging Equipment",
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Aktiengesellschaft - Depositary Receipt Price Target Decreased by 18.42% to $0.76",
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "💼 Professional services",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "In most cases it can be easily calculated by multiplying the share price with the amount of outstanding shares.",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Stock prices are delayed, the delay can range from a few minutes to several hours.",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "For inquiries or if you want to report a problem write to",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Heidelberger Druckmaschinen AG (HEIDELBERG) is continuing to expand the installed base of its Jetfire 50 industrial inkjet system and has secured its first customer in Finland, Waasa Graphics Oy.",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The company is also focusing on expanding into new business areas such as high-precision plant engineering with integrated control, automation technology and robotics as well as the growing green technologies.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "✈️ Aircraft manufacturers",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "🚀 Aerospace & Defense ETFs",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "⚙️ Machinery manufacturing",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japanese print service provider optimizes print production with the HEIDELBERG Portal",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Threelight Inc., Tokyo, shows how a print shop can use production data to build an entirely new company culture. Founded in 1987 and now employing 91 people, the Japanese print service provider has evolved over recent years from a conventional print shop into a provider of integrated print, digital, and event solutions.",
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "pass": 1
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Aktie: Abo-Deal in Japan ist unter Dach und Fach | Trading-Treff",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen setzt bei Threelight Inc. in Japan auf einen Subscription-Plus-Vertrag, der die Maschine mit einem umfassenden Dienstleistungspaket verbindet. Der Druckdienstleister nutzt eine Speedmaster CX 104 zusammen mit Software, Verbrauchsmaterialien und Betreuung. Heidelberg beschrieb den Einsatz am 26. November.",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Beim ebenfalls eingesetzten HEIDELBERG Portal verweist das Unternehmen auf einen messbaren Effekt: Threlights Gesamtanlageneffektivität stieg nach Unternehmensangaben um 16 Prozentpunkte. Diese Kennzahl beschreibt die Wirkung des Portaleinsatzes bei dem japanischen Kunden.",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "HEIDELBERG JAPAN K.K.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "3-31-8 Higashi-Shinagawa, Shinagawa-ku, Tokyo 140-8541",
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "■ Branch offices: Aichi (Nagoya), Osaka",
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "キヤノン株式会社のグループ会社であるキヤノンプロダクションプリンティング（Canon Production Printing Holding B.V.、本社：オランダ・フェンロー、CEO：吉田智、以下「CPP社」）とHeidelberger Druckmaschinen AG（本社：ドイツ・ハイデルベルグ、CEO：Ludwin Monz.、以下「ハイデルベルグ社」）は、商業印刷分野における枚葉インクジェット印刷機の販売に関するグローバルでの業務提携について2024年5月17日に合意しました",
+    "url": "https://global.canon/ja/news/2024/20240528.html",
+    "pass": 3
+   },
+   {
+    "quote": "HEIDELBERG JAPAN K.K.",
+    "url": "https://japan.ahk.de/de/mitgliedschaft/mitgliederverzeichnis/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "■ Niederlassungen: Aichi (Nagoya), Osaka",
+    "url": "https://japan.ahk.de/de/mitgliedschaft/mitgliederverzeichnis/heidelberg-japan-k.k",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "A total of around 9,500 employees together with our sales partners at 250 sites in 170 countries around the globe ensure the implementation of our customers’ requirements and our continuous development on the market.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Revenue",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Heidelberger Druckmaschinen",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "With a strong international presence in approximately 170 countries, the creative power and expertise of its around 9,500 employees, its own production facilities in Europe, China and the USA and one of the largest global sales and service networks, the company is well-positioned for future growth.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Heidelberger Druckmaschinen?",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Heidelberger Druckmaschinen have?",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Aktiengesellschaft (ETR:HDD) Revenue",
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen (HDD.DE) - Revenue",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue for Heidelberger Druckmaschinen (HDD.DE)",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue in 2026 (TTM):",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "'s latest financial reports the company's current revenue (TTM",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": ". In 2025 the company made a revenue of",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "an increase over the revenue in the year 2024 that were of",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": ". The revenue is the total amount of income that a company generates by the sale of goods or services. Unlike with the",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue history for Heidelberger Druckmaschinen from 2010 to 2026",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "The market capitalization sometimes referred as Marketcap, is the value of a publicly listed company.",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Heidelberger Druckmaschinen Aktie: Abo-Deal in Japan ist ... — 4 days ago · Heidelberger Druckmaschinen setzt bei Threelight Inc. in Japan auf einen Subscription-Plus-Vertrag, der die Maschine mit einem umfassenden Dienstleistungspaket verbindet.",
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberg Japan K.K. | LinkedIn — Our mission is to shape the digital future of our industry. | We are a wholly owned subsidiary of Heidelberger Druckmaschinen AG in Japan and we are here to improve your entire business.",
+    "url": "https://jp.linkedin.com/company/heidelberg-japan-k-k",
+    "pass": 3
+   },
+   {
+    "quote": "HEIDELBERG JAPAN K.K. — About Heidelberger Druckmaschinen AG, established in 1850, is an innovative technology company with a leading position in the global printing industry.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "キヤノンとハイデルベルグ社が枚葉インクジェット印刷機のグローバル... — May 28, 2024 · キヤノン株式会社のグループ会社であるキヤノンプロダクションプリンティングとHeidelberger Druckmaschinen AGは、商業印刷分野における枚葉インクジェット印刷機の販売に関するグローバルでの業務提携について2024年5月17日に合意しました。",
+    "url": "https://global.canon/ja/news/2024/20240528.html",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen - Wikipedia — Heidelberger Druckmaschinen AG (German pronunciation: [ˈhaɪdl̩ˌbɛʁɡɐ ˈdʁʊkmaˌʃiːnən ʔaːˈɡeː] ⓘ), sometimes referred to as Heidelberg or Heideldruck for short, is a German precision mechanical engineering company with registered offices in Heidelberg (Baden-Württemberg) and headquarters in nearby Wiesloch - Walldorf (Baden-Württemberg). [3] The company offe",
+    "url": "https://en.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "pass": 3
+   },
+   {
+    "quote": "印刷業界向けのソリューション | HEIDELBERG Japan — Oct 22, 2026 · 1850年3月11日、まさに今から175年前、ヘマー、ハム＆カンパニーの鐘鋳造所兼機械工場がフランケンタールに開業しました。 鐘の製造に加え、印刷機も製造しており、これが現在のHeidelberger Druckmaschinen AG（ハイデルベルグ）の礎となりました。",
+    "url": "https://www.heidelberg.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "HEIDELBERG JAPAN K.K. — Über Die Heidelberger Druckmaschinen Aktiengesellschaft ist ein innovatives Technologieunternehmen mit führender Position in der globalen Druckindustrie.",
+    "url": "https://japan.ahk.de/de/mitgliedschaft/mitgliederverzeichnis/heidelberg-japan-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberg Japan K.K. - LinkedIn — Our mission is to shape the digital future of our industry. | We are a wholly owned subsidiary of Heidelberger Druckmaschinen AG in Japan and we are here to improve your entire business.",
+    "url": "https://jp.linkedin.com/company/heidelberg-japan-k-k",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Revenue, Funding & ValuationInvestor Relations Reports and Presentations | HEIDELBERGHeidelberger Druckmaschinen - WikipediaHeidelberger Druckmaschinen Aktiengesellschaft (ETR:HDD) RevenueHeidelberger Druckmaschinen (HDD.DE) - RevenueHeidelberg Industry Revenue, Funding & ValuationHeidelberger Druckmaschinen AG Information - RocketReach — With a strong international pre",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Aktiengesellschaft (ETR:HDD) Revenue — 1 day ago · Current and historical revenue information for Heidelberger Druckmaschinen Aktiengesellschaft (ETR:HDD) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen (HDD.DE) - Revenue — In 2025 the company made a revenue of $2.71 Billion USD an increase over the revenue in the year 2024 that were of $2.38 Billion USD. The revenue is the total amount of income that a company generates by the sale of goods or services. Unlike with the earnings no expenses are subtracted.",
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen AG Information - RocketReach — Heidelberger Druckmaschinen AG is a Printing, Machinery Manufacturing, and Industrial Machinery & Equipment company located in Heidelberg, Baden-Wuerttemberg with $2.5 billion in revenue and 3,028 employees.",
+    "url": "https://rocketreach.co/heidelberger-druckmaschinen-ag-profile_b5c49893f42e0dc7",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Rosa Arza on X: \"#Noticia Noticia: Gran interés en las ... #Noticia Noticia: Gran interés en las soluciones presentadas por HEIDELBERG en All in Print China 2026: All in Print China 2026, que acaba de concluir en Shanghái, ha confirmado de forma severa que las soluciones de Heidelberger Druckmaschinen AG (HEIDELBERG)… dlvr. it/TWHKGZ",
+    "url": "https://x.com/Grafica_Online/status/2120413814638469560",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Heidelberger Druckmaschinen AG - LinkedIn Shaping the Future of Print and Beyond. | HEIDELBERG is a leading technology company that has been standing for innovation, quality and reliability in mechanical engineering worldwide for 175...",
+    "url": "https://www.linkedin.com/company/heidelberg",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen AG | LinkedIn Shaping the Future of Print and Beyond. | HEIDELBERG is a leading technology company that has been standing for innovation, quality and reliability in mechanical engineering worldwide for 175...",
+    "url": "https://de.linkedin.com/company/heidelberg",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen AG: Jobs | LinkedIn Shaping the Future of Print and Beyond. | HEIDELBERG is a leading technology company that has been standing for innovation, quality and reliability in mechanical engineering worldwide for 175...",
+    "url": "https://www.linkedin.com/company/heidelberg/jobs/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen AG: Jobangebote | LinkedIn Shaping the Future of Print and Beyond. | HEIDELBERG is a leading technology company that has been standing for innovation, quality and reliability in mechanical engineering worldwide for 175...",
+    "url": "https://de.linkedin.com/company/heidelberg/jobs",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Heidelberg North America | Marietta GA - FacebookHeidelberg | Heidelberg - FacebookHeidelberg Austria / Österreich | Wien - FacebookHeidelberger Druckmaschinen Vertrieb Deutschland GmbH1x1_HEIDELBERG_is_everywhere_Packaging.mp4 - FacebookHeidelberger Druckmaschinen AG Azubis - Facebook 3 days ago · By pairing advanced press technology with HEIDELBERG Performance Services, monthly optimization revi",
+    "url": "https://www.facebook.com/Heidelberg.NA/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberg | Heidelberg - FacebookHeidelberg Austria / Österreich | Wien - FacebookHeidelberger Druckmaschinen Vertrieb Deutschland GmbH1x1_HEIDELBERG_is_everywhere_Packaging.mp4 - FacebookHeidelberger Druckmaschinen AG Azubis - Facebook Nov 2, 2026 · Premiere at LOUPE India 2026: Gallus and HEIDELBERG unveil the new Gallus Flexomaster. With the Flexomaster—developed specifically for the Indian ma",
+    "url": "https://www.facebook.com/HEIDELBERG.LOVE/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberg Austria / Österreich | Wien - FacebookHeidelberger Druckmaschinen Vertrieb Deutschland GmbH1x1_HEIDELBERG_is_everywhere_Packaging.mp4 - FacebookHeidelberger Druckmaschinen AG Azubis - Facebook Oct 29, 2026 · HEIDELBERG treibt seine strategische Weiterentwicklung konsequent voran: Die Übernahmen des manroland sheetfed Lifecycle-Geschäfts und der Produktion von POLAR stärken das Kerngesch",
+    "url": "https://www.facebook.com/Heidelberg.AT.Druck/",
+    "pass": 3
+   },
+   {
+    "quote": "Heidelberger Druckmaschinen Vertrieb Deutschland GmbH1x1_HEIDELBERG_is_everywhere_Packaging.mp4 - FacebookHeidelberger Druckmaschinen AG Azubis - Facebook Apr 5, 2021 · Heidelberger Druckmaschinen Vertrieb Deutschland GmbH, Wiesloch. 6 likes. Local business Nov 11, 2026 · As a system integrator, HEIDELBERG connects these steps into one workflow. Powerful machines, digitally connected. Consumables ",
+    "url": "https://www.facebook.com/HDD2018/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.heidelberg.com/global/en/index.jsp",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/heidelberg-japan-k-k",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://global.canon/ja/news/2024/20240528.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/de/mitgliedschaft/mitgliederverzeichnis/heidelberg-japan-k.k",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Grafica_Online/status/2120413814638469560",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/heidelberg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/heidelberg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/heidelberg/jobs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/heidelberg/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Heidelberg.NA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HEIDELBERG.LOVE/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Heidelberg.AT.Druck/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HDD2018/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Heidelberger Druckmaschinen 日本 導入",
+   "results": [
+    "https://trading-treff.de/wirtschaft/heidelberger-druckmaschinen-aktie-abo-deal-in-japan-ist-unter-dach-und-fach",
+    "https://jp.linkedin.com/company/heidelberg-japan-k-k",
+    "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "https://global.canon/ja/news/2024/20240528.html",
+    "https://www.heidelberg.com/jp",
+    "https://www.heidelberg.com/jp/ja/company/about_us/corporate_profile/content_page_1.jsp",
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/heidelberg-ties-up-japanese-service-deal-as-half-year-orders-outpace-revenue/70568276"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heidelberger Druckmaschinen 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heidelberger Druckmaschinen Japan",
+   "results": [
+    "https://www.heidelberg.com/jp",
+    "https://www.heidelberg.com/jp/ja/company/about_us/corporate_profile/content_page_1.jsp",
+    "https://japan.ahk.de/en/membership/member-directory/heidelberg-japan-k.k",
+    "https://japan.ahk.de/de/mitgliedschaft/mitgliederverzeichnis/heidelberg-japan-k.k",
+    "https://jp.linkedin.com/company/heidelberg-japan-k-k",
+    "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/heidelberg-ties-up-japanese-service-deal-as-half-year-orders-outpace-revenue/70568276",
+    "https://heidelbergjapan.com/company/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heidelberger Druckmaschinen manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Heidelberger Druckmaschinen white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.verkada.com/partners/",
+    "https://www.myresellergenie.com/",
+    "https://www.reseller.co.nz/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heidelberger Druckmaschinen founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "https://prospeo.io/c/heidelberger-druckmaschinen-revenue",
+    "https://stockanalysis.com/quote/etr/HDD/revenue/",
+    "https://companiesmarketcap.com/heidelberger-druckmaschinen/revenue/",
+    "https://rocketreach.co/heidelberger-druckmaschinen-ag-profile_b5c49893f42e0dc7",
+    "https://prospeo.io/c/heidelberg-industry-revenue",
+    "https://www.heidelberg.com/global/en/about_heidelberg/investor_relations/financial_publications/financial_reports/reports_presentations.jsp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Heidelberger Druckmaschinen",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/urumaicizhi",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Heidelberger Druckmaschinen",
+   "results": [
+    "https://x.com/E_Boeminghaus/status/2065348758548668510",
+    "https://x.com/",
+    "https://x.com/Grafica_Online/status/2120413814638469560",
+    "https://x.com/BMSInvests/status/2125294395242971568",
+    "https://x.com/BMSInvests",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/PeterObi/status/2112468810644988295"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Heidelberger Druckmaschinen",
+   "results": [
+    "https://www.linkedin.com/company/heidelberg",
+    "https://de.linkedin.com/company/heidelberg",
+    "https://www.linkedin.com/company/heidelberg/jobs/",
+    "https://de.linkedin.com/company/heidelberg/jobs",
+    "https://mk.linkedin.com/jobs/view/order-management-specialist-at-heidelberger-druckmaschinen-ag-4484041716",
+    "https://in.linkedin.com/jobs/view/sales-manager-label-gallus-at-heidelberger-druckmaschinen-ag-4451667190",
+    "https://cn.linkedin.com/company/heidelberg"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Heidelberger Druckmaschinen",
+   "results": [
+    "https://www.facebook.com/Heidelberg.NA/",
+    "https://www.facebook.com/HEIDELBERG.LOVE/",
+    "https://www.facebook.com/Heidelberg.AT.Druck/",
+    "https://www.facebook.com/HDD2018/",
+    "https://www.facebook.com/heidelbergerdruck/",
+    "https://www.facebook.com/heidelbergerdruck/videos/1x1_heidelberg_is_everywhere_packagingmp4/1457492933020707/",
+    "https://www.facebook.com/p/Heidelberger-Druckmaschinen-AG-Azubis-100063636544986/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heidelberger Druckmaschinen note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "https://www.heidelberg.com/global/en/newsletter_2/press_release_newsletter_218433.html",
+    "https://www.bloomberg.com/profile/person/19256269",
+    "https://www.heidelberg.com/global/en/about_heidelberg/press_relations/press_release/press_release_details/press_release_218433.jsp",
+    "https://www.handelsblatt.com/unternehmen/industrie/juergen-otto-wie-ein-untypischer-sanierer-heideldruck-retten-will-01/100088002.html",
+    "https://www.labelsandlabeling.com/news/conventional-printing/changes-management-board-heidelberg",
+    "https://www.piworld.com/article/heidelberg-names-new-ceo/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Heidelberger Druckmaschinen X 投稿",
+   "results": [
+    "https://de.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "https://en.wikipedia.org/wiki/Heidelberger_Druckmaschinen",
+    "https://www.instagram.com/heidelbergerdruck/",
+    "https://www.youtube.com/heidelbergerdruck",
+    "https://www.heidelberg.com/global/en/index.jsp",
+    "https://www.heidelberg.com/de",
+    "https://my-cx104.heidelberg.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索12回）"
+ }
+}

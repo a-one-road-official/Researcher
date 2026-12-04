@@ -1,0 +1,940 @@
+{
+ "name": "光工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T19:32:35.940864+00:00",
+ "official_url": "https://kaikoukan.jp/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "海に囲まれた日本は、貿易量全体の99%以上を船が運び、国内でも約40%以上を船が運んでいます",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol24 隅田船舶工業株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "先輩に聞いてみた! vol23 三信船舶電具株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "vol22サンコーエンジニアリング株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol21三洋商事株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol20富士貿易株式会社」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "「先輩に聞いてみた! vol19株式会社横浜通商」を掲載しました",
+    "url": "https://www.kaikoukan.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "市光工業株式会社-Welcome to Ichikoh website-",
+    "url": "https://www.ichikoh.com/",
+    "pass": 3
+   },
+   {
+    "quote": "2005年11月10日付発表のプレスリリース参考日本語訳",
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "pass": 3
+   },
+   {
+    "quote": "日本アイ・ビー・エム株式会社(本社：東京都港区、社長：大歳卓麻、以下日本IBM)とダッソー・システムズ (本社 仏パリNasdaq: DASTY, Euronext Paris: #13065, DSY.PA)は、本日、グローバルに展開する自動車用ランプとミラーの専門メーカーである市光工業株式会社（本社：東京都品川区、社長：市川侑男、以下、市光工業）が、IBMとダッソー・システムズのPLMソリューションの活用により設計ナビゲーションの構築および新モデリング手法を確立、設計業務プロセスの改革を実現したことを発表しました",
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "pass": 3
+   },
+   {
+    "quote": "IBMアジア・パシフィック・サービス株式会社PLMソリューションズ アジアパシフィックディレクター 竹内淳一は、「市光工業様をはじめとする、自動車OEMと密接な協力関係にあるサプライヤーの皆様は、自動車業界のバリューネットにおいて不可欠な要素を担うようになってきています",
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "pass": 3
+   },
+   {
+    "quote": "（日本語）、",
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "pass": 3
+   },
+   {
+    "quote": "光工業様 の導入事例 | ISO9001 | JMAQA 一般社団法人日本能率協会 審査登録センター",
+    "url": "https://jmaqa.jma.or.jp/9001qms/case/hikarikougyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "【連載：効果的な運用事例 光工業株式会社様 [ISO9001] 】",
+    "url": "https://jmaqa.jma.or.jp/9001qms/case/hikarikougyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "−日本能率協会審査登録センター（JAMQA）の審査についてご意見をください",
+    "url": "https://jmaqa.jma.or.jp/9001qms/case/hikarikougyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本能率協会では、インタビュー内にもあるように、様々なニーズやお悩みに対して幅広くご提案をすることが可能です",
+    "url": "https://jmaqa.jma.or.jp/9001qms/case/hikarikougyo.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社では得意先との対話を大切にしていますので、私たちも日本を代表する完成車メーカーの開発者とコミュニケーションを重ね、一人ひとりの声に寄り添い、その思いを形にしていくことを強く意識しています",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "東京都新宿区新小川町5-19",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本マスタートラスト信託銀行株式会社（信託口）",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "INVERSIS / IICS JAPAN",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "1971年 株式を東京証券取引市場第一部に指定替",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "会津大学、秋田大学、大阪大学、九州大学、千葉大学、東海大学、長岡技術科学大学、新潟大学、日本工業大学",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本特殊塗料(株)【東証スタンダード上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「有光工業」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   },
+   {
+    "quote": "代理店・取扱店の登録、",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   },
+   {
+    "quote": "「有光工業」の代理店・取扱店：23件",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   },
+   {
+    "quote": "〒105-0004 東京都港区新橋5-7-12 ひのき屋ビル 8F",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   },
+   {
+    "quote": "〒192-0063 東京都八王子市元横山町2-6-21",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   },
+   {
+    "quote": "〒130-8720 東京都墨田区亀沢2-16-8",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   },
+   {
+    "quote": "（日本製鉄（株）瀬戸内製鉄所広畑地区構内）",
+    "url": "https://www.hikari-kk.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "溶材・線材・鋼機のことなら光工業株式会社へ│愛知県大府市",
+    "url": "https://www.hkr-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "光工業株式会社は、昭和17年に創業してから80年余り、溶接に関する総合メーカーとして溶接技術の蓄積に努めてまいりました",
+    "url": "https://www.hkr-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "光工業株式会社では、未知なる可能性に満ちた人材の採用・育成に力を入れています",
+    "url": "https://www.hkr-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "私ども光工業株式会社は、昭和39年（1964年）創設以来、移り変わる時代を越えて存続し続ける事こそが企業の第一義と考え、その時々のお客様にとって、必要不可欠な存在になる事を目標に活動して参りました",
+    "url": "https://www.hikari-kogyo.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "以降2012年まで増加を続け、最盛期には全世界で生産される日本車の30％に当社製品が採用されるまでに成長",
+    "url": "https://www.hikari-kogyo.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "【ULプレスで加工限界の16分の1を実現】で、一般社団法人日本鍛圧工業会主催MF（Metal Forming）大賞2022-2023を受賞",
+    "url": "https://www.hikari-kogyo.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "栃木県日光市に本社を構える光工業株式会社は、豊かな自然と世界遺産に登録された日光の社寺を有する歴史文化に恵まれた地域において事業活動を行う企業として、「品質と技術の向上」と「環境保全の推進」を経営の重要課題と位置付けています",
+    "url": "https://www.hikari-kogyo.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "光工業株式会社は、女性の活躍を推進している企業として、厚生労働大臣が認定する「えるぼし認定」を令和7年12月17日付で取得しました",
+    "url": "https://www.hikari-kogyo.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都、大阪府",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233975/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "NEXCO西日本コンサルタンツ(株)【NEXCO西日本グループ】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233975/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本で株式上場している企業は4000以上ありますが、意外と知られていないけど面白い事業をやっている会社はたくさんあります",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "株式投資をやってる人におすすめですが、そうでない人も「製造業」を中心に、日本の企業について知りたいという人はぜひこのマガジン登録してみてください",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "IBMアジア・パシフィック・サービス株式会社PLMソリューションズ アジアパシフィックディレクター 竹内淳一は、「市光工業様をはじめとする、自動車OEMと密接な協力関係にあるサプライヤーの皆様は、自動車業界のバリューネットにおいて不可欠な要素を担うようになってきています",
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "pass": 3
+   },
+   {
+    "quote": "国内大手自動車メーカーのランプに関するOEM製造を手掛ける市光工業",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "日本アイ・ビー・エム株式会社(本社：東京都港区、社長：大歳卓麻、以下日本IBM)とダッソー・システムズ (本社 仏パリNasdaq: DASTY, Euronext Paris: #13065, DSY.PA)は、本日、グローバルに展開する自動車用ランプとミラーの専門メーカーである市光工業株式会社（本社：東京都品川区、社長：市川侑男、以下、市光工業）が、IBMとダッソー・システムズのPLMソリューションの活用により設計ナビゲーションの構築および新モデリング手法を確立、設計業務プロセスの改革を実現したことを発表しました",
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用ランプ専門のメーカー！【東証プライム上場】／自動車の顔を創る開発・設計・生産に携われます！／福利厚生充実／土日休み／年間休日121日",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "1983年 子会社・九州市光を設立",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2014年 無錫光生科技有限公司を100%子会社化",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2023年3月 会社分割（吸収分割）の方法により、ミラー事業を子会社の美里工業へ承継",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "2024年8月 子会社のPIAAを宇佐美グループへ売却",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本特殊塗料(株)【東証スタンダード上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "(株)イボキン【東証スタンダード市場上場】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "メイコーグループ【(株)メイコー（東証プライム市場上場）／(株)山形メイコー／(株)宮城メイコー／メイコーエレクディベロップ(株)】",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本で株式上場している企業は4000以上ありますが、意外と知られていないけど面白い事業をやっている会社はたくさんあります",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Proton Holdings Berhad",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "「有光工業」の代理店・取扱店 - indexPro",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "市 光工業 株式会社-Welcome to Ichikoh website- — 市 光工業 株式会社-Welcome to Ichikoh website- 市光工業株式会社 https://www.ichikoh.com",
+    "url": "https://www.ichikoh.com/",
+    "pass": 3
+   },
+   {
+    "quote": "市 光工業 、IBMとダッソー・システムズのPLMソリューション ... — 市 光工業 、IBMとダッソー・システムズのPLMソリューション ... Dassault Systèmes https://www.3ds.com > ... > プレスリリース",
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "pass": 3
+   },
+   {
+    "quote": "市 光工業 (株)の会社概要 | マイナビ2028 — 市 光工業 (株)の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp449 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "pass": 3
+   },
+   {
+    "quote": "[生成AI分析] 市 光工業 (株) - MarkLines — [生成AI分析] 市 光工業 (株) - MarkLines Automotive Industry Portal MarkLines https://www.marklines.com > top500 > ichikoh-industries",
+    "url": "https://www.marklines.com/ja/top500/ichikoh-industries",
+    "pass": 3
+   },
+   {
+    "quote": "「 光工業 」の 代理店 1社 注目ランキング【2026年】 - Metoree — 「 光工業 」の 代理店 1社 注目ランキング【2026年】 - Metoree Metoree https://metoree.com > 会社一覧 > 光工業株式会社",
+    "url": "https://metoree.com/companies/80938/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "「来 光工業 」の 代理店 5社 注目ランキング【2026年】 - Metoree — 「来 光工業 」の 代理店 5社 注目ランキング【2026年】 - Metoree Metoree https://metoree.com > 会社一覧 > 株式会社来光工業",
+    "url": "https://metoree.com/companies/6042/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "「有 光工業 」の 代理店 ・取扱店 - indexPro — 「有 光工業 」の 代理店 ・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す",
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "pass": 3
+   },
+   {
+    "quote": "「有 光工業 」の 代理店 164社 注目ランキング【2026年】 — 「有 光工業 」の 代理店 164社 注目ランキング【2026年】 Metoree https://metoree.com > 会社一覧 > 有光工業株式会社",
+    "url": "https://metoree.com/companies/3835/distributors/",
+    "pass": 3
+   },
+   {
+    "quote": "企業情報｜ 光工業 株式会社 — 企業情報｜ 光工業 株式会社 hikari-kk.jp https://hikari-kk.jp > company",
+    "url": "https://hikari-kk.jp/company",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要｜ 光工業 株式会社 — 会社概要｜ 光工業 株式会社 hikari-kk.co.jp https://www.hikari-kk.co.jp > company",
+    "url": "https://www.hikari-kk.co.jp/company/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "溶材・線材・鋼機のことなら 光工業 株式会社へ  愛知県大府市 — 溶材・線材・鋼機のことなら 光工業 株式会社へ  愛知県大府市 hkr-k.co.jp https://www.hkr-k.co.jp",
+    "url": "https://www.hkr-k.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社情報紹介 - 光工業株式会社 — 会社情報紹介 - 光工業株式会社 光工業株式会社 https://www.hikari-kogyo.com > company",
+    "url": "https://www.hikari-kogyo.com/company/",
+    "pass": 3
+   },
+   {
+    "quote": "光工業 (株)の会社概要 | マイナビ2028 — 光工業 (株)の会社概要 | マイナビ2028 マイナビ https://job.mynavi.jp > search > corp233975 > outline",
+    "url": "https://job.mynavi.jp/28/pc/search/corp233975/outline.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "市 光工業 （7244）株価・今後の見通し・予想｜noteマネー 市 光工業 （7244）株価・今後の見通し・予想｜noteマネー note https://note.com > noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-7244",
+    "pass": 3
+   },
+   {
+    "quote": "知られざるガリバー031 市 光工業 ｜よしき - note 知られざるガリバー031 市 光工業 ｜よしき - note note https://note.com > ビジネス > ビジネス全般",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "市 光工業 （7244）株価・今後の見通し・予想｜ note マネー 市 光工業 （7244）株価・今後の見通し・予想｜ note マネー note https://note.com > noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-7244",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "市光工業（7244）株価・今後の見通し・予想｜noteマネー",
+    "url": "https://note.com/tag/vm/investment_money/company-7244",
+    "pass": 3
+   },
+   {
+    "quote": "知られざるガリバー031 市光工業｜よしき",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "同じランプ企業として「遠藤照明」が割安かつ高成長。「ウシオ電機」はランプ企業から脱却して半導体製造企業（EUV露光装置）として変身を遂げている企業ですがこちらは自動車向けヘッドランプに特化して、今後のEV社会、自動運転社会に必要な光学設計技術において先端を走っており、まだまだ成長の余地があります。",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "それでいてPBR１倍以下、PERも10倍以下と安心感があります。",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "ただ企業としての評価は★5に近いレベルであり業績や企業の成長という意味では文句なしなのですが、",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "、投資対象としての魅力がかなり低いところが難点。親会社が支配的地位にあるため配当低いし株価を上げることにそれほど積極的でないんですよ。",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "それでも長期的にはPBR1倍より下で買って、多少の上下に動じずにずっと持ち続けたい企業ですね。",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "自動車用LEDヘッドライトやランプが超強い。主要顧客はトヨタ系",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   },
+   {
+    "quote": "自動車のデザインの格好良さに欠かせない「ランプ」部分。ある意味核ともいえる部分をガッツリ抑えているのが強い。",
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "論評社 on X: \"【オアシス、市 光工業 株5.39%】 カヤバ ... 論評社 on X: \"【オアシス、市 光工業 株5.39%】 カヤバ ... X https://x.com > @ronpyousha_",
+    "url": "https://x.com/ronpyousha_/status/2056877236834509196",
+    "pass": 3
+   },
+   {
+    "quote": "さとう on X: \"7244 市 光工業 買い 11/04 ¥500 100株\" / X さとう on X: \"7244 市 光工業 買い 11/04 ¥500 100株\" / X X https://x.com > @moneylat2",
+    "url": "https://x.com/intent/retweet?tweet_id=2117790034820841838&utm_medium=search&utm_source=yjfinance",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "市 光工業 （株） - LinkedIn 市 光工業 （株） - LinkedIn LinkedIn https://www.linkedin.com > company > 市光工業（株）",
+    "url": "https://www.linkedin.com/company/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "市 光工業 （株） - LinkedIn 市 光工業 （株） - LinkedIn LinkedIn https://jp.linkedin.com > company > 市光工業（株）",
+    "url": "https://jp.linkedin.com/company/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "pass": 3
+   },
+   {
+    "quote": "Hiroyuki SAITO - 市 光工業 （株） - 人事管理者 - LinkedIn Hiroyuki SAITO - 市 光工業 （株） - 人事管理者 - LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/hiroyuki-saito-9999932a5",
+    "pass": 3
+   },
+   {
+    "quote": "Takashi Aoyagi - 市 光工業 - なし | LinkedIn Takashi Aoyagi - 市 光工業 - なし | LinkedIn LinkedIn https://jp.linkedin.com > ...",
+    "url": "https://jp.linkedin.com/in/takashi-aoyagi-954b06153",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "市 光工業 株式会社 / Ichikoh | Isehara-shi Kanagawa - Facebook 市 光工業 株式会社 / Ichikoh | Isehara-shi Kanagawa - Facebook Facebook https://www.facebook.com > ... > Automotive Manufacturer",
+    "url": "https://www.facebook.com/p/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-Ichikoh-100064326265986/",
+    "pass": 3
+   },
+   {
+    "quote": "成 光工業 (@k.seiko.4812) - Facebook 成 光工業 (@k.seiko.4812) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/k.seiko.4812/",
+    "pass": 3
+   },
+   {
+    "quote": "市 光工業 株式会社の班長 - Home - Facebook 市 光工業 株式会社の班長 - Home - Facebook Facebook https://www.facebook.com > 市光工業株式会社の班長",
+    "url": "https://www.facebook.com/pages/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AE%E7%8F%AD%E9%95%B7/404472989582121",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社 光工業 - Accueil | Facebook 株式会社 光工業 - Accueil | Facebook Facebook https://fr-fr.facebook.com > pages > 株式会社-光工業",
+    "url": "https://fr-fr.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%85%89%E5%B7%A5%E6%A5%AD/427568531360255",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kaikoukan.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ichikoh.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jmaqa.jma.or.jp/9001qms/case/hikarikougyo.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/80938/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/6042/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/3835/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hikari-kk.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hkr-k.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hikari-group.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hikari-kogyo.com/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eftax.co.jp/en/case-studies/ai-iot-kanem/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/castem/n/n15e5f1ebf6bc?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstage.jst.go.jp/article/srs/43/4/43_501/_pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jnc-corp.co.jp/assets/pdf/company/profile_23_ja-en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://hyperionpartners.net/service/white-label-iot-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wirediq.com/partners/white-label-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insightsalesglobal.com/white-label",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/technology/ai/articles/optical-networking-firm-lumilens-valued-134155297.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/headlight/__D43Bss7qKQ289NRdJGdiB_pod5Z7AhCiZh-WEKNxDIc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp233975/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0417/2025041700477.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-7244",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ronpyousha_/status/2056877236834509196",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/intent/retweet?tweet_id=2117790034820841838&utm_medium=search&utm_source=yjfinance",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hiroyuki-saito-9999932a5",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/takashi-aoyagi-954b06153",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-Ichikoh-100064326265986/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/k.seiko.4812/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AE%E7%8F%AD%E9%95%B7/404472989582121",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fr-fr.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%85%89%E5%B7%A5%E6%A5%AD/427568531360255",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tag/vm/investment_money/company-7244",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "光工業 日本 導入",
+   "results": [
+    "https://www.ichikoh.com/",
+    "https://www.3ds.com/ja/newsroom/press-releases/ichikoh-industries-creates-product-design-innovation-plm-solutions-ibm-and-dassault-systemes",
+    "https://jmaqa.jma.or.jp/9001qms/case/hikarikougyo.html",
+    "https://job.mynavi.jp/28/pc/search/corp449/outline.html",
+    "https://www.marklines.com/ja/top500/ichikoh-industries",
+    "https://kitaishihon.com/company/7244/story",
+    "https://ja.wikipedia.org/wiki/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD",
+    "https://www.hikari-kogyo.com/company/",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02140-00.pdf",
+    "https://www.hkr-k.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "光工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/80938/distributors/",
+    "https://metoree.com/companies/6042/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8340",
+    "https://metoree.com/companies/3835/distributors/",
+    "https://hikari-kk.jp/company",
+    "https://www.arimitsu.co.jp/company/about/",
+    "https://www.hkr-k.co.jp/",
+    "https://www.hikarikogyou.com/",
+    "http://www.hikarikogyo.com/company/profile.html",
+    "https://www.hikari-ko.jp/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "光工業 Japan",
+   "results": [
+    "https://www.hikari-kk.co.jp/company/index.html",
+    "https://www.hkr-k.co.jp/",
+    "https://hikari-group.co.jp/",
+    "https://www.hikari-kogyo.com/company/",
+    "https://www.ichikoh.com/",
+    "http://www.hikarikogyo.co.jp/company.html",
+    "https://hikari-kk.jp/",
+    "https://mono.ipros.com/en/company/detail/2043958/",
+    "https://www.nipponkoki.co.jp/",
+    "https://www.hkr-k.co.jp/pages/11/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "光工業 manufacturing customer case study",
+   "results": [
+    "https://eftax.co.jp/en/case-studies/ai-iot-kanem/",
+    "https://note.com/castem/n/n15e5f1ebf6bc?hl=en",
+    "https://www.jstage.jst.go.jp/article/srs/43/4/43_501/_pdf",
+    "https://www.jnc-corp.co.jp/assets/pdf/company/profile_23_ja-en.pdf",
+    "https://www.nikkan.co.jp/articles/view/798444",
+    "https://www.uec.ac.jp/research/information/teacher/577",
+    "https://xenospectrum.com/jsr-photoresist-china-lead-times/",
+    "https://www.nikkan.co.jp/articles/view/798441",
+    "https://www.gii.tw/report/ires2094197-photolithography-equipment-market-global-forecast.html",
+    "https://mono.ipros.com/en/product/detail/2000696620/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "光工業 white label OR reseller OR partner program",
+   "results": [
+    "https://hyperionpartners.net/service/white-label-iot-program/",
+    "https://www.wirediq.com/partners/white-label-program/",
+    "https://whitelabelitsolutions.com/about-us-colocation/agent-partner-program/",
+    "https://insightsalesglobal.com/white-label",
+    "https://ciwebgroup.com/white-label",
+    "https://irem53.org/Industry_Partner_Program",
+    "https://www.eldmandate.biz/partner-programs",
+    "https://intandem.vcita.com/blog/partners/different-types-of-white-label-partnerships",
+    "https://www.netrio.com/white-labeling-managed-it-services-pros-and-cons/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "光工業 founded funding employees revenue",
+   "results": [
+    "https://finance.yahoo.com/technology/ai/articles/optical-networking-firm-lumilens-valued-134155297.html",
+    "https://tracxn.com/d/companies/headlight/__D43Bss7qKQ289NRdJGdiB_pod5Z7AhCiZh-WEKNxDIc",
+    "https://job.mynavi.jp/28/pc/search/corp233975/outline.html",
+    "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0417/2025041700477.pdf",
+    "https://www.wsj.com/tech/startup-raises-700-million-to-replace-data-center-wires-with-light-adc74358",
+    "https://uprightplatform.com/company/3751c933-de6c-4a68-84b0-5306fb70ab8b/financial-effects",
+    "https://semiengineering.com/startup-funding-april-2023/",
+    "https://dhlighting.co.kr/blog/the-power-of-korean-ventures-dh-lighting-a-company-with-100-billion-krw-in-revenue/",
+    "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/05/measuring-distortions-in-international-markets-below-market-finance_ef463ae3/a1a5aa8a-en.pdf",
+    "https://prospeo.io/c/glow-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 光工業",
+   "results": [
+    "https://note.com/kabutabi2000/n/n831712f550f3",
+    "https://note.com/tag/vm/investment_money/company-7244",
+    "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "https://note.com/happy_hebe580/n/n2dbf6e2a992a",
+    "https://note.com/oh_no/n/nbf3b83ed5da8",
+    "https://note.com/oh_no/n/n8a590599aa0f",
+    "https://note.com/rei_blog/n/n66e4c3c0efee",
+    "https://note.com/pocoa_420/n/nf2d659beb159",
+    "https://note.com/kabuya66/n/n289f9a2510ca",
+    "https://note.com/lvlamoruyamazaki/n/nab3d2dc44e29"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com 光工業",
+   "results": [
+    "https://x.com/serakota/status/1967525906391707659",
+    "https://x.com/ronpyousha_/status/2056877236834509196",
+    "https://x.com/tetsuosetaka45/status/2048617247619637392",
+    "https://x.com/intent/retweet?tweet_id=2117790034820841838&utm_medium=search&utm_source=yjfinance",
+    "https://x.com/responsejp/status/1978378104470224957",
+    "https://x.com/kessan_db/status/2125237577666195855",
+    "https://x.com/ronpyousha_/status/2056667571869598082",
+    "https://x.com/chemicaldailyad/status/2127907144356040958",
+    "https://x.com/bGKlqRTrLc89679/status/2122500970575765865",
+    "https://x.com/hikari_indust"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com 光工業",
+   "results": [
+    "https://www.linkedin.com/company/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/company/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/in/hiroyuki-saito-9999932a5",
+    "https://jp.linkedin.com/in/takashi-aoyagi-954b06153",
+    "https://jp.linkedin.com/in/%E7%A8%94-%E7%AF%A0%E5%8E%9F-843a969a",
+    "https://jp.linkedin.com/in/yamada-yoshihiro-94a1603b5",
+    "https://jp.linkedin.com/in/%E7%BF%94-%E5%B2%A1%E9%87%8E-3ba9a0238",
+    "https://fr.linkedin.com/company/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/in/takashi-yamada-75377731b",
+    "https://jp.linkedin.com/company/市光工業（株）"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com 光工業",
+   "results": [
+    "https://www.facebook.com/p/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-Ichikoh-100064326265986/",
+    "https://www.facebook.com/k.seiko.4812/",
+    "https://www.facebook.com/pages/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AE%E7%8F%AD%E9%95%B7/404472989582121",
+    "https://fr-fr.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%85%89%E5%B7%A5%E6%A5%AD/427568531360255",
+    "https://www.facebook.com/100074140304179/posts/20261123%E6%9C%881300%E6%A0%AA%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD-%E6%98%BC%E9%A3%9F%E6%8F%90%E4%BE%9B%E3%81%97%E5%9C%B0%E5%9F%9F%E3%81%A8%E4%BA%A4%E6%B5%81-%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E3%81%8C%E3%81%B2%E3%81%8B%E3%82%8A%E9%A3%9F%E5%A0%82-%E8%87%AA%E5%8B%95%E8%BB%8A%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%83%B3%E3%83%97%E3%81%AA%E3%81%A9%E3%82%92%E8%A3%BD%E9%80%A0%E3%81%99%E3%82%8B%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E4%BC%8A%E5%8B%A2%E5%8E%9F%E5%B8%82%E6%9D%BF%E6%88%B8%E3%81%8C11%E6%9C%8823%E6%97%A5%E5%9C%B0%E5%9F%9F%E4%BA%A4/1161450043002995/",
+    "https://www.facebook.com/pages/%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-Ichikoh-JAPON/112797033743435",
+    "https://www.facebook.com/100007994139337/posts/%E4%BB%8A%E6%9C%9D%E3%81%AF%E4%B8%80%E6%AE%B5%E3%81%A8%E5%86%B7%E3%81%88%E8%BE%BC%E3%82%80%E5%AF%92%E3%81%84%E6%9C%9D%E3%81%A7%E3%81%97%E3%81%9F%E3%81%8C%E5%B8%82%E5%85%89%E5%B7%A5%E6%A5%AD%E5%8A%B4%E5%83%8D%E7%B5%84%E5%90%88%E3%81%AE%E6%9C%9D%E3%81%AE%E6%8C%A8%E6%8B%B6%E6%B4%BB%E5%8B%95%E3%81%AB%E5%8F%82%E5%8A%A0%E5%87%BA%E5%8B%A4%E3%81%95%E3%82%8C%E3%82%8B%E7%9A%86%E3%81%95%E3%82%93%E3%81%AB%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99%E3%81%A8%E5%A3%B0%E3%82%92%E3%81%8B%E3%81%91%E3%82%8B%E3%81%A8%E5%A4%9A%E3%81%8F%E3%81%AE%E6%96%B9%E3%81%8C%E7%AC%91%E9%A1%94%E3%81%A7%E6%8C%A8%E6%8B%B6%E3%82%92%E8%BF%94%E3%81%97%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%81%BE%E3%81%97/4635666130043146/",
+    "https://www.facebook.com/giannigem/about/",
+    "https://sv-se.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%85%89%E5%B7%A5%E6%A5%AD/427568531360255",
+    "https://cs-cz.facebook.com/pages/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-%E5%85%89%E5%B7%A5%E6%A5%AD/427568531360255"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "光工業 note 社長",
+   "results": [
+    "https://note.com/yoshiki_stu/n/nf8bda13a8b33",
+    "https://note.com/tag/vm/investment_money/company-7244",
+    "https://growth-100-oku.smrj.go.jp/companies/pdf/02140-00.pdf",
+    "https://www.indeed.com/cmp/%E5%85%89%E5%B7%A5%E6%A5%AD%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE-8",
+    "https://www.tmng.co.jp/work/15574/",
+    "https://www.ichikoh.com/products/oem.html",
+    "https://www.nikkei.com/article/DGXZQOUC14EK90U1A510C2000000/",
+    "https://www.nikkan.co.jp/articles/view/00705388",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://jp.linkedin.com/in/ryuichi-yoshida-550a70373"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "光工業 X 投稿",
+   "results": [
+    "https://hikari-kk.jp/personal",
+    "https://syukatsu-kaigi.jp/companies/136859/word_mouths",
+    "https://www.hikari-kogyo.com/recruit-interview/",
+    "https://x.com/yokomiyaji/status/1790183488072872441",
+    "https://www.instagram.com/hikarik_official/",
+    "https://kabutan.jp/news/?b=k202608070724",
+    "https://www.youtube.com/watch?v=VVzTDq98b14",
+    "https://x.com/hikari_indust",
+    "https://www.instagram.com/hikari_package/",
+    "https://www.youtube.com/@hikari-kogyo"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

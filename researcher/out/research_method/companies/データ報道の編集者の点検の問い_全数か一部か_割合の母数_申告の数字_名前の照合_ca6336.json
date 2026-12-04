@@ -8,7 +8,7 @@
  ],
  "context": "突き合わせ",
  "kind": "market",
- "researched_at": "2026-12-02T13:00:19.832213+00:00",
+ "researched_at": "2026-12-04T19:34:02.167279+00:00",
  "evidence": {
   "突き合わせ・推定": [
    {
@@ -73,98 +73,6 @@
    },
    {
     "quote": "、SNS由来データの検証は",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "データセットの分析、グラフや地図の作成、雑然としたデータのクリーニング、統計の算出、データに基づく記事の構築に使う",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "「e-Statのデータを分析したい」「人口あたりで比較したい」「グラフが誤解を招かないか確認したい」「統計から記事を組み立てたい」などの依頼で使う",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "注意：統計の更新頻度・定義・公表日程は変わる",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "本スキルは一般的な手引きであり、法的・統計的助言ではない",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "e-Stat（政府統計の総合窓口、e-stat.go.jp）",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 日本の政府統計を横断的に検索・取得できる中核サイト",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "多くの統計が CSV・Excel・データベース API で提供される",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "、小売物価統計など",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 人口動態統計（出生・死亡・婚姻等）、毎月勤労統計（賃金・労働時間）、賃金構造基本統計、患者調査、各種保健・医療・福祉統計",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 金融・物価・国際収支・資金循環などのマクロ統計",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 貿易統計、国債・財政、予算・決算",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 民間給与実態統計調査、税収統計",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 鉱工業指数、商業動態統計、各種産業統計",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 作物統計、漁業・水産統計、食料需給表",
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "— 建築着工統計、自動車保有・",
     "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -276,6 +184,98 @@
     "first_seen": "2026-11-08"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "データセットの分析、グラフや地図の作成、雑然としたデータのクリーニング、統計の算出、データに基づく記事の構築に使う",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "「e-Statのデータを分析したい」「人口あたりで比較したい」「グラフが誤解を招かないか確認したい」「統計から記事を組み立てたい」などの依頼で使う",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "注意：統計の更新頻度・定義・公表日程は変わる",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "本スキルは一般的な手引きであり、法的・統計的助言ではない",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "e-Stat（政府統計の総合窓口、e-stat.go.jp）",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 日本の政府統計を横断的に検索・取得できる中核サイト",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "多くの統計が CSV・Excel・データベース API で提供される",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "、小売物価統計など",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 人口動態統計（出生・死亡・婚姻等）、毎月勤労統計（賃金・労働時間）、賃金構造基本統計、患者調査、各種保健・医療・福祉統計",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 金融・物価・国際収支・資金循環などのマクロ統計",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 貿易統計、国債・財政、予算・決算",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 民間給与実態統計調査、税収統計",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 鉱工業指数、商業動態統計、各種産業統計",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 作物統計、漁業・水産統計、食料需給表",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "— 建築着工統計、自動車保有・",
+    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "データ報道（データジャーナリズム）の手順を支援する",
@@ -319,112 +319,122 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/pjnews/n/nb047436d4181",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/0081/n/n4efba02bd865",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/aicreatorlab24/n/n9d3410c02a3d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/gen_kiri/n/n0eac8d570a2b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kazumahorita/n/n669d2361b962",
+    "url": "https://note.com/mktg36/n/n828f8a31d4fb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kazukio/n/n2a704557e23c",
+    "url": "https://note.com/mktg36/n/ne11ef5f276a8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.asahi.com/articles/ASV801SS9V80BSDS008M.html",
+    "url": "https://note.com/note_ail/n/ndb007af503fb",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://pki-channel.com/ja/articles/c2pa-news-editing",
+    "url": "https://note.com/mktg36/n/n5f927f65a528",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://x.com/HIROTSUCHIDA3/status/2107957941483815043",
+    "url": "https://note.com/hirokimiyano/n/nae9c73e479db",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kazukio/n/n6d006d6486c3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/pjnews/n/nb047436d4181",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOCD240FX0U6A320C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hdr_pr/n/n078d53a84fee",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.asahishimbun-saiyou.com/company/datajournalism",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/Journalism/comments/1u3ijyr/what_is_required_in_investigative_journalists_to/?tl=ja",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://j-forum.org/memberlibrary/%E3%83%87%E3%83%BC%E3%82%BF%E5%A0%B1%E9%81%93%E3%82%84%E3%81%A3%E3%81%A6%E3%81%BE%E3%81%99%EF%BD%9E%E7%9D%80%E6%83%B3%E3%81%8B%E3%82%89%E5%88%B6%E4%BD%9C%E3%81%BE%E3%81%A7%E3%81%AE%E3%83%97%E3%83%AD/",
+    "url": "https://www.whitefriar.com/ja/blog/how-to-prepare-for-a-media-interview/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://syukatsu-kaigi.jp/companies/116815/entry_sheets/273494",
+    "url": "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "url": "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/ai_teichaku_lab/n/n0184c9edd78a",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://debono.co.jp/media/tasha-ai-jiko-jisha-tenken/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.aik.co.jp/02support/01chishiki/12kousei.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asahi.com/articles/ASVBZ21Q1VBZULZU003M.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.meti.go.jp/policy/it_policy/privacy/1-2-4-6.pdf",
+    "url": "https://j-forum.org/wp-content/uploads/2022/04/Jforum2022_flier_v2-3.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.meti.go.jp/policy/it_policy/privacy/1-2-6.pdf",
+    "url": "https://www.pressnet.or.jp/news/workfile04.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.jstage.jst.go.jp/article/ssi/7/1/7_37/_article/-char/ja/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jstage.jst.go.jp/article/ssi/7/1/7_37/_pdf/-char/ja",
-    "status": "ok",
+    "url": "https://j-ba.or.jp/news/files/b22263a5f20926a155063d06dbeff76435110305.pdf",
+    "status": "network_error:SSLError",
     "method": "pdf"
    },
    {
-    "url": "https://en.wikipedia.org/wiki/Data_journalism",
+    "url": "https://www.brickfielder.co.uk/drama/news23-housoujikoogawaayakashinsou-70575/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
+    "url": "https://prtimes.com/magazine/pr-event-osaka-206-03/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nhk.or.jp/bunken/d/research/oversea/BUNA0000010650020003/",
     "status": "ok",
     "method": "http"
    },
@@ -434,17 +444,27 @@
     "method": "http"
    },
    {
-    "url": "https://data.journalism.columbia.edu/",
-    "status": "http_403",
+    "url": "https://www.theopennotebook.com/2020/07/28/interrogating-data-a-science-writers-guide-to-data-journalism/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.researchgate.net/publication/381326164_Data_journalism",
-    "status": "http_403",
+    "url": "https://rjionline.org/news/providing-context-for-data-in-journalism/",
+    "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.mortanasacademy.com/articles/data-journalism-i-finding-stories-in-data-workflow-and-implementation-checklist-course-200-workflow",
+    "url": "https://mediahelpingmedia.org/quick-guides/quick-guide-the-role-of-the-investigative-sub-editor/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://miguelpaz.github.io/checklist-to-work-with-data.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shorthand.com/the-craft/how-to-create-great-data-journalism/index.html",
     "status": "ok",
     "method": "http"
    }
@@ -454,198 +474,246 @@
   {
    "query": "データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表） site:note.com",
    "results": [
-    "https://note.com/pjnews/n/nb047436d4181",
-    "https://note.com/0081/n/n4efba02bd865",
-    "https://note.com/aicreatorlab24/n/n9d3410c02a3d",
     "https://note.com/gen_kiri/n/n0eac8d570a2b",
-    "https://note.com/kazumahorita/n/n669d2361b962",
-    "https://note.com/kazukio/n/n2a704557e23c",
-    "https://note.com/ryomakom/n/n2a463a9bdd77"
+    "https://note.com/mktg36/n/n828f8a31d4fb",
+    "https://note.com/mktg36/n/ne11ef5f276a8",
+    "https://note.com/note_ail/n/ndb007af503fb",
+    "https://note.com/mktg36/n/n5f927f65a528",
+    "https://note.com/hirokimiyano/n/nae9c73e479db",
+    "https://note.com/quirky_slug9760/n/n796d40e398a7",
+    "https://note.com/zephel01/n/nbfb54cb384d6",
+    "https://note.com/yasuhitoo/n/n31380fc9abd3",
+    "https://note.com/tm_2025/n/n4c709686b4e1"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表） note",
    "results": [
     "https://note.com/gen_kiri/n/n0eac8d570a2b",
+    "https://note.com/kazukio/n/n6d006d6486c3",
     "https://note.com/pjnews/n/nb047436d4181",
-    "https://www.asahi.com/articles/ASV801SS9V80BSDS008M.html",
-    "https://pki-channel.com/ja/articles/c2pa-news-editing",
-    "https://x.com/HIROTSUCHIDA3/status/2107957941483815043",
-    "https://j-forum.org/memberlibrary/データ報道やってます～着想から制作までのプロ/",
-    "https://syukatsu-kaigi.jp/companies/116815/entry_sheets/273494"
+    "https://note.com/yomi_tokyo_saiyo/n/nc665acccdcd7",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://www.nikkei.com/article/DGXZQOCD240FX0U6A320C2000000/",
+    "https://note.com/mktg36/n/n828f8a31d4fb",
+    "https://note.com/hdr_pr/n/n078d53a84fee",
+    "https://udct.co.jp/little-press/how-to-research-for-writing/",
+    "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表） やり方",
    "results": [
-    "https://pki-channel.com/ja/articles/c2pa-news-editing",
-    "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "https://note.com/ai_teichaku_lab/n/n0184c9edd78a",
-    "https://debono.co.jp/media/tasha-ai-jiko-jisha-tenken/",
-    "https://www.asahi.com/articles/ASV801SS9V80BSDS008M.html",
-    "https://www.aik.co.jp/02support/01chishiki/12kousei.html",
-    "https://www.asahi.com/articles/ASVBZ21Q1VBZULZU003M.html"
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://www.asahishimbun-saiyou.com/company/datajournalism",
+    "https://www.reddit.com/r/Journalism/comments/1u3ijyr/what_is_required_in_investigative_journalists_to/?tl=ja",
+    "https://www.whitefriar.com/ja/blog/how-to-prepare-for-a-media-interview/",
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
+    "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
+    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
+    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
+    "https://pki-channel.com/ja/articles/c2pa-news-editing"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表） 事例",
    "results": [
-    "https://www.meti.go.jp/policy/it_policy/privacy/1-2-4-6.pdf",
-    "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
-    "https://note.com/gen_kiri/n/n0eac8d570a2b",
-    "https://www.meti.go.jp/policy/it_policy/privacy/1-2-6.pdf",
-    "https://pki-channel.com/ja/articles/c2pa-news-editing",
-    "https://www.jstage.jst.go.jp/article/ssi/7/1/7_37/_article/-char/ja/",
-    "https://www.jstage.jst.go.jp/article/ssi/7/1/7_37/_pdf/-char/ja"
+    "https://www.asahishimbun-saiyou.com/company/datajournalism",
+    "https://www.asahi.com/articles/ASQ713W6YQ6ZUPQJ01W.html",
+    "https://j-forum.org/wp-content/uploads/2022/04/Jforum2022_flier_v2-3.pdf",
+    "https://www.pressnet.or.jp/news/workfile04.pdf",
+    "https://j-ba.or.jp/news/files/b22263a5f20926a155063d06dbeff76435110305.pdf",
+    "https://www.brickfielder.co.uk/drama/news23-housoujikoogawaayakashinsou-70575/",
+    "https://prtimes.com/magazine/pr-event-osaka-206-03/",
+    "https://www.nhk.or.jp/bunken/d/research/oversea/BUNA0000010650020003/",
+    "https://www.ppc.go.jp/all_faq_index",
+    "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "data journalism editor checklist questions universe subset sample self-reported name matching record layout",
    "results": [
-    "https://en.wikipedia.org/wiki/Data_journalism",
-    "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
     "https://gijn.org/stories/developing-a-data-state-of-mind-key-tips-for-editors/",
-    "https://data.journalism.columbia.edu/",
-    "https://www.researchgate.net/publication/381326164_Data_journalism",
-    "https://www.mortanasacademy.com/articles/data-journalism-i-finding-stories-in-data-workflow-and-implementation-checklist-course-200-workflow",
-    "https://news.microsoft.com/wp-content/uploads/prod/sites/557/2021/11/DataJournalismPlaybook.pdf"
+    "https://www.theopennotebook.com/2020/07/28/interrogating-data-a-science-writers-guide-to-data-journalism/",
+    "https://rjionline.org/news/providing-context-for-data-in-journalism/",
+    "https://www.youtube.com/watch?v=hZx6nzmbax8",
+    "https://mediahelpingmedia.org/quick-guides/quick-guide-the-role-of-the-investigative-sub-editor/",
+    "https://miguelpaz.github.io/checklist-to-work-with-data.html",
+    "https://shorthand.com/the-craft/how-to-create-great-data-journalism/index.html",
+    "https://datajournalism.com/read/longreads/data-journalism-a-guide-for-editors",
+    "https://asm.org/getContentAsset/c7e24870-80d6-441c-863b-9f3d28f5b2f4/dfc3d011-8f63-43f6-9ed8-4b444333a1d0/ASM-JRNLS-Editor-checklist.pdf?language=en-US",
+    "https://en.wikipedia.org/wiki/Data_journalism"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:note.com データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表）",
    "results": [
-    "https://note.com/pjnews/n/nb047436d4181",
-    "https://note.com/loots/n/n2b912881f714",
-    "https://note.com/gen_kiri/n/n0eac8d570a2b",
-    "https://note.com/0081/n/n4efba02bd865",
-    "https://note.com/aicreatorlab24/n/n9d3410c02a3d",
-    "https://note.com/kazumahorita/n/n669d2361b962",
-    "https://note.com/shintar0_pm/n/n0d0fe24033d6"
+    "https://note.com/mktg36/n/n828f8a31d4fb",
+    "https://note.com/mktg36/n/n5f927f65a528",
+    "https://note.com/mktg36/n/ne11ef5f276a8",
+    "https://note.com/yasuhitoo/n/n31380fc9abd3",
+    "https://note.com/reading_monkey/n/n944c3dd88609",
+    "https://note.com/ikematsu/n/n52aa64a10e4b",
+    "https://note.com/reading_monkey/n/nd296c3a4db64",
+    "https://note.com/clever_otter54/n/nafc109b3ee23",
+    "https://note.com/hirokimiyano/n/n16172f9159b4",
+    "https://note.com/themedia2011/n/nc90d26c30fda"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表）",
    "results": [
-    "https://x.com/sokushihoDaily/status/2052946660184183159",
-    "https://x.com/tmaita77/status/2089212837898093018",
-    "https://x.com/i/trending/2069289924701106197",
-    "https://x.com/saito_kentaro_/status/2120151733682749780",
-    "https://x.com/nkinvestigation",
-    "https://x.com/datetch/status/2127515519381094410",
-    "https://x.com/HIROTSUCHIDA3/status/2107957941483815043"
+    "https://x.com/Informationlaw1",
+    "https://x.com/tbs_houtoku",
+    "https://x.com/WolfpackReports/status/1976071179103326454",
+    "https://x.com/TJO_datasci/with_replies",
+    "https://x.com/khcoder/with_replies",
+    "https://x.com/f_kanzaki",
+    "https://x.com/tss_0101/status/2126690643296833767",
+    "https://x.com/KagawaTomo/status/2125764019227423137",
+    "https://x.com/betchy_jp",
+    "https://x.com/DII_Japan"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:linkedin.com データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表）",
    "results": [
-    "https://in.linkedin.com/company/be10x-in",
-    "https://www.linkedin.com/pulse/データをビジネスに活かす3つの問い-有輝-青山-mftnc",
-    "https://jp.linkedin.com/in/和樹-荻原-9ba764122",
-    "https://jp.linkedin.com/in/海人-小笠原-84b1b5425",
-    "https://jp.linkedin.com/posts/誠之-鈴木-6229041a5_地域ジャーナリズムデータ報道osintオープンソースインテリジェンス推進-activity-7482955138614087680-th58",
-    "https://jp.linkedin.com/in/masashi-suzuki-jp",
-    "https://www.linkedin.com/pulse/台帳はあるのに意思決定に使われない-問いのないデータは組織を動かさない-takeshi-takeuchi-d0csc/"
+    "https://jp.linkedin.com/in/takashi-higuchi-561353360",
+    "https://jp.linkedin.com/in/taketoshi-shimizu",
+    "https://jp.linkedin.com/in/masaki-shirasugi-6279b4191",
+    "https://jp.linkedin.com/in/shinichi-ikawa-111a9280",
+    "https://jp.linkedin.com/company/ajis-group",
+    "https://jp.linkedin.com/in/hirofumi-hatomi-a196431b5",
+    "https://jp.linkedin.com/in/%E7%AF%A4%E4%BA%BA-%E5%BE%8C%E8%97%A4-9b4900330",
+    "https://jp.linkedin.com/in/hagiwara-takashi",
+    "https://jp.linkedin.com/in/yukiya-oguchi-5473b62a4/ja",
+    "https://jp.linkedin.com/in/mihokobayashibodyin"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:facebook.com データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表）",
    "results": [
-    "https://www.facebook.com/hiroaki.kajikawapapa/",
-    "https://www.facebook.com/mamoruichikawa/posts/記者編集者のスキルと知識を高める報道実務家フォーラム２０２５４月25日金27日日早稲田大学国際会議場にてリアルとオンラインのハイブリッドで開催します伝える仕事に/29058345893814096/",
-    "https://www.facebook.com/mamoruichikawa/photos/記者編集者のスキルと知識を高める報道実務家フォーラム２０２５４月25日金27日日早稲田大学国際会議場にてリアルとオンラインのハイブリッドで開催します伝える仕事に/29058340893814596/",
-    "https://www.facebook.com/datavizlab/posts/データ視覚化ダッシュボードデザインに最も重要である問いの設定しかし質の高い問いを設定することは容易いことではありませんそこで本記事では弊社代表の永田がデータ視覚/318288769764412/",
-    "https://www.facebook.com/yusuke.1979i/videos/手順書を渡して質問が戻る事務担当者へ説明を全部書き直す前に止まった行と質問を一つ記録根拠のある修正と確認待ちを分け同じ問いで再確認しますaiで整えた手順書を初見/2391669881604979/",
-    "https://www.facebook.com/flex.saiyo/photos/報道編集という仕事こんにちは報道編集部の大井です今回は就職活動中のみなさまに報道編集という仕事の醍醐味をお伝えしたいと思います報道の仕事というと記者やカメラマン/413422915458369/",
-    "https://www.facebook.com/masato.suzuki.564/videos/元文春記者の証言が波紋-捏造だったとの主張でsns上に議論広がる週刊誌報道を巡り元記者による証言とされる内容がsnsで大きな注目を集めています発端となったのは経/1019621403762946/"
+    "https://ja-jp.facebook.com/business/help/221109392872740",
+    "https://www.facebook.com/GoogleJapan/videos/google-%E3%81%AF%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E6%99%82%E4%BB%A3%E3%81%AE%E5%A0%B1%E9%81%93%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AB%E8%AA%A4%E3%81%A3%E3%81%9F%E6%83%85%E5%A0%B1%E3%81%8C%E5%BA%83%E3%81%BE%E3%82%89%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E5%A0%B1%E9%81%93%E6%A9%9F%E9%96%A2%E3%81%AE%E3%83%95%E3%82%A1%E3%82%AF%E3%83%88%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%92%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%A4%9A%E6%A7%98%E3%81%AA%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%92%E3%81%9F%E3%81%97%E3%81%8B%E3%81%AA%E6%83%85%E5%A0%B1%E6%BA%90%E3%81%8B%E3%82%89google/1232486233912387/",
+    "https://www.facebook.com/media/set/?vanity&set=a.122154023534511440",
+    "https://www.facebook.com/maxxpl/posts/2026%E5%B9%B411%E6%9C%88%E6%9C%80%E6%96%B0line%E5%85%AC%E5%BC%8F%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%83%97%E3%83%AD%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%81%8C%E5%85%A8%E9%9D%A2%E5%88%B7%E6%96%B0%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E5%BA%97%E8%88%97%E3%81%8C%E7%9B%B4%E9%9D%A2%E3%81%99%E3%82%8B%E4%BB%95%E6%A7%98%E5%A4%89%E6%9B%B4%E3%81%A85%E5%A4%A7%E7%A2%BA%E8%AA%8D%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E9%9B%86%E5%AE%A2%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%9E%E3%83%83%E3%82%AF%E3%82%B9%E3%83%97%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0%E3%81%AE%E6%9D%BE%E6%9C%AC%E5%8C%A1%E4%BA%BA/1797914185671234/",
+    "https://www.facebook.com/help/1425096891074204?locale=ja_JP",
+    "https://www.facebook.com/media/set/?vanity&set=a.278503468232066",
+    "https://www.facebook.com/maxxpl/posts/line-voom%E3%81%AF930%E3%81%A7%E7%B5%82%E4%BA%86%E3%81%971021%E3%81%8B%E3%82%89%E6%96%B0%E6%8A%95%E7%A8%BF%E3%81%B8%E5%88%87%E3%82%8A%E6%9B%BF%E3%82%8F%E3%82%8A%E3%81%BE%E3%81%99%E4%B8%AD%E5%B0%8F%E4%BC%81%E6%A5%AD%E3%81%AEline%E5%85%AC%E5%BC%8F%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E9%81%8B%E7%94%A8%E3%81%A7%E4%BB%8A%E3%81%AE%E3%81%86%E3%81%A1%E3%81%AB%E7%A2%BA%E8%AA%8D%E3%81%97%E3%81%9F%E3%81%84%E7%A7%BB%E8%A1%8C%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%E3%81%A8%E8%B2%BB%E7%94%A8%E5%A5%91%E7%B4%84%E3%81%AE%E8%80%83%E3%81%88/1762155192580467/",
+    "https://www.facebook.com/help/160093564149387?locale=ja_JP",
+    "https://www.facebook.com/inswatch.co.jp/",
+    "https://www.facebook.com/groups/590385594369328/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表） note 社長",
    "results": [
-    "https://exwrite.net/article/17s017_edit/",
-    "https://note.com/syacyo_otasuke/n/nbf5266344f92",
-    "https://note.com/ai_henshubu_note/n/ne405a0196b58",
-    "https://x.com/HIROTSUCHIDA3/status/2107957941483815043",
-    "https://www.asahi.com/articles/ASV801SS9V80BSDS008M.html",
-    "https://www.asahi.com/articles/ASV9H43J8V9HUOHB005M.html",
-    "https://newbizcreate.com/blog/2026/06/12/【実務編】中堅企業の壁を点検する-──-社長の目/"
+    "https://note.com/lambell_ai/n/ne14db98c8e4c",
+    "https://note.com/pokemimi/n/nc4b6cfd25f67",
+    "https://note.com/asahi_ictrad/n/n21e94fff2691",
+    "https://note.com/gen_kiri/n/n0eac8d570a2b",
+    "https://note.jp/m/m40afef73017e",
+    "https://texpert.jp/executive-note/",
+    "https://note.com/asahi_ictrad/n/n47f391a81015",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://x.com/Informationlaw1",
+    "https://note.com/syacyo_otasuke/n/nbf5266344f92"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "データ報道の編集者の点検の問い（全数か一部か・割合の母数・申告の数字・名前の照合の確かめ・項目表） X 投稿",
    "results": [
-    "https://note.com/sebaschans/n/n4598184b2c5e",
-    "https://x.com/tmaita77/status/2089212837898093018",
-    "https://help.x.com/ja/using-x/edit-post",
-    "https://note.com/shuntaro_ai/n/n3e7a270f0b68",
-    "https://x.com/tokyonewsroom",
-    "https://sebaschans.com/blog/correct-errors-in-published-x-posts",
-    "https://x-force.thinkforce.co.jp/archives/195"
+    "https://x.com/kaz_ogiwara/status/2004764347701334332",
+    "https://www.nikkei.com/article/DGKKZO36738030Q8A021C1EA1000/",
+    "https://www.reddit.com/r/Journalism/comments/1u3ijyr/what_is_required_in_investigative_journalists_to/?tl=ja",
+    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
+    "https://note.com/kazukio/n/n6d006d6486c3",
+    "https://news.web.nhk/newsweb/na/na-k10015023391000",
+    "https://que.dailyshincho.jp/node/9427/",
+    "https://www.bbc.com/japanese/52844958",
+    "https://hasshin-lab.comtri.jp/x-community-notes/",
+    "https://x.com/tmaita77/status/2089212837898093018"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "data journalism editor checklist questions universe subset sample self-reported name matching record layout site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/jobs/view/data-journalism-editor-irw-at-american-university-4440348331",
-    "https://www.linkedin.com/in/jill-castellano-82705740",
-    "https://uk.linkedin.com/in/benjamin-butcher-29822479",
-    "https://uk.linkedin.com/in/tomhcalver",
-    "https://news.linkedin.com/media-resources/linkedin-for-journalists",
-    "https://ng.linkedin.com/in/kafilat-taiwo-001359337",
-    "https://in.linkedin.com/in/suparna-sharma-b05a4b1b0"
+    "https://www.linkedin.com/posts/brett-r-7945011aa_editors-pick-top-10-data-journalism-projects-activity-7274742693740572673-xwME",
+    "https://www.linkedin.com/in/juliascott27",
+    "https://www.linkedin.com/in/lara-nour-walton-543626179",
+    "https://www.linkedin.com/in/darryl-laiu",
+    "https://www.linkedin.com/in/darren-samuelsohn-0b64a87",
+    "https://www.linkedin.com/in/michaelgreshko",
+    "https://www.linkedin.com/in/justinfenner",
+    "https://www.linkedin.com/in/sarah-andersen-journalist",
+    "https://www.linkedin.com/in/serrasowers",
+    "https://www.linkedin.com/in/sarahcahlan"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 10,
+ "runs": 11,
  "first_researched_at": "2026-11-07T10:53:24.713470+00:00"
 }

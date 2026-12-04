@@ -1,0 +1,508 @@
+{
+ "name": "VECTRON - VOXELSINT LABS PTE. LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-04T19:24:25.585393+00:00",
+ "official_url": "http://vectron.am",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Welcome to our true Digital Manufacturing solutions where innovation enable fast and cheaper serial productions built for your success!",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Our R&D invested for several years in advanced solid state laser arrays and micro-optics development enabling innovative pure energy based solutions for Additive Manufacturing of Polymers. With High-resolution and unmatched printing speeds our technology transform your ideas into high volumes industrial productions.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrate our VLS325 in your production pipeline",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Our system is the most affordable and yet performant LPBF (Laser Powder Bed Fusion) process on the market today, enabling easy access to high performances with lower budggets.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Produce anything in house faster and cheaper",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "With a pick of 2s per layers our system enable unprecedented sintering speed at a fraction of our competitors cost, keeping you under full control of every aspects of your product.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "We’ll assist your Business grow helping you to find the best materials , the best process customizations and showing you how to fully automize Printing and Post-processing with our advanced Peripherals.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative Matrix Laser Array High-speed Industrial Production",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Build your products and achieve success with digital-driven production.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Example of massive scale production of Mascara Brushes",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "“Working with this team was a game-changer for us. Their tech enable a faster and cheaper production of our makeup line. This at a fraction of the cost of SLS or MJF based competitors technologies”",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Cosmetic Industry Entrepreneur",
+    "url": "http://vectron.am/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "VECTRON – INSTANT DIGITAL MANUFACTURING",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "The Future of Manufacturing, Powered by Thousands of Micro-Lasers",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to our true Digital Manufacturing solutions where innovation enable fast and cheaper serial productions built for your success!",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "We are an R&D and manufacturing Group dedicated to innovation and high-performance solutions in industrial polymer sintering and materials development. Our technology unlocks your company’s manufacturing potential, ushering in a new era of cost optimization that surpasses conventional MJF and SLS sintering systems.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "The Solution to Boost any Industrial Manufacturing needs",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Our R&D invested for several years in advanced solid state laser arrays and micro-optics development enabling innovative pure energy based solutions for Additive Manufacturing of Polymers. With High-resolution and unmatched printing speeds our technology transform your ideas into high volumes industrial productions.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative Matrix Laser Array High-speed Industrial Production",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Voxel-based for digital manufacturing is here",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive – Aerospace – Oil&Gas – Consumer – Footwear – Medical",
+    "url": "http://vectron.am/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Our R&D invested for several years in advanced solid state laser arrays and micro-optics development enabling innovative pure energy based solutions for Additive Manufacturing of Polymers. With High-resolution and unmatched printing speeds our technology transform your ideas into high volumes industrial productions.",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Growth your business with No Barries !",
+    "url": "http://vectron.am/",
+    "pass": 1
+   },
+   {
+    "quote": "Innovative Matrix Laser Array High-speed Industrial Production",
+    "url": "http://vectron.am/",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://vectron.am/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://press.siemens.com/global/en/pressrelease/vectron-ms-certified-netherlands",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vectronbiosolutions.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sg.linkedin.com/in/robin-owh-80446b1b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.mouser.jp/manufacturer/vectron/?srsltid=AY6E962bEV9Q9HDuqsOrC_0vIxBgN-2e03Rn-YfVbWGREH8ZH4z72SS7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vectronbiosolutions.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fusoh.co.jp/info/page/2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=686893289984_1793318400165",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://xelarobotics.jp/distributors/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sg.linkedin.com/in/luca-veneri-6481ab2a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://3dprint.com/337148/vectron-unveils-new-laser-technology-promises-20x-faster-polymer-3d-printing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxelmatters.com/vectron-set-to-reveal-new-powder-bed-fusion-process-at-formnext/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microchip.com/en-us/about/corporate-overview/acquisitions/vectron",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://sg.linkedin.com/in/luca-veneri-6481ab2a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vectra.ai/resource-type/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sg.linkedin.com/company/voxelsint",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.vectra.ai/partners/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.open.cx/whitelabel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.exridge.com/solutions/for-msps/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/labs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/vionlabs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/venture/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.listcorp.com/asx/vr1/vection-technologies/news/usa-acquisition-and-capital-raising-investor-presentation-3439914.html",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. 日本 導入",
+   "results": [
+    "https://press.siemens.com/global/en/pressrelease/vectron-ms-certified-netherlands",
+    "https://www.vectronbiosolutions.com/",
+    "https://sg.linkedin.com/in/robin-owh-80446b1b",
+    "https://www.mouser.jp/manufacturer/vectron/?srsltid=AY6E962bEV9Q9HDuqsOrC_0vIxBgN-2e03Rn-YfVbWGREH8ZH4z72SS7",
+    "https://vectron-int.com/",
+    "https://vectinnovation.jp/contact/",
+    "https://baike.baidu.com/en/item/Vectron/5032834",
+    "https://vectolabs.com/",
+    "https://www.vecow.com/jp/presscenter/eventlist"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.vectronbiosolutions.com/",
+    "https://www.fusoh.co.jp/info/page/2",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=686893289984_1793318400165",
+    "https://xelarobotics.jp/distributors/",
+    "https://vectorlabs.com/international-distributors/?srsltid=AY6E961FbVQszlM9yyUK8bJJKjR854Pv8vEamtzPkWmQ6CmGFe5leeB9",
+    "http://tokyo-quartz.co.jp/English/China/vectron/",
+    "https://vectron-int.com/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=8268",
+    "https://convectronics.com/index.php",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/voxelsint-labs-pte-ltd.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. Japan",
+   "results": [
+    "https://sg.linkedin.com/in/luca-veneri-6481ab2a",
+    "https://3dprint.com/337148/vectron-unveils-new-laser-technology-promises-20x-faster-polymer-3d-printing/",
+    "https://www.voxelmatters.com/vectron-set-to-reveal-new-powder-bed-fusion-process-at-formnext/",
+    "https://www.microchip.com/en-us/about/corporate-overview/acquisitions/vectron",
+    "https://www.vectronbiosolutions.com/",
+    "https://sg.linkedin.com/company/voxelsint",
+    "https://www.win-source.net/manufacturer/vectron-international-inc?srsltid=AY6E963s0gFWYgjl23syVha6RZldZhlEdl3-eWfekpjosZrEmHrpB-Ni",
+    "https://www.voxelmatters.directory/company/voxelsint/",
+    "https://ir.velo3d.com/news-events/press-releases/detail/44/velo3d-expands-into-japan-signs-distribution-agreement",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/voxelsint-labs-pte-ltd.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. manufacturing customer case study",
+   "results": [
+    "https://sg.linkedin.com/in/luca-veneri-6481ab2a",
+    "https://www.vectra.ai/resource-type/customer-stories",
+    "https://www.protolabs.com/en-gb/resources/case-studies/",
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.3ds.com/insights/customer-stories",
+    "https://www.creat3d.shop/customer-stories?srsltid=AY6E963TeggpqhkqG0bQUPvP9dxx049cfgCJUSCAoxcE8epSEpLQx3a9",
+    "https://formlabs.com/blog/formlabs-wenext-advanced-manufacturing-case-study/",
+    "https://addiwire.com/en/news/vectron-fuses-whole-powder-layers-at-once-with-thousands-of-lasers-in-jrp7"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://sg.linkedin.com/company/voxelsint",
+    "https://www.vectra.ai/partners/overview",
+    "https://www.open.cx/whitelabel",
+    "https://www.exridge.com/solutions/for-msps/",
+    "https://conversight.ai/oem-partners/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wolfbot.ai/partners",
+    "https://www.enablex.io/become-a-partner/",
+    "https://www.ampulse.online/company/vectron"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. founded funding employees revenue",
+   "results": [
+    "https://multiples.vc/private-comps/labs",
+    "https://getlatka.com/companies/vionlabs",
+    "https://www.reveliolabs.com/companies/venture/employees",
+    "https://www.listcorp.com/asx/vr1/vection-technologies/news/usa-acquisition-and-capital-raising-investor-presentation-3439914.html",
+    "https://www.caplight.com/company/vecton",
+    "https://tracxn.com/d/companies/veative/__t_CPzzrcVnkjRlHfPx9SllhGb2czV8Ca_H52psMR7aE",
+    "https://vexlum.com/vexlum-raises-eur-10-million-to-scale-semiconductor-and-laser-manufacturing-to-meet-global-demand/",
+    "https://pulse2.com/vuon-raises-10-million-to-verify-enterprise-ai-data-queries/",
+    "https://pitchbook.com/profiles/company/471255-31",
+    "https://www.ampulse.online/company/vectron"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com VECTRON - VOXELSINT LABS PTE. LTD.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/seigo77",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/aki_aoba/n/n9479f4d663fb",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/sikakusiken/n/nc6e4f43a9299"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VECTRON - VOXELSINT LABS PTE. LTD.",
+   "results": [
+    "https://x.com/Vectron_Intl",
+    "https://x.com/VectronLabs",
+    "https://jf.x.com/images/media-preview/2126254714832486777",
+    "https://jf.x.com/images/media-preview/2123085348523917700",
+    "https://x.com/Vectron3D",
+    "https://x.com/VectronSA",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VECTRON - VOXELSINT LABS PTE. LTD.",
+   "results": [
+    "https://sg.linkedin.com/company/voxelsint",
+    "https://sg.linkedin.com/in/luca-veneri-6481ab2a",
+    "https://fr.linkedin.com/company/verne-am",
+    "https://www.linkedin.com/company/voxel-3d-printing",
+    "https://sg.linkedin.com/company/voestalpine-additive-manufacturing",
+    "https://sg.linkedin.com/in/robin-owh-80446b1b",
+    "https://www.linkedin.com/company/voxelai",
+    "https://www.linkedin.com/company/vectr-labs-inc.",
+    "https://www.linkedin.com/posts/scott-mcgill-4b756b18a_were-hiring-at-vectr-labs-im-excited-activity-7354685048064765952-w1n8"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com VECTRON - VOXELSINT LABS PTE. LTD.",
+   "results": [
+    "https://www.facebook.com/vectronlab/",
+    "https://www.facebook.com/vectron.automation/",
+    "https://www.facebook.com/p/Vexil-3D-Labs-100091959893376/",
+    "https://www.facebook.com/61591705749065/posts/122143650135390191/",
+    "https://www.facebook.com/vectron.de/",
+    "https://www.facebook.com/groups/vxstudio/",
+    "https://www.facebook.com/vectorlabsai/",
+    "https://www.facebook.com/photo.php?fbid=122111252577227608&set=a.122096036247227608&type=3",
+    "https://www.facebook.com/NewsContent.CCTVPLUS/videos/chinas-3d-printing-equipment-highly-sought-after-at-canton-fair-chinas-3d-printi/1619953512940169/",
+    "https://www.facebook.com/VoxelFactory/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. note 社長",
+   "results": [
+    "https://note.com/searchfield/m/md777a13925e9",
+    "https://eventory.cc/event/product-launch-eventory/speaker/47903",
+    "https://note.com/efalcon_ceo",
+    "https://vecima.com/ja/press-release/vecima-announces-board-changes/",
+    "https://ir.tivo.com/governance/board-of-directors/person-details/default.aspx?ItemId=0f20b854-dd98-4bf0-9150-127c83de1c3d",
+    "https://ja.vectra.ai/about/news/vectra-announces-new-vp-of-sales-for-americas-to-drive-growth-and-customer-success",
+    "http://corp.vector.co.jp/news/info/post-24052",
+    "https://note.com/valuenex/n/n56408245d11a",
+    "https://finance.yahoo.com/news/vectra-ai-appoints-vice-president-003000294.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "VECTRON - VOXELSINT LABS PTE. LTD. X 投稿",
+   "results": [
+    "https://www.voxelmatters.com/vectron-set-to-reveal-new-powder-bed-fusion-process-at-formnext/",
+    "https://3dprint.com/337148/vectron-unveils-new-laser-technology-promises-20x-faster-polymer-3d-printing/",
+    "https://www.youtube.com/watch?v=FLCDhLkZpMA",
+    "https://panda3dp.com/3dprint-170492-1-1.html",
+    "https://vectron.dev/",
+    "https://www.vectronbiosolutions.com/",
+    "https://pubmed.ncbi.nlm.nih.gov/41857053/",
+    "https://vectron3d.com/",
+    "https://www.fabbaloo.com/news/robot-assembled-voxels-could-challenge-concrete-3d-printing",
+    "https://www.ampulse.online/company/vectron"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

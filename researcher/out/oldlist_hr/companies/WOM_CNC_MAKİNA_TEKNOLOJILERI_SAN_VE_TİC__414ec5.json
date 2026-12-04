@@ -1,0 +1,573 @@
+{
+ "name": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T19:25:29.964474+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/syil",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/syil",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/syil",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/syil",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/syil",
+    "pass": 3
+   },
+   {
+    "quote": "2004 yılından bu yana ‘’CNC Takım Tezgahları’’ sektöründe, yüzlerce başarılı projelerde imzası olan takım arkadaşlarıyız.",
+    "url": "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Bu tecrübe ve işbirliği ile bir araya gelmiş alanında profesyonel bir ekibiz.",
+    "url": "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Kaan Memet Oglou - WOM CNC MAKİNA TEKNOLOJİLERİ | LinkedInWOM CNC MAKİNA TEKNOLOJİLERİ - LinkedInNC Divizör, CNC Tezgah ve Ekipman Çözümleri – WOM CNCSerkan Yantir Email & Phone Number | WOM CNC MAKİNA ...Wom CNC Makina Teknolojileri – HakkımızdaWOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. Deneyim: WOM CNC MAKİNA TEKNOLOJİLERİ · Eğitim: Yıldız Teknik Üniversitesi · Konum: İstanbul · 242 bağ",
+    "url": "https://tr.linkedin.com/in/kaan-memet-oglou-713174a4",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.wom.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/syil",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://onrobot.com/ja/dploy/cncmashintente-inku",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wom.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wom.com.tr/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wom.com.tr/urunler/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/womcomtr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.okuma.co.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wom.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanmachinetools.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.focusedonmachining.com/customer-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wolframmfg.com/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wom.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wgprod.service-now.com/weiresc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/directory/companies/w",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.iewc.com/my-account/vmi-locations/vmi-products/VmiProductDetails?srsltid=AY6E9634Fwo93NNVNMng6xs0BJM08ASOlH8yTaMiE7GTdSXpstKv7mxv",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/wom/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Worldwide_Oilfield_Machine",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/worldwide-oilfield-machine-inc/130482180",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datanyze.com/companies/wom/557408763",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/kaan-memet-oglou-713174a4",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://yandex.com.tr/maps/org/wom_cnc_makina_teknolojileri/178974915813/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://tr.syil.com/contact-us",
+    "https://www.facebook.com/wom.com.tr/",
+    "https://www.youtube.com/channel/UCWpXcib4f2zGOTjywmXsExQ/videos?view=0&sort=dd&shelf_id=0",
+    "https://tr.linkedin.com/in/kaan-memet-oglou-713174a4",
+    "https://womgroup.com/",
+    "https://www.wom.com.tr/hakkimizda/",
+    "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://tr.syil.com/contact-us",
+    "https://yandex.com.tr/maps/org/wom_cnc_makina_teknolojileri/178974915813/",
+    "https://cncwmt.com/",
+    "https://womgroup.com/",
+    "https://www.facebook.com/wom.com.tr/",
+    "https://www.wom.com.tr/iletisim/",
+    "https://www.wcmcnc.com/en",
+    "https://www.wom.com.tr/urunler/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. 株式会社",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://yandex.com.tr/maps/org/wom_cnc_makina_teknolojileri/178974915813/",
+    "https://www.facebook.com/wom.com.tr/",
+    "https://www.nakamura-tome.com/",
+    "https://tezmaksan.com/tr",
+    "https://www.youtube.com/channel/UCWpXcib4f2zGOTjywmXsExQ/videos?view=0&sort=dd&shelf_id=0",
+    "https://www.wom.com.tr/iletisim/",
+    "https://www.makinaturkiye.com/de/womcncmakina/urunler",
+    "https://www.wom.com.tr/urunler/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＷＯＭ　ＣＮＣ　ＭＡＫİＮＡ　ＴＥＫＮＯＬＯＪＩＬＥＲＩ　ＳＡＮ．　ＶＥ　ＴİＣ．　ＬＴＤ．　ＳＴİ．",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://yandex.com.tr/maps/org/wom_cnc_makina_teknolojileri/178974915813/",
+    "https://tr.syil.com/contact-us",
+    "https://www.facebook.com/wom.com.tr/",
+    "https://www.youtube.com/channel/UCWpXcib4f2zGOTjywmXsExQ/videos?view=0&sort=dd&shelf_id=0",
+    "https://tr.linkedin.com/in/kaan-memet-oglou-713174a4",
+    "https://www.maktekfuari.com/en/exhibitor-list/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti-145492-3162",
+    "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "https://kimuretir.com/en/company/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "WOMCNCMAKİNATEKNOLOJILERISAN.VETİC.LTD.STİ.",
+   "results": [
+    "https://play.google.com/store/apps/details?id=com.vetic.vetic&hl=en",
+    "https://www.instagram.com/reel/Da7oXmDyYDX/",
+    "https://www.vippetcare.com/",
+    "https://www.kinnicveterinaryservice.com/",
+    "https://waconiavet.com/",
+    "https://www.vetmed.wisc.edu/uwvc",
+    "https://www.kynetec.com/vettrak",
+    "https://vetic.en.aptoide.com/app",
+    "https://www.waunakeevetclinic.com/",
+    "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. Japan",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://www.makino.com/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://yandex.com.tr/maps/org/wom_cnc_makina_teknolojileri/178974915813/",
+    "https://womgroup.com/",
+    "https://www.wom.com.tr/hakkimizda/",
+    "https://www.wom.com.tr/urunler/",
+    "https://tr.linkedin.com/company/avabi%CC%87s-dan%C4%B1%C5%9Fmanl%C4%B1k-ve-ticaret-ltd-%C5%9Fti",
+    "https://www.wom.com.tr/projeler/",
+    "https://www.linkedin.com/company/womcomtr"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. 日本",
+   "results": [
+    "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "https://www.wom.com.tr/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://yandex.com.tr/maps/org/wom_cnc_makina_teknolojileri/178974915813/",
+    "https://www.nakamura-tome.com/",
+    "https://www.facebook.com/wom.com.tr/",
+    "https://www.omltd.co.jp/en/",
+    "https://www.makinaturkiye.com/de/womcncmakina/urunler",
+    "https://www.wom.com.tr/iletisim/",
+    "https://www.wom.com.tr/urunler/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. K.K.",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://tr.syil.com/contact-us",
+    "https://yandex.com.tr/maps/org/wom_cnc_makina_teknolojileri/178974915813/",
+    "https://www.wom.com.tr/iletisim/",
+    "https://www.facebook.com/wom.com.tr/",
+    "https://womgroup.com/",
+    "https://www.makinaturkiye.com/de/womcncmakina/urunler",
+    "https://wom-valves.com/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. 日本 導入",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://www.maktekfuari.com/en/brand/syil",
+    "https://onrobot.com/ja/dploy/cncmashintente-inku",
+    "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "https://wsmtechnology.com/feeds/blog/japanese-cnc",
+    "https://leweiprecision.com/top-cnc-machining-companies-in-japan/",
+    "https://www.omltd.co.jp/en/",
+    "https://www.wom.com.tr/iletisim/",
+    "https://www.jmtba.or.jp/english/members-directory/directory-of-products/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://www.wom.com.tr/iletisim/",
+    "https://www.wom.com.tr/urunler/",
+    "https://www.linkedin.com/company/womcomtr",
+    "https://www.wom.com.tr/hakkimizda/",
+    "https://www.turkishexporter.com.tr/en/companies/wom-cnc-makina-teknolojileri-sanayi-ve-ticaret-limited-sirketi-673922/",
+    "https://www.infobel.com/tr/turkey/wom_cnc_makina_teknolojileri/atasehir/TR102719271-02166870819/businessdetails.aspx",
+    "https://www.makinaturkiye.com/en/womcncmakina/hakkimizda",
+    "https://www.maktekfuari.com/en/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. Japan",
+   "results": [
+    "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "https://www.okuma.co.jp/english/",
+    "https://www.wom.com.tr/",
+    "https://japanmachinetools.net/",
+    "https://tr.linkedin.com/company/womcomtr",
+    "https://www.jmtba.or.jp/english/members-directory/directory-of-products/",
+    "https://www.wardcnc.com/",
+    "https://leweiprecision.com/top-cnc-machining-companies-in-japan/",
+    "https://www.o-musa.com/about/",
+    "https://www.wom.com.tr/urunler/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. manufacturing customer case study",
+   "results": [
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://wolframmfg.com/resources/case-studies/",
+    "https://www.siemens.com/en-gb/products/nx-manufacturing/customer-case-studies/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.industrial-tool.com/case-studies",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.cnc.works/benefits-of-cnc-manufacturing",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://www.productiverobotics.com/case-studies",
+    "https://www.wom.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://wgprod.service-now.com/weiresc",
+    "https://tr.linkedin.com/directory/companies/w",
+    "https://www.iewc.com/my-account/vmi-locations/vmi-products/VmiProductDetails?srsltid=AY6E9634Fwo93NNVNMng6xs0BJM08ASOlH8yTaMiE7GTdSXpstKv7mxv",
+    "https://www.mach-labs.com/resources/partners/?srsltid=AY6E961oW8MNvTkwqnmJHmNc8onKh2CT4PZu0zBaeEVaon7uYsVUujXf",
+    "https://app.partstech.com/suppliers/dealers",
+    "https://www.wto-tools.com/en-us/contact/distribution-partners-worldwide",
+    "https://product.costar.com/suiteapps/professionals/companies/detail/zcr50tz/summary",
+    "https://womgroup.com/",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. founded funding employees revenue",
+   "results": [
+    "https://www.reveliolabs.com/companies/wom/employees",
+    "https://growjo.com/company/Worldwide_Oilfield_Machine",
+    "https://www.zoominfo.com/c/worldwide-oilfield-machine-inc/130482180",
+    "https://www.datanyze.com/companies/wom/557408763",
+    "https://www.makinaturkiye.com/en/womcncmakina",
+    "https://www.linkedin.com/company/womcomtr",
+    "https://tr.linkedin.com/in/serkanyantir/en",
+    "https://en.nbd.ltd/trader/info/NBDX1H139622619",
+    "https://www.makinaturkiye.com/womcncmakina",
+    "https://www.maktekfuari.com/en/exhibitor-list/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti-145492-3162"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.",
+   "results": [
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/silverwolf1000/n/n2a9176974f1c",
+    "https://note.com/mounting_p/n/nf67b085fd09c",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/ikedanoriyuki/n/na840be877324"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.",
+   "results": [
+    "https://x.com/mcmcnc",
+    "https://x.com/neri_ltd",
+    "https://jf.x.com/images/media-preview/2110505577109700955",
+    "https://x.com/RotakLtd",
+    "https://x.com/ozka_makina",
+    "https://x.com/mtmendustriyel",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.",
+   "results": [
+    "https://www.linkedin.com/company/womcomtr",
+    "https://tr.linkedin.com/in/serkanyantir/en",
+    "https://tr.linkedin.com/in/kaan-memet-oglou-713174a4",
+    "https://tr.linkedin.com/in/hüseyin-b-0335636b",
+    "https://tr.linkedin.com/in/serkanyantir",
+    "https://tr.linkedin.com/posts/womcomtr_maktek2026-maktek-womcncmakina-activity-7512848752655769600-TdTo",
+    "https://tr.linkedin.com/posts/womcomtr_womcnc-womcncmakinateknolojileri-tsudakoma-activity-7259802705840250881-3YBw"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ.",
+   "results": [
+    "https://www.facebook.com/wom.com.tr/",
+    "https://www.facebook.com/w.tech.cnc.makina.teknolojileri/",
+    "https://www.facebook.com/mitcnc.makina/",
+    "https://www.facebook.com/media/set/?set=a.722627594918629",
+    "https://www.facebook.com/gncmakinateknolojileri/",
+    "https://www.facebook.com/oncelmak/",
+    "https://www.facebook.com/groups/857485874334312/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/serkanyantir/en",
+    "https://tr.linkedin.com/in/kaan-memet-oglou-713174a4",
+    "https://www.linkedin.com/company/womcomtr",
+    "https://www.wom.com.tr/",
+    "https://rocketreach.co/serkan-yantir-email_13474477",
+    "https://www.wom.com.tr/hakkimizda/",
+    "https://www.maktekfuari.com/en/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WOM CNC MAKİNA TEKNOLOJILERI SAN. VE TİC. LTD. STİ. X 投稿",
+   "results": [
+    "https://www.wom.com.tr/",
+    "https://www.wom.com.tr/urunler/",
+    "https://www.linkedin.com/company/womcomtr",
+    "https://www.instagram.com/womcncmakinateknolojileri/",
+    "https://www.maktekfuari.com/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti",
+    "https://www.instagram.com/p/DdqdP2dDQjg/",
+    "https://www.maktekfuari.com/en/brand/wom-cnc-makina-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部25頁・検索20回）"
+ }
+}

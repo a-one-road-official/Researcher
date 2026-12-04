@@ -1,0 +1,477 @@
+{
+ "name": "SHENZHEN GUANHONG AUTOMATION CO. LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-04T20:00:13.436915+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shenzhen Guanhong Automation Co.,Ltd. - LinkedIn Shenzhen Guanhong Automation Co.,Ltd. | 78 followers on LinkedIn. We Can Support Best & Total CNC Solutions for You! | We focus on supporting CNC Controller , Spindle Servo System &...",
+    "url": "https://www.linkedin.com/company/shenzhen-guanhong-automation-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Shenzhen Guanhong Automation Co.,Ltd. SZGH | LinkedIn Shenzhen Guanhong Automation Co., Ltd. is committed to replacing traditional manual operations with intelligent technology, focusing on CNC design projects, marketing and overseas trade.",
+    "url": "https://www.linkedin.com/company/shenzhen-guanhong-automation-co-ltd-szgh",
+    "pass": 3
+   },
+   {
+    "quote": "Shenzhen Guanhong Automation Co.,Ltd. SZGH - -- | 领英 Shenzhen GuanHong Automation Co., Ltd. (SZGH) is a professional provider of intelligent automation solutions, specializing in CNC systems, industrial robots, CNC machine tools, and smart...",
+    "url": "https://cn.linkedin.com/in/szghauto",
+    "pass": 3
+   },
+   {
+    "quote": "Taiko Li - Shenzhen Guanhong Automation CO.,LTD #Sales ...Publicación de Shenzhen Guanhong Automation Co.,Ltd. SZGHShenzhen JT Automation Equipment Co., Ltd | LinkedInShenzhen Maxonic Automation Control Co., Ltd - LinkedIn Shenzhen Guanhong Automation CO.,LTD (Formerly known as 'Shenzhen Guanhong Automation Technology Co.,Limited (Built in 19 November 2010)') is one of the leading CNC & automatic.",
+    "url": "https://cn.linkedin.com/in/taiko-li-66aa73246",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Shenzhen Guanhong Technology Co., Ltd. | Shenzhen - Facebook During each visit, our team communicates directly with customers about their workpieces, production processes, factory layouts, and automation requirements. Because every factory is different, the right solution should be based on the actual application.",
+    "url": "https://www.facebook.com/szghofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "SZGH (Shenzhen Guanhong Automation... - GH-home decoration ... Jun 11, 2026 · SZGH (Shenzhen Guanhong Automation Co., Ltd.) is a China-based manufacturer of industrial robots and CNC machine tools, serving customers in 126...",
+    "url": "https://www.facebook.com/SZGHcncmachine/posts/szgh-shenzhen-guanhong-automation-co-ltd-is-a-china-based-manufacturer-of-indust/1563044072493704/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.szghauto.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ghauto.en.alibaba.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://szghauto.en.alibaba.com/company_profile.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.szghauto.com/Contacts.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.szghauto.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.made-in-china.com/co_szghauto/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.made-in-china.com/co_szghauto/company_info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.szghauto.com/About.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.szghauto.com/customer-case.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.szghauto.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.szghrobot.com/szgh-blogs/case-study-how-one-painting-robot-saves-our-customer-500-000-annually-an-industrial-automation-success-story.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.szghcnc.com/who-we-are",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.szghauto.com/Homes.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cnverify.com/company/Shenzhen-Guanhong-Automation-Co-Ltd",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.szghauto.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/1395886-78",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.linkedin.com/company/shenzhen-guanhong-automation-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/shenzhen-guanhong-automation-co-ltd-szgh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/szghauto",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/taiko-li-66aa73246",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/szghofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SZGHcncmachine/posts/szgh-shenzhen-guanhong-automation-co-ltd-is-a-china-based-manufacturer-of-indust/1563044072493704/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://cn.szghauto.com/",
+    "https://ghauto.en.alibaba.com/",
+    "https://en.szghcnc.com/who-we-are",
+    "https://www.szghauto.com/product/1.html",
+    "https://en.szghcnc.com/",
+    "https://www.szghtech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SHENZHEN GUANHONG AUTOMATION CO. LTD",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://ghauto.en.alibaba.com/",
+    "https://www.szghauto.com/product/1.html",
+    "https://en.szghcnc.com/who-we-are",
+    "https://cn.szghauto.com/",
+    "https://www.szghtech.com/",
+    "https://en.szghcnc.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD 株式会社",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://en.szghcnc.com/who-we-are",
+    "https://www.szghauto.com/About.html",
+    "https://cn.szghauto.com/",
+    "https://ghauto.en.alibaba.com/",
+    "https://en.szghcnc.com/",
+    "https://www.szghtech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＨＥＮＺＨＥＮ　ＧＵＡＮＨＯＮＧ　ＡＵＴＯＭＡＴＩＯＮ　ＣＯ．　ＬＴＤ",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://www.szghtech.com/",
+    "https://cn.szghauto.com/",
+    "https://en.szghcnc.com/",
+    "https://ghauto.en.alibaba.com/",
+    "https://www.szghrobot.com/",
+    "https://szghauto.en.made-in-china.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHENGUANHONGAUTOMATIONCO.LTD",
+   "results": [
+    "https://cn.szghauto.com/",
+    "https://www.szghauto.com/product/1.html",
+    "https://ghauto.en.alibaba.com/",
+    "https://en.szghcnc.com/who-we-are",
+    "https://www.szghauto.com/",
+    "https://www.szghtech.com/",
+    "https://en.szghcnc.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD Japan",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://jp.made-in-china.com/co_szghauto/",
+    "https://jp.made-in-china.com/co_szghauto/company_info.html",
+    "https://www.szghauto.com/About.html",
+    "https://en.szghcnc.com/who-we-are",
+    "https://ghauto.en.alibaba.com/",
+    "https://www.szghtech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD 日本",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD K.K.",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://cn.szghauto.com/",
+    "https://en.szghcnc.com/who-we-are",
+    "https://www.szghauto.com/product.html",
+    "https://www.cnverify.com/company/Shenzhen-Guanhong-Automation-Co-Ltd",
+    "https://en.szghcnc.com/",
+    "https://www.szghtech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://ghauto.en.alibaba.com/",
+    "https://szghauto.en.alibaba.com/company_profile.html",
+    "https://www.szghauto.com/Contacts.html",
+    "https://szghauto.en.made-in-china.com/contact-info.html",
+    "https://szghauto.en.made-in-china.com/company-Shenzhen-Guanhong-Automation-Co-Ltd-.html",
+    "https://ghauto.en.alibaba.com/factory.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD Japan",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://jp.made-in-china.com/co_szghauto/",
+    "https://jp.made-in-china.com/co_szghauto/company_info.html",
+    "https://www.szghauto.com/About.html",
+    "https://en.szghcnc.com/who-we-are",
+    "https://ghauto.en.alibaba.com/",
+    "https://www.szghtech.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD manufacturing customer case study",
+   "results": [
+    "https://www.szghauto.com/customer-case.html",
+    "https://www.szghauto.com/",
+    "https://www.szghrobot.com/szgh-blogs/case-study-how-one-painting-robot-saves-our-customer-500-000-annually-an-industrial-automation-success-story.html",
+    "https://en.szghcnc.com/who-we-are",
+    "https://cn.szghauto.com/",
+    "https://en.szghcnc.com/",
+    "https://www.szghtech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.samsung.com/us/business/partners/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD founded funding employees revenue",
+   "results": [
+    "https://www.szghauto.com/Homes.html",
+    "https://www.cnverify.com/company/Shenzhen-Guanhong-Automation-Co-Ltd",
+    "https://www.szghauto.com/",
+    "https://pitchbook.com/profiles/company/1395886-78",
+    "https://www.crunchbase.com/organization/shenzhen-guanhong-technology-co-ltd",
+    "https://www.machineu.com/cncmachinecontroller/profile.html",
+    "https://en.szghcnc.com/who-we-are"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SHENZHEN GUANHONG AUTOMATION CO. LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com SHENZHEN GUANHONG AUTOMATION CO. LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com SHENZHEN GUANHONG AUTOMATION CO. LTD",
+   "results": [
+    "https://www.linkedin.com/company/shenzhen-guanhong-automation-co-ltd",
+    "https://www.linkedin.com/company/shenzhen-guanhong-automation-co-ltd-szgh",
+    "https://cn.linkedin.com/in/szghauto",
+    "https://cn.linkedin.com/in/taiko-li-66aa73246",
+    "https://pe.linkedin.com/posts/shenzhen-guanhong-automation-co-ltd-szgh-a9aa6487_hot-item-5-axis-with-professional-iso-9001-activity-7263045949264920576-BRtp",
+    "https://pc.linkedin.com/company/shenzhen-jt-automation-equipment-co-ltd",
+    "https://sg.linkedin.com/company/shenzhen-maxonic-automation-control-co-ltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SHENZHEN GUANHONG AUTOMATION CO. LTD",
+   "results": [
+    "https://www.facebook.com/szghofficial/",
+    "https://www.facebook.com/szgh.automation/",
+    "https://www.facebook.com/Shenzhen-Guanghong-Technology-COLTD-101673138050456/",
+    "https://www.facebook.com/SZGHcncmachine/posts/szgh-shenzhen-guanhong-automation-co-ltd-is-a-china-based-manufacturer-of-indust/1563044072493704/",
+    "https://www.facebook.com/szghofficial/videos/szgh-manufacturing-automation-upgrade-expert-for-small-and-medium-enterprises-cn/1104844085489919/",
+    "https://www.facebook.com/SZGHcncmachine/",
+    "https://www.facebook.com/szghofficial/posts/szgh-your-trusted-partner-for-manufacturing-automation-upgrades-from-robot-progr/1612039657595476/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD note 社長",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://en.szghcnc.com/who-we-are",
+    "https://www.szghauto.com/Contacts.html",
+    "https://ghauto.en.alibaba.com/",
+    "https://cn.szghauto.com/CorporateCulture.html",
+    "https://cn.szghauto.com/",
+    "https://cn.linkedin.com/in/szghauto"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SHENZHEN GUANHONG AUTOMATION CO. LTD X 投稿",
+   "results": [
+    "https://www.szghauto.com/",
+    "https://cn.szghauto.com/",
+    "https://www.szghrobot.com/Blogs/SZGH-Blogs.html",
+    "https://www.szghauto.com/product.html",
+    "https://en.szghcnc.com/who-we-are",
+    "https://en.szghcnc.com/",
+    "https://www.szghtech.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

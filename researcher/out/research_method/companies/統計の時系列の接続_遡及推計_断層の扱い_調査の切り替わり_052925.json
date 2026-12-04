@@ -8,142 +8,8 @@
  ],
  "context": "突き合わせ・失敗",
  "kind": "market",
- "researched_at": "2026-12-02T13:03:35.218847+00:00",
+ "researched_at": "2026-12-04T19:07:08.196780+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "１．作業手順",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "接続方法については、各項目をコード対応表により接続する",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "⑤ 建設に係る新設設備投資について推計方法を含め再検討",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "ての既推計値の検証を行う（併せて建設活動の推計方法そのものを検討す",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "H4 1992年 ②帰属家賃推計方法変更",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "H5 1993年 ③社会資本減耗の推計方法の変更 第10回JSIC改訂",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1 Lavoro svolto nell’ambito del Task-Project di Eurostat “Methodology for back-recalculation”. Ringrazio Fabio Sartori",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "methodology which extends the classical soluti on given by Chow and Lin (1971, 1976) to the",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "French National Accounts series. With regard to this procedure, the method proposed here is easy to",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "worked out by Santos Silva e Cardoso (2001) and discussed in Di Fonzo (2002), we show how to",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "In this section we present an application of the retropolation method to the same data set used by",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "the behaviour of the time series of interest, this extension of the Chow and Lin’s method adds",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "GRETA (2002), Methodology for back-recalculation, Eurostat Lot 8, Task 2, Final report.",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Santos Silva, J.M.C. and F.N. Cardoso (2001), “The Chow-Lin method using dynamic models”,",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "1 Lavoro svolto nell’ambito del Task-Project di Eurostat “Methodology for back-recalculation”. Ringrazio Fabio Sartori",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "methodology which extends the classical soluti on given by Chow and Lin (1971, 1976) to the",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "French National Accounts series. With regard to this procedure, the method proposed here is easy to",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "worked out by Santos Silva e Cardoso (2001) and discussed in Di Fonzo (2002), we show how to",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In this section we present an application of the retropolation method to the same data set used by",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "the behaviour of the time series of interest, this extension of the Chow and Lin’s method adds",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "GRETA (2002), Methodology for back-recalculation, Eurostat Lot 8, Task 2, Final report.",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Santos Silva, J.M.C. and F.N. Cardoso (2001), “The Chow-Lin method using dynamic models”,",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "一次情報の探し方": [
    {
     "quote": "に推計している「コモディティ・フロー法」を採用しており、その推計結果として財別の",
@@ -168,154 +34,6 @@
     "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
     "pass": 3,
     "first_seen": "2026-11-09"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "に推計している「コモディティ・フロー法」を採用しており、その推計結果として財別の",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "① 既存のデータベース（推計結果データ）の存在確認（別紙１） 、公表系列との突",
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "availability, show inconsis tencies and breaks in their dynamic profile. In other cases the partial",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "In most of these cases estimation techniques which make use of all the ava ilable information to get",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "such cases, it’s rather natural to attempt to exploit this fact, for example by means of a linear model",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "by this way to get more precision in the back-calculated data. This case is encountered, for example,",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "2 This happens, for example, when one whishes to estimate ‘harmonized’ Eurozone data when ‘old’, not-harmonized",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "number of sub-periods in each low-frequency time interval ( s=4 in the quarterly-annual case and",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "s=3 in the monthly-quarterly case). We define 21nn n=− , and for algebraic convenience assume",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "and () 2, 0, hht WN εεσ \u0000 . Model (9) is a special case of (11), with () ,,ht htfy y ≡ , p=1 and q=0.",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "availability, show inconsis tencies and breaks in their dynamic profile. In other cases the partial",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "In most of these cases estimation techniques which make use of all the ava ilable information to get",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "such cases, it’s rather natural to attempt to exploit this fact, for example by means of a linear model",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "by this way to get more precision in the back-calculated data. This case is encountered, for example,",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2 This happens, for example, when one whishes to estimate ‘harmonized’ Eurozone data when ‘old’, not-harmonized",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "number of sub-periods in each low-frequency time interval ( s=4 in the quarterly-annual case and",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "s=3 in the monthly-quarterly case). We define 21nn n=− , and for algebraic convenience assume",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "and () 2, 0, hht WN εεσ \u0000 . Model (9) is a special case of (11), with () ,,ht htfy y ≡ , p=1 and q=0.",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "The starting point of our discussion is the static m odel, for which the general Best Linear Unbiased",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Chow, G. and A.L. Lin (1971), “Best linear unbiased interpolation, distribution and extrapolation of",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Chow, G. and A.L. Lin (1976), “Best linear unbias ed estimation of missing observations in an",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The starting point of our discussion is the static m odel, for which the general Best Linear Unbiased",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Chow, G. and A.L. Lin (1971), “Best linear unbiased interpolation, distribution and extrapolation of",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Chow, G. and A.L. Lin (1976), “Best linear unbias ed estimation of missing observations in an",
-    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
-    "pass": 3,
-    "first_seen": "2026-11-05"
    }
   ],
   "突き合わせ・推定": [
@@ -589,13 +307,300 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "１．作業手順",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "接続方法については、各項目をコード対応表により接続する",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "⑤ 建設に係る新設設備投資について推計方法を含め再検討",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "ての既推計値の検証を行う（併せて建設活動の推計方法そのものを検討す",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "H4 1992年 ②帰属家賃推計方法変更",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "H5 1993年 ③社会資本減耗の推計方法の変更 第10回JSIC改訂",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "1 Lavoro svolto nell’ambito del Task-Project di Eurostat “Methodology for back-recalculation”. Ringrazio Fabio Sartori",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "methodology which extends the classical soluti on given by Chow and Lin (1971, 1976) to the",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "French National Accounts series. With regard to this procedure, the method proposed here is easy to",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "worked out by Santos Silva e Cardoso (2001) and discussed in Di Fonzo (2002), we show how to",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "In this section we present an application of the retropolation method to the same data set used by",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "the behaviour of the time series of interest, this extension of the Chow and Lin’s method adds",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "GRETA (2002), Methodology for back-recalculation, Eurostat Lot 8, Task 2, Final report.",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Santos Silva, J.M.C. and F.N. Cardoso (2001), “The Chow-Lin method using dynamic models”,",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "1 Lavoro svolto nell’ambito del Task-Project di Eurostat “Methodology for back-recalculation”. Ringrazio Fabio Sartori",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "methodology which extends the classical soluti on given by Chow and Lin (1971, 1976) to the",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "French National Accounts series. With regard to this procedure, the method proposed here is easy to",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "worked out by Santos Silva e Cardoso (2001) and discussed in Di Fonzo (2002), we show how to",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In this section we present an application of the retropolation method to the same data set used by",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "the behaviour of the time series of interest, this extension of the Chow and Lin’s method adds",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "GRETA (2002), Methodology for back-recalculation, Eurostat Lot 8, Task 2, Final report.",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Santos Silva, J.M.C. and F.N. Cardoso (2001), “The Chow-Lin method using dynamic models”,",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "The starting point of our discussion is the static m odel, for which the general Best Linear Unbiased",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Chow, G. and A.L. Lin (1971), “Best linear unbiased interpolation, distribution and extrapolation of",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Chow, G. and A.L. Lin (1976), “Best linear unbias ed estimation of missing observations in an",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The starting point of our discussion is the static m odel, for which the general Best Linear Unbiased",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Chow, G. and A.L. Lin (1971), “Best linear unbiased interpolation, distribution and extrapolation of",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Chow, G. and A.L. Lin (1976), “Best linear unbias ed estimation of missing observations in an",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "に推計している「コモディティ・フロー法」を採用しており、その推計結果として財別の",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "① 既存のデータベース（推計結果データ）の存在確認（別紙１） 、公表系列との突",
+    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/stock/060831/sanko3.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "availability, show inconsis tencies and breaks in their dynamic profile. In other cases the partial",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "In most of these cases estimation techniques which make use of all the ava ilable information to get",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "such cases, it’s rather natural to attempt to exploit this fact, for example by means of a linear model",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "by this way to get more precision in the back-calculated data. This case is encountered, for example,",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "2 This happens, for example, when one whishes to estimate ‘harmonized’ Eurozone data when ‘old’, not-harmonized",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "number of sub-periods in each low-frequency time interval ( s=4 in the quarterly-annual case and",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "s=3 in the monthly-quarterly case). We define 21nn n=− , and for algebraic convenience assume",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "and () 2, 0, hht WN εεσ \u0000 . Model (9) is a special case of (11), with () ,,ht htfy y ≡ , p=1 and q=0.",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF.pdf/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?t=1414778824000",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "availability, show inconsis tencies and breaks in their dynamic profile. In other cases the partial",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In most of these cases estimation techniques which make use of all the ava ilable information to get",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "such cases, it’s rather natural to attempt to exploit this fact, for example by means of a linear model",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "by this way to get more precision in the back-calculated data. This case is encountered, for example,",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2 This happens, for example, when one whishes to estimate ‘harmonized’ Eurozone data when ‘old’, not-harmonized",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "number of sub-periods in each low-frequency time interval ( s=4 in the quarterly-annual case and",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "s=3 in the monthly-quarterly case). We define 21nn n=− , and for algebraic convenience assume",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "and () 2, 0, hht WN εεσ \u0000 . Model (9) is a special case of (11), with () ,,ht htfy y ≡ , p=1 and q=0.",
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5816113/KS-AN-03-032-EN.PDF/3b9e042c-efa5-4e00-b31b-a7df0ffa66af?version=1.0",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/outlifest/n/n428fa2839fc2",
+    "url": "https://note.com/tdbcaree/n/n9653a2bf266e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ocaml/n/n505db5d67548",
     "status": "ok",
     "method": "http"
    },
@@ -605,22 +610,42 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kamokita/n/n9c6a763ce31e",
+    "url": "https://note.com/tk_caesar/n/n0f2a00012968",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tsukasa_sugiura/n/ncd527f352d1e",
+    "url": "https://www.stat.go.jp/data/kakei/pdf/mikata00.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://nira.or.jp/paper/report0810.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://note.com/kens_reading1/n/n057a13d2ef29",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
+    "url": "https://note.com/kulamoto/n/nc6f32925c496",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/dapper_pansy7918/n/nd2d56084e2e0",
+    "url": "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa2.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pref.tottori.lg.jp/309966.htm",
     "status": "ok",
     "method": "http"
    },
@@ -630,62 +655,72 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "url": "https://bellcurve.jp/statistics/course/12933.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ism.ac.jp/shikoin/training/dstn/pdf/C5.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.soumu.go.jp/main_content/000438604.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.soumu.go.jp/main_content/000576512.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html",
+    "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/about_old_kaku/about_old_kaku.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www5.cao.go.jp/keizai3/2024/0212nk/img/n24_5_b_2_01c.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Structural_break",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://academic.oup.com/edited-volume/61801/chapter/546469021",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.researchgate.net/publication/355954794_Structural_break_analysis_in_time_series_data_A_methodological_review",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://open.bu.edu/items/f09b945c-1fe4-4e2d-9b0e-453d28adf4e3",
+    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://journals.sagepub.com/doi/pdf/10.1177/1536867X251365449",
+    "url": "https://bellcurve.jp/statistics/course/23739.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.soumu.go.jp/main_content/000422928.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.panerabread.com/en-us/home.html",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://sites.stat.columbia.edu/rdavis/lectures/StLouis_04.pdf",
+    "url": "https://rady.ucsd.edu/_files/faculty-research/timmermann/time-series.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.bu.edu/econ/files/2019/01/structural-change-oxford.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stata.com/features/overview/structural-breaks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aptech.com/structural-breaks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://medium.com/@simomenaldo/structural-break-and-change-point-detection-in-financial-time-series-584172ffa805",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ec.europa.eu/eurostat/documents/3888793/5838209/KS-DT-05-029-EN.PDF/9cb16268-6479-4014-8a0c-68606e772a2f",
     "status": "ok",
     "method": "pdf"
    }
@@ -695,198 +730,243 @@
   {
    "query": "統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり） site:note.com",
    "results": [
-    "https://note.com/outlifest/n/n428fa2839fc2",
-    "https://note.com/nanto_econ/n/n480d956bf5a9",
-    "https://note.com/kamokita/n/n9c6a763ce31e",
-    "https://note.com/tsukasa_sugiura/n/ncd527f352d1e",
-    "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
-    "https://note.com/dapper_pansy7918/n/nd2d56084e2e0",
-    "https://note.com/qsgly/n/n816869d5eaa7"
+    "https://note.com/tdbcaree/n/n9653a2bf266e",
+    "https://note.com/ocaml/n/n505db5d67548"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 2
   },
   {
    "query": "統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり） note",
    "results": [
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
-    "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
-    "https://www.soumu.go.jp/main_content/000438604.pdf",
-    "https://www.soumu.go.jp/main_content/000576512.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html",
-    "https://www5.cao.go.jp/keizai3/2024/0212nk/img/n24_5_b_2_01c.html"
+    "https://note.com/nanto_econ/n/n480d956bf5a9",
+    "https://note.com/tk_caesar/n/n0f2a00012968",
+    "https://www.stat.go.jp/data/kakei/pdf/mikata00.pdf",
+    "https://nira.or.jp/paper/report0810.pdf",
+    "https://note.com/kens_reading1/n/n057a13d2ef29",
+    "https://note.com/kulamoto/n/nc6f32925c496",
+    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/16ef2ae5-491c-4e22-adf2-a148889d6a7b/download",
+    "https://www.iii.u-tokyo.ac.jp/manage/wp-content/uploads/2018/04/kiyou86.pdf",
+    "https://huggingface.co/local-politics-jp/bert-base-japanese-minutes-scratch/resolve/main/vocab.txt?download=true",
+    "https://www.chinahighlights.com/shanghai/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 29
   },
   {
    "query": "統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり） やり方",
    "results": [
     "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/otoiawase/faq/qa2.html",
+    "https://www.pref.tottori.lg.jp/309966.htm",
     "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
-    "https://www.soumu.go.jp/main_content/000438604.pdf",
-    "https://www.soumu.go.jp/main_content/000576512.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
-    "https://www5.cao.go.jp/keizai3/2024/0212nk/img/n24_5_b_2_01c.html",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html"
+    "https://bellcurve.jp/statistics/course/12933.html",
+    "https://www.ism.ac.jp/shikoin/training/dstn/pdf/C5.pdf",
+    "https://www.mi.u-tokyo.ac.jp/consortium2/pdf/4-4_literacy_level_note.pdf",
+    "https://www.e-stat.go.jp/classifications/terms/90/00/4720",
+    "https://www.indeed.com/l-Seattle,-WA-jobs.html",
+    "https://www.glassdoor.com/Job/seattle-jobs-SRCH_IL.0,7_IC1150505.htm"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 18
   },
   {
    "query": "統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり） 事例",
    "results": [
     "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
+    "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/about_old_kaku/about_old_kaku.html",
     "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
-    "https://www.soumu.go.jp/main_content/000438604.pdf",
-    "https://www.soumu.go.jp/main_content/000576512.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
-    "https://www5.cao.go.jp/keizai3/2024/0212nk/img/n24_5_b_2_01c.html",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html"
+    "https://nira.or.jp/paper/report0810.pdf",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://bellcurve.jp/statistics/course/23739.html",
+    "https://www.soumu.go.jp/main_content/000422928.pdf",
+    "https://www.giroj.or.jp/publication/risk/No_67-2.pdf",
+    "https://www.ism.ac.jp/shikoin/training/dstn/pdf/C5.pdf",
+    "https://www.panerabread.com/en-us/home.html"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 39
   },
   {
    "query": "statistical time series break linking retropolation official statistics",
    "results": [
+    "https://rady.ucsd.edu/_files/faculty-research/timmermann/time-series.pdf",
+    "https://www.bu.edu/econ/files/2019/01/structural-change-oxford.pdf",
+    "https://www.stata.com/features/overview/structural-breaks/",
+    "https://www.aptech.com/structural-breaks/",
+    "https://medium.com/@simomenaldo/structural-break-and-change-point-detection-in-financial-time-series-584172ffa805",
+    "https://ec.europa.eu/eurostat/documents/3888793/5838209/KS-DT-05-029-EN.PDF/9cb16268-6479-4014-8a0c-68606e772a2f",
     "https://en.wikipedia.org/wiki/Structural_break",
-    "https://academic.oup.com/edited-volume/61801/chapter/546469021",
-    "https://www.researchgate.net/publication/355954794_Structural_break_analysis_in_time_series_data_A_methodological_review",
-    "https://open.bu.edu/items/f09b945c-1fe4-4e2d-9b0e-453d28adf4e3",
-    "https://journals.sagepub.com/doi/pdf/10.1177/1536867X251365449",
-    "https://sites.stat.columbia.edu/rdavis/lectures/StLouis_04.pdf",
-    "https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9892.2012.00819.x"
+    "https://stats.stackexchange.com/questions/395078/how-to-detect-and-quantify-a-structural-break-in-time-series-r",
+    "https://rpubs.com/Ken_Fritzell/982102",
+    "https://en.wikipedia.org/wiki/Statistics"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "site:note.com 統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり）",
    "results": [
-    "https://note.com/toshi_matsuura/n/n16f931d36c2e",
-    "https://note.com/outlifest/n/n428fa2839fc2",
-    "https://note.com/kamokita/n/n9c6a763ce31e",
-    "https://note.com/nanto_econ/n/n480d956bf5a9",
-    "https://note.com/tsukasa_sugiura/n/ncd527f352d1e",
-    "https://note.com/dapper_pansy7918/n/nd2d56084e2e0",
-    "https://note.com/hiroshi_gomi/n/n244c6a44f6b4"
+    "https://note.com/tdbcaree/n/n9653a2bf266e",
+    "https://www.instagram.com/",
+    "https://apps.apple.com/pt/app/instagram/id389801252",
+    "https://www.reddit.com/r/Instagram/comments/16smg12/how_to_see_someones_latest_followers/",
+    "https://apps.apple.com/us/app/instagram/id389801252",
+    "https://www.reddit.com/r/Instagram/comments/1b4ybww/emojis_that_change_during_the_instagram_pong_game/",
+    "https://apps.apple.com/us/developer/instagram-inc/id389801255",
+    "https://apps.apple.com/cn/app/instagram/id389801252",
+    "https://apps.apple.com/jp/developer/instagram-inc/id389801255",
+    "https://apps.apple.com/gr/app/instagram/id389801252?l=el"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 21
   },
   {
    "query": "site:x.com 統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり）",
    "results": [
-    "https://jf.x.com/images/media-preview/2103139415023353857",
-    "https://jf.x.com/images/media-preview/2111072393414521083",
-    "https://x.com/uchujin17/status/2110479404661137705",
-    "https://x.com/hisamashima/status/2110749577884447181",
-    "https://x.com/sci_koho/status/2043922065359810594",
-    "https://x.com/k263103878/status/2088841563397148876",
-    "https://x.com/ChibaUnivIMO/status/2043941224470724634"
+    "https://coronatools.com/products/lg-3654",
+    "https://www.lowes.com/pd/Corona-WeedSLAYER-3-4-in-Carbon-Steel-Multipurpose-Garden-Hand-Tool/1000406967",
+    "https://www.walmart.com/ip/Corona-WeedDESTROYER-with-ComfortGEL-Grip/775448764",
+    "https://www.amazon.com/Corona-LG-3654-WeedSLAYER-Red/dp/B07G2TFBYQ",
+    "https://www.hunker.com/2219605/remove-weeds-exclusive-home-depot-tool-weedslayer/",
+    "https://www.homedepot.com/p/Corona-MAX-43-75-in-WeedSLAYER-Weeder-LG13655/314032781",
+    "https://www.ebay.com/p/12052775750",
+    "https://www.ebay.com/itm/285380750151",
+    "https://www.homedepot.com/p/reviews/Corona-MAX-43-75-in-WeedSLAYER-Weeder-LG13655/314032781/2",
+    "https://gardeningproductsreview.com/corona-weeddestroyer-review/"
    ],
    "engines": [
+    "ddgs:bing",
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "site:linkedin.com 統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり）",
    "results": [
-    "https://in.linkedin.com/in/rajivnaithani",
-    "https://www.linkedin.com/pulse/作業ログ20240526-koji-hirai-h8pnf",
-    "https://dz.linkedin.com/in/moh-oul-6a9332177",
-    "https://jp.linkedin.com/pulse/statistical-characteristics-time-series-comprehensive-fatma-al-ajmi-beigf?tl=ja",
-    "https://jp.linkedin.com/pulse/mastering-time-series-analysis-from-scratch-data-anello-marcucci-z8pbf?tl=ja",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7399275295821975552/",
-    "https://jp.linkedin.com/pulse/how-join-two-time-series-when-timestamps-dont-match-marco-gessner?tl=ja"
+    "https://www.answers.microsoft.com/ja-jp/msteams/forum/all/teamsÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¾ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¦ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã¢â‚¬Å“ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¾ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â§ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â°ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¹ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¯ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©/4850be98-e651-4d92-8a05-d1489edbf168",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/apps_windows_10-msedge/microsoft-edge/252f30fb-a46d-48f1-9dff-46f1ebf7ddc1↑少し違うかもですが、マイクロソフトのコミュニティに書いてある方法を試して下さい。&gt;アプリのトラブルシューティングを実行してみると良さそうです。手順:[コントロールパネル]→[システムとセキュリティ]→[セキュリティとメンテナンス]→[トラブルシューティング]の順に開き、[すべて表示]を選択して&quot;Windowsストアアプリ&quot;の診断を行ってみてください。もし、上記の対処法を試してみてもうまくいかない場合は、ひとまず、有効な対処法が見つかるまではIEをかわりに使用されると良いと思います。",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â«ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¨ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¨ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â­ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¥ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â®ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡/9804990c-60c8-440c-b1ab-2a0a01c8a749",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/windows_7-sound/ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¦Ã¢â‚¬â„¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â©ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â¤ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¦Ã¢â‚¬â„¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¦Ã¢â‚¬â„¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Â©ÃƒÂ£Ã†â€™ÃƒÂ¢Ã‚Â£ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¦Ã¢â‚¬â„¢ÃƒÂ£Ã¢â‚¬Å¡ÃƒÂ¢Ã‚Âª/d0433da5-7954-e011-8dfc-68b599b31bf5",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚ÂµÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â³ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¤ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â³/dd2861ee-c34d-453f-95d6-0ca46dc9a360",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¯ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¼ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â°ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¹Ã…â€œÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢/16dff18c-e58a-41ce-9bdd-627b4cf0c2cc",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â·ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â¹ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬/30c528ea-25f3-4cd0-9fca-0febc45039a4",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â»ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Â¦Ãƒâ€šÃ‚Â¡ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â­ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â¥ÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚ÂªÃƒÆ’Ã†â€™Ãƒâ€ Ã¢â‚¬â„¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£ÃƒÆ’Ã†â€™ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â€šÂ¬Ã…Â¡Ãƒâ€šÃ‚Â¬ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â /143e8497-ea29-4fdf-b30f-2c3beff4483c",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/all/ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€šÃ‚Â¢ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â©ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Â¹ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬Ãƒâ€¦Ã‚Â¡ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â®ÃƒÆ’Ã†â€™Ãƒâ€šÃ‚Â£ÃƒÆ’Ã¢â‚¬Â ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢ÃƒÆ’Ã¢â‚¬Å¡Ãƒâ€šÃ‚Â£/b45f8dde-aa4a-4598-ab6e-21a67f8b6ec2",
+    "https://www.answers.microsoft.com/ja-jp/windows/forum/apps_windows_10-msedge/microsoft/c94fbd24-c5e1-4073-9e06-584645760573この辺が参考になるかな、と。最近のEdgeでは標準でFlashを再生しないように設定されています(これはFlash有効無効の設定とは別です)が、サイト側がEdge対応をちゃんと作り込んでいれば、ツールバー上の「パズルピース」ボタンから有効無効を設定できるようです。ボタンが出ないなら、サイト側が対応するまでは別のブラウザを使うしか無いように思います。(終息傾向のFlashプラットフォーム、しかもEdgeブラウザ限定の問題に対してデザイン変更して動作検証するコストを掛けるサイトがどれだけあるかは疑問)"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 20
   },
   {
    "query": "site:facebook.com 統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり）",
    "results": [
-    "https://graph.facebook.com/v2.8/1280393128818062/picture/",
-    "https://www.facebook.com/naganokentokei/",
-    "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー卸売小売サービス価格指数の長期遡及推計価格数量の分離問題と生産性野村-浩二-ファカルティフェローを掲載いたしましたhttpswwwriet/2843003312458175/",
-    "https://www.facebook.com/hamakaze.shinbun/posts/創立30周年記念講演会開催三浦半島活断層調査会三浦半島の大地を知り減災を考える2025年7月4日号-横須賀三浦湘南版活断層のことを多くの人に正確に伝えるため調査/1242975424506407/",
-    "https://www.facebook.com/seikatsusoken/posts/サイト更新長期時系列調査生活定点の最新2024年データを公開中膨大なデータをグラフィカルに分かりやすく表示するとともに意外な発見やヒントを得たい方のために様々な/988155229783035/",
-    "https://www.facebook.com/nikkei/posts/東九州新幹線の駅ルート需要推計国が初調査-50年ぶりの動き-国は2026年度中に整備の手法を調査するケーススタディーを初めて実施します整備計画への格上げにつなが/1623868429084553/",
-    "https://www.facebook.com/NHKonline/photos/ｎｈｋスペシャル-緊急報告熊本地震の衝撃-爆発断層猛暑現場で何がhttpswwwwebnhktvanspecialplseries-tep-2ny2qqlpm3/1575506497271555/"
+    "https://www.facebook.com/SunMoon.AM/posts/%E6%B7%B1%E8%B0%B7%E5%85%88%E7%94%9F%E3%81%AE%E6%B7%B1%E8%B0%B7%E5%9C%8F%E3%81%A8%E3%81%84%E3%81%86%E3%82%82%E3%81%AE%E3%81%AE%E5%AD%98%E5%9C%A8%E3%82%92%E7%9F%A5%E3%82%8Aweb%E3%81%AB%E3%81%82%E3%81%A3%E3%81%9F%E5%85%88%E7%94%9F%E3%81%AE%E9%9B%86%E4%B8%AD%E8%AC%9B%E7%BE%A9%E3%81%AEpdf%E3%82%92%E8%AA%AD%E3%81%BF%E5%A7%8B%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F%E7%9F%A5%E8%AD%98%E4%B8%8D%E8%B6%B3%E3%81%AA%E3%81%8C%E3%82%89%E7%8F%BE%E7%8A%B6%E3%81%AE%E7%90%86%E8%A7%A3%E3%81%A7%E3%81%AF%E4%BB%A5%E4%B8%8B%E3%81%AE%E9%80%9A%E3%82%8A%E3%81%A7%E3%81%97%E3%81%9F%E5%8F%A4%E5%85%B8%E6%95%B0%E5%AD%A6%E3%81%A7%E3%81%AF%E9%96%A2%E6%95%B0%E3%81%AB%E3%82%88%E3%82%8A%E7%8B%AC%E7%AB%8B/419831711383724/",
+    "https://www.reddit.com/r/PokemonTCG/comments/17aych4/have_you_ever_bought_pokémon_cards_off_of_amazon/",
+    "https://www.reddit.com/r/buildapc/comments/w2zf40/is_it_safe_to_buy_a_gpu_from_amazon/",
+    "https://www.reddit.com/r/amazon/comments/4y3voj/returning_amazon_shoes_worn_for_4_hours/",
+    "https://www.reddit.com/r/funny/comments/1n70k0/review_on_amazon_of_veet_hair_removal_cream/",
+    "https://www.reddit.com/r/AmazonAU/",
+    "https://www.reddit.com/r/BambuLab/comments/1cq8zer/what_is_a_good_pla_filament_avaliable_on_amazon/",
+    "https://www.reddit.com/r/amazon/comments/4p4rxa/unknown_gift_card_applied_to_my_account/",
+    "https://www.reddit.com/r/AmazonMusic/comments/yszabd/how_do_i_play_an_album_in_order_on_amazon_prime/",
+    "https://www.reddit.com/r/amazonprime/comments/17ef4ug/amazon_keeps_cancelling_all_orders/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 21
   },
   {
    "query": "統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり） note 社長",
    "results": [
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
-    "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
-    "https://www.soumu.go.jp/main_content/000438604.pdf",
-    "https://www.soumu.go.jp/main_content/000576512.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
-    "https://www.mhlw.go.jp/toukei/itiran/roudou/chingin/kouzou/detail/sokyu.html",
-    "https://www5.cao.go.jp/keizai3/2024/0212nk/img/n24_5_b_2_01c.html"
+    "https://note.com/nanto_econ/n/n480d956bf5a9",
+    "https://note.com/tnishimaki/n/ndbaaed8d02be",
+    "https://www.ism.ac.jp/editsec/toukei/tokeisuri-69j.html",
+    "https://note.com/hiroshi_gomi/n/n244c6a44f6b4",
+    "https://doi.org/10.15017/7183617",
+    "https://datascience.jp/tutorial.html",
+    "https://ch.u-tokyo.ac.jp/content/?id=J2hXeJrxqQXr",
+    "https://nira.or.jp/paper/report0810.pdf",
+    "https://note.com/tag/%E7%B5%B1%E8%A8%88",
+    "https://www.foodnetwork.com/recipes/roasted-pork-tenderloin-recipe0-3381265"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 21
   },
   {
    "query": "統計の時系列の接続（遡及推計・断層の扱い・調査の切り替わり） X 投稿",
    "results": [
-    "https://www.stat.go.jp/data/roudou/pdf/hndbk03.pdf",
-    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_04.pdf",
-    "https://www.soumu.go.jp/main_content/000438604.pdf",
-    "https://www.soumu.go.jp/main_content/000576512.pdf",
-    "https://www.esri.cao.go.jp/jp/sna/seibi/kaigi/shiryou/pdf/kijyun/051031/shiryou4.pdf",
-    "https://www5.cao.go.jp/keizai3/2024/0212nk/img/n24_5_b_2_01c.html",
-    "https://www.mhlw.go.jp/content/10700000/001729987.pdf"
+    "https://note.com/yapam/n/n75de7f4cd0b1",
+    "https://x.com/TMS_Japan/status/2127380161733820801",
+    "https://www.mext.go.jp/content/20260831-mxt_kaiyou-100000132_2.pdf",
+    "https://opac.ll.chiba-u.jp/da/curator/900119488/dissertation_gist_202103.pdf?lang=1",
+    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/16ef2ae5-491c-4e22-adf2-a148889d6a7b/download",
+    "https://www.ism.ac.jp/kyodo/index_i/H24_report_Web.pdf",
+    "https://www5.cao.go.jp/j-j/wp/wp-je25/pdf/all_01.pdf",
+    "https://www.jst.go.jp/crds/pdf/2022/FR/CRDS-FY2022-FR-06.pdf",
+    "https://www.ssa.gov/",
+    "https://www.ssa.gov/myaccount/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 28
   },
   {
    "query": "statistical time series break linking retropolation official statistics site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/advice/1/how-can-you-test-structural-breaks-time-series-data-econometric-rtg6e",
-    "https://ca.linkedin.com/posts/international-association-of-survey-statisticians-iass_dataintegration-timeseries-activity-7039142358830985216-P2bm",
-    "https://www.linkedin.com/pulse/analyzing-time-series-data-statistical-methods-abdulgafar-abodunrin-",
-    "https://in.linkedin.com/company/ministry-of-statistics-programme-implementation",
-    "https://in.linkedin.com/company/barrierbreak-technologies",
-    "https://uk.linkedin.com/company/royal-statistical-society",
-    "https://es.linkedin.com/posts/office-for-national-statistics_data-activity-7026183080734261248-2EHy"
+    "https://en.wikipedia.org/wiki/Statistics",
+    "https://www.merriam-webster.com/dictionary/statistical",
+    "https://dictionary.cambridge.org/dictionary/english/statistical",
+    "https://dictionary.cambridge.org/us/dictionary/english/statistical",
+    "https://www.thefreedictionary.com/statistical",
+    "https://www.iciba.com/word?w=statistical",
+    "https://www.britannica.com/science/statistics",
+    "https://www.collinsdictionary.com/dictionary/english/statistical",
+    "https://www.geeksforgeeks.org/maths/introduction-to-statistics/",
+    "https://www.collinsdictionary.com/us/dictionary/english/statistical"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 24,
+ "runs": 25,
  "first_researched_at": "2026-11-05T08:37:48.099258+00:00"
 }

@@ -1,0 +1,519 @@
+{
+ "name": "NAREX Zdánice, spol. s r.o.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T19:22:10.645732+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.narexzd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.narexzd.com/tigaan-taps/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/SpaceXAI",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/SK%E3%82%AA%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mckinsey.com/jp/our-people",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.narexzd.com/privacy-policy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.narexzd.com/about-us/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E962CpPi5RImqXBTFOfZ2-wa8VytFQhVf46hN0aExyWF_JMzToqSi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963r8ZG1Iox9vy7QwT3TgIVw5_oAfXf5MqS4nO1iV6ut49l0vCjw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.narexzd.com/about-us/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indx.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.narexzd.com/privacy-policy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cdc.cz/cs/reference/narex-zdanice-spol-s-r-o/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.narexzd.com/b2b/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.narexzd.com/about-us/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ies-info.com/en/for-graduates/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://minskexpo.com/files/278/catalog_metal2015.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CZ/Narex_Zdanice_Spol_S_RO_en_4877531.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NAREX Zdánice, spol. s r.o.",
+   "results": [
+    "https://www.narexzd.com/",
+    "https://www.narexzd.cz/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://or.justice.cz/ias/ui/rejstrik-$firma?ico=25576909",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://www.facebook.com/narexzd/?locale=cs_CZ"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "株式会社NAREX Zdánice, spol. s r.o.",
+   "results": [
+    "https://www.narexzd.com/about-us/company/",
+    "https://www.narexzd.com/",
+    "https://www.narexzd.com/about-us/history/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.narexzd.com/about-us/downloads/",
+    "https://www.lccsuppliers.com/tr/company/narex-danice/2258",
+    "https://narex.pl/en/about-us/?srsltid=AY6E963hdAbxT7e1BvpMM2FmwzszoIevcLrVarehL1_9OPdBLnA-JGWg",
+    "https://www.facebook.com/narexzd/",
+    "https://www.narexzd.com/about-us/",
+    "https://www.dnb.com/business-directory/company-profiles.narex_ždánice_spol_s_ro.345419face8e267827951d390e5078e4.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. 株式会社",
+   "results": [
+    "https://www.narexzd.com/privacy-policy/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E9633YVfWiwFZNhPo5A-94bs7hY708mKVTMJWNZozuJkC_nKdTvQV",
+    "https://www.narexzd.com/about-us/company/",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://www.narexmte.cz/system/enMTE_vcc2C3_02A.htm",
+    "https://temak.com.tr/en/narex/",
+    "https://www.strojirenstvi.cz/firmy/narex-zdanice-spol-s-ro/",
+    "https://www.narexzd.online/",
+    "https://www.emis.com/php/company-profile/CZ/Narex_Zdanice_Spol_S_RO_en_4877531.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＮＡＲＥＸ　Ｚｄáｎｉｃｅ，　ｓｐｏｌ．　ｓ　ｒ．ｏ．",
+   "results": [
+    "https://www.narexzd.com/",
+    "https://www.narexzd.cz/",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E963_v2znNXV5r4hOIXQog6ByH2V4pNTSZt3Zs65cdXXlRB5cpvRa",
+    "https://www.cdc.cz/cs/reference/narex-zdanice-spol-s-r-o/",
+    "https://artykulytechniczne.pl/producent/narex-zdanice-spol-s-ro?srsltid=AY6E961aivjU1UqIZbiPzOuPsICoUBe-V_AqSicrAR0bNFPJJZQ7cJ1U",
+    "https://mapy.com/en/?source=firm&id=195899",
+    "https://www.narexzd.com/about-us/company/",
+    "https://www.narex.cz/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "NAREXZdánice,spol.sr.o.",
+   "results": [
+    "https://www.narexzd.com/about-us/downloads/",
+    "https://or.justice.cz/ias/ui/rejstrik-$firma?ico=25576909",
+    "https://www.nastrojecz.cz/en/",
+    "https://nen-ref.nipez.cz/en/registr-zadavatelu",
+    "https://www.robur.sk/referencie/priemyselne-vykurovanie-hal/narex-zdanice-spol-s-ro",
+    "https://www.strojirenstvi.cz/firmy/narex-zdanice-spol-s-ro/",
+    "https://www.gwintownikinarex.pl/o-nas/historia/?srsltid=AY6E962t3R2zN4ZoV6a9A1ZbmJ4aj4ynlnRd7DjEoTrJrepGiMMbVHps",
+    "https://mapy.com/en/?source=firm&id=195899",
+    "https://www.hlidacstatu.cz/subjekt/25576909"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. Japan",
+   "results": [
+    "https://www.narexzd.com/privacy-policy/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.narexzd.com/about-us/history/",
+    "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E960qA4nGm5TkYLxFRUEqgvZBVH7D0x3vV9mFHVIF1T37JNnmyCJS",
+    "https://www.narexchisels.com/Narex_Chisels/Narex_Bystrice.html",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://www.muzdanice.cz/narex-zdanice-spol-s-r-o/d-1570",
+    "https://www.youtube.com/watch?v=xWzMLNsfM0Y",
+    "https://www.narexmte.cz/system/enMTE_vcc2C3_02A.htm"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. 日本",
+   "results": [
+    "https://www.narexzd.com/privacy-policy/",
+    "https://www.narexzd.com/about-us/history/",
+    "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E960E9rgvrXU-5K1jk3cBI3idCxVlgE7tN2nWd6MQoVF5N5MZ-Yft",
+    "https://www.cdc.cz/cs/reference/narex-zdanice-spol-s-r-o/",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://www.muzdanice.cz/narex-zdanice-spol-s-r-o/d-1570",
+    "https://www.robur.cz/reference/prumyslove-vytapeni-hal/teplovzdusne-vytapeni-pro-narex-zdanice-spol-s-ro",
+    "https://www.proexportplus.com/Vyrobce/Narex-Zdanice",
+    "https://www.strojirenstvi.cz/firmy/narex-zdanice-spol-s-ro/",
+    "https://www.narexzd.com/about-us/company/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. K.K.",
+   "results": [
+    "https://www.narexzd.com/about-us/company/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E962-V6Ogw2YaCh8hnU39LcOUj0PllFHE2Sm7rkZyWfBKiRYnGo6x",
+    "https://www.narexzd.com/about-us/history/",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://www.cdc.cz/cs/reference/narex-zdanice-spol-s-r-o/",
+    "https://www.robur.cz/reference/prumyslove-vytapeni-hal/teplovzdusne-vytapeni-pro-narex-zdanice-spol-s-ro",
+    "https://www.muzdanice.cz/narex-zdanice-spol-s-r-o/d-1570",
+    "https://www.strojirenstvi.cz/firmy/narex-zdanice-spol-s-ro/",
+    "https://www.dnb.com/business-directory/company-profiles.narex_ždánice_spol_s_ro.345419face8e267827951d390e5078e4.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. 日本 導入",
+   "results": [
+    "https://www.narexzd.com/",
+    "https://www.narexzd.com/tigaan-taps/",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.cdc.cz/cs/reference/narex-zdanice-spol-s-r-o/",
+    "https://www.youtube.com/watch?v=TBRHWbk6i8Y",
+    "https://portal.brexa-tech.jp/node/2916",
+    "https://www.narexzd.com/about-us/history/",
+    "https://www.off.co.jp/category/NAREX/?srsltid=AY6E960Ehbi_wF_QYJcJxeWscoMWqfJjvqG_YvhimYqKCVw5yznKeYjH",
+    "https://www.narexzd.com/about-us/company/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://ja.wikipedia.org/wiki/SpaceXAI",
+    "https://ja.wikipedia.org/wiki/SKオン",
+    "https://www.mckinsey.com/jp/our-people",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.supermicro.com/ja-jp/about",
+    "https://www.kbra.com/japan"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. Japan",
+   "results": [
+    "https://www.narexzd.com/privacy-policy/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.narexzd.com/about-us/history/",
+    "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E962CpPi5RImqXBTFOfZ2-wa8VytFQhVf46hN0aExyWF_JMzToqSi",
+    "https://www.narexchisels.com/Narex_Chisels/Narex_Bystrice.html",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://www.muzdanice.cz/narex-zdanice-spol-s-r-o/d-1570",
+    "https://www.youtube.com/watch?v=xWzMLNsfM0Y",
+    "https://www.narexmte.cz/system/enMTE_vcc2C3_02A.htm",
+    "https://www.bloomberg.com/profile/company/1662164D:CP"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963r8ZG1Iox9vy7QwT3TgIVw5_oAfXf5MqS4nO1iV6ut49l0vCjw",
+    "https://www.narexzd.com/about-us/history/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://indx.com/case-studies",
+    "https://www.gradexerp.com/en/case-study-narex-roll/",
+    "https://nanoprecise.io/resources/casestudies/",
+    "https://flexi-project.com/case-study/",
+    "https://www.spatial.com/case-studies/renishaw",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://filtaworx.com/case-studies/narex/case-study.pdf"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. white label OR reseller OR partner program",
+   "results": [
+    "https://www.narexzd.com/privacy-policy/",
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://www.cdc.cz/cs/reference/narex-zdanice-spol-s-r-o/",
+    "https://www.narexzd.com/b2b/",
+    "https://www.narexzd.online/",
+    "https://zanderio.ai/white-label",
+    "https://www.facebook.com/narexzd/",
+    "https://www.monkeybusiness.agency/reseller-partner-program",
+    "https://naxonify.com/become-a-partner/",
+    "https://www.nutanix.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. founded funding employees revenue",
+   "results": [
+    "https://www.narexzd.com/about-us/history/",
+    "https://www.ies-info.com/en/for-graduates/",
+    "https://minskexpo.com/files/278/catalog_metal2015.pdf",
+    "https://www.emis.com/php/company-profile/CZ/Narex_Zdanice_Spol_S_RO_en_4877531.html",
+    "https://www.narexzd.com/about-us/company/",
+    "https://www.dnb.com/business-directory/company-profiles.narex_ždánice_spol_s_ro.345419face8e267827951d390e5078e4.html",
+    "https://www.bloomberg.com/profile/company/1662164D:CP",
+    "https://tracxn.com/d/legal-entities/czech-republic/narex-zdanice-spol.s-r.o./__78W9Rw2ArF9-33SPb06SFYt-Vsb9o4kU8BXbieUpQg4",
+    "https://www.crunchbase.com/organization/narex-1421"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com NAREX Zdánice, spol. s r.o.",
+   "results": [
+    "https://note.com/truly_marc/all",
+    "https://note.com/toinomori",
+    "https://note.com/diparururun",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/kabuyarimas71/n/n310952d82526",
+    "https://note.com/2ch3ch/n/n191a8c3749e1",
+    "https://note.com/hatsumuradesu/n/n6c669815ff19"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NAREX Zdánice, spol. s r.o.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com NAREX Zdánice, spol. s r.o.",
+   "results": [
+    "https://cz.linkedin.com/company/narex-%C5%BEd%C3%A1nice",
+    "https://cz.linkedin.com/in/ingrid-vindisova-904305452",
+    "https://cz.linkedin.com/in/karol-ozimy-99575612b",
+    "https://cz.linkedin.com/in/ivo-han%C3%A1%C4%8Dek-a453681a2",
+    "https://au.linkedin.com/pub/dir/Jarmila/Placha/cz-0-Czech-Republic",
+    "https://www.linkedin.com/company/narex",
+    "https://www.linkedin.com/posts/urdiamant_collaboration-between-schools-and-businesses-activity-7472209061753569280-cvPo",
+    "https://www.linkedin.com/pub/dir/Jarmila/Plach%C3%A1",
+    "https://www.linkedin.com/pub/dir/Monika/Pazderov%C3%A1"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com NAREX Zdánice, spol. s r.o.",
+   "results": [
+    "https://www.facebook.com/narexzd?locale=bn_IN",
+    "https://www.facebook.com/narexzd/?locale=cs_CZ",
+    "https://www.facebook.com/2738358452901297",
+    "https://www.facebook.com/media/set/?vanity=narexzd&set=a.489731096494788",
+    "https://www.facebook.com/media/set/?vanity=narexzd&set=a.489731083161456",
+    "https://www.facebook.com/100069020480173/posts/provozn%C3%AD-z%C3%A1me%C4%8Dn%C3%ADk-%C3%BAdr%C5%BEb%C3%A1%C5%99-m%C5%BE-narex-%C5%BEd%C3%A1nice-spol-s-ro-%C5%BEd%C3%A1nice-nab%C3%ADz%C3%AD-voln%C3%A9-pracov/1218838783760126/",
+    "https://www.facebook.com/media/set/?vanity=narexzd&set=a.489731086494789",
+    "https://www.facebook.com/100069020480173/posts/nej%C4%8Dten%C4%9Bj%C5%A1%C3%AD-nab%C3%ADdky-kde-nepot%C5%99ebujete-maturitu-%C5%A1vadleny-%C5%A1i%C4%8Dky-m%C5%BE-elsa-%CC%81s-textile/1376405881336748/",
+    "https://www.facebook.com/nadace.krizovatka/posts/nadace-k%C5%99i%C5%BEovatka-darovala-19-monitor%C5%AF-dechu-do-nemocnice-kyjov-p%C5%99%C3%ADsp%C4%9Bvkov%C3%A1-orga/653237787088769/",
+    "https://www.facebook.com/Narex-Ždánice-spol-s-ro-123669540998201/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. note 社長",
+   "results": [
+    "https://www.narexzd.com/shopping-guide/",
+    "https://www.narexchisels.com/Narex_Chisels/Narex_News/Narex_News.html",
+    "https://www.narexroll.com/en/",
+    "https://narex.pl/en/about-us/?srsltid=AY6E961UEhu-vi-IjLCxNW80JWtuBtUxNgYn3RGitrrn8EqPxJyqN24g",
+    "https://www.gradexerp.com/en/case-study-narex-roll/",
+    "https://www.narexksa.com/",
+    "https://www.gwintownikinarex.pl/?srsltid=AY6E962-AMdnZeRr-UvBX-v4eAZNJU2BncN8ag62TbkK5xH2A0ttIAVd",
+    "https://www.eurofer.com.tr/narex-zdanice",
+    "https://www.linkedin.com/company/narexcon",
+    "https://www.dnb.com/business-directory/company-profiles.narex_ždánice_spol_s_ro.345419face8e267827951d390e5078e4.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "NAREX Zdánice, spol. s r.o. X 投稿",
+   "results": [
+    "https://www.narexzd.com/privacy-policy/",
+    "https://www.gwintownikinarex.pl/kontakty/?srsltid=AY6E962-MfgO6FH1EqI_9wJWY6G8NlcjJfjB5zSvTKYR363t0srcn_Kk",
+    "https://www.cdc.cz/cs/reference/narex-zdanice-spol-s-r-o/",
+    "https://www.narexzd.com/about-us/downloads/",
+    "https://rejstrik-firem.kurzy.cz/25576909/narex-zdanice-sro/",
+    "https://www.facebook.com/narexzd/",
+    "https://www.muzdanice.cz/narex-zdanice-spol-s-r-o/d-1570",
+    "https://www.narexzd.online/",
+    "https://www.strojirenstvi.cz/firmy/narex-zdanice-spol-s-ro/",
+    "https://www.narexzd.cz/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

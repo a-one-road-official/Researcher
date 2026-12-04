@@ -3947,11 +3947,11 @@
 
 ## 生産性の分解（Olley-Pakes・配分の効き・加重平均と単純平均の差）を統計表で使う実務の解説（Olley Pakes decomposition allocative efficiency weighted unweighted productivity practitioner）
 - 文脈：
-- 手順・やり方：記載なし（読んだ12頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ12頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ12頁・検索12回）
-- 実例：記載なし（読んだ12頁・検索12回）
+- 手順・やり方：記載なし（読んだ28頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
+- 実例：記載なし（読んだ28頁・検索12回）
 
 ## Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例）（main content extraction boilerplate removal related articles scraping）
 - 文脈：
@@ -6583,22 +6583,29 @@
 ## ウェブ本文抽出の精度の測り方（メニュー・関連記事を外す・ツールの比較）（evaluating web main text extraction boilerplate removal precision recall）
 - 文脈：抽出
 - 手順・やり方：
-  - 「Modern methods in natural language processing and information retrieval are heavily dependent on large collections of text. The World Wide Web is an inexhaustible source of content for such applications. However, a common problem is that Web pages include not only main content, but also ads, hyperlink lists, navigation, previews of other articles, banners,」（https://arxiv.org/html/1801.02607v3）
-  - 「. The effectiveness of our method is demonstrated on standard benchmarking datasets.」（https://arxiv.org/html/1801.02607v3）
-  - 「empirically demonstrates the merit of our method on several benchmark datasets for content extraction and document retrieval.」（https://arxiv.org/html/1801.02607v3）
-  - 「Early approaches to HTML boilerplate removal use a range of heuristics and rule-based methods. Finn」（https://arxiv.org/html/1801.02607v3）
-  - 「. The problem with these early methods is that they make intensive use of the fact that pages used to be partitioned into sections by」（https://arxiv.org/html/1801.02607v3）
-  - 「. These methods are very suitable for detecting template content that is present in all pages of a website, but have poor performance on websites that consist of a single Web page only. In this paper we focus on single-page content extraction without exploiting the context of other pages from the same site.」（https://arxiv.org/html/1801.02607v3）
-  - 「Machine learning methods offer a convenient way to combine various indicators of “contentness”, automatically weighting hand-crafted features according to their relative importance. The FIASCO system by Bauer」（https://arxiv.org/html/1801.02607v3）
-  - 「extend this approach by reformulating the classification problem as a case of sequence labeling where all blocks are jointly tagged. They use conditional random fields to take advantage of correlations between the labels of neighboring content blocks. This method was the most successful in the CleanEval competition」（https://arxiv.org/html/1801.02607v3）
-  - 「. In the following, we discuss the various steps of our method. The complete pipeline is also illustrated in Figure」（https://arxiv.org/html/1801.02607v3）
-  - 「To our knowledge, the existing corpora (including CleanEval) for boilerplate detection pose an additional difficulty. These datasets consist only of pairs of Web pages and corresponding cleaned text (manually extracted). As a consequence, the alignment between the source text and cleaned text, as well as block labeling, have to be recovered. Some methods (」（https://arxiv.org/html/1801.02607v3）
-  - 「) rely on expensive manual block annotations. One of our contributions is the following automatic recovery procedure of the aligned (block, label) pairs from the original (Web page, clean text) pairs. This allows us to leverage more training data compared to previous methods.」（https://arxiv.org/html/1801.02607v3）
-  - 「We first linearly scan the cleaned text of a Web page using windows of 10 consecutive characters. Each such snippet is checked for uniqueness in the original Web page (after spaces trimming). If such a unique match is found, then it can be used to divide both the cleaned text and the original Web page in two parts on which the same matching method can be applied recursively in a」（https://arxiv.org/html/1801.02607v3）
-  - 「9-text-block long Web page excerpts. We perform early stopping, observing no improvements after this number of steps. We then pick the model corresponding to the lowest error on the validation set.」（https://arxiv.org/html/1801.02607v3）
-  - 「We compare Web2Text to a range of methods described in the literature or deployed in popular libraries. BTE」（https://arxiv.org/html/1801.02607v3）
-  - 「are heuristic methods.」（https://arxiv.org/html/1801.02607v3）
+  - 「Form Submission and Multi-Step Flows」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「. Unlike product scraping, one selector rarely does the job, because an article corpus spans many sites and templates. What follows covers the general-purpose tools, how their heuristics work, how to measure them, and when to write per-site rules instead.」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「tags at all. Good extractors combine signals and fall back to another method when the first yields too little.」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「text), and score every extractor against them. Token overlap is good enough to compare methods:」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「An unsupervised perplexity-based method for boilerplate removal | Natural Language Engineering | Cambridge Core」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「An unsupervised perplexity-based method for boilerplate...」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「An unsupervised perplexity-based method for boilerplate removal」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「Our proposal also addresses efficiency issues by reducing execution times and storage requirements. As a non-supervised method, no specific training process is required and the resulting systems are lighter, computationally efficient, but still effective. This is intimately related to the current trend on Green AI solutions. Some authors (Duhart」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「A novel unsupervised method for boilerplate removal based on Language Models and perplexity estimation is proposed.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「, we explain our unsupervised method for boilerplate removal. Section」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「) utilised the position of HTML tags in web pages to determine a series of heuristics for extracting the main content. However, this method is rather rigid and cannot handle web documents that follow new structural patterns.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「Later, some research teams considered DOM trees and HTML pages divided into blocks and employed supervised learning methods to discern between useful and non-useful blocks. Bauer」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「Most of these studies have shown the usefulness of their methods in tasks such as IR search, where pre-processing had been classically confined to simple strategies such as stemming or stopword removal (Kannan」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「). In this study, we try to go one step further by evaluating the effectiveness and efficiency of our boilerplate removal method not only for a search task but also for document classification and cleaning tasks.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「The main novelty of our study lies in the utilisation of perplexity as an indicator of well-formed text. Thus, our method can not only remove unnecessary scraped HTML blocks, but also malformed content. Instead of block segmentation, we propose a more general sentence segmentation technique. We build a Language Model and employ perplexity to estimate sentence likelihood (see Section」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
 - 突き合わせ・推定：
+  - 「The main novelty of our study lies in the utilisation of perplexity as an indicator of well-formed text. Thus, our method can not only remove unnecessary scraped HTML blocks, but also malformed content. Instead of block segmentation, we propose a more general sentence segmentation technique. We build a Language Model and employ perplexity to estimate sentence likelihood (see Section」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「) also employed perplexity scoring as an evaluation measure to estimate the quality of their entity extraction model. Solorio」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「, estimated on a large corpus, the」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「In this study, we also aim at improving computational efficiency, and, thus, we report here some time measures, storage improvements and an estimate of carbon savings (Lacoste」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「, we show the estimated carbon emissions for our system. Carbon emission were estimated following the methodology presented in Lacoste」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「). We first calculated the equivalent CPU-hours required for the computation in each step and then derived the estimated carbon emissions with the following relation:」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「). We estimate that our method could reduce in average 5.58kg of CO」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
   - 「ただし、この研究では多言語抽出を検証していません」（https://thunderbit.com/ja/blog/article-extraction-libraries-compared）
   - 「失敗のしかたはページ形状によって変わるので、選んだ既定値は自分のコーパスで検証してください」（https://thunderbit.com/ja/blog/article-extraction-libraries-compared）
   - 「ただし、そのラベルは検証なしに今回の形状を超えて持ち出すべきではありません」（https://thunderbit.com/ja/blog/article-extraction-libraries-compared）
@@ -6607,18 +6614,14 @@
   - 「私はバージョン 2.1.0 を Python 3.14 上の固定フィクスチャ群で検証しましたが、特に印象に残ったのは記事抽出のテストでした」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「その点、ここでは検証版と配布版が同じでした」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「3 つ目は、私自身の検証方法に関する注意です」（https://thunderbit.com/ja/blog/trafilatura-review）
-  - 「そのギャップを少し埋めるため、別途、あえて採点対象にしないデモとして、実際の記事ページを 2 つ検証しました」（https://thunderbit.com/ja/blog/trafilatura-review）
-  - 「公開ページでの文章検証は、実ニュース記事ではなく商品説明ブロックを使った」（https://thunderbit.com/ja/blog/trafilatura-review）
-  - 「phrases rather than individual words. Per-type 95% confidence intervals are estimated by non-parametric」（https://arxiv.org/pdf/2605.21097）
-  - 「plexity, one has to estimate it. To show that such an estimation is」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「that more complex models with better features can estimate page」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
-  - 「on its estimated extraction complexity, as there is no one-size-fits-」（https://downloads.webis.de/publications/papers/bevendorff_2023c.pdf）
 - 一次情報の探し方：
+  - 「PDF and Document Extraction」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
   - 「https://readability.readthedocs.io/_/downloads/en/latest/pdf/」（https://www.osti.gov/servlets/purl/2429881）
   - 「using a Neural Sequence Labeling Model. https://arxiv.org/pdf/2004.14294」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
   - 「Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています」（https://thunderbit.com/ja/blog/article-extraction-libraries-compared）
   - 「Python、R、Java、統計学における深い専門性は同業者からも高く評価されており、理論段階の複雑な AI アルゴリズムを本番運用レベルのアーキテクチャへと落とし込むための、実践に裏打ちされた知見を共有しています」（https://thunderbit.com/ja/blog/trafilatura-review）
 - 失敗・落とし穴：
+  - 「) (i.e., as an intrinsic evaluation of models of language). A perplexity model indicates how well the data fit into the model distribution. If we assume that the model distribution is correct and unbiased, perplexity allows us to identify noisy data and outliers. In our case, we adopt perplexity as an indicator of potential boilerplate within a webpage.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
   - 「[3] under multilingual conditions. We first identified biases in exist-」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
   - 「configured not to extract comments, which can introduce a bias in」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
   - 「どちらか片方だけ見ると、選ぶべきツールを誤ります」（https://thunderbit.com/ja/blog/article-extraction-libraries-compared）
@@ -6633,23 +6636,22 @@
   - 「3 つ目は、私自身の検証方法に関する注意です」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「を返す、落ち着いた失敗挙動」（https://thunderbit.com/ja/blog/trafilatura-review）
   - 「extraction profile tuning, the held-out test set was never used during development and provides an unbiased」（https://arxiv.org/pdf/2605.21097）
-  - 「systems inherit the same article bias as heuristic systems — they were trained predominantly on article-like」（https://arxiv.org/pdf/2605.21097）
 - 実例：
-  - 「extend this approach by reformulating the classification problem as a case of sequence labeling where all blocks are jointly tagged. They use conditional random fields to take advantage of correlations between the labels of neighboring content blocks. This method was the most successful in the CleanEval competition」（https://arxiv.org/html/1801.02607v3）
-  - 「Collapsed DOM procedure example.」（https://arxiv.org/html/1801.02607v3）
-  - 「nodes) as the blocks of our sequence. A potential disadvantage of this approach is that a hyperlink in a text paragraph can receive a different label than its neighboring text. Under this scheme, an empirical evaluation of Web2Text shows no cases where parts of a textual paragraph are wrongly labeled as」（https://arxiv.org/html/1801.02607v3）
-  - 「We assign unary potentials to each text block to be labeled and pairwise potentials to each pair of neighboring text blocks. In our case, potentials are probabilities as explained below. The unary potentials」（https://arxiv.org/html/1801.02607v3）
-  - 「fashion. After all unique snippets are processed, we use dynamic programming to align the remaining splitted parts of the clean text with the corresponding splitted parts of the original Web page blocks. In the end, in the rare case that the content of a block is only partially matched with the cleaned text, we mark it as」（https://arxiv.org/html/1801.02607v3）
-  - 「this approach by reformulating the classiﬁcation problem as a case of sequence」（https://health-nlp.com/files/pubs/ecir18a.pdf）
-  - 「an empirical evaluation shows no cases where parts of a paragraph are wrongly」（https://health-nlp.com/files/pubs/ecir18a.pdf）
-  - 「combination thereof. Examples are the number of characters in the node, number」（https://health-nlp.com/files/pubs/ecir18a.pdf）
-  - 「examples use the following binary features:」（https://health-nlp.com/files/pubs/ecir18a.pdf）
-  - 「allow you to control which elements of the webpage are extracted. For example, you can select for」（https://www.osti.gov/servlets/purl/2429881）
-  - 「for Summarization (with Examples)," Dev.to, 2023. Available: https://dev.to/aws-」（https://www.osti.gov/servlets/purl/2429881）
-  - 「summarization-with-examples-jjg.」（https://www.osti.gov/servlets/purl/2429881）
-  - 「https://example.com/page」（https://github.com/Murrough-Foley/web-content-extraction-benchmark）
-  - 「depend heavily on human expertise to craft these rules. Examples」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
-  - 「tag patterns, or word frequencies. For example, Boilerpipe [4]」（https://dias.users.greyc.fr/publications/sigir2025.pdf）
+  - 「The examples run against a saved test page,」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「url="https://news.example.com/travel/night-trains",」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「drops known junk first, for example」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「"news.example.com": {"body": "main article", "drop": [".ad-slot", "aside.related", "p.byline"]},」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
+  - 「Seminal approaches to boilerplate removal were rule-based. For example, Finn」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「) noticed that these models require a large number of hand-crafted features and annotated training data. For this reason, they offered an alternative model that does not require pre-processing and directly classifies sequences of raw HTML from few training examples.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「As a final note, observe that we adopted in our study perplexity as our main indicator device, but other language metrics could have been considered. For example, multiple language divergence measures, such as Kullback-Leibler divergence (KLD) (Csiszár」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「) (i.e., as an intrinsic evaluation of models of language). A perplexity model indicates how well the data fit into the model distribution. If we assume that the model distribution is correct and unbiased, perplexity allows us to identify noisy data and outliers. In our case, we adopt perplexity as an indicator of potential boilerplate within a webpage.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「, the gain produced by each ranked document depends on its position. Gains obtained by relevant documents at higher positions are greater than those from relevant documents at lower ones. For example, a highly relevant document at a low-rank position is substantially penalised. To that end, each gain is penalised by a discounting factor (」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「For the CleanEval shared task, the effectiveness metric measures the similarity between a cleaned version of the file (produced by a given cleaning algorithm, for example, our perplexity-based method) and the gold standard (produced from human annotators). To that end, the task considers」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「as the main scoring method. It computes the distance between two strings given the fewest operations required to transform one into the other. The final measure is the percentage of misalignment between files (in our case, considering only text; HTML labels are skipped).」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「), we did cross-validation by always leaving the webpages from one of the universities out. The classification collection is highly imbalanced, and, thus, we followed standard practise to set the error weights from the proportion of cases in each class.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「With the 8K BNC bigrams model, the answer to 10,000 searches requires approximately half carbon emissions of the baseline. Consider, for example, the case of a real-world IR system. Google reported more than 2 million searches per minute in 2012, its latest statistics available」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「Demo webpage that showcases the capabilities of the methodology presented in this study.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
+  - 「A thorough experimentation process has been performed. This included evaluation with different test collections and tasks. With perplexity-based removal of sentences, we have managed to improve performance under several web-related tasks, in some cases even significantly.」（https://www.cambridge.org/core/journals/natural-language-engineering/article/an-unsupervised-perplexitybased-method-for-boilerplate-removal/5E589D838F1D1E0736B4F52001150339）
 - 検索結果の抜粋：
   - 「WCXB: A Multi-Type Web Content Extraction Benchmark — May 21, 2026 · The dominant approach treats extraction as a single task: given an HTML document, identify and return the main content while discarding navigation menus, advertisements, sidebars, cookie banners, footers, and other boilerplate elements.」（https://arxiv.org/pdf/2605.21097）
   - 「GitHub - Murrough-Foley/web-content-extraction-benchmark ... — Jan 12, 2026 · Unlike existing benchmarks that focus exclusively on news articles, WCXB evaluates extraction across the full diversity of the modern web — product pages, forums, documentation, service pages, listings, and collections — where current extractors fail most.」（https://github.com/Murrough-Foley/web-content-extraction-benchmark）
@@ -9974,40 +9976,43 @@
 ## 三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方）（triangulation across settings and time points shared bias false corroboration reporting triangulation strategy）
 - 文脈：裏取り
 - 手順・やり方：
-  - 「Mixed Methods Research」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
-  - 「Triangulation in Research: Definition, Types, Examples, and Steps」（https://researchmethod.net/triangulation/）
-  - 「Triangulation in research is the deliberate use of multiple data sources, methods, investigators, or theoretical perspectives to examine the same phenomenon. Researchers compare the resulting evidence to identify convergence, complementarity, and divergence. Done well, triangulation strengthens the credibility and depth of a study, but it does not automatically prove that its conclusions are true.」（https://researchmethod.net/triangulation/）
-  - 「Every research method offers only a partial view of a problem. Interviews can reveal how people interpret an experience, but participants may not accurately describe what they do. Observations can document behaviour, but they may not explain participants’ motivations. Surveys can identify patterns across a large sample, but they may remove important context.」（https://researchmethod.net/triangulation/）
-  - 「How triangulation differs from mixed methods.」（https://researchmethod.net/triangulation/）
-  - 「How to plan, analyse, integrate, and report triangulated」（https://researchmethod.net/triangulation/）
-  - 「Triangulation means investigating the same phenomenon through multiple sources, methods, researchers, or theories.」（https://researchmethod.net/triangulation/）
-  - 「, and methodological triangulation.」（https://researchmethod.net/triangulation/）
-  - 「Triangulation does not require exactly three methods.」（https://researchmethod.net/triangulation/）
-  - 「Using several methods does not count as triangulation unless their findings are deliberately compared or integrated.」（https://researchmethod.net/triangulation/）
-  - 「is associated particularly with Denzin’s classification of four forms: data, investigator, theory, and methodological triangulation (Denzin, 1978). It is widely used in qualitative research, mixed-methods studies, case studies, programme evaluation, education, healthcare, social」（https://researchmethod.net/triangulation/）
-  - 「The metaphor should not be interpreted too literally. Researchers do not need exactly three methods or sources. Two well-chosen perspectives may be sufficient, while a complex project may use four or more.」（https://researchmethod.net/triangulation/）
-  - 「When methodologically different sources point towards a similar conclusion, confidence in the interpretation may increase. For example, falling attendance records, student interviews, and classroom observations may all indicate reduced engagement.」（https://researchmethod.net/triangulation/）
-  - 「Different methods often answer different parts of a question. A survey may show how common a problem is, while interviews explain why it occurs. The findings are not duplicates; they complement one another.」（https://researchmethod.net/triangulation/）
-  - 「A contradiction is not automatically a methodological failure. It may expose an important subgroup, contextual difference, measurement problem, power relationship, or change over time.」（https://researchmethod.net/triangulation/）
+  - 「Triangulation is a research strategy that uses multiple methods, data sources, investigators, or theories to study the same phenomenon, with the goal of enhancing the credibility and comprehensiveness of the findings.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Triangulation studies one phenomenon with more than one data source, method, investigator or theory, so that the weaknesses of one approach are offset by another. Agreement raises confidence but does not prove a finding, and disagreement is something to explain, not to hide.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「When they diverge, the differences themselves are informative, pointing to aspects of the phenomenon that require further exploration or to methodological factors that influence results. Triangulation is central to establishing trustworthiness in qualitative research and to strengthening the validity of mixed methods studies.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Every research method has inherent strengths and limitations.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Use triangulation when studying complex phenomena that cannot be fully captured by a single method, when the validity of findings is critical for policy or practice decisions, when seeking to enhance the trustworthiness of qualitative research, or when different stakeholders may have different perspectives on the same issue.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Another error is using triangulation superficially, collecting data through multiple methods but analyzing them separately without genuine integration or comparison.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Researchers sometimes confuse triangulation with mixed methods research; triangulation is one possible purpose of mixed methods, but not all mixed methods studies employ triangulation.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Ignoring divergent findings across methods, rather than exploring and explaining them, wastes one of triangulation's most valuable contributions.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Finally, adding methods purely to claim triangulation, without a clear rationale for how each method contributes to understanding the phenomenon, adds complexity without analytic value.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Methodological triangulation」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Creswell JW, Plano Clark VL. Designing and Conducting Mixed Methods Research. 4th ed. SAGE Publications, 2025.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Denzin NK. The Research Act: A Theoretical Introduction to Sociological Methods. 2nd ed. New York: McGraw-Hill; 1978.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Greene JC, Caracelli VJ, Graham WF. Toward a conceptual framework for mixed-method evaluation designs. Educational Evaluation and Policy Analysis. 1989;11(3):255-274.」（https://paperguide.ai/research-glossary/triangulation/）
 - 突き合わせ・推定：
-  - 「Triangulation in Research: 4 Types & Examples — CASRAI」（https://casrai.org/guides/triangulation-in-research）
-  - 「Triangulation in Research: Definition, Types, Examples, and Steps」（https://researchmethod.net/triangulation/）
-  - 「Triangulation in research is the deliberate use of multiple data sources, methods, investigators, or theoretical perspectives to examine the same phenomenon. Researchers compare the resulting evidence to identify convergence, complementarity, and divergence. Done well, triangulation strengthens the credibility and depth of a study, but it does not automatically prove that its conclusions are true.」（https://researchmethod.net/triangulation/）
-  - 「Triangulation addresses this problem by examining a」（https://researchmethod.net/triangulation/）
-  - 「What triangulation means in research.」（https://researchmethod.net/triangulation/）
-  - 「The four principal types of triangulation.」（https://researchmethod.net/triangulation/）
-  - 「How triangulation differs from mixed methods.」（https://researchmethod.net/triangulation/）
-  - 「Triangulation means investigating the same phenomenon through multiple sources, methods, researchers, or theories.」（https://researchmethod.net/triangulation/）
-  - 「, and methodological triangulation.」（https://researchmethod.net/triangulation/）
-  - 「Triangulation does not require exactly three methods.」（https://researchmethod.net/triangulation/）
-  - 「Using several methods does not count as triangulation unless their findings are deliberately compared or integrated.」（https://researchmethod.net/triangulation/）
-  - 「Triangulation supports credibility and completeness; it does not guarantee truth or eliminate all bias.」（https://researchmethod.net/triangulation/）
-  - 「What Is Triangulation in Research?」（https://researchmethod.net/triangulation/）
-  - 「Triangulation is a research strategy in which investigators use two or more perspectives to study the same phenomenon and then examine how the resulting evidence relates.」（https://researchmethod.net/triangulation/）
-  - 「is associated particularly with Denzin’s classification of four forms: data, investigator, theory, and methodological triangulation (Denzin, 1978). It is widely used in qualitative research, mixed-methods studies, case studies, programme evaluation, education, healthcare, social」（https://researchmethod.net/triangulation/）
+  - 「Triangulation in Research: Types, Examples & Use」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「What is triangulation?」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Triangulation is a research strategy that uses multiple methods, data sources, investigators, or theories to study the same phenomenon, with the goal of enhancing the credibility and comprehensiveness of the findings.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Fall rates before and after the program across 15 facilities (data triangulation across sites) show a 23% reduction. One line alone leaves a lot of room.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Triangulation studies one phenomenon with more than one data source, method, investigator or theory, so that the weaknesses of one approach are offset by another. Agreement raises confidence but does not prove a finding, and disagreement is something to explain, not to hide.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Why triangulation matters」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「When they diverge, the differences themselves are informative, pointing to aspects of the phenomenon that require further exploration or to methodological factors that influence results. Triangulation is central to establishing trustworthiness in qualitative research and to strengthening the validity of mixed methods studies.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「How triangulation works」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「When to use triangulation」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Use triangulation when studying complex phenomena that cannot be fully captured by a single method, when the validity of findings is critical for policy or practice decisions, when seeking to enhance the trustworthiness of qualitative research, or when different stakeholders may have different perspectives on the same issue.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Common mistakes with triangulation」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Another error is using triangulation superficially, collecting data through multiple methods but analyzing them separately without genuine integration or comparison.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Researchers sometimes confuse triangulation with mixed methods research; triangulation is one possible purpose of mixed methods, but not all mixed methods studies employ triangulation.」（https://paperguide.ai/research-glossary/triangulation/）
 - 一次情報の探し方：
   - 「公開情報や一次情報をもとに内容を検証し、正確性・信頼性の高いコンテンツ制作を支援しています」（https://construction-dx.com/ict/triangulation）
 - 失敗・落とし穴：
+  - 「A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「Common mistakes with triangulation」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.」（https://paperguide.ai/research-glossary/triangulation/）
   - 「, 2016) define triangulation as strengthening causal inferences by integrating results from several different approaches, where each approach has different (and assumed to be largely unrelated) key sources of potential bias. They set out five minimum criteria for a study that claims it (」（https://casrai.org/guides/triangulation-in-research）
   - 「Use at least two approaches whose key sources of bias are different and assumed to be largely unrelated.」（https://casrai.org/guides/triangulation-in-research）
   - 「State explicitly the key biases of each approach.」（https://casrai.org/guides/triangulation-in-research）
@@ -10020,10 +10025,9 @@
   - 「Results from at least two approaches whose key sources of bias differ and are assumed largely unrelated, on the same causal question」（https://casrai.org/guides/triangulation-in-research）
   - 「The advantages, limitations, common mistakes, and responsible use of digital tools.」（https://researchmethod.net/triangulation/）
   - 「Triangulation supports credibility and completeness; it does not guarantee truth or eliminate all bias.」（https://researchmethod.net/triangulation/）
-  - 「Different study designs with different sources of bias.」（https://researchmethod.net/triangulation/）
-  - 「Exposes individual interpretive bias」（https://researchmethod.net/triangulation/）
-  - 「In epidemiology and causal research, evidence triangulation can involve comparing findings from study designs with different and preferably unrelated sources of bias. The aim is not simply to repeat the same analysis, but to determine whether several imperfect approaches support a coherent causal explanation (Lawlor et al., 2016).」（https://researchmethod.net/triangulation/）
 - 実例：
+  - 「Triangulation in Research: Types, Examples & Use」（https://paperguide.ai/research-glossary/triangulation/）
+  - 「For example, a study of patient safety might combine incident reports, patient surveys, and observational field notes.」（https://paperguide.ai/research-glossary/triangulation/）
   - 「Triangulation in Research: 4 Types & Examples — CASRAI」（https://casrai.org/guides/triangulation-in-research）
   - 「Three worked examples from the epidemiology literature」（https://casrai.org/guides/triangulation-in-research）
   - 「The glucose example shows why discordance is useful: the large gap between the regression and the instrument-based estimates is itself evidence about which biases are operating and in which direction.」（https://casrai.org/guides/triangulation-in-research）
@@ -10037,8 +10041,6 @@
   - 「Worked Example of Triangulation」（https://researchmethod.net/triangulation/）
   - 「A qualitative case study might combine:」（https://researchmethod.net/triangulation/）
   - 「Identify negative or deviant cases.」（https://researchmethod.net/triangulation/）
-  - 「Negative-case analysis.」（https://researchmethod.net/triangulation/）
-  - 「For example, an observed relationship may be examined through:」（https://researchmethod.net/triangulation/）
 
 ## 競合仮説分析の診断力（どの仮説にも合う証拠を外す）と結論を兆し（サインポスト）に変える実務（Umbrex・Heuer・コンサル）（analysis of competing hypotheses diagnosticity of evidence signposts indicators consulting practice）
 - 文脈：裏取り
@@ -10220,9 +10222,9 @@
   - 「4) In cell N275, type “Standard Error” and in P275, “=(P274)/(SQRT(P272))”. Here we’re dividing the standard deviation in cell P274 by the square root of the number of data points. The more data points we have, the lower our standard error, the fewer data points, the greater the standard error. In this case, it’s 0.111.」（https://journalistsresource.org/home/basic-data-analysis-making-the-call-on-statistics-and-story-focus/）
   - 「5) In cell N276, type “Confidence Int.” and in P276, “=CONFIDENCE(0.05,P274,P272)”. Another built-in function, with the level of significance we’re choosing (0.05, or 5 percent, in this case), the standard deviation we calculated in cell P274, and the number of data points shown in cell P272. The result is 0.217.」（https://journalistsresource.org/home/basic-data-analysis-making-the-call-on-statistics-and-story-focus/）
   - 「What the confidence interval means is that for any one value in the list of violence rates, from Oakland to Irvine, those that are 0.217 greater or lower have a 95 percent probability of being statistically different. This being the case, let’s find out how far around the average of 2.686 the 95 percent confidence interval extends — what’s the range of “average” in our sample.」（https://journalistsresource.org/home/basic-data-analysis-making-the-call-on-statistics-and-story-focus/）
-- 突き合わせ・推定：記載なし（読んだ27頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ27頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ27頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 管轄を先に決めてから登記・開示を引く会社の同一性の確かめ方と、登記が示さないもの（実質的支配者・支払能力）（osint4all・OpenCorporates・法人番号公表サイト）（company due diligence choose jurisdiction first registry evidence limits beneficial ownership solvency）
 - 文脈：一次情報
@@ -14073,10 +14075,10 @@
   - 「What is survivorship bias in stock market data?」（https://solotrade.io/learn/quant-quantitative-trading-158）
   - 「Why does survivorship bias inflate backtest performance?」（https://solotrade.io/learn/quant-quantitative-trading-158）
   - 「How can survivorship bias be reduced?」（https://solotrade.io/learn/quant-quantitative-trading-158）
-- 手順・やり方：記載なし（読んだ16頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ16頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ16頁・検索12回）
-- 実例：記載なし（読んだ16頁・検索12回）
+- 手順・やり方：記載なし（読んだ12頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ12頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ12頁・検索12回）
+- 実例：記載なし（読んだ12頁・検索12回）
 
 ## 調べる人の三角測量（独立した2人が同じ資料を読んで判定を比べる・一致率と食い違いの解き方）をファクトチェック・調査報道・アナリストが書いた記事（investigator triangulation independent coders agreement fact-checking analysts）
 - 文脈：突き合わせ
@@ -14986,8 +14988,8 @@
 - 検索結果の抜粋：
   - 「GitHub - Quartz/bad-data-guide: An exhaustive reference to ...The Quartz Guide to Bad Data – Global Investigative ...The Quartz guide to bad dataNewsroom Guides | Data Journalism ResourcesQuartz/bad-data-guide | GitHubAtlasRecognize Bad Data | Hands-On Data Visualization — An exhaustive reference to problems seen in real-world data along with suggestions on how to resolve them. As a reporter your 」（https://github.com/Quartz/bad-data-guide）
   - 「The Quartz guide to bad dataNewsroom Guides | Data Journalism ResourcesQuartz/bad-data-guide | GitHubAtlasRecognize Bad Data | Hands-On Data Visualization — Jul 21, 2022 · The Quartz guide to bad data This guide was written to help Quartz staff identify problems with data they report on. After publishing it on GitHub, we heard from folks in many other industries who ... The Quartz Guide to Bad Dat」（https://qz.com/572338/the-quartz-guide-to-bad-data）
-- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
 
 ## 取引先の与信管理で決算書を実態修正して読む手順（公認会計士の解説・純資産の実態修正・格付け・上限の複数の式）（credit risk assessment adjusting book net assets private company financial statements）
 - 文脈：手法・企業調査
@@ -17987,38 +17989,40 @@
 ## トレンドの折れ目（構造変化）の判定を少ない年数で決めない方法（折れ目の後の年数・2通りの推計を並べる・予測の当たりで比べる）（structural break detection short sample after break trend specification comparison forecast performance）
 - 文脈：突き合わせ・推定
 - 手順・やり方：
-  - 「F66 統計の推計方法が変わると、数字はどれだけ動くのか？」（https://github.com/takayuki-0127）
-  - 「系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較」（https://github.com/takayuki-0127）
-  - 「地域の購買力（所得を消費者物価地域差指数で割る、世帯の型の重み、住居の重みの掃引）」（https://github.com/takayuki-0127）
-  - 「要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）」（https://github.com/takayuki-0127）
-  - 「集計データの要因分解（対称型シフト・シェアで都道府県の差を産業構成と産業内に分け、分散の説明割合と東京圏への集中を比較」（https://github.com/takayuki-0127）
-  - 「時系列クラスタリングと変化点（42魚種・65年の漁獲量の形を k-means で4つの型に分け、log 漁獲量の区分線形で変化点を BIC で推定、型別の減少の分解、漁業種類でも確認）」（https://github.com/takayuki-0127）
-  - 「階層型の動的因子モデル（一般職業紹介状況の都道府県別の月次〈1990〜2026年〉を全国＋7地方の因子に分解」（https://github.com/takayuki-0127）
-  - 「F155 分析の手順を変えると、答えはどこまで変わるか？」（https://github.com/takayuki-0127）
-  - 「初期3本の作り直し（回帰・クラスタリング・時系列予測を今の手順でやり直すと、9つの点のうち変わったのは3つ」（https://github.com/takayuki-0127）
-  - 「F171 人口ピラミッドの「形」は、いくつの型に分かれるか？」（https://github.com/takayuki-0127）
-  - 「前年比どうしのずれ相関（ブロック並べ替え）・Newey–West 回帰・グレンジャー因果・Bai–Perron 型の構造変化（日銀 API のマネタリーベース・M2・銀行の貸出、月次1998〜2026年」（https://github.com/takayuki-0127）
-  - 「F199 季節調整のやり方で、「景気の山」の時期は変わるのか？」（https://github.com/takayuki-0127）
-  - 「全国の影響率の20年の推移と、同じ県×年のパネルに差の差・県別トレンド・隣り合う県の比較・合成コントロールを当てた比較と検出力（影響率は1.6%→23.2%、雇用への効果はどの方法でもはっきりせず、見つけられる最小の差は通常の効果の7〜14倍）」（https://github.com/takayuki-0127）
-  - 「比べる群を作れない施策（大阪・関西万博と大阪府の日本人延べ宿泊者数）の効果を、前年比・中断時系列・合成対照・ベイズ構造時系列（CausalImpact 型）で比較、場所と時期のプラセボで方法を点検、周りの府県への波及、SQL Server 互換 SQL の DuckDB 照合、施策効果の報告ダッシュボード（架空の宿泊チェーン）」（https://github.com/takayuki-0127）
-  - 「売上の変化を KPI ツリーで分けるときの落とし穴（ツリーの切り方・分ける順番・構成）を、架空の書店のシミュレーション（シンプソンのパラドックス、シャープレイ値・LMDI）、家計調査の値段と量・構成と率の分解（4つの方法）、商業動態統計の全店と既存店で確認、SQL Server 互換 SQL の DuckDB 照合、KPI ツリーのダッシュボード（架空の書店）」（https://github.com/takayuki-0127）
+  - 「Ⅳ．ファンド(絶対収益追求型)のリスク推計」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「資産運用において将来のリスク推計の方法は多種多様あるが、運用の際の資産配分決定に」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「最もよく用いられる方法は、単純に過去のリターン実績を元に、そのばらつきを標準偏差に」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「過去のリスク実績( 過去のリターン実績の標準偏差) を用いない方法はあるのだろうか？」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「ポートフォリオのリスク実績を使わないリスク推計の方法として、よくマルチファクターモ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「データに重みづけを行い、過去のデータは重視しないような計測方法で、データの重みづけ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「以上からも、将来のリスク推計の方法として過去のリスク実績を使うことは避けられな」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「だけでなく、オルタナティブなど絶対収益追求型のファンドのリスク推計についても議論す」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「絶対収益追求型のファンドについても、リスクの推計には過去のリスク実績を使用する」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「元の乱数のリスク特性はわかっているので、それに対し観測期間の異なる三つの方法でリス」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「ク実績がどのようになるかみてみようというわけだ(なお、リスク推計の方法としては、指」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「数平滑法や自己相関を考慮した方法など、リスク推計の精度を高めるより｢高度｣な方法もあ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「することであることから、今回はこれらの方法については分析対象としないこととした)」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「検討の方法としてはⅡ章で行った方法を逆に辿ることになる」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「の形状から、リスクの変動特性について判定し適切な観測期間を導き出すという手順で進め」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
 - 突き合わせ・推定：
-  - 「公的統計で交絡をそろえた効果の検証もしています」（https://github.com/takayuki-0127）
-  - 「因果フォレスト・効果の異質性の検証（BLP・GATES）・プラセボ」（https://github.com/takayuki-0127）
-  - 「小地域推定（Fay–Herriot モデル・経験ベイズ）」（https://github.com/takayuki-0127）
-  - 「F45 将来人口の推計は、自分で再現できるか？」（https://github.com/takayuki-0127）
-  - 「シフトシェア（バーティク）操作変数・Rotemberg 重み・事前トレンドの検証」（https://github.com/takayuki-0127）
-  - 「F66 統計の推計方法が変わると、数字はどれだけ動くのか？」（https://github.com/takayuki-0127）
-  - 「系列の段差の推定・接続の方法（平行移動・比率・三角修正）の比較」（https://github.com/takayuki-0127）
-  - 「F89 最低賃金の効果、これまでの推定をまとめると？」（https://github.com/takayuki-0127）
-  - 「メタ分析（固定効果・ランダム効果・フォレストプロット）・推定値の選び方の感度・検出力」（https://github.com/takayuki-0127）
-  - 「区間打ち切りの生存分析（Turnbull 推定・区間尤度のパラメトリック・比例ハザード）」（https://github.com/takayuki-0127）
-  - 「階級別の度数からの分布の推定（区間の最尤推定・単調スプライン＋パレート、公表値との答え合わせ、階級の粗さとシミュレーション）」（https://github.com/takayuki-0127）
-  - 「推定のまとめ直し（6本の記事の23の推定を共通の単位に換算、都道府県パネルの再推定、比べ方ごとの整理）」（https://github.com/takayuki-0127）
-  - 「手法のまとめ直し（差の差・県境のペア比較・因果フォレスト・メタ分析の17の推定を共通の単位に換算し、使えた変動と検出力を比較）」（https://github.com/takayuki-0127）
-  - 「空間ブロック交差検証の見直し（地価・出生率・気温で4つのモデルをランダム・ブロック・都道府県ごと・緩衝帯で比較、これまでの記事の数字を横並び）」（https://github.com/takayuki-0127）
-  - 「規模の遷移行列（マルコフ連鎖）と2025年センサスでの予測検証、シフトシェア（農林業センサス 構造動態の相関表、2005〜2020年）」（https://github.com/takayuki-0127）
+  - 「Ⅰ．将来のリスク推計に過去の実績を使う理由」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「Ⅳ．ファンド(絶対収益追求型)のリスク推計」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「資産運用において将来のリスク推計の方法は多種多様あるが、運用の際の資産配分決定に」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「ケースで過去の実績から標準偏差を算出し、これを将来のリスク推計値として用いていると」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「これまでも資産運用や年金数理の実務において、リスク推計に用いるリターン実績はど」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「年金の掛金計算においてもリスク推計の結果が用いられるようになったことから、関心がさ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「本稿では、最も計測が簡単かつ将来のリスク推計に最もよく用いられる、過去の一定期間」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「(以下｢リスク実績｣と呼ぶことにする)をもって将来のリスク推計値とする場合には、その期」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「間は長ければよいというものではなく、推計する対象のリスク構造を吟味し対象に相応しい」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「なお、リスク推計に当たっては、投資のタイムホライズンも意識する必要がある」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「たはそれ以上)の収益率のブレの推計が重要な場合もある」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「投資家にとってのリスク推計を議論の対象とする」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「Ⅰ. 将来のリスク推計に過去の実績を使う理由」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「年金基金ではリスク推計が政策アセットミックス、ひいては」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「最近では、企業年金の掛金の算定にも運用側のリスク推計結果が影響するようになって」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
 - 一次情報の探し方：
+  - 「とすれば、過去どのくらいの長さの期間のリスク実績を採用するかについては、市場環境の」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「みづけするため指数平滑法を採用する場合もある)もあるようだ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
   - 「公的統計で交絡をそろえた効果の検証もしています」（https://github.com/takayuki-0127）
   - 「その前は損害保険会社の保険数理グループで、統計を使って保険引受のリスクを分析していました」（https://github.com/takayuki-0127）
   - 「統計検定2級・基本情報技術者」（https://github.com/takayuki-0127）
@@ -18032,9 +18036,13 @@
   - 「要因分解（住宅ストック・人口・世帯の小型化、LMDI）と都道府県パネル回帰（住宅・土地統計調査 2003〜2023年）」（https://github.com/takayuki-0127）
   - 「GAM と折れ線回帰（民営借家の家賃と都心・駅からの距離、住宅・土地統計調査 2018・2023年）」（https://github.com/takayuki-0127）
   - 「財務省 貿易統計〈UN Comtrade 経由〉・IMF WEO・世界銀行、194か国×2000〜2024年）」（https://github.com/takayuki-0127）
-  - 「天候ショックの回帰（前年同月差、Newey–West）と業態・品目・曜日の比較、月の固定効果つき地域パネル（商業動態統計×気象庁 日別値、2014〜2026年）」（https://github.com/takayuki-0127）
-  - 「鉄道輸送統計調査 月次、2014〜2026年）」（https://github.com/takayuki-0127）
 - 失敗・落とし穴：
+  - 「全データを使うのは間違い？構造が変わる時系列へのスマートな対処法」（https://qiita.com/maskot1977/items/e2ee3d21fd9da311a1b9）
+  - 「is made of a bias-corrected version of the OLS estimate. The Perron-Yabu test has greater」（https://www.bu.edu/econ/files/2019/01/structural-change-oxford.pdf）
+  - 「a change in the bias terms. In most applicat ions, there will be no change in the bias but」（https://www.bu.edu/econ/files/2019/01/structural-change-oxford.pdf）
+  - 「bias across segments are then directly available. To elaborate, assume known break dates and」（https://www.bu.edu/econ/files/2019/01/structural-change-oxford.pdf）
+  - 「change in δ0 imply a change in δ∗, except for a knife-edge case when the change in the bias」（https://www.bu.edu/econ/files/2019/01/structural-change-oxford.pdf）
+  - 「Prodan, R. (2008). Potential pitfalls in determining multiple structural changes with an」（https://www.bu.edu/econ/files/2019/01/structural-change-oxford.pdf）
   - 「選択バイアスの補正（Heckman の2段階、集計データ版）」（https://github.com/takayuki-0127）
   - 「PDF の表の抽出（13通り）の精度評価・検算の自動化・読み間違いの検出率」（https://github.com/takayuki-0127）
   - 「指数の式の比較（ラスパイレス・パーシェ・フィッシャーなど8つの式、固定基準と連鎖、代替バイアスのブートストラップ）」（https://github.com/takayuki-0127）
@@ -18044,24 +18052,22 @@
   - 「共通ビューの書き間違いは照合では見つからない」（https://github.com/takayuki-0127）
   - 「大きな誤りはすべて見つかり、+15%は消費者物価で9割・家計調査で2割（ふだんの揺れの差）」（https://github.com/takayuki-0127）
   - 「特に、予測時点では利用できない情報を誤って利用する「データリーク」について、実務上の注意点を整理します」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「係数1-β/2によりCroston法の正のバイアス」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
-  - 「同じ誤りをするモデルを増やしても改善しない」（https://www.docswell.com/s/mikiokubo/5X23G4-forecast）
 - 実例：
-  - 「繰り返し売買法（Case–Shiller）・ヘドニック指数との比較・築年の補正」（https://github.com/takayuki-0127）
-  - 「新旧の市町村の対応表（廃置分合の記録からのレコードリンケージ）・按分・扱い方による結果の違い」（https://github.com/takayuki-0127）
-  - 「複数の事例をそろえたイベントスタディ・プラセボの帯・回復の基準の比較」（https://github.com/takayuki-0127）
-  - 「F117 調査の回答率が下がると、結果はどれだけずれるか？」（https://github.com/takayuki-0127）
-  - 「架空のスーパーで作った9本（KPI〜引き継ぎ）を、各回の結果ファイルから集めた63個の数字とコードの点検で振り返り、素朴なやり方と採用したやり方を同じものさしで比較、1枚の振り返りの報告を自動で作成（架空の会社）」（https://github.com/takayuki-0127）
-  - 「日本損害保険協会の上位10事故と事故ごとの調査結果（2012〜2025年度、35事故）を、建設工事費デフレーターと住宅数で割り引き、事前に書いた計画（PLAN.md）に沿って比較」（https://github.com/takayuki-0127）
-  - 「1つだけ直し忘れると照合で見つかるのは8割で、合計を変えない定義の直し忘れはすり抜け、境目のケースを入れた答え合わせは95%を見つけた」（https://github.com/takayuki-0127）
-  - 「2001・2004年の高いケースは実績の扱いで+0〜+9%と幅があった」（https://github.com/takayuki-0127）
-  - 「各フォルダにデータ・コード・図・結果と「このデータで言えないこと」まで」（https://github.com/takayuki-0127）
-  - 「Playground S6E10（航空会社の満足度予測、2026年10月）：結果は締め切り（10/31）後に記載」（https://github.com/takayuki-0127）
-  - 「時系列データでは，パラメータに構造変化すなわちパラメータ値の変化が生じる可能性がある．たとえばオイルショックやバブル崩壊は変数間の相互関係を変えるため，パラメータ値の変化を引き起こしうる．仮に構造変化があったならば，こうしたパラメータ値のヘカを考慮したうえでモデルを推定しないと，誤ったモデルを推定していることになり，推定結果に歪みが生じる．」（https://note.com/keisei_akiya/n/nbc9d5a5cc487）
-  - 「後の推移にダイレクトな変化を及ぼすような場合、例えば、出国日本人の年次別推移に基」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「これらの事例をみると、いずれも人為的な要因により大きく変」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「リックな動向を加味した推移予測をどう行えばよいのか、事例を用いながら、数量化理論」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
-  - 「以上の結果から、2050年における65歳以上の人口割合を推定すると、y＝ａｘ＋ｂ」（https://www.giroj.or.jp/publication/risk/No_67-2.pdf）
+  - 「ケースで過去の実績から標準偏差を算出し、これを将来のリスク推計値として用いていると」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「年金の掛金計算においてもリスク推計の結果が用いられるようになったことから、関心がさ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「最近では、企業年金の掛金の算定にも運用側のリスク推計結果が影響するようになって」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「つまり、企業年金にとっては、リスク推計の結果が掛金にも影響すること、さらに いえ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「立たないことを示す研究結果も多い(内田義彦、中村毅史(2009))」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「に伴い債券市場のリスク特性が全く異なってしまうケースが挙げられる」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「間をずらしながら計測した結果(ローリングという)をグラフ上にプロットすることにした」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「結果を(図表２)に示す」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「ローリングで計測すると、乱数の結果次第で観測したリスク実績が上下することがわかる」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「結果を(図表３)に示すが、真のリスクが中心回帰的に変動しているのに対」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「(３) 最後に元のリスクが不規則に変動するケースを取り上げる」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「リスク実績を算定した結果を(図表５)に示す」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「これら結果から伝統資産クラスのリスクは中心回帰的(循環的)に変動していると考えられ」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「当時の検討結果は、リスク構造自体が変化」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
+  - 「紙幅の関係からすべてのファンドについて分析結果をおみせできないので、代表」（https://www.tr.mufg.jp/houjin/jutaku/pdf/u201806_1.pdf）
 
 ## 報道機関が「独自に検証できていない」と断る作法と、その数字の扱い（通信社の配信の断り書き・他社報道の引用・未確認の印）（news agency could not independently verify attribution practice handling unverified figures）
 - 文脈：手順・やり方

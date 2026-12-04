@@ -1,0 +1,931 @@
+{
+ "name": "VOXSHELL",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-04T19:45:51.751627+00:00",
+ "official_url": "https://www.voxshell.com",
+ "identified_by": "given",
+ "profile": {
+  "株主": [
+   {
+    "label": "Key Investors",
+    "value": "DSW Ventures; Innovate UK",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We provide next-generation meshing solutions that drive faster, smarter and more productive engineering workflows",
+    "url": "https://www.voxshell.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Voxshell is at the forefront of meshing software development, providing cutting-edge solutions for integrating CAD and CAE.",
+    "url": "https://www.voxshell.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ChopmeshPro (Parallel Version) CFD tutorial",
+    "url": "https://www.voxshell.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Accelerator Programme",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "), has successfully secured funding from the Digital Twin Accelerator Programme, run by Digital Catapult.",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "CAeS's role in the project is a technology adopter, who will specify the design requirements and constraints, verify the Voxshell workflow’s applicability in the real-world industrial practice, and validate the AI surrogate model accuracy against the in-house design data pool.",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "A highly regarded engineering consultancy business, which specialises in aircraft conceptual design, avionics & electrical systems, power & propulsion system design, complex modification & system integration, prototype build & test, and certification & airworthiness.",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "CAeS is developing a portfolio of multi-mission, multi fuel drones designed for maximum aerodynamic efficiency, capable of maximising payload, mission profile and environmental conditions, low thermal signature and low noise footprint capable of multiple propulsion architectures.",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "CAeS is developing the next generation of aerospace propulsion. The Genesis powertrain is an aero-native, highly efficient hydrogen fuel-cell system, that delivers low cost of ownership, high latitude, certifiable application.",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "CDS's Cognitive Design platform covers concept exploration end-to-end: geometry generation, meshless FEA simulation, and design space exploration — all without requiring engineers to leave the platform or preprocess their models. The intent is continuous mechanical and thermal performance feedback on every concept variant.",
+    "url": "https://www.voxshell.com/resource/voxshell-chopmesh-cds-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to Voxshell, a leading tech company specialising in CAE. Our mission is to empower the future of hardware development with innovative software solutions that enable faster, smarter, and more efficient product creation, driving technological progress across industries.",
+    "url": "https://www.voxshell.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Solve meshing problem with new algorithm",
+    "url": "https://www.voxshell.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Speed up 3D data pre-processing significantly",
+    "url": "https://www.voxshell.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Reduces processing time from hours to minutes",
+    "url": "https://www.voxshell.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Product and Delivery team",
+    "url": "https://www.voxshell.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "We prioritize innovation, efficiency, collaboration, integrity, customer focus, and continuous improvement to deliver cutting-edge solutions that drive success.",
+    "url": "https://www.voxshell.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Voxshell - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "The Mosaic Score is an algorithm that measures the overall financial health and market potential of private companies.",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Bedfordshire,",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Catapult's digital twin accelerator proves commercial cases",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell's headquarters is located at Cranfield University Technology Park, Bedfordshire.",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Competitors of Voxshell include eCon Engineering, IDAJ, Morpheus Fluid, Honeycomb, Supreium and 7 more.",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "permits us to improve and customize your experience. You can read more about your",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Technology & Products",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "ChopMesh (automated meshing for STL, VDB and implicit geometry; Windows and Linux, GUI and Python API); ChopMesh nTop connector; ChopMesh Pro (parallel version for large meshes and HPC); Voxim (AI simulation platform, early access).",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Implicit signed-distance meshing that ingests implicit and volumetric geometry as additive manufacturing and implicit design tools produce it, without a conversion step, and exports solver-ready meshes for CFD and FEA.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "ChopMesh meshes implicit, VDB and STL geometry automatically for CFD and FEA, including lattices and other additive-manufacturing shapes, and exports meshes to common solvers. ChopMesh Pro targets large meshes on HPC systems, and an nTop connector runs inside nTop. Voxim adds an AI-assisted path from geometry to solved fields.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Opening company profile",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell Company Profile and Key Stats",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Funded Startups Like Voxshell in 3D Printing and Cranfield",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Fault Line AI provides third-party safety validation, monitoring, and infrastructure for clinical AI software…",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Mia Wealth provides a mobile app for family contributions to a child’s Junior Stocks & Shares ISA.",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent Legal Solutions provides software for managing side letters in private funds through its…",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Tagomics revolutionizes disease diagnosis by performing in-depth profiling across multiple topics.",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell develops meshing and geometry processing software for CFD, FEA, and CAE workflows in hardware development.",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "FundedIQ tracks announced funding rounds and refreshes this profile every week. Round dates,",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Radar from $49/mo · Pro from $149/mo. Card required, nothing charged until",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell Valuation, Funding & Investors | TipRanks",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "A snapshot of private companies similar to Voxshell, helping you discover and navigate related company profiles.",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell Adds CFD Engineering Expertise to Support AI Simulation Products",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "According to a recent LinkedIn post from Voxshell, the company is welcoming Dr. Sanjay Patel as its new business development manager. The post highlights Patel’s previous role as Head of",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "According to a recent LinkedIn post from Voxshell, the company’s ChopMesh technology has been included in DEVELOP3D’s D3D 30 list for 2026, which spotlights tools expected to influence future product",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "A LinkedIn post from Voxshell highlights new simulation results for a directed energy deposition benchmark derived from an earlier Innovate U.K. project with WAAM3D. The post describes how the company’s",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "According to a recent LinkedIn post from Voxshell, the company is presenting its ChopMesh technology at the AutoCFD5 Automotive CFD Prediction Workshop in Bologna. The post highlights that Voxshell’s work",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "A LinkedIn post from Voxshell highlights a recent preprint by researcher Joshua West, who reportedly used the company’s ChopMesh tool during a placement at the U.K. Astronomy Technology Centre. According",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell is an emerging provider of automated meshing and design‑to‑simulation workflows for advanced manufacturing and engineering teams, and this weekly summary highlights several notable developments for the company. Over the",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Voxshell partnership with Cranfield Aerospace Solutions secured funding from Digital Twin Adoption Accelerator",
+    "url": "https://www.voxshell.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Voxshell partnership with Cranfield Aerospace Solutions (CAeS) Secured Funding from",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "Voxshell, in collaboration with Cranfield Aerospace Solutions (",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "CAeS's role in the project is a technology adopter, who will specify the design requirements and constraints, verify the Voxshell workflow’s applicability in the real-world industrial practice, and validate the AI surrogate model accuracy against the in-house design data pool.",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "About Cranfield Aerospace Solutions:",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "CAeS has three main aerospace business areas;",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "CAeS is developing the next generation of aerospace propulsion. The Genesis powertrain is an aero-native, highly efficient hydrogen fuel-cell system, that delivers low cost of ownership, high latitude, certifiable application.",
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "pass": 1
+   },
+   {
+    "quote": "Voxshell has signed a Software Distribution Partnership Agreement with Cognitive Design Systems (CDS), making ChopMesh available to CDS customers across aerospace, defense, automotive, and industrial sectors.",
+    "url": "https://www.voxshell.com/resource/voxshell-chopmesh-cds-partnership",
+    "pass": 1
+   },
+   {
+    "quote": "About Voxshell — Meshing Software for Aerospace & CFD",
+    "url": "https://www.voxshell.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Voxshell | Additive Manufacturing Company - AMPulse",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Implicit signed-distance meshing that ingests implicit and volumetric geometry as additive manufacturing and implicit design tools produce it, without a conversion step, and exports solver-ready meshes for CFD and FEA.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Automatic meshing of complex geometry, including additive-manufacturing lattices and implicit models, without manual geometry cleanup. The method is based on implicit signed distance. The company says it aims to mesh each part within about five minutes on a desktop, using one or two resolution parameters.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "ChopMesh meshes implicit, VDB and STL geometry automatically for CFD and FEA, including lattices and other additive-manufacturing shapes, and exports meshes to common solvers. ChopMesh Pro targets large meshes on HPC systems, and an nTop connector runs inside nTop. Voxim adds an AI-assisted path from geometry to solved fields.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "CFD and FEA simulation engineers in hardware development, including aerospace OEMs and teams working with implicit or additive-manufacturing geometry.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace; defense; space; automotive; additive manufacturing; energy; industrial hardware engineering",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Pipeline Organics (named case study); unnamed tier-one aerospace OEMs, described by the company as paying customers and pilots.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell Adds Aerospace Business Development Expertise",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell Showcases Simulation and Meshing Tools at Formnext Additive Manufacturing Event",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "A LinkedIn post from Voxshell highlights the company’s participation as an exhibitor at the Formnext 2026 trade fair in Frankfurt, focused on additive manufacturing technologies. The post indicates that Voxshell",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell Showcases Automated Meshing Technology at Automotive CFD Workshop",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "According to a recent LinkedIn post from Voxshell, the company is presenting its ChopMesh technology at the AutoCFD5 Automotive CFD Prediction Workshop in Bologna. The post highlights that Voxshell’s work",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell is an emerging provider of automated meshing and design‑to‑simulation workflows for advanced manufacturing and engineering teams, and this weekly summary highlights several notable developments for the company. Over the",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Metamorphic AM and Voxshell to demonstrate integrated design ... — Nov 11, 2026 · Metamorphic will exhibit alongside Voxshell, which develops automated meshing technology for computational fluid dynamics (CFD) and finite element analysis (FEA). Voxshell’s ChopMesh platform is designed to convert complex geometry rapidly into simulation-ready volumetric meshes. The companies will demonstrate a new ",
+    "url": "https://www.metal-am.com/metamorphic-am-and-voxshell-to-demonstrate-integrated-design-to-simulation-at-formnext/",
+    "pass": 3
+   },
+   {
+    "quote": "ChopMesh: Automated Meshing for CFD & FEA — Voxshell — Implicit signed distance meshing. No manual geometry cleanup. Mesh any CAD model in 5 minutes. Talk to engineering.",
+    "url": "https://www.voxshell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "About Voxshell — Meshing Software for Aerospace & CFD — UK-based meshing software company behind ChopMesh. Serving CFD and FEA engineers in aerospace, defense, and industrial sectors. Meet the team.",
+    "url": "https://www.voxshell.com/company",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell | We’re at CDFAM Tokyo — the first CDFAM in Asia ... — 0 likes, 0 comments - vox_shell on August 19, 2026: \"We’re at CDFAM Tokyo — the first CDFAM in Asia-Pacific — showing implicit geometry go from design tool to ...",
+    "url": "https://www.instagram.com/p/DcN3bQnqgDo/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell - 2026 Company Profile & Team - Tracxn — Nov 19, 2026 · Explore Voxshell's in-depth company profile, including funding details, key investors, leadership, and competitors.",
+    "url": "https://tracxn.com/d/companies/voxshell/__WT-kjvQ6lRFwli_jdDBEzXRkXyMQ8AfBE3g7zmDlAZI",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell - LinkedIn — Voxshell’s mission is to accelerate productivity in hardware development. We build advanced meshing and geometry processing software that enables scalable, high-fidelity engineering simulation.",
+    "url": "https://www.linkedin.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell - Products, Competitors, Financials, Employees ... — Voxshell provides meshing software development within the engineering simulation sector. Use the CB Insights Platform to explore Voxshell's full profile.",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Meshing Tutorials, Case Studies & News — Voxshell — ChopMesh CFD/FEA tutorials, customer case studies, partnership news, and product updates. From 3-minute guides to full user manuals.",
+    "url": "https://www.voxshell.com/resource",
+    "pass": 3
+   },
+   {
+    "quote": "ChopMesh: Automated Meshing for CFD & FEA — Voxshell — 26 / 01 / 2026 Voxshell × Spherene: Enabling Scalable CAE Workflows for Advanced Thermal Systems 12 / 01 / 2026 Customer Success Story: How Pipeline Organics Cut CFD Costs and Halved Meshing Time with ChopMesh 03 / 01 / 2026 Voxshell partnership with Cranfield Aerospace Solutions secured funding from Digital Twin Adoption Accelerator 10 / 12 .",
+    "url": "https://www.voxshell.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell | Additive Manufacturing Company - AMPulse — Notable Customers Pipeline Organics (named case study); unnamed tier-one aerospace OEMs, described by the company as paying customers and pilots.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell 2026 Company Profile: Valuation, Funding & Investors ... — Voxshell is a Private company. What is Voxshell’s current revenue? The current revenue for Voxshell is . How much funding has Voxshell raised over time? Voxshell has raised $1.07M. Who are Voxshell’s investors? DSW Ventures, Cranfield University, Airtable, Digital Catapult (IT services), and ICURe have invested in Voxshell.",
+    "url": "https://pitchbook.com/profiles/company/828458-83",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell - 2026 Company Profile, Team, Funding & Competitors ... — Nov 19, 2026 · Voxshell is a seed company based in Cranfield (United Kingdom), founded in 2023 by Liang Yang. It operates as a Developer of automated mesh generation software for CAD and CAE integration. Voxshell has raised $1.08M in funding from DSW Ventures. The company has 58 active competitors, including 8 funded and 18 that ha",
+    "url": "https://tracxn.com/d/companies/voxshell/__WT-kjvQ6lRFwli_jdDBEzXRkXyMQ8AfBE3g7zmDlAZI",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell: Funding, Investors & Team (Nov 2026) | FundedIQ — Where is Voxshell headquartered? Voxshell is based in Cranfield, United Kingdom. How many employees does Voxshell have? Voxshell is in the 1-10 employee band. When was Voxshell founded? Voxshell was founded in 2023. About FundedIQ's Voxshell Funding Data FundedIQ tracks announced funding rounds and refreshes this profile every week.",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell: Valuation, Funding & Investors - TipRanks — Voxshell valuation, funding and investors: $800K raised in 1 funding round, latest round Seed Round ($800K). Investors include DSW Ventures and Innovate UK.",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell Stock Price, Funding, Valuation, Revenue & Financial ... — See Voxshell funding rounds, investors, investments, exits and more. Evaluate their financials based on Voxshell's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/voxshell/financials",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Voxshell - Products, Competitors, Financials, Employees, Headquarters Locations",
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "LinkedIn lists company size as 11-50 employees. Tracxn reported 13 employees as of September 2026.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Voxshell have?",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "the disclosed figures only — a round announced without a number is listed and excluded from",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Employee counts are reported bands, not exact headcounts. Founder and executive names carry",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   },
+   {
+    "quote": "Current Number of Employees",
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "CFD and FEA simulation engineers in hardware development, including aerospace OEMs and teams working with implicit or additive-manufacturing geometry.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Pipeline Organics (named case study); unnamed tier-one aerospace OEMs, described by the company as paying customers and pilots.",
+    "url": "https://www.ampulse.online/company/voxshell",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "day 15, and we email you 3 days before that. Need something specific?",
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "A new spinout company, @Voxshell, is developing emerging ... A new spinout company, @voxshell, is developing emerging technology that will significantly reduce the time it take to produce mesh models.Read more about this groundbreaking solution automates the production of 3D mesh digital models 👇 bit.ly/3VlJPzt",
+    "url": "https://x.com/CranfieldUni/status/1864354158985265533",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell (@voxshell) / X We accelerate productivity in digital twin era. London/Cranfield based Tech supported by STFC, Innovate UK, HTCC, and digital catapult.",
+    "url": "https://x.com/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Voxshell (@voxshell) / X We accelerate productivity in digital twin era. London/Cranfield based Tech supported by STFC, Innovate UK, HTCC, and digital catapult.",
+    "url": "https://x.com/voxshell/with_replies",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Voxshell (@voxshell) / X - x.com We accelerate productivity in digital twin era. London/Cranfield based Tech supported by STFC, Innovate UK, HTCC, and digital catapult.",
+    "url": "https://x.com/voxshell/with_replies",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Voxshell - LinkedIn Voxshell’s mission is to accelerate productivity in hardware development. We build advanced meshing and geometry processing software that enables scalable, high-fidelity engineering simulation ...",
+    "url": "https://www.linkedin.com/company/voxshell",
+    "pass": 3
+   },
+   {
+    "quote": "Leo Yang - Voxshell | LinkedInTex Keen - Account Executive at Voxshell - Meshing solutions ...Lastest from Voxshell - LinkedInVoxshell November Newsletter - LinkedInVoxshell Jobs in Worldwide (20,000+ Open Roles) | LinkedIn Experience: Voxshell · Location: Cranfield · 500+ connections on LinkedIn. View Leo Yang’s profile on LinkedIn, a professional community of 1 billion members. Account Executive",
+    "url": "https://uk.linkedin.com/in/lyang7",
+    "pass": 3
+   },
+   {
+    "quote": "Tex Keen - Account Executive at Voxshell - Meshing solutions ...Lastest from Voxshell - LinkedInVoxshell November Newsletter - LinkedInVoxshell Jobs in Worldwide (20,000+ Open Roles) | LinkedIn Account Executive at Voxshell - Meshing solutions for CFD, FEA and Additive · Account Executive at Voxshell, helping engineering teams improve and automate complex meshing workflows for CFD and FEA. Backgro",
+    "url": "https://uk.linkedin.com/in/tex-keen-b429a621b",
+    "pass": 3
+   },
+   {
+    "quote": "Lastest from Voxshell - LinkedIn Oct 2, 2026 · A monthly summary of Voxshell’s global activities.",
+    "url": "https://www.linkedin.com/newsletters/lastest-from-voxshell-7400455799300390912",
+    "pass": 3
+   },
+   {
+    "quote": "Voxshell - LinkedIn Voxshell’s mission is to accelerate productivity in hardware development. We build advanced meshing and geometry processing software that enables scalable, high-fidelity engineering simulation.",
+    "url": "https://www.linkedin.com/company/voxshell",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Cranfield University spinout Voxshell... - Startups Magazine ... Jul 21, 2026 · Cranfield University spinout Voxshell closes £800K seed round Voxshell Limited, a Cranfield University spinout, has closed a £800,000 seed funding round from DSW Ventures, with support from...",
+    "url": "https://www.facebook.com/TheStartupsMag/posts/cranfield-university-spinout-voxshell-closes-800k-seed-round-voxshell-limited-a-/1508408477967216/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.voxshell.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxshell.com/resource/digital_twin_adoption_accelerator",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxshell.com/resource/voxshell-chopmesh-cds-partnership",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.voxshell.com/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.metal-am.com/metamorphic-am-and-voxshell-to-demonstrate-integrated-design-to-simulation-at-formnext/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/p/DcN3bQnqgDo/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner-prop.com/lab/partner-business/agency/256/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://taimen-eigyo.com/words/so-dairiten/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/voxshell/__WT-kjvQ6lRFwli_jdDBEzXRkXyMQ8AfBE3g7zmDlAZI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/voxshell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cbinsights.com/company/voxshell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/design-lsc/case-study/vox-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ampulse.online/company/voxshell",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.whitelabelcomm.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/828458-83",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/voxshell/__WT-kjvQ6lRFwli_jdDBEzXRkXyMQ8AfBE3g7zmDlAZI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tipranks.com/private-companies/voxshell",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://x.com/CranfieldUni/status/1864354158985265533",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/voxshell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/voxshell/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/voxshell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/lyang7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/tex-keen-b429a621b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/newsletters/lastest-from-voxshell-7400455799300390912",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TheStartupsMag/posts/cranfield-university-spinout-voxshell-closes-800k-seed-round-voxshell-limited-a-/1508408477967216/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/voxshell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/voxshell",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/voxshell/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VOXSHELL 日本 導入",
+   "results": [
+    "https://www.metal-am.com/metamorphic-am-and-voxshell-to-demonstrate-integrated-design-to-simulation-at-formnext/",
+    "https://www.voxshell.com/",
+    "https://www.voxshell.com/company",
+    "https://www.instagram.com/p/DcN3bQnqgDo/",
+    "https://note.com/55clotho/n/ne2fa7ef98f3d",
+    "https://crystal-method.com/blog/voicevox-comparison/",
+    "https://genai-ai.co.jp/ai-kanri/blog/cc-tts-free-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VOXSHELL 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://partner-prop.com/lab/partner-business/agency/256/",
+    "https://taimen-eigyo.com/words/so-dairiten/",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.sidebizz.net/blog/agent/general-agency/",
+    "https://partner-prop.com/lab/partner-business/agency/91/",
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.voxshell.com/",
+    "https://www.dell.com/ja-jp/blog/837894/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "VOXSHELL Japan",
+   "results": [
+    "https://tracxn.com/d/companies/voxshell/__WT-kjvQ6lRFwli_jdDBEzXRkXyMQ8AfBE3g7zmDlAZI",
+    "https://www.linkedin.com/company/voxshell",
+    "https://www.cbinsights.com/company/voxshell",
+    "https://www.voxshell.com/",
+    "https://www.voxshell.com/company",
+    "https://x.com/voxshell",
+    "https://www.instagram.com/p/DcN3bQnqgDo/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VOXSHELL manufacturing customer case study",
+   "results": [
+    "https://www.voxshell.com/resource",
+    "https://www.voxshell.com/",
+    "https://www.casestudies.com/company/design-lsc/case-study/vox-customer-case-study",
+    "https://www.ampulse.online/company/voxshell",
+    "https://www.voxeljet.com/additive-manufacturing/case-studies/",
+    "https://www.metal-am.com/metamorphic-am-and-voxshell-to-demonstrate-integrated-design-to-simulation-at-formnext/",
+    "https://www.voxelai.com/customer-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VOXSHELL white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://www.whitelabelcomm.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.samsung.com/us/business/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VOXSHELL founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/828458-83",
+    "https://tracxn.com/d/companies/voxshell/__WT-kjvQ6lRFwli_jdDBEzXRkXyMQ8AfBE3g7zmDlAZI",
+    "https://fundediq.co/voxshell-voxshell-com-funding/",
+    "https://www.tipranks.com/private-companies/voxshell",
+    "https://www.cbinsights.com/company/voxshell/financials",
+    "https://www.crunchbase.com/organization/voxshell",
+    "https://recentfunding.com/companies/voxshell/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com VOXSHELL",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/topic/language_learning",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/saeki2020/n/n19fd08a02a15",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VOXSHELL",
+   "results": [
+    "https://x.com/CranfieldUni/status/1864354158985265533",
+    "https://x.com/voxshell",
+    "https://x.com/voxshell/with_replies",
+    "https://x.com/shell_vox",
+    "https://x.com/shell_vox/with_replies",
+    "https://x.com/shell_vox/status/2116917886799552656",
+    "https://x.com/squeakymoth/status/2103858160205189617"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VOXSHELL",
+   "results": [
+    "https://www.linkedin.com/company/voxshell",
+    "https://uk.linkedin.com/in/lyang7",
+    "https://uk.linkedin.com/in/tex-keen-b429a621b",
+    "https://www.linkedin.com/newsletters/lastest-from-voxshell-7400455799300390912",
+    "https://www.linkedin.com/pulse/voxshell-november-newsletter-voxshell-fsr1e",
+    "https://www.linkedin.com/jobs/voxshell-jobs-worldwide",
+    "https://www.linkedin.com/posts/voxshell_voxshell-ltd-mesh-generation-activity-7264633691224563713-HGkg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com VOXSHELL",
+   "results": [
+    "https://www.facebook.com/TheStartupsMag/posts/cranfield-university-spinout-voxshell-closes-800k-seed-round-voxshell-limited-a-/1508408477967216/",
+    "https://www.facebook.com/LoveofFuzzTroy/videos/heres-the-effects-demo-of-that-vox-grand-prix-comes-with-original-hardshell-case/1112938498284230/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/Vox.Shella/photos/",
+    "https://www.facebook.com/marketplace/item/987489600856754/",
+    "https://www.facebook.com/AnimaVoxOfficial/videos/they-called-it-safety-this-shell-i-built-animavoxthey-called-it-safety-this-shel/784507220921593/",
+    "https://www.facebook.com/soundkaosit/posts/our-vox-3-shell-in-ash-we-collaborate-with-only-the-finest-artisans-in-order-to-/174773995294228/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VOXSHELL note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://tracxn.com/d/companies/voxshell/__WT-kjvQ6lRFwli_jdDBEzXRkXyMQ8AfBE3g7zmDlAZI",
+    "https://www.linkedin.com/company/voxshell",
+    "https://find-and-update.company-information.service.gov.uk/company/14787656/officers",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.voxshell.com/company",
+    "https://www.voxshell.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VOXSHELL X 投稿",
+   "results": [
+    "https://www.instagram.com/vox_shell/",
+    "https://x.com/voxshell",
+    "https://x.com/voxshell/with_replies",
+    "https://www.voxshell.com/",
+    "https://www.youtube.com/@voxshell/videos",
+    "https://www.voxshell.com/company",
+    "https://vibs.jp/blog/2026-06-21-c6233e63"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

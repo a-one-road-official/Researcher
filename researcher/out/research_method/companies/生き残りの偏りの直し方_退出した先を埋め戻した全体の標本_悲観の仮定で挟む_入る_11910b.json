@@ -8,7 +8,7 @@
  ],
  "context": "失敗・落とし穴",
  "kind": "market",
- "researched_at": "2026-12-02T14:52:24.059912+00:00",
+ "researched_at": "2026-12-04T19:34:31.716628+00:00",
  "evidence": {
   "失敗・落とし穴": [
    {
@@ -77,83 +77,63 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://eac-editions.net/articles/6328",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://nan.ac/solutions/23743",
+    "url": "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "http://www-akeno.icrr.u-tokyo.ac.jp/AGASA/MiniWorkshop/2nd.20000713/takeda/take4.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://qiita.com/ykawakubo/items/b80c4c7c3d17bec4a73e",
+    "url": "https://note.com/bdomestic/n/n49dbfcb85e90",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/takaakimurakami/misc/31675996",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.khp.kitasato-u.ac.jp/SKA/sanka/sanka37.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://toshonin.nichibun.ac.jp/webopac/KA10_006",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://columbia.jp/~naja/repo/p12.html",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://metricgate.com/blogs/survivorship-bias/",
+    "url": "https://note.com/mhamadajp/n/na8e31715c257",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://hedgefundalpha.com/education/backtesting-mistakes-kill-quant-strategies-guide/?srsltid=AY6E960_R9IKORi-F4Cka2WNoufs2coOCg-2O2cjCVB9bPpeIQJCggrw",
+    "url": "https://note.com/tender_zinnia286/n/n9e8c94f85675",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
+    "url": "https://note.com/tanakaminoru_/n/n292ca4b33230",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nber.org/system/files/working_papers/w14424/w14424.pdf",
+    "url": "https://note.com/ronjii/n/n227adc1a4634",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.callan.com/blog/2q19-hedge-fund-monitor/",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://finsrise.com/learn/frm-part-2/frm-exam-part-ii/hedge-fund-investment-strategies/hedge-fund-performance-biases-and-factor-models",
+    "status": "ok",
+    "method": "http"
    },
    {
-    "url": "https://adviceonly.com/glossary/survivorship-bias",
+    "url": "https://finsrise.com/learn/frm-part-1/frm-exam-part-i/fund-management/hedge-fund-biases-and-performance-evidence",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ryanoconnellfinance.com/hedge-fund-benchmarks/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstor.org/stable/48568784",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jstor.org/stable/27809180",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.researchgate.net/publication/345494363_The_Fix_Is_In_Properly_Backing_out_Backfill_Bias",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -162,106 +142,62 @@
   {
    "query": "生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事 site:note.com",
    "results": [
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://eac.ac/articles/6328",
-    "https://nan.ac/solutions/23743",
-    "http://www-akeno.icrr.u-tokyo.ac.jp/AGASA/MiniWorkshop/2nd.20000713/takeda/take4.html",
-    "https://qiita.com/ykawakubo/items/b80c4c7c3d17bec4a73e",
-    "https://researchmap.jp/takaakimurakami/misc/31675996",
-    "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
-    "https://www.khp.kitasato-u.ac.jp/SKA/sanka/sanka37.html",
-    "https://toshonin.nichibun.ac.jp/webopac/KA10_006",
-    "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a"
+    "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a",
+    "https://note.com/bdomestic/n/n49dbfcb85e90",
+    "https://note.com/mhamadajp/n/na8e31715c257",
+    "https://note.com/tender_zinnia286/n/n9e8c94f85675",
+    "https://note.com/tanakaminoru_/n/n292ca4b33230",
+    "https://note.com/ronjii/n/n227adc1a4634",
+    "https://note.com/ontrade/n/n3792dcdfad64"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事 note",
-   "results": [
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://eac.ac/articles/6328",
-    "https://nan.ac/solutions/23743",
-    "http://www-akeno.icrr.u-tokyo.ac.jp/AGASA/MiniWorkshop/2nd.20000713/takeda/take4.html",
-    "https://qiita.com/ykawakubo/items/b80c4c7c3d17bec4a73e",
-    "https://researchmap.jp/takaakimurakami/misc/31675996",
-    "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
-    "https://www.khp.kitasato-u.ac.jp/SKA/sanka/sanka37.html",
-    "https://toshonin.nichibun.ac.jp/webopac/KA10_006"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事 やり方",
-   "results": [
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://nan.ac/solutions/23743",
-    "https://eac.ac/articles/6328",
-    "http://www-akeno.icrr.u-tokyo.ac.jp/AGASA/MiniWorkshop/2nd.20000713/takeda/take4.html",
-    "https://researchmap.jp/takaakimurakami/misc/31675996",
-    "https://qiita.com/ykawakubo/items/b80c4c7c3d17bec4a73e",
-    "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
-    "https://www.khp.kitasato-u.ac.jp/SKA/sanka/sanka37.html",
-    "https://columbia.jp/~naja/repo/p12.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事 事例",
-   "results": [
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://nan.ac/solutions/23743",
-    "https://eac.ac/articles/6328",
-    "http://www-akeno.icrr.u-tokyo.ac.jp/AGASA/MiniWorkshop/2nd.20000713/takeda/take4.html",
-    "https://researchmap.jp/takaakimurakami/misc/31675996",
-    "https://qiita.com/ykawakubo/items/b80c4c7c3d17bec4a73e",
-    "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
-    "https://www.khp.kitasato-u.ac.jp/SKA/sanka/sanka37.html",
-    "https://columbia.jp/~naja/repo/p12.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "survivorship bias correction backfill dead firms pessimistic bounds double selection",
    "results": [
-    "https://metricgate.com/blogs/survivorship-bias/",
-    "https://hedgefundalpha.com/education/backtesting-mistakes-kill-quant-strategies-guide/?srsltid=AY6E960_R9IKORi-F4Cka2WNoufs2coOCg-2O2cjCVB9bPpeIQJCggrw",
-    "https://riskhub.org/blogs/survivorship-bias-in-quantitative-analysis",
-    "https://www.nber.org/system/files/working_papers/w14424/w14424.pdf",
-    "https://www.callan.com/blog/2q19-hedge-fund-monitor/",
-    "https://adviceonly.com/glossary/survivorship-bias",
-    "https://www.bellstatistics.com/glossary/survivorship-bias",
-    "https://corporatefinanceinstitute.com/resources/capital_markets/survivorship-bias/",
-    "https://www.youtube.com/watch?v=YtBfq4J2z7Y",
-    "https://ryanoconnellfinance.com/hedge-fund-benchmarks/"
+    "https://finsrise.com/learn/frm-part-2/frm-exam-part-ii/hedge-fund-investment-strategies/hedge-fund-performance-biases-and-factor-models",
+    "https://finsrise.com/learn/frm-part-1/frm-exam-part-i/fund-management/hedge-fund-biases-and-performance-evidence",
+    "https://ryanoconnellfinance.com/hedge-fund-benchmarks/",
+    "https://www.jstor.org/stable/48568784",
+    "https://www.jstor.org/stable/27809180",
+    "https://www.researchgate.net/publication/345494363_The_Fix_Is_In_Properly_Backing_out_Backfill_Bias",
+    "https://holdlens.com/learn/survivorship-bias-in-hedge-funds/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com 生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事",
    "results": [
-    "https://note.com/grand_holly1318/n/ne66eaf94dfa5",
-    "https://note.com/takatoshi_tokuo/n/n1734c50b3f6a",
-    "https://note.com/prime_beyond1975/n/nfbbc3a78cf70",
+    "https://note.com/bdomestic/n/n49dbfcb85e90",
     "https://note.com/mhamadajp/n/na8e31715c257",
-    "https://note.com/ronjii/n/n227adc1a4634",
     "https://note.com/tanakaminoru_/n/n292ca4b33230",
+    "https://note.com/ronjii/n/n227adc1a4634",
+    "https://note.com/tender_zinnia286/n/n9e8c94f85675",
+    "https://note.com/prime_beyond1975/n/nfbbc3a78cf70",
     "https://note.com/ontrade/n/n3792dcdfad64"
    ],
    "engines": [
@@ -271,30 +207,20 @@
   },
   {
    "query": "site:x.com 生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事",
-   "results": [
-    "https://x.com/tetsukichi25/status/2090806757044179097",
-    "https://x.com/makoto_shukan/status/2122831183914676573",
-    "https://x.com/nuits_jp/status/2028990185325912275",
-    "https://x.com/grok/status/2125675035314532476",
-    "https://x.com/KuwaharaTabito/status/2096827048807538835",
-    "https://x.com/i/status/2100196380799365172",
-    "https://x.com/yoshuggah/status/2098965085226205331"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事",
    "results": [
-    "https://www.linkedin.com/news/story/偏りのない見方を常に心がける-4914100/",
-    "https://et.linkedin.com/company/ministry-of-education-ethiopia",
+    "https://www.linkedin.com/posts/ynonoshita_偏りある知性のあり方をアップデートすることがaiの進化につながるkick-brain-activity-7092664143937208320-_Fqr",
+    "https://jp.linkedin.com/pulse/unveiling-bias-signs-youre-making-biased-decisions-outme?tl=ja",
     "https://jp.linkedin.com/pulse/dark-side-hr-how-bias-favoritism-can-destroy-trust-vanya-goel-ggclc?tl=ja",
-    "https://jp.linkedin.com/pulse/bias-mirror-what-investigators-really-think-vs-do-luke-robinson-hayes-ljque?tl=ja",
     "https://www.linkedin.com/posts/信治-近藤-928046210_極端な思考の偏りでも当事者にとっては整合性が取れている振り子の針を無理やり戻そうとする-activity-7303660946600640512-Em3r",
+    "https://kr.linkedin.com/posts/wangbural_왕부랄주소안내httpwww왕부랄net-국내최상의-19금사이트-activity-7041412291652718592-cLt1",
     "https://jp.linkedin.com/pulse/how-i-turned-painful-manual-exit-survey-process-structured-naik-cp43c?tl=ja",
-    "https://jp.linkedin.com/posts/紀子-高橋-1132592a3_本日の研修テーマはアンコンシャスバイアス-無意識の偏り決めつけ思い-activity-7440376015136202752-E9CF"
+    "https://jp.linkedin.com/posts/k-hayashi-din_偏りなさい-というか偏らないなんて無理だと思う-偏るな-バランスよく-activity-7507758083645972480-QDST"
    ],
    "engines": [
     "ddgs:google"
@@ -305,12 +231,12 @@
    "query": "site:facebook.com 生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事",
    "results": [
     "https://www.facebook.com/satomiiko/posts/生き方の偏りが病気をつくる/26327985660157097/",
+    "https://www.facebook.com/groups/592236894261226/",
     "https://www.facebook.com/yoshika.chikatune/posts/偏りってあまり良い言葉として使われない偏見とか片寄った見方とかだから私は長いこと偏りは直すものだと思っていたでも最近思う偏りこそその人らしさなのかもしれない私は/37112869521645568/",
-    "https://www.facebook.com/61584570926413/videos/1313236603949836/",
+    "https://www.facebook.com/tomoko.torihara.5/videos/国地域が変われば暮らし方や価値観が全く違います自分の出来上がった世界観や価値観に挑戦する体験は大事ですね当たり前と思っていた考え方や思考の偏り歪みが分かる瞬間は/1769481331162869/",
     "https://www.facebook.com/groups/2441657902704259/posts/3200536556816386/",
-    "https://www.facebook.com/toshiharu.syoda/posts/39924456113869438/",
-    "https://www.facebook.com/kiichiro.minami/posts/車を失った高齢者は地方から退出せよ地方切り捨て政策が生む静かな人口流出美しい自然に囲まれた地方の町豊かな森林澄んだ空気四季の変化都会の人から見れば地方暮らしは憧/37449361371374731/",
-    "https://www.facebook.com/tomoko.torihara.5/videos/国地域が変われば暮らし方や価値観が全く違います自分の出来上がった世界観や価値観に挑戦する体験は大事ですね当たり前と思っていた考え方や思考の偏り歪みが分かる瞬間は/1769481331162869/"
+    "https://www.facebook.com/kota.takemura.7/videos/身体とつながり本来の自分を取り戻す現代人の身体は過剰に力んでいるか逆に腑抜けのように力が入っていないかどちらかに偏りがちです身体が硬い痛みがあるという人を見てい/1097027489923702/",
+    "https://www.facebook.com/61584570926413/videos/1313236603949836/"
    ],
    "engines": [
     "ddgs:google"
@@ -319,39 +245,15 @@
   },
   {
    "query": "生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事 note 社長",
-   "results": [
-    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
-    "https://eac.ac/articles/6328",
-    "https://nan.ac/solutions/23743",
-    "http://www-akeno.icrr.u-tokyo.ac.jp/AGASA/MiniWorkshop/2nd.20000713/takeda/take4.html",
-    "https://qiita.com/ykawakubo/items/b80c4c7c3d17bec4a73e",
-    "https://researchmap.jp/takaakimurakami/misc/31675996",
-    "https://samegawa.fcs.ed.jp/json/bbses/saveLikeJson/2/4/770",
-    "https://www.khp.kitasato-u.ac.jp/SKA/sanka/sanka37.html",
-    "https://toshonin.nichibun.ac.jp/webopac/KA10_006"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "生き残りの偏りの直し方（退出した先を埋め戻した全体の標本・悲観の仮定で挟む・入る段と残る段の二重の選別）を実務で書いた記事 X 投稿",
-   "results": [
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://moshi.sawakenweb.com/user/lectures/1766/detail",
-    "https://nan.ac/solutions/23743",
-    "https://moshionline.net/blog/puzzle/?id=46",
-    "https://jlta2016.sakura.ne.jp/workshop/2014%20Imai%202/contents/page_010.html",
-    "https://www.tsuji.ac.jp/column/cat657/post-480.html?2011%2C03%2C01=&135029=&CID=TJONCS2002&TYPE=QUICK",
-    "https://tsushima-tsushima-j.esnet.ed.jp/plugin/blogs/show/1/3/1501",
-    "http://www.monotsukuri.net/digitalbooks/hqi/hqi02.html",
-    "https://app.karakok.net/spShowFlip/2103?sourceType=answerKey"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "survivorship bias correction backfill dead firms pessimistic bounds double selection site:linkedin.com",
@@ -365,18 +267,18 @@
     "https://www.linkedin.com/posts/ubong-patrick_backfill-and-survivorship-bias-in-managed-futures-activity-7492692380496777216-0jpl"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ16頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ16頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ16頁・検索12回）",
-  "実例": "記載なし（読んだ16頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ12頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ12頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ12頁・検索12回）",
+  "実例": "記載なし（読んだ12頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 7,
+ "runs": 8,
  "first_researched_at": "2026-11-08T03:59:52.820235+00:00"
 }

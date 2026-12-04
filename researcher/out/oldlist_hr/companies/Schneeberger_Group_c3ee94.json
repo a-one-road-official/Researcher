@@ -1,0 +1,979 @@
+{
+ "name": "Schneeberger Group",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-04T19:41:25.659046+00:00",
+ "official_url": "https://www.schneeberger.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "製品に関するご相談・お問い合わせ",
+    "value": "Webからのお問い合わせ 一般的なお問い合わせ 具体的なお問い合わせ 電話からのお問い合わせ Tel.03-3265-0971 （代表） 受付時間 9:00～17:30 （土日・祝祭日を除く）",
+    "url": "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "pass": 3
+   },
+   {
+    "label": "Webからのお問い合わせ",
+    "value": "一般的なお問い合わせ 具体的なお問い合わせ",
+    "url": "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "pass": 3
+   },
+   {
+    "label": "電話からのお問い合わせ",
+    "value": "Tel.03-3265-0971 （代表） 受付時間 9:00～17:30 （土日・祝祭日を除く）",
+    "url": "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$90,000",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "St. Urbanstrasse 12, Roggwil, 4914, CH",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1923",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "What If Your Machine Base Could Improve Performance",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how mineral cast machine bases can improve precision, reduce vibration, and boost performance.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Humanoid robotics: Why precision makes the difference",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision technology for smarter, more natural humanoid motion",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized and high-precision",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Versatile use in various fields of application: Highly precise and reliable",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Magnetoresistive or optical sensors for accurate positioning and precise displacement measurement",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Vibration-free precision with economic and ecological advantages",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision positioning systems - motion systems",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Highest precision and reliability with an extreme degree of purity",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a question about our products or would you like to place an order? Please use our contact form",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Calculation of fatigue life for profile guideways according to DIN 281 and DIN ISO 14728.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the right profile guideways for your project",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "On the parts server we give you can download a large number of CAD independent 2D/3D geometry data of SCHNEEBERGER products",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision solutions for humanoid robotics",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Humanoid robots place the highest demands on motion accuracy, dynamics and installation space. SCHNEEBERGER offers innovative solutions for precise…",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Your design is ready. Now get the guideways you need to keep your project moving.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing with needle cage typ N/O Frictionless guideways with needle bearing made for high loads. The N/O linear guideway with needle bearing exhibits the highest rigidity",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing with needle cage typ M/V Frictionless linear guideways with needle cages feature small displacement resistance values and extreme rigidity at high loads",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing roller MONORAIL 4-row The precise MONORAIL profiled guideways are used in machine tool applications. It meets requirements from small manipulators up to heavy chipping processes.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing miniature MINIRAIL 2-row with and without integrated cage assist MINIRAIL by SCHNEEBERGER represent the latest generation of miniature guideways.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "They are extremely robust, smooth running, precise and reliable.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear ball bearing MONORAIL 4-row Linear ball guides by SCHNEEBERGER are very precise an are perfect for many machine tool applications",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "MONORAIL BZ with integrated rack and pinion drive SCHNEEBERGER offers linear guideway systems - profiled linear guideways with integrated rack and pinion drive",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Recirculating unit type SR Type SR recirculating unit has rollers that are arranged crosswise and is suitable for medium to high loads",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "日本シュネーベルガー | Company information | IPROS GMS",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and production support",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass and clay products",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Petroleum and coal products",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services(15)",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Schneeburger Linear Technology, Linear Guideway, Mineral Cast, Precision Positioning Stage",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision positioning stage system",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Compact radial turbo compressor (manufactured by Celeroton)",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Products/Services (15)",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Gear Rack Product Catalog 2021",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Installation Adjustment Procedure Manual 2019 MINISCALE PLUS",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Go to product/service list",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS | Search site for the B2B industry",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS AI | B2B Exhibition",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Medizintechnik, Lineartechnik, Halbleiterindustrie, Elektroindustrie, Kugelgewindetriebe, Werkzeugmaschinen, Mineralguss, Präzision, Solarindustrie, Test- Und Messsystem Industrie",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment manufacturers in a variety of industries.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are a full-line component supplier when it comes to linear bearings, profiled linear guideways, measuring systems, gear racks, slides, positioning systems, and mineral casting. Our products have earned a global reputation for reliability, with applications ranging from machine tools to medical equipment, semiconductors, automation, and more.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "As a global linear motion solutions provider, our goal is to always remain close to our valued customers and partners!",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BBB National Programs",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Veteran Hiring Solutions",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group has approximately",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Cross roller guideway type RNG - optional type with integrated cage control Cross roller guideway RNG, sizes 4–12, rails 50–1500 mm, optional cage control, KC cage: up to +25% load. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard Gear Racks Straight-toothed system Straight-toothed gear racks are available in standard industrial sizes from module 2 to module 12",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Frictionless table with roller cage type NKL Type NKL frictionless tables with aluminium body, 4 sizes, 25-410 mm length, 280 mm stroke. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Slides with roller cage type NE Enclosed slide table type NE with roller cage: narrow gap against dirt, aluminium body, stainless Type R guides. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Semiconductor Positioning systems for die bonding, advanced packaging and wafer inspection: cleanroom- and vacuum-compatible. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Elements - Production Parts Machine elements for global plant engineering. Swiss engineering combined with European manufacturing at A.MANNESMANN. Get expert advice worldwide.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "serves renowned original equipment manufacturers (OEMs) in various industries, ranging from",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "and more. The product and manufacturing range includes linear guideways and profile guideways as well as",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment manufacturers in a variety of industries.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "serves renowned original equipment manufacturers (OEMs) in various industries, ranging from",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "LUBE-S (LS) Long-term Lubrication MINIRAIL with LUBE-S - Maintenace free guideways - lubricant reservoir directly integrated into MINIRAIL carriages.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Recirculating unit type SR Type SR recirculating unit has rollers that are arranged crosswise and is suitable for medium to high loads",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated AMSABS 3L absolute distance measuring system for long axes The measuring carriage AMSABS 3L with absolute measuring reading head runs over",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Slides with roller cage type NE Enclosed slide table type NE with roller cage: narrow gap against dirt, aluminium body, stainless Type R guides. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "SCHNEEBERGER Group Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group Revenue",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SCHNEEBERGER Group",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SCHNEEBERGER Group?",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SCHNEEBERGER Group have?",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "日本シュネーベルガー | Company information | IPROS GMS",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo/Minato-ku/7th Floor, Crane Toranomon Building, 3-20-5 Toranomon",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "日本シュネーベルガー Company Overview",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo/ Minato-ku/ 7th Floor, Crane Toranomon Building, 3-20-5 Toranomon",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "日本シュネーベルガー Building Image",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka/／Machine elements and parts",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "日本シュネーベルガー | メーカーから探す | 製品情報 | 旭日興産株式会社",
+    "url": "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "pass": 3
+   },
+   {
+    "quote": "スイスに本社を置くシュネーベルガーの日本法人です",
+    "url": "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本 | SCHNEEBERGERSCHNEEBERGER Linear technology | Japan日本シュネーベルガー | メーカーから探す | 製品情報 | 旭日興産株式...日本シュネーベルガー | Company information | IPROS GMS導入事例 | Schneider Electric 日本「日本シュネーベルガー」の代理店1社 注目ランキング【2026年】| Met...日本シュネーベルガー株式会社の会社概要・製品情報 | Metoree — SCHNEEBERGER ® serves original equipment manufacturers operating (OEM) in various industries worldwide - from machine tool, solar technology and semiconduc",
+    "url": "https://www.schneeberger.com/ja/カンパニー/所在地/日本/",
+    "pass": 3
+   },
+   {
+    "quote": "日本シュネーベルガー | Company information | IPROS GMS — May 26, 2021 · The product lineup offered by Schneeberger includes linear bearings, linear guideways, encoder-integrated linear guideways, gear racks, slides, ultra-precision stage systems, and mineral castings, providing a wide range of solutions. A. MANNESMANN has been a subsidiary of the Schneeberger Group since October 2017. A.",
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Linear technology | Japan — As part of the further expansion of the SCHNEEBERGER Group, an additional location was established in Poland. The new company SCHNEEBERGER Components Poland (SPO) officially launched on November 19, 2020, and has already commenced operations, producing precision parts for the entire group.",
+    "url": "https://www.schneeberger.com/en/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B eCommerce Customer Case Studies | OroCommerce — SCHNEEBERGER Founded in 1923, the SCHNEEBERGER Group today stands for pioneering innovations in the field of linear technology. The product and manufacturing range includes linear guides and profile rail guides as well as measuring systems, racks, linear tables, positioning systems, mineral casting and ball screws.",
+    "url": "https://oroinc.com/b2b-ecommerce/customers/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group Revenue, Funding & ValuationAnnual Revenue, Growth & Competitor Analysis Report for ...SCHNEEBERGER Group - 2026 Company Profile - TracxnSCHNEEBERGER Switzerland Revenue, Funding & ValuationSCHNEEBERGER - Overview, News & Similar companies | ZoomInfo.comSchneeberger: Revenue, Competitors, Alternatives - Growjo — SCHNEEBERGER Group has revenue of $33,000,000, estimated valuation ",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...SCHNEEBERGER Group - 2026 Company Profile - TracxnSCHNEEBERGER Switzerland Revenue, Funding & ValuationSCHNEEBERGER - Overview, News & Similar companies | ZoomInfo.comSchneeberger: Revenue, Competitors, Alternatives - Growjo — Nov 23, 2026 · Schneeberger's Annual Report & Profile shows critical firmographic facts: What is the company's siz",
+    "url": "https://incfact.com/company/schneeberger-woburn-ma/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group - 2026 Company Profile - Tracxn — Nov 8, 2026 · SCHNEEBERGER Group is an unfunded company based in Roggwil (Switzerland), founded in 1923. It operates as a Manufacturer of high-precision linear motion systems and components. SCHNEEBERGER Group has not raised any funding yet. The company has 4094 active competitors, including 47 funded and 347 that have exited. Its top competitor",
+    "url": "https://tracxn.com/d/companies/schneeberger-group/__UWwwkKa94ieKNaNXdqDe9jEvc_Q-RGyp55zPI0EBNDU",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "The Schneeberger Group - Keller Williams Realty 🤍 0 📊 2 📎 The Schneeberger Group - Keller Williams Realty SSchneeberger Dec 17 💥TRIVIA TIME💥 💬SHARE this post and see if your friends can guess the right answer! 💫 (Answer to be posted at 5PM) #triviatuesday #trivia #triviafun #funfacts #richfield #minneapolis #mn #realestateagent #realestateinvesting #realestate # ...",
+    "url": "https://x.com/SSchneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "The Schneeberger Group - Keller Williams Realty on X: \" ... Conversation The Schneeberger Group - Keller Williams Realty @SSchneeberger 🎇Congratulations to all the winners of Richfield Chamber of Commerce Circle of Excellence Award! #community #communityfirst #together #support #realestate #realestateagent #realestateinvesting #richfield #richfieldmn #minnesota #kellerwilliams 12:00 PM · Apr 1, 20",
+    "url": "https://x.com/SSchneeberger/status/1509863392806424592",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SCHNEEBERGER Group - LinkedIn SCHNEEBERGER Group | 6,753 followers on LinkedIn. Leading innovations in linear motion technology — from custom solutions, systems to mineral cast machine foundations. | Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment manu",
+    "url": "https://vc.linkedin.com/company/schneeberger-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group - LinkedIn SCHNEEBERGER Group Machinery Manufacturing Leading innovations in linear motion technology — from custom solutions, systems to mineral cast machine foundations.",
+    "url": "https://www.linkedin.com/company/schneeberger-inc./?cdcampaign=CMP-01420-S7X0K",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group - LinkedIn SCHNEEBERGER Group | 6,701 followers on LinkedIn. Leading innovations in linear motion technology — from custom solutions, systems to mineral cast machine foundations. | Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment manu",
+    "url": "https://sg.linkedin.com/company/schneeberger-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group | LinkedIn SCHNEEBERGER Group | 6,779 followers on LinkedIn. Leading innovations in linear motion technology — from custom solutions, systems to mineral cast machine foundations. | Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment manu",
+    "url": "https://in.linkedin.com/company/schneeberger-inc.",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "The Schneeberger Group - Keller Williams Integrity RealtySchneeberger Collective | Harwich MA - FacebookJ. Schneeberger Maschinen AG | Roggwil - FacebookTrevor Schneeberger Group | Los Angeles CA - FacebookThe Schneeberger Group - Keller Williams Integrity RealtyThe Schneeberger - Just Listed 3 bedrooms 1 bathroom 1-car ...Schneeberger Lineartechnik | Roggwil - Facebook Nov 9, 2026 · The Schneeber",
+    "url": "https://www.facebook.com/SchneebergerGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "J. Schneeberger Maschinen AG | Roggwil - FacebookTrevor Schneeberger Group | Los Angeles CA - FacebookThe Schneeberger Group - Keller Williams Integrity RealtyThe Schneeberger - Just Listed 3 bedrooms 1 bathroom 1-car ...Schneeberger Lineartechnik | Roggwil - Facebook Oct 21, 2026 · J. Schneeberger Maschinen AG, Roggwil. 530 followers · 2 talking about this · 10 were here. A world of grinding sinc",
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "pass": 3
+   },
+   {
+    "quote": "Trevor Schneeberger Group | Los Angeles CA - FacebookThe Schneeberger Group - Keller Williams Integrity RealtyThe Schneeberger - Just Listed 3 bedrooms 1 bathroom 1-car ...Schneeberger Lineartechnik | Roggwil - Facebook Trevor Schneeberger Group, Los Angeles. 491 likes · 1 talking about this. Serving people in their real estate transactions is not just a career but is a passion. Sep 15, 2019 · 1 T",
+    "url": "https://www.facebook.com/SchneebergerRealEstate/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.schneeberger.com/en/us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2044387/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schneeberger.swiss/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/orocommerce/case-study/schneeberger-manufacturer-of-high-quality-linear-motion-solutions-digitizes-sales-with-orocommerce",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://oroinc.com/b2b-ecommerce/customers/schneeberger/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/schneeberger",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/schneeberger-woburn-ma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/schneeberger-group/__UWwwkKa94ieKNaNXdqDe9jEvc_Q-RGyp55zPI0EBNDU",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SSchneeberger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SSchneeberger/status/1509863392806424592",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vc.linkedin.com/company/schneeberger-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/schneeberger-inc./?cdcampaign=CMP-01420-S7X0K",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/schneeberger-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/schneeberger-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerRealEstate/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schneeberger Group 日本 導入",
+   "results": [
+    "https://www.schneeberger.com/ja/カンパニー/所在地/日本/",
+    "https://www.schneeberger.com/ja/jp/",
+    "https://mono.ipros.com/en/company/detail/2044387/",
+    "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "https://www.se.com/jp/ja/work/campaign/customer-stories/",
+    "https://metoree.com/companies/5753/distributors/",
+    "https://metoree.com/companies/5753/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schneeberger Group 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.schneeberger.swiss/",
+    "https://www.schneeberger.com/zh/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schneeberger Group Japan",
+   "results": [
+    "https://www.schneeberger.com/en/jp/",
+    "https://www.schneeberger.com/en/company/locations/japan/",
+    "https://www.schneeberger.com/en/jp/company/about-us/",
+    "https://www.schneeberger.com/en/jp/about-us/schneeberger-companies/japan/",
+    "https://www.schneeberger.com/en/us/company/about-us/locations/japan/",
+    "https://www.schneeberger.com/de/unternehmen/standorte/japan/",
+    "https://www.schneeberger.com/ja/カンパニー/所在地/日本/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schneeberger Group manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/orocommerce/case-study/schneeberger-manufacturer-of-high-quality-linear-motion-solutions-digitizes-sales-with-orocommerce",
+    "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "https://oroinc.com/b2b-ecommerce/customers/schneeberger/",
+    "https://www.schneeberger.com/en/",
+    "https://oroinc.com/b2b-ecommerce/customers/",
+    "https://www.schneeberger.com/en/us/company/history/",
+    "https://www.youtube.com/watch?v=VcM9ATkb6gw"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schneeberger Group white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "https://upcloud.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schneeberger Group founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/schneeberger",
+    "https://prospeo.io/c/schneeberger-group-revenue",
+    "https://incfact.com/company/schneeberger-woburn-ma/",
+    "https://tracxn.com/d/companies/schneeberger-group/__UWwwkKa94ieKNaNXdqDe9jEvc_Q-RGyp55zPI0EBNDU",
+    "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "https://www.zoominfo.com/c/schneeberger-holding-ag/34062616",
+    "https://growjo.com/company/Schneeberger"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Schneeberger Group",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/syunki0910",
+    "https://note.com/seigo77",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Schneeberger Group",
+   "results": [
+    "https://x.com/SSchneeberger",
+    "https://x.com/SSchneeberger/status/1509863392806424592",
+    "https://x.com/FavioSchneeberg",
+    "https://x.com/faureolivier/status/2125867593395216673",
+    "https://x.com/geertwilderspvv/status/2112463551696978242",
+    "https://x.com/hashtag/大久保公園",
+    "https://x.com/EppoTjuchem/status/2127148960976666658"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Schneeberger Group",
+   "results": [
+    "https://vc.linkedin.com/company/schneeberger-inc.",
+    "https://www.linkedin.com/company/schneeberger-inc./?cdcampaign=CMP-01420-S7X0K",
+    "https://sg.linkedin.com/company/schneeberger-inc.",
+    "https://in.linkedin.com/company/schneeberger-inc.",
+    "https://de.linkedin.com/company/schneeberger-inc.",
+    "https://it.linkedin.com/company/schneeberger-inc.",
+    "https://jp.linkedin.com/company/schneeberger-inc."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Schneeberger Group",
+   "results": [
+    "https://www.facebook.com/SchneebergerGroup/",
+    "https://www.facebook.com/SchneebergerCollective/",
+    "https://www.facebook.com/SchneebergerMachine/",
+    "https://www.facebook.com/SchneebergerRealEstate/",
+    "https://www.facebook.com/SchneebergerGroup/posts/2435046080053657/",
+    "https://www.facebook.com/SchneebergerGroup/photos/just-listed-3-bedrooms-1-bathroom-1-car-garage-click-below-for-the-house-tour-ht/1441215854682170/",
+    "https://www.facebook.com/SchneebergerLinearTechnology/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schneeberger Group note 社長",
+   "results": [
+    "https://www.schneeberger.com/en/company/management/",
+    "https://www.schneeberger.com/en/jp/company/management/",
+    "https://stager.schneeberger.com/ja/de/company/management/",
+    "https://stager.schneeberger.com/en/company/management/",
+    "https://ch.linkedin.com/in/stefan-hantke-b2a427b0",
+    "https://www.cbinsights.com/company/schneeberger-group/people",
+    "https://www.bearing-news.com/new-ceo-of-schneeberger-group/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schneeberger Group X 投稿",
+   "results": [
+    "https://www.schneeberger.com/en/",
+    "https://x.com/SchneeDani67",
+    "https://www.schneeberger.com/zh/",
+    "https://www.instagram.com/xschneeberger/",
+    "https://www.schneeberger.swiss/",
+    "https://www.facebook.com/SchneebergerGroup/",
+    "https://www.schneeberger.swiss/en/machines/gemini-ngm"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

@@ -1,0 +1,898 @@
+{
+ "name": "Ruwac Industriesauger GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜送付済み",
+ "researched_at": "2026-12-04T19:35:54.056206+00:00",
+ "official_url": "https://www.ruwac.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Von mobilen Industriestaubsaugern über Spänesauger bis hin zu individuellen Absauganlagen: Entdecken Sie unsere Produktübersicht für industrielle Prozesse.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessnahe Entstaubungssysteme",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessmodule & Systemergänzungen",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Für Prozesse, die sich nicht mit Standardlösungen zufriedengeben.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Feine Stäube kontrollieren und sensible Prozesse schützen.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sicherheit und Prozessverfügbarkeit konsequent zusammendenken.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Späne, Stäube und Flüssigkeiten prozesssicher absaugen.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Späne, Granulate und Stäube im Prozess sicher beherrschen.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Oberflächenprozesse sauber begleiten und Qualität sichern.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Reinheit, Sicherheit und Reproduzierbarkeit verbinden.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Von der Prozessanalyse bis zur passenden Absauglösung: persönliche Beratung für Ihren Einsatzfall.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Professionelle Industriesauger",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner finden",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Zur Produktauswahlhilfe",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere Produktpalette bietet eine breite Auswahl von Industriesaugern mit verschiedenen Antrieben wie Wechselstrom, Drehstrom, Druckluft und Akkusaugern die für unterschiedliche industrielle Anwendungen geeignet sind.",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Einsatz: Mobil, stationär oder integriert in Prozesse",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Der hygienische Prozesssauger",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Innenbereiche, Boden- und Maschinenreinigung sowie Prozessabsaugung",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessnahe Absaugung für Food & Pharma",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinennahe Prozessabsaugung",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Trennung als Prozesskompetenz",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Mobilität: luftbereifte Räder, kompakter Footprint",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Hochleistung als feste Prozesskomponente",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Industrieller Allrounder für kontinuierliche Prozesse",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Einsatz: Pulver-, Staub- und Schüttguthandling in Industrieprozessen",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessvorteil: Keine mechanischen Austragsorgane im Produktstrom",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Sicherheit: Unterdruckprinzip reduziert Staubaustritt",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Einsatz: Postprocessing in der additiven Fertigung",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Einsatz: Staub-, Späne- und Flüssigkeitsaufkommen in industriellen Prozessen",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessvorteil: Frühe Trennung des Materialstroms statt nachgelagerter Filtration",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Um das Video anzuzeigen, wird eine Verbindung zu YouTube aufgebaut. Dabei werden Daten an YouTube übermittelt.",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Video laden & abspielen",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Hervorragender Service: Bei RUWAC steht der Kunde im Mittelpunkt! Wir bieten nicht nur hochwertige Produkte, sondern auch erstklassigen Service und Support.",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Food + Pharma Industriesauger für die Lebensmittelindustrie: In der Lebensmittelindustrie ist Hygiene von größter Bedeutung. Unsere Industriesauger sind aus Materialien gefertigt, die den hohen hygienischen Standards entsprechen.",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Industriesauger für die Metallindustrie: Die metallverarbeitende Industrie benötigt leistungsstarke Sauger zur Beseitigung von Metallspänen, Ölen und Kühlmitteln. RUWAC Spänesauger bieten die nötige Power und Beständigkeit, um diese anspruchsvollen Aufgaben zu erfüllen.",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Industriesauger für die Textilindustrie: In der Textilindustrie ist die Kontrolle von Staub und Fasern entscheidend für eine reibungslose Produktion und hohe Produktqualität. Unsere Industriesauger sind darauf ausgelegt, große Mengen an Textilfasern und Staubpartikeln effektiv zu entfernen.",
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Flexibel im Einsatz. Verlässlich im Prozess.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Robuste Industrieausführung für den täglichen Einsatz in Produktion und Instandhaltung",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Produkte im Überblick",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Um das Video anzuzeigen, wird eine Verbindung zu YouTube aufgebaut. Dabei werden Daten an YouTube übermittelt.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Video laden & abspielen",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Nicht jede Absaugaufgabe lässt sich stationär lösen. Mobile Industriesauger kommen dort zum Einsatz, wo Flexibilität gefragt ist: bei wechselnden Arbeitsplätzen, temporären Reinigungsaufgaben oder dezentralen Prozessen. Sie ermöglichen eine sichere, normgerechte Absaugung – ohne feste Installation.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Produktions- und Montagebereiche mit wechselnden Absaugpunkten",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Temporäre oder mobile Einsätze außerhalb fester Prozesslinien",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Mobile Industriesauger müssen auch unter wechselnden Einsatzbedingungen sicher funktionieren. RUWAC Geräte sind für den industriellen Umgang mit gesundheitsgefährdenden, brennbaren oder kritischen Stäuben ausgelegt und unterstützen normkonforme Arbeitsprozesse direkt am Einsatzort.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Sie sind zugleich so konzipiert, dass sie sich in bestehende Prozesse einfügen lassen. Vorabscheider, Entsorgungslösungen und Systemergänzungen ermöglichen eine Anpassung an Material, Menge und Betriebsweise – ohne die Mobilität einzuschränken.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Material, Staubklasse, Einsatzort und Entsorgungsanforderungen bestimmen die richtige Lösung. Unsere Experten unterstützen Sie bei der Auswahl – praxisnah, strukturiert und industriegerecht.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Ansprechpartner finden",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "pass": 1
+   },
+   {
+    "quote": "Hygienisch im Detail. Sicher im Prozess.",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Food & Pharma Industriesauger kommen überall dort zum Einsatz, wo Stäube, Flüssigkeiten und Produktionsreste in sensiblen Prozessen sicher erfasst und hygienisch entsorgt werden müssen – reinigungsfreundlich, leistungsstark und auf die Anforderungen der Lebensmittel- und Pharmaindustrie ausgelegt.",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Hygienische Absaugung und kontrollierte Entsorgung direkt im Prozessumfeld",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Produkte im Überblick",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Der hygienische Prozesssauger",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinennahe Prozessabsaugung",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Um das Video anzuzeigen, wird eine Verbindung zu YouTube aufgebaut. Dabei werden Daten an YouTube übermittelt.",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Video laden & abspielen",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "In Lebensmittel- und Pharma-Prozessen sind Stäube, Produktreste und Flüssigkeiten mehr als nur Reinigungsaufgaben. Werden sie nicht kontrolliert erfasst und hygienisch entsorgt, können sie die Prozesssicherheit, Produktqualität und die Einhaltung von Hygieneanforderungen beeinträchtigen.",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Tablettenpressen, Blistermaschinen sowie Abfüll- und Verpackungsanlagen",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Produktionslinien mit Stäuben, Produktresten oder Flüssigkeiten",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   },
+   {
+    "quote": "Maschinen, Anlagen und Bodenflächen in GMP-orientierten Produktionsumgebungen",
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Individuell geplant und gebaut – von der Absaugeinheit bis zur kompletten Anlage.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Între aspirator și sistemul de aspirare: modelul DS2 umple golul dintre aspiratorul industrial mobil și sistemul de aspirare fix. Oferă o rezervă de putere semnificativ mai mare decât aspiratoarele clasice – rămânând totuși flexibil, mobil și adaptabil. Ideal atunci când aspirarea punctuală nu mai este suficientă, dar o instalație staționară nu se justifică (încă).",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger/detail/ds2",
+    "pass": 1
+   },
+   {
+    "quote": "Modelul DS2 este conceput pentru aplicații industriale cu cerințe ridicate de putere. Este potrivit pentru toate situațiile în care există cantități mari de praf, durate lungi de funcționare sau cerințe sporite de siguranță și în care un aspirator mai compact nu mai este suficient.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger/detail/ds2",
+    "pass": 1
+   },
+   {
+    "quote": "Da. Motorul, sistemul de filtrare și carcasa sunt proiectate pentru o durată lungă de funcționare în condiții industriale. Modelul DS2 funcționează stabil chiar și în condiții de solicitare continuă și în prezența unor cantități mari de praf.",
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger/detail/ds2",
+    "pass": 1
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.ruwac.asia/cn/%E5%85%B3%E4%BA%8E%E9%B2%81%E7%93%A6%E5%85%8B",
+    "pass": 3
+   },
+   {
+    "quote": "Mobile industrial vacuum cleaners",
+    "url": "https://www.ruwac.asia/cn/%E5%85%B3%E4%BA%8E%E9%B2%81%E7%93%A6%E5%85%8B",
+    "pass": 3
+   },
+   {
+    "quote": "Mobile industrial vacuum cleaners Open submenu",
+    "url": "https://www.ruwac.asia/cn/%E5%85%B3%E4%BA%8E%E9%B2%81%E7%93%A6%E5%85%8B",
+    "pass": 3
+   },
+   {
+    "quote": "China Ruwac Industrial Vacuums (Suzhou) Co., Ltd. | Room 1611-1612, Xinghong Building, No.225 Suhong, Zhong Road, Suzhou Industry Park, Jiangsu 215021 |",
+    "url": "https://www.ruwac.asia/cn/%E5%85%B3%E4%BA%8E%E9%B2%81%E7%93%A6%E5%85%8B",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Karriere & Ausbildung",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Become part of the RUWAC network.",
+    "url": "https://www.ruwac.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Karriere & Ausbildung",
+    "url": "https://www.ruwac.de/kontakt/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Unternehmen & Karriere",
+    "url": "https://www.ruwac.de/kontakt/ansprechpartner",
+    "pass": 1
+   },
+   {
+    "quote": "Karriere & Ausbildung",
+    "url": "https://www.ruwac.de/kontakt/anfrage",
+    "pass": 1
+   },
+   {
+    "quote": "Unternehmen & Karriere",
+    "url": "https://www.ruwac.de/kontakt/anfrage",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Ruwac Industriesauger GmbH — Industriesauger und Absauganlagen von RUWAC: Lösungen für Staub, Späne und Flüssigkeiten. Produkte vergleichen und passende Absaugtechnik finden.",
+    "url": "https://www.ruwac.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Ruwac Industriesauger GmbHのすべてのカタログと技術パンフレット — Ruwac Industriesauger GmbHのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/ruwac-industriesauger-gmbh-196384.html",
+    "pass": 3
+   },
+   {
+    "quote": "RUWAC Industriesauger GmbH - LinkedIn 日本 — RUWAC Industriesauger GmbH | LinkedInのフォロワー数1,414人。RUWAC Industrial vacuums - WE VACUUM EVERYTHING | For dust, liquids and hazardous substances. We have the right industrial vacuum cleaners. Planing inevitably produces chips and shavings.",
+    "url": "https://jp.linkedin.com/company/ruwac-industriesauger",
+    "pass": 3
+   },
+   {
+    "quote": "Steffen Flohre – Leiter Produktion bei Ruwac Industriesauger ... — Leiter Produktion bei Ruwac Industriesauger GmbH · Berufserfahrung: Ruwac Industriesauger GmbH · Ausbildung: IHK-Bildungszentrum Bonn/Rhein-Sieg · Standort: Melle · 415 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Steffen Flohre auf LinkedIn, einer professionellen Community mit mehr als 1 Milliarde Mitgliedern, an.",
+    "url": "https://de.linkedin.com/in/steffen-flohre-531999251",
+    "pass": 3
+   },
+   {
+    "quote": "Ruwac Industriesauger GmbH Company Profile | Melle ...About Us - Ruwac Industrial Vacuum SystemsRuwac Industriesauger GmbH - Company Profile and News — Find company research, competitor information, contact details & financial data for Ruwac Industriesauger GmbH of Melle, Niedersachsen. Get the latest business insights from Dun & Bradstreet. American-Owned, Internationally Partnered, Globally Resp",
+    "url": "https://www.dnb.com/business-directory/company-profiles.ruwac_industriesauger_gmbh.9ab1c02103910eec4b28ac4def23d557.html",
+    "pass": 3
+   },
+   {
+    "quote": "About Us - Ruwac Industrial Vacuum Systems — American-Owned, Internationally Partnered, Globally Respected Ruwac USA is American owned and independently operated with all vacuums Made in America with American made parts. We are also the exclusive North American partner of Ruwac Industriesauger GmbH of Germany, a highly respected world leader in industrial vacuum systems.",
+    "url": "https://www.ruwac.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Ruwac Industriesauger GmbH sucht einen/eine Servicetechniker ... Jan 7, 2026 · JobNinja (@JobNinjaEU). 7 views. Ruwac Industriesauger GmbH sucht einen/eine Servicetechniker (m/w/d) - in #BuchholzInDerNordheide #jobs #JobsInBuchholzInDerNordheide ⬇",
+    "url": "https://x.com/JobNinjaEU/status/2008947290250117569",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "RUWAC Industriesauger GmbH - LinkedIn RUWAC Industriesauger GmbH | 1,436 followers on LinkedIn. RUWAC Industrial vacuums - WE VACUUM EVERYTHING | For dust, liquids and hazardous substances. We have the right industrial vacuum cleaners ...",
+    "url": "https://www.linkedin.com/company/ruwac-industriesauger",
+    "pass": 3
+   },
+   {
+    "quote": "Fabian Eibelshäuser – Ruwac Industriesauger - die Lösung für ...Thomas Runge – Geschäftsführer bei Ruwac Industriesauger GmbH ...#ruwac #longopac #vacuum | RUWAC Industriesauger GmbHSteffen Flohre – Leiter Produktion bei Ruwac Industriesauger ...Kay Fritzsche – Handelsvertreter bei Ruwac Industriesauger ...Beitrag von RUWAC Industriesauger GmbH - LinkedIn Deutschland Ruwac Industriesauger - die Lö",
+    "url": "https://de.linkedin.com/in/fabian-eibelshäuser-a1a079209",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Runge – Geschäftsführer bei Ruwac Industriesauger GmbH ...#ruwac #longopac #vacuum | RUWAC Industriesauger GmbHSteffen Flohre – Leiter Produktion bei Ruwac Industriesauger ...Kay Fritzsche – Handelsvertreter bei Ruwac Industriesauger ...Beitrag von RUWAC Industriesauger GmbH - LinkedIn Deutschland Geschäftsführer bei Ruwac Industriesauger GmbH · Berufserfahrung: Ruwac Industriesauger GmbH ·",
+    "url": "https://de.linkedin.com/in/thomas-runge-4489ab8a",
+    "pass": 3
+   },
+   {
+    "quote": "#ruwac #longopac #vacuum | RUWAC Industriesauger GmbH We really do vacuum EVERYTHING! #ruwac #longopac #vacuum",
+    "url": "https://www.linkedin.com/posts/ruwac-industriesauger_ruwac-longopac-vacuum-activity-6957302521925140480-k7mZ",
+    "pass": 3
+   },
+   {
+    "quote": "Thomas Runge – Geschäftsführer bei Ruwac Industriesauger GmbH ...Ruwac Industriesauger GmbHRuwac Industriesauger GmbH, Melle-Riemsloh | OpenRegisterRuwac Industriesauger GmbH | RegistercheckThomas Runge: Positions, Relations and Network - MarketScreenerRuwac Industriesauger GmbH Company Profile | Melle ... Geschäftsführer bei Ruwac Industriesauger GmbH · Berufserfahrung: Ruwac Industriesauger GmbH",
+    "url": "https://de.linkedin.com/in/thomas-runge-4489ab8a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Ruwac Industriesauger - FacebookRuwac Industriesauger GmbH - FacebookRuwac Industriesauger GmbH - Facebook\"Die 1976 gegründete Ruwac... - Ruwac Industriesauger | FacebookRuwac Industriesauger - FacebookRuwac Industriesauger - FacebookRUWAC auf der POWTECH... - RUWAC Industriesauger - Facebook Ruwac Industriesauger, Riemsloh, Niedersachsen, Germany. 560 likes · 12 talking about this · 52 were here.",
+    "url": "https://www.facebook.com/Ruwac.de/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Ruwac Industriesauger GmbH - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Ruwac-Industriesauger-GmbH-797542453770629/",
+    "pass": 3
+   },
+   {
+    "quote": "Ruwac Industriesauger GmbH - Facebook Ruwac Industriesauger GmbH",
+    "url": "https://www.facebook.com/Ruwac-Industriesauger-GmbH-113973548652746/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Die 1976 gegründete Ruwac... - Ruwac Industriesauger | Facebook Jan 25, 2018 · \"Die 1976 gegründete Ruwac Industriesauger GmbH in Riemsloh hat sich als Entwickler und Produzent von Spezialsaugern für jede Art von Anwendungen weltweit etabliert. Unter der Geschäftsführung von...",
+    "url": "https://www.facebook.com/Ruwac.de/posts/die-1976-gegründete-ruwac-industriesauger-gmbh-in-riemsloh-hat-sich-als-entwickl/964814757020144/",
+    "pass": 3
+   },
+   {
+    "quote": "RUWAC Industriesauger | Riemsloh - Facebook Nov 17, 2026 · RUWAC Industriesauger, Riemsloh. 660 followers · 2 talking about this · 51 were here. Die RUWAC Industriesauger GmbH zählt heute zu den Marktführern im Bereich der Absaugtechnik",
+    "url": "https://www.facebook.com/Ruwac.de/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ruwac.de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/industriesauger",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger/detail/r01",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger/detail/r24",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/mobile-industriesauger/detail/ds2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma/detail/r40",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma/detail/r41",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma/detail/r43",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/produkte/industriesauger-fuer-food-pharma/detail/r44",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/kontakt/ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.de/kontakt/anfrage",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ruwac.de/fileadmin/media_new/01_industries_and_applications/01_industries_and_applications/01_additive_manufacturing/mega-menu-am.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ruwac.de/fileadmin/media_new/05_company/02_manufacturing_in_riemsloh/fertigung_in_riemsloh.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ruwac.de/fileadmin/media_new/01_industries_and_applications/01_industries_and_applications/01_additive_manufacturing/mega-menu-am.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ruwac.de/fileadmin/media/referenzen/logos/Herding-Logo-DE-2022.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.ruwac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/ruwac-industriesauger-gmbh-196384.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.asia/cn/%E5%85%B3%E4%BA%8E%E9%B2%81%E7%93%A6%E5%85%8B",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.asia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/steffen-flohre-531999251",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.ruwac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.asia/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.ruwac_industriesauger_gmbh.9ab1c02103910eec4b28ac4def23d557.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.com/category/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ruwac.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/JobNinjaEU/status/2008947290250117569",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/ruwac-industriesauger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/fabian-eibelshäuser-a1a079209",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/thomas-runge-4489ab8a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/ruwac-industriesauger_ruwac-longopac-vacuum-activity-6957302521925140480-k7mZ",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ruwac.de/about/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ruwac-Industriesauger-GmbH-797542453770629/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ruwac-Industriesauger-GmbH-113973548652746/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ruwac.de/posts/die-1976-gegründete-ruwac-industriesauger-gmbh-in-riemsloh-hat-sich-als-entwickl/964814757020144/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/thomas-runge-4489ab8a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Ruwac.de/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Ruwac Industriesauger GmbH 日本 導入",
+   "results": [
+    "https://www.ruwac.de/",
+    "https://www.ruwac.com/",
+    "https://pdf.directindustry.com/ja/pdf/ruwac-industriesauger-gmbh-196384.html",
+    "https://www.ruwac.asia/cn/关于鲁瓦克",
+    "https://jp.linkedin.com/company/ruwac-industriesauger",
+    "https://www.ruwac.asia/",
+    "https://www.ruwac.de/en/industries/industry-general"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ruwac Industriesauger GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.ruwac.de/",
+    "https://www.ruwac.asia/",
+    "https://de.linkedin.com/in/steffen-flohre-531999251",
+    "https://www.ruwac.de/en/",
+    "https://www.ruwac.com/downloads/",
+    "https://www.ruwac.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ruwac Industriesauger GmbH Japan",
+   "results": [
+    "https://www.ruwac.de/",
+    "https://www.ruwac.com/",
+    "https://www.ruwac.asia/",
+    "https://www.dnb.com/business-directory/company-profiles.ruwac_industriesauger_gmbh.9ab1c02103910eec4b28ac4def23d557.html",
+    "https://www.ruwac.com/about-us/",
+    "https://www.bloomberg.com/profile/company/6308159Z:GR",
+    "https://www.ruwac.de/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ruwac Industriesauger GmbH manufacturing customer case study",
+   "results": [
+    "https://www.ruwac.com/category/case-studies/",
+    "https://www.ruwac.de/",
+    "https://www.ruwac.de/en/industries/industry-general",
+    "https://www.ruwac.com/",
+    "https://legacy.ruwac.de/anwendungsbeispiele/metallverarbeitung-2",
+    "https://legacy.ruwac.de/anwendungsbeispiele/druckerei",
+    "https://www.youtube.com/watch?v=ao8cqlorls8"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ruwac Industriesauger GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.mycompanyworks.com/reseller",
+    "https://partner.vw.com/partner",
+    "https://creators.riotgames.com/en-us"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ruwac Industriesauger GmbH founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Ruwac Industriesauger GmbH",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/mounting_p/n/n729c50630c3b",
+    "https://note.com/bold_python7608/n/na72dfe2e1491",
+    "https://note.com/shinsuke510/n/n383a2d993990"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Ruwac Industriesauger GmbH",
+   "results": [
+    "https://x.com/JobNinjaEU/status/2008947290250117569",
+    "https://x.com/Ruwac134597",
+    "https://x.com/AsiaRuwac",
+    "https://x.com/teddyriner/status/2128221860366291403",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/TexansPR/status/2128258165708050481",
+    "https://x.com/jcohenap/status/2127488579702288423"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Ruwac Industriesauger GmbH",
+   "results": [
+    "https://www.linkedin.com/company/ruwac-industriesauger",
+    "https://de.linkedin.com/in/fabian-eibelshäuser-a1a079209",
+    "https://de.linkedin.com/in/thomas-runge-4489ab8a",
+    "https://www.linkedin.com/posts/ruwac-industriesauger_ruwac-longopac-vacuum-activity-6957302521925140480-k7mZ",
+    "https://de.linkedin.com/in/steffen-flohre-531999251",
+    "https://de.linkedin.com/in/kay-fritzsche-1ba64213a",
+    "https://de.linkedin.com/posts/ruwac-industriesauger_menschen-bei-ruwac-unser-teamruwac-stellt-activity-7227593941976518656-za0y"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Ruwac Industriesauger GmbH",
+   "results": [
+    "https://www.facebook.com/Ruwac.de/about/",
+    "https://www.facebook.com/Ruwac-Industriesauger-GmbH-797542453770629/",
+    "https://www.facebook.com/Ruwac-Industriesauger-GmbH-113973548652746/",
+    "https://www.facebook.com/Ruwac.de/posts/die-1976-gegründete-ruwac-industriesauger-gmbh-in-riemsloh-hat-sich-als-entwickl/964814757020144/",
+    "https://www.facebook.com/Ruwac.de/videos/1141819126431807/",
+    "https://www.facebook.com/Ruwac.de/events/",
+    "https://www.facebook.com/Ruwac.de/posts/-ruwac-auf-der-powtech-technopharm-2026vom-29-september-bis-1-oktober-2026-ist-r/1744592553894361/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ruwac Industriesauger GmbH note 社長",
+   "results": [
+    "https://www.ruwac.de/impressum/",
+    "https://de.linkedin.com/in/thomas-runge-4489ab8a",
+    "https://www.ruwac.de/",
+    "https://openregister.de/company/DE-HRB-P3313-112",
+    "https://www.registercheck.de/companies/ruwac-industriesauger-gmbh",
+    "https://www.dnb.com/business-directory/company-profiles.ruwac_industriesauger_gmbh.9ab1c02103910eec4b28ac4def23d557.html",
+    "https://www.marketscreener.com/insider/THOMAS-RUNGE-A2NRDC/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Ruwac Industriesauger GmbH X 投稿",
+   "results": [
+    "https://www.ruwac.de/",
+    "https://www.ruwac.com/",
+    "https://www.facebook.com/Ruwac.de/",
+    "https://www.youtube.com/c/RuwacIndustriesauger",
+    "https://de.linkedin.com/company/ruwac-industriesauger",
+    "https://www.ruwac.de/en/",
+    "https://x.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式13頁／PDF・画像4件／外部26頁・検索12回）"
+ }
+}

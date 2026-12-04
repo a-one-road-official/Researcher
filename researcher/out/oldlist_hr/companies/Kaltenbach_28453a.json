@@ -1,0 +1,1048 @@
+{
+ "name": "Kaltenbach",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T19:44:48.171739+00:00",
+ "official_url": "https://www.kaltenbach.com/de/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "3 Caxton Park, Caxton Road, Bedford , Bedfordshire MK41 0TY , GB",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Stahlbearbeitung ohne Kompromisse",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Konstruiert für maximale Verfügbarkeit, effiziente Produktion und langfristige Leistung",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Eine Investition muss sich langfristig auszahlen. Deshalb setzt Kaltenbach auf bewährte Ingenieurskunst, zuverlässige Technologien für die Stahlbearbeitung und umfassenden Service. So unterstützen wir unsere Kunden dabei, ihre Produktivität zu steigern, Stillstandzeiten zu minimieren und ihre Fertigung zukunftssicher aufzustellen.",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ob Einzelmaschine oder vollautomatisierte Produktionslinie – unsere Lösungen stehen für hohe Leistungsfähigkeit, zuverlässige Prozesse und langfristige Wirtschaftlichkeit. Über die gesamte Lebensdauer Ihrer Anlage hinweg.",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Ihr Produkt",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Komplette Produktionslinien",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "– abgestimmt auf Ihre Fertigungsprozesse",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "für den professionellen Stahlbau und Stahlhandel",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Kostengünstiges Strahlsystem zum Reinigen von Profilen und Rohren",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Geeignet für einen Durchsatz von bis zu 7.500 Tonnen pro Jahr",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Kostengünstige Strahlanlage zum Reinigen von Platten, Profilen und Rohren",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Geeignet für einen Durchsatz von bis zu 20.000 Tonnen pro Jahr",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Höchste Ansprüche sicher erfüllen",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Vollautomatische Universal-Kreissäge für Profile, Massivmaterial und Rohre",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Geeignet für einen Durchsatz von bis zu 50.000 Tonnen pro Jahr und mehr",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "GIETART ECO Primer 1504",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Arbeitsbereich [mm]: 1.500 x 600 und Anzahl der Spritzpistolen: 4",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "zur intelligenten Produktion",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "intelligenten Produktionsumgebung.",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Gewinnen Sie mehr Transparenz, optimieren Sie Arbeitsabläufe und verbessern Sie jede Phase Ihres Produktionsprozesses mit der Automatisierung von Kaltenbach.",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Optimierter Produktionsfluss",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Echtzeit-Produktionseinsicht",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Richard Gawler, Managing Director, Barrett Central Processing",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "\"1974 haben wir unsere erste Kaltenbach-Maschine gekauft und waren 40 Jahre lang mehr als zufrieden mit dieser. Diese Lebensdauer spricht für die hohe Qualität der Produkte und den gut geschulten Service der Firma Kaltenbach. Daher sind wir uns sicher, dass uns auch die KDM 1015 und die KBS 1051 DG lange erhalten bleiben.\"",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Durch unsere Kaltenbach-Maschine konnten wir unsere Produktivität erhöhen. Das Gesamtpaket von Kaltenbach ist perfekt und absolut zuverlässig.\"",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Company Profile Movie",
+    "url": "https://www.mory.co.jp/english/product/cutting/05.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "2ndary - Private",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Apr 2, 2026",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of metal machines designed for the mechanical engineering industry. The company's products include band-sawing machines, circular sawing machines, coping machines, painting systems and among others, enabling engineering and construction industry to get a wide variety of machines under one roof.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "This information is available in the PitchBook Platform. To explore Kaltenbach‘s full profile, request access.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach’s primary industry is Machinery (B2B).",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Is Kaltenbach a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about PitchBook’s research process and data sources.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Source: PitchBook data plus approved external public sources.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Opt out of sale of personal data and targeted advertising",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Manage Consent Preferences",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "3 Caxton Park, Caxton Road, Bedford , Bedfordshire MK41 0TY , GB",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The KALTENBACH Group are one of the leading worldwide manufacturers of machinery for the processing of steel, aluminium and other non-ferrous metals.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The company has three European manufacturing plants and a global network of subsidiary service centres, partners and representatives.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach are dedicated to providing the very highest standards of customer focused Innovative Products, Services and After Sales Support.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach Ltd are proud sponsors of Steel For Life, a new industry wide approach to market development from the BCSA.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Watch our latest videos:",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build Your Brand Smarts Marketing Academy",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach has approximately",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Richard Gawler, Managing Director, Barrett Central Processing",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Kaltenbach realisiert hochautomatisierte Stahlbearbeitungslinie für Barrett Steel",
+    "url": "https://www.kaltenbach.com/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach has 500 total employees.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "What is Kaltenbach’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Kaltenbach is",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Kaltenbach",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Kaltenbach?",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Kaltenbach have?",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "KALTENBACH – 日本国内の交換部品 | YUSAKI",
+    "url": "https://www.yusaki.jp/Kaltenbach-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-7780",
+    "pass": 3
+   },
+   {
+    "quote": "日本 における Kaltenbach の公式販売代理店または販売者は誰ですか？",
+    "url": "https://www.yusaki.jp/Kaltenbach-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-7780",
+    "pass": 3
+   },
+   {
+    "quote": "私たちは Kaltenbach の公式販売代理店または販売者ではありませんが、信頼できるルートから製品を調達し、競争力のある価格でオリジナルの Kaltenbach 製品を提供しています",
+    "url": "https://www.yusaki.jp/Kaltenbach-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-7780",
+    "pass": 3
+   },
+   {
+    "quote": "日本 で Kaltenbach の製品を購入するにはどうすればよいですか？",
+    "url": "https://www.yusaki.jp/Kaltenbach-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-7780",
+    "pass": 3
+   },
+   {
+    "quote": "大阪府富田林市若松町東2丁目2番16号, 584-0023, OSAKA, 日本",
+    "url": "https://www.yusaki.jp/Kaltenbach-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-7780",
+    "pass": 3
+   },
+   {
+    "quote": "Angle cutting is easy because the table and knife rotate together.Maintenance is possible because the electrical specifications are Japanese domestic specifications.Because it is a semi-automatic cutting machine, cutting quality is stabilized.Supply bed / NC stopper device is also available as an option.",
+    "url": "https://www.mory.co.jp/english/product/cutting/05.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Kaltenbach | 日本 - yusaki.jp — 日本 で Kaltenbach の製品を購入するにはどうすればよいですか？ Kaltenbach の製品は ユサキ・オートメーション合同会社 で購入できます。 幅広い種類のオリジナル Kaltenbach 製品を取り揃え、お客様の産業ニーズにお応えします。",
+    "url": "https://www.yusaki.jp/Kaltenbach-製品販売_日本-7780",
+    "pass": 3
+   },
+   {
+    "quote": "KALTENBACHのすべてのカタログと技術パンフレット — KALTENBACHのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/kaltenbach-5482.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach. Powerful Solutions - Passionate People — \"We bought our first Kaltenbach machine in 1974 and in these 40 years have been very satisfied with it. This confirms the high quality of the products and the knowledgeable service from the company Kaltenbach.",
+    "url": "https://www.kaltenbach.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach - KKS 450 H | ユサキ・オートメーション合同会社 日本 — 日本 で Kaltenbach の KKS 450 H を購入するにはどこで買えばいいですか？ ユサキ・オートメーション合同会社 で Kaltenbach の KKS 450 H を購入できます。 私たちは 日本 全域のお客様に競争力のある価格と信頼できるサービスを提供しています。",
+    "url": "https://www.yusaki-japan.com/kks450h",
+    "pass": 3
+   },
+   {
+    "quote": "KKS 400 E Kaltenbach | 日本 - yusaki.jp — 日本 で Kaltenbach の KKS 400 E を購入するにはどこで買えばいいですか？ ユサキ・オートメーション合同会社 で Kaltenbach の KKS 400 E を購入できます。 私たちは 日本 全域のお客様に競争力のある価格と信頼できるサービスを提供しています。",
+    "url": "https://www.yusaki.jp/kks400e-製品販売_日本-Kaltenbach-0-7780",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach. Powerful Solutions - Passionate People — As technological leader in the field of steel processing systems, Kaltenbach excels in product quality, innovation and design. It is our passion to supply exceptionally reliable solutions against low costs of ownership, worldwide.",
+    "url": "https://www.kaltenbach.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach Worldwide | Locations & Global Network — Explore our competence centers, international locations and partner network and find your local Kaltenbach contact.",
+    "url": "https://www.kaltenbach.com/en/company/kaltenbach-worldwide/",
+    "pass": 3
+   },
+   {
+    "quote": "KALTENBACH Metal Saw｜MORY INDUSTRIES INC. — It is a stainless leading company in Japan which consumes 4,000 tons in the monthly production.",
+    "url": "https://www.mory.co.jp/english/product/cutting/05.html",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach | 日本 — Kaltenbach製品は日本にてユサキ・オートメーション合同会社が販売中。 正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。",
+    "url": "https://www.yusaki.jp/Kaltenbach-製品販売_日本-7780",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach | Steel Processing Equipment — Wherever steel is processed Kaltenbach stands for productivity and reliability. See our range of steel processing products key to your industry.",
+    "url": "https://kaltenbach.co.uk/",
+    "pass": 3
+   },
+   {
+    "quote": "Our References | Kaltenbach Customer Experiences — Across industries and around the world, Kaltenbach machines and systems are used every day to process steel and other metals. Explore a selection of customer experiences and references and discover how our technology performs in practice.",
+    "url": "https://www.kaltenbach.com/en/company/our-references/",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach. Powerful Solutions - Passionate People — \"We bought our first Kaltenbach machine in 1974 and in these 40 years have been very satisfied with it. This confirms the high quality of the products and the knowledgeable service from the company Kaltenbach. We are sure that the KDM 1015 and the KBS 1051 DG will remain with us for as long.\"",
+    "url": "https://www.kaltenbach.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The KALTENBACH Experience by the Customer Al Arabi Factory ... — Sep 1, 2015 · The KALTENBACH Experience by the Customer Al Arabi Factory for Steel Work KALTENBACH. Powerful Solutions - Passionate People",
+    "url": "https://www.youtube.com/watch?v=O_7Jhzt3s7Y",
+    "pass": 3
+   },
+   {
+    "quote": "The KALTENBACH Experience by the Customer Onyx Industries — Oct 10, 2018 · Watch this video and find out more about the quality of performance and robustness of KALTENBACH machines.",
+    "url": "https://www.youtube.com/watch?v=Y_8iPs_JFOc",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach - $24.2 M Revenue, Employees & Growth | Kona Equity — Kaltenbach, has an estimated annual revenue of $24.2 M, with approximately 504 employees, headquartered in L?rrach, Baden-Wuerttemberg, operating in the Machining manufacturer industry, founded in 1887.",
+    "url": "https://www.konaequity.com/company/kaltenbach-10401445499/",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach 2026 Company Profile: Valuation, Funding ...Kaltenbach Revenue, Funding & Valuation - prospeo.ioKaltenbach + - Overview, News & Similar companies | ZoomInfo.comKALTENBACH Information - RocketReachKaltenbach Stock Price, Funding, Valuation, Revenue ...Kaltenbach Solutions 2026 Company Profile: Valuation ... — Information on valuation, funding, acquisitions, investors, and executives for ",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach Revenue, Funding & Valuation - prospeo.io — The KALTENBACH Group are one of the leading worldwide manufacturers of machinery for the processing of steel, aluminium and other non-ferrous metals. The company has three European manufacturing plants and a global network of subsidiary service centres, partners and representatives.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach + - Overview, News & Similar companies | ZoomInfo.com — View Kaltenbach + (www.kaltenbach.com) location in Baden-Wuerttemberg, Germany , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/kaltenbach-co/344715492",
+    "pass": 3
+   },
+   {
+    "quote": "KALTENBACH Information - RocketReachKaltenbach Stock Price, Funding, Valuation, Revenue ...Kaltenbach Solutions 2026 Company Profile: Valuation ... — KALTENBACH is a Machinery Manufacturing, Industrial Machinery & Equipment, and Machinery (B2B) company located in Lörrach, Baden-Württemberg with $24.2 million in revenue and 244 employees. See Kaltenbach funding rounds, investors, investments, exits",
+    "url": "https://rocketreach.co/kaltenbach-profile_b5f3a581f42d3480",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturer of metal machines designed for the mechanical engineering industry.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturer of metal machines designed for the mechanical engineering industry. The company's products include band-sawing machines, circular sawing machines, coping machines, painting systems and among others, enabling engineering and construction industry to get a wide variety of machines under one roof.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The KALTENBACH Group are one of the leading worldwide manufacturers of machinery for the processing of steel, aluminium and other non-ferrous metals.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The company has three European manufacturing plants and a global network of subsidiary service centres, partners and representatives.",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Build Your Brand Smarts Marketing Academy",
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Kaltenbach lab (@kaltenbach_lab) / X Receiving the “Best Faculty” award for the 2023-24 academic year in the Department of Art and Design at the American University of Sharjah — here given by the Dean of CAAD, V. Pallathucheril. With almost 30 years of design teaching experience, good to have this work recognized. 69 Kaltenbach lab @kaltenbach_lab Apr 4, 2024 This May Dr. Christopher Mark Kaltenba",
+    "url": "https://x.com/kaltenbach_lab",
+    "pass": 3
+   },
+   {
+    "quote": "David Kaltenbach (@dkkaltenbach) / Posts / X Coming Summer 2026, Addicted to Surf is a cinematic journey through the soul of a sport that redefined a generation. Set against the high-voltage backdrop of the 1960s—a decade defined by political upheaval, the echoes of war, and the psychedelic birth of rock 'n' roll ...",
+    "url": "https://x.com/dkkaltenbach",
+    "pass": 3
+   },
+   {
+    "quote": "Shirley Kaltenbach (@sakaltenbach) / X Director of Communications, Select Sires,Inc.",
+    "url": "https://x.com/sakaltenbach",
+    "pass": 3
+   },
+   {
+    "quote": "CJ Kaltenbach (@TheSeigeDFS) / X Head of DFS/Senior Betting Analyst @MayhemSports_ CJ20 gets you 20% Off! ND Alum, Darts Fanatic, 2015 FACFC Champion, 16 time DFS Championship Finalist",
+    "url": "https://x.com/TheSeigeDFS",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach lab (@kaltenbach_lab) / X C.M. Kaltenbach will present his ongoing design research Mon, March 20 at the American University of Sharjah, UAE; speaking on his biomimicry design methodology which creates architectural infrastructure—terraria embedded in a modular structure—to mass-rear insects.",
+    "url": "https://x.com/kaltenbach_lab",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach (@lkaltenbach1) / X Kaltenbach @lkaltenbach1 Mar 3, 2022 Reporters / #Ukraine : Piergiorgio Giacovazzo, seul journaliste de la RAI resté à #Kiev, pour faire le point sur la situation actuelle dans la capitale",
+    "url": "https://x.com/lkaltenbach1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "KALTENBACH - LinkedIn KALTENBACH | 12,706 followers on LinkedIn. POWERFUL SOLUTIONS. PASSIONATE PEOPLE. | With over 135 years of experience and 120,000 machines delivered worldwide, KALTENBACH is one of the leading ...",
+    "url": "https://www.linkedin.com/company/kaltenbach",
+    "pass": 3
+   },
+   {
+    "quote": "KALTENBACH LIMITED | LinkedIn KALTENBACH LIMITED | 927 followers on LinkedIn. The KALTENBACH Group are one of the leading worldwide manufacturers of machinery for the processing of steel, aluminium and other non-ferrous metals. The company has three European manufacturing plants and a global network of subsidiary service centres, partners and representatives. Kaltenbach are dedicated to providing ",
+    "url": "https://in.linkedin.com/company/kaltenbach-limited",
+    "pass": 3
+   },
+   {
+    "quote": "KALTENBACH - LinkedIn KALTENBACH | 12,732 followers on LinkedIn. POWERFUL SOLUTIONS. PASSIONATE PEOPLE. | With over 135 years of experience and 120,000 machines delivered worldwide, KALTENBACH is one of the leading suppliers of reliable, high-quality steel processing and preservation systems. The portfolio includes machines for sawing, drilling, thermal cutting, blasting and painting steel. With 3",
+    "url": "https://uk.linkedin.com/company/kaltenbach",
+    "pass": 3
+   },
+   {
+    "quote": "Kaltenbach-Gruppe | LinkedIn Kaltenbach-Gruppe | 758 followers on LinkedIn. Freude auf allen Wegen. | Was uns anders macht? Wir sind immer in Ihrer Nähe. Die Kaltenbach-Gruppe, gegründet 1961 von Adolf Kaltenbach, ist heute ...",
+    "url": "https://www.linkedin.com/company/kaltenbach-gruppe",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Kaltenbach Open Air | Spital am Semmering - FacebookKALTENBACH OPEN AIR 2027 - 20th Anniversary - FacebookMgła @ KALTENBACH OPEN AIR 2027 -... - Kaltenbach ... - FacebookGebr. Kaltenbach GmbH & Co. KG | Dornstetten - FacebookDas Kaltenbach - Naturhotel - FacebookPaRtY-CaNnOn @ KALTENBACH OPEN AIR... - Kaltenbach ... - FacebookPaRtY-CaNnOn @ KALTENBACH OPEN AIR 2027 - Facebook Nov 27, 2026 · Kalten",
+    "url": "https://www.facebook.com/KaltenbachOpenAir/",
+    "pass": 3
+   },
+   {
+    "quote": "KALTENBACH OPEN AIR 2027 - 20th Anniversary - Facebook Sep 17, 2026 · Event in Spital Am Semmering, Austria by Kaltenbach Open Air on Thursday, August 19 2027 with 236 people interested and 110 people going.",
+    "url": "https://www.facebook.com/events/kaltenbachstraße-14-8684-spital-am-semmering-austria/kaltenbach-open-air-2027-20th-anniversary/5048670635352577/",
+    "pass": 3
+   },
+   {
+    "quote": "Mgła @ KALTENBACH OPEN AIR 2027 -... - Kaltenbach ... - Facebook 1 day ago · Mgła @ KALTENBACH OPEN AIR 2027 - 20th Anniversary Origin: Poland Foundation: 2000 Genre: Black Metal @Follower",
+    "url": "https://www.facebook.com/KaltenbachOpenAir/posts/mgła-kaltenbach-open-air-2027-20th-anniversaryorigin-poland-foundation-2000genre/1706670507480150/",
+    "pass": 3
+   },
+   {
+    "quote": "Gebr. Kaltenbach GmbH & Co. KG | Dornstetten - FacebookDas Kaltenbach - Naturhotel - FacebookPaRtY-CaNnOn @ KALTENBACH OPEN AIR... - Kaltenbach ... - FacebookPaRtY-CaNnOn @ KALTENBACH OPEN AIR 2027 - Facebook Nov 19, 2026 · Gebr. Kaltenbach GmbH & Co. KG, Dornstetten. 2,181 followers · 34 talking about this · 126 were here. Gebr. Kaltenbach GmbH & Co.KG - ihr zuverlässiger und leistungsstarker Par",
+    "url": "https://www.facebook.com/GebrKaltenbach/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kaltenbach.com/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.kaltenbach.com/media/d2u_business_partners/20260803_partner-assfalg.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kaltenbach.com/media/d2u_business_partners/cnc-vorba.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kaltenbach.com/media/d2u_business_partners/combilift.webp",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.kaltenbach.com/media/d2u_business_partners/demmeler.webp",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.yusaki.jp/Kaltenbach-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-7780",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/kaltenbach-5482.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/kks450h",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mory.co.jp/english/product/cutting/05.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki.jp/Kaltenbach-%E8%A3%BD%E5%93%81%E8%B2%A9%E5%A3%B2_%E6%97%A5%E6%9C%AC-7780",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=O_7Jhzt3s7Y",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Y_8iPs_JFOc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.konaequity.com/company/kaltenbach-10401445499/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/222207-58",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/kaltenbach-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/kaltenbach-co/344715492",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kaltenbach_lab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dkkaltenbach",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sakaltenbach",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TheSeigeDFS",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kaltenbach",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/kaltenbach-limited",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/kaltenbach",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/kaltenbach-gruppe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KaltenbachOpenAir/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/events/kaltenbachstraße-14-8684-spital-am-semmering-austria/kaltenbach-open-air-2027-20th-anniversary/5048670635352577/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KaltenbachOpenAir/posts/mgła-kaltenbach-open-air-2027-20th-anniversaryorigin-poland-foundation-2000genre/1706670507480150/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GebrKaltenbach/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kaltenbach_lab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/lkaltenbach1",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kaltenbach 日本 導入",
+   "results": [
+    "https://www.yusaki.jp/Kaltenbach-製品販売_日本-7780",
+    "https://pdf.directindustry.com/ja/pdf/kaltenbach-5482.html",
+    "https://www.kaltenbach.com/",
+    "https://www.yusaki-japan.com/kks450h",
+    "https://www.yusaki.jp/kks400e-製品販売_日本-Kaltenbach-0-7780",
+    "https://www.webcartop.jp/2026/11/1892407/",
+    "https://car.watch.impress.co.jp/docs/news/2157829.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kaltenbach 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://eikaiwa.dmm.com/uknow/questions/65573/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://note.com/yamamoto_ec/n/nfa7d11908a21",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kaltenbach Japan",
+   "results": [
+    "https://www.kaltenbach.com/",
+    "https://www.kaltenbach.com/en/company/kaltenbach-worldwide/",
+    "https://www.mory.co.jp/english/product/cutting/05.html",
+    "https://www.yusaki.jp/Kaltenbach-製品販売_日本-7780",
+    "https://kaltenbach.co.uk/",
+    "https://pdf.directindustry.com/ja/pdf/kaltenbach-5482.html",
+    "https://kabkin.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kaltenbach manufacturing customer case study",
+   "results": [
+    "https://www.kaltenbach.com/en/company/our-references/",
+    "https://www.kaltenbach.com/",
+    "https://www.youtube.com/watch?v=O_7Jhzt3s7Y",
+    "https://www.youtube.com/watch?v=Y_8iPs_JFOc",
+    "https://kaltenbach.co.uk/",
+    "https://www.linkedin.com/posts/kaltenbach_customer-success-stories-activity-6083200723359657984-USK0",
+    "https://www.yumpu.com/en/document/view/22710248/customer-magazine-2-2010-pdf-hans-kaltenbach-"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kaltenbach white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.verkada.com/partners/",
+    "https://www.nutanix.com/partners/resellers",
+    "https://www.cohesity.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kaltenbach founded funding employees revenue",
+   "results": [
+    "https://www.konaequity.com/company/kaltenbach-10401445499/",
+    "https://pitchbook.com/profiles/company/222207-58",
+    "https://prospeo.io/c/kaltenbach-revenue",
+    "https://www.zoominfo.com/c/kaltenbach-co/344715492",
+    "https://rocketreach.co/kaltenbach-profile_b5f3a581f42d3480",
+    "https://www.cbinsights.com/company/kaltenbach/financials",
+    "https://pitchbook.com/profiles/company/510881-50"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Kaltenbach",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kaltenbach",
+   "results": [
+    "https://x.com/kaltenbach_lab",
+    "https://x.com/dkkaltenbach",
+    "https://x.com/sakaltenbach",
+    "https://x.com/TheSeigeDFS",
+    "https://x.com/M_Kaltenbach",
+    "https://x.com/FrauKaltenbach",
+    "https://x.com/kaltenbachme"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Kaltenbach",
+   "results": [
+    "https://www.linkedin.com/company/kaltenbach",
+    "https://in.linkedin.com/company/kaltenbach-limited",
+    "https://uk.linkedin.com/company/kaltenbach",
+    "https://www.linkedin.com/company/kaltenbach-gruppe",
+    "https://fr.linkedin.com/company/kaltenbach",
+    "https://nl.linkedin.com/company/kaltenbach",
+    "https://ch.linkedin.com/company/kaltenbach"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Kaltenbach",
+   "results": [
+    "https://www.facebook.com/KaltenbachOpenAir/",
+    "https://www.facebook.com/events/kaltenbachstraße-14-8684-spital-am-semmering-austria/kaltenbach-open-air-2027-20th-anniversary/5048670635352577/",
+    "https://www.facebook.com/KaltenbachOpenAir/posts/mgła-kaltenbach-open-air-2027-20th-anniversaryorigin-poland-foundation-2000genre/1706670507480150/",
+    "https://www.facebook.com/GebrKaltenbach/",
+    "https://www.facebook.com/daskaltenbach/",
+    "https://www.facebook.com/KaltenbachOpenAir/posts/party-cannon-kaltenbach-open-air-2027-20th-anniversaryorigin-scotland-foundation/1707726320707902/",
+    "https://www.facebook.com/KaltenbachOpenAir/photos/party-cannon-kaltenbach-open-air-2027-20th-anniversaryorigin-scotland-foundation/1707724924041375/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kaltenbach note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/",
+    "https://diamond.jp/articles/-/388572",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Kaltenbach X 投稿",
+   "results": [
+    "https://x.com/kaltenbach_lab",
+    "https://x.com/lkaltenbach1",
+    "https://www.kaltenbach.com/",
+    "https://www.instagram.com/kaltenbachlab/",
+    "https://alexkaltenbach.github.io/",
+    "https://edgarkaltenbach.com/",
+    "https://shadoban.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部33頁・検索12回）"
+ }
+}

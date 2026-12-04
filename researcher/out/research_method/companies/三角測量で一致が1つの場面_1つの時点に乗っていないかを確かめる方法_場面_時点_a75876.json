@@ -8,389 +8,99 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-02T14:49:59.685093+00:00",
+ "researched_at": "2026-12-04T19:09:10.619320+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "Mixed Methods Research",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Triangulation in Research: Definition, Types, Examples, and Steps",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Triangulation in research is the deliberate use of multiple data sources, methods, investigators, or theoretical perspectives to examine the same phenomenon. Researchers compare the resulting evidence to identify convergence, complementarity, and divergence. Done well, triangulation strengthens the credibility and depth of a study, but it does not automatically prove that its conclusions are true.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Every research method offers only a partial view of a problem. Interviews can reveal how people interpret an experience, but participants may not accurately describe what they do. Observations can document behaviour, but they may not explain participants’ motivations. Surveys can identify patterns across a large sample, but they may remove important context.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How triangulation differs from mixed methods.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How to plan, analyse, integrate, and report triangulated",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Triangulation means investigating the same phenomenon through multiple sources, methods, researchers, or theories.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ", and methodological triangulation.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Triangulation does not require exactly three methods.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Using several methods does not count as triangulation unless their findings are deliberately compared or integrated.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "is associated particularly with Denzin’s classification of four forms: data, investigator, theory, and methodological triangulation (Denzin, 1978). It is widely used in qualitative research, mixed-methods studies, case studies, programme evaluation, education, healthcare, social",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "The metaphor should not be interpreted too literally. Researchers do not need exactly three methods or sources. Two well-chosen perspectives may be sufficient, while a complex project may use four or more.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "When methodologically different sources point towards a similar conclusion, confidence in the interpretation may increase. For example, falling attendance records, student interviews, and classroom observations may all indicate reduced engagement.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Different methods often answer different parts of a question. A survey may show how common a problem is, while interviews explain why it occurs. The findings are not duplicates; they complement one another.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "A contradiction is not automatically a methodological failure. It may expose an important subgroup, contextual difference, measurement problem, power relationship, or change over time.",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Denzin’s framework identifies four principal forms of triangulation (Denzin, 1978).",
-    "url": "https://researchmethod.net/triangulation/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Situationship: How to Cope When Commitment is Unclear",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Triangulation is often described through three roles from Stephen Karpman’s “drama triangle”: the victim, the rescuer and the persecutor (Karpman, 1968).",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Bowen argued that two-person relationships are unstable under stress. A pair alone has no built-in way to dilute the tension between them. The process unfolds in three steps:",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Family members learn to notice when they have been drawn into someone else’s conflict. Then they step back. They encourage direct communication between the two people who hold the disagreement, so the third position can be vacated.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Take a step back, evaluate, and assess all of the facts.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The most robust way of dealing with these situations is to take a step back, assess what is occurring, and act accordingly.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "They can help you learn more about your relationships involving triangulation and how to navigate them safely.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "日本では明治時代から、全国の三角点の位置を決める方法として使われ、地形図整備の骨格になりました",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "各ステップを順に実施することで、直接測れない地点の座標を高精度に求めます",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この手順を隣接する三角形に繰り返し適用した測量網を「三角網（さんかくもう）」と呼びます",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "この手順を繰り返すことで、基線から連鎖的に多数の点の座標を導き出すことができます",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "スネルは1617年に隣接する三角形を連続してネットワーク状に配置する手法を考案し、現代の三角測量の原型を生み出しました",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "GNSS測量はネットワーク型RTK方式の普及により、単独の受信機だけで短時間に世界測地系の座標値を取得できるようになりました",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "国土地理院が整備した三角点網はこの手法で構築されており、地形図の作成や土地の境界確定、大型構造物の施工測量など幅広い用途の基準として活用されています",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "丁張り測量とは｜種類・かけ方・計算方法をわかりやすく解説",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "丁張りの種類や基準点と水準測量によるかけ方、高さと勾配の計算方法、GNSS測設による省力化を紹介します",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "BIMのメリット・デメリットとは？CADとの違いや手順を解説",
-    "url": "https://construction-dx.com/ict/triangulation",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Triangulation in Research: Types, Purpose, and How to Apply It",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Triangulation means deliberately comparing multiple data sources, investigators, theories, or methods on the same question. Covers Denzin’s four types, how it differs from mixed-methods research, and how to apply and report it.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "more than one method or technique used to investigate the same question.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Simply collecting a lot of data, or using several methods without ever comparing what they show, is not triangulation. The defining move is the deliberate cross-comparison: looking at where independent sources agree, where they diverge, and treating both outcomes as informative rather than only counting agreement as a success.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The standard typology comes from sociologist Norman Denzin, who identified four basic forms in his early methodological writing on the topic:",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "4. Methodological Triangulation",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Methodological triangulation uses more than one method to investigate the same question, and is the type most often meant when people use “triangulation” as shorthand. Denzin further divided it into two sub-types:",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Within-method triangulation",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": ": using multiple techniques from the same broad methodological tradition (e.g., two different qualitative techniques, such as interviews and focus groups, or two different quantitative instruments measuring the same construct).",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Between-method (or across-method) triangulation",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Between-method triangulation is where the overlap with mixed-methods research is closest, and where the two terms are most often confused — see the next section.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Triangulation vs. Mixed-Methods Research",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "mixed-methods research",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mixed-methods research",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "is a broader validity/credibility strategy that can involve data, investigators, theories, or methods, and does not require mixing qualitative and quantitative data at all. A purely qualitative study can triangulate by using multiple coders (investigator triangulation) or multiple qualitative techniques (within-method triangulation) without ever collecting quantitative data.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of research findings. It involves using multiple data sources, methods, theories, or investigators to validate findings and to minimize potential biases.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Triangulation uses several data sources, researchers, theories or methods to check a finding from more than one angle (Denzin, 1978).",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Data, investigator, theory and method triangulation each corroborate a finding from a different direction.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "What is Method Triangulation?",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "approaches the same data through more than one theoretical framework.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "combines different methods to study one topic.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Method Triangulation:",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Method triangulation, also called methodological triangulation, combines different methods to explore the same topic. Researchers can pair",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "qualitative and quantitative methods",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "It starts with the research design, where researchers purposefully select a diverse range of data sources, methods, and theories relevant to the research question.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "When reporting, researchers should describe their triangulation strategies clearly. They should name the types of data sources, methods, and theories involved. They should also explain how the data from different sources were compared and contrasted.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Connect the rationale to the research question and the chosen methodology.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Specify the specific types of triangulation used in the study, such as data triangulation, investigator triangulation, theory triangulation, or method triangulation.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "For each type, provide a detailed description of the sources, methods, theories, or investigators involved.",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "mixed methods approaches",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "Triangulation in Research: Types, Examples & Use",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is triangulation?",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Triangulation is a research strategy that uses multiple methods, data sources, investigators, or theories to study the same phenomenon, with the goal of enhancing the credibility and comprehensiveness of the findings.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Fall rates before and after the program across 15 facilities (data triangulation across sites) show a 23% reduction. One line alone leaves a lot of room.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Triangulation studies one phenomenon with more than one data source, method, investigator or theory, so that the weaknesses of one approach are offset by another. Agreement raises confidence but does not prove a finding, and disagreement is something to explain, not to hide.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Why triangulation matters",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "When they diverge, the differences themselves are informative, pointing to aspects of the phenomenon that require further exploration or to methodological factors that influence results. Triangulation is central to establishing trustworthiness in qualitative research and to strengthening the validity of mixed methods studies.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How triangulation works",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "When to use triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Use triangulation when studying complex phenomena that cannot be fully captured by a single method, when the validity of findings is critical for policy or practice decisions, when seeking to enhance the trustworthiness of qualitative research, or when different stakeholders may have different perspectives on the same issue.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Common mistakes with triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Another error is using triangulation superficially, collecting data through multiple methods but analyzing them separately without genuine integration or comparison.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Researchers sometimes confuse triangulation with mixed methods research; triangulation is one possible purpose of mixed methods, but not all mixed methods studies employ triangulation.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Triangulation in Research: 4 Types & Examples — CASRAI",
     "url": "https://casrai.org/guides/triangulation-in-research",
@@ -856,7 +566,501 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "手順・やり方": [
+   {
+    "quote": "Triangulation is a research strategy that uses multiple methods, data sources, investigators, or theories to study the same phenomenon, with the goal of enhancing the credibility and comprehensiveness of the findings.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Triangulation studies one phenomenon with more than one data source, method, investigator or theory, so that the weaknesses of one approach are offset by another. Agreement raises confidence but does not prove a finding, and disagreement is something to explain, not to hide.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "When they diverge, the differences themselves are informative, pointing to aspects of the phenomenon that require further exploration or to methodological factors that influence results. Triangulation is central to establishing trustworthiness in qualitative research and to strengthening the validity of mixed methods studies.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Every research method has inherent strengths and limitations.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Use triangulation when studying complex phenomena that cannot be fully captured by a single method, when the validity of findings is critical for policy or practice decisions, when seeking to enhance the trustworthiness of qualitative research, or when different stakeholders may have different perspectives on the same issue.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Another error is using triangulation superficially, collecting data through multiple methods but analyzing them separately without genuine integration or comparison.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Researchers sometimes confuse triangulation with mixed methods research; triangulation is one possible purpose of mixed methods, but not all mixed methods studies employ triangulation.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Ignoring divergent findings across methods, rather than exploring and explaining them, wastes one of triangulation's most valuable contributions.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Finally, adding methods purely to claim triangulation, without a clear rationale for how each method contributes to understanding the phenomenon, adds complexity without analytic value.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Methodological triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Creswell JW, Plano Clark VL. Designing and Conducting Mixed Methods Research. 4th ed. SAGE Publications, 2025.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Denzin NK. The Research Act: A Theoretical Introduction to Sociological Methods. 2nd ed. New York: McGraw-Hill; 1978.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Greene JC, Caracelli VJ, Graham WF. Toward a conceptual framework for mixed-method evaluation designs. Educational Evaluation and Policy Analysis. 1989;11(3):255-274.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mixed Methods & Thematic Analysis",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mixed Methods Research",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Triangulation in Research: Definition, Types, Examples, and Steps",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Triangulation in research is the deliberate use of multiple data sources, methods, investigators, or theoretical perspectives to examine the same phenomenon. Researchers compare the resulting evidence to identify convergence, complementarity, and divergence. Done well, triangulation strengthens the credibility and depth of a study, but it does not automatically prove that its conclusions are true.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Every research method offers only a partial view of a problem. Interviews can reveal how people interpret an experience, but participants may not accurately describe what they do. Observations can document behaviour, but they may not explain participants’ motivations. Surveys can identify patterns across a large sample, but they may remove important context.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How triangulation differs from mixed methods.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How to plan, analyse, integrate, and report triangulated",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Triangulation means investigating the same phenomenon through multiple sources, methods, researchers, or theories.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ", and methodological triangulation.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Triangulation does not require exactly three methods.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Using several methods does not count as triangulation unless their findings are deliberately compared or integrated.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "is associated particularly with Denzin’s classification of four forms: data, investigator, theory, and methodological triangulation (Denzin, 1978). It is widely used in qualitative research, mixed-methods studies, case studies, programme evaluation, education, healthcare, social",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "The metaphor should not be interpreted too literally. Researchers do not need exactly three methods or sources. Two well-chosen perspectives may be sufficient, while a complex project may use four or more.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "When methodologically different sources point towards a similar conclusion, confidence in the interpretation may increase. For example, falling attendance records, student interviews, and classroom observations may all indicate reduced engagement.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Different methods often answer different parts of a question. A survey may show how common a problem is, while interviews explain why it occurs. The findings are not duplicates; they complement one another.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "A contradiction is not automatically a methodological failure. It may expose an important subgroup, contextual difference, measurement problem, power relationship, or change over time.",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Denzin’s framework identifies four principal forms of triangulation (Denzin, 1978).",
+    "url": "https://researchmethod.net/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Situationship: How to Cope When Commitment is Unclear",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Triangulation is often described through three roles from Stephen Karpman’s “drama triangle”: the victim, the rescuer and the persecutor (Karpman, 1968).",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Bowen argued that two-person relationships are unstable under stress. A pair alone has no built-in way to dilute the tension between them. The process unfolds in three steps:",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Family members learn to notice when they have been drawn into someone else’s conflict. Then they step back. They encourage direct communication between the two people who hold the disagreement, so the third position can be vacated.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Take a step back, evaluate, and assess all of the facts.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The most robust way of dealing with these situations is to take a step back, assess what is occurring, and act accordingly.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "They can help you learn more about your relationships involving triangulation and how to navigate them safely.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-psychology.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "日本では明治時代から、全国の三角点の位置を決める方法として使われ、地形図整備の骨格になりました",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "各ステップを順に実施することで、直接測れない地点の座標を高精度に求めます",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この手順を隣接する三角形に繰り返し適用した測量網を「三角網（さんかくもう）」と呼びます",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "この手順を繰り返すことで、基線から連鎖的に多数の点の座標を導き出すことができます",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "スネルは1617年に隣接する三角形を連続してネットワーク状に配置する手法を考案し、現代の三角測量の原型を生み出しました",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "GNSS測量はネットワーク型RTK方式の普及により、単独の受信機だけで短時間に世界測地系の座標値を取得できるようになりました",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "国土地理院が整備した三角点網はこの手法で構築されており、地形図の作成や土地の境界確定、大型構造物の施工測量など幅広い用途の基準として活用されています",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "丁張り測量とは｜種類・かけ方・計算方法をわかりやすく解説",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "丁張りの種類や基準点と水準測量によるかけ方、高さと勾配の計算方法、GNSS測設による省力化を紹介します",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "BIMのメリット・デメリットとは？CADとの違いや手順を解説",
+    "url": "https://construction-dx.com/ict/triangulation",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Triangulation in Research: Types, Purpose, and How to Apply It",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Triangulation means deliberately comparing multiple data sources, investigators, theories, or methods on the same question. Covers Denzin’s four types, how it differs from mixed-methods research, and how to apply and report it.",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "more than one method or technique used to investigate the same question.",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Simply collecting a lot of data, or using several methods without ever comparing what they show, is not triangulation. The defining move is the deliberate cross-comparison: looking at where independent sources agree, where they diverge, and treating both outcomes as informative rather than only counting agreement as a success.",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The standard typology comes from sociologist Norman Denzin, who identified four basic forms in his early methodological writing on the topic:",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "4. Methodological Triangulation",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Methodological triangulation uses more than one method to investigate the same question, and is the type most often meant when people use “triangulation” as shorthand. Denzin further divided it into two sub-types:",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Within-method triangulation",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": ": using multiple techniques from the same broad methodological tradition (e.g., two different qualitative techniques, such as interviews and focus groups, or two different quantitative instruments measuring the same construct).",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Between-method (or across-method) triangulation",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Between-method triangulation is where the overlap with mixed-methods research is closest, and where the two terms are most often confused — see the next section.",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Triangulation vs. Mixed-Methods Research",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "mixed-methods research",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mixed-methods research",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "is a broader validity/credibility strategy that can involve data, investigators, theories, or methods, and does not require mixing qualitative and quantitative data at all. A purely qualitative study can triangulate by using multiple coders (investigator triangulation) or multiple qualitative techniques (within-method triangulation) without ever collecting quantitative data.",
+    "url": "https://casrai.org/guides/triangulation-in-research",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of research findings. It involves using multiple data sources, methods, theories, or investigators to validate findings and to minimize potential biases.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Triangulation uses several data sources, researchers, theories or methods to check a finding from more than one angle (Denzin, 1978).",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Data, investigator, theory and method triangulation each corroborate a finding from a different direction.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "What is Method Triangulation?",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "approaches the same data through more than one theoretical framework.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "combines different methods to study one topic.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Method Triangulation:",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Method triangulation, also called methodological triangulation, combines different methods to explore the same topic. Researchers can pair",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "qualitative and quantitative methods",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "It starts with the research design, where researchers purposefully select a diverse range of data sources, methods, and theories relevant to the research question.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "When reporting, researchers should describe their triangulation strategies clearly. They should name the types of data sources, methods, and theories involved. They should also explain how the data from different sources were compared and contrasted.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Connect the rationale to the research question and the chosen methodology.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Specify the specific types of triangulation used in the study, such as data triangulation, investigator triangulation, theory triangulation, or method triangulation.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "For each type, provide a detailed description of the sources, methods, theories, or investigators involved.",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "mixed methods approaches",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "失敗・落とし穴": [
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Common mistakes with triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": ", 2016) define triangulation as strengthening causal inferences by integrating results from several different approaches, where each approach has different (and assumed to be largely unrelated) key sources of potential bias. They set out five minimum criteria for a study that claims it (",
     "url": "https://casrai.org/guides/triangulation-in-research",
@@ -1105,6 +1309,18 @@
    }
   ],
   "実例": [
+   {
+    "quote": "Triangulation in Research: Types, Examples & Use",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "For example, a study of patient safety might combine incident reports, patient surveys, and observational field notes.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Triangulation in Research: 4 Types & Examples — CASRAI",
     "url": "https://casrai.org/guides/triangulation-in-research",
@@ -1369,62 +1585,32 @@
  "checked": {
   "pass3": [
    {
+    "url": "https://note.com/seghiaki/n/n65aa2039cd66",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ivos10iwa/n/neabbce64715c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/mhamadajp/n/n0d5644dfc5ab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/akiyama924/n/n1f02b54610d4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/koitomo_blog/n/n6d03c3aa91f3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/masakadokawata/n/n13ee5e649f7c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/anon_press/n/n0fede8d38451",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/zattaman0011/n/nc0f71857e799",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/psycho_/n/ne4caa4dfa535",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/jack4manastalk/n/naad03fea566e",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://note.com/_nanazen/n/n76b11e3398d8",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/hito_lab_pt/n/n4ecd82858019",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/witty_mango107/n/na39978bdd66e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/logic_magic/n/nf5651ba8baea",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/bjjnote/n/n6001032d70f3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tsakamo625/n/n4bf449d399ec?magazine_key=m29b3f3ba644c",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/wise_serval1798/n/n0a528c077855",
     "status": "ok",
     "method": "http"
    },
@@ -1434,17 +1620,42 @@
     "method": "pdf"
    },
    {
+    "url": "https://note.com/hito_lab_pt/n/n4ecd82858019",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reddit.com/r/explainlikeimfive/comments/1n09rjm/eli5_how_do_you_do_radio_triangulation_assuming/?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/hidetoshi_h_/n/nc18eaa9c476e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
     "url": "https://www.ndl.go.jp/math/s1/c7.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mogist.kkc.co.jp/word/27f7e681-5077-4138-a1d5-ad0ef85ab640.html",
+    "url": "https://digital-construction.jp/column/1325",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://digital-construction.jp/column/1325",
+    "url": "https://mogist.kkc.co.jp/word/27f7e681-5077-4138-a1d5-ad0ef85ab640.html",
     "status": "ok",
     "method": "http"
    },
@@ -1469,27 +1680,42 @@
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
+    "url": "https://zh.wikipedia.org/zh-hans/%E4%B8%89%E8%A7%92%E5%BD%A2",
     "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
+    "url": "https://zh.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E5%BD%A2",
     "status": "http_429",
     "method": "http"
    },
    {
-    "url": "https://naughty1029.hatenablog.com/entry/2025/02/02/143047",
+    "url": "https://en.wikipedia.org/wiki/Triangle",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://home.hiroshima-u.ac.jp/sakuno/Jugyo/sokuryo/sankaku6-7.pdf",
+    "url": "https://df.qq.com/main.shtml",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://zhuanlan.zhihu.com/p/408336586",
+    "status": "robots_disallowed",
+    "method": ""
    },
    {
     "url": "https://casrai.org/guides/triangulation-in-research",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://methods.sagepub.com/ency/edvol/the-sage-encyclopedia-of-communication-research-methods/chpt/triangulation#_",
     "status": "ok",
     "method": "http"
    },
@@ -1499,23 +1725,13 @@
     "method": "http"
    },
    {
-    "url": "https://pubmed.ncbi.nlm.nih.gov/23316537/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.scribbr.com/methodology/triangulation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://openpub.libraries.rutgers.edu/qualgo2/chapter/28/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.indeed.com/career-advice/career-development/triangulation-in-research",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.greatquestion.com/glossary/triangulation",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -1524,39 +1740,42 @@
   {
    "query": "三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方） site:note.com",
    "results": [
+    "https://note.com/seghiaki/n/n65aa2039cd66",
+    "https://note.com/ivos10iwa/n/neabbce64715c",
+    "https://note.com/mhamadajp/n/n0d5644dfc5ab",
+    "https://note.com/akiyama924/n/n1f02b54610d4",
+    "https://note.com/koitomo_blog/n/n6d03c3aa91f3",
     "https://note.com/masakadokawata/n/n13ee5e649f7c",
-    "https://note.com/anon_press/n/n0fede8d38451",
     "https://note.com/zattaman0011/n/nc0f71857e799",
-    "https://note.com/psycho_/n/ne4caa4dfa535",
-    "https://note.com/jack4manastalk/n/naad03fea566e",
-    "https://note.com/_nanazen/n/n76b11e3398d8",
-    "https://note.com/hys2go/n/na3996a3e127a",
-    "https://note.com/betsubun/magazines",
     "https://note.com/hana_pothos187/n/na5ccf24eea7d",
-    "https://note.com/ego_station/n/nf3a2411b4a6e"
+    "https://note.com/anon_press/n/n0fede8d38451",
+    "https://note.com/psycho_/n/ne4caa4dfa535"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   },
   {
    "query": "三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方） note",
    "results": [
+    "https://www.gsi.go.jp/common/000233835.pdf",
+    "https://www.youtube.com/watch?v=aqc9EWFyRQQ",
     "https://note.com/hito_lab_pt/n/n4ecd82858019",
-    "https://note.com/witty_mango107/n/na39978bdd66e",
-    "https://note.com/logic_magic/n/nf5651ba8baea",
-    "https://note.com/bjjnote/n/n6001032d70f3",
-    "https://note.com/tsakamo625/n/n4bf449d399ec?magazine_key=m29b3f3ba644c",
-    "https://note.com/wise_serval1798/n/n0a528c077855",
-    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/d53daf45-4c13-493c-bc87-0ebe166da24e/download",
-    "https://www.mext.go.jp/content/20211102-mxt_kyoiku02-100002607_04.pdf"
+    "https://www.reddit.com/r/explainlikeimfive/comments/1n09rjm/eli5_how_do_you_do_radio_triangulation_assuming/?tl=ja",
+    "https://note.com/hidetoshi_h_/n/nc18eaa9c476e",
+    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
+    "https://dessinlaboratory.com/knack/triangulation.html",
+    "https://digital-construction.jp/column/1325",
+    "https://zh.wikipedia.org/zh-hans/三角形"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 19
   },
   {
    "query": "三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方） やり方",
@@ -1564,19 +1783,19 @@
     "https://www.gsi.go.jp/common/000233835.pdf",
     "https://www.youtube.com/watch?v=aqc9EWFyRQQ",
     "https://www.ndl.go.jp/math/s1/c7.html",
-    "https://mogist.kkc.co.jp/word/27f7e681-5077-4138-a1d5-ad0ef85ab640.html",
     "https://digital-construction.jp/column/1325",
+    "https://mogist.kkc.co.jp/word/27f7e681-5077-4138-a1d5-ad0ef85ab640.html",
     "https://dessinlaboratory.com/knack/triangulation.html",
-    "https://www.jsme.or.jp/jsme-medwiki/doku.php?id=14:1004732",
     "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
-    "https://www.reddit.com/r/explainlikeimfive/comments/2b28bc/eli5_how_does_triangulation_work_in_finding_out/?tl=ja",
-    "https://ja.wikipedia.org/wiki/三角測量"
+    "https://www.jsme.or.jp/jsme-medwiki/doku.php?id=14:1004732",
+    "https://www.kurabo.co.jp/el/room/3d/page1.html",
+    "https://zh.wikipedia.org/zh-hans/三角形"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 19
   },
   {
    "query": "三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方） 事例",
@@ -1586,274 +1805,403 @@
     "https://digital-construction.jp/column/1325",
     "https://www.ndl.go.jp/math/s1/c7.html",
     "https://www.kurabo.co.jp/el/room/3d/page1.html",
-    "https://dessinlaboratory.com/knack/triangulation.html",
-    "https://www.softbank.jp/sbnews/entry/20200902_01",
-    "https://www.jsme.or.jp/jsme-medwiki/doku.php?id=14:1004732",
     "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
-    "https://ja.wikipedia.org/wiki/三角測量"
+    "https://dessinlaboratory.com/knack/triangulation.html",
+    "https://www.jsme.or.jp/jsme-medwiki/doku.php?id=14:1004732",
+    "https://www.softbank.jp/sbnews/entry/20200902_01",
+    "https://zh.wikipedia.org/zh-hans/三角形"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 19
   },
   {
    "query": "triangulation across settings and time points shared bias false corroboration reporting triangulation strategy",
    "results": [
     "https://casrai.org/guides/triangulation-in-research",
+    "https://paperguide.ai/research-glossary/triangulation/",
+    "https://methods.sagepub.com/ency/edvol/the-sage-encyclopedia-of-communication-research-methods/chpt/triangulation",
     "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "https://pubmed.ncbi.nlm.nih.gov/23316537/",
-    "https://www.scribbr.com/methodology/triangulation/",
-    "https://openpub.libraries.rutgers.edu/qualgo2/chapter/28/",
     "https://www.indeed.com/career-advice/career-development/triangulation-in-research",
-    "https://www.evalacademy.com/articles/part-1-what-is-data-triangulation-in-evaluation",
     "https://www.greatquestion.com/glossary/triangulation",
+    "https://pubmed.ncbi.nlm.nih.gov/25158659/",
     "https://libguides.princeton.edu/medialiteracy/triangulation",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9714985/"
+    "https://quillbot.com/blog/research/triangulation/",
+    "https://en.wikipedia.org/wiki/Triangulation"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 19
   },
   {
    "query": "site:note.com 三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方）",
    "results": [
-    "https://note.com/masakadokawata/n/n13ee5e649f7c",
+    "https://note.com/hito_lab_pt/n/n4ecd82858019",
     "https://note.com/anon_press/n/n0fede8d38451",
-    "https://note.com/hys2go/n/na3996a3e127a",
     "https://note.com/_nanazen/n/n76b11e3398d8",
     "https://note.com/hana_pothos187/n/na5ccf24eea7d",
     "https://note.com/light_viola4560/n/n6133656c4dc4",
     "https://note.com/jerkwater/n/nbc342adeb7c7",
-    "https://note.com/koji_shibuya/n/na016feaa4d61",
+    "https://note.com/huge_kamaitachi/n/nf0b4b15585c5",
     "https://note.com/tata_15/n/n6c3d57c5cc02",
-    "https://note.com/huge_kamaitachi/n/nf0b4b15585c5"
+    "https://note.com/xeraiye/n/nb760918ec5d7",
+    "https://zh.wikipedia.org/zh-hans/三角形"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 19
   },
   {
    "query": "site:x.com 三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方）",
    "results": [
-    "https://x.com/nayuta_office/status/2120743554641268827",
-    "https://x.com/nayuta_office/status/2112046182352482436",
-    "https://x.com/nayuta_office/status/2121105868074680545",
-    "https://x.com/nayuta_office/status/2105523190264926577",
-    "https://x.com/nayuta_office/status/2115307658475380905",
-    "https://x.com/nayuta_office/status/2110234230177321176",
-    "https://x.com/302Sora302/status/2091617301464502576"
+    "https://zh.wikipedia.org/zh-hans/三角形",
+    "https://zh.wikipedia.org/wiki/三角形",
+    "https://en.wikipedia.org/wiki/Triangle",
+    "https://df.qq.com/main.shtml",
+    "https://zhuanlan.zhihu.com/p/408336586",
+    "https://baike.baidu.com/item/三角形/179552",
+    "https://zh.wikiversity.org/zh-hans/三角形",
+    "https://baike.baidu.com/item/三角/239246",
+    "https://tw.piliapp.com/symbol/triangle/",
+    "https://cn.piliapp.com/symbol/triangle/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com 三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方）",
    "results": [
-    "https://jp.linkedin.com/in/%E6%8B%93%E5%93%89-%E6%B2%96%E6%B4%A5-25939897",
-    "https://in.linkedin.com/company/c2i-semiconductors",
     "https://jp.linkedin.com/pulse/triangulating-data-dr-selena-fisk-htgpc?tl=ja",
-    "https://jp.linkedin.com/pulse/issue-4the-triangulation-phenomenon-should-i-bother-eft3f?tl=ja",
-    "https://jp.linkedin.com/pulse/data-triangulation-arun-kumar-zzruc?tl=ja",
-    "https://jp.linkedin.com/pulse/psychological-triangulation-circular-continuum-raymond-rivera-mba-jio0c?tl=ja",
-    "https://www.linkedin.com/jobs/sales-officer-jobs",
-    "https://www.linkedin.com/jobs/loan-administrator-jobs"
-   ],
-   "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
-   ],
-   "n_hits": 8
-  },
-  {
-   "query": "site:facebook.com 三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方）",
-   "results": [
-    "https://www.facebook.com/tokyo.archives/posts/%E5%9C%B0%E5%BD%A2%E5%9B%B3%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E3%82%BA-%E5%9C%B0%E5%BD%A2%E5%9B%B3%E3%81%AF%E7%AD%89%E9%AB%98%E7%B7%9A%E3%81%8C%E5%BC%95%E3%81%8B%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A7%E5%9C%B0%E5%BD%A2%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%9B%BD%E5%9C%9F%E5%9C%B0%E7%90%86%E9%99%A2%E3%81%8C%E4%BD%9C%E8%A3%BD%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%9C%B0%E5%BD%A2%E5%9B%B3%E3%81%AE%E7%B8%AE%E5%B0%BA%E3%81%AF125000%E3%81%A8150000%E3%81%AE2%E9%80%9A%E3%81%A8%E3%81%8A%E3%82%8A/1437181928448070/",
-    "https://www.facebook.com/bioforestation/?locale=vi_VN",
-    "https://www.facebook.com/groups/415514953882458/posts/1288145213286090/",
-    "https://www.facebook.com/araigyosei/",
-    "https://www.facebook.com/groups/583847065032305/",
-    "https://www.facebook.com/iyashiiyasare/posts/図の中に三角形はいくつ/1039438088854279/",
-    "https://www.facebook.com/media/set/?set=a.971729412937126",
-    "https://www.facebook.com/groups/1924324390962053/",
-    "https://www.facebook.com/groups/hiroba/posts/4864757976900796/",
-    "https://www.facebook.com/miurashushi/photos/月山の一等三角点１９７９４８ｍ黄丸その山の山頂と三角点とが一致しない山はいくつもあるが月山もそのひとつだ/2446974469377767/"
+    "https://jp.linkedin.com/learning/introduction-to-data-utilization-for-business-professionals/8012033",
+    "https://jp.linkedin.com/learning/marketing-foundations-analytics-27974673/4084233",
+    "https://jp.linkedin.com/learning/solidworks-2023-essential-training-the-basics-and-parts-modeling/3286613",
+    "https://jp.linkedin.com/pulse/problem-triangle-luke-hahn-qjb4c?tl=ja",
+    "https://jp.linkedin.com/learning/introduction-to-data-utilization-for-business-professionals/8012022",
+    "https://jp.linkedin.com/in/%E6%8B%93%E5%93%89-%E6%B2%96%E6%B4%A5-25939897",
+    "https://zh.wikipedia.org/zh-hans/三角形",
+    "https://zh.wikipedia.org/wiki/三角形",
+    "https://en.wikipedia.org/wiki/Triangle"
    ],
    "engines": [
     "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 17
   },
   {
-   "query": "三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方） note 社長",
+   "query": "site:facebook.com 三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方）",
    "results": [
-    "https://note.com/bjjnote/n/n6001032d70f3",
-    "https://www.soumu.go.jp/chiikiokoshitai/pdf/001026549.pdf",
-    "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0848pdf/ks0848.pdf",
-    "https://patents.google.com/patent/JP2000509150A/ja",
-    "https://openjicareport.jica.go.jp/pdf/12357463_02.pdf",
-    "https://www.tokuyama.ac.jp/edu/img/pdf/jiko2006.pdf",
-    "https://www.riken.jp/medialibrary/riken/pr/publications/riken88/riken88-all.pdf",
-    "https://www.kagoshima-u.ac.jp/coc/SeikahoukokuH26-29-2.pdf",
-    "http://www.jiaodapress.com.cn/uploadfile/download/%E6%96%B0%E6%97%A5%E6%9C%AC%E8%AF%AD%E8%83%BD%E5%8A%9B%E8%80%83%E8%AF%95%E6%96%87%E5%AD%97%E8%AF%8D%E6%B1%87%E4%B8%80%E6%9C%AC%E9%80%9A%EF%BC%88N5~N1%EF%BC%89%E7%B4%A2%E5%BC%95.pdf",
-    "https://ja.wikipedia.org/wiki/三角測量"
+    "https://www.facebook.com/groups/546027688878787/posts/3514524312029095/",
+    "https://www.facebook.com/media/set/?vanity&set=a.559556034526919",
+    "https://www.facebook.com/groups/655452355193183/posts/2472939426777791/",
+    "https://www.facebook.com/media/set/?set=a.798854546814304.1073741829.798039843562441&type=3",
+    "https://www.facebook.com/groups/1003467440405674/posts/1846887176063692/",
+    "https://www.facebook.com/groups/310768207291838/posts/797769288591725/",
+    "https://www.facebook.com/groups/2659532554369483/posts/3558030154519714/",
+    "https://www.facebook.com/groups/nathansmathhelp/posts/2094618093898596/",
+    "https://www.facebook.com/100028732556242/posts/%E4%BB%8A%E6%97%A5%E3%81%AF%E6%95%B0%E5%AD%A6%E3%81%AE%E6%8E%88%E6%A5%AD%E3%81%A7%E5%AD%A6%E3%82%93%E3%81%A0%E4%B8%89%E8%A7%92%E6%AF%94%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E5%AD%A6%E6%A0%A1%E3%81%AE%E6%99%82%E8%A8%88%E5%A1%94%E3%81%AE%E9%AB%98%E3%81%95%E3%82%92%E6%B8%AC%E3%82%8B%E6%B4%BB%E5%8B%95%E3%82%92%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F-%E3%81%BE%E3%81%9A%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%9F%E3%82%89%E9%AB%98%E3%81%95%E3%82%92%E6%B8%AC%E3%82%8C%E3%82%8B%E3%81%A0%E3%82%8D%E3%81%86%E3%81%A8%E3%81%BF%E3%82%93%E3%81%AA%E3%81%A7%E4%BD%9C%E6%88%A6%E4%BC%9A%E8%AD%B0-%E3%81%9D%E3%81%AE%E3%81%82%E3%81%A8%E3%83%81%E3%83%BC%E3%83%A0%E3%81%94%E3%81%A8%E3%81%AB%E5%A4%96%E3%81%B8/1852660835701650/",
+    "https://www.facebook.com/tokyo.archives/posts/%E5%9C%B0%E5%BD%A2%E5%9B%B3%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E3%82%BA-%E5%9C%B0%E5%BD%A2%E5%9B%B3%E3%81%AF%E7%AD%89%E9%AB%98%E7%B7%9A%E3%81%8C%E5%BC%95%E3%81%8B%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%AE%E3%81%A7%E5%9C%B0%E5%BD%A2%E3%81%8C%E3%82%8F%E3%81%8B%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E5%9B%BD%E5%9C%9F%E5%9C%B0%E7%90%86%E9%99%A2%E3%81%8C%E4%BD%9C%E8%A3%BD%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E5%9C%B0%E5%BD%A2%E5%9B%B3%E3%81%AE%E7%B8%AE%E5%B0%BA%E3%81%AF125000%E3%81%A8150000%E3%81%AE2%E9%80%9A%E3%81%A8%E3%81%8A%E3%82%8A/1437181928448070/"
    ],
    "engines": [
     "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 20
+  },
+  {
+   "query": "三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方） note 社長",
+   "results": [
+    "https://note.com/hito_lab_pt/n/n4ecd82858019",
+    "https://www.gsi.go.jp/common/000233835.pdf",
+    "https://www.youtube.com/watch?v=aqc9EWFyRQQ",
+    "https://dessinlaboratory.com/knack/triangulation.html",
+    "https://note.com/logic_magic/n/nf5651ba8baea",
+    "https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research",
+    "https://note.com/hidetoshi_h_/n/nc18eaa9c476e",
+    "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
+    "https://www.reddit.com/r/explainlikeimfive/comments/2b28bc/eli5_how_does_triangulation_work_in_finding_out/?tl=ja"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "三角測量で一致が1つの場面・1つの時点に乗っていないかを確かめる方法（場面・時点を変えた確認・共通の偏りの一致・比べ方の書き方） X 投稿",
    "results": [
-    "https://www.youtube.com/watch?v=aqc9EWFyRQQ",
-    "https://www.gsi.go.jp/common/000233835.pdf",
+    "https://www.youtube.com/watch?v=vmkbECBTO9s",
     "https://digital-construction.jp/column/1325",
     "https://dessinlaboratory.com/knack/triangulation.html",
-    "https://www.reddit.com/r/explainlikeimfive/comments/2b28bc/eli5_how_does_triangulation_work_in_finding_out/?tl=ja",
-    "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F",
     "https://zenn.dev/s_hashida/articles/bb940b717cae87",
+    "https://www.reddit.com/r/explainlikeimfive/comments/2b28bc/eli5_how_does_triangulation_work_in_finding_out/?tl=ja",
     "https://www.tsukutsuku-lab.com/%E8%87%AA%E4%BD%9C%E3%82%A2%E3%83%97%E3%83%AA/%E4%B8%89%E8%A7%92%E6%B8%AC%E9%87%8F/",
-    "https://ja.wikipedia.org/wiki/三角測量",
-    "https://naughty1029.hatenablog.com/entry/2025/02/02/143047"
+    "https://sukyojuku.com/sugaku-1a-jiten/",
+    "https://note.com/witty_mango107/n/na39978bdd66e",
+    "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2023/data/html/program/pdf/CD-002.pdf",
+    "https://zh.wikipedia.org/zh-hans/三角形"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 19
   },
   {
    "query": "triangulation across settings and time points shared bias false corroboration reporting triangulation strategy site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/top-content/science/research-methods/triangulation-methods-in-research/",
+    "https://www.linkedin.com/posts/researchlens_research-phdlife-dataanalysis-activity-7382006953012613120-RWAA",
     "https://www.linkedin.com/pulse/research-methodologies-comparison-quantitative-mixed-methods-gunnell",
-    "https://www.linkedin.com/pulse/dissecting-case-study-research-yin-eisenhardt-icmc-bimtech",
-    "https://rw.linkedin.com/in/zirarushya-pierre-celestin-1a690415a",
-    "https://www.linkedin.com/in/kathykbaxter",
-    "https://nl.linkedin.com/in/hermon-kweon/ko",
+    "https://www.linkedin.com/top-content/science/research-methods/mixed-methods-approach-for-research-training/",
     "https://bw.linkedin.com/in/boetla-b-tshekiso-ba-mph-761ba2b0",
-    "https://www.linkedin.com/in/saehwan-park",
+    "https://nl.linkedin.com/in/hermon-kweon/ko",
+    "https://www.linkedin.com/in/peajay",
     "https://es.linkedin.com/in/ece-yagman-5413491b",
-    "https://co.linkedin.com/in/jaimephd",
-    "https://www.linkedin.com/in/abhinabch"
+    "https://www.linkedin.com/in/saehwan-park",
+    "https://co.linkedin.com/in/jaimephd"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   }
  ],
  "missing": {},
  "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "Mixed Methods Research",
-    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "突き合わせ・推定": [
    {
-    "quote": "Triangulation in Research: 4 Types & Examples — CASRAI",
-    "url": "https://casrai.org/guides/triangulation-in-research",
+    "quote": "Triangulation in Research: Types, Examples & Use",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "What is triangulation?",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Triangulation is a research strategy that uses multiple methods, data sources, investigators, or theories to study the same phenomenon, with the goal of enhancing the credibility and comprehensiveness of the findings.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Fall rates before and after the program across 15 facilities (data triangulation across sites) show a 23% reduction. One line alone leaves a lot of room.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Triangulation studies one phenomenon with more than one data source, method, investigator or theory, so that the weaknesses of one approach are offset by another. Agreement raises confidence but does not prove a finding, and disagreement is something to explain, not to hide.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Why triangulation matters",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "When they diverge, the differences themselves are informative, pointing to aspects of the phenomenon that require further exploration or to methodological factors that influence results. Triangulation is central to establishing trustworthiness in qualitative research and to strengthening the validity of mixed methods studies.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How triangulation works",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "When to use triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Use triangulation when studying complex phenomena that cannot be fully captured by a single method, when the validity of findings is critical for policy or practice decisions, when seeking to enhance the trustworthiness of qualitative research, or when different stakeholders may have different perspectives on the same issue.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Common mistakes with triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Another error is using triangulation superficially, collecting data through multiple methods but analyzing them separately without genuine integration or comparison.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Researchers sometimes confuse triangulation with mixed methods research; triangulation is one possible purpose of mixed methods, but not all mixed methods studies employ triangulation.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "Triangulation is a research strategy that uses multiple methods, data sources, investigators, or theories to study the same phenomenon, with the goal of enhancing the credibility and comprehensiveness of the findings.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Triangulation studies one phenomenon with more than one data source, method, investigator or theory, so that the weaknesses of one approach are offset by another. Agreement raises confidence but does not prove a finding, and disagreement is something to explain, not to hide.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "When they diverge, the differences themselves are informative, pointing to aspects of the phenomenon that require further exploration or to methodological factors that influence results. Triangulation is central to establishing trustworthiness in qualitative research and to strengthening the validity of mixed methods studies.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Every research method has inherent strengths and limitations.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Use triangulation when studying complex phenomena that cannot be fully captured by a single method, when the validity of findings is critical for policy or practice decisions, when seeking to enhance the trustworthiness of qualitative research, or when different stakeholders may have different perspectives on the same issue.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Another error is using triangulation superficially, collecting data through multiple methods but analyzing them separately without genuine integration or comparison.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Researchers sometimes confuse triangulation with mixed methods research; triangulation is one possible purpose of mixed methods, but not all mixed methods studies employ triangulation.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Ignoring divergent findings across methods, rather than exploring and explaining them, wastes one of triangulation's most valuable contributions.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Finally, adding methods purely to claim triangulation, without a clear rationale for how each method contributes to understanding the phenomenon, adds complexity without analytic value.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Methodological triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Creswell JW, Plano Clark VL. Designing and Conducting Mixed Methods Research. 4th ed. SAGE Publications, 2025.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Denzin NK. The Research Act: A Theoretical Introduction to Sociological Methods. 2nd ed. New York: McGraw-Hill; 1978.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Greene JC, Caracelli VJ, Graham WF. Toward a conceptual framework for mixed-method evaluation designs. Educational Evaluation and Policy Analysis. 1989;11(3):255-274.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Mixed Methods & Thematic Analysis",
+    "url": "https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ],
   "失敗・落とし穴": [
    {
-    "quote": ", 2016) define triangulation as strengthening causal inferences by integrating results from several different approaches, where each approach has different (and assumed to be largely unrelated) key sources of potential bias. They set out five minimum criteria for a study that claims it (",
-    "url": "https://casrai.org/guides/triangulation-in-research",
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Use at least two approaches whose key sources of bias are different and assumed to be largely unrelated.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
+    "quote": "Common mistakes with triangulation",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "State explicitly the key biases of each approach.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
+    "quote": "A common mistake is treating triangulation as automatic validation, assuming that if multiple methods are used, the findings must be correct. Convergence strengthens evidence but does not prove it; all methods could share the same systematic bias.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "State the expected direction of each bias, ideally choosing approaches whose biases act in opposite directions.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Agreement across approaches is a qualitative judgement about whether the results fit one causal story. It is not a pooled estimate, and averaging the approaches would defeat the purpose of keeping their biases separate.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Several approaches with different bias structures",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The glucose example shows why discordance is useful: the large gap between the regression and the instrument-based estimates is itself evidence about which biases are operating and in which direction.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Treat the disagreement as a finding. Check that the sources addressed the same question, identify which known weaknesses of each could produce the gap, and report the divergence with that reasoning. Lawlor and colleagues note that disagreement points to the sources of bias at work, and that the inference is strongest when the expected biases act in opposite directions.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Lawlor and colleagues list five: at least two approaches with different, largely unrelated key sources of bias; the same causal question in each; accounting for the duration and timing of exposure; explicit statement of each approach’s key biases; and a stated expected direction for each bias, ideally opposing.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Results from at least two approaches whose key sources of bias differ and are assumed largely unrelated, on the same causal question",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "実例": [
    {
-    "quote": "Triangulation in Research: 4 Types & Examples — CASRAI",
-    "url": "https://casrai.org/guides/triangulation-in-research",
+    "quote": "Triangulation in Research: Types, Examples & Use",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Three worked examples from the epidemiology literature",
-    "url": "https://casrai.org/guides/triangulation-in-research",
+    "quote": "For example, a study of patient safety might combine incident reports, patient surveys, and observational field notes.",
+    "url": "https://paperguide.ai/research-glossary/triangulation/",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The glucose example shows why discordance is useful: the large gap between the regression and the instrument-based estimates is itself evidence about which biases are operating and in which direction.",
-    "url": "https://casrai.org/guides/triangulation-in-research",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 12,
+ "runs": 13,
  "first_researched_at": "2026-11-06T23:05:40.043605+00:00"
 }

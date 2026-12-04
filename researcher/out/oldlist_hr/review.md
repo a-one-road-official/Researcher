@@ -4131,5 +4131,16 @@
 - 「Japanese description: A majestic horse girl with waist-length brown hair featuring a white streak. A teal crystal earring with a silver frame at the base of her right horse ear (only one), wearing a deep green military-style jacket with a gold sash and seven medals. Depict the Emperor's bearing unde」（https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en）
 - 「Hikami Sake Brewery's "Nanakanba" × Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo Pre-orders Open | 30% Polishing Ratio, 720 ml for 11,000 Yen｜おふじ🍶日本酒レビュー・ニュース発信！」（https://note.com/sake_bibo/n/nc749b96825cd?hl=en）
 
+## Weidmüller（https://weidmuller.io）
+- 「日本語の資料はこちらからダウンロードいただけます」（https://www.weidmuller.co.jp/ja/index.jsp）
+- 「WEIDMULLER distributor | Farnell Japan」（https://jp.farnell.com/en-JP/b/weidmuller?srsltid=AY6E961THNFO-D_d4nxe9aTSA7UTX8gp4Nw8BqVLLvkEyXeu7gLcjCi3）
+- 「Farnell Japan G.K. | Corporate Number: 1011003018903 | Ebisu Garden Place Tower 10th floor, Ebisu 4-20-3, Shibuya-ku, Tokyo, Japan 150-6010」（https://jp.farnell.com/en-JP/b/weidmuller?srsltid=AY6E961THNFO-D_d4nxe9aTSA7UTX8gp4Nw8BqVLLvkEyXeu7gLcjCi3）
+- 「In fiscal year 2014, Weidmüller generated sales of € 673 million with around 4,800 employees.」（https://www.vistable.com/case-studies/weidmuller-case-study-software-vistable/）
+
+## Wegmann automotive（https://shop.wegmann-automotive.com/）
+- 「Japan Address: 5F Ginza Wall Building, 6-13-16 Ginza, Chuo-ku, Tokyo 104-0061」（https://note.com/qy_research/n/n19a0aec398e1?hl=en）
+- 「TEL: 050-5893-6232 (Japan); 0081-5058936232 (Global)」（https://note.com/qy_research/n/n19a0aec398e1?hl=en）
+- 「WEGMANN automotive is the global market leader in wheel balancing weights and battery bushings. Part of a globally operating group of companies, it supplies tire service products to all major automotive manufacturers and leading aftermarket organizations worldwide. WEGMANN automotive is part of the 」（https://www.contact-software.com/en/news/2026/09/wegmann-automotive-accelerates-digital-transformation-with-contact-elements/）
+
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

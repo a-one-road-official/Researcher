@@ -8,44 +8,14 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-02T14:52:35.487319+00:00",
+ "researched_at": "2026-12-04T19:11:25.391497+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/ib_pe_hf/n/n74dd909c38eb",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ib_pe_hf/n/nda4809c79b91",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://wwwstorage.soka.ac.jp/7517/7494/9035/hp_soka_seimei_20260401.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.affrc.maff.go.jp/docs/project/2021/kankei/attach/pdf/kankeitsuchi2021-8.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://sf83b9f68841ddd1c.jimcontent.com/download/version/1580877362/module/13600175288/name/2019%E5%B9%B4%E5%BA%A6%E8%AB%96%E6%96%87%E6%A6%82%E8%A6%81%E6%9B%B8.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://unistyleinc.com/columns/1084",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.nomuraholdings.com/jp/investor/library/report/main/015/teaserItems5/0/linkList/0/link/108_full_jsec.pdf",
-    "status": "http_403",
+    "status": "ok",
     "method": "pdf"
    },
    {
@@ -74,39 +44,9 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/fvmandd201901-01.pdf",
+    "url": "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.pdf",
     "status": "ok",
     "method": "pdf"
-   },
-   {
-    "url": "https://www.iadb.org/ja/viewer/EZIDB0000578-522669563-46773",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.sumida.com/userfiles/INVESTOR_RELATIONS/Briefing/240611_SUMIDA_Corporation_Briefing.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://otemachiprep.com/pe-007-investment-thesis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.orrick.com/api/content/downloadattachment?id=5947eff8-2054-47e3-bec6-ec60b5ec0c8b",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.fsa.go.jp/policy/kaiji/2019-01.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.htm",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://repository.kulib.kyoto-u.ac.jp/bitstreams/ef585552-ff0a-4610-9bac-1e5841ef7898/download",
@@ -119,22 +59,92 @@
     "method": "pdf"
    },
    {
-    "url": "https://sggroup.jp/ja/article/financial-templates-hub/investment-thesis-template/",
+    "url": "https://www.summitracing.com/proshop",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.fsa.go.jp/news/r7/singi/20260327.html",
+    "url": "https://www.summitracing.com/search/department/gifts-clothing-and-memorabilia",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/pe_gogo/n/ndf06500279a8",
+    "url": "https://www.summitracing.com/jeep",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://publications.aaahq.org/accounting-review/article/98/1/109/386/Investor-Disagreement-Disclosure-Processing-Costs",
+    "url": "https://www.microsoft.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.microsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://m365.cloud.microsoft/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.microsoft.com/en-us/accounts-billing/subscriptions/sign-in-to-microsoft-365",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://account.microsoft.com/account",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://myaccount.microsoft.com/login",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nomuraholdings.com/jp/investor/library/report/main/010/teaserItems3/0/linkList/0/link/113_2q_jsec.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0501837_02.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.howtogeek.com/799594/how-to-change-the-taskbar-color-in-windows-11/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wikihow.com/Change-Taskbar-Color-Windows-11",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maketecheasier.com/change-taskbar-color-windows/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.geeksforgeeks.org/techtips/how-to-change-taskbar-color-in-windows/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://publications.aaahq.org/accounting-review/article/101/2/179/14383/Investment-Opportunities-Market-Feedback-and",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sec.gov/files/rules/final/33-7881.htm",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
     "status": "http_403",
     "method": "http"
    },
@@ -144,23 +154,13 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.aeaweb.org/conference/2016/retrieve.php?pdfid=21415&tk=BesFNks5",
+    "url": "https://www.iosco.org/library/pubdocs/pdf/ioscopd317.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469828/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://utoronto.scholaris.ca/server/api/core/bitstreams/47a26e04-542f-40e0-8578-96d3a5618042/content",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://unblock.federalregister.gov",
-    "status": "ok",
+    "url": "https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=2176&context=journal_articles",
+    "status": "http_403",
     "method": "http"
    }
   ]
@@ -169,22 +169,23 @@
   {
    "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） site:note.com",
    "results": [
-    "https://note.com/ib_pe_hf/n/n74dd909c38eb",
-    "https://note.com/ib_pe_hf/n/nda4809c79b91",
-    "https://wwwstorage.soka.ac.jp/7517/7494/9035/hp_soka_seimei_20260401.pdf",
-    "https://www.affrc.maff.go.jp/docs/project/2021/kankei/attach/pdf/kankeitsuchi2021-8.pdf",
-    "https://sf83b9f68841ddd1c.jimcontent.com/download/version/1580877362/module/13600175288/name/2019%E5%B9%B4%E5%BA%A6%E8%AB%96%E6%96%87%E6%A6%82%E8%A6%81%E6%9B%B8.pdf",
-    "https://unistyleinc.com/columns/1084",
-    "https://ieiri.co/magazines",
-    "https://unistyleinc.com/columns/717",
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/pe_gogo/n/n87e8bcb20d2b"
+    "https://www.nomuraholdings.com/jp/investor/library/report/main/015/teaserItems5/0/linkList/0/link/108_full_jsec.pdf",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201310212101.pdf",
+    "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "https://www.whyme-coach.com/ma-kentei/zaimu-zeimu",
+    "https://www.jst.go.jp/program/startupkikin/files/sogyo/youkou_sogyo_term2-2.pdf",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4NP.pdf",
+    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.pdf",
+    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/ef585552-ff0a-4610-9bac-1e5841ef7898/download",
+    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO10003001-20174717-0003.pdf?file_id=154437",
+    "http://aspell.net/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 29
   },
   {
    "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） note",
@@ -195,39 +196,21 @@
     "https://www.whyme-coach.com/ma-kentei/zaimu-zeimu",
     "https://www.jst.go.jp/program/startupkikin/files/sogyo/youkou_sogyo_term2-2.pdf",
     "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4NP.pdf",
-    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.htm",
+    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.pdf",
     "https://repository.kulib.kyoto-u.ac.jp/bitstreams/ef585552-ff0a-4610-9bac-1e5841ef7898/download",
     "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO10003001-20174717-0003.pdf?file_id=154437",
-    "https://note.com/pe_gogo/n/n87e8bcb20d2b"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） やり方",
-   "results": [
-    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/fvmandd201901-01.pdf",
-    "https://www.iadb.org/ja/viewer/EZIDB0000578-522669563-46773",
-    "https://www.sumida.com/userfiles/INVESTOR_RELATIONS/Briefing/240611_SUMIDA_Corporation_Briefing.pdf",
-    "https://otemachiprep.com/pe-007-investment-thesis/",
-    "https://www.orrick.com/api/content/downloadattachment?id=5947eff8-2054-47e3-bec6-ec60b5ec0c8b",
-    "https://www.fsa.go.jp/policy/kaiji/2019-01.pdf",
-    "https://www.waseda.jp/inst/admission/assets/uploads/2026/02/35_M_2026_AprilSeptember_ippan_senmon2.pdf",
-    "https://note.com/petenshoku/n/ne3a19a26124f",
-    "https://rotunda.co.jp/mbo-manual/",
-    "https://note.com/pe_gogo/n/ndf06500279a8"
+    "https://www.summitracing.com/proshop"
    ],
    "engines": [
     "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 39
   },
   {
-   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） 事例",
+   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） やり方",
    "results": [
     "https://www.nomuraholdings.com/jp/investor/library/report/main/015/teaserItems5/0/linkList/0/link/108_full_jsec.pdf",
     "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201310212101.pdf",
@@ -235,105 +218,161 @@
     "https://www.whyme-coach.com/ma-kentei/zaimu-zeimu",
     "https://www.jst.go.jp/program/startupkikin/files/sogyo/youkou_sogyo_term2-2.pdf",
     "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4NP.pdf",
-    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.htm",
+    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.pdf",
     "https://repository.kulib.kyoto-u.ac.jp/bitstreams/ef585552-ff0a-4610-9bac-1e5841ef7898/download",
     "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO10003001-20174717-0003.pdf?file_id=154437",
-    "https://sggroup.jp/ja/article/financial-templates-hub/investment-thesis-template/"
+    "https://www.microsoft.com/en-us/"
    ],
    "engines": [
     "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 26
+  },
+  {
+   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） 事例",
+   "results": [
+    "https://www.nomuraholdings.com/jp/investor/library/report/main/010/teaserItems3/0/linkList/0/link/113_2q_jsec.pdf",
+    "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "https://www.jst.go.jp/program/startupkikin/files/sogyo/youkou_sogyo_term2-2.pdf",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201310212101.pdf",
+    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.pdf",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4NP.pdf",
+    "https://www.whyme-coach.com/ma-kentei/zaimu-zeimu",
+    "https://release.nikkei.co.jp/attach_file/0501837_02.pdf",
+    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/ef585552-ff0a-4610-9bac-1e5841ef7898/download",
+    "https://www.howtogeek.com/799594/how-to-change-the-taskbar-color-in-windows-11/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 26
   },
   {
    "query": "writing investment hypotheses with contemporaneous public information and scoring them at the next disclosure date",
    "results": [
-    "https://publications.aaahq.org/accounting-review/article/98/1/109/386/Investor-Disagreement-Disclosure-Processing-Costs",
+    "https://publications.aaahq.org/accounting-review/article/101/2/179/14383/Investment-Opportunities-Market-Feedback-and",
+    "https://www.sec.gov/files/rules/final/33-7881.htm",
+    "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2241",
     "https://www.lw.com/admin/upload/SiteAttachments/lw-us-ipo-guide.pdf",
-    "https://www.aeaweb.org/conference/2016/retrieve.php?pdfid=21415&tk=BesFNks5",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9469828/",
-    "https://utoronto.scholaris.ca/bitstreams/47a26e04-542f-40e0-8578-96d3a5618042/download",
+    "https://www.iosco.org/library/pubdocs/pdf/ioscopd317.pdf",
+    "https://chicagounbound.uchicago.edu/cgi/viewcontent.cgi?article=2176&context=journal_articles",
+    "https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2014/04/0413.pdf",
     "https://www.federalregister.gov/documents/2022/06/17/2022-11718/enhanced-disclosures-by-certain-investment-advisers-and-investment-companies-about-environmental",
-    "https://www.sciencedirect.com/science/article/abs/pii/S1815566925000025",
-    "https://onlinelibrary.wiley.com/doi/full/10.1111/jbfa.12857",
-    "https://www.sec.gov/files/rules/proposed/2022/ia-6034.pdf",
-    "https://www.researchgate.net/publication/391171609_The_Impact_of_Financial_Disclosure_on_Investment_Decisions_in_Capital_Markets"
+    "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/financial_statement_/financial_statement___18_US/chapter_10_equity_me_US/106_disclosures_US.html",
+    "https://webuser.bus.umich.edu/ppasquar/disclosure.pdf"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 20
   },
   {
    "query": "site:note.com 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）",
    "results": [
-    "https://note.com/xoperation/n/n93109494872d",
-    "https://note.com/pe_gogo/n/n87e8bcb20d2b",
-    "https://note.com/pe_gogo/n/n0f4122b6704f",
-    "https://note.com/pe_gogo/n/ndf06500279a8",
-    "https://note.com/pe_gogo/n/n13793a9f72b6",
-    "https://note.com/pe_gogo/n/nbf04166747bf",
-    "https://note.com/kamenekoneko/n/ncadbe1baa9fe",
-    "https://note.com/petenshoku/n/ne3a19a26124f"
+    "https://www.hoopsrumors.com/golden-state-warriors",
+    "https://www.nba.com/warriors/news",
+    "https://www.nba.com/warriors/home",
+    "https://www.nba.com/warriors/news-2",
+    "https://bluemanhoop.com/",
+    "https://www.si.com/nba/warriors",
+    "https://bleacherreport.com/golden-state-warriors",
+    "https://www.yardbarker.com/nba/teams/golden_state_warriors/87",
+    "https://heavy.com/sports/nba/golden-state-warriors/",
+    "https://sportspyder.com/nba/golden-state-warriors/news"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）",
+   "results": [
+    "https://newsnetwork.mayoclinic.org/discussion/be-aware-of-signs-and-symptoms-associated-with-tick-related-diseases/",
+    "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-do-i-need-a-heart-scan/",
+    "https://newsnetwork.mayoclinic.org/discussion/symptoms-of-sepsis/",
+    "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-nonsurgical-treatments-may-decrease-pain-from-spinal-stenosis/",
+    "https://newsnetwork.mayoclinic.org/discussion/sepsis-and-shock-response-team/",
+    "https://newsnetwork.mayoclinic.org/discussion/influenza-and-sepsis-mayo-expert-describes-warning-signs-of-severe-sepsis-septic-shock/",
+    "https://newsnetwork.mayoclinic.org/discussion/benefits-of-osteopenia-medication-remain-even-after-discontinuing-use/",
+    "https://newsnetwork.mayoclinic.org/discussion/prostate-cancer-surgery-can-lead-to-anxiety-depression-quality-of-life-issues/",
+    "https://newsnetwork.mayoclinic.org/discussion/having-colon-polyps-doesnt-mean-cancer-is-inevitable/",
+    "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-treating-osteoarthritis-with-corticosteroid-injections/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）",
+   "results": [
+    "https://www.drawanalytics.com/northcarolina/odds",
+    "https://www.drawanalytics.com/blog/nc-lottery-games-guide",
+    "https://www.jackpot.com/north-carolina-games",
+    "https://www.lotteryvalley.com/north-carolina/odds",
+    "https://www.lotterycritic.com/lottery-calculators/lottery-odds-calculator/",
+    "https://www.lotteryusa.com/odds/",
+    "https://www.lotteryvalley.com/lottery-tools/lottery-odds-calculator",
+    "https://www.lotterycalculators.com/odds-calculator/",
+    "https://oddsreference.com/tools/lottery-odds-calculator",
+    "https://www.charlotteobserver.com/entertainment/games-puzzles/article275068356.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 20
+  },
+  {
+   "query": "site:facebook.com 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）",
+   "results": [
+    "https://translate.google.co.in/details",
+    "https://translate.google.co.in/robots.txt",
+    "https://translate.google.co.in/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 3
+  },
+  {
+   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） note 社長",
+   "results": [
+    "https://www.nomuraholdings.com/jp/investor/library/report/main/010/teaserItems3/0/linkList/0/link/113_2q_jsec.pdf",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201310212101.pdf",
+    "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "https://www.whyme-coach.com/ma-kentei/zaimu-zeimu",
+    "https://www.jst.go.jp/program/startupkikin/files/sogyo/youkou_sogyo_term2-2.pdf",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4NP.pdf",
+    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/ef585552-ff0a-4610-9bac-1e5841ef7898/download",
+    "https://www.mof.go.jp/pri/publication/financial_review/fr_list8/r147/r147_02.pdf",
+    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.pdf",
+    "https://www.asouthernsoul.com/crock-pot-ham-and-potato-soup/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 19
   },
   {
-   "query": "site:x.com 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）",
+   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） X 投稿",
    "results": [
-    "https://x.com/ToaruPro/status/2114782286365245543",
-    "https://x.com/kabujournal/status/2123702894788800740",
-    "https://help.x.com/ja/rules-and-policies/x-legal-faqs",
-    "https://help.x.com/ja/rules-and-policies/x-law-enforcement-support",
-    "https://x.com/HDGAPTRF",
-    "https://x.com/pygmy_hem/status/2026035592317039044",
-    "https://x.com/yuna_ito_fx/status/2096236481111269813"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める）",
-   "results": [
-    "https://www.facebook.com/nikkei/posts/知的財産やブランドなど無形資産への投資額企業に開示を要請-政府が要綱を公表します将来の収益につながる投資を促すとともに投資家など市場からの評価を高める効果も見込/1577021307102599/",
-    "https://www.facebook.com/EYJapanOfficial/posts/セミナー情報4月8日火開催-金融庁担当官に聞く有報におけるサステナビリティ情報開示等のポイントと制度化に関する議論の最新動向詳細お申し込み-金融庁企業開示課の担/1150202353784417/",
-    "https://www.facebook.com/KPMG.JP/posts/2026年2月20日金融庁はサステナビリティ開示基準の適用開始に向けた環境整備人的資本に関する開示の拡充等のための改正企業内容等の開示に関する内閣府令等を公表し/1349893057157888/",
-    "https://www.facebook.com/JAFCO.PR/posts/ai投資仮説レポート第4号公開aiラッパーに価値があるかではなくいかにして単なるaiラッパーという揶揄を跳ね除け独自の優位性を築くか同じ出発点から評価額8010/1431248729012946/",
-    "https://www.facebook.com/KPMG.JP/posts/金融庁は2025年11月26日に有価証券報告書に人的資本に関する開示の拡充を求める企業内容等の開示に関する内閣府令等の公開草案を公表しました本改正案に対するコメ/1268360848644443/",
-    "https://www.facebook.com/EYJapanOfficial/posts/動画公開ベンチャーキャピタルファンドvc投資の会計評価実務qa2023年12月の投資事業有限責任組合会計規則の改訂に伴い非上場株式の公正価値評価-をベンチャーキ/1223305116474140/",
-    "https://www.facebook.com/nihon.horei/posts/国交省建設工事の見積書様式例-徹底-書き方ガイド運用編公開労務費等を内訳明示した見積書で新たな商習慣の定着へ-国土交通省-労務費に関する基準ポータルサイト-国土/1505348658261650/"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） note 社長",
-   "results": [
-    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/fvmandd201901-01.pdf",
-    "https://www.iadb.org/ja/viewer/EZIDB0000578-522669563-46773",
-    "https://www.sumida.com/userfiles/INVESTOR_RELATIONS/Briefing/240611_SUMIDA_Corporation_Briefing.pdf",
-    "https://otemachiprep.com/pe-007-investment-thesis/",
-    "https://www.orrick.com/api/content/downloadattachment?id=5947eff8-2054-47e3-bec6-ec60b5ec0c8b",
-    "https://www.fsa.go.jp/policy/kaiji/2019-01.pdf",
-    "https://www.waseda.jp/inst/admission/assets/uploads/2026/02/35_M_2026_AprilSeptember_ippan_senmon2.pdf",
-    "https://note.com/petenshoku/n/ne3a19a26124f",
-    "https://rotunda.co.jp/mbo-manual/"
+    "https://www.nomuraholdings.com/jp/investor/library/report/main/010/teaserItems3/0/linkList/0/link/113_2q_jsec.pdf",
+    "https://search.sbisec.co.jp/v2/popwin/info/connect/ipo/201310212101.pdf",
+    "https://wm.moneycanvas.bk.mufg.jp/om/magazine/column/68/",
+    "https://www.whyme-coach.com/ma-kentei/zaimu-zeimu",
+    "https://www.jst.go.jp/program/startupkikin/files/sogyo/youkou_sogyo_term2-2.pdf",
+    "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y4NP.pdf",
+    "https://www.gakushuin.ac.jp/univ/eco/gakkai/pdf_files/keizai_ronsyuu/contents/contents2006/4801/4801tatumi/4801tatumi.pdf",
+    "https://repository.kulib.kyoto-u.ac.jp/bitstreams/ef585552-ff0a-4610-9bac-1e5841ef7898/download",
+    "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/KO10003001-20174717-0003.pdf?file_id=154437"
    ],
    "engines": [
     "yahoo_jp"
@@ -341,44 +380,24 @@
    "n_hits": 9
   },
   {
-   "query": "投資仮説を当時の公開情報で書き、次の開示の日に○△×で答え合わせする実務（バイアウト・株式の事後検証・答え合わせの日を先に決める） X 投稿",
+   "query": "writing investment hypotheses with contemporaneous public information and scoring them at the next disclosure date site:linkedin.com",
    "results": [
-    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/fvmandd201901-01.pdf",
-    "https://www.iadb.org/ja/viewer/EZIDB0000578-522669563-46773",
-    "https://www.sumida.com/userfiles/INVESTOR_RELATIONS/Briefing/240611_SUMIDA_Corporation_Briefing.pdf",
-    "https://otemachiprep.com/pe-007-investment-thesis/",
-    "https://www.orrick.com/api/content/downloadattachment?id=5947eff8-2054-47e3-bec6-ec60b5ec0c8b",
-    "https://www.fsa.go.jp/policy/kaiji/2019-01.pdf",
-    "https://www.waseda.jp/inst/admission/assets/uploads/2026/02/35_M_2026_AprilSeptember_ippan_senmon2.pdf",
-    "https://note.com/petenshoku/n/ne3a19a26124f",
-    "https://rotunda.co.jp/mbo-manual/",
-    "https://sggroup.jp/ja/article/financial-templates-hub/investment-thesis-template/"
+    "https://at.linkedin.com/in/benysaputra",
+    "https://uk.linkedin.com/in/aniya-soodprofile",
+    "https://ch.linkedin.com/in/mohit-khubchandani-57829751",
+    "https://www.linkedin.com/in/alockett",
+    "https://in.linkedin.com/in/madhu-veeraraghavan-779b66125",
+    "https://au.linkedin.com/in/jonathan-r-hill",
+    "https://en.wikipedia.org/wiki/Writing",
+    "https://www.writing.com/",
+    "https://www.writing.com/main/writing",
+    "https://write.as/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
-  },
-  {
-   "query": "writing investment hypotheses with contemporaneous public information and scoring them at the next disclosure date site:linkedin.com",
-   "results": [
-    "https://www.linkedin.com/in/scott-chen-6b132386",
-    "https://www.linkedin.com/in/holdenlee",
-    "https://www.linkedin.com/company/deutsche-bank",
-    "https://www.linkedin.com/in/riyagoel103",
-    "https://www.linkedin.com/in/magdalenacoronel",
-    "https://www.linkedin.com/in/bfeld",
-    "https://www.linkedin.com/in/shaan-tehal-aa47b855",
-    "https://www.linkedin.com/in/keith-berlin-b9571b5",
-    "https://www.linkedin.com/in/felixsalmon",
-    "https://fr.linkedin.com/in/jim-varas-9221321"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
   }
  ],
  "missing": {
@@ -389,6 +408,6 @@
   "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 15,
+ "runs": 16,
  "first_researched_at": "2026-11-06T10:29:21.916933+00:00"
 }

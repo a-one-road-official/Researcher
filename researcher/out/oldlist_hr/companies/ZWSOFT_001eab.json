@@ -1,0 +1,1540 @@
+{
+ "name": "ZWSOFT",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T20:00:55.362217+00:00",
+ "official_url": "https://www.zwsoft.com/",
+ "identified_by": "search:ddgs:google:ZWSOFT",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$61,000",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "$19,800,000",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "No.118, Tiankun 4th Road, Tianhe District, Guangzhou, Guangdong 510660, CN",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1998",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "ZWSOFT: Reliable All-in-One CAx Solutions Provider Empowering Sustainable Innovation",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DWG-Compatible CAD for Better Productivity",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 3D CAD Solution for Machinery Design",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Training and Certification",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ZWSOFT delivers CAD, CAE, and CAM solutions—empowering professionals to design, refine, and manufacture",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 2D CAD software that’s fast, compatible, and affordable — trusted by",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Solutions for industry professionals",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With ZWCAD, architects, planners, and engineers can design precisely,",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "collaborate seamlessly, and deliver projects efficiently across building, civil, and technical",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional CAD Solutions for Mechanical Engineering",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From concept to production, ZWCAD and ZW3D give engineers and designers the",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "professional tools to develop products and manage assemblies efficiently. Streamline your",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient, time saving for handling many drawings; ZWCAD is lightweight and keeps me productive.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ZWSOFT is a global provider of high-end CAD, CAE, and CAM software, committed to",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "delivering all-in-one CAx solutions for professionals across industries. With a focus on performance,",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "usability, and long-term value, we empower sustainable innovation from concept to production.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "303, Spring Towers B, 6664 Prince Mohammed Bin Salman Road, Ar Rabi, Riyadh 13316, Saudi Arabia",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Now available worldwide, the latest release builds on ZW3D's new parametric technology with improvements in modeling, drafting, sheet metal design, and CAM.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ZWSOFT Previews ZW3D WuKong 2027, a New Generation of ZW3D",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Search technical resources around ZWSOFT's products and solutions.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the latest version of ZWSOFT's products and solutions.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get started and learn more with professional tutorials.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "DWG-Compatible CAD for Better Productivity",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 3D CAD Solution for Machinery Design",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Training and Certification",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Built on the powerful ZWCAD platform, it enables users to create standardized, high-quality designs easier and faster by offering an extensive library of standard parts, intelligent drawing tools, and other productivity-enhancing features. Moreover, it can be seamlessly integrated into PLM systems to achieve efficient management throughout the product lifecycle.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Quickly create drawings compliant with national and international standards, including ISO, EN, DIN, ANSI, ASME, PN, IS, JIS and more. From bolts to screws, and rivets to studs, you’ll find the right parts for every project.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Speed up your design process",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Automate and accelerate your design workflow with a rich set of drawing tools, intelligent annotation tools, an extensive symbol library and automatic BOMs associated with balloons and part properties.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "We conducted a comprehensive comparison between ZWCAD and ZWCAD MFG, using a hand pump as an example to perform common design tasks from drafting to detailing. The results revealed that ZWCAD MFG significantly boosted productivity by 51% compared to ZWCAD.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Efficiency Improvement",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "It is highly compatible with popular CAD software and runs smoothly even when you open multiple windows. Its part library is very huge and practical. You can directly use the parts in the library without having to draw them from scratch. This really lightens the load of our drawing work.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "It boosts our design efficiency while cutting down on the expenses of software procurement and implementation.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Discover More Products",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "1. Price may vary by countries or regions.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "2. All trademarks, logos and brand names are the property of their respective owners. Teamcenter is a registered trademark of Siemens Product Lifecycle Management Software Inc. Windchill is a registered trademark of PTC Inc.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "DWG-Compatible CAD for Better Productivity",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 3D CAD Solution for Machinery Design",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Training and Certification",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Platinum Resellers are leaders in the field, recognized for their extensive expertise and proven capabilities to manage the most complex challenges. They consistently deliver outstanding support and guidance, helping customers leverage ZWSOFT's all-in-one CAD/CAE/CAM solutions to achieve sustainable innovation with remarkable efficiency.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Gold Resellers are highly-regarded professionals who combine solid technical knowledge with a strong commitment to customer success. Through their dedication and experience, they ensure smooth project execution at every step, empowering teams to reach their goals with confidence.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Authorized Resellers play an essential role in our partner ecosystem. By meeting our stringent standards for quality and service, they offer professional solutions that align seamlessly with our mission of empowering sustainable innovation. Customers can trust them for reliable product expertise and responsive support.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Access product guides, troubleshooting, and FAQs for assistance.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "DWG-Compatible CAD for Better Productivity",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 3D CAD Solution for Machinery Design",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Training and Certification",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Proven CAx Technologies with a Short Sales Cycle",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "users worldwide, partners in local markets can promote products more easily and close deals more quickly.",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Timely and professional training and support in sales, technical, and marketing.",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "First-rate comprehensive AEC company",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "“ZWCAD helps facilitate our construction process with its functionality, stability, flexibility, scalability, and compatibility. The Network Licensing option is really user-friendly and helpful.”",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "“We switched to the powerful ZWCAD Mechanical smoothly without additional adjustments or training. It ensures that we work like we used to and even improves our efficiency.”",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "A company that empowers sustainable innovation with all-in-one CAx solutions, highlighted by flagship products, ZWCAD and ZW3D.",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "You need to accept our Privacy Policy to submit.",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Subscribe to product newsletters.",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "DWG-Compatible CAD for Better Productivity",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 3D CAD Solution for Machinery Design",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Training and Certification",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1998, ZWSOFT's self‑developed CAD, CAM, and CAE technologies have accelerated product innovation for",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "1. All data presented is sourced from ZWSOFT’s 2024 Fiscal Annual Report.",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Professional 2D CAD software that’s fast, compatible, and affordable — trusted by",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ZW3D Brings together CAD and CAM in one platform, making design and manufacturing much more efficient.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ZWSOFT Releases ZW3D WuKong 2027X with Enhanced Design and Manufacturing Capabilities",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Flagship global ecosystem event highlights AI in engineering workflows, broader AEC and manufacturing capabilities, and deeper customer and partner collaboration.",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ZWCAD MFG - Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Efficiency",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by leading companies worldwide",
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": ". With its solutions trusted by over",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Leading auto parts manufacturer",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "World-class rolling stock manufacturer",
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "ZWSOFT Releases ZW3D WuKong 2027X with Enhanced Design and Manufacturing Capabilities",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "First industrial CAD company listed on the STAR Market",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "In March the company debuted on the Shanghai Stock Exchange’s STAR Market (code 688083), becoming China’s first industrial CAD software company to go public and securing new resources for research and global growth.",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "By acquiring VX Corporation’s CAD/CAM technology and launching the ZW3D product line, ZWSOFT expanded from 2D drafting into integrated 3D design and manufacturing.",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/story",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/story",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/inquiry",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/inquiry",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/inquiry?product=ZWCAD",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/inquiry?product=ZWCAD",
+    "pass": 1
+   },
+   {
+    "quote": "ZWSOFT Releases ZW3D WuKong 2027X with Enhanced Design and Manufacturing Capabilities",
+    "url": "https://www.zwsoft.com/news/zw3d-wukong-2027x-highlights",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/news/zw3d-wukong-2027x-highlights",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/news/zw3d-wukong-2027x-highlights",
+    "pass": 1
+   },
+   {
+    "quote": ", bringing further improvements to its integrated 3D CAD and manufacturing platform.",
+    "url": "https://www.zwsoft.com/news/zw3d-wukong-2027x-highlights",
+    "pass": 1
+   },
+   {
+    "quote": "ZW3D WuKong 2027X further expands its sheet metal capabilities with new tools for creating gussets and welded corners. New bend tables consolidate key manufacturing information, including bend angles, radii, directions, and K-factors, making it easier to prepare and reference production data.",
+    "url": "https://www.zwsoft.com/news/zw3d-wukong-2027x-highlights",
+    "pass": 1
+   },
+   {
+    "quote": "Together, these enhancements support a more efficient workflow from mechanical design to manufacturing preparation.",
+    "url": "https://www.zwsoft.com/news/zw3d-wukong-2027x-highlights",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/support/zwcad",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/support/zwcad",
+    "pass": 1
+   },
+   {
+    "quote": "What ports are used by the ZWCAD Network License Manager?",
+    "url": "https://www.zwsoft.com/support/zwcad",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/download",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/download",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced 2D CAD for Manufacturing",
+    "url": "https://www.zwsoft.com/download?product=ZWCAD",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical, Electrical, Automotive, Shipbuilding, Rail Transit, Defense, etc.",
+    "url": "https://www.zwsoft.com/download?product=ZWCAD",
+    "pass": 1
+   },
+   {
+    "quote": "Rate This Customer Case Study",
+    "url": "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1998, ZWSOFT’s all-in-one CAx (CAD/CAE/CAM) solutions have helped professionals bridge the gap between concept and creation. By uniting design, simulation, and manufacturing in one integrated platform, we empower architects, engineers, and designers to streamline complex projects at a fair price. This approach accelerates development cycles and minimizes costs without compromising quality.",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Over 1.4 million users in 90+ countries—including 149 Fortune 500 corporations—trust ZWSOFT’s 25+ years of expertise to drive innovation. Whether it’s pioneering product design in manufacturing or delivering advanced solutions in the AEC sector, we remain dedicated to turning ambitious ideas into reality and empowering sustainable innovation worldwide.",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace Science and Technology Investment Fund Management",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Yuexiu Industrial Fund",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Coping with High Energy Prices: The Way Ahead for China’s Manufacturers",
+    "url": "https://www.emis.com/php/company-profile/CN/Zwsoft_CoLtd_Guangzhou___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Zwsoft_CoLtd_Guangzhou____en_12725503.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "5F, KYONI BLDG, ４-3-24, Kudankita, Chiyoda City, Tokyo, 102-0073",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "5F, KYONI BLDG, ４-3-24, Kudankita, Chiyoda City, Tokyo, 102-0073",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "対面（東京・名古屋・大阪）・ライブウェビナー・eラーニング",
+    "url": "https://cad-kenkyujo.com/zwcad/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWCADを代理店経由で購入するメリットはある？",
+    "url": "https://cad-kenkyujo.com/zwcad/",
+    "pass": 3
+   },
+   {
+    "quote": "代理店経由で購入すれば、",
+    "url": "https://cad-kenkyujo.com/zwcad/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語サポートや初期設定支援、トラブル対応",
+    "url": "https://cad-kenkyujo.com/zwcad/",
+    "pass": 3
+   },
+   {
+    "quote": "特に設定することなく日本語になっているため、設定変更などは不要です",
+    "url": "https://cad-kenkyujo.com/zwcad/",
+    "pass": 3
+   },
+   {
+    "quote": "GRAFF TESTERS DESIGN株式会社様",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "総合金属加工メーカーである田中プレス工業株式会社は、2011年に ZWCAD と ZW3D を導入し、設計作業における快適な操作性と工数削減による業務効率化を実現した",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の船舶設計会社であるサンケイ設計は、8年前にZWCADを本格に導入し、そのシームレスな互換性、低コスト、使いやすさに満足し続けています",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社新来島どっく、ZWCAD導入で設計コスト削減と業務効率化を実現",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "日本有数の造船会社、新来島どっくはZWCADを導入",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アドバンス、ZW3D導入で金型設計の効率化とコスト削減を実現",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "試作部品メーカーの株式会社アドバンスが、コストパフォーマンスに優れたZW3Dを導入し、金型設計の効率化を達成",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "日本調査株式会社は、ZWCADを使用して高度循環型社会資本を構築",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "土木構造物の点検・調査、環境・交通等のフィールド調査及び各種データ処理と解析を専門とする日本調査株式会社は、ZWCADを生かし、社会基盤の整備再構築と安全性確保を支援しています",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "〒102-0073 東京都千代田区九段北4丁目3−24KYONI BLDG. 5F",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "sales@zwsoftamerica.com",
+    "url": "https://www.zwsoft.com/",
+    "pass": 1
+   },
+   {
+    "quote": "sales@zwsoftamerica.com",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Contact us today to take control of your profile for",
+    "url": "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Contact us today for pricing options to add your customer",
+    "url": "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Find and Connect Your Local ZWSOFT Reseller Quickly",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Find and Connect with ZWSOFT Reseller",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Platinum Resellers are leaders in the field, recognized for their extensive expertise and proven capabilities to manage the most complex challenges. They consistently deliver outstanding support and guidance, helping customers leverage ZWSOFT's all-in-one CAD/CAE/CAM solutions to achieve sustainable innovation with remarkable efficiency.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Gold Resellers are highly-regarded professionals who combine solid technical knowledge with a strong commitment to customer success. Through their dedication and experience, they ensure smooth project execution at every step, empowering teams to reach their goals with confidence.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "Authorized Resellers play an essential role in our partner ecosystem. By meeting our stringent standards for quality and service, they offer professional solutions that align seamlessly with our mission of empowering sustainable innovation. Customers can trust them for reliable product expertise and responsive support.",
+    "url": "https://www.zwsoft.com/reseller",
+    "pass": 1
+   },
+   {
+    "quote": "channel partners deliver localized sales, support and add‑on apps, ensuring customers succeed worldwide.",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue reinvested in R&D",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "2. Figures for revenue, net profit, and R&D spend have been converted from CNY to USD using an exchange rate of 7.1:1 for reference and consistency.",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "Strategic acquisitions expand capabilities",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "ZWSOFT acquired UK‑based CFD pioneer CHAM, adding the PHOENICS simulation suite to its portfolio, and purchased Bochao Software to enhance transportation‑engineering solutions.",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "First industrial CAD company listed on the STAR Market",
+    "url": "https://www.zwsoft.com/about",
+    "pass": 1
+   },
+   {
+    "quote": "PTC (NASDAQ: PTC) is a global technology provider of the leading IoT and AR platform and field-proven solutions that transform how companies create, operate, and service products. With PTC, global …",
+    "url": "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Don't miss out on having your company listed on the world's",
+    "url": "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At ZWSOFT",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Over 1.4 million users in 90+ countries—including 149 Fortune 500 corporations—trust ZWSOFT’s 25+ years of expertise to drive innovation. Whether it’s pioneering product design in manufacturing or delivering advanced solutions in the AEC sector, we remain dedicated to turning ambitious ideas into reality and empowering sustainable innovation worldwide.",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Alligent Group (Part of Envision Pharma Group)",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of ZWSOFT?",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does ZWSOFT have?",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Zwsoft (SHA:688083) Revenue",
+    "url": "https://stockanalysis.com/quote/sha/688083/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Zwsoft had revenue of 219.80M CNY in the quarter ending September 30, 2026, with 7.61% growth. This brings the company's total for the last twelve months to 935.36M, up 2.38% year-over-year. In the year 2025, Zwsoft had annual revenue of 893.38M with 0.60% growth. That makes Zwsoft the 20,156th largest company in the world by revenue and 4,466th in China.",
+    "url": "https://stockanalysis.com/quote/sha/688083/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/sha/688083/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Stock Price, Funding, Valuation, Revenue & Financial Statements",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Funding, Valuation & Revenue",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "2019 revenue",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "to see revenue data from 2023, 2021, 2019 and more.",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "3 Acquisitions",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": ". Their latest acquisition was",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Instagram is a photo sharing application that allows users to take a photo, apply a filter and share it with friends via Facebook, Twitter, and Flickr. The parent company of Instagram is Burbn.In September 2012, Instagram was acquired by Facebook for $1B. The valuation of Instagram was undisclosed. Other terms of the deal were not released.",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Laboratory Corporation of America Holdings (NYSE: LH), dba LabCorp, provides medical laboratory tests and services through a national network of primary clinical laboratories. Its clients include physician offices, hospitals, managed care organizations, and biotechnology and pharmaceutical companies.",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "EMIS company profiles are part of a larger information service which combines company, industry and country data and analysis for over 145 emerging markets.",
+    "url": "https://www.emis.com/php/company-profile/CN/Zwsoft_CoLtd_Guangzhou___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Zwsoft_CoLtd_Guangzhou____en_12725503.html",
+    "pass": 3
+   },
+   {
+    "quote": "Total Operating Revenue",
+    "url": "https://www.emis.com/php/company-profile/CN/Zwsoft_CoLtd_Guangzhou___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Zwsoft_CoLtd_Guangzhou____en_12725503.html",
+    "pass": 3
+   },
+   {
+    "quote": "Although it is not the official ZW3D website, the publisher is listed as ZWSOFT, so I believe it is provided by the official source.",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I could trace the history of the model created by the AI to edit it, and carry it over to drawing and CAM tasks",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "【2026】ZWCADとは？永久ライセンスの価格・使い方・体験版の導入手順...ZWCAD CAD（コンピュータ支援設計）ソフトの導入事例一覧｜ITトレンドクリスマスキャンペーン 2026｜ZWCAD＋MSPセット購入で20%OFF｜ZWSOFT — Nov 30, 2025 · ZWSOFTから提供されている2DCADの「ZWCAD」に興味があるけれど、目的に合うソフトなのか、費用はいくらなのかとわからないとお悩みではないでしょうか。この記事では、ZWCADの概要や価格・ライセンス情報（永久・ネットワーク）、使い方を解説します。 ZWCAD CAD（コンピュータ支援設計）ソフトの導入事例の一覧を紹介します。導入企業による成功事例や導入効果、選定ポイントのインタビューを紹介します。業界や従業員規模など自社に合う事例を見てみましょう。 クリスマスキャンペーン 2026 ZWCAD＋MSPのセ",
+    "url": "https://cad-kenkyujo.com/zwcad/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 | ZWSOFT — 株式会社新来島どっく、ZWCAD導入で設計コスト削減と業務効率化を実現 日本有数の造船会社、新来島どっくはZWCADを導入。 永久ライセンスによるコスト削減、DWG互換性による既存データ活用、柔軟な設計フロー連携を実現し、設計業務の効率化を推進しまし ...",
+    "url": "https://www.zwsoft.co.jp/story/",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例 - ZWSOFT — サンケイ設計は、ZWCADを使用して環境に優しい未来を築く 日本の船舶設計会社であるサンケイ設計は、8年前にZWCADを本格に導入し、そのシームレスな互換性、低コスト、使いやすさに満足し続けています。",
+    "url": "https://www.zwsoft.com/jp/story/mfg/welltec-",
+    "pass": 3
+   },
+   {
+    "quote": "導入事例-製造業 - ZWSOFT — サンケイ設計は、ZWCADを使用して環境に優しい未来を築く 日本の船舶設計会社であるサンケイ設計は、8年前にZWCADを本格に導入し、そのシームレスな互換性、低コスト、使いやすさに満足し続けています。",
+    "url": "https://www.zwsoft.com/jp/story/mfg",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT - 信頼性の高いCAD/CAMソフトウェアメーカー — 日本の船舶設計会社であるサンケイ設計は、8年前にZWCADを本格に導入し、そのシームレスな互換性、低コスト、使いやすさに満足し続けています。 Hyundai KEFICO Vietnam",
+    "url": "https://www.zwsoft.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Store: Buy ZWCAD, ZW3D Software Online — Explore the ZWSOFT online store for reliable, all-in-one CAx solutions. Purchase ZWCAD and ZW3D software for 2D and 3D CAD, CAM, and CAE needs. Enjoy perpetual licensing and expert support.",
+    "url": "https://www.zwsoft.com/store/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Customer Stories | Global CAD/CAM Case Studies — See how 1.4M+ users drive innovation with ZWSOFT. Explore real-world ZWCAD & ZW3D success stories across AEC and manufacturing industries.",
+    "url": "https://www.zwsoft.com/story",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - ZWSOFT — Technical Support Business Contact About About Us Newsroom Customer Stories Blog Subscribe to Us",
+    "url": "https://www.zwsoft.com/support/zw3d-base-video/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT B2B Case Studies & Customer Successes — ZWSOFT’s all-in-one CAx (CAD/CAE/CAM) solutions have helped professionals bridge the gap between concept and creation. By uniting design, simulation, and manufacturing in one integrated platform, they empower architects, engineers, and designers to streamline complex projects at a fair price. This approach accelerates development cycles and minimizes ",
+    "url": "https://www.casestudies.com/company/zwsoft",
+    "pass": 3
+   },
+   {
+    "quote": "194 ZWSOFT Case Studies, Success Stories, & Customer Stories — ZWSOFT has a 4.8/5 star rating. Learn what their customers think, get 194 free case studies and more.",
+    "url": "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Huynh Duc achieves faster, more accurate design ... — Huynh Duc partnered with ZWSOFT (Computer Software) to solve key challenges. \"From Design to Manufacturing Huynh Duc Thrives with ZW3D All-in-One Solutions\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/zwsoft/case-study/from-design-to-manufacturing-huynh-duc-thrives-with-zw3d-all-in-one-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Revenue, Funding & Valuation - prospeo.io — ZWSOFT has revenue of $21,000,000, estimated valuation of $67,200,000, $19,800,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Zwsoft (SHA:688083) Revenue - Stock Analysis — 4 hours ago · Current and historical revenue information for Zwsoft Co.,Ltd. (SHA:688083) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/sha/688083/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Stock Price, Funding, Valuation, Revenue & Financial ... — ZWSOFT has raised $31.57M over 4 rounds. ZWSOFT's latest funding round was a PIPE for $162.07M on January 1, 2023. ZWSOFT's valuation in March 2021 was $1,432.76M. ZWSOFT's 2019 revenue was $53.02M. ZWSOFT's most recent revenue is from 2019. Sign up for a free demo to see revenue data from 2023, 2021, 2019 and more.",
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "pass": 3
+   },
+   {
+    "quote": "Zwsoft Co.,Ltd. (Guangzhou) (广州中望龙腾软件股份有限公司) (China... — Nov 8, 2026 · It operates in the Software Publishers sector. Zwsoft Co.,Ltd. (Guangzhou) (广州中望龙腾软件股份有限公司) was incorporated on August 24, 1998. It currently has a total number of 1,725 (2022) employees. In Q3C2026, the company reported a net sales revenue increase of 7.8%. A negative growth of 2.61% was recorded in its total assets.",
+    "url": "https://www.emis.com/php/company-profile/CN/Zwsoft_CoLtd_Guangzhou___广州中望龙腾软件股份有限公司___广州中望龙腾软件股份有限公司__Zwsoft_CoLtd_Guangzhou____en_12725503.html",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Co Ltd Guangzhou, 688083:SHH profile - FT.com — 1 day ago · ZWSOFT Co Ltd Guangzhou (688083:SHH) company profile with history, revenue, mergers & acquisitions, peer analysis, institutional shareholders and more.",
+    "url": "https://markets.ft.com/data/equities/tearsheet/profile?s=688083:SHH",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Integrating ZW3D with Generative AI 'Claude/ChatGPT Codex ... Connection with Codex In the case of ChatGPT Codex, the MCP server setup procedure for connection was published on the official ZWSOFT knowledge base (ZWSOFTSUPPORT).",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Integrating ZW3D with Generative AI 'Claude/ChatGPT Codex' via MCP! I tried everything from 3D modeling, assembly, and 2D drawing creation to CAM!｜小原 照記（テルえもん）",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Integrating ZW3D with Generative AI 'Claude/ChatGPT Codex' via MCP! I tried everything from 3D modeling, assembly, and 2D drawing creation to CAM!",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hello, this is Teruemon.",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "I have written on note about my attempts to integrate various 3D CAD software with generative AI using MCP, and this time, I tried it with ZW3D.",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For ZW3D, I used the latest version, 'WuKong 2027'.",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "First, when I asked Google Gemini if ZW3D could be integrated with generative AI via MCP, it replied that it was possible.",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Connection with Codex",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the case of ChatGPT Codex, the",
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "ZWSOFT (@ZWSOFT) / X ZWSOFT has been a trusted provider of all-in-one CAx (CAD/CAE/CAM) solutions since 1998, empowering 1.4 million customers in 90+ countries.",
+    "url": "https://x.com/ZWSOFT",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Middle East (@ZWSOFTme) / Posts / X ZWSOFT Middle East team and our local partners provide software ZWCAD(2D CAD) and ZW3D(3D CAD/CAM) in UAE, KSA, Oman, Kuwait, Qatar, Egypt ...",
+    "url": "https://x.com/ZWSOFTme",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT JAPAN (@ZWSOFT_JAPAN) / X ZWSOFTは、自社開発の 2D CAD、3D CAD/CAM、および電磁/構造シミュレーション技術を備えたオールインワン CAx (CAD/CAM/CAE) ソリューションプロバイダーです。",
+    "url": "https://x.com/ZWSOFT_JAPAN",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT on X: \"Text showing up as in your drawing? It usually ... ZWSOFT has been a trusted provider of all-in-one CAx (CAD/CAE/CAM) solutions since 1998, empowering 1.4 million customers in 90+ countries ...",
+    "url": "https://x.com/ZWSOFT/status/2032279229367206198",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT JAPAN (@ZWSOFT_JAPAN) / X ZWSOFTは、自社開発の 2D CAD、3D CAD/CAM、および電磁/構造シミュレーション技術を備えたオールインワン CAx (CAD/CAM/CAE ...",
+    "url": "https://x.com/ZWSOFT_JAPAN",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "ZWSOFT - LinkedIn ZWSOFT | 45,356 followers on LinkedIn. Empowering Sustainable Innovation with All-in-One CAx Solutions | Since 1998, ZWSOFT’s all-in-one CAx (CAD/CAE/CAM) solutions have helped professionals ...",
+    "url": "https://www.linkedin.com/company/zwsoft/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT | LinkedIn ZWSOFT | 45,365 followers on LinkedIn. Empowering Sustainable Innovation with All-in-One CAx Solutions | Since 1998, ZWSOFT’s all-in-one CAx (CAD/CAE/CAM) solutions have helped professionals bridge the gap between concept and creation. By uniting design, simulation, and manufacturing in one integrated platform, we empower architects, engineers, and designers to streamline complex",
+    "url": "https://in.linkedin.com/company/zwsoft",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT | LinkedIn ZWSOFT | 45.205 seguidores en LinkedIn. Empowering Sustainable Innovation with All-in-One CAx Solutions | Since 1998, ZWSOFT’s all-in-one CAx (CAD/CAE/CAM) solutions have helped professionals bridge the gap between concept and creation. By uniting design, simulation, and manufacturing in one integrated platform, we empower architects, engineers, and designers to streamline comple",
+    "url": "https://mx.linkedin.com/company/zwsoft",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT | LinkedIn ZWSOFT | 45,384 pengikut di LinkedIn. Empowering Sustainable Innovation with All-in-One CAx Solutions | Since 1998, ZWSOFT’s all-in-one CAx (CAD/CAE/CAM) solutions have helped professionals bridge the gap between concept and creation. By uniting design, simulation, and manufacturing in one integrated platform, we empower architects, engineers, and designers to streamline complex ",
+    "url": "https://my.linkedin.com/company/zwsoft",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ZWSOFT - FacebookZWSOFT Việt Nam - FacebookZwsoft 日本 - FacebookZWSOFT LATAM - FacebookIn today’s BIM-driven workflows, smooth data exchange is ...ZWSOFT CAD Competition - FacebookZWCAD - Facebook Nov 23, 2026 · ZWSOFT. 83,822 followers · 111 talking about this · 36 were here. ZWSOFT has been a trusted provider of all-in-one CAx (CAD/CAE/CAM) solutions since 1998, empowering 1.4 million customers i",
+    "url": "https://www.facebook.com/ZWSOFT/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT Việt Nam - FacebookZwsoft 日本 - FacebookZWSOFT LATAM - FacebookIn today’s BIM-driven workflows, smooth data exchange is ...ZWSOFT CAD Competition - FacebookZWCAD - Facebook Nov 27, 2026 · ZWSOFT Việt Nam. 2,148 followers · 24 talking about this · 2 were here. ZWSOFT VIỆT NAM là nhà cung cấp đáng tin cậy phần mềm kỹ thuật và các giải pháp all-in-one CAx. Oct 23, 2026 · Zwsoft 日本. 954 follower",
+    "url": "https://www.facebook.com/ZWSOFTVietnam/",
+    "pass": 3
+   },
+   {
+    "quote": "Zwsoft 日本 - FacebookZWSOFT LATAM - FacebookIn today’s BIM-driven workflows, smooth data exchange is ...ZWSOFT CAD Competition - FacebookZWCAD - Facebook Oct 23, 2026 · Zwsoft 日本. 954 followers · 16 talking about this. ZWSOFTは、自社開発の 2D CAD、3D CAD/CAM、および電磁/構造シミュレーション技術を備え ... ZWSOFT LATAM. 19,961 followers · 5 talking about this · 4 were here. ZWSOFT LATAM Empresa de desarrollo de software de soluc",
+    "url": "https://www.facebook.com/ZWSOFTJapan/",
+    "pass": 3
+   },
+   {
+    "quote": "ZWSOFT LATAM - Facebook ZWSOFT LATAM. 19,961 followers · 5 talking about this · 4 were here. ZWSOFT LATAM Empresa de desarrollo de software de soluciones CAx (CAD/CAM/CAE). Con una presencia global en más de 90 países y con...",
+    "url": "https://www.facebook.com/zwsoftlatam/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.zwsoft.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/product/zwcad/mfg",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/reseller/become-a-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/story",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/inquiry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/inquiry?product=ZWCAD",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/news/zw3d-wukong-2027x-highlights",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/support/zwcad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/download",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.com/download?product=ZWCAD",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://cad-kenkyujo.com/zwcad/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zwsoft.co.jp/story/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.theworks.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/zwsoft",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/zwsoft-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/sha/688083/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/zwsoft/financials",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/CN/Zwsoft_CoLtd_Guangzhou___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E5%B9%BF%E5%B7%9E%E4%B8%AD%E6%9C%9B%E9%BE%99%E8%85%BE%E8%BD%AF%E4%BB%B6%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Zwsoft_CoLtd_Guangzhou____en_12725503.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/ZWSOFT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZWSOFTme",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZWSOFT_JAPAN",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZWSOFT/status/2032279229367206198",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/zwsoft/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/zwsoft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/zwsoft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://my.linkedin.com/company/zwsoft",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZWSOFT/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZWSOFTVietnam/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ZWSOFTJapan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/zwsoftlatam/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZWSOFT",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ZWSOFT_JAPAN",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ZWSOFT",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Zwift",
+    "https://www.zwsoft.com/",
+    "https://www.zwsoft.cn/",
+    "https://edu.zwsoft.com/",
+    "https://www.zwsoft.cn/product/zwcad",
+    "https://zdn.zwsoft.com/",
+    "https://auth.zwsoft.com/Account/Login",
+    "https://www.zwsoft.com/product/zwcad"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "ZWSOFT 日本 導入",
+   "results": [
+    "https://cad-kenkyujo.com/zwcad/",
+    "https://www.zwsoft.co.jp/story/",
+    "https://www.zwsoft.com/jp/story/mfg/welltec-",
+    "https://www.zwsoft.com/jp/story/mfg",
+    "https://www.zwsoft.co.jp/",
+    "https://lp.zwsoft.com/promotion/jp/christmas-eoy-2026",
+    "https://it-trend.jp/cad/14489/case"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZWSOFT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.zwsoft.com/store/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.theworks.co.jp/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.aon.com/japan/company-overview"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZWSOFT Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ZWSOFT manufacturing customer case study",
+   "results": [
+    "https://www.zwsoft.com/story",
+    "https://www.zwsoft.com/support/zw3d-base-video/case-studies",
+    "https://www.casestudies.com/company/zwsoft",
+    "https://www.featuredcustomers.com/vendor/zwsoft/case-studies",
+    "https://www.casestudies.com/company/zwsoft/case-study/from-design-to-manufacturing-huynh-duc-thrives-with-zw3d-all-in-one-solutions",
+    "https://www.youtube.com/playlist?list=PLIKB9JsUVS9aHgh_VgNJk497LQXJtkw2e",
+    "https://www.featuredcustomers.com/vendor/zwsoft/case-studies?p=5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZWSOFT white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.vizrt.com/partner-program/",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.dmv.ca.gov/portal/vehicle-industry-services/business-partner-automation-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZWSOFT founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/zwsoft-revenue",
+    "https://stockanalysis.com/quote/sha/688083/revenue/",
+    "https://www.cbinsights.com/company/zwsoft/financials",
+    "https://www.emis.com/php/company-profile/CN/Zwsoft_CoLtd_Guangzhou___广州中望龙腾软件股份有限公司___广州中望龙腾软件股份有限公司__Zwsoft_CoLtd_Guangzhou____en_12725503.html",
+    "https://markets.ft.com/data/equities/tearsheet/profile?s=688083:SHH",
+    "https://www.crunchbase.com/organization/zwsoft",
+    "https://stockanalysis.com/quote/sha/688083/financials/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ZWSOFT",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/teruemon/n/nfc60a3f199ca?hl=en",
+    "https://note.com/teruemon/n/nfc60a3f199ca",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://tales.note.com/",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ZWSOFT",
+   "results": [
+    "https://x.com/ZWSOFT",
+    "https://x.com/ZWSOFTme",
+    "https://x.com/ZWSOFT_JAPAN",
+    "https://x.com/ZWSOFT/status/2032279229367206198",
+    "https://x.com/ZWSOFT/status/2037450251641004141",
+    "https://x.com/dailycadcam/status/2110598365323178421",
+    "https://x.com/ZWSOFT_JAPAN/status/2127937620386943264"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ZWSOFT",
+   "results": [
+    "https://www.linkedin.com/company/zwsoft/",
+    "https://in.linkedin.com/company/zwsoft",
+    "https://mx.linkedin.com/company/zwsoft",
+    "https://my.linkedin.com/company/zwsoft",
+    "https://jp.linkedin.com/company/zwsoft",
+    "https://vn.linkedin.com/company/zwsoft",
+    "https://www.linkedin.com/products/zwsoft-zw3d/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com ZWSOFT",
+   "results": [
+    "https://www.facebook.com/ZWSOFT/",
+    "https://www.facebook.com/ZWSOFTVietnam/",
+    "https://www.facebook.com/ZWSOFTJapan/",
+    "https://www.facebook.com/zwsoftlatam/",
+    "https://www.facebook.com/ZWSOFT/videos/ifc-import-edit-export-zwcad-2026-11/1454410032493263/",
+    "https://www.facebook.com/groups/zwsoftcadcompetition/",
+    "https://www.facebook.com/zwcad/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZWSOFT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://career.medi-site.co.jp/media/zwsoft/",
+    "https://www.zwsoft.co.jp/blog/zwsoft-interview-by-beginners-link/",
+    "https://www.zwsoft.co.jp/news/取締役社長交代のお知らせzwsoft-japan株式会社/",
+    "https://www.phoenics.co.jp/company.htm",
+    "https://www.crunchbase.com/person/truman-du",
+    "https://www.wantedly.com/companies/zwsoft/members"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZWSOFT X 投稿",
+   "results": [
+    "https://x.com/ZWSOFT",
+    "https://x.com/ZWSOFT_JAPAN",
+    "https://www.zwsoft.co.jp/",
+    "https://www.zwsoft.com/",
+    "https://www.zwsoft.com/user/center",
+    "https://zwsoftsupport.zendesk.com/hc/ja-jp/community/posts",
+    "https://forum.zwsoft.cn/announcement/106508.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式12頁／PDF・画像0件／外部30頁・検索13回）"
+ }
+}

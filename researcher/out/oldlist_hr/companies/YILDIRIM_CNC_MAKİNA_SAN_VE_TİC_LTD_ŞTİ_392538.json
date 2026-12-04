@@ -1,0 +1,341 @@
+{
+ "name": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T19:35:56.867173+00:00",
+ "official_url": "https://www.yildirimcnc.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "YILDIRIM MAKINA PROVIDES SALE AND AFTER SALE SERVICE FOR METAL PROCESSING MACHINES AND ACCESSORIES IN ISTANBUL BAYRAMPASA.",
+    "url": "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Metal - sheet metal processing machines",
+    "url": "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. - maktekfuari.com — YILDIRIM MAKINA PROVIDES SALE AND AFTER SALE SERVICE FOR METAL PROCESSING MACHINES AND ACCESSORIES IN ISTANBUL BAYRAMPASA.",
+    "url": "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "YILDIRIM MAKİNA | CNC YEDEK PARÇA VE SARF MALZEMELERİ — Mesafeli Satış Sözleşmesi MADDE 1- TARAFLAR 1.1- SATICI: Ünvanı : YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. Adresi :Yenidoğan Mah. Yeniçeri Sok. No: 22/1 Bayrampaşa/İstanbul Telefon :+90 212 612 29 72 Fax :+90212 612 29 75 E-mail:siparis@yildirimakina.net 1.2- ALICI: Adı/S ...",
+    "url": "https://www.yildirimcnc.com/sayfalar",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Muhammed Yıldırım - YILDIRIM CNC MAKİNA SAN. VE TİC.LTD.ŞTİ ...Mustafa Çağlar - YILDIRIM CNC MAKİNA SAN. VE TİC.LTD.ŞTİ ...YILDIRIM MAKİNA | CNC YEDEK PARÇA VE SARF MALZEMELERİYILDIRIM MAKİNA | CNC YEDEK PARÇA VE SARF MALZEMELERİYILDIRIM MAKİNAYıldırım Makina | CNC Divizör, Tel Erozyon ve Teknik ServisYıldırım Makina San.Tic.Ltd.Şti. - netmakmakina.com . · Deneyim: YILDIRIM CNC MAKİNA SAN. VE TİC.",
+    "url": "https://tr.linkedin.com/in/muhammed-yıldırım-83532a242",
+    "pass": 3
+   },
+   {
+    "quote": "Mustafa Çağlar - YILDIRIM CNC MAKİNA SAN. VE TİC.LTD.ŞTİ ...YILDIRIM MAKİNA | CNC YEDEK PARÇA VE SARF MALZEMELERİYILDIRIM MAKİNA | CNC YEDEK PARÇA VE SARF MALZEMELERİYILDIRIM MAKİNAYıldırım Makina | CNC Divizör, Tel Erozyon ve Teknik ServisYıldırım Makina San.Tic.Ltd.Şti. - netmakmakina.com Deneyim: YILDIRIM CNC MAKİNA SAN. VE TİC.LTD.ŞTİ. · Konum: 34110 · 36 bağlantı LinkedIn‘de. Mustafa Çağlar a",
+    "url": "https://tr.linkedin.com/in/mustafa-çağlar-8152a0244",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.yildirimcnc.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://yildirim-makina.com/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildirimmakina.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildirimmakina.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildirim-makina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildirim-makina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yildirimmakina.net/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/yildirimcnc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/yildirim-cnc-metal",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yildirimgroup.com/annual-reports",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://companydata.com/company-revenue-lookup/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/in/muhammed-yıldırım-83532a242",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tr.linkedin.com/in/mustafa-çağlar-8152a0244",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://yildirim-makina.com/index.html",
+    "https://www.yildirimcnc.com/iletisim",
+    "https://yildirimmakina.net/",
+    "https://www.yildirimcnc.com/",
+    "https://www.caterpillar.com/ja/company/caterpillar-in-japan/about-caterpillar-japan.html",
+    "https://www.bentley.com/en/company/about-us/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.yildirimcnc.com/",
+    "https://www.yildirimcnc.com/iletisim",
+    "https://yildirimmakina.net/",
+    "https://yildirim-makina.com/",
+    "https://www.yildirimcncmetal.com/",
+    "https://www.yildirimborvek.com.tr/",
+    "https://yildirimmakinacnc.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://yildirim-makina.com/",
+    "https://www.yildirimcnc.com/",
+    "https://yildirimmakina.net/",
+    "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti",
+    "https://www.yildirimcnc.com/sayfalar",
+    "https://tr.linkedin.com/company/yildirimcnc",
+    "https://www.yildirimborvek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.channelnewsasia.com/singapore/pokemon-card-reseller-cheat-450000-6601396"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://tr.linkedin.com/company/yildirimcnc",
+    "https://www.crunchbase.com/organization/yildirim-cnc-metal",
+    "https://www.yildirimgroup.com/annual-reports",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://www.cbinsights.com/company/yildirim/financials",
+    "https://yildirim-makina.com/",
+    "https://www.yildirimgroup.com/media/Annual/Annual-Report-2023.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/login",
+    "https://note.com/sippo79_/n/nefd801448c65",
+    "https://note.com/chokuzen_note/n/n446b6ac7d01d",
+    "https://note.com/shi3zblog/n/n1abc371fac21",
+    "https://note.com/kemushi_san/n/ne9fd7344b569",
+    "https://note.com/hecate_mk2/n/nad05b17ddbbf",
+    "https://note.com/maxmatsuura/n/nb8798f1dadbf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/61583933163918/",
+    "https://www.facebook.com/yildirimcncmakina/",
+    "https://www.facebook.com/yildirim.makina.1/",
+    "https://www.facebook.com/yildirim.makina.31/",
+    "https://www.facebook.com/yildirim.yedek.parca/",
+    "https://www.facebook.com/usedyildirimmakina/about/",
+    "https://www.facebook.com/yildirimcnccom/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. note 社長",
+   "results": [
+    "https://tr.linkedin.com/in/muhammed-yıldırım-83532a242",
+    "https://tr.linkedin.com/in/mustafa-çağlar-8152a0244",
+    "https://www.yildirimcnc.com/iletisim",
+    "https://www.yildirimcnc.com/",
+    "https://yildirim-makina.com/",
+    "https://yildirimmakina.net/",
+    "https://www.netmakmakina.com/tr/ic-anadolu-bolgesi-bayileri/yildirim-makina-santicltdsti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "YILDIRIM CNC MAKİNA SAN. VE TİC. LTD. ŞTİ. X 投稿",
+   "results": [
+    "https://x.com/YILDIRIMMAK",
+    "https://www.yildirimcnc.com/",
+    "https://www.yildirimcnc.com/sayfalar",
+    "https://yildirimmakina.net/",
+    "https://yildirim-makina.com/",
+    "https://tr.linkedin.com/company/yildirimcnc",
+    "https://www.maktekfuari.com/en/brand/yildirim-cnc-makina-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

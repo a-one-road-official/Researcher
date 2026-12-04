@@ -8,8 +8,100 @@
  ],
  "context": "分析の型",
  "kind": "market",
- "researched_at": "2026-12-02T14:56:26.812037+00:00",
+ "researched_at": "2026-12-04T19:16:21.234313+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "登記簿・判決検索・官報といった公的記録を使って、ネット上の企業情報を自分で裏取りする方法を、手順と限界の両面から整理しました",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "危機管理と情報検証の実務で、情報の真偽を判定する作業に長く関わってきた",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "その経験から断言できるのは、ネット上に流通する企業情報の多くは、調査会社に頼まなくても、公的記録を読めば一般読者が自分で裏取りできるということだ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "商業登記・裁判記録・官報がその代表で、ネット上の主張を一次情報で裏取りする際の中核になる",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "ただし、企業の裏取りで実際に使う記録の多くは、いちいち情報公開請求を出さなくても、法定の公示制度として最初から閲覧可能になっている",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "役員の就任日・退任日と本店所在地の履歴を時系列で追うことが、登記簿を企業情報の裏取りに使う基本になる",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "なお、「履歴事項全部証明書」は現在事項に加えて過去の変更履歴も追えるので、企業の裏取りには「現在事項証明書」よりこちらを取り寄せた方がよい",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「本店所在地＝営業実態の所在地」と短絡しないことが、裏取り記事では重要だ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "実際にこの方法で買取大吉と株式会社エンパワーの2社の商業登記を取り寄せ、両社の関係を独立検証した事例として",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "同じ手法で、アクセスジャーナルが報じた株式会社エンパワーをめぐる9つの個別主張を項目別に登記と照合した事例として",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "いずれも、第三者が同じ手順で登記を取れば再現できる検証だ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "企業の裏取りで実務上よく使うのは、まず民事・刑事・行政という事件の性質を頭で分けたうえで、画面上は統合検索または行政事件タブを使い分ける、というやり方だ",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "判決理由のどこに着目すれば、現代のネット告発の検証に橋を架けられるかを、フレームごとに示している",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公的記録は強力な裏取り手段だが、設計上の限界がある",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "公的記録を使えば、ネット上に流通している企業情報の多くは、第三者が独立に裏取りできる",
+    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "公的記録で企業情報を確認する方法 — 商業登記・裁判記録・官報の読み方",
@@ -214,98 +306,6 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "突き合わせ・推定": [
-   {
-    "quote": "登記簿・判決検索・官報といった公的記録を使って、ネット上の企業情報を自分で裏取りする方法を、手順と限界の両面から整理しました",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "危機管理と情報検証の実務で、情報の真偽を判定する作業に長く関わってきた",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "その経験から断言できるのは、ネット上に流通する企業情報の多くは、調査会社に頼まなくても、公的記録を読めば一般読者が自分で裏取りできるということだ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "商業登記・裁判記録・官報がその代表で、ネット上の主張を一次情報で裏取りする際の中核になる",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "ただし、企業の裏取りで実際に使う記録の多くは、いちいち情報公開請求を出さなくても、法定の公示制度として最初から閲覧可能になっている",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "役員の就任日・退任日と本店所在地の履歴を時系列で追うことが、登記簿を企業情報の裏取りに使う基本になる",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "なお、「履歴事項全部証明書」は現在事項に加えて過去の変更履歴も追えるので、企業の裏取りには「現在事項証明書」よりこちらを取り寄せた方がよい",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「本店所在地＝営業実態の所在地」と短絡しないことが、裏取り記事では重要だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "実際にこの方法で買取大吉と株式会社エンパワーの2社の商業登記を取り寄せ、両社の関係を独立検証した事例として",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "同じ手法で、アクセスジャーナルが報じた株式会社エンパワーをめぐる9つの個別主張を項目別に登記と照合した事例として",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "いずれも、第三者が同じ手順で登記を取れば再現できる検証だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "企業の裏取りで実務上よく使うのは、まず民事・刑事・行政という事件の性質を頭で分けたうえで、画面上は統合検索または行政事件タブを使い分ける、というやり方だ",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "判決理由のどこに着目すれば、現代のネット告発の検証に橋を架けられるかを、フレームごとに示している",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公的記録は強力な裏取り手段だが、設計上の限界がある",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "公的記録を使えば、ネット上に流通している企業情報の多くは、第三者が独立に裏取りできる",
-    "url": "https://shiraberu-note.com/public-records-corporate-verification/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
    {
     "quote": "実際にこの方法で買取大吉と株式会社エンパワーの2社の商業登記を取り寄せ、両社の関係を独立検証した事例として",
@@ -337,154 +337,84 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/everprogress/n/n28fc53b2c5cc",
+    "url": "https://ja.wikipedia.org/wiki/%E6%83%85%E5%A0%B1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/n/nde8351a93d60",
+    "url": "https://ja.wikipedia.org/wiki/%E6%83%85%E5%A0%B1%E5%87%A6%E7%90%86",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://kotobank.jp/word/%E6%83%85%E5%A0%B1-79825",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.weblio.jp/content/%E6%83%85%E5%A0%B1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/n/ndfc934686a89",
+    "url": "https://imijiten.net/%E6%83%85%E5%A0%B1%E3%81%A8%E3%81%AF%EF%BC%9F%E6%84%8F%E5%91%B3%E3%80%81%E9%A1%9E%E8%AA%9E%E3%80%81%E4%BD%BF%E3%81%84%E6%96%B9%E3%83%BB%E4%BE%8B%E6%96%87%E3%82%92%E3%82%8F%E3%81%8B%E3%82%8A%E3%82%84/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/itta_usa/n/nd300923856e1",
+    "url": "https://kokugo.jitenon.jp/word/p24525",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/n/n55b1219142c0",
+    "url": "https://jisho.org/search/%E6%83%85%E5%A0%B1",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/clean_broom590/n/n6a97baf21ab3",
+    "url": "https://en.wiktionary.org/wiki/%E6%83%85%E5%A0%B1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wiktionary.org/wiki/%E6%83%85%E5%A0%B1",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.kddi.com/content/glossary/i/information/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.fortisintel.com/insights",
+    "url": "https://en.wikipedia.org/wiki/Intelligence",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.acams.org/ja/training/webinars/masterclass-us-sanctions-policy-implementation-and-enforcement-deep-dive",
+    "url": "https://en.wikipedia.org/wiki/Human_intelligence",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/intelligence",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/all",
+    "url": "https://dictionary.cambridge.org/dictionary/english/intelligence",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.japancia.com/",
+    "url": "https://www.simplypsychology.org/intelligence.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/Note_(%E4%BC%81%E6%A5%AD)",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115852",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://westinghousenuclear.com/media/oreazrme/wec_global-ethics-code-book-japanese.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.wipo.int/documents/d/office-japan/docs-ja-1021_ms.-ogawa-presentation.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://udai.c-learning.jp/s/class/index/cn46310620",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://app.harutaka.jp/interview/questions/256870",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.chukeiren.or.jp/document/p24717/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/yokoyamat_0114/research_experience/30888534?limit=120",
+    "url": "https://www.apa.org/topics/intelligence/",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://s3-external-2.amazonaws.com/investigative-investigative-carrier-840/index.html?413544",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.i-arrc.k.kyoto-u.ac.jp/json/bbses/saveLikeJson/201/861/574",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://srw.wiki.cre.jp/wiki/%E7%89%B9%E5%88%A5:%E3%83%AD%E3%82%B0/122.133.105.138",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/sakaimisato/n/nef31a904a5c1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://hiroshima.repo.nii.ac.jp/records/2035771",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.rand.org/pubs/external_publications/EP70610.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.thecipherbrief.com/case-for-analytic-tradecraft-reform",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.afit.edu/LS/course.cfm?c=305",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.lw.com/admin/upload/SiteAttachments/Alert%202589%20-%20final.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.facebook.com/NationalReconnaissanceOffice/posts/in-intelligence-tradecraft-refers-to-the-specialized-methods-and-tools-used-to-c/1132285329089823/",
-    "status": "robots_disallowed",
-    "method": ""
    }
   ]
  },
@@ -492,227 +422,235 @@
   {
    "query": "情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note） site:note.com",
    "results": [
-    "https://note.com/everprogress/n/n28fc53b2c5cc",
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://note.com/everprogress/n/ndfc934686a89",
-    "https://note.com/itta_usa/n/nd300923856e1",
-    "https://note.com/everprogress/n/n55b1219142c0",
-    "https://note.com/clean_broom590/n/n6a97baf21ab3",
-    "https://note.com/steamrc/n/n076140be94f2"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note） note",
    "results": [
-    "https://note.com/everprogress/n/ndfc934686a89",
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://note.com/everprogress/n/n28fc53b2c5cc",
-    "https://www.fortisintel.com/insights",
-    "https://www.acams.org/ja/training/webinars/masterclass-us-sanctions-policy-implementation-and-enforcement-deep-dive",
-    "https://www.youtube.com/watch?v=wzFU0CRvlCo",
-    "https://note.com/everprogress/all",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://www.japancia.com/",
-    "https://ja.wikipedia.org/wiki/Note_(企業)"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 10
   },
   {
    "query": "情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note） やり方",
    "results": [
-    "https://note.com/everprogress/n/n28fc53b2c5cc",
-    "https://www.youtube.com/watch?v=icHw0qC7miU",
-    "https://gapinc.service-now.com/erc?id=kb_article&sysparm_article=KB0115852",
-    "https://westinghousenuclear.com/media/oreazrme/wec_global-ethics-code-book-japanese.pdf",
-    "https://www.acams.org/ja/training/webinars/masterclass-us-sanctions-policy-implementation-and-enforcement-deep-dive",
-    "https://www.wipo.int/documents/d/office-japan/docs-ja-1021_ms.-ogawa-presentation.pdf",
-    "https://udai.c-learning.jp/s/class/index/cn46310620",
-    "https://app.harutaka.jp/interview/questions/256870",
-    "https://www.chukeiren.or.jp/document/p24717/",
-    "https://ja.wikipedia.org/wiki/情報機関"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 15
+   "n_hits": 10
   },
   {
    "query": "情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note） 事例",
    "results": [
-    "https://note.com/everprogress/n/n28fc53b2c5cc",
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://researchmap.jp/yokoyamat_0114/research_experience/30888534?limit=120",
-    "https://s3-external-2.amazonaws.com/investigative-investigative-carrier-840/index.html?413544",
-    "https://www.i-arrc.k.kyoto-u.ac.jp/json/bbses/saveLikeJson/201/861/574",
-    "https://srw.wiki.cre.jp/wiki/%E7%89%B9%E5%88%A5:%E3%83%AD%E3%82%B0/122.133.105.138",
-    "https://note.com/sakaimisato/n/nef31a904a5c1",
-    "https://hiroshima.repo.nii.ac.jp/records/2035771",
-    "https://www.moj.go.jp/content/001415311.pdf",
-    "https://www.ipsj.or.jp/ipsjcode-jirei.html"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 13
+   "n_hits": 10
   },
   {
    "query": "intelligence tradecraft applied to business research alternative data proxy observation ethics",
    "results": [
-    "https://www.cia.gov/resources/csi/static/Tradecraft-Primer-apr09.pdf",
-    "https://www.rand.org/pubs/external_publications/EP70610.html",
-    "https://www.thecipherbrief.com/case-for-analytic-tradecraft-reform",
-    "https://www.afit.edu/LS/course.cfm?c=305",
-    "https://www.lw.com/en/insights/2020/03/lw-alternative-data-regulatory-and-ethical-issues-for-financial-services-firms-to-consider",
-    "https://www.facebook.com/NationalReconnaissanceOffice/posts/in-intelligence-tradecraft-refers-to-the-specialized-methods-and-tools-used-to-c/1132285329089823/",
-    "https://www.youtube.com/watch?v=MWJZsW9HooY",
-    "https://corpgov.law.harvard.edu/2024/04/23/alternative-data-a-coso-perspective/",
-    "https://scholarworks.waldenu.edu/cgi/viewcontent.cgi?article=5081&context=dissertations",
-    "https://www.linkedin.com/pulse/from-data-defensible-judgment-integrating-formal-tradecraft-gobin-obdoe"
+    "https://en.wikipedia.org/wiki/Intelligence",
+    "https://en.wikipedia.org/wiki/Human_intelligence",
+    "https://www.merriam-webster.com/dictionary/intelligence",
+    "https://dictionary.cambridge.org/dictionary/english/intelligence",
+    "https://www.simplypsychology.org/intelligence.html",
+    "https://www.apa.org/topics/intelligence/",
+    "https://www.psychologytoday.com/us/blog/hide-and-seek/201811/what-is-intelligence",
+    "https://www.britannica.com/science/human-intelligence-psychology",
+    "https://dictionary.cambridge.org/us/dictionary/english/intelligence",
+    "https://www.psychologytoday.com/us/basics/intelligence"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 10
   },
   {
    "query": "site:note.com 情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note）",
    "results": [
-    "https://note.com/everprogress/n/n28fc53b2c5cc",
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://note.com/everprogress/n/ndfc934686a89",
-    "https://note.com/itta_usa/n/nd300923856e1",
-    "https://note.com/everprogress/n/n55b1219142c0",
-    "https://note.com/fujiosamu/n/nc3c50a4bbd57",
-    "https://note.com/steamrc/n/n076140be94f2"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:x.com 情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note）",
    "results": [
-    "https://jf.x.com/images/media-preview/2123386306067886325",
-    "https://x.com/takehikohayashi/status/2093468060003045541",
-    "https://x.com/AandS_KSB1983/status/2070681804173165000",
-    "https://help.x.com/ja/rules-and-policies/x-law-enforcement-support",
-    "https://x.com/kwansei_up/status/2041709633665167662",
-    "https://x.com/NEC_jp_pr/status/2033760774368227418",
-    "https://x.com/osakabegoshi/status/2047518834635289003"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com 情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note）",
    "results": [
-    "https://jp.linkedin.com/posts/noriko-y-1600b72b_ethics-compliance-倫理-activity-7350645738038575106-XD0j",
-    "https://www.linkedin.com/company/meta",
-    "https://jp.linkedin.com/pulse/韓国における企業信用調査-hiroyuki-nakamura",
-    "https://www.linkedin.com/pulse/日本のバイオベンチャーの企業価値評価ー評価手法と主要概念ー-takuya-kano-e7dnc",
-    "https://jp.linkedin.com/pulse/balancing-ethical-lines-osint-investigations-perspective-a-nico-pugh-demcc?tl=ja",
-    "https://jp.linkedin.com/pulse/data-privacy-market-research-compliance-ethical-use-2025-data-vella-itunc?tl=ja",
-    "https://jp.linkedin.com/pulse/what-business-research-methods-comprehensive-guide-primary-gxeqf?tl=ja"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com 情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note）",
    "results": [
-    "https://www.facebook.com/kigyou.cyousa/",
-    "https://www.facebook.com/OldTownCoffeeTeaandSpice/",
-    "https://www.facebook.com/hikari0819/",
-    "https://www.facebook.com/diversitystudy/",
-    "https://www.facebook.com/chizaijuku/posts/侵害予防調査ゼミ開講演習課題の製品について侵害予防調査を行い調査報告書の作成までをフレームワークに基づいて行います調査対象を特定し漏れのない検索式を作成してスク/802689235678793/",
-    "https://www.facebook.com/yousuke.nishi.web/videos/裁判の傍聴に伺ってきました市政にも関連する事件等を通じて丁寧な調査研究を行い提言していければと考えています西-洋介公式lineアカウント-httpnavcxif/1022436296845812/",
-    "https://www.facebook.com/marketplace/item/1054057094014625/"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note） note 社長",
    "results": [
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://note.com/everprogress/n/n28fc53b2c5cc",
-    "https://www.kansashistory.gov/archives/285331",
-    "https://tsukuba.repo.nii.ac.jp/records/2025748",
-    "https://researchmap.jp/toga/research_experience/50120166",
-    "https://s3-external-2.amazonaws.com/investigative-investigative-carrier-840/index.html?413544",
-    "https://note.com/sakaimisato/n/nef31a904a5c1",
-    "https://www.mql5.com/ja/publish/1/1/43085549",
-    "https://repository.dl.itc.u-tokyo.ac.jp/records/51854",
-    "https://ja.wikipedia.org/wiki/加藤貞顕"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
     "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 14
+   "n_hits": 12
   },
   {
    "query": "情報機関の手法を企業調査に（代理観測・倫理の線・裁判記録）（everprogress note） X 投稿",
    "results": [
-    "https://researchmap.jp/toga/research_experience/50120166",
-    "https://s3-external-2.amazonaws.com/investigative-investigative-carrier-840/index.html?413544",
-    "https://www.themoonlight.io/ja/review/relevant-information-in-tdd-experiment-reporting",
-    "https://japan.cnet.com/article/35051718/",
-    "https://repository.dl.itc.u-tokyo.ac.jp/records/51854",
-    "https://current.ndl.go.jp/node/43137",
-    "https://irdb.nii.ac.jp/03873/0004549333",
-    "https://meiji.repo.nii.ac.jp/records/2000452",
-    "https://kaken.nii.ac.jp/report/KAKENHI-PROJECT-14652008/146520082003jisseki/",
-    "https://ja.wikipedia.org/wiki/情報機関"
+    "https://ja.wikipedia.org/wiki/情報",
+    "https://ja.wikipedia.org/wiki/情報処理",
+    "https://kotobank.jp/word/情報-79825",
+    "https://www.weblio.jp/content/情報",
+    "https://imijiten.net/情報とは？意味、類語、使い方・例文をわかりや/",
+    "https://kokugo.jitenon.jp/word/p24525",
+    "https://jisho.org/search/情報",
+    "https://en.wiktionary.org/wiki/情報",
+    "https://ja.wiktionary.org/wiki/情報",
+    "https://biz.kddi.com/content/glossary/i/information/"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 10
   },
   {
    "query": "intelligence tradecraft applied to business research alternative data proxy observation ethics site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/nauandrew",
-    "https://www.linkedin.com/posts/vandeleurjeroen_nvisoxredamon-activity-7518677359034519552-Tj7F",
-    "https://www.linkedin.com/in/tanner-od",
-    "https://www.linkedin.com/posts/joas-antonio-dos-santos_osint-threatintelligence-cybersecurity-activity-7501434255844196352-mmEx",
-    "https://www.linkedin.com/in/nicholas-gelston",
-    "https://www.linkedin.com/posts/vandana-verma_aigovernance-responsibleai-trustworthyai-activity-7439007514546925568-yWtU",
-    "https://www.linkedin.com/in/kyle-avery",
-    "https://tz.linkedin.com/in/matrix-leons-77793a340",
-    "https://www.linkedin.com/in/luissahuquillo",
-    "https://www.linkedin.com/in/nishith-lakhnotra"
+    "https://en.wikipedia.org/wiki/Intelligence",
+    "https://en.wikipedia.org/wiki/Human_intelligence",
+    "https://www.merriam-webster.com/dictionary/intelligence",
+    "https://dictionary.cambridge.org/dictionary/english/intelligence",
+    "https://www.simplypsychology.org/intelligence.html",
+    "https://www.apa.org/topics/intelligence/",
+    "https://www.psychologytoday.com/us/blog/hide-and-seek/201811/what-is-intelligence",
+    "https://www.britannica.com/science/human-intelligence-psychology",
+    "https://dictionary.cambridge.org/us/dictionary/english/intelligence",
+    "https://www.psychologytoday.com/us/basics/intelligence"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
    "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 26,
+ "runs": 27,
  "first_researched_at": "2026-11-05T04:41:12.403629+00:00"
 }

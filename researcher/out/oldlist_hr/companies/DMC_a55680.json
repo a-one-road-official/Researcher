@@ -1,0 +1,2570 @@
+{
+ "name": "DMC",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T19:25:42.869156+00:00",
+ "official_url": "https://www.dmc.com/JP/ja",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address",
+    "value": "Minami Azabu Compound #201 3-10-19 Minami Azabu, Minato-ku, Tokyo 106-0047",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "203, Toa Shiba Garden, 1-7-4, shibadaimon, Minato-Ku Tokyo 105-0012",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "505-506, 5th Floor Raja House, Nehru Place, New Delhi -110019",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "6th Floor, Nakane Building, 2-4-4 Shibadaimon, Minato-ku, Tokyo 105-0012",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "1F, Office Vera Nihonbashi-hakozaki, 27-9 Nihombashi-hakozaki, Chuo-ku, Tokyo 103-0015",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "#1004, 5-12-11 Shimbashi, Minato-ku, Tokyo 105-0004",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Sabokaikan bekkan 4F, 2-7-4 Hirakawacho Chiyoda-ku Tokyo 102-0093",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Toranomon Y-CO Bldg. 8F, 5-12-1 Toranomon, Minato-ku, Tokyo, 105-0001,Japan",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "4-31-8 Asakusa, Taito-ku, Tokyo 111-0032",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "4-4-1 Toranomon, Minato-ku, Tokyo 105-6905",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "15th Floor, Flat no 1511-1512, Narain Manzil, 1511-1512, Barakhamba Rd, Connaught Place, New Delhi, Delhi -110001",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "301 A, 3rd Floor, D Mall, Netaji Subhash Place, Pitampura, New Delhi-110034, India",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "1382-5 Shimo Okamoto Machi, Takayama city, Gifu 506-0052, Japan",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "308, DLF Avenue, Courtyard Wing, third floor, Saket, New Delhi 110017",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "45-4-401 Higeuchi Building, Tobe Honcho, Nishi-ku, Yokohama, Kanagawa 220-0041",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Kaminarimon Hasegawa Building 9F, 2-19-1 Kaminarimon, Taito-ku, Tokyo 111-0034",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "4F, MG Tamachi Building, 4-3-7, Shiba, Minato-ku, Tokyo 108-0014",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "3F Ginza Kobiki building, 7-16-21, Ginza, Chuo-ku, Tokyo",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "5-6-15 Kida-Cho, Nada-Ku Kobe city, Hyogo 657-0034",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "5F, Tokyo Front Terrace, 2-3-14 Higashi-Shinagawa, Shinagawa-ku, Tokyo 140-8604",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "6F, Deux-sept Ⅱ 2-39-10, Tohoku, Niiza city, Saitama 352-0001",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "1-11-9, Minamisemba, Chuoku, Osaka-shi, Osaka, Japan",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "132-5, Higashi-Ikoma-Tsukimi-Cho, Ikoma city, Nara, 630-0214",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Central Building 2nd Floor, 1-1-5 Kyobashi, Chuo-ku, Tokyo, 104-0031",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Sakae Bld. 3rd floor 2-14-7, Akasaka, Minato-ku, Tokyo 107-0052",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Tensho-Ikebukuro Nishiguchi Bldg. 412, 2-13-4 Ikebukuro, Toshima-ku, Tokyo  171-0014",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Nihonbashi Dia Bldg. 11F, 1-19-1, Nihonbashi, Chuo-ku, Tokyo, 103-8266",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "5-3-11 Shinohara Minami-cho, Nada Ward, Kobe city, Hyogo 657-0059",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "A 527, 5th Floor, Logix Technova, Sector 132, Noida Expressway, Noida (NCR) - 201 305",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "2-29-10, Shinmachi, Setagaya-ku, Tokyo 154-0014",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Shin-Osaka Marubiru Shinkan Bldg. 10th floor, 1-18-27 Higashi-Nakajima Higashi Yodogawa-Ku Osaka 533-0033",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Park View, No 17, 2nd Floor, Curve Road, Tasker Town, Bengaluru - 560 051",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "1F Ishida Bldg. 3-6 Nakano honmachi Saidaiji Higashi-ku, Okayama city Okayama 704-8192",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "2-1-204 Funado, Ashiya city, Hyogo 659-0093",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "2nd Floor Ginza Musashino Bldg, 7-17-1 Ginza, Chuo-ku, Tokyo 104-0061",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "3F Fujisawa Shoko Kaikan, 607-1 Fujisawa, Fujisawa City, Kanagawa 251-0052",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Coba Ebisu 1F Noie 1-33-6 Ebisu nishi, Shibuya-ku, Tokyo 150-0021",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "208, I-town plaza, 6-21-1 Nishi-Shinjuku, Shinjuku-Ku, Tokyo 160-0023",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "805, Oizumi Shimbashi 2nd Building, 3 Chome-11-8, Shimbashi, Minato-ku, Tokyo 105-0004",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "6F, 11-8 Hisamatsu-cho, Nihonbashi, Chuo-ku, Tokyo 103-0005",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "3F, Shiba Oi Building, 4-6-5, Shiba, Minato-ku, Tokyo 108-0014",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "801-802, Nirmal Tower, 26 Barakhamba Road, New Delhi 110-001",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Address",
+    "value": "Atlas Bldg 6F, Azabujuban, 1-5-10, Minato-ku, Tokyo 106-0045",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "info@arigatojapan.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "sales@asahitravelservice.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "asia-group@bojt.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@bonsai-travel.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@dh-japan.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@exotic-japan.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "india@hanatourjapan.jp aman@hanatourjapan.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "t-kawagoe@busde.com, r-maki@busde.com, ke-ishikawa@busde.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "outbound-india@his-world.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "amandeep.grover@group-miki.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "npn@ilovejapandmc.jp jp.ops@ilovejapandmc.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@japanawaits.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@japandreamtour.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "taka.kurosaki@etours.jp, ankit@etours.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "travel-sales@compasscorp.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "contact@journey-japan.org,  sunny@journey-japan.org,  radhika@journey-japan.org,  rajesh@journey-japan.org",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "asia-team3@gmt.jtb.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@kn-tours.net",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "contact@maroventure.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "mika_n@mit-international.net",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "support@motenas-japan.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "mtjtokyo@mtj-corp.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "general@nexus-travel.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "agent_itd@nta.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "japan@risingdestinations.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "vivek@risingdestinations.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@sakuratours.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "sales@scenicjapantours.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "sales@sugiyamacreate.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "travel@tas-japan.net",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "contact@oshintours.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "contact@toki.tokyo",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@topviewholiday.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@travezee.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "to-labell.in@tsunagaru.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "japandmc@utsindia.net",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "label": "Email",
+    "value": "info@yandmtokyo.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "the perfect project kit for you",
+    "url": "https://www.dmc.com/JP/ja",
+    "pass": 1
+   },
+   {
+    "quote": "Expressing Love Through Embroidery",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Why You Need 5-10 Craft Projects On The Go",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Craft Psychology: How crafting promotes health, Book",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "DMC has a rich heritage of quality and innovation. All our thread is made in the same factory in Mulhouse, France where it has been made since 1898. DMC is woven into the fabric of the community, our history is everywhere you look and many residents are proud of their personal connections to the company.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Exposition des produits de l'industrie française.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Exposition des produits de l'industrie française",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "L’Association Préventive des Accidents",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "successfully influences health and safety laws in France and Germany that protect workers.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Continuing its success into the future, DMC is now part of the wider DMC Group that brings together iconic, market-leading, needlecraft brands Rowan, Sirdar and Wool and the Gang. Each with its own strong heritage for producing quality threads, yarns and patterns. The Group also owns Tilsatec, a manufacturer of cut-resistant technical yarns and PPE.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "In 1746 Jean-Henri Dollfus, Jean-Jacques Schmalzer and Samuel Koechlin started a joint venture to manufacture indienne in France. Indienne is a colorful printed fabric originally developed by artisans in India. These lightweight printed fabrics created a revolution in fashion because they made colorful patterned fabric affordable for the masses.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "\"DMC’s heritage is present every day, through the century old machines we are using, through the beautiful colours we are producing every day and through this exceptional building in which we are working.\"",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Jean-Luc Barbier – Technical Product Development Manager",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Edmée Baudrey – Product Display Executive",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Hubert Hoerth – Product Manager",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "For more information, please read our privacy policy",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "学会開催を支える福井県のMICE助成制度 50人規模から対象、最大1,380万円／PR（福井県MICE特集3）",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "主催者の負担減と参加者満足を両立する/PR",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "本気の開催支援とまちが持つ豊かな魅力/PR",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "一方で、DMO（Destination Management/Marketing Organization）は、地域全体の観光振興やマーケティングを担う組織です",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "Préfecture de Kyoto — 旅行業の登録 (catégories, actifs minimaux, gestionnaires, 旅行サービス手配業)",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "Préfecture de Tottori — 旅行業の登録 (montants des dépôts de garantie)",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "Heisei Enterprise, Inc.",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "pranay@ilovejapandmc.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "JTB Global Marketing & Travel Inc.",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "Noida Expressway, Noida (NCR) - 201 305",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "We elevate your product offerings through:",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Seamless travel execution that protects your brand's reputation, exceeds your clients' expectations, and drives repeat bookings.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Our diverse travel business provides travel agents with a wide range of products and services designed to delight their clients travelling to Japan.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Benefit from our established partnerships to secure highly competitive rates, premium hotel allotments, and innovative, safe experiences.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your brand equity with our 100% white-label service, allowing you to seamlessly market our curated itineraries under your own brand identity.Bespoke",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Optimize your independent travel offerings with our flexible, meticulously curated Fully Independent Traveler (FIT) and guaranteed departure programs.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Designed specifically for the european market, we provide reliable, high-quality ground arrangements for solo travelers and small, groups.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Professional & Institutional Travel:",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Backed by an extensive local network of premium vendors and venues, we guarantee that every event operates flawlessly, adhering to the highest global standards of service, safety, and organization.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "You shouldn't have to navigate an 8-hour time difference to get a prompt response.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "provide fast, seamless support in your native language and within your time zone. Because our teams deeply understand their local outgoing travel markets, they work alongside you to design tailor-made journeys perfectly calibrated for your specific travelers.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "On the ground, our Tokyo office transforms those briefs into flawless realities. As part of the prestigious H.I.S. Group, our MIKI Travel team leverages decades of excellent supplier relationships. This unrivaled local network guarantees highly competitive B2B rates, flexible operational services, and seamless logistical arrangements across Japan.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Our London office supports UK and Ireland travel professionals with fast, in-time-zone assistance for tailor-made Japan programmes. We provide bespoke itinerary design, quick quotations, and full operational support for FITs, groups, and MICE. As a Japan-specialist DMC, we ensure seamless communication and reliable on-the-ground delivery in Japan.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Professional guides available in English",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "From Madrid, we serve Spain and Spanish-speaking B2B partners with dedicated Japan travel support. We offer customised itineraries, competitive quotations, and full product assistance in Spanish, all aligned with local business hours. Our Japan-based operations ensure smooth execution and authentic experiences.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Professional guides available in Spanish, and English",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Our Rome office supports Italy and Central Eastern Europe with expert Japan travel solutions for agencies and tour operators. We provide tailored itineraries, group and FIT quotations, and responsive B2B services, fully connected with our Japan operations team.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Professional guides available in Italian, and English",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "From Geneva, we assist Swiss travel professionals with premium Japan DMC services. We deliver fast itinerary planning, quotations, and operational support in the same time zone, ensuring efficient communication and high-quality Japan travel experiences for FITs, groups, and luxury travel.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Professional guides available in English, French, and German",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Booking services for all types of transportation, including trains, buses, and private transfers→ Official JR Pass reseller in Switzerland",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "\"DMC Japan by Knt\" is a division of Kinki Nippon Tourist Blue Planet Co.,Ltd., a leading Wholesale Travel Company of hospitality professionals in Japan since 1947.",
+    "url": "https://www.dmcjapan-knt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We provide one-stop service for events held in Japan, handling everything from designing unique programs to handling operations and logistics.",
+    "url": "https://www.dmcjapan-knt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our specialist team is highly qualified to provide services for every aspect of international conferences and conventions. Our extensive experience and in-depth knowledge of Japan will turn your ideas into a successful event.",
+    "url": "https://www.dmcjapan-knt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sports travel is our game and we have a world of experience in it. As Japan’s top sports travel provider, we have done it all. Let us put together your sporting event tour and you won’t be disappointed.",
+    "url": "https://www.dmcjapan-knt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Package Plan & Pricing (My First Japan! 2027)",
+    "url": "https://www.dmcjapan-knt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "we offer top destination management services all over Japan. We would be proud to work with you.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "This email address is being protected from spambots. You need JavaScript enabled to view it.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Destination video Japan",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "At Kintetsu DMC Japan, we emphasize that Japan is not merely visited; it is an experience that engages the senses, stimulates the intellect, and evokes emotions. As the foremost Japan DMC, we possess the cultural mastery, imagination, and precise implementation skills that drive us to go above and beyond the extraordinary in crafting Japan events and travel.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Hokkaido and Okinawa both earth and summer wonders provide us jaw dropping views, and Tokyo's high modern marvels are eclectic. The timeless powerful traditions of Japan, enhanced by modern technology brings amazing food and hospitality.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We pride ourselves as cultural interpreters because we have the insights and knowledge of the history and cutures.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In every event we ensure every action is calculated Japanese creativity and culture. Whether it's an international conference, luxury incentive, event launch, and even cultural immersive programs, we have it all and every detail is ensured to have the Japanese precision.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Because of our established partnerships with Japan's premier hotels, venues, craftsmen, and service providers, we are able to offer unparalleled quality and value.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "いいえ, 日本版に留まります",
+    "url": "https://www.dmc.com/JP/ja",
+    "pass": 1
+   },
+   {
+    "quote": "2026年7月事業開始「Japan DMC Network」1兆円規模の高付加価値インバウンド旅行市場を取り込む地方誘客戦略 - MICE TIMES ONLINE",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月事業開始「Japan DMC Network」1兆円規模の高付加価値インバウンド旅行市場を取り込む地方誘客戦略",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年7月1日、欧米豪や中東などのロングホール市場や、富裕層向けの旅行手配を専門とする事業者が連携した日本初※のコンソーシアム「Japan DMC Network」（JDN）が事業を開始しました",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、訪日旅行における消費額の大きな割合を占める高付加価値な旅行者を日本の地方地域へ誘客するための課題と、同団体が提供する解決策についてご紹介します",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "※日本初＝ロングホール市場、富裕層・高付加価値旅行を専門とするDMCが横断連携するコンソーシアムとして",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "日本各地が世界の旅行者から持続的に選ばれる未来を実現するための展望",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "こうした構造的な課題を解決するため、「Japan DMC Network」は日本各地の観光資源と、海外市場に精通した「DMC」をつなぐ役割を担います",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "日本政府は2030年に訪日外国人旅行消費額15兆円という目標を掲げています",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "「Japan DMC Network」は、インバウンドの観光需要を日本各地へ分散させることを組織の使命として掲げています",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "一部の有名な観光地だけでなく、豊かな自然や歴史を持つ日本各地が世界中の旅行者から持続的に選ばれる未来の実現に向けて、参画する自治体や事業者の輪を今後さらに広げていく方針です",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "名称：Japan DMC Network（略称：JDN）",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "組織形態／運営主体：任意団体（運営事務局：KEN株式会社内）",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "会長：野口 貴裕（BOJ株式会社 代表取締役 兼 LUXE OKINAWA CEO）",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "発足時の参画企業：役員企業5社（BOJ株式会社／KEIDO JAPAN合同会社／株式会社フーディニ／KEN株式会社／株式会社ジェイ・リンクス）",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "所在地：〒111-0034 東京都台東区雷門2-3-12 メッツ宮嶋7階（KEN株式会社内）",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "https://japandmcnetwork.com/",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "YDMS株式会社（横浜DMC）が公式ウェブサイトを公開 横浜のMICEと観光をワンスト...",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "【取材】AIキュレーターがつなぐ、日本の文化と上質な体験",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "新卒入社3名のこれまでと、これから/株式会社ホットスケープ【MICEキャリアナビ】",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "【韓国・釜山特集】大阪から新造客船フェリーで直結！西日本と近いアジア有数のMICE都市・釜山のMICE/ワーケーション最前線",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan MICE EXPO 2024",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "MICE TIMES ONLINEは株式会社イザンの登録商標です",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "DMCとは？旅行会社やDMOとの違いや役割をわかりやすく解説 | 外国人向け伝統文化体験｜モテナス日本",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、海外企業が日本でインセンティブ旅行を実施する場合、一般的な観光ツアーでは体験できない和太鼓体験、寺院での特別拝観などを企画できるのもDMCならではの強みです",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "近年は訪日インセンティブ旅行の需要が高まっており、日本文化を活かした体験型プログラムへの関心も増えています",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "浅草は外国人向けインセンティブ旅行にふさわしいのか？企業が知るべき日本文化体験の価値",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "価値のある日本文化体験ができる場所インセンティブ旅行で日本を訪れる場合、「観光だけでは物足りない」「仕事や接待にもつながる価値のある体験をしたい」と考える方…",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、「東京から京都への社員旅行を手配したい」という場合、移動手段やホテルの予約、観光施設のチケット手配などを行ってくれます",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "海外旅行会社が日本ツアーを販売する場合、日本国内での宿泊先や観光施設の手配をランドオペレーターが行うことがあります",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "海外企業が優秀な社員を日本へ招待するインセンティブ旅行を企画する場合、DMCは目的に合わせたプログラムを提案します",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "茶道体験や伝統工芸体験などの日本文化を取り入れた企画を設計し、会場選定から運営スタッフの手配、当日の進行管理まで一括して対応可能です",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "「海外のビジネスパートナーを日本へ招待したいが、どうすれば満足してもらえるのかわからない」「外国人富裕層を接待するときに気を付けるべきポイントってあるの？」…",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "インセンティブ旅行とは、優秀な社員や販売代理店への報奨として実施される旅行のことです",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "相撲部屋の朝稽古見学や歌舞伎鑑賞、日本庭園での特別なレセプションなど、日本文化を活かした企画は海外ゲストからも高い評価を得ています",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "インセンティブ旅行｜日本の文化を体験し、チームの結束力を高める",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "今回ご依頼が合った企業様からのご要望は？ ～神田神宮の洗練された空間で、日本文化を五感で味わう特別体験～ 企業様より「特別なロケーションで、多様な日本文化を体…",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "日本文化を活かした特別な体験を企画できることが強み",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "訪日インセンティブ旅行では、「日本ならでは」の体験を求める海外ゲストが少なくありません",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "例えば、寺院や旅館で靴を脱ぐ文化、温泉の利用マナー、食事の作法など、日本人にとって当たり前のことでも海外ゲストには分かりにくい場合があります",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "DMCは海外ゲストの文化背景を理解したうえで適切な案内を行うため、参加者が安心して日本文化を楽しめる環境づくりをサポートします",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の長寿企業とものづくりの現場に学ぶ 企業視察・工場見学 企業視察・工場見学 モテナス日本の企業視察・工場見学 モテナス日本では、日本企業への視察や工場見学を…",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "外国人におすすめの日本文化体験10選｜接待・研修で失敗しない選び方",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "外国人向けの接待や企業研修、インセンティブ旅行を企画する際、「せっかく日本に来てもらうなら、日本らしい体験を用意したい」と考える企業担当者の方も多いのではな…",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "訪日インセンティブ旅行のDMCならモテナス日本へ",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "特に海外ゲストを迎える場合は、文化や言語への配慮、日本らしい体験の提供、当日のスムーズな運営など、多くの専門知識が求められます",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "そのような訪日法人旅行をサポートするDMCとして、多くの企業から選ばれているのがモテナス日本です",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "モテナス日本は、",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "1社ではなくチームで富裕層を全国へ 日本初のDMC連携「Japan DMC Network」に聞く、地方誘客の今 | 訪日ラボ",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "1社ではなくチームで富裕層を全国へ 日本初のDMC連携「Japan DMC Network」に聞く、地方誘客の今",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "同士が連携する日本初のコンソーシアム「Japan",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "訪日ラボは、JDN会長の野口貴裕氏（BOJ株式会社 代表取締役）、理事の金馬あゆみ氏（株式会社ジェイ・リンクス 代表取締役）、木下優氏（KEN株式会社 代表取締役）を取材",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "富裕層インバウンドの地方誘客へ DMC・自治体が連携する「Japan DMC Network」が本格始動",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "── 7月に本格始動したJDNは、ロングホール市場*や富裕層を専門とするDMC同士が連携する日本初のコンソーシアムとお聞きしました",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー様向けのインバウンドの新常識｜セルフサンプリングサービス「trial JAPAN」",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のDMCとは：役割と選び方、旅行業登録の確認 | SHINOGI DMC",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のDMCとは：役割、旅行業登録、選び方と注意点",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "日本で法人グループを受け入れるDMC（デスティネーション・マネジメント・カンパニー）の実際の役割、旅行業法上の登録区分、契約前に確認すべき質問、標準的なスケジュールと手数料の考え方をまとめました",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "海外の企業やイベント会社からブリーフを受け取り、見積もり付きのプログラムに落とし込み、日本の事業者と契約を結び、当日の運営まで責任を持ちます",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "次に、各サービスを現地で、多くの場合日本語で交渉し、取引実績のある相手にしか応じない事業者とも調整できること",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "DMC has a rich heritage of quality and innovation. All our thread is made in the same factory in Mulhouse, France where it has been made since 1898. DMC is woven into the fabric of the community, our history is everywhere you look and many residents are proud of their personal connections to the company.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "• Power weaving plant installed.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Continuing its success into the future, DMC is now part of the wider DMC Group that brings together iconic, market-leading, needlecraft brands Rowan, Sirdar and Wool and the Gang. Each with its own strong heritage for producing quality threads, yarns and patterns. The Group also owns Tilsatec, a manufacturer of cut-resistant technical yarns and PPE.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "- DMC. The business was highly successful, winning awards at the huge industrial exhibitions of the time.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We collaborate closely with tour operators and travel agencies to design and execute leisure group tours grounded in deep destination knowledge and local expertise.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Our Rome office supports Italy and Central Eastern Europe with expert Japan travel solutions for agencies and tour operators. We provide tailored itineraries, group and FIT quotations, and responsive B2B services, fully connected with our Japan operations team.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Manufacturing and Quality Control | DMC, Inc.",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Automation & Intelligence",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering intelligent factory floor systems, including electrical & mechanical design and build; PLC, SCADA, MES, and robotics programming",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Rockwell FactoryTalk Programming",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Networking and Cybersecurity",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Developing automated test systems for R&D, product development, and manufacturing end-of-line testing",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware-In-the-Loop Test Systems for Aerospace & Defense",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated engineering services for product design, fabrication, assembly, and production line deployment",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Contract Manufacturing Services",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Prototype Manufacturing",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Manufacturing and Quality Control",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Automation and Intelligence",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC provided manufacturing automation and vision quality control programming support to a molding supplier for medical devices. DMC assisted the customer with validation consultation and documentation, production and process improvement decisions, data acquisition, and data analysis.",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Automation & Intelligence",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering intelligent factory floor systems, including electrical & mechanical design and build; PLC, SCADA, MES, and robotics programming",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Rockwell FactoryTalk Programming",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Networking and Cybersecurity",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Developing automated test systems for R&D, product development, and manufacturing end-of-line testing",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware-In-the-Loop Test Systems for Aerospace & Defense",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated engineering services for product design, fabrication, assembly, and production line deployment",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Contract Manufacturing Services",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Prototype Manufacturing",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Automation and Intelligence",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace and Defense",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Inventory and Warehouse Control",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Integrating New Production Lines In an Active Food and Beverage Manufacturing Facility",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Facility-Wide Controls Modernization Increases Production for a Coffee Manufacturer",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor AMHS for Scalable, High-Throughput Manufacturing Facility",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Building a Custom MES Application in Ignition for DMC’s Manufacturing Center",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Building a Platform for Aerospace Test Data",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "General Manufacturing",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The Construction Division provides General Construction services for Residential, Commercial and Industrial Clients.",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "The Demolition Division provides selective and complete demolition services for Residential, Commercial and Industrial Properties. We also provide excavation and site work for new construction.",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "When planning overseas travel, many travelers use travel agencies or tour operators. But what happens when the companies planning those trips need reliable partners in the destination country?",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DMCs often work behind the scenes for overseas tour operators and other travel companies. Leveraging their understanding of the destination and relationships with local suppliers, they arrange and manage the on-the-ground components of travel programs.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Consequently, DMCs perform a different commercial role from tour operators and travel agencies, even though all three entities may be involved in the very same trip.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As explained in our previous articles, T&V Travel International and Ways to Asia are two corporate faces operating under the same registered legal entity, T&V G.K. T&V Travel International is primarily used for relationships with suppliers within Japan, while Ways to Asia serves as the commercial brand when conducting business with Latin American tour operators.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "For Latin American tour operators, collaborating with a local partner based in Japan provides access to on-the-ground knowledge and support that would be difficult to manage from abroad. T&V Travel International bridges this gap, supporting the connection between international travel companies and the destination.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DMCs, tour operators, and travel agencies are not necessarily competing businesses. In many cases, they collaborate as part of a broader travel distribution network, with each contributing expertise in different areas to bring a journey from the planning stage to the traveler.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To Tour Operators and Travel Professionals Considering Developing Travel Programs in Japan",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Harry Potter ™ Embroidery Kits",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Continuing its success into the future, DMC is now part of the wider DMC Group that brings together iconic, market-leading, needlecraft brands Rowan, Sirdar and Wool and the Gang. Each with its own strong heritage for producing quality threads, yarns and patterns. The Group also owns Tilsatec, a manufacturer of cut-resistant technical yarns and PPE.",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "In 1800 Jean-Henri’s nephew Daniel headed the company. Married to Anne-Marie Mieg they created a lasting name for the brand",
+    "url": "https://www.dmc.com/US/en/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Designed specifically for the european market, we provide reliable, high-quality ground arrangements for solo travelers and small, groups.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "On the ground, our Tokyo office transforms those briefs into flawless realities. As part of the prestigious H.I.S. Group, our MIKI Travel team leverages decades of excellent supplier relationships. This unrivaled local network guarantees highly competitive B2B rates, flexible operational services, and seamless logistical arrangements across Japan.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Hotel bookings, transportation arrangements, and English tour guides",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Hotel bookings, transportation arrangements, and Spanish tour guides",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Hotel bookings, transportation arrangements, and multilingual tour guides",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Data Acquisition and Software Development",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC provided manufacturing automation and vision quality control programming support to a molding supplier for medical devices. DMC assisted the customer with validation consultation and documentation, production and process improvement decisions, data acquisition, and data analysis.",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Data Acquisition and Software Development",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Global Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At DMC Global",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of DMC Global?",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Global generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does DMC Global have?",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Group Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At DMC Group",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Consultants, Inc (dba DMC Construction, Inc.) is a minority-owned General Contractor based out of Detroit, MI. Founded in 2005, the company has risen to be one of the most diverse, fastest-growing contractors in the region (INC, Fortune). Over the years, DMC has demonstrated quality work for an array of services in various sectors for both private and government clients.",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of DMC Group?",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Group generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does DMC Group have?",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "A Destination Management Company is a specialized company based in the destination that provides local knowledge, expertise, and services to help plan and deliver travel experiences. Its services encompass accommodations, transportation, tour guides, activities, and other arrangements.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DMCs often work behind the scenes for overseas tour operators and other travel companies. Leveraging their understanding of the destination and relationships with local suppliers, they arrange and manage the on-the-ground components of travel programs.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A traveler planning a trip to Japan might book an itinerary through a travel agency in their home country. That travel agency sources the package from a tour operator, which in turn collaborates with a Japan-based DMC to arrange and coordinate the local services.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Specific arrangements vary depending on the businesses involved and the type of travel program being provided.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DMCs, tour operators, and travel agencies are not necessarily competing businesses. In many cases, they collaborate as part of a broader travel distribution network, with each contributing expertise in different areas to bring a journey from the planning stage to the traveler.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "2026年7月事業開始「Japan DMC Network」1兆円規模の高付加価値インバ... — 2026年7月1日、欧米豪や中東などのロングホール市場や、富裕層向けの旅行手配を専門とする事業者が連携した日本初※のコンソーシアム「Japan DMC Network」（JDN）が事業を開始しました。本記事では、訪日旅行における消費額の大きな割合を占める高付加価値な旅行者を日本の地方地域へ誘客する ...",
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "DMCとは？旅行会社やDMOとの違いや役割をわかりやすく解説 | 外国人向... — Jul 9, 2026 · こうした複雑な業務を総合的にサポートするのがDMC（Destination Management Company）です。 本記事では、DMCの意味や役割、旅行会社やDMOとの違い、活用するメリット、選び方のポイントについてわかりやすく解説します。",
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "1社ではなくチームで富裕層を全国へ 日本初のDMC連携「Japan DMC Netw... — Nov 6, 2026 · 「1社でできることには限りがある」国ごとに強みを持つDMCが手を組んだJDNとは ── 7月に本格始動したJDNは、ロングホール市場*や富裕層を専門とするDMC同士が連携する日本初のコンソーシアムとお聞きしました。",
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のDMCとは：役割と選び方、旅行業登録の確認 | SHINOGI DMC — Oct 13, 2026 · 日本で法人グループを受け入れるDMC（デスティネーション・マネジメント・カンパニー）の実際の役割、旅行業法上の登録区分、契約前に確認すべき質問、標準的なスケジュールと手数料の考え方をまとめました。",
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan DMC Network｜日本の観光資源を、上質な旅を求める世界の旅行者... — Nov 5, 2026 · Japan DMC Network (JDN) は、欧米豪、中東などのロングホール市場や 富裕層・高付加価値旅行者の訪日旅行（インバウンド）の企画・手配を行うDMCと、 誘客に取り組む自治体、DMO、観光関連事業者などが参画する、 日本初のコンソーシアム です。",
+    "url": "https://japandmcnetwork.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DMCとは？ランドオペレーターとは？両者の違いと役割をインバウンド実... — Aug 28, 2026 · 訪日インバウンド市場が拡大を続ける中、地方自治体や観光事業者の間で「DMC」や「ランドオペレーター」という言葉を耳にする機会が増えています。 2025年の訪日客数は4,100万人を超え、消費総額は9.5兆円に達しました。この成長に伴い、外国人旅行者を受け入れる「現地側」の体制整備が ...",
+    "url": "https://honichinavi.com/dmclandoperator/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC List - Travel Japan — Oct 3, 2019 · Connect to trusted Destination Management Companies (DMCs) in Japan for seamless travel planning, tours, and events. Connect with experts for your trip.",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "Miki Travel | Your DMC in Japan — Discover Japan with Miki Travel DMC Visit Japan, boasting over 50 years of expertise. We are the ideal choice for travel agencies looking to offer customers an unforgettable journey through Japan's beauty and charm.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "ASIA DMC | Leading Destination Management Company in ... — Welcome to ASIA DMC, your trusted partner in destination management since 1997. With nearly 30 years of experience, ASIA DMC proudly represents an extensive network of travel agents and tour operators across Asia, acting as their trusted partners in delivering exceptional experiences. Our diverse portfolio includes organizing MICE, group t",
+    "url": "https://asiadmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Japan by Knt | Destination Management Company — We provide one-stop service for events held in Japan, handling everything from designing unique programs to handling operations and logistics. Our specialist team is highly qualified to provide services for every aspect of international conferences and conventions.",
+    "url": "https://www.dmcjapan-knt.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC JAPAN OFFICIAL HP — 30年以上の歴史を誇る世界最大のDJ大会 DMC WORLD DJ CHAMPIONSHIPS の日本支部公式サイト。",
+    "url": "https://dmc-japan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Japan - nr 1 in MICE and leisure to JapanDMC JAPAN ONLINE SHOP 日本初の国産ダーツブランド |Official DMC WebsiteJapan DMC for Travel Agents & Tour Operators | Vb Japan DMCEssential Japan Travel - Destination Management Company in Japan — With over 50 years of experience and expertise, DMC Japan - knows Japan from all the way from the Northern Hokkaido to Okinawa. You can count on us if you are looking for a",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC JAPAN ONLINE SHOP 日本初の国産ダーツブランド | — 日本初の国産ダーツブランドDMC JAPAN公式サイト。 プロダーツプレイヤーも愛用の国内最高峰クオリティ。",
+    "url": "https://www.dmc-japan.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Official DMC Website — マルチディスプレイ 8段 DMCの25番糸 全500色が詰まった刺繍糸のキャビネット。 いつでも作品を手軽に制作することができ、ソファなどのサイドに置いてぴったりのサイズ感。",
+    "url": "https://www.dmc.com/JP/ja",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Case Study: Medical Device Manufacturing Company ... — Medical Device Manufacturing Company partnered with DMC to solve key challenges. \"Medical Device Manufacturing Company - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/dmc2/case-study/medical-device-manufacturing-company-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Case Study: Supplier of Medical Devices – Medical ... — Supplier of Medical Devices partnered with DMC to solve key challenges. \"Medical Manufacturing and Quality Control\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/dmc2/case-study/medical-manufacturing-and-quality-control",
+    "pass": 3
+   },
+   {
+    "quote": "Medical Manufacturing and Quality Control | DMC, Inc. — Summary DMC provided manufacturing automation and vision quality control programming support to a molding supplier for medical devices. DMC assisted the customer with validation consultation and documentation, production and process improvement decisions, data acquisition, and data analysis.",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "Our Work | DMC, Inc. - dmcinfo.com — Explore Our Work, learn about DMC's project successes highlighting custom engineering, software, and IT solutions.",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Adobe Commerce B2B Manufacturing Case Study: DMC | IWD — DMC Tools, a veteran owned manufacturer of aerospace, defense, and military application tooling, runs a mission critical B2B catalog on Adobe Commerce, wired directly into Infor Syteline ERP.",
+    "url": "https://www.iwdagency.com/pages/dmc-case-study/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Global Revenue, Funding & Valuation - prospeo.io — DMC Global has revenue of $619,600,000, estimated valuation of $1,982,700,000, $429,400,000 in total funding. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DMC – Business Snapshot & Rival Analysis – 2026 – Enterprise — Discover DMC's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/dmc",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Group Revenue, Funding & Valuation - prospeo.io — Founded in 2005, the company has risen to be one of the most diverse, fastest-growing contractors in the region (INC, Fortune). Over the years, DMC has demonstrated quality work for an array of services in various sectors for both private and government clients.",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Engineering – Financials, Industry Trends & Funding Info –… — Discover DMC Engineering's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/dmc-engineering",
+    "pass": 3
+   },
+   {
+    "quote": "DMC - Overview, News & Similar companies | ZoomInfo.com — Gather financial insights about DMC, including details on funding rounds, investors, total funding, and acquisitions, to gain a comprehensive understanding of their financial strategy.",
+    "url": "https://www.zoominfo.com/c/dmc-inc/83183054",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@arigatojapan.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@asahitravelservice.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "info@bonsai-travel.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "info@exotic-japan.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "info@ilovejapandmc.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "info@japandreamtour.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "travel-sales@compasscorp.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "contact@journey-japan.org, sunny@journey-japan.org, radhika@journey-japan.org, rajesh@journey-japan.org",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "contact@maroventure.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@scenicjapantours.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "sales@sugiyamacreate.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "contact@oshintours.com",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "info@topviewholiday.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "info@yandmtokyo.co.jp",
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "pass": 3
+   },
+   {
+    "quote": "This email address is being protected from spambots. You need JavaScript enabled to view it.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "sales.email@dmcinfo.com",
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "pass": 3
+   },
+   {
+    "quote": "sales.email@dmcinfo.com",
+    "url": "https://www.dmcinfo.com/our-work/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "betafurano.info@gmail.com",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Seamless travel execution that protects your brand's reputation, exceeds your clients' expectations, and drives repeat bookings.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "We collaborate closely with tour operators and travel agencies to design and execute leisure group tours grounded in deep destination knowledge and local expertise.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "White-Label Travel Solutions:",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Protect your brand equity with our 100% white-label service, allowing you to seamlessly market our curated itineraries under your own brand identity.Bespoke",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "For Tour Operator & travel agencies",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Official JR Pass reseller in UK",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Official JR Pass reseller in Spain",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Our Rome office supports Italy and Central Eastern Europe with expert Japan travel solutions for agencies and tour operators. We provide tailored itineraries, group and FIT quotations, and responsive B2B services, fully connected with our Japan operations team.",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Official JR Pass reseller in Italy",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "Booking services for all types of transportation, including trains, buses, and private transfers→ Official JR Pass reseller in Switzerland",
+    "url": "https://www.mikitraveldmc.com/japan",
+    "pass": 3
+   },
+   {
+    "quote": "At Kintetsu DMC Japan, we know that each client has their own set of goals. We listen, collaborate, and customize our strategies around your brand, goals, and target audience.",
+    "url": "https://japandmc.com/",
+    "pass": 3
+   },
+   {
+    "quote": "When planning overseas travel, many travelers use travel agencies or tour operators. But what happens when the companies planning those trips need reliable partners in the destination country?",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Business-to-Consumer (B2C) refers to businesses that sell goods and services directly to individual consumers. A travel agency selling package tours directly to travelers is one example. This encompasses online booking platforms as well as traditional brick-and-mortar travel agencies.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Consequently, DMCs perform a different commercial role from tour operators and travel agencies, even though all three entities may be involved in the very same trip.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "DMCs, tour operators, and travel agencies are not necessarily competing businesses. In many cases, they collaborate as part of a broader travel distribution network, with each contributing expertise in different areas to bring a journey from the planning stage to the traveler.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "How Does a DMC Differ from a Travel Agency? How the B2B ... When planning overseas travel, many travelers use travel agencies or tour operators. But what happens when the companies planning those trips need reliable partners in the destination country?In the travel industry, the terms Destination Management Company (DMC), tour operator, and travel agency",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "地方DMCとその役割｜合同会社GOTOKU Dec 1, 2025 · これらの課題を克服し、DMOとDMCがそれぞれの強みを活かして連携することで、持続可能な観光地域づくりが実現に近づきます。 私たちGOTOKUも、地方DMCの重要性を切実に感じながら、日々問題に向き合い、サプライヤーの方々との信頼関係を築いてきました。",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "一眼動画撮影のパイオニア。Panasonic LUMIX DMC-GH-4 Aug 11, 2025 · 2014年、Panasonicが投入した LUMIX DMC-GH4 は、その流れを一気に加速させました。 公式サイトより 世界初のミラーレス一眼による4K内部記録対応機として、プロもアマチュアも同じ土俵で動画制作ができる時代を切り開いたのです。",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "観光業界に「稼ぐ力」を！DMOとDMCの役割について。 Mar 26, 2024 · 一方、DMCとは旅行会社機能を持ちます。 実際にその観光地を訪れる観光客の皆様にコンテンツを販売したり、ホテル・車両・ガイドなどを手配します。 DMCの設立には、旅行業免許が必要であり、旅行会社として公的に認められる必要があります。",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "享受会コラム #125「DMC社長、はじめました。」by 副楽長 May 5, 2026 · さて、そんな満身創痍の私ですが、新しい船に乗ることになりました。 「株式会社ふらのDMC」の取締役社長に就任しました。 ……はい、自分で書いていてもまだちょっとフワフワしています。 名刺を見ながら「え、これ俺？ 」と二度見する日々です。",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "How Does a DMC Differ from a Travel Agency? How the B2B Travel Business Works｜T&V Travel International",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "How Does a DMC Differ from a Travel Agency? How the B2B Travel Business Works",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "T&V Travel International",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When planning overseas travel, many travelers use travel agencies or tour operators. But what happens when the companies planning those trips need reliable partners in the destination country?",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the travel industry, the terms Destination Management Company (DMC), tour operator, and travel agency are often used interchangeably. While these businesses are interrelated, they do not necessarily perform the same role. Understanding their differences sheds light on how overseas travel programs are developed, distributed, and delivered. It also clarifies the crucial role local partners play i",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "B2B and B2C: Two Different Business Relationships",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many business professionals are already familiar with the terms B2B and B2C, which are widely used across various industries. One of the simplest ways to understand the difference between the two is to look at who each business is transacting with.",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Business-to-Business (B2B) refers to commercial relationships between companies. In the travel industry, this includes scenarios where a DMC conducts business with overseas tour operators, or where a tour operator partners with travel agencies and other distribution partners to sell its tour packages. These relationships may be based on negotiated contracts, ongoing commercial agreements, or long-",
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "地方DMCとその役割｜合同会社GOTOKU",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "ompany（デスティネーション・マネジメント・カンパニー）の略です。私たちGOTOKUは地方創生を目指した観光コンサルテーション事業も行いながら、九州を中心としたラグジュアリー市場専門DMCとしても活動しています。",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "特定の地域（Destination＝目的地）に特化して、その地域の観光資源（ホテル、交通、アクティビティ、観光スポットなど）をうまく組み合わせて、旅行商品やイベントなどを企画・販売する会社を指します。",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "その地域のプロとして、言葉の壁を越えて、観光客が必要とするサービス（宿泊、送迎、ガイド、体験プログラムの手配など）をまとめて提供します。特に、団体旅行やMICE（会議、報奨旅行、国際会議、イベント）など、複雑な手配が必要な場合にDMCが活躍します。小規模の旅行や視察にも対応します。",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "DMO (Destination Management/Marketing Organization)",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "は、地域全体の観光戦略を立てたり、プロモーションを行ったりする「司令塔」のような役割です。例を挙げると、各エリアに存在する観光連盟などがそれに当たります。",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "・地方都市では、多くの旅行者のための受け皿と整備が追い付いていない",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "・観光業を生業としている事業者さんばかりではないため、継続性のあるコンテンツを造成する必要がある",
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "pass": 3
+   },
+   {
+    "quote": "一眼動画撮影のパイオニア。Panasonic LUMIX DMC-GH-4｜GOOD TOOL LAB ｜by b.s.collect",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "一眼動画撮影のパイオニア。Panasonic LUMIX DMC-GH-4",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "GOOD TOOL LAB ｜by b.s.collect",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "一眼動画の時代を切り開いた──GH4が築いた歴史的功績",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "2000年代後半から2010年代初頭、動画撮影といえばビデオカメラが主役でした。",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "一眼カメラで動画を撮るという発想はまだ珍しく、「写真と動画は別の機材で撮るもの」という認識が一般的でした。",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "その流れを変えたのが、一眼レフやミラーレス機に搭載され始めたフルHD動画機能です。",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "特に2010年代前半、映画的な浅い被写界深度や高画質映像を手軽に撮れる「シネマルック」が映像制作者に広まっていきました。",
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "pass": 3
+   },
+   {
+    "quote": "観光業界に「稼ぐ力」を！DMOとDMCの役割について。｜Shun Higano",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "観光業界に「稼ぐ力」を！DMOとDMCの役割について。",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "・・・Destination Marketing Organization",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "・・・Destination Management Company",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "このような違いがあります。2つの組織についてこのnoteでは触れます。",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "「地域にはDMOが！」「インバウンドに対応するためにDMOを！」そんな声が全国から聞こえます。現在、日本には登録DMOと候補DMOを合わせると300以上もの組織が存在します。",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "観光庁によると、DMOとは下記のような法人を指すようです。",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "観光地域づくり法人は、地域の「稼ぐ力」を引き出すとともに地域への誇りと愛着を醸成する地域経営の視点に立った観光地域づくりの司令塔として、多様な関係者と協同しながら、明確なコンセプトに基づいた観光地域づくりを実現するための戦略を策定するとともに、戦略を着実に実施するための調整機能を備えた法人",
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "pass": 3
+   },
+   {
+    "quote": "享受会コラム #125「DMC社長、はじめました。」by 副楽長｜FURANO BETA大学",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   },
+   {
+    "quote": "享受会コラム #125「DMC社長、はじめました。」by 副楽長",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   },
+   {
+    "quote": "みなさん、こんにちは。ベータ大学・副楽長です。",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   },
+   {
+    "quote": "前回のコラムで「肉離れ」と「ぎっくり腰」の二重奏をお届けしましたが、おかげさまで腰はだいぶ落ち着きました。歩けます。階段も降りられます。文明、すばらしい。",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   },
+   {
+    "quote": "さて、そんな満身創痍の私ですが、新しい船に乗ることになりました。",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   },
+   {
+    "quote": "「株式会社ふらのDMC」の取締役社長に就任しました。",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   },
+   {
+    "quote": "……はい、自分で書いていてもまだちょっとフワフワしています。名刺を見ながら「え、これ俺？」と二度見する日々です。",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   },
+   {
+    "quote": "JCを卒業して「これからはOBとしてのんびり後輩を見守るぞ〜」なんて思っていた矢先のこと。気づけば思いっきり最前線にカムバック。むしろ前より深いところに来てしまいました。人生、計画通りにはいかないとはこのことです。",
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Defense Manufacturing Conference (DMC) (@DMCmeeting) / Posts / X Sep 17, 2015 · Don't miss out—register now for the Defense Manufacturing Conference (DMC) 2025, November 17-20 in Orlando, FL, where industry leaders unite to drive cutting-edge innovations for national defense!",
+    "url": "https://x.com/DMCmeeting",
+    "pass": 3
+   },
+   {
+    "quote": "DMCA - help.x.com Get help with your X account, settings, privacy, and ads. Find step-by-step guides, policies, and answers to common questions.",
+    "url": "https://help.x.com/en/forms/ipi/dmca",
+    "pass": 3
+   },
+   {
+    "quote": "#dmc - Search / X الرفض في البدايات مش نهاية الطريق، أحيانًا بيكون هو الدافع الحقيقي اللي بيطلع القوة اللي جواك.. زي ما حولت الفنانة وئام مجدي الإحباط لنجاح يثبت موهبتها 👌😍 #جاسمين_طه_زكي #ست_ستات #dmc",
+    "url": "https://x.com/hashtag/dmc",
+    "pass": 3
+   },
+   {
+    "quote": "Devil May Cry: Peak Of Combat (@dmc_poc) / X What's new: Vergil - Limitless Power returns with Step discount As the ultimate power, Vergil stands on the edge of darkness, ready to control this power. Yet, it's still an unstable form, for the Dark Knight consumes much of Vergil's humanity. On top of the transformation, Show more ...",
+    "url": "https://x.com/dmc_poc",
+    "pass": 3
+   },
+   {
+    "quote": "インドア代表 (曲者)なんです。 on X: \"DMC新作発表までに、週3回はバ... Oct 30, 2026 · ある種の継続する力をつけるというのでやってみることにします！ ぼぶさんみたいに毎日だと呪いの類になるから、間とって週3にしておきます (重要) とりあえず今週2本目投稿完了です。",
+    "url": "https://x.com/indoor_twitchtv/status/2112883205200371747",
+    "pass": 3
+   },
+   {
+    "quote": "Sin (@singame_dmc) / X これまで同様に様々な投稿をしていきますが、まだウィズダフネをプレイしていない人が「面白そう！ 」と思ってもらえるような投稿もして盛り上げていきたいです！ 今後ともよろしくお願いします🙇♂️",
+    "url": "https://x.com/singame_dmc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Detroit Medical Center - LinkedIn The DMC continues to meet the health care needs of a growing community, offering the best in medical research and development, advanced technology and optimum clinical services.",
+    "url": "https://www.linkedin.com/company/detroitmedicalcenter",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Network, LLC - LinkedIn Unique in the industry, the DMC Network is an LLC of the top-performing, wholly owned destination management companies (DMCs) in more than 100+ global destinations.",
+    "url": "https://www.linkedin.com/company/dmc-network-llc",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Foods - LinkedIn DMC Foods | 2,763 followers on LinkedIn. Ireland's fastest growing consumer foods business and largest ready-meal manufacturer. | Ireland's fastest growing consumer foods business and largest...",
+    "url": "https://ie.linkedin.com/company/dmc-foods",
+    "pass": 3
+   },
+   {
+    "quote": "DMC INSTITUTE | LinkedIn DMC INSTITUTE | 17.152 seguidores en LinkedIn. +36,000 profesionales capacitados en Data, Analytics e IA en 20 países de hispanoamérica. | Somos DMC, especialistas en data, analítica e...",
+    "url": "https://pe.linkedin.com/company/dmc-institute",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DMC - FacebookDMC World DJ Championships - FacebookDMC - FacebookDMC Fiji - FacebookDMC - Dermatology Master Conference - FacebookClassic DeLorean Motor Company | Humble TX - FacebookDMC By Do Manh Cuong - Facebook Nov 15, 2026 · During this week, DMC is hosting a series of in-person and online embroidery workshops, creating space for maternal figures and caregivers to craft. The wellbeing of mate",
+    "url": "https://www.facebook.com/dmcofficial/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC World DJ Championships - FacebookDMC - FacebookDMC Fiji - FacebookDMC - Dermatology Master Conference - FacebookClassic DeLorean Motor Company | Humble TX - FacebookDMC By Do Manh Cuong - Facebook Nov 10, 2026 · On Friday, November 13, DJs from around the world will compete at THEATA across four championships: ⚡ DMC Classic ⚡ DMC Open ⚡ DMC Scratch ⚡ DMC Supremacy This is where the field gets ",
+    "url": "https://www.facebook.com/dmcdjchamps/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC - Facebook Dundalk malayalee Community (DMC) is group of malyalees living on dundalk, county louth in ireland..",
+    "url": "https://business.facebook.com/groups/651129933269814/",
+    "pass": 3
+   },
+   {
+    "quote": "DMC Fiji - Facebook Nov 17, 2026 · DMC Fiji. 88,318 followers · 133 talking about this. We are Dad Mum and Children of Fiji",
+    "url": "https://www.facebook.com/profile.php/?id=100094379703717",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dmc.com/JP/ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmc.com/US/en/about-us",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://micetimes.jp/japan-dmc-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.motenas-japan.jp/what-is-dmc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinogi.jp/ja/journal/japan-dmc/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://honichinavi.com/dmclandoperator/",
+    "status": "http_401",
+    "method": "http"
+   },
+   {
+    "url": "https://www.japan.travel/en/in/dmc-list/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mikitraveldmc.com/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmcjapan-knt.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dmc-japan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japandmc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmc-japan.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dmc2/case-study/medical-device-manufacturing-company-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/dmc2/case-study/medical-manufacturing-and-quality-control",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmcinfo.com/our-work/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dmc-global-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/dmc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dmc-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/dmc-engineering",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/higachun0416/n/n0dd6086d0083",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/DMCmeeting",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://help.x.com/en/forms/ipi/dmca",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hashtag/dmc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dmc_poc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/detroitmedicalcenter",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/dmc-network-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ie.linkedin.com/company/dmc-foods",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pe.linkedin.com/company/dmc-institute",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dmcofficial/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dmcdjchamps/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/651129933269814/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=100094379703717",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/beta_university/n/n433895b4d541",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/indoor_twitchtv/status/2112883205200371747",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/singame_dmc",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DMC 日本 導入",
+   "results": [
+    "https://micetimes.jp/japan-dmc-network/",
+    "https://www.motenas-japan.jp/what-is-dmc/",
+    "https://honichi.com/news/2026/11/02/japan-dmc-network/",
+    "https://shinogi.jp/ja/journal/japan-dmc/",
+    "https://japandmcnetwork.com/",
+    "https://www.explera.jp/ja/",
+    "https://www.explera.jp/ja/blog/2026-06-25-japan-tour-operator-vs-dmc/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMC 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://honichinavi.com/dmclandoperator/",
+    "https://www.japan.travel/en/in/dmc-list/",
+    "https://www.mikitraveldmc.com/japan",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://asiadmc.com/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://www.dcm-hc.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMC Japan",
+   "results": [
+    "https://www.dmcjapan-knt.com/",
+    "https://dmc-japan.jp/",
+    "https://japandmc.com/",
+    "https://www.dmc-japan.co.jp/",
+    "https://www.dmc.com/JP/ja",
+    "https://vbjapandmc.com/",
+    "https://essentialjapantravel.com/",
+    "https://ja.wikipedia.org/wiki/DTC_Japan"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "DMC manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/dmc2/case-study/medical-device-manufacturing-company-customer-case-study",
+    "https://www.casestudies.com/company/dmc2/case-study/medical-manufacturing-and-quality-control",
+    "https://www.dmcinfo.com/our-work/medical-manufacturing-and-quality-control/",
+    "https://www.dmcinfo.com/our-work/",
+    "https://www.iwdagency.com/pages/dmc-case-study/",
+    "https://sdoassociates.com/case-studies/dmc-case-study/",
+    "https://inductiveautomation.com/resources/casestudy/dmc-manufacturing-center"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMC white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.spectrum.com/",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMC founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/dmc-global-revenue",
+    "https://compworth.com/company/dmc",
+    "https://prospeo.io/c/dmc-group-revenue",
+    "https://compworth.com/company/dmc-engineering",
+    "https://www.zoominfo.com/c/dmc-inc/83183054",
+    "https://www.cbinsights.com/company/dmc-funding",
+    "https://pitchbook.com/profiles/company/223956-01"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DMC",
+   "results": [
+    "https://note.com/tnvtravelintl/n/nb726d2fcf97f?hl=en",
+    "https://note.com/gotoku_llc/n/n9973bccb2ffb",
+    "https://note.com/collect_note/n/nee67dcf3c0c6",
+    "https://note.com/higachun0416/n/n0dd6086d0083",
+    "https://note.com/trykamaishi/n/na8b20795474b",
+    "https://note.com/hanakomachi/n/ndd20d49bc026",
+    "https://note.com/metalslime11/n/n8d4bb0fe77de"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DMC",
+   "results": [
+    "https://x.com/DMCmeeting",
+    "https://help.x.com/en/forms/ipi/dmca",
+    "https://x.com/hashtag/dmc",
+    "https://x.com/dmc_poc",
+    "https://x.com/DMcIntyreWWE",
+    "https://x.com/DevilMayCry",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DMC",
+   "results": [
+    "https://www.linkedin.com/company/detroitmedicalcenter",
+    "https://www.linkedin.com/company/dmc-network-llc",
+    "https://ie.linkedin.com/company/dmc-foods",
+    "https://pe.linkedin.com/company/dmc-institute",
+    "https://br.linkedin.com/company/dmcequipamentos",
+    "https://ca.linkedin.com/company/diamond-microwave-chambers-ltd",
+    "https://ca.linkedin.com/company/dmc-recruitment-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com DMC",
+   "results": [
+    "https://www.facebook.com/dmcofficial/",
+    "https://www.facebook.com/dmcdjchamps/",
+    "https://business.facebook.com/groups/651129933269814/",
+    "https://www.facebook.com/profile.php/?id=100094379703717",
+    "https://www.facebook.com/dmcplatform/",
+    "https://www.facebook.com/DMCTexas/",
+    "https://www.facebook.com/dmcfashionofficial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMC note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/beta_university/n/n433895b4d541",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://k-dmc.co.jp/6485/",
+    "https://www.dush.co.jp/company/message/",
+    "https://note.com/paseri2727/n/na34f27dbf782"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMC X 投稿",
+   "results": [
+    "https://www.dmc.com/JP/ja/harry-potter-collection/landing-page",
+    "https://www.dmc.com/JP/ja/harry-potter-collection",
+    "https://x.com/indoor_twitchtv/status/2112883205200371747",
+    "https://x.com/singame_dmc",
+    "https://help.x.com/ja/using-x/direct-messages",
+    "https://www.asoben.jp/3766/",
+    "https://help.x.com/ja/rules-and-policies/copyright-policy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部43頁・検索12回）"
+ }
+}

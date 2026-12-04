@@ -1,0 +1,936 @@
+{
+ "name": "Focke & Co",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T19:32:46.148816+00:00",
+ "official_url": "https://www.focke.com/",
+ "identified_by": "given",
+ "profile": {
+  "所在地": [
+   {
+    "label": "Address:",
+    "value": "1522-2 Higashi-Wakabayashi-cho, Chuo-ku, Hamamatsu-shi, Shizuoka 432-8052",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Siemensstraße 10, Verden (Aller), Lower Saxony 27283, DE",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Industriestrasse 17, Barssel, 26676, DE",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$2,748,000",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1955",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1955",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Digital Products & Services",
+    "url": "https://www.focke.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Country Representations",
+    "url": "https://www.focke.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. h. c. Heinz Focke’s two-pronged corporate philosophy was as simple as convincing: He wanted to provide packaging machines that conform to the highest quality standards and stand out for their efficient production, reliability and longevity. He insisted to design these machines according to the",
+    "url": "https://www.focke.com/",
+    "pass": 1
+   },
+   {
+    "quote": "highest standards of engineering and produce them with the help of the very best manufacturing methods.",
+    "url": "https://www.focke.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Export Promotion Projects",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Vocational Training Automotive Mechatronics Programme",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "View all of Job & Training",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Superior precision and long time reliable operation have always been the core characteristics of packaging machines from Focke & Co.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Data Privacy Statement",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Gentle handling of product, safe packaging for transportation and product presentation in tray at point of sale.",
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": "To establish a full turnkey solution for snack packaging FOCKE & CO have brought together a team of leading industry professionals.",
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": "A stand-alone solution for case filling with gentle product handling in order to achieve the desired variety of formats with one machine.",
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": "Requirements: high performance and only limited space in production hall for the automation of the packaging line.",
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": "Shelf ready packaging for optimal presentation at the point of sale, but also secured transport packaging.",
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": "Providing remote solution for quick support for your FOCKE machine.",
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": ". Operating from our North Carolina facility, we provide advanced packaging machinery solutions, supported by responsive local teams and a strong commitment to customer service. With expertise in project support, technical assistance, and service, we help manufacturers keep their packaging operations running efficiently and reliably across industries.",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Country representations",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Training, spare parts, remote support, and after-sales care.",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "April 4, 2027",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "April 6, 2027",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "From November 3 – 6, PACK EXPO opened the doors to approximately 45,000 attendees with more than 2,696 exhibitors across 1.3 million net square feet of exhibit space at the McCormick Place Convention Center.",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "What? FOCKE & CO produces packaging solutions even for specific products – tobacco, snacks and hygiene products. Our machines deliver specific packaging solutions with high quality standard and in an unbelievable speed.",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Why? FOCKE & CO delivers the best machines for packaging solutions – even for specific products!",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Imprint: https://www.focke.com/imprint/",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Data protection: https://www.focke.com/data-protection_linkedin-focke-verden/",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Home Products International - North America",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "DKD Property Management",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co has approximately",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Primary Packaging, Shelf Ready Packaging, Packaging Automation, Secondary Packaging, Case Packer, Complete Packaging Lines, End Of Line Packaging, Nonwovens And Hygiene Products, Packaging System For Diapers, Packaging System For Feminine Care Products, Snack Food Products, Stacking And Bagging Equipment",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO is specialized in packaging solutions, featuring for example gentle product handling for delicate products, such as snack foods. Additionally, FOCKE & CO provides the hygiene industry with high-speed packaging lines for packing products such as sanitary napkins, pads and diapers which are packed into bags or cartons.",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "• Case packers to pack products into American case, tray (with lid) or wrap around (as well as shelf-ready solutions).",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Imprint: https://www.focke.com/imprint/",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Data protection: https://www.focke.com/data-protection_linkedin-focke-barssel/",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Packaging Solutions has approximately",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "highest standards of engineering and produce them with the help of the very best manufacturing methods.",
+    "url": "https://www.focke.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vocational Training Automotive Mechatronics Programme",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO. USA brings German engineering excellence closer to manufacturers across the Americas",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": ". Operating from our North Carolina facility, we provide advanced packaging machinery solutions, supported by responsive local teams and a strong commitment to customer service. With expertise in project support, technical assistance, and service, we help manufacturers keep their packaging operations running efficiently and reliably across industries.",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Decades of engineering excellence, reflected in the scale of our global operations and the trust of manufacturers worldwide.",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO is a global manufacturer of packaging machines.",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "JAPAN BRANCH OF FOCKE (HONG KONG) LTD",
+    "url": "https://www.focke.com/",
+    "pass": 1
+   },
+   {
+    "quote": "sales.japan@focke.com",
+    "url": "https://www.focke.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Focke & Co., Japan / フォッケ ジャパン",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではたばこ包装用機器のサービス及び部品の供給、技術サービス",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan Phoenix Universe 自動箱詰装置 | 製品・サービス詳細 | FOOD TOWN",
+    "url": "https://food-town.jp/customer/products/detail/13326",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan",
+    "url": "https://food-town.jp/customer/products/detail/13326",
+    "pass": 3
+   },
+   {
+    "quote": "東京都、神奈川県、埼玉県、千葉県、茨城県、群馬県、栃木県",
+    "url": "https://food-town.jp/customer/products/detail/13326",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "View all of Japan Update",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Internship at AHK Japan",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "In Japan Focke & Co. offers services and overhaul of tobacco packaging machines.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "» Japan » FOCKE & CO. — Cigarette Packaging & OTP Focke & Co. (GmbH & Co. KG) Siemensstr. 10 27283 Verden, Germany Tel.: +49 4231 891-0 sales@focke.de Hygiene & Tissue | Food & Consumer Focke Packaging Solutions GmbH Industriestr. 17 26676 Barssel, Germany Tel.: +49 4499 82-0 sales@focke-ps.de",
+    "url": "https://www.focke.com/standorte/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan / フォッケ ジャパン — Focke & Co.は優れた精度と長時間に渡る信頼性の高いオペレーションを特徴とたパッケージングマシンのメーカーです。 日本ではたばこ包装用機器のサービス及び部品の供給、技術サービス。 *** ドイツの本社：Focke & Co. (GmbH & Co. KG) (Verden, ニーダーザクセン州）",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO: — FOCKE & CO is a family-owned business that was founded more than seventy years ago by engineer Dr. h. c. Heinz Focke. His spirit of invention and original business strategy still characterizes the company and is the basis for its continued success on the packaging machine market. Dr. h. c. Heinz Focke’s two-pronged corporate philosophy was as simple as convincing: He wanted to provid",
+    "url": "https://www.focke.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan Phoenix Universe 自動箱詰装置 | 製品・サービス... — Food Town（フードタウン）の「Focke & Co., Japan Phoenix Universe 自動箱詰装置」のページです。 製造工程、商品種別、解決課題などの条件や、フリーワードから検索することができます。",
+    "url": "https://food-town.jp/customer/products/detail/13326",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan Splitter ホットメルト関連装置 | 製品・サービス... — Food Town（フードタウン）の「Focke & Co., Japan Splitter ホットメルト関連装置」のページです。 製造工程、商品種別、解決課題などの条件や、フリーワードから検索することができます。",
+    "url": "https://food-town.jp/customer/products/detail/13447",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO | LinkedIn — FOCKE & CO | 3,464 followers on LinkedIn. High performance packaging machinery for tobacco, nicotine and beyond. | Welcome to FOCKE & CO Who? We are a family-owned engineering business ...",
+    "url": "https://www.linkedin.com/company/focke-co",
+    "pass": 3
+   },
+   {
+    "quote": "» Japan » FOCKE & CO. — » Japan » FOCKE & CO.",
+    "url": "https://www.focke.com/standorte/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO: — FOCKE & CO is a family-owned business that was founded more than seventy years ago by engineer Dr. h. c. Heinz Focke. His spirit of invention and original business strategy still characterizes the company and is the basis for its continued success on the packaging machine market.",
+    "url": "https://www.focke.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan / フォッケ ジャパン — Focke & Co.は優れた精度と長時間に渡る信頼性の高いオペレーションを特徴とたパッケージングマシンのメーカーです。 日本ではたばこ包装用機器のサービス及び部品の供給、技術サービス。 フォローしてください。",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co., Japan — In Japan Focke & Co. offers services and overhaul of tobacco packaging machines.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Packaging Solutions | LinkedIn — FOCKE & CO is a global manufacturer of packaging machines. In addition to the headquarter and divisions in Germany, the family-owned enterprise operates sales and service branches across all...",
+    "url": "https://jp.linkedin.com/company/focke-&-co",
+    "pass": 3
+   },
+   {
+    "quote": "Insights – FOCKE & CO — To establish a full turnkey solution for snack packaging FOCKE & CO have brought together a team of leading industry professionals. A stand-alone solution for case filling with gentle product handling in order to achieve the desired variety of formats with one machine.",
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "pass": 3
+   },
+   {
+    "quote": "Packaging Machinery & Solutions | Focke & Co. USA — Founded in 1989, FOCKE & CO. USA brings German engineering excellence closer to manufacturers across the Americas. Operating from our North Carolina facility, we provide advanced packaging machinery solutions, supported by responsive local teams and a strong commitment to customer service.",
+    "url": "https://fockeusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co Revenue, Funding & Valuation - prospeo.ioFOCKE & CO Packaging Solutions Revenue, Funding & ValuationFOCKE & CO Information - RocketReachFocke & Co - Overview, News & Similar companies | ZoomInfo.comFOCKE & CO Packaging Solutions Information - RocketReachFocke & Co. (GmbH & Co. KG), Verden: Balance sheet, revenue ...Focke & Co’s Competitors, Revenue, Number of Employees ... — Focke & Co ",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Packaging Solutions Revenue, Funding & Valuation — FOCKE & CO Packaging Solutions has approximately 201-500 employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Information - RocketReach — FOCKE & CO is a Machinery Manufacturing, Industrial Machinery & Equipment, and Manufacturing company located in Lower Saxony, DE with $597.5 million in revenue and 231 employees.",
+    "url": "https://rocketreach.co/focke-co-profile_b6a26304c87d3909",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co - Overview, News & Similar companies | ZoomInfo.com — Compare insights from companies similar to Focke & Co, focusing on performance, financial data, growth rates, and unique benchmarks to identify key industry trends and opportunities.",
+    "url": "https://www.zoominfo.com/c/focke--co/45124107",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Packaging Solutions Information - RocketReachFocke & Co. (GmbH & Co. KG), Verden: Balance sheet, revenue ...Focke & Co’s Competitors, Revenue, Number of Employees ... — FOCKE & CO Packaging Solutions is a Machinery Manufacturing, Industrial Machinery & Equipment, and World class \"Packaging automation\" company located in DE with $597.5 million in revenue and 241 employees. Find top emplo",
+    "url": "https://rocketreach.co/focke-co-packaging-solutions-profile_b5c415e2f42e0d8a",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Open positions at Focke, be part of a world-class engineering company.",
+    "url": "https://fockeusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Focke & Co",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Focke & Co?",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Focke & Co generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Focke & Co have?",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Packaging Solutions Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Packaging Solutions Revenue",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At FOCKE & CO Packaging Solutions",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of FOCKE & CO Packaging Solutions?",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FOCKE & CO Packaging Solutions generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does FOCKE & CO Packaging Solutions have?",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Joby Focke (@CoachFocke) / Posts / X Joby Focke (@CoachFocke) - Posts - Co-OFF Coord./QBs - Summer Creek HS 🏈; Raised a Mexia Blackcat; Winnsboro Red Raider '94; 4th Gen F... | X (formerly Twitter)",
+    "url": "https://x.com/CoachFocke",
+    "pass": 3
+   },
+   {
+    "quote": "@Focke_3 https://t.co/Jyx6EyWwSz ONE1KOU (🇰 🇴 🇺 / ﾍﾟﾘ🐶). 256 likes 1 replies. @Focke_3 https://t.co/Jyx6EyWwSz",
+    "url": "https://x.com/ONE1KOU/status/1783848623488512254",
+    "pass": 3
+   },
+   {
+    "quote": "Diecastdiorama on X: \"Hobby Master HA7431 | Focke Wulf FW ... Hobby Master HA7431 | 🇩🇪 Focke Wulf FW 190A-3 Focke Wulf FW 190A-3 White 10, Oblt. Wolfgang Kosse, 1./JG 5, Norway, Oct 1942 Scale 1:48 / Diecast model Pre-order now at : https://t.co/7JPcBzKRrW",
+    "url": "https://x.com/diecastdioram/status/2127537215873941535",
+    "pass": 3
+   },
+   {
+    "quote": "フォッ毛動画保管庫 (@Focke_Archive) / X 771 followers · 1 following. Joined Nov 2024. See the latest conversations with @Focke_Archive",
+    "url": "https://x.com/Focke_Archive",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.focke.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://food-town.jp/customer/products/detail/13326",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/focke-co",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://packaging-solutions.focke.com/insights/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fockeusa.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/focke-co-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/focke-co-profile_b6a26304c87d3909",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/focke--co/45124107",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/CoachFocke",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/ONE1KOU/status/1783848623488512254",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/diecastdioram/status/2127537215873941535",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Focke_Archive",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Focke & Co 日本 導入",
+   "results": [
+    "https://www.focke.com/standorte/japan/",
+    "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "https://www.focke.com/",
+    "https://food-town.jp/customer/products/detail/13326",
+    "https://food-town.jp/customer/products/detail/13447",
+    "https://www.yusaki.jp/Focke_Co-製品販売_日本-0",
+    "https://food-town.jp/customer/corporation/detail/m1420/product"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Focke & Co 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.focke.com/",
+    "https://www.linkedin.com/company/focke-co",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Focke & Co Japan",
+   "results": [
+    "https://www.focke.com/standorte/japan/",
+    "https://www.focke.com/",
+    "https://japan.ahk.de/ja/membership/member-directory/focke-co.-japan",
+    "https://japan.ahk.de/en/membership/member-directory/focke-co.-japan",
+    "https://jp.linkedin.com/company/focke-&-co",
+    "https://food-town.jp/customer/corporation/detail/m1420/",
+    "https://www.yusaki.jp/Focke_Co-製品販売_日本-0"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Focke & Co manufacturing customer case study",
+   "results": [
+    "https://www.focke.com/wp-content/uploads/2017/03/FOCKE-Case-Study-4p-PFM-01-GB.pdf",
+    "https://www.focke.com/",
+    "https://packaging-solutions.focke.com/insights/",
+    "https://fockeusa.com/",
+    "https://www.linkedin.com/posts/focke-co-i-savoury-snacks_in-part-2-of-the-orkla-case-study-learn-activity-7238826007636381696-Jv_h",
+    "https://www.thefreelibrary.com/Focke+&+Co+masterpieces+of+german+engineering.-a0368850693",
+    "https://www.linkedin.com/showcase/focke-co-tobacco"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Focke & Co white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.seoreseller.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.shopify.com/partners",
+    "https://www.shopify.com/partners/blog/shopify-partner-program-tiers",
+    "https://partnerstack.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Focke & Co founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/focke-co-revenue",
+    "https://prospeo.io/c/focke-co-packaging-solutions-revenue",
+    "https://rocketreach.co/focke-co-profile_b6a26304c87d3909",
+    "https://www.zoominfo.com/c/focke--co/45124107",
+    "https://rocketreach.co/focke-co-packaging-solutions-profile_b5c415e2f42e0d8a",
+    "https://app.implisense.com/en/companies/focke-co-gmbh-co-kg-verden--DE9QQ6V2TO40",
+    "https://www.owler.com/company/focke"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Focke & Co",
+   "results": [
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Focke & Co",
+   "results": [
+    "https://x.com/CoachFocke",
+    "https://x.com/Focke_3",
+    "https://x.com/ONE1KOU/status/1783848623488512254",
+    "https://x.com/diecastdioram/status/2127537215873941535",
+    "https://x.com/scalemodelsuk/status/2125586578311442630",
+    "https://x.com/MiniArt_Models/status/2128446595171787191",
+    "https://x.com/MiniArt_Models/status/2108472278795333969"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Focke & Co",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Focke & Co",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Focke & Co note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://de.wikipedia.org/wiki/Focke_&_Co.",
+    "https://www.focke.com/",
+    "https://www.theofficialboard.com/org-chart/focke-co",
+    "https://www.cbinsights.com/company/focke-co/people",
+    "https://www.focke.com/code-of-conduct/",
+    "https://www.linkedin.com/in/marcello-fogaca-a8383982",
+    "https://iconnect007.com/article/152554/note-announces-management-changes/152551/aep"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Focke & Co X 投稿",
+   "results": [
+    "https://www.focke.com/",
+    "https://x.com/Focke_Archive",
+    "https://fsp.focke.com/en/home",
+    "https://fockeusa.com/",
+    "https://www.focke.com/standorte/japan/",
+    "https://serviceportal.focke.com/en/login",
+    "https://x.com/Focke_3/status/1811749852747038814"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

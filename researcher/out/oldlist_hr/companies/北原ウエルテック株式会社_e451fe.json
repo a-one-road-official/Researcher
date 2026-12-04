@@ -1,0 +1,881 @@
+{
+ "name": "北原ウエルテック株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T20:13:58.953563+00:00",
+ "official_url": "http://www.welltec.co.jp/",
+ "identified_by": "search:ddgs:google:北原ウエルテック",
+ "profile": {
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒839-0801 福岡県久留米市宮の陣4丁目6番8号 東合川事業所 〒839-0809 福岡県久留米市東合川6丁目2番5 佐賀事業所スマートテクノロジーセンター 〒841-0042　佐賀県鳥栖市酒井西町875-1 佐賀第二事業所 〒841-0042　佐賀県鳥栖市酒井西町809-2 倉庫 福岡県小郡市光行230-1",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "所在地",
+    "value": "本社・工場 〒839-0801 福岡県久留米市宮の陣4丁目6番8号 東合川事業所 〒839-0809 福岡県久留米市東合川6丁目2番5 佐賀事業所スマートテクノロジーセンター 〒841-0042　佐賀県鳥栖市酒井西町875-1 佐賀第二事業所 〒841-0042　佐賀県鳥栖市酒井西町809-2 倉庫 福岡県小郡市光行230-1",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "label": "本店所在地",
+    "value": "福岡県久留米市宮ノ陣４丁目６番８号",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2001670842/information/",
+    "pass": 3
+   },
+   {
+    "label": "所在地",
+    "value": "福岡県久留米市宮の陣4丁目6番8号",
+    "url": "https://www.openwork.jp/a0C1000000qan16/analysis/",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：1950年　昭和25年",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "創業",
+    "value": "創業：1950年　昭和25年",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "label": "設立年",
+    "value": "設立年：1950年",
+    "url": "https://www.openwork.jp/a0C1000000qan16/analysis/",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "235名（令和8年9月現在）",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "235名（令和8年9月現在）",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "label": "従業員数",
+    "value": "200人",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2001670842/information/",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "北原ウエルテック株式会社｜KITAHARA WELLTEC",
+    "url": "https://www.welltec.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "混沌とする日本の製造業が生き残る道は“最高か最速か”しかないという考えのもと、品質を無視したコスト重視の海外生産は絶対に行いません",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "私どもは、「日本でのモノづくり」に徹底的にこだわり“世界最高のものを世界最速で”をモットーに、これからもお客様から感動していただける製品を造り続けます",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "北原ウエルテック株式会社（以下「当社」）は、「世界人権宣言」など人権に関する国際規範および、国連の「ビジネスと人権に関する指導原則」を踏まえて、「人権を侵害しない・人権侵害に加担しない」持続可能な企業体質の構築を推進する方針のもと、「労働者の人権に関する方針」に基づいて行動します",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "北原ウエルテック株式会社は、ものづくりを、多様な手段によってお客様、社会、そして未来へとしっかりつなぐことで 社会の発展に貢献します",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "北原ウエルテック株式会社は、お客様に対して真摯に対応し、信頼や期待に応えることで、より高い満足を提供することを心がけます",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "●株式会社ｹｲｴｽｹｲ ●合資会社ｷﾀﾊﾗ",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "北原ウエルテック株式会社設立（精密板金、機械加工部門を独立）、北原明彦が代表取締役社長に就任",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "混沌とする日本の製造業が生き残る道は“最高か最速か”しかないという考えのもと、品質を無視したコスト重視の海外生産は絶対に行いません",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "私どもは、「日本でのモノづくり」に徹底的にこだわり“世界最高のものを世界最速で”をモットーに、これからもお客様から感動していただける製品を造り続けます",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社（以下「当社」）は、「世界人権宣言」など人権に関する国際規範および、国連の「ビジネスと人権に関する指導原則」を踏まえて、「人権を侵害しない・人権侵害に加担しない」持続可能な企業体質の構築を推進する方針のもと、「労働者の人権に関する方針」に基づいて行動します",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社は、ものづくりを、多様な手段によってお客様、社会、そして未来へとしっかりつなぐことで 社会の発展に貢献します",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社は、お客様に対して真摯に対応し、信頼や期待に応えることで、より高い満足を提供することを心がけます",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "●株式会社ｹｲｴｽｹｲ ●合資会社ｷﾀﾊﾗ",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社設立（精密板金、機械加工部門を独立）、北原明彦が代表取締役社長に就任",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "進出協定を結んだ北原ウエルテックの北原将裕社長（右）と鳥栖市の橋本康志市長 - 半導体製造装置メーカー、鳥栖に進出 北原ウェルテック - 写真・画像(1/1)｜【西日本新聞me】",
+    "url": "https://www.nishinippon.co.jp/image/606208/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡のニュースなら【西日本新聞me】株式会社西日本新聞社 公式Webサイト",
+    "url": "https://www.nishinippon.co.jp/image/606208/",
+    "pass": 3
+   },
+   {
+    "quote": "西日本新聞購読者を対象に、ご遺族の方からのご連絡をお受けします",
+    "url": "https://www.nishinippon.co.jp/image/606208/",
+    "pass": 3
+   },
+   {
+    "quote": "近くに新工場の建設を予定している（同社提供） - 【独自】北原ウエルテックが鳥栖に新工場 半導体需要に対応、総投資6億円 - 写真・画像(1/1)｜【西日本新聞me】",
+    "url": "https://www.nishinippon.co.jp/image/576183/",
+    "pass": 3
+   },
+   {
+    "quote": "福岡のニュースなら【西日本新聞me】株式会社西日本新聞社 公式Webサイト",
+    "url": "https://www.nishinippon.co.jp/image/576183/",
+    "pass": 3
+   },
+   {
+    "quote": "解説は西日本新聞meに会員登録するとお読みいただけます",
+    "url": "https://www.nishinippon.co.jp/image/576183/",
+    "pass": 3
+   },
+   {
+    "quote": "麻生グループの麻生コンクリート工業（福岡県粕屋町）が日本産業規格（JIS）に適合しない疑いがある不正な生コンクリートを...",
+    "url": "https://www.nishinippon.co.jp/image/576183/",
+    "pass": 3
+   },
+   {
+    "quote": "西日本新聞購読者を対象に、ご遺族の方からのご連絡をお受けします",
+    "url": "https://www.nishinippon.co.jp/image/576183/",
+    "pass": 3
+   },
+   {
+    "quote": "【砂漠で相次ぐ巨額の半導体投資】米国が求める日本の技術",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "【日本のお家芸・・装置産業が危ない】中国の装置が急伸している理由を解説します",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "新たな地平へ：AI時代を牽引するコネクティビティ（日本）",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "サンケン電気株式会社 Sanken Electric",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社は、福岡県久留米市に本社を構え、半導体製造装置を生産している企業です",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "ドキュメント「人工知能に負けない仕事」【北原ウエルテック株式会社】",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "• ドキュメント「人工知能に負けない仕事」【北原ウエルテック株式会社】",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "ドキュメント「世界の半導体を､久留米で支える」【北原ウエルテック株式会社】",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "• ドキュメント「世界の半導体を､久留米で支える」【北原ウエルテック株式会社】",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "■映像制作・著作：株式会社 カウテレビジョン",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "就職・転職に役立つ北原ウエルテック株式会社の事業や業績の情報やチャートをリサーチでき、 企業分析や採用の調査としてご活用いただけます",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2001670842/information/",
+    "pass": 3
+   },
+   {
+    "quote": "求人情報の検索は株式会社スタンバイが提供する求人検索エンジン「スタンバイ」となります",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2001670842/information/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "We take the collective build-to-order manufacturing system and accomplish development, trial manufacture, a mass production,",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "The start-to-finish production supports a demand of individual treatment,",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "and More than the Value or Price！",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We take the collective build-to-order manufacturing system and accomplish development, trial manufacture, a mass production,",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "The start-to-finish production supports a demand of individual treatment,",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "and More than the Value or Price！",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "https://dova-s.jp/_contents/agreement/",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "Production: Kitahara Weltec Co., Ltd. 北原ウエルテック | IPROS GMS",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and production support",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Search for products by classification category",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Glass and clay products",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Petroleum and coal products",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Overall Products Ranking",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Production: Kitahara Weltec Co., Ltd.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Our company is steadily progressing by accumulating achievements with precise technology.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "We have evolved our production system to meet the demands of the times.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "We possess numerous facilities, including the process management, image management, and estimation integration system \"ASIS Network,\" as well as the \"Bending Machine APEX\" and \"NC TIG Welding Machine.\"",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "■ASIS Network: 1 unit (process management, image management, estimation integration system)",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Inquire About This Product",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Kitahara Weltec Co., Ltd. Company Profile",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Our company has established a consistent production system as a steel comprehensive processing center, supported by our valued customers through numerous challenges, producing not only various precision sheet metal but also machining and assembly manufacturing.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Product/Service List (5)",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Related Products from 北原ウエルテック",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision sheet metal processing services",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Related Popular Products",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser processing machine \"Titan 51\"",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Catalog of Laser Processing Machines for Molds",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "NOVA PLUS24 Laser Processing Machine for Medical Equipment",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Processing Machine Industrial Series (ILS)",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Igus's IoT life prediction system \"i.Cee\" that realizes predictive maintenance.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We take the collective build-to-order manufacturing system and accomplish development, trial manufacture, a mass production,",
+    "url": "https://www.welltec.co.jp/about/",
+    "pass": 1
+   },
+   {
+    "quote": "We take the collective build-to-order manufacturing system and accomplish development, trial manufacture, a mass production,",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing machinery",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and processing contract",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Electrical Equipment",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Related Link - https://www.welltec.co.jp/factory/",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Our company has established a consistent production system as a steel comprehensive processing center, supported by our valued customers through numerous challenges, producing not only various precision sheet metal but also machining and assembly manufacturing.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "We will continue to serve a wide range of industrial machinery sectors, not limited to semiconductor manufacturing equipment manufacturers and OA/FA equipment fields, with the aim of catering to the diverse needs of these industries.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Laser Processing Machine Industrial Series (ILS)",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "IPROS GMS | Search site for the manufacturing industry",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "北原ウエルテック株式会社｜KITAHARA WELLTEC — 北原ウエルテックABOUT モノづくりのトータルソリューションファクトリー 当社は一括受注生産体制をとっており、 開発・試作・量産、アフターケアサービスまでの 全行程を自社ネットワークで遂行。 一貫生産はもとより個別・小ロットの要望にも迅速に対応します。 詳しくはこちら",
+    "url": "http://www.welltec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ABOUT｜北原ウエルテック — 北原ウエルテックABOUT モノづくりのトータルソリューションファクトリー 当社は一括受注生産体制をとっており、 開発・試作・量産、アフターサービスまでの全工程を自社ネットワークで遂行。 一貫生産はもとより個別・小ロットの要望にも迅速に対応します。 We take the collective build-to-order ...",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "進出協定を結んだ北原ウエルテックの北原将裕社長（右）と鳥栖市の橋... — 20 hours ago · 進出協定を結んだ北原ウエルテックの北原将裕社長（右）と鳥栖市の橋本康志市長 - 半導体製造装置メーカー、鳥栖に進出 北原ウェルテック ...",
+    "url": "https://www.nishinippon.co.jp/image/606208/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテックの佐賀事業所。近くに新工場の建設を予定している（... — 20 hours ago · 西日本新聞me 福岡一覧 【独自】北原ウエルテックが鳥栖に新工場 半導体需要に対応、総投資6億円 北原ウエルテックの佐賀事業所。近くに新工場 ...",
+    "url": "https://www.nishinippon.co.jp/image/576183/",
+    "pass": 3
+   },
+   {
+    "quote": "「北原ウエルテック」のニュース・最新情報 - 日本経済新聞 — 日本経済新聞の電子版。日経や日経BPの提供する経済、企業、国際、政治、マーケット、情報・通信、社会など各分野のニュース。ビジネス ...",
+    "url": "https://www.nikkei.com/companies/0046226",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社｜KITAHARA WELLTEC — 北原ウエルテックABOUT モノづくりのトータルソリューションファクトリー 当社は一括受注生産体制をとっており、 開発・試作・量産、アフターケアサービスまでの 全行程を自社ネットワークで遂行。",
+    "url": "http://www.welltec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ABOUT｜北原ウエルテック — We take the collective build-to-order manufacturing system and accomplish development, trial manufacture, a mass production, all steps until after-sale service in company network.",
+    "url": "https://welltec.co.jp/about/",
+    "pass": 3
+   },
+   {
+    "quote": "Kitahara Weltech Factory Tour \"This is how semiconductor ...Production: Kitahara Weltec Co., Ltd. 北原ウエルテック | IPROS GM...Documentary: Jobs That Artificial Intelligence Cannot Replace ...Kitahara Weltec Co., Ltd. 北原ウエルテック | IPROS GMSインタビュー - 北原ウエルテック株式会社 - 溶接女子 — Oct 22, 2025 · The factory tour video showcases the latest automation technology, personnel allocation philosophy, and manufacturing proce",
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "pass": 3
+   },
+   {
+    "quote": "Production: Kitahara Weltec Co., Ltd. 北原ウエルテック | IPROS GM... — 北原ウエルテック of Production: Kitahara Weltec Co., Ltd. Introducing technology and price information.the manufacturing industryProcessing Contract of the manufacturing industry Contains a lot of technical information OTHEROTHER",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Documentary: Jobs That Artificial Intelligence Cannot Replace ...Kitahara Weltec Co., Ltd. 北原ウエルテック | IPROS GMSインタビュー - 北原ウエルテック株式会社 - 溶接女子 — Feb 14, 2024 · They manufacture semiconductor manufacturing equipment. This is Kitahara Weltec, a group of craftsmen recognized worldwide. 北原ウエルテック of Kitahara Weltec Co., Ltd. Introducing technology and price information. A specialized factory for small-bat",
+    "url": "https://www.youtube.com/watch?v=BjrOxa74qj8",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテックの企業概要・売上・業績など｜Yahoo!しごとカタログ — 北原ウエルテック株式会社 の会社概要・業績 -- 6 クチコミ 平均 430 万円 重電･産業用機械業界 トップ 求人 募集中 社員クチコミ 6件 年収 15件 質問 面接・選考 業界・地域比較",
+    "url": "https://jobcatalog.yahoo.co.jp/company/2001670842/information/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック 「企業分析」 OpenWork — 北原ウエルテック株式会社の「企業データ」と「社員クチコミ」を分析。OpenWorkでは、就職・転職前に採用企業「北原ウエルテック」をリサーチするために企業の売上高、平均給与等の業績データと在籍社員による会社評価スコアを分析しています。",
+    "url": "https://www.openwork.jp/a0C1000000qan16/analysis/",
+    "pass": 3
+   },
+   {
+    "quote": "数字で見る北原ウエルテック｜求人情報｜北原ウエルテック — 数字で見る北原ウエルテック KNOW KITAHARA WELTEC 1950年に創業し、2025年で75年を迎えます。 年商45億円を売り上げる企業です。 過去5年間、120%で成長を続ける会社です。 北原ウエルテックのモノづくり技術は様々な分野で評価されています。",
+    "url": "https://www.welltec.co.jp/recruit/number/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社｜KITAHARA WELLTEC — Mission・Vision・Value 社是・経営理念・経営方針・行動指針 北原ウエルテックが北原ウエルテックであり続ける為に 学び続けていかないといけません。 正しいものはなんなのか、それが解るまで私たちは、努力を積み重ねて参ります。 詳しくはこちら",
+    "url": "http://www.welltec.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック株式会社 の企業情報 | バフェット・コード — 北原ウエルテック株式会社は精密板金加工と精密機械加工を中核に、開発・試作・量産・組立・検査・アフターサービスまで自社ネットワークで一貫して請け負うトータルソリューションを提供しています。半導体・液晶製造装置や医療機器、鉄道車両部品、FA・OA機器向けの高精度部品の設計 ...",
+    "url": "https://www.buffett-code.com/company/3vg22fl7na/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "*For more details, please refer to the PDF document or feel free to contact us.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "Please contact us for details",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   },
+   {
+    "quote": "For more details, please refer to the PDF document or feel free to contact us.",
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HUNGJEN LIN - 久留米大学学生 | LinkedIn 久留米大学学生 · 職歴: 北原ウエルテック（株） · 学歴: 久留米大学 · 場所: 日本 · LinkedInのつながり2人。10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでHUNGJEN LINさんのプロフィールを閲覧しましょう。",
+    "url": "https://jp.linkedin.com/in/hungjen-lin-970252166",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "北原ウエルテック株式会社 - Facebook 北原ウエルテック株式会社",
+    "url": "https://www.facebook.com/北原ウエルテック株式会社-102389578838718/",
+    "pass": 3
+   },
+   {
+    "quote": "北原ウエルテック - Facebook 北原ウエルテック",
+    "url": "https://www.facebook.com/北原ウエルテック-889289621133867/",
+    "pass": 3
+   },
+   {
+    "quote": "ロケの現場より：北原ウエルテックさま】 ・ ・... - カウテレビジョ... 世界を支える企業です ・ ・ ロケでは 「北原さんの溶接じゃないとダメ」 と言われる技術が生まれる現場に 密着しました📹 ・ ・ 1000分の1ミリ単位のズレも許されない 最先端の半導体技術の スペシャリストが活躍する 北原ウエルテックの密着 ...",
+    "url": "https://www.facebook.com/cowtv/posts/ロケの現場より北原ウエルテックさまこの日のクルーは久留米市に本社を置く北原ウエルテック株式会社へ本社福岡県久留米市北原将裕社長スマートフォンやパソコン自動車や冷/1260041219456686/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.welltec.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.welltec.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://welltec.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishinippon.co.jp/image/606208/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nishinippon.co.jp/image/576183/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://welltec.co.jp/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://mono.ipros.com/en/product/detail/2000558926/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.purevpn.com/vpn-reseller/top-white-label-reseller-programs-for-entrepreneurs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://jobcatalog.yahoo.co.jp/company/2001670842/information/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.openwork.jp/a0C1000000qan16/analysis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/hungjen-lin-970252166",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/北原ウエルテック株式会社-102389578838718/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/北原ウエルテック-889289621133867/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/cowtv/posts/ロケの現場より北原ウエルテックさまこの日のクルーは久留米市に本社を置く北原ウエルテック株式会社へ本社福岡県久留米市北原将裕社長スマートフォンやパソコン自動車や冷/1260041219456686/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "北原ウエルテック",
+   "results": [
+    "http://www.welltec.co.jp/",
+    "https://welltec.co.jp/about/",
+    "https://jp.indeed.com/q-北原ウエルテック株式会社-求人.html?vjk=7003b602acf9e38c",
+    "https://mono.ipros.com/company/detail/2081181/",
+    "https://makerzukan.jp/m/welltec/",
+    "https://www.instagram.com/kitahara_welltec/",
+    "https://www.hatalike.jp/viewjob/709a4012903a244e/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "北原ウエルテック 日本 導入",
+   "results": [
+    "http://www.welltec.co.jp/",
+    "https://welltec.co.jp/about/",
+    "https://www.nishinippon.co.jp/image/606208/",
+    "https://www.nishinippon.co.jp/image/576183/",
+    "https://www.nikkei.com/companies/0046226",
+    "https://ja.nc-net.or.jp/company/80323/equipment/",
+    "https://ameblo.jp/masahiro-19753210/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "北原ウエルテック 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "北原ウエルテック Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "北原ウエルテック manufacturing customer case study",
+   "results": [
+    "http://www.welltec.co.jp/",
+    "https://welltec.co.jp/about/",
+    "https://www.youtube.com/watch?v=4cCwkNNNSQg",
+    "https://mono.ipros.com/en/product/detail/2000558926/",
+    "https://www.youtube.com/watch?v=BjrOxa74qj8",
+    "https://mono.ipros.com/en/product/detail/2000558920/",
+    "https://yosetsu-joshikai.jwes.or.jp/interview-welltec.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "北原ウエルテック white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.purevpn.com/vpn-reseller/top-white-label-reseller-programs-for-entrepreneurs/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://wayfront.com/features/resellers",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://blog.convrrt.com/white-label-partnerships/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "北原ウエルテック founded funding employees revenue",
+   "results": [
+    "https://jobcatalog.yahoo.co.jp/company/2001670842/information/",
+    "https://www.openwork.jp/a0C1000000qan16/analysis/",
+    "https://www.welltec.co.jp/recruit/number/",
+    "http://www.welltec.co.jp/",
+    "https://www.buffett-code.com/company/3vg22fl7na/",
+    "https://pitchbook.com/profiles/company/110783-26",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4290001048576"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 北原ウエルテック",
+   "results": [
+    "https://note.com/asahi_weld",
+    "https://note.com/asahi_weld/all",
+    "https://note.com/minorikitahara",
+    "https://note.com/asahi_weld/n/n7699964bf594",
+    "https://note.com/yurinico/n/nabf1f70606f5",
+    "https://note.com/ilec_kiyose/n/n150b4cf3be13",
+    "https://note.com/booost_tech/n/n694d17031e53"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 北原ウエルテック",
+   "results": [
+    "https://x.com/kitahara_gou",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/uwAYBPlscCWlsEl",
+    "https://x.com/welltech1132",
+    "https://x.com/satoshikisaragi/status/1928713818793812475",
+    "https://x.com/kitahara571396",
+    "https://x.com/hotatenshi333/status/1933105466290340254"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 北原ウエルテック",
+   "results": [
+    "https://jp.linkedin.com/in/hungjen-lin-970252166",
+    "https://www.linkedin.com/pub/dir/hungjen/lin",
+    "https://www.linkedin.com/pub/dir/Hungjen/+",
+    "https://jp.linkedin.com/in/北原-望-12781534a",
+    "https://jp.linkedin.com/in/hirokazukitahara/ja",
+    "https://jp.linkedin.com/in/康弘-吉原-084a1447",
+    "https://jp.linkedin.com/in/航-北原-01977aa4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 北原ウエルテック",
+   "results": [
+    "https://www.facebook.com/北原ウエルテック株式会社-102389578838718/",
+    "https://www.facebook.com/北原ウエルテック-889289621133867/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/cowtv/posts/ロケの現場より北原ウエルテックさまこの日のクルーは久留米市に本社を置く北原ウエルテック株式会社へ本社福岡県久留米市北原将裕社長スマートフォンやパソコン自動車や冷/1260041219456686/",
+    "https://www.facebook.com/michico.nakamura/posts/新たな挑戦です来年カジュアルな家出をコンセプトに新しいお家をつくりますデニムハウス-本気の家出の前の家出が出来ること帰る場所が自宅以外でもいいこと親子のチューニ/28426741236990688/",
+    "https://www.facebook.com/daiki.weltec/posts/2026年6月26日金-介護福祉学科ではオープンキャンパスを行いました-オンライン参加を含めて-97名の留学生-が参加してくれました-参加したみなさんは-学校と/1613794894087606/",
+    "https://www.facebook.com/dreamsfm76.5mhz/photos/dreamsfm-まちに夢をひろげようプロジェクト-がんばれ受験生地元高校ラジオ入試説明会2023火曜日は私立久留米学園高校です西鉄久留米駅そばという立地で通い/818031920330447/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "北原ウエルテック note 社長",
+   "results": [
+    "https://welltec.co.jp/about/",
+    "https://cowtv.jp/channel/boss/371kitahara/02.php",
+    "https://www.nishinippon.co.jp/image/606208/",
+    "http://www.welltec.co.jp/",
+    "https://www.instagram.com/reel/DG5FY_HTOgm/",
+    "https://ameblo.jp/masahiro-19753210/",
+    "https://ameblo.jp/masahiro-19753210/entrylist.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "北原ウエルテック X 投稿",
+   "results": [
+    "https://www.instagram.com/reel/DeiXZkpzahN/",
+    "https://www.instagram.com/reel/DdagEzOzo4s/",
+    "http://www.welltec.co.jp/",
+    "https://www.welltec.co.jp/news/?page=1",
+    "https://www.nishinippon.co.jp/image/606208/",
+    "https://sogno.mobi/company/grumble_506830.html",
+    "https://ameblo.jp/masahiro-19753210/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部16頁・検索13回）"
+ }
+}
