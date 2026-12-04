@@ -8,54 +8,8 @@
  ],
  "context": "一次情報の探し方",
  "kind": "market",
- "researched_at": "2026-12-02T09:43:15.285677+00:00",
+ "researched_at": "2026-12-04T10:06:27.839006+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "across these six categories cover most real-world cases. Fact-checking doesn’t require hundreds of tools, only a",
-    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Examples of Fact-Checking in Action",
-    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Post-case reviews of what has worked in the past and what hasn’t.",
-    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Select one reliable option per category—search, archive, reverse image, domain lookup, and metadata. Test them against past cases to confirm consistency and speed.",
-    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Cross-check the clock.",
-    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "to estimate time of day. Weather or traffic archives add further confirmation.",
-    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "By identifying the original post, tracing earliest uploads across platforms, and examining account history. Cross-check visuals with geolocation and external reports.",
-    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
   "手順・やり方": [
    {
     "quote": "don’t replace human judgment—they sharpen it. The key is workflow: knowing how to verify information quickly without getting lost in tabs, speculation, or repetition.",
@@ -139,6 +93,52 @@
     "pass": 3,
     "first_seen": "2026-11-09"
    }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "Cross-check the clock.",
+    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "to estimate time of day. Weather or traffic archives add further confirmation.",
+    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "By identifying the original post, tracing earliest uploads across platforms, and examining account history. Cross-check visuals with geolocation and external reports.",
+    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "across these six categories cover most real-world cases. Fact-checking doesn’t require hundreds of tools, only a",
+    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Examples of Fact-Checking in Action",
+    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Post-case reviews of what has worked in the past and what hasn’t.",
+    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Select one reliable option per category—search, archive, reverse image, domain lookup, and metadata. Test them against past cases to confirm consistency and speed.",
+    "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
   ]
  },
  "figures": {},
@@ -148,6 +148,11 @@
     "url": "https://www.help-note.com/hc/ja/articles/4402395202841-iframe-RSS%E3%81%A7-%E8%87%AA%E5%88%86%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%ABnote%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B",
     "status": "ok",
     "method": "browser"
+   },
+   {
+    "url": "https://www.help-note.com/hc/ja/articles/360008882914",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://note.com/jkmf/n/n3e7092ce5776",
@@ -160,17 +165,12 @@
     "method": "browser"
    },
    {
+    "url": "https://note.com/info",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/marumi_works/n/n3aee2bc0bdd5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.intimatemerger.com/n/n3a013272d443?gs=e677c1f6cb2d6902b14ac0b034791c97",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/phonet_dx/n/nc493951972bf",
     "status": "ok",
     "method": "http"
    },
@@ -180,12 +180,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/info/n/n421f7c72ed25",
+    "url": "https://note.com/info/n/n5e5ade65c5e3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/info/n/n5e5ade65c5e3",
+    "url": "https://note.com/info/n/n421f7c72ed25",
     "status": "ok",
     "method": "http"
    },
@@ -215,6 +215,11 @@
     "method": "http"
    },
    {
+    "url": "https://www.nojima.co.jp/support/faq/32564/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
     "url": "https://blog.cd-j.net/digital/web%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A7%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E6%96%B9%E6%B3%95/",
     "status": "ok",
     "method": "http"
@@ -230,67 +235,62 @@
     "method": "http"
    },
    {
-    "url": "https://prtimes.com/magazine/10-tips/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.soumu.go.jp/use_the_internet_wisely/trouble/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.caa.go.jp/policies/council/cepc/meeting_materials_4/assets/meeting_materials_4_201202_0005.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://ssl.net-literacy.org/blog/blog-net-literacy-acquire/",
+    "url": "https://techport.co.jp/archives/45077",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://prtimes.com/magazine/press-release-theme/",
+    "url": "https://quoitworks.com/solution/creating-all-content-from-scratch",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.elnet.co.jp/copyright-guide/concern83/",
+    "url": "https://prtimes.com/magazine/corporate-information-sharing/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://giginc.co.jp/blog/giglab/research-release-media-planning",
+    "url": "https://www.powerweb.co.jp/blog/entry/2022/02/25/094340",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://library.csi.cuny.edu/misinformation/fact-checking-websites",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://utopia.ut.edu/FakeNews/factcheck",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://mediahelpingmedia.org/advanced/open-source-intelligence-osint-in-journalism/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://thetijproject.ca/guide/how-to-fact-check/",
+    "url": "https://leapy.jp/blog/web-design/media/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://en.wikipedia.org/wiki/List_of_fact-checking_websites",
-    "status": "http_429",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.rand.org/research/projects/truth-decay/fighting-disinformation/search.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kit.exposingtheinvisible.org/en/fact-checking.html",
+    "status": "ok",
     "method": "http"
    },
    {
     "url": "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lab.witness.org/projects/osint-digital-forensics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://newsinitiative.withgoogle.com/ja-jp/resources/trainings/google-fact-check-tools/",
     "status": "ok",
     "method": "http"
    }
@@ -301,185 +301,211 @@
    "query": "ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128） site:note.com",
    "results": [
     "https://help.note.com/hc/ja/articles/4402395202841-iframe-RSS%E3%81%A7-%E8%87%AA%E5%88%86%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%ABnote%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B",
+    "https://help.note.com/hc/ja/articles/360008882914",
     "https://note.com/jkmf/n/n3e7092ce5776",
     "https://help.note.com/hc/ja/articles/4409701626393",
+    "https://note.com/info",
     "https://note.com/marumi_works/n/n3aee2bc0bdd5",
-    "https://note.com/intimatemerger/n/n3a013272d443",
-    "https://note.com/phonet_dx/n/nc493951972bf",
     "https://note.com/koshimizukazuma/n/nc2a808d88a0d",
-    "https://note.com/kurusaki/n/n2c52c342700c",
-    "https://note.com/junsakamoto/n/nbd47bce7646d",
-    "https://note.com/tofoofilms/n/n3da0ea38f00c"
+    "https://note.com/intimatemerger/n/n3a013272d443",
+    "https://note.com/tofoofilms/n/n3da0ea38f00c",
+    "https://note.com/noteinc"
    ],
    "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 29
   },
   {
    "query": "ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128） note",
    "results": [
     "https://www.a8.net/campus/campus-blog/7319.html",
-    "https://note.com/info/n/n421f7c72ed25",
     "https://note.com/info/n/n5e5ade65c5e3",
+    "https://note.com/info/n/n421f7c72ed25",
     "https://www.help-note.com/hc/ja/articles/360008882914-%E6%96%B0%E8%A6%8F%E8%A8%98%E4%BA%8B%E3%82%92%E6%8A%95%E7%A8%BF%E3%81%8B%E3%82%89%E5%85%AC%E9%96%8B%E3%81%99%E3%82%8B%E3%81%BE%E3%81%A7%E3%81%AE%E6%89%8B%E9%A0%86",
     "https://note.com/hb449108/n/n1fc3f8b5cb06",
     "https://wwstd.jp/media/note-hajimekata/",
     "https://edit.roaster.co.jp/web/7992/",
-    "https://note.com/firesign_ink/n/n9eacd64f7c54"
+    "https://note.com/contest/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AEnote?f=hot",
+    "https://renue.co.jp/posts/note-how-to-use-beginners-article-writing-start-guide-monetize",
+    "http://www.tvguide.com/"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 35
   },
   {
    "query": "ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128） やり方",
    "results": [
     "https://nekkyo-navi.jp/recruit-pr/media-keisai/",
     "https://www.soumu.go.jp/hakusho-kids/safety/point/information/information_02.html",
+    "https://www.nojima.co.jp/support/faq/32564/",
     "https://blog.cd-j.net/digital/web%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A7%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E6%96%B9%E6%B3%95/",
     "https://www.a8.net/howto/entry.html",
     "https://pr.toriaez.jp/navi/column/2546.html",
     "https://prtimes.com/magazine/10-tips/",
     "https://www.hubspot.jp/products/cms/website/method-of-publication",
     "https://webtan.impress.co.jp/e/2009/05/29/5727",
-    "https://note.com/rashita/n/ne4e96e49ea23"
+    "https://www.reddit.com/r/techsupport/comments/1o0jtq/xvideos_xhamster_tube8_etc_can_you_get_an/"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 29
   },
   {
    "query": "ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128） 事例",
    "results": [
     "https://www.soumu.go.jp/use_the_internet_wisely/trouble/",
-    "https://nekkyo-navi.jp/recruit-pr/media-keisai/",
-    "https://www.caa.go.jp/policies/council/cepc/meeting_materials_4/assets/meeting_materials_4_201202_0005.pdf",
+    "https://techport.co.jp/archives/45077",
+    "https://quoitworks.com/solution/creating-all-content-from-scratch",
+    "https://prtimes.com/magazine/corporate-information-sharing/",
+    "https://www.powerweb.co.jp/blog/entry/2022/02/25/094340",
     "https://blog.cd-j.net/digital/web%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%82%B5%E3%82%A4%E3%83%88%E3%81%A7%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%82%89%E3%82%8C%E3%82%8B%E6%96%B9%E6%B3%95/",
-    "https://ssl.net-literacy.org/blog/blog-net-literacy-acquire/",
-    "https://prtimes.com/magazine/press-release-theme/",
-    "https://www.elnet.co.jp/copyright-guide/concern83/",
-    "https://giginc.co.jp/blog/giglab/research-release-media-planning",
-    "https://webtan.impress.co.jp/e/2009/03/27/5247"
+    "https://leapy.jp/blog/web-design/media/",
+    "https://studio.design/ja/blog/case-study-page-guide",
+    "https://www.seohacks.net/column/30246/",
+    "https://translate.google.com/?hl=es"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 23
   },
   {
    "query": "finding earliest publication original source tracing OSINT fact-check archive first appearance",
    "results": [
-    "https://library.csi.cuny.edu/misinformation/fact-checking-websites",
-    "https://utopia.ut.edu/FakeNews/factcheck",
-    "https://mediahelpingmedia.org/advanced/open-source-intelligence-osint-in-journalism/",
-    "https://thetijproject.ca/guide/how-to-fact-check/",
     "https://en.wikipedia.org/wiki/List_of_fact-checking_websites",
-    "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
     "https://www.rand.org/research/projects/truth-decay/fighting-disinformation/search.html",
     "https://kit.exposingtheinvisible.org/en/fact-checking.html",
-    "https://www.debunk.org/explained/osint-investigation-techniques"
+    "https://blog.sociallinks.io/the-osint-fact-checking-toolkit/",
+    "https://lab.witness.org/projects/osint-digital-forensics/",
+    "https://newsinitiative.withgoogle.com/resources/trainings/google-fact-check-tools/",
+    "https://www.reuters.com/fact-check/",
+    "https://toolbox.google.com/factcheck",
+    "https://warsawinstitute.org/the-power-of-osint-in-the-digital-age-boosting-fact-checking-investigative-joirnalism/",
+    "https://www.merriam-webster.com/dictionary/finding"
    ],
    "engines": [
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 19
   },
   {
    "query": "site:note.com ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128）",
    "results": [
-    "https://note.com/kurihara_y_dyla/n/n484d57eda78a",
-    "https://note.com/intimatemerger/n/n3a013272d443",
-    "https://note.com/shirabeshi/n/n459a422ad332",
-    "https://note.com/kurusaki/n/n2c52c342700c",
-    "https://note.com/junsakamoto/n/nbd47bce7646d",
-    "https://note.com/hanmotocom/n/n5db26991392b",
+    "https://help.note.com/hc/ja/articles/4402395202841-iframe-RSS%E3%81%A7-%E8%87%AA%E5%88%86%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%81%ABnote%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B",
+    "https://help.note.com/hc/ja/articles/360008882914",
+    "https://help.note.com/hc/ja/articles/4409701626393",
     "https://note.com/jkmf/n/n3e7092ce5776",
-    "https://note.com/chosakuken/n/nff8cfdca2357",
+    "https://note.com/info",
+    "https://note.com/koshimizukazuma/n/nc2a808d88a0d",
     "https://note.com/marumi_works/n/n3aee2bc0bdd5",
-    "https://note.com/noteinc/n/ncf0d9b6ba4b1"
+    "https://note.com/intimatemerger/n/n3a013272d443",
+    "https://note.com/notemag/n/nc11279ec6f69",
+    "https://help.note.com/hc/ja/articles/360019412153-%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AEnote%E3%82%AC%E3%82%A4%E3%83%89"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 37
   },
   {
    "query": "site:x.com ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128）",
    "results": [
-    "https://x.com/rumicworld1010",
-    "https://x.com/3_lion",
-    "https://help.x.com/ja/managing-your-account/forgotten-or-lost-password-reset",
-    "https://x.com/mahoyo_movie/status/2122223263653011680?lang=kn",
-    "https://x.com/osaka_bousai",
     "https://about.x.com/ja/who-we-are/brand-toolkit",
-    "https://x.com/REALITY_app",
-    "https://help.x.com/ja/managing-your-account/how-to-download-your-x-archive",
     "https://help.x.com/ja/rules-and-policies/personal-information",
-    "https://x.com/mahoyo_movie/status/2123359280997048382"
+    "https://help.x.com/ja/using-x/create-x-account",
+    "https://help.x.com/ja/safety-and-security/how-to-make-x-private-and-public",
+    "https://help.x.com/ja/managing-your-account/how-to-customize-your-profile",
+    "https://help.x.com/ja/managing-your-account/how-to-download-your-x-archive",
+    "https://help.x.com/ja/using-x/embed-x-feed",
+    "https://business.x.com/ja/advertising",
+    "https://communitynotes.x.com/guide/ja/contributing/signing-up",
+    "https://x.com/rumicworld1010"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 29
   },
   {
    "query": "site:linkedin.com ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128）",
    "results": [
-    "https://www.linkedin.com/help/linkedin/topic/a189026?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a521792?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a1340507?lang=ja",
     "https://jp.linkedin.com/legal/privacy-policy",
-    "https://jp.linkedin.com/legal/user-agreement",
-    "https://jp.linkedin.com/in/naomiyamakawa",
-    "https://jp.linkedin.com/company/ntt-data-institute-of-management-consulting-inc-",
-    "https://jp.linkedin.com/company/jubilee-works",
-    "https://www.linkedin.com/company/abeam-consulting",
-    "https://jp.linkedin.com/company/linkx-inc",
-    "https://jp.linkedin.com/company/apto-inc",
-    "https://jp.linkedin.com/company/revcomm"
+    "https://www.linkedin.com/help/linkedin/answer/a517545?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a564064?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a521474?lang=ja-JP",
+    "https://www.linkedin.com/help/linkedin/answer/a517777?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a522427?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a1339364?lang=ja",
+    "https://www.linkedin.com/help/linkedin/answer/a570132?lang=ja"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 15
   },
   {
    "query": "site:facebook.com ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128）",
    "results": [
-    "https://www.facebook.com/help/1816199038722943?locale=ja_JP",
     "https://www.facebook.com/privacy/policy/?locale=ja_JP",
-    "https://www.facebook.com/help/instagram/147542625391305?helpref=h_fnav&locale=ja_JP",
-    "https://www.facebook.com/help/www/325807937506242?locale=ja_JP",
-    "https://ja-jp.facebook.com/business/help/407323696966570",
-    "https://www.facebook.com/help/289066827791446?locale=ja_JP",
-    "https://www.facebook.com/help/236898969688346?locale=ja_JP",
-    "https://www.facebook.com/help/instagram/494561080557017?locale=ja_JP",
+    "https://www.facebook.com/help/187741037945488?locale=ja_JP",
+    "https://www.facebook.com/help/1816199038722943?locale=ja_JP",
     "https://www.facebook.com/help/218728138156311?locale=ja_JP",
-    "https://www.facebook.com/help/instagram/529483457260403?locale=ja_JP"
+    "https://www.facebook.com/help/276177272409629?locale=ja_JP",
+    "https://ja-jp.facebook.com/ads/library/",
+    "https://www.facebook.com/help/www/325807937506242?locale=ja_JP",
+    "https://www.facebook.com/help/www/668969529866328?locale=ja_JP",
+    "https://www.facebook.com/help/233739099984085?locale=ja_JP",
+    "https://www.facebook.com/help/1828705267910362?locale=ja_JP"
    ],
    "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 28
   },
   {
    "query": "ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128） note 社長",
    "results": [
-    "https://note.com/info/n/n409a6ab37519",
+    "https://note.com/",
     "https://www.help-note.com/hc/ja/articles/360008882914-%E6%96%B0%E8%A6%8F%E8%A8%98%E4%BA%8B%E3%82%92%E6%8A%95%E7%A8%BF%E3%81%8B%E3%82%89%E5%85%AC%E9%96%8B%E3%81%99%E3%82%8B%E3%81%BE%E3%81%A7%E3%81%AE%E6%89%8B%E9%A0%86",
-    "https://note.com/rashita/n/ne4e96e49ea23",
+    "https://note.com/info/n/n409a6ab37519",
     "https://wwstd.jp/media/note-hajimekata/",
     "https://note.com/kyonssykazoo/n/nd6953efbfe50",
+    "https://note.com/netamoto/n/nccf7b16c23e9",
     "https://note.com/hotaru0821/n/nb99a48410f5a",
-    "https://webtan.impress.co.jp/e/2021/12/16/42074",
-    "https://note.com/info/n/n77fa26fa01ca",
-    "https://note.com/takietomo/n/nf868625d6345"
+    "https://webtan.impress.co.jp/e/2022/01/25/42159",
+    "https://note.com/takietomo/n/nf868625d6345",
+    "https://www.optimumforums.org/topic/65730-hyper-seal-application-tips/"
    ],
    "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 29
   },
   {
    "query": "ネットの情報の最初の掲載をたどる方法（最も古い掲載・アーカイブ・公開日の確かめ方・コピーサイトの見分け・OSINT・ファクトチェック団体の手順・4-128） X 投稿",
@@ -487,39 +513,44 @@
     "https://www.youtube.com/watch?v=PlVa68BU6Gw",
     "https://help.x.com/ja/resources/new-user-faq",
     "https://wi-t.co.jp/outline/web/sns/guide/x.html",
-    "https://koneta.nifty.com/koneta_detail/1141008024346_1.htm",
     "https://www.kwm.co.jp/blog/twitter-ads/",
     "https://www.xserver.ne.jp/blog/twitter-beginner/",
+    "https://koneta.nifty.com/koneta_detail/1141008024346_1.htm",
     "https://cacco.co.jp/frauddetection/media/for-consumers/20134/",
-    "https://www.youtube.com/watch?v=aDulwGpRAp8"
+    "https://contents.digitallab.jp/twitter-for-beginner.html",
+    "https://seattledaypass.com/seattle-in-january/",
+    "https://www.weather-atlas.com/en/washington-usa/seattle-weather-january"
    ],
    "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 8
+   "n_hits": 28
   },
   {
    "query": "finding earliest publication original source tracing OSINT fact-check archive first appearance site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/top-content/communication/combating-disinformation/osint-fact-checking-techniques/",
     "https://ca.linkedin.com/in/craigjsilverman",
-    "https://www.linkedin.com/in/searchbistro",
+    "https://www.linkedin.com/top-content/writing/editing-and-proofreading-skills/fact-checking-procedures/",
+    "https://www.linkedin.com/posts/due-diligence-specialists_osint-duediligence-investigations-activity-7513236576139796480-uQgP",
+    "https://www.linkedin.com/top-content/communication/combating-disinformation/tips-for-fact-checking-information/",
     "https://www.linkedin.com/top-content/recruitment-hr/reference-checking-techniques/how-to-verify-engineering-information-sources/",
-    "https://www.linkedin.com/posts/osint-foundation_osint-opensourceintelligence-osintfoundation-activity-7525860033767686144-K0Ub",
-    "https://ch.linkedin.com/in/bowlerderek",
-    "https://www.linkedin.com/pulse/comprehensive-osint-resources-guide-james-henning-zjn1e",
-    "https://ge.linkedin.com/in/justinarenstein",
-    "https://fr.linkedin.com/in/mariannebouchart",
+    "https://www.linkedin.com/posts/osint-journo_osint-journalism-factchecking-activity-7526316595728711680-oRhR",
     "https://ng.linkedin.com/in/daneagbo",
-    "https://www.linkedin.com/in/zach-toombs-6a467b21"
+    "https://www.linkedin.com/posts/richardhoskins_osint-opensourceintelligence-investigations-activity-7501934699737587712-RmZU",
+    "https://www.linkedin.com/posts/lauraviji_china-linked-targeting-what-should-activity-7511815374032683008-chjk"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 10
+   "n_hits": 20
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 3,
+ "runs": 4,
  "first_researched_at": "2026-11-09T11:56:41.864256+00:00"
 }

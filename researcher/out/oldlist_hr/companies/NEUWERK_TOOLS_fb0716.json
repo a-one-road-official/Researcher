@@ -1,0 +1,419 @@
+{
+ "name": "NEUWERK TOOLS",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T10:35:46.271610+00:00",
+ "official_url": "https://neuwerktools.eu/",
+ "identified_by": "search:ddgs:google:NEUWERK TOOLS",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The excellent quality/price ratio.",
+    "url": "https://neuwerktools.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "The Neuwerk range is designed to have the maximum concentration of technology and product economy, both on standard and special tools.",
+    "url": "https://neuwerktools.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Dynamism and competence are the characteristics most appreciated by the international customers and Neuwerk today offers new and more advanced types of taps for the most complex processes, maximizing the quality-price ratio.",
+    "url": "https://neuwerktools.eu/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HOME [neuwerktools.eu] — The Neuwerk range is designed to have the maximum concentration of technology and product economy, both on standard and special tools. Dynamism and competence are the characteristics most appreciated by the international customers and Neuwerk today offers new and more advanced types of taps for the most complex processes, maximizing the quality ...",
+    "url": "https://neuwerktools.eu/en/",
+    "pass": 3
+   },
+   {
+    "quote": "NEUWERK TOOLS — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "pass": 3
+   },
+   {
+    "quote": "HOME [neuwerktools.eu] — M MACHINE TAPS JIS-M MACHINE TAPS MF MACHINE TAPS UNC MACHINE TAPS UNF MACHINE TAPS G MACHINE TAPS The excellent quality/price ratio. A new brand of threading tools: Neuwerk. For the new markets, Asian and South American in particular. The Neuwerk range is designed to have the maximum concentration of technology and product economy, both on standard and special tools. Dyna",
+    "url": "https://neuwerktools.eu/en/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Joseph Wieczorkowski - neuWerk Integral Solutions | LinkedInTimo Runge – neuwerk | LinkedInBogdan Milosan - SQP Neuwerk | LinkedInneuWerk Integral Solutions es una Empresa comprometida con ... Experiencia: neuWerk Integral Solutions · Ubicación: Querétaro Arteaga · 389 contactos en LinkedIn. Ver el perfil de Joseph Wieczorkowski en LinkedIn, una red profesional de más de 1.000 millones de miembros",
+    "url": "https://mx.linkedin.com/in/joseph-wieczorkowski-88616970",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://neuwerktools.eu/en/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nww.com/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/9020001049976/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nww.com/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/9020001049976/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.niwaki.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.nww.com/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.newayprecision.com/study-cases",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/groups/796523762150777/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/WeWork",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/neuwerk",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/NEUWERK",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/neuwerk-profile_b401d4aeffeee008",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mx.linkedin.com/in/joseph-wieczorkowski-88616970",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "NEUWERK TOOLS",
+   "results": [
+    "https://neuwerktools.eu/en/",
+    "https://www.nww.com/index.html",
+    "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "https://www.neuwerk.legal/en/innovation/co-creation-proprietary-tools",
+    "https://neuwerk-maschinenbau.com/",
+    "https://www.nww.com/identity.html",
+    "https://www.neuwerktools.eu/en/technical-catalogue.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEUWERK TOOLS 日本 導入",
+   "results": [
+    "https://www.nww.com/index.html",
+    "https://neuwerktools.eu/en/",
+    "https://companydata.tsujigawa.com/company2/9020001049976/",
+    "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "https://compalyze.co.jp/company/9020001049976",
+    "https://space.newtonworks.co.jp/",
+    "https://www.npk.co.jp/business/",
+    "https://www.newtech.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "NEUWERK TOOLS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://neuwerktools.eu/en/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.netapp.com/ja/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEUWERK TOOLS Japan",
+   "results": [
+    "https://www.nww.com/index.html",
+    "https://neuwerktools.eu/en/",
+    "https://companydata.tsujigawa.com/company2/9020001049976/",
+    "https://www.niwaki.com/",
+    "https://www.maktekfuari.com/en/brand/neuwerk-tools",
+    "https://www.npk.co.jp/",
+    "https://www.neuwerktools.eu/en/technical-catalogue.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEUWERK TOOLS manufacturing customer case study",
+   "results": [
+    "https://www.nww.com/index.html",
+    "https://www.newayprecision.com/study-cases",
+    "https://neuwerktools.eu/en/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.nww.com/career.html",
+    "https://www.linkedin.com/company/nww-neuwerk",
+    "https://www.regentco.com/portfolio/neuwerk"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEUWERK TOOLS white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.facebook.com/groups/796523762150777/",
+    "https://partner.vw.com/partner",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.seoreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEUWERK TOOLS founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/WeWork",
+    "https://compworth.com/company/neuwerk",
+    "https://growjo.com/company/NEUWERK",
+    "https://rocketreach.co/neuwerk-profile_b401d4aeffeee008",
+    "https://www.crunchbase.com/organization/neuwerk",
+    "https://tracxn.com/d/companies/neuwerk/__HeO1TRJlufuWrGYSQtYMR7b7QdfCzsKXoSb3_hVvZvU",
+    "https://www.crunchbase.com/organization/neuwerk-9d92"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com NEUWERK TOOLS",
+   "results": [
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/dashboard",
+    "https://note.com/diparururun",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com NEUWERK TOOLS",
+   "results": [
+    "https://x.com/neuwerkmusic",
+    "https://x.com/",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/jcohenap/status/2127488579702288423",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/PolskaPolicja/status/2119174087670976929",
+    "https://x.com/Didiss_15/status/2105919191639380435"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com NEUWERK TOOLS",
+   "results": [
+    "https://www.linkedin.com/company/nww-neuwerk",
+    "https://www.linkedin.com/company/neuwerk",
+    "https://mx.linkedin.com/company/neuwerk-integral-solutions",
+    "https://mx.linkedin.com/in/joseph-wieczorkowski-88616970",
+    "https://de.linkedin.com/in/timo-runge-4a346511b",
+    "https://ro.linkedin.com/in/bogdan-milosan-273447127",
+    "https://es.linkedin.com/posts/neuwerk-integral-solutions_neuwerk-integral-solutions-es-una-empresa-activity-7424919559553392643-lyQG"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com NEUWERK TOOLS",
+   "results": [
+    "https://www.facebook.com/sven.neuwerk/",
+    "https://www.facebook.com/neuwerk.sh/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/@KHNeuwerk/",
+    "https://www.facebook.com/bernd.neuwerk/",
+    "https://www.facebook.com/TurnerschaftNeuwerk/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEUWERK TOOLS note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.theofficialboard.com/org-chart/neuwerk",
+    "https://www.nww.com/",
+    "https://www.theofficialboard.com/news/neuwerk",
+    "https://neuwerktools.eu/en/",
+    "https://rubberworld.com/former-continental-oesl-business-renamed-neuwerk-after-acquisition-by-regent/",
+    "https://www.theofficialboard.jp/組織図/neuwerk"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "NEUWERK TOOLS X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/X_(ソーシャル・ネットワーキング・サービス)",
+    "https://en.wikipedia.org/wiki/Neuwerk",
+    "https://x.com/neuwerkmusic",
+    "https://www.nww.com/",
+    "https://neuwerktools.eu/en/",
+    "https://x.com/chrono_tool/status/2126851066667135132",
+    "https://photo-tools.tech/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索13回）"
+ }
+}

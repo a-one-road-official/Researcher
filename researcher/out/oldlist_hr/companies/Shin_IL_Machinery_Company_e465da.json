@@ -1,0 +1,509 @@
+{
+ "name": "Shin-IL Machinery Company",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T10:13:14.557242+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Shin-il CNC Deep Hole Machinery — Shin-IL Machinery Company specialize in manufacturing high-quality deep hole drilling machines and tools, including gun drills and BTA tools. Our services encompass comprehensive deep hole drilling solutions, tailored to meet the unique requirements of our clients.",
+    "url": "https://www.shin-il.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Gun Drill Tools | Gun Drilling Machine Manufacturer - Shin-Il — In 1971, Shin-IL Machinery Company was established in Busan, mainly manufacturing deep hole drilling machines and tools (gun drill, BTA). Deep hole drilling processing service is binding as an integrated solution. As a professional manufacturer in the field of deep hole drilling, we inherited more than 50 years of technology and exper",
+    "url": "https://www.shin-il.com/about-us/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shin-il Stark Machinery Co., Ltd. - LinkedIn In 1971, Shin-IL Machinery Company was established in Busan, mainly manufacturing deep hole drilling machines and tools (gun drill BTA). Deep hole drilling processing service is binding as an ...",
+    "url": "https://www.linkedin.com/company/shin-il-machinery-co-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "SHIN-IL Stark Machinery - Deep Hole Drilling - In 1971, Shin ...EUGENE ZUO - Shin-il Stark Machinery (Suzhou) Co., Ltd ...Sungil Machinery Co., Ltd. SIM Korea - LinkedInShin-il Stark (Türkiye ) - LinkedInStark Gundrill - LinkedIn In 1971, Shin-IL Machinery Company was established in Busan, mainly manufacturing deep hole drilling machines and tools (gun drill BTA). Deep hole drilling processing ser",
+    "url": "https://cn.linkedin.com/in/shin-il-stark-machinery-deep-hole-drilling-a317852a1",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.shin-il.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://enshinil.onplusweb.com/History",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/about-us/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snm.co.jp/j/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shinwa-usa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/2483/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/about-us/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://enshinil.onplusweb.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enshinil.onplusweb.com/History",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sungilfa.co.kr/en/portfolio-items/custom-coupling-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/knowledge/shin-il-machinery-co-ltd/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://smp.shinican.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shining3d.com/become-a-reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/KR/Shin-Il_Machinery_Co_Ltd_en_13806059.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enshinil.onplusweb.com/History",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enshinil.onplusweb.com/Overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shin-il.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/shin-il-machinery-co-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://cn.linkedin.com/in/shin-il-stark-machinery-deep-hole-drilling-a317852a1",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Shin-IL Machinery Company",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://www.linkedin.com/company/shin-il-stark-deep-hole-gun-drilling-machinery",
+    "https://www.komachine.com/companies/shin-il-machinery",
+    "https://www.youtube.com/watch?v=IqqfCEzRp_Y",
+    "https://shinilmc.en.ec21.com/",
+    "https://www.bloomberg.com/profile/company/0657242D:KS",
+    "https://enshinil.onplusweb.com/",
+    "https://www.shin-il.com/about-us/",
+    "http://shin-il.co.kr/index_e.php",
+    "https://smp.shinican.com/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社Shin-IL Machinery Company",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://www.linkedin.com/company/shin-il-stark-deep-hole-gun-drilling-machinery",
+    "https://www.komachine.com/companies/shin-il-machinery",
+    "https://shinilmc.en.ec21.com/",
+    "https://www.shin-il.com/contact-us/",
+    "https://www.bloomberg.com/profile/company/0657242D:KS",
+    "https://shinil-brg.com/company/history.php",
+    "https://shinilstark.en.made-in-china.com/",
+    "https://www.facebook.com/ShinilMachinery/videos/we-are-shin-il-machinery/223522444859164/",
+    "https://enshinil.onplusweb.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Shin-IL Machinery Company 株式会社",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://www.linkedin.com/company/shin-il-stark-deep-hole-gun-drilling-machinery",
+    "https://www.komachine.com/companies/shin-il-machinery",
+    "https://shinilmc.en.ec21.com/",
+    "https://www.bloomberg.com/profile/company/0657242D:KS",
+    "https://www.shin-il.com/about-us/",
+    "https://shinil-brg.com/company/history.php",
+    "https://shinilstark.en.made-in-china.com/",
+    "https://www.shin-il.com/industry/feed-processing/",
+    "https://enshinil.onplusweb.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Ｓｈｉｎ－ＩＬ　Ｍａｃｈｉｎｅｒｙ　Ｃｏｍｐａｎｙ",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://enshinil.onplusweb.com/",
+    "https://www.shin-il.com/about-us/",
+    "http://shin-il.co.kr/index_e.php",
+    "https://shinilmc.en.ec21.com/",
+    "https://www.shin-il.com.cn/",
+    "https://www.shinican.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-ILMachineryCompany",
+   "results": [
+    "https://enshinil.onplusweb.com/",
+    "https://smp.shinican.com/en/",
+    "https://www.shinican.com/",
+    "https://enshinil.onplusweb.com/Machine",
+    "https://www.facebook.com/ShinilMachinery/",
+    "https://www.shin-il.com/",
+    "https://www.shin-il.com/machines/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company Japan",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://www.shin-il.com/about-us/",
+    "https://enshinil.onplusweb.com/",
+    "https://enshinil.onplusweb.com/History",
+    "https://smp.shinican.com/en/",
+    "https://www.shin-il.com.cn/about-us/",
+    "https://shinilmc.en.ec21.com/company_info.jsp"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company 日本",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://www.shin-il.com/about-us/",
+    "https://enshinil.onplusweb.com/",
+    "https://smp.shinican.com/en/",
+    "https://enshinil.onplusweb.com/Machine",
+    "https://www.snm.co.jp/",
+    "https://www.snm.co.jp/j/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company K.K.",
+   "results": [
+    "https://www.shin-il.com/",
+    "http://shin-il.co.kr/index_e.php",
+    "https://enshinil.onplusweb.com/",
+    "https://www.shin-il.com/about-us/",
+    "https://enshinil.onplusweb.com/Overview",
+    "https://www.emis.com/php/company-profile/KR/Shin-Il_Machinery_Co_Ltd_en_13806059.html",
+    "https://www.komachine.com/en/companies/shin-il-machinery"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company 日本 導入",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://enshinil.onplusweb.com/History",
+    "https://www.shin-il.com/about-us/",
+    "https://www.snm.co.jp/",
+    "https://www.snkc.co.jp/",
+    "https://www.snm.co.jp/j/",
+    "https://www.sifg.co.kr/jpn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://shinwa-usa.com/",
+    "https://metoree.com/companies/2483/distributors/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://nissili.co.jp/",
+    "https://www.okaya.co.jp/network/overseas/affiliates_list/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company Japan",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://www.shin-il.com/about-us/",
+    "https://enshinil.onplusweb.com/",
+    "https://enshinil.onplusweb.com/History",
+    "https://smp.shinican.com/en/",
+    "https://www.shin-il.com.cn/about-us/",
+    "https://shinilmc.en.ec21.com/company_info.jsp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company manufacturing customer case study",
+   "results": [
+    "https://www.sungilfa.co.kr/en/portfolio-items/custom-coupling-manufacturing/",
+    "https://www.shin-il.com/",
+    "https://www.shin-il.com/knowledge/shin-il-machinery-co-ltd/",
+    "https://smp.shinican.com/en/",
+    "http://shin-il.co.kr/index_e.php",
+    "https://www.shinican.com/",
+    "https://enshinil.onplusweb.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company white label OR reseller OR partner program",
+   "results": [
+    "https://www.shining3d.com/become-a-reseller",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://partners.livechat.com/blog/best-reseller-programs/",
+    "https://www.psprint.com/resources/reseller-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company founded funding employees revenue",
+   "results": [
+    "https://www.emis.com/php/company-profile/KR/Shin-Il_Machinery_Co_Ltd_en_13806059.html",
+    "https://enshinil.onplusweb.com/History",
+    "https://enshinil.onplusweb.com/Overview",
+    "https://www.shin-il.com/",
+    "https://www.sungilfa.co.kr/en/about-us/company-overview/",
+    "https://www.bloomberg.com/profile/company/0657242D:KS",
+    "https://cookiedeal.io/en/company-search/1222143866/IL-SHIN-MACHINERY-CO.,LTD"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Shin-IL Machinery Company",
+   "results": [
+    "https://note.com/invertalways/n/n55f9586628e8?hl=en",
+    "https://note.com/sorakaramiteru/n/n581fb2df1aba?hl=en",
+    "https://note.com/ouma",
+    "https://note.com/sh1nsug/n/n563e6e60d726?hl=en",
+    "https://note.com/andy868/n/n742b4adeea41?hl=en",
+    "https://note.com/may5x/n/n814696d63dd3",
+    "https://note.com/tsukune64__/n/ncd50947830b8"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Shin-IL Machinery Company",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Shin-IL Machinery Company",
+   "results": [
+    "https://www.linkedin.com/company/shin-il-stark-deep-hole-gun-drilling-machinery",
+    "https://www.linkedin.com/company/shin-il-machinery-co-ltd",
+    "https://cn.linkedin.com/in/shin-il-stark-machinery-deep-hole-drilling-a317852a1",
+    "https://cn.linkedin.com/in/eugene-zuo-b61505176",
+    "https://kr.linkedin.com/company/sungil-machinery-co-ltd-sim-korea",
+    "https://tr.linkedin.com/company/shinil-stark-makine-san-ltd",
+    "https://tr.linkedin.com/company/shin-il-stark-makina-sanayi-limited-şirketi"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Shin-IL Machinery Company",
+   "results": [
+    "https://www.facebook.com/ShinilMachinery/",
+    "https://www.facebook.com/ensungilfa/",
+    "https://www.facebook.com/p/Shin-il-Stark-Machinery-61556983112701/",
+    "https://www.facebook.com/SHINILGLOBAL/",
+    "https://www.facebook.com/ShinilMachinery/videos/we-are-shin-il-machinery/223522444859164/",
+    "https://www.facebook.com/ShinilMachinery/videos/shin-il-vertical-drill-center/223526541525421/",
+    "https://www.facebook.com/infoscilmachinery/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company note 社長",
+   "results": [
+    "https://www.shin-il.com/",
+    "https://www.shin-il.com/about-us/",
+    "http://shin-il.co.kr/index_e.php",
+    "https://enshinil.onplusweb.com/History",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=987484",
+    "http://shinilelectronics.com/company/ceo-greetings/",
+    "https://enshinil.onplusweb.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shin-IL Machinery Company X 投稿",
+   "results": [
+    "https://www.shin-il.com/",
+    "http://shin-il.co.kr/index_e.php",
+    "https://www.shin-il.com/news/category/company-news/",
+    "https://www.shin-il.com/about-us/",
+    "http://shin-il.co.kr/index.php",
+    "http://www.shin-il.co.kr/index_c.php",
+    "https://www.shin-il.com.cn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

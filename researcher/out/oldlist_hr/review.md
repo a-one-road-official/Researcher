@@ -3392,9 +3392,18 @@
 ## Graphene Square Inc.（https://www.graphenesq.com/）
 - 「中国、日本、韓国は、政府による強力な支援に加え、学術機関と産業界の参加企業から成る活発なネットワークを有していることから、グラフェンのイノベーションをリードする国となっている」（https://www.gminsights.com/ja/industry-analysis/graphene-based-material-market）
 
+## Haydale Limited（https://haydale.com/）
+- 「territories – US, UK, Europe, China, Japan and Australia. Haydale」（https://www.haydale-ir.com/docs/librariesprovider23/archive/reports/2024-annual-report.pdf）
+- 「Japan 901 678」（https://www.haydale-ir.com/docs/librariesprovider23/archive/reports/2024-annual-report.pdf）
+- 「territories — US, UK, Europe, China, Japan and Australia. Haydale」（https://www.haydale-ir.com/docs/librariesprovider23/archive/reports/year-in-review/2024/ar24_strategic.pdf）
+- 「Haydale PLC is listed on the AIM market of the London Stock Exchange (Ticker: HAYD).」（https://haydale.com/）
+
 ## TreeD Filaments（https://www.treedfilaments.com/）
 - 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments - 3DPrint.com | Additive Manufacturing Business」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
 - 「TreeD Turns Japanese with High-Temp PLA and Biodegradable Flex Filaments」（https://3dprint.com/126151/treed-pla-and-flex-filaments/）
+
+## MetalWorm（https://www.metalworm.com/special-system/）
+- 「It's a record that condenses the madness of sci-fi; listening to it makes you want to distort reality, thinking, 'This dissonant blast beat is melting my brain!' Mixing the band's roots with the underground atmosphere of Madrid, and weaving in the echoes of their past Japan Tour, let's dive straight」（https://note.com/quietmethod/n/n39031eef920d?hl=en）
 
 ## DexMat（https://dexmat.com/）
 - 「TEG Prototype at NEPCON 2024. Tokai Rika featured a prototype of its flexible thermoelectric generator at NEPCON 2024 in Tokyo, Japan.」（https://dexmat.com/resources/case-studies/tokai-rika-flexible-teg/）
@@ -3886,6 +3895,12 @@
 - 「From port: All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
 - 「All Other Japan Ports, Japan」（https://panjiva.com/Iwata-Saw-Mfg-Co-Ltd/33763348）
 
+## IWATA TOOL Co.,Ltd.（https://www.iwatatool.co.jp/）
+- 「センタードリル日本初の国産化に成功して以来、高い信頼性を持つ切削工具を作りつづけてきました」（https://www.iwatatool.co.jp/company/greeting/）
+- 「Iwata Tool, Japan - コマシン販売者紹介および製品紹介」（https://www.komachine.com/ja/companies/iwata-tool）
+- 「Hanasakidai, Moriyama Ward, Nagoya, Aichi 463-0808, Japan」（https://www.komachine.com/ja/companies/iwata-tool）
+- 「スイス（IWATA TOOL EUROPE）、中国（大連販売拠点）、タイ（生産および販売拠点）、ベトナム（在庫センター）に海外子会社を運営」（https://www.komachine.com/ja/companies/iwata-tool）
+
 ## JIANGXI KANGQI INDUSTRIAL CO.,LTD.（https://www.kmlbelt.com/）
 - 「We have our famous brand SABLES, KML which is well-known by customers all over the world. And we are also the agency of Japan Bando Belts.」（https://www.kmlbelt.com/）
 - 「We have our famous brand SABLES, KML which is well-known by customers all over the world. And we are also the agency of Japan Bando Belts.」（https://www.kmlbelt.com/about/）
@@ -3893,6 +3908,9 @@
 
 ## JIANGSU SHAOFENG TOOLS CO.,LTD（）
 - 「We specialize in thread cutting tools, end mills, and non-standard cutters, manufactured to ISO, JIS, UN, DIN, and BS standards. Our products are exported to Germany, Japan, the U.S., Russia, and the Middle East.」（https://www.maktekfuari.com/en/brand/jiangsu-shaofeng-tools-coltd）
+
+## JINAN INSTITUTE OF METALLURGICAL SCIENCE CO., LTD.（http://www.jimscarbide.com/）
+- 「Products are exported to the United States, Canada, Germany, Japan and Europe, the Middle East, South America, Southeast Asia and other countries and regions」（http://www.jimscarbide.com/）
 
 ## JYOTI CNC AUTOMATION LTD（https://jyoticnc.in/）
 - 「Global CNC players (Japanese/European) and domestic peers compete on technology, reliability and lifecycle cost. Jyoti must sustain R&D and service quality to maintain its positioning. (」（https://cniinfoxchange.com/answer/732/jyoti-cnc-automation-ltd-case-study-research-report-pdf）
@@ -3967,6 +3985,11 @@
 - 「Registered by IHI Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
 - 「Registered KUBOTA Corporation in Japan」（https://www.syf30.co.kr/page/page_en.php?mid=12）
 
+## SHANGHAI NINGYUAN PRECISION MACHINERY CORP.（https://www.httgundrill.com/）
+- 「of deep hole drilling machine exported to the UK, Germany, Japan,Holland, Brazil, india, Thailand」（https://www.httgundrill.com/）
+- 「Exhibitor/Exhibits Search | About the Show | INTERMOLD/Die & Mold Asia/Japan Metal Stamping Technology Exhibition」（https://www.intermold.jp/2023/nagoya/english/outline/search_2023_detail/191/）
+- 「We have hundreds of machines installed in United States, Germany, Britain, Japan, the Netherlands, Brazil, South Africa, India,… .」（https://www.htt-global.com/page.aspx?node=54&f=en）
+
 ## SHOWA TOOL（）
 - 「Our products are being used widely not only in Japan but also overseas such as Europe, Asia, Oceania.」（https://www.showatool.com/english/）
 - 「We will continue to respond to the severe movement of the Japanese machinery industry, which is at the forefront of the world, and will work on tool development that satisfies you.」（https://www.showatool.com/english/）
@@ -3979,6 +4002,17 @@
 - 「【LIVE】浅間山ライブカメラ 24時間｜群馬県嬬恋村 標高1,444m｜Mt. Asama Live Cam, Japan」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=WYB7gcEnLUU）
 
+## SINICO（https://sinico.com/）
+- 「Sinico- とは 日本語訳と意味 | Goong.com - 新世代の辞書」（https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/）
+- 「We studied the Sinic influences on Japanese art.」（https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/）
+- 「（私たちは日本の芸術に対する中国の影響を研究しました」（https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/）
+
+## SNR（https://hearmetrics.com/）
+- 「N°1 in the market for bearings for machine tools in Japan, NTN collaborates with the world leaders and offers you a wide range of state of the art technology. We guarantee you high-technology bearings and expert assistance during the development of your machine tool.」（https://www.ntn-snr.com/ntn-snr-japanese-excellence）
+- 「NTN-SNR was founded in 2007 by merger of Japanese company NTN and French company SNR. NTN-SNR Group is one of the world's top three manufacturers of bearings, represented in all sectors - from automotive and aerospace industries to mining and wind power.」（https://asg.ua/en/brands/ntn-snr）
+- 「NTN company was founded in 1918 in Mie Prefecture near the city of Nagoya (Japan). History of SNR begins from the opening of the first factory in 1916 in the town of Annecy (France). The two companies began their journey as manufacturers of bearings, so the cumulative experience of the production of」（https://asg.ua/en/brands/ntn-snr）
+- 「NTN Europe's new headquarters will open in mid-2026. This iconic project combines environmental performance and well-being at work. It is part of the group's overall industrial transformation strategy.」（https://www.ntn-snr.com/ntn-snr-japanese-excellence）
+
 ## Sodick Europe Ltd.（https://sodick.eu/）
 - 「Japanese engineering. European expertise. A shared commitment to advancing manufacturing.」（https://sodick.eu/about-sodick）
 - 「About Sodick Europe | Japanese engineering & European support」（https://sodick.eu/about-sodick）
@@ -3987,6 +4021,11 @@
 - 「Toffy Sunmaster Instant UV Protector Parasol and Umbrella | Japan Trend Shop」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
 - 「The latest gadgets, toys and games from Japan」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
 - 「Buy the latest gadgets from Japan」（https://www.japantrendshop.com/toffy-sunmaster-instant-uv-protector-parasol-and-umbrella-p-11288.html）
+
+## SW（https://acronyms.thefreedictionary.com/）
+- 「SWJapan — ITコンサルティングで、ビジネスを前へ」（https://www.swjapan.tokyo/）
+- 「SWJapanは、ITシステムの企画・導入・運用を一貫して支援する」（https://www.swjapan.tokyo/）
+- 「SWJapanは、2025年11月に創業したITコンサルティングファームです」（https://www.swjapan.tokyo/）
 
 ## TUNGALOY-NTK（https://tsr.tungaloy.com/）
 - 「2808 Iwazaki Komaki-City, Aichi 485-8510, Japan [」（https://ntkcuttingtools.com/about/network/）
@@ -3999,6 +4038,11 @@
 ## Uniz（https://www.uniz.com/eu_en）
 - 「UnizlabJapan - Spicule化粧品の発祥国韓国を代表するK-BEAUTYのグローバル先端研究所」（https://unizlab.com/）
 - 「Uniz Lab Japanへのアクセス方法をご案内いたします」（https://unizlab.com/）
+
+## WELE Mechatronic Co., Ltd（http://www.welegroup.com/）
+- 「崴立機電是由董事長關永昌先生所創立，由崴立員工出資63%，並接受日本豐田汽車轄下的JTEKT子集團(包括TOYODA豐田工機)投資37%；崴立經營技術團隊主要來自「工業研究院機械研究所」，擁有30多年豐富成功的企業營運經驗」（http://www.welegroup.com/）
+- 「崴立機電股份有限公司由董事長關永昌（台灣大學機械系）所創立，由經營團隊與員工共同出資63%，並接受日本豐田汽車轄下的JTEKT集團投資37%」（http://www.welegroup.com/about）
+- 「崴立機電股份有限公司由董事長關永昌（台灣大學機械系）所創立，由經營團隊與員工共同出資63%，並接受日本豐田汽車轄下的JTEKT集團投資37%」（http://www.welegroup.com/about-1）
 
 ## WENZHOU HYSEM HYDRAULICS CO.,LTD（https://www.hysemhyd.com/）
 - 「Wenzhou Hysem Hydraulics Co.,Ltd. is located in China. We specialize in R&D and manufacturing of hydraulic components and drive motors. Our company is furnished with precision processing & testing equipment imported from Germany, Japan, USA: CNC lathes, CNC double surface grinding machines, automati」（https://www.maktekfuari.com/en/brand/wenzhou-hysem-hydraulics-coltd）
@@ -4041,6 +4085,15 @@
 ## KOMATSU NTC LTD.（）
 - 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
 - 「As a subsidiary of Komatsu America Corp., we provide comprehensive sales and service support for advanced manufacturing systems built by Komatsu NTC Ltd. (Japan). We also supply high‑precision processing equipment for the semiconductor and solar cell industries.」（https://www.komatsu.com/en-us/products/equipment/machine-tools）
+
+## RENISHAW K.K.（https://www.renishaw.com/）
+- 「Renishawは工作機械のための最初オン機械超音波厚さの測定の調査を導入します | Metalworking 日本」（https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99）
+- 「日本のCNC製造向けロボットマシンテンディングの導入」（https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99）
+
+## SEIWA G-TEC INC.（）
+- 「2139-15, Kaminaoe, Hikawa-cho, Izumo city, Shimane, 699-0624 Japan」（https://segtec.jp/english/contents/about.html）
+- 「12-8-302, Nishinakajima-5, Yodogawa, Osaka, 532-0011 Japan」（https://segtec.jp/english/contents/about.html）
+- 「43-5-702, Minamiurawa-3, Minamiku, Saitama, 3360017 Japan」（https://segtec.jp/english/contents/about.html）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

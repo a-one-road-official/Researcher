@@ -1,0 +1,699 @@
+{
+ "name": "株式会社アイエイアイ",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T10:43:05.239090+00:00",
+ "official_url": "https://www.iai-robot.co.jp/",
+ "identified_by": "search:ddgs:google:アイエイアイ",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "設立",
+    "value": "設立：1976年(昭和51年)4月3日",
+    "url": "https://www.iai-robot.co.jp/company/profile/index.html",
+    "pass": 1
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "1,483名(2026年4月現在)",
+    "url": "https://www.iai-robot.co.jp/company/profile/index.html",
+    "pass": 1
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "静岡県 静岡市 清水区 庵原町 1210 シズオカケン シズオカシ シミズク イハラチヨウ",
+    "url": "https://catr.jp/companies/24122/90915",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "【展示会】ROBOT TECHNOLOGY JAPAN 2026 出展のお知らせ",
+    "url": "https://www.iai-robot.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "【展示会】SEMICON Japan 2025 出展のお知らせ",
+    "url": "https://www.iai-robot.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "静岡、東京、大阪、福岡、長野に営業所を開設",
+    "url": "https://www.iai-robot.co.jp/company/history/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "日本の食料自給率40%を維持し、さらに向上させていく方法・方策の研究・実行",
+    "url": "https://www.iai-robot.co.jp/company/business/ecofarm.html",
+    "pass": 1
+   },
+   {
+    "quote": "静岡、東京、大阪、福岡、長野に営業所を開設",
+    "url": "https://www.iai-robot.co.th/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車･機械部品 | 導入事例 | アイエイアイ",
+    "url": "https://www.iai-robot.co.th/case/industry/slider/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイエイアイの会社情報 | 官報決算データベース",
+    "url": "https://catr.jp/companies/24122/90915",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイエイアイの商号または名称変更履歴",
+    "url": "https://catr.jp/companies/24122/90915",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイエイアイの本店又は主たる事務所の所在地の変更情報",
+    "url": "https://catr.jp/companies/24122/90915",
+    "pass": 3
+   },
+   {
+    "quote": "東京都 (158928)",
+    "url": "https://catr.jp/companies/24122/90915",
+    "pass": 3
+   },
+   {
+    "quote": "日本のものづくり現場において、「単軸ロボット（電動アクチュエータ）」の代名詞となっているのが株式会社アイエイアイ（IAI）です",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "アイエイアイ - Wikipedia — アイエイアイ ... 株式会社アイエイアイ （IAI CORPORATION.）は、 静岡市 清水区 に本社を置く 産業用ロボット のメーカーである。 「IAI」は、小型単軸ロボットの製品名「IA（インテリジェント・ アクチュエータ）」と「インコーポレイテッド」との組み合わせ。",
+    "url": "https://ja.wikipedia.org/wiki/アイエイアイ",
+    "pass": 3
+   },
+   {
+    "quote": "IAI - Wikipedia — 株式会社 アイエイアイ - 静岡市 清水区 に本社を置く産業用ロボットメーカー イスラエル・エアロスペース・インダストリーズ - イスラエル の航空機メーカー。 川上稔 の ライトノベル 「終わりのクロニクル」に登場する、超巨大 企業。",
+    "url": "https://ja.wikipedia.org/wiki/IAI",
+    "pass": 3
+   },
+   {
+    "quote": "総合カタログ掲載事例 | 導入事例 | アイエイアイ — アイエイアイの「産業用ロボット（電動シリンダ、電動アクチュエータ、単軸ロボット、直交ロボット、スカラロボット等）の使用例（自動車部品、電子部品、化粧品、食品、医薬品等の製造工程採用例）」についてご紹介いたします。",
+    "url": "https://www.iai-robot.co.jp/case/industry/tanpin_1/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "沿革 | 企業情報 | アイエイアイ — アイエイアイの「企業情報 沿革」についてご紹介いたします。",
+    "url": "http://www.iai-robot.co.th/company/history/",
+    "pass": 3
+   },
+   {
+    "quote": "アイエイアイ - Wikiwand — 株式会社アイエイアイは、静岡市清水区に本社を置く産業用ロボットのメーカーである。 「IAI」は、小型単軸ロボットの製品名「IA（インテリジェント・アクチュエータ）」と「インコーポレイテッド」との組み合わせ。",
+    "url": "https://www.wikiwand.com/ja/アイエイアイ",
+    "pass": 3
+   },
+   {
+    "quote": "産業用ロボット・電動アクチュエーターのアイエイアイ — アイエイアイ総合カタログ2026 新カタログ 単品カタログ 導入事例集 企業情報 正誤表 戻る パソコン用ソフトウェアダウンロード パソコン用ソフトウェアダウンロード RC/EC用PC対応ソフト プログラムコントローラー用PC対応ソフト カリキュレーター IXA-CRS ...",
+    "url": "https://www.iai-robot.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "会社概要 | 企業情報 | アイ ... - アイエイアイTOP | 株式会社 P.A.I Japanアイエイアイ - WikipediaJAIトップページ | JAI株式会社アイ・エー・アイ｜IAI - 人、地域、そして未来をテクノロジ...株式会社IHI — アイエイアイの「企業情報 会社概要」についてご紹介いたします。 empowering health and beauty innovations 未来の幸福への礎、それは今の健康から 未来の自信への第一歩、それは今の美しさから ピー・エイ・アイ・ジャパンは、お客さまの美容と健康に役立つプロフェッショナルなサービスを提供致します。 アイエイアイ ... 株式会社アイエイアイ （IAI CORPORATION.）は、 静岡市 清水区 に本社を置く 産業用ロボット のメーカーである。 「IAI」は、小型単軸ロボットの製品名「IA（インテ",
+    "url": "https://www.iai-robot.co.jp/company/profile/",
+    "pass": 3
+   },
+   {
+    "quote": "自動車･機械部品 | 導入事例 | アイエイアイ — アイエイアイの「産業用ロボット（電動シリンダ、電動アクチュエータ、単軸ロボット、直交ロボット、スカラロボット等）の使用例（自動車部品、電子部品、化粧品、食品、医薬品等の製造工程採用例）」についてご紹介いたします。",
+    "url": "https://www.iai-robot.co.th/case/industry/slider/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイエイアイの会社情報 | 官報決算データベース — 現存する事業所 1件 株式会社 アイエイアイ カブシキガイシヤ アイエイアイ 所在地 静岡県 静岡市 清水区 庵原町 1210 シズオカケン シズオカシ シミズク イハラチヨウ 被保険者数 1,453人",
+    "url": "https://catr.jp/companies/24122/90915",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "各企業宛てのご連絡を当サイト宛てにいただくケースが多くありますが、info@catr.jp は各企業の連絡先ではございません",
+    "url": "https://catr.jp/companies/24122/90915",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【FA業界】【業界研究】空気圧の宿敵IAIｱｲｴｲｱｲ社について｜FA業... Aug 6, 2025 · こんにちは。 こんばんは。 FA業界研究くんです。 今回は皆様が待望している空気圧業界の天敵ともいえる「単軸ロボット」の国内トップメーカーであるIAI アイエイアイ 社について、空気圧機器トップ営業マンである筆者目線で解剖していきたいと思います。",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "IAIが単軸ロボット市場で「最強」である理由｜FA業界研究くん@業界NO.... Mar 9, 2026 · 日本のものづくり現場において、「単軸ロボット（電動アクチュエータ）」の代名詞となっているのが株式会社アイエイアイ（IAI）です。 なぜ同社は、名だたる総合電機メーカーや機械部品メーカーを抑え、この分野で圧倒的な覇権を握り続けているのか。",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【FA業界】【業界研究】空気圧の宿敵IAIｱｲｴｲｱｲ社について｜FA業界研究くん@業界NO.1のnote",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "【FA業界】【業界研究】空気圧の宿敵IAIｱｲｴｲｱｲ社について",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "みなさま。こんにちは。こんばんは。FA業界研究くんです。今回は皆様が待望している空気圧業界の天敵ともいえる",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "の国内トップメーカーであるIAI アイエイアイ 社について、空気圧機器トップ営業マンである筆者目線で解剖していきたいと思います。昨今、CO2排出量削減の観点からエアレス化（カーボンニュートラル化）が自動車業界や電池業界を筆頭に加速しております。そんな中、時代がやっと追いついてきたと言わんばかりに業績含め急伸し続けているIAI アイエイアイ社について以下に解説していきたいと思います。",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "本NOTEがGOODと思っていただいたら、スキ、フォロー、高評価お願いします",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "メンバーシップ会員様ならお得に複数の記事を読めます",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "過去の記事の完全版も随時更新しておりますのでご確認ください♫",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "FAメーカートップ営業マン兼技術出身の筆者が執筆する業界研究や営業の極意、業界での成功方法について語…",
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "pass": 3
+   },
+   {
+    "quote": "IAIが単軸ロボット市場で「最強」である理由｜FA業界研究くん@業界NO.1のnote",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   },
+   {
+    "quote": "IAIが単軸ロボット市場で「最強」である理由",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   },
+   {
+    "quote": "こんにちは。こんばんは。FA業界研究くんです。本日のテーマは",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   },
+   {
+    "quote": "『IAI』社の単軸ロボットが何故、一強状態なのか？",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   },
+   {
+    "quote": "日本のものづくり現場において、「単軸ロボット（電動アクチュエータ）」の代名詞となっているのが株式会社アイエイアイ（IAI）です。なぜ同社は、名だたる総合電機メーカーや機械部品メーカーを抑え、この分野で圧倒的な覇権を握り続けているのか。その理由は、製品スペックの高さ以上に、",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   },
+   {
+    "quote": "「現場の不平・不満を解消する圧倒的なユーザーフレンドリー戦略」",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   },
+   {
+    "quote": "本NOTEがGOODと思っていただいたら、スキ、フォロー、高評価お願いします",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   },
+   {
+    "quote": "メンバーシップ会員様ならお得に複数の記事を読めます",
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "静岡大学 学生フォーミュラチーム SUM on X: \"株式会社アイエイアイ様... 人の代わりに働くアイエイアイ様のロボットは、世界70ヵ国で活躍しています。 また、パラスポーツへの支援活動や地域の行事、スポーツ団体等への協賛などを通じて社会貢献活動にも力を入れております。 この度はご支援ありがとうございます！",
+    "url": "https://x.com/sum_hamakaze/status/2073940466895302778",
+    "pass": 3
+   },
+   {
+    "quote": "FA業界研究くん@業界No.1のnote執筆 on X: \"【速報】IAI（アイエイア... 【速報】IAI（アイエイアイ）が新製品をリリースしました。 「ROBO-Sight RS2-DC」 専門知識ゼロでも短時間で立ち上げ可能なロボット用ビジョンシステム！",
+    "url": "https://x.com/picapicapero/status/2103101462134063113",
+    "pass": 3
+   },
+   {
+    "quote": "（株）サンコー・インダストリアル・オートメーション【公式】 (@Sank... 【サンコーIA取扱メーカー製品紹介】 アイエイアイ：エレシリンダー押付け機能のご紹介☆ エアシリンダで押付け圧が不安定であるために圧入･クランプで不良品が発生していませんか？ そのお悩み、エレシリンダーの押付け機能で解決できます！",
+    "url": "https://x.com/Sanko_ia",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Masao Miyamoto - （株）アイエイアイ | LinkedInアイ・エイ・ジェイ（株） | LinkedInエイチ・オー・アイ・コンサルティング株式会社 | LinkedIn宮本雅生 - IAI America, Inc. - National Sales Manager | LinkedInRIKA ARAI - Global Brain Corporation | LinkedInBecki Payne (Carter) - Group Head of Commercial | LinkedInMIBFA - LinkedIn （株）アイエイアイ · 職歴: 株式会社アイエイアイ · 学歴: 同志社大学 · 場所: 静岡県 · LinkedInのつながり181人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでMasao Miyamotoさ",
+    "url": "https://jp.linkedin.com/in/masao-miyamoto-69a1a09a",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "株式会社アイエーイー | Shizuoka-shi Shizuoka - Facebook株式会社エイ・ジェイ・アイ - Facebook株式会社アイエイアイ - Facebookアイエイアイパラスポーツパーク - Facebook株式会社アイ・エー・アイ - Facebook株式会社エイ・アイ・シー - FacebookAI - Facebook さて今週もアイエーイー＆ハリウッドザコシショウの テレビCM放送予定が決定いたしました。 テレビでは静岡朝日テレビでお楽しみいただけます。 見られない方はYouTubeでお楽しみくださいね。 それでは。 こんにちは、アイエーイーです。 株式会社エイ・ジェイ・アイ. 131 followers · 1 talking about this. 損害保険、生命保険の来店型代理店です。 企業向けマネーセミナーもご要望により開催しております。 ★公式ホー",
+    "url": "https://www.facebook.com/iae.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社エイ・ジェイ・アイ - Facebook株式会社アイエイアイ - Facebookアイエイアイパラスポーツパーク - Facebook株式会社アイ・エー・アイ - Facebook株式会社エイ・アイ・シー - FacebookAI - Facebook 株式会社エイ・ジェイ・アイ. 131 followers · 1 talking about this. 損害保険、生命保険の来店型代理店です。 企業向けマネーセミナーもご要望により開催しております。 ★公式ホームページ★ http://aji-hoken.com ★スタッフBlog★... 株式会社アイエイアイ. 4 likes. Local business アイエイアイパラスポーツパーク. 153 likes · 47 talking about this. IAIパラスポーツパークは、パラスポーツ優先の施設です。 パラフット",
+    "url": "https://www.facebook.com/aji.towada/",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社アイエイアイ - Facebook 株式会社アイエイアイ. 4 likes. Local business",
+    "url": "https://www.facebook.com/people/株式会社アイエイアイ/100063755004676/",
+    "pass": 3
+   },
+   {
+    "quote": "アイエイアイパラスポーツパーク - Facebook アイエイアイパラスポーツパーク. 153 likes · 47 talking about this. IAIパラスポーツパークは、パラスポーツ優先の施設です。 パラフットボールエリア、クラブハウス、多目的エリアに分かれており、定期的にパラフットボールの練習や体験会が開催されます。",
+    "url": "https://www.facebook.com/p/アイエイアイパラスポーツパーク-61566769721739/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.iai-robot.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/exhibition/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/2025.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/2024.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/2023.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/2022.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/2021.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/2020.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/coffeetime/2019.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/download/catalog/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/profile/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/history/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/business/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/business/ecofarm.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.iai-robot.co.jp/company/exhibition/general/robot-technology/2026/pdf/IAI-2026_robot-technology.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iai-robot.co.jp/company/exhibition/general/semiconjapan/2025/IAI-2025_semiconjapan.pdf",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%A8%E3%82%A4%E3%82%A2%E3%82%A4",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/IAI",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.th/company/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%A8%E3%82%A4%E3%82%A2%E3%82%A4",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pai-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iai-robot.co.th/case/industry/slider/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eco-kankyo.com/en/case-study-canteen-replacement-gomiser/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eco-kankyo.com/en/case-study-food-factory-gsp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/71877/category/57233/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%82%A8%E3%82%A4%E3%82%A2%E3%82%A4",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/24122/90915",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/aeye/__Qn6gIKknJ1p8qTRxsP1o1Wn08hGONTLOE5ADAldhClI",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://firmnavi.com/en/companies/g177-028",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/sum_hamakaze/status/2073940466895302778",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/picapicapero/status/2103101462134063113",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Sanko_ia",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/masao-miyamoto-69a1a09a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/iae.co.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/aji.towada/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/株式会社アイエイアイ/100063755004676/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/アイエイアイパラスポーツパーク-61566769721739/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "アイエイアイ",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイエイアイ",
+    "https://www.iai-robot.co.jp/",
+    "https://www.iai-robot.co.jp/download/catalog/",
+    "https://iai.jp/",
+    "https://www.iai-robot.co.th/",
+    "https://www.iai-robot.co.th/product/actuator/index.php",
+    "https://www.jai.com/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエイアイ 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイエイアイ",
+    "https://ja.wikipedia.org/wiki/IAI",
+    "https://www.iai-robot.co.jp/case/industry/tanpin_1/index.html",
+    "http://www.iai-robot.co.th/company/history/",
+    "https://www.wikiwand.com/ja/アイエイアイ",
+    "https://www.iai-robot.co.jp/",
+    "https://www.iai-robot.co.th/case/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエイアイ 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アイエイアイ Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイエイアイ",
+    "https://www.iai-robot.co.jp/",
+    "https://www.iai-robot.co.jp/company/profile/",
+    "https://pai-japan.com/",
+    "https://www.jai.com/jp/",
+    "https://iai.jp/",
+    "https://www.ihi.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエイアイ manufacturing customer case study",
+   "results": [
+    "https://www.iai-robot.co.th/case/industry/slider/index.php",
+    "https://eco-kankyo.com/en/case-study-canteen-replacement-gomiser/",
+    "https://eco-kankyo.com/en/case-study-food-factory-gsp/",
+    "https://mono.ipros.com/en/company/detail/71877/category/57233/",
+    "https://www.iamjava.com/casestudy/",
+    "https://www.iai-robot.co.jp/case/introducution/",
+    "https://www.iai-robot.co.th/case/index.php"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエイアイ white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "アイエイアイ founded funding employees revenue",
+   "results": [
+    "https://ja.wikipedia.org/wiki/アイエイアイ",
+    "https://catr.jp/companies/24122/90915",
+    "https://tracxn.com/d/companies/aeye/__Qn6gIKknJ1p8qTRxsP1o1Wn08hGONTLOE5ADAldhClI",
+    "https://firmnavi.com/en/companies/g177-028",
+    "https://www.ia-group.co.jp/news/performance",
+    "https://irbank.net/E33557/results",
+    "https://aiai-group.co.jp/ir/finance/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com アイエイアイ",
+   "results": [
+    "https://money.note.com/rankings/AI/market_cap_desc",
+    "https://money.note.com/rankings/AI/dividend_yield_desc",
+    "https://note.com/fasmcckd/n/n7d4318b183ae",
+    "https://note.com/fasmcckd/n/n9a4e85f5ecde",
+    "https://note.com/kalessandroj/n/n5632e5f2c39b",
+    "https://note.com/fasmcckd/n/n87a072193803",
+    "https://note.com/ldesignreview/n/nb1870a33753a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com アイエイアイ",
+   "results": [
+    "https://x.com/sum_hamakaze/status/2073940466895302778",
+    "https://x.com/picapicapero/status/2103101462134063113",
+    "https://x.com/Sanko_ia",
+    "https://x.com/aiai_info_aiai",
+    "https://x.com/aiika__official",
+    "https://x.com/51Yashio/status/2124301673527115913",
+    "https://x.com/ita_video6644"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com アイエイアイ",
+   "results": [
+    "https://jp.linkedin.com/in/masao-miyamoto-69a1a09a",
+    "https://jp.linkedin.com/company/アイ・エイ・ジェイ（株）",
+    "https://www.linkedin.com/company/エイチ・オー・アイ・コンサルティング株式会社",
+    "https://www.linkedin.com/in/雅生-宮本-ba6518243",
+    "https://sg.linkedin.com/in/rika-arai-b50a8841",
+    "https://uk.linkedin.com/in/becki-payne-carter-76237229",
+    "https://za.linkedin.com/company/mibfa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com アイエイアイ",
+   "results": [
+    "https://www.facebook.com/iae.co.jp/",
+    "https://www.facebook.com/aji.towada/",
+    "https://www.facebook.com/people/株式会社アイエイアイ/100063755004676/",
+    "https://www.facebook.com/p/アイエイアイパラスポーツパーク-61566769721739/",
+    "https://www.facebook.com/IAI.jp/",
+    "https://www.facebook.com/p/株式会社エイアイシー-61555498383662/",
+    "https://www.facebook.com/AI/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエイアイ note 社長",
+   "results": [
+    "https://jobtalk.jp/companies/10795/answers?question_codes=president",
+    "https://www.iai-robot.co.jp/recruit/president/index.html",
+    "https://jobtalk.jp/companies/10795/answers/1580563",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://cir.nii.ac.jp/crid/1520291856100045184",
+    "https://www.nikkan.co.jp/articles/view/692838",
+    "https://jp.linkedin.com/in/iajono"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "アイエイアイ X 投稿",
+   "results": [
+    "https://www.iai-robot.co.jp/news/index.html",
+    "https://www.iai-robot.co.jp/",
+    "https://en-hyouban.com/company/00002972020/",
+    "https://x.com/iAEON_official",
+    "https://x.com/aiika__official",
+    "https://www.instagram.com/officialai/",
+    "https://www.aipictors.com/themes"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式16頁／PDF・画像2件／外部23頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像2件／外部23頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像2件／外部23頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式16頁／PDF・画像2件／外部23頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式16頁／PDF・画像2件／外部23頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像2件／外部23頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式16頁／PDF・画像2件／外部23頁・検索13回）"
+ }
+}

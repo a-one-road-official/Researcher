@@ -1,0 +1,556 @@
+{
+ "name": "SEIWA G-TEC INC.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T10:05:40.488850+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Company profile｜SEIWA G-TEC",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "At SEIWA G-TEC, our aim is to provide products and services that satisfy our customer's needs. Seiwa's motto is \"The Customer is First.\"",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "A corporate activity of our company is to respond to our customer's troubles or problems by consistently offering solutions.",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "Proof of this policy was displayed in 1960, when our first NC gear cutting machine was completed for non-circular gears.",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our highly efficient hobbing machines address both the problems of low cost and environmental issues. Seiwa developed the original Aqua-Cut method in 2005, which solves the problems of oil or dry cutting. This system has received high praise with regard to productivity from customers and as a solution to the environmental problems.",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "Seiwa's product range has been rationalized and the models are classified into four categories, in order to meet the diversified needs of our customers. 2010 saw our 90th anniversary and as our centennial year approaches Seiwa aims to be increasingly trusted and to satisfy customers on the basis of \"All for the Customers sake\"",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Headquarters & Factory",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "2139-15, Kaminaoe, Hikawa-cho, Izumo city, Shimane, 699-0624 Japan",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "12-8-302, Nishinakajima-5, Yodogawa, Osaka, 532-0011 Japan",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   },
+   {
+    "quote": "43-5-702, Minamiurawa-3, Minamiku, Saitama, 3360017 Japan",
+    "url": "https://segtec.jp/english/contents/about.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SEIWA G-TEC INC. Company Profile | SAITAMA, SAITAMA, Japan ... — Find company research, competitor information, contact details & financial data for SEIWA G-TEC INC. of SAITAMA, SAITAMA. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "SEIWA G-TEC INC. - Facebook Oct 11, 2026 · 新しい年、新しいSEIWAをどうぞよろしくお願い申し 上げます。 Dear cusomers. Greetings a happy new year. We have started working today for year 2023, and we would like to appreciate for your kindness during 2022, and hope the best wish in 2023. We wll change our name from “SEIWA CORPORATION” to “SEIWA G-tec Inc ...",
+    "url": "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/timeline/",
+    "pass": 3
+   },
+   {
+    "quote": "SEIWA G-TEC INC. - Facebook 2023年4月、清和鉄工株式会社は清和ジーテック株式会社に社名変更致しました。 “SEIWA corporation” has changed company name to “SEIWA G-TEC INC.” in April 2023.",
+    "url": "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "pass": 3
+   },
+   {
+    "quote": "SEIWA G-TEC INC. - Facebook SEIWA G-TEC INC.",
+    "url": "https://www.facebook.com/SEIWA-G-TEC-INC-109914888733473/",
+    "pass": 3
+   },
+   {
+    "quote": "SEIWA G-TEC INC. added a new photo - Facebook Sep 18, 2019 · Site. SEIWA G-TEC will introduce new CNC Gear Power Honing Machine : Laxis Model GH156 and wait for you",
+    "url": "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/photos/2569102163111914/",
+    "pass": 3
+   },
+   {
+    "quote": "SEIWA G-TEC INC. - Facebook Dear cusomers. Greetings a happy new year. We have started working today for year 2023, and we would like to appreciate for your kindness during 2022, and hope the best wish in 2023. We wll change our name from “SEIWA CORPORATION” to “SEIWA G-tec Inc.” on 1st April 2023.",
+    "url": "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://segtec.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://segtec.jp/english/contents/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://segtec.jp/english/contents/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seiwatechco.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://segtec.jp/english/contents/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://segtec.jp/english/info.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://segtec.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seiwag-us.com/category/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seiwag-us.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.internshipprogram.go.jp/english/theme/case/case2025_01.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://seisanzai-japan.com/articletag/seiwa-g-tec/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://esaitech.com/pages/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://segtec.jp/english/contents/history.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://segtec.jp/english/contents/about.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/seiwa/yw8cgrlj3lz4ut38o",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/timeline/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SEIWA-G-TEC-INC-109914888733473/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/photos/2569102163111914/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/timeline/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SEIWA G-TEC INC.",
+   "results": [
+    "https://segtec.jp/english/",
+    "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "https://www.youtube.com/@SegtecJpIzumo",
+    "https://segtec.jp/",
+    "https://brand.com/brandpedia/seiwa-g-tec-inc?hl=zh",
+    "https://www.seiwa-marine.com/marine/en/wheretobuy/resellers",
+    "https://seiwaholdings.co.jp/en/company/",
+    "https://segtec.jp/english/contents/about.html",
+    "https://segtec.jp/english/contents/history.html",
+    "https://segtec.jp/english/info.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社SEIWA G-TEC INC.",
+   "results": [
+    "https://segtec.jp/",
+    "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "https://www.youtube.com/@SegtecJpIzumo",
+    "https://segtec.jp/company/profile.html",
+    "https://www.youtube.com/watch?v=ixDqIUtNMLk",
+    "https://compalyze.co.jp/company/4280001003425",
+    "https://www.youtube.com/@SegtecJpIzumo/posts",
+    "https://brand.com/brandpedia/seiwa-g-tec-inc?hl=zh",
+    "https://www.instagram.com/seiwa_gtec_inc_2023/",
+    "https://segtec.jp/english/contents/history.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SEIWA G-TEC INC. 株式会社",
+   "results": [
+    "https://segtec.jp/",
+    "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "https://www.youtube.com/watch?v=2eejhq_NVtE",
+    "https://segtec.jp/company/profile.html",
+    "https://www.youtube.com/@SegtecJpIzumo/search",
+    "https://compalyze.co.jp/company/4280001003425",
+    "https://brand.com/brandpedia/seiwa-g-tec-inc?hl=zh",
+    "https://www.gogo-jobcafe-shimane.jp/job/company/913",
+    "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=4280001003425",
+    "https://segtec.jp/english/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "ＳＥＩＷＡ　Ｇ－ＴＥＣ　ＩＮＣ．",
+   "results": [
+    "https://segtec.jp/english/",
+    "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "https://segtec.jp/",
+    "https://www.youtube.com/@SegtecJpIzumo",
+    "https://brand.com/brandpedia/seiwa-g-tec-inc?hl=zh",
+    "https://www.seiwa-marine.com/marine/en/wheretobuy/resellers",
+    "https://seiwaholdings.co.jp/en/company/",
+    "https://segtec.jp/english/contents/about.html",
+    "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "https://seiwatechco.jp/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SEIWAG-TECINC.",
+   "results": [
+    "https://seiwag-us.com/catalogs/",
+    "https://x.com/SeiwagUs",
+    "https://segtec.jp/english/",
+    "https://seiwag-us.com/",
+    "https://www.seytec.com/",
+    "https://www.seawag.com/",
+    "https://www.pewag.com/us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. Japan",
+   "results": [
+    "https://segtec.jp/english/contents/about.html",
+    "https://segtec.jp/english/info.html",
+    "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "https://segtec.jp/english/",
+    "https://www.seiwatec.co.jp/",
+    "https://segtec.jp/english/contents/access.html",
+    "https://segtec.jp/english/product/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. 日本",
+   "results": [
+    "https://segtec.jp/english/",
+    "https://segtec.jp/english/contents/about.html",
+    "https://www.seiwatec.co.jp/",
+    "https://segtec.jp/english/info.html",
+    "https://segtec.jp/english/contents/access.html",
+    "https://segtec.jp/english/product/",
+    "https://segtec.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. K.K.",
+   "results": [
+    "https://segtec.jp/english/contents/about.html",
+    "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "https://segtec.jp/english/",
+    "https://segtec.jp/english/info.html",
+    "https://segtec.jp/english/product/",
+    "https://segtec.jp/english/contents/access.html",
+    "https://segtec.jp/english/contents/contact.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. 日本 導入",
+   "results": [
+    "https://segtec.jp/english/",
+    "https://segtec.jp/english/contents/about.html",
+    "https://segtec.jp/english/contents/history.html",
+    "https://seiwatechco.jp/",
+    "https://segtec.jp/english/info.html",
+    "https://segtec.jp/english/contents/access.html",
+    "https://seiwag.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SEIWA G-TEC INC. Japan",
+   "results": [
+    "https://segtec.jp/english/contents/about.html",
+    "https://segtec.jp/english/info.html",
+    "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "https://segtec.jp/english/",
+    "https://www.seiwatec.co.jp/",
+    "https://segtec.jp/english/contents/access.html",
+    "https://segtec.jp/english/product/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. manufacturing customer case study",
+   "results": [
+    "https://seiwag-us.com/category/case-study/",
+    "https://seiwag-us.com/",
+    "https://www.internshipprogram.go.jp/english/theme/case/case2025_01.html",
+    "https://seisanzai-japan.com/articletag/seiwa-g-tec/",
+    "https://segtec.jp/english/",
+    "https://segtec.jp/english/info.html",
+    "https://www.genetec.com/customer-stories"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. white label OR reseller OR partner program",
+   "results": [
+    "https://esaitech.com/pages/resellers",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.partnerfinder.automation.siemens.com/s/siemens-partner-finder?language=en_US",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.ekahau.com/partners/",
+    "https://www.seagate.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. founded funding employees revenue",
+   "results": [
+    "https://segtec.jp/english/contents/history.html",
+    "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "https://segtec.jp/english/contents/about.html",
+    "https://www.thecompanycheck.com/company/b/seiwa/yw8cgrlj3lz4ut38o",
+    "https://www.zoominfo.com/c/seiwa-corp/430229535",
+    "https://www.thecompanycheck.com/company/b/seiwa-electric/maq2gmie5ac2ibbxq",
+    "https://catr.jp/companies/a2124/324846"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SEIWA G-TEC INC.",
+   "results": [
+    "https://note.com/licodeenar/n/nd728c2d85436",
+    "https://note.com/seiwassp",
+    "https://note.com/gmktecjapan",
+    "https://note.com/fishinglab/n/n357ef1df17d8",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/licodeenar/n/nd728c2d85436?hl=en",
+    "https://note.com/je7ave/n/na7ffdec5bcf1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SEIWA G-TEC INC.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com SEIWA G-TEC INC.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SEIWA G-TEC INC.",
+   "results": [
+    "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/timeline/",
+    "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "https://www.facebook.com/SEIWA-G-TEC-INC-109914888733473/",
+    "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/photos/2569102163111914/",
+    "https://www.facebook.com/GTECIncorp/",
+    "https://www.facebook.com/permalink.php/?story_fbid=944852944347962&id=100064697946325",
+    "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/videos/hob-sharpening-machine/1359058874116255/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. note 社長",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.seiwa_g-tec_inc.a88641f06ea3149d1a2d84c429203333.html",
+    "https://segtec.jp/english/",
+    "https://www.seiwatec.co.jp/",
+    "https://segtec.jp/company/profile.html",
+    "https://www.seiwa-c.co.jp/company/greeting/",
+    "https://houjin.jp/c/4280001003425",
+    "https://catr.jp/companies/a2124/324846"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SEIWA G-TEC INC. X 投稿",
+   "results": [
+    "https://segtec.jp/english/",
+    "https://www.facebook.com/SEIWA-CORPORATION-277715072250646/timeline/",
+    "https://www.facebook.com/p/SEIWA-G-TEC-INC-100064697946325/",
+    "https://www.seiwatec.co.jp/",
+    "https://segtec.jp/english/info.html",
+    "https://segtec.jp/english/product/",
+    "https://segtec.jp/english/contents/contact.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

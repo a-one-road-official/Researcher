@@ -1,0 +1,442 @@
+{
+ "name": "DMG Vertriebs und Service",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T10:52:30.613638+00:00",
+ "official_url": "http://www.dmgmoriseiki.com/de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Fully integrated process chains with real-time control and stability",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "For more transparency, quality and speed in all service processes",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "DMG MORI Qualified Products",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Additional exclusive content:",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Videos, expert articles, and whitepapers",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Complete technical machine data and product brochures",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Discover all content with your",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Unlimited product experience — unlock all technical machine data and product brochures.",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Exclusive videos, technical articles, whitepapers, and blog articles with deep insights into the DMG MORI product world.",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Discover exclusive content with your",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Register now and unlock exclusive content",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Unlimited product experience – unlock all technical machine data and product brochures.",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Exclusive videos, technical articles, whitepapers and blog articles with deep insights into the DMG MORI product world.",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Thank you very much for your interest in our products.",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Complete machining for modern manufacturing",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   },
+   {
+    "quote": "Shaping the future of manufacturing",
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "DMG Vertriebs und Service - tools and equipment prices, catalogs — DMG Vertriebs und Service company produces high-quality industrial equipment, tools, spare parts and components. This page is dedicated to the history of the company, the product line and the technical specifications of the equipment.",
+    "url": "https://mefexport.com/dmg-vertriebs-und-service/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "DMG Vertriebs und Service GmbH - Facebook DMG Vertriebs und Service GmbH",
+    "url": "https://www.facebook.com/DMG-Vertriebs-und-Service-GmbH-262497340879036/",
+    "pass": 3
+   },
+   {
+    "quote": "DMG MORI | Munich - FacebookDMG - FacebookDMG Stuttgart Vertriebs und Service GmbH - FacebookDMG | Sinsheim - FacebookDMG MORI Deutschland Vertrieb und Service GmbH - FacebookFacebook Nov 3, 2026 · Under our guiding principle “Never Stop Manufacturing the Future”, discover how DMG MORI supports you across the entire machine lifecycle, from the initial idea to the continuous optimization of your pr",
+    "url": "https://www.facebook.com/dmgmori/",
+    "pass": 3
+   },
+   {
+    "quote": "DMG - FacebookDMG Stuttgart Vertriebs und Service GmbH - FacebookDMG | Sinsheim - FacebookDMG MORI Deutschland Vertrieb und Service GmbH - FacebookFacebook Nov 21, 2026 · Zusammen für gesunde Kinderzähne. Zahngesundheit früh fördern und Kinder spielerisch für regelmäßiges Zähneputzen begeistern: Dafür setzt sich der Verein für Zahnhygiene e. V. (VfZ) mit vielfältigen Aktionen ein. Als Mitglied unt",
+    "url": "https://www.facebook.com/dmgdental/",
+    "pass": 3
+   },
+   {
+    "quote": "DMG Stuttgart Vertriebs und Service GmbH - Facebook DMG Stuttgart Vertriebs und Service GmbH",
+    "url": "https://www.facebook.com/pages/DMG-Stuttgart-Vertriebs-und-Service-GmbH/1930655170491527/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://us.dmgmori.com/?redirect=i",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.wikipedia.org/wiki/DMG_Mori_Aktiengesellschaft",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dmgmori.com/company/dmgmori/factories-locations/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmgmori.co.jp/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dmgmori.co.jp/corporate/en/company/group.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Demag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/6263719Z:GR",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://parts.dmgmori.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/DMG+MORI+Stuttgart+GmbH,+Leonberg/Amtsgericht+Stuttgart+HRB+739860",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/DMG_Mori_K.K.",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.dmgmori.com/company/dmgmori/factories-locations/japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dmgmori.co.jp/corporate/de/company/group/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dmgmori.co.jp/corporate/en/company/group.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aws.amazon.com/jp/partners/programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/dmgeventscom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/dmg",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dmg-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/dmg-services-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/DMG-Vertriebs-und-Service-GmbH-262497340879036/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dmgmori/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/dmgdental/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/DMG-Stuttgart-Vertriebs-und-Service-GmbH/1930655170491527/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "DMG Vertriebs und Service 日本 導入",
+   "results": [
+    "https://en.wikipedia.org/wiki/DMG_Mori_Aktiengesellschaft",
+    "https://en.dmgmori.com/company/dmgmori/factories-locations/japan",
+    "https://www.dmgmori.co.jp/",
+    "https://www.dmgmori.co.jp/corporate/en/company/group.html",
+    "https://note.com/daiyan_voice6223/n/na5bd1b56b9a7",
+    "https://monoist.itmedia.co.jp/mn/articles/2610/21/news034.html",
+    "https://newswitch.jp/p/26202"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMG Vertriebs und Service 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Demag",
+    "https://www.bloomberg.com/profile/company/6263719Z:GR",
+    "https://parts.dmgmori.com/",
+    "https://www.northdata.com/DMG+MORI+Stuttgart+GmbH,+Leonberg/Amtsgericht+Stuttgart+HRB+739860",
+    "https://at.dmgmori.com/",
+    "https://www.dmgevents.com/about-us/",
+    "https://www.dmgmori.co.jp/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMG Vertriebs und Service Japan",
+   "results": [
+    "https://de.wikipedia.org/wiki/DMG_Mori_K.K.",
+    "https://en.dmgmori.com/company/dmgmori/factories-locations/japan",
+    "https://www.dmgmori.co.jp/corporate/de/company/group/",
+    "https://www.dmgmori.co.jp/corporate/en/company/group.html",
+    "https://mefexport.com/dmg-vertriebs-und-service/",
+    "https://www.bloomberg.com/profile/company/6263719Z:GR",
+    "https://en.dmgmori-ag.com/corporate-communications/press-releases/gildemeister-and-mori-seiki-japan-to-start-joint-sales-and-ser"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMG Vertriebs und Service manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "DMG Vertriebs und Service white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://aws.amazon.com/partners/programs/",
+    "https://www.vizrt.com/partner-program/",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.godaddy.com/en/reseller-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.broadcom.com/how-to-buy"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMG Vertriebs und Service founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/dmgeventscom",
+    "https://compworth.com/company/dmg",
+    "https://prospeo.io/c/dmg-revenue",
+    "https://prospeo.io/c/dmg-services-revenue",
+    "https://growjo.com/company/DMG",
+    "https://incfact.com/company/dmgmoriusa-hoffmanestates-il/",
+    "https://www.crunchbase.com/organization/dmg"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com DMG Vertriebs und Service",
+   "results": [
+    "https://note.com/bhrtaym/n/n06b44bfd0d0c?hl=en",
+    "https://note.com/sankituushin/n/na915bfbfbf4b?hl=en",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/topic/language_learning",
+    "https://note.com/seigo77",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com DMG Vertriebs und Service",
+   "results": [
+    "https://x.com/dmgblockchain/status/2099664596013633711",
+    "https://jf.x.com/images/media-preview/2104325875948782070",
+    "https://x.com/TrueSlazac/status/2117967605138956551",
+    "https://help.x.com/en/using-x/about-grok",
+    "https://x.com/TapTradTerminal/status/2123514318926831655",
+    "https://help.x.com/en/using-x/download-the-x-app",
+    "https://x.com/SamMcDowell11/status/2121319694351110387"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com DMG Vertriebs und Service",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com DMG Vertriebs und Service",
+   "results": [
+    "https://www.facebook.com/DMG-Vertriebs-und-Service-GmbH-262497340879036/",
+    "https://www.facebook.com/dmgmori/",
+    "https://www.facebook.com/dmgdental/",
+    "https://www.facebook.com/pages/DMG-Stuttgart-Vertriebs-und-Service-GmbH/1930655170491527/",
+    "https://www.facebook.com/DMGint/",
+    "https://www.facebook.com/DMG-MORI-Deutschland-Vertrieb-und-Service-GmbH-380117925183552/",
+    "https://www.facebook.com/DMGserviceSrl/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMG Vertriebs und Service note 社長",
+   "results": [
+    "https://www.bloomberg.com/profile/company/6263719Z:GR",
+    "https://www.dmg.it/",
+    "https://www.bloomberg.com/profile/company/6263279Z:GR",
+    "https://de.dmg-dental.com/service/aussendienst",
+    "https://www.plainsite.org/profiles/dmg-vertriebs-und-service-gmbh-deckel-maho-gildemeister/",
+    "https://de.linkedin.com/in/holger-zunft-b508a635",
+    "https://www.northdata.com/DMG+MORI+Deutschland+Vertrieb+und+Service+GmbH,+München/HRB+300769"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "DMG Vertriebs und Service X 投稿",
+   "results": [
+    "https://www.dmg.it/",
+    "https://mefexport.com/dmg-vertriebs-und-service/",
+    "https://de.dmgmori.com/",
+    "https://de.dmgmori.com/customer-care/maintenance-repair-overhaul/support",
+    "https://www.bloomberg.com/profile/company/6263719Z:GR",
+    "https://de.dmg-dental.com/service/aussendienst",
+    "https://web2.cylex.de/firma-home/dmg-mori-deutschland-vertrieb-und-service-gmbh---bad-homburg-2813865.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

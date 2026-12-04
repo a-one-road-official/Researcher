@@ -1,0 +1,431 @@
+{
+ "name": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T11:23:00.206288+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Representative Company",
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Go to Company Profile",
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "Protection of Personal Data",
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "WORLDIA TURKEY KESİCİ TAKIMLAR LİMİTED ŞİRKETİWORLDIA TURKEY KESİCİ TAKIMLAR LİMİTED ŞİRKETİWORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. - maktekfuari.comWORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. - maktekfuari.comWorldia Turkey Kesici Takımlar, yönetim ofisi, Tekirdağ ...WORLDIA Kesici Alet ve Elmas Malzeme Üreticisi Hakkında — WORLDIA TURKEY KESİCİ TAKIMLAR LİMİTED ŞİRKETİ YILDIRIM BEYAZIT MAH. KAPTAN",
+    "url": "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "pass": 3
+   },
+   {
+    "quote": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. - maktekfuari.com — Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı",
+    "url": "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. - maktekfuari.com — Contact +905436080085 Yıldırım Beyazıt Mah. Kaptan Sok. 8/C Çerkezköy https://www.worldia-tools.com/ Return to Participant List",
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "WORLDIA TURKEY KESİCİ TAKIMLAR LİMİTED ŞİRKETİWORLDIA TURKEY KESİCİ TAKIMLAR LİMİTED ŞİRKETİWORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.Worldia Turkey Kesici Takımlar Ltd.Şti. - LinkedInWORLDIA, küresel çapta süper sert kesici takım üreticisidir.WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.Worldia Türkiye Distribütörü | PCD, PCBN ve Süper Sert Kesici ... — Metal işleyen takım tezgahlarının parça ve aksesua",
+    "url": "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "pass": 3
+   },
+   {
+    "quote": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. — MAKTEK Eurasia 2026 9th International Machine Tools, Metal – Sheet Metal Processing Machines, Tool Holders – Cutting Tools, Quality Control – Measurement Systems, CAD/CAM, PLM Software and Manufacturing Technologies Fair.",
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. — Uluslararası Takım Tezgahları, Metal - Sac İşleme Makineleri, Tutucular - Kesici Takımlar, Kalite Kontrol - Ölçüm Sistemleri, CAD/CAM, PLM Yazılımları ve Üretim Teknolojileri Fuarı.",
+    "url": "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/worldia-turkey-kesici-takımlar-ltd-şti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.worldia-tools.com/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corp.worldia.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.worldia-tools.com/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/worldia-turkey-kesici-takımlar-ltd-şti",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.worldia-tools.com/tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/mfASoocezg8",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "株式会社WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.",
+   "results": [
+    "https://www.worldia-tools.com/tr/",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.worldia-tools.com/tr/about-worldia/",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://tr.linkedin.com/company/worldia-turkey-kesici-takımlar-ltd-şti",
+    "https://www.cerkezkoytso.org.tr/m/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.worldia-tools.com/tr/",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.worldia-tools.com/tr/about-worldia/",
+    "https://yandex.com.tr/maps/org/worldia_turkey_kesici_takimlar/114141130616/",
+    "https://www.cerkezkoytso.org.tr/m/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＷＯＲＬＤＩＡ　ＴＵＲＫＥＹ　ＫＥＳİＣİ　ＴＡＫＩＭＬＡＲ　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.worldia-tools.com/tr/",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.cerkezkoytso.org.tr/mobile/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://tr.linkedin.com/company/worldia-turkey-kesici-takımlar-ltd-şti",
+    "https://tr.linkedin.com/in/worldia-turkey-kesici-takımlar-limited-şirketi-5117363b1"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIATURKEYKESİCİTAKIMLARLTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.worldia-tools.com/tr/",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://yandex.com.tr/maps/org/worldia_turkey_kesici_takimlar/114141130616/",
+    "https://www.worldia-tools.com/tr/about-worldia/",
+    "https://www.cerkezkoytso.org.tr/m/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.worldia-tools.com/tr/",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.cerkezkoytso.org.tr/mobile/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.worldia-tools.com/tr/about-worldia/",
+    "https://yandex.com.tr/maps/org/worldia_turkey_kesici_takimlar/114141130616/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. K.K.",
+   "results": [
+    "https://www.worldia-tools.com/tr/",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://yandex.com.tr/maps/org/worldia_turkey_kesici_takimlar/114141130616/",
+    "https://www.worldia-tools.com/tr/about-worldia/",
+    "https://www.cerkezkoytso.org.tr/m/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://tr.linkedin.com/company/worldia-turkey-kesici-takımlar-ltd-şti",
+    "https://www.worldia-tools.com/tr/",
+    "https://www.worldia.com/",
+    "https://balkanlarmuhendislik.com/urunler-worldia.html",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.worldia-tools.com/tr/",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://yandex.com.tr/maps/org/worldia_turkey_kesici_takimlar/114141130616/",
+    "https://www.worldia-tools.com/tr/about-worldia/",
+    "https://www.cerkezkoytso.org.tr/m/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://tr.linkedin.com/company/worldia-turkey-kesici-takımlar-ltd-şti",
+    "https://www.worldia-tools.com/tr/",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://balkanlarmuhendislik.com/urunler-worldia.html",
+    "https://www.cerkezkoytso.org.tr/m/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.facebook.com/groups/2356868454775088/",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/tag/南田南弁護士は天才肌",
+    "https://note.com/tag/ブラッサム",
+    "https://note.com/lithe_allium4803",
+    "https://note.com/tag/パスタレシピ",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/ready_gnu3180/n/n80a3eb7e5582"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.",
+   "results": [
+    "https://x.com/TEKNKHIRD",
+    "https://x.com/kaankesicikonya",
+    "https://x.com/megatekkesici",
+    "https://x.com/TEKNKHIRD/status/1235997596835069952",
+    "https://x.com/major_tr",
+    "https://x.com/toolszeno",
+    "https://x.com/worldiatools"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/netkesicitakimlar/",
+    "https://www.facebook.com/tgttools/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/indeksmakina/",
+    "https://www.facebook.com/altaskesicitakimlar/",
+    "https://www.facebook.com/megatekkesici/",
+    "https://www.facebook.com/groups/283187709032040/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. note 社長",
+   "results": [
+    "https://www.cerkezkoytso.org.tr/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.worldia-tools.com/tr/",
+    "https://www.maktekfuari.com/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/worldia-turkey-kesici-takimlar-ltd-sti",
+    "https://www.cerkezkoytso.org.tr/mobile/en/firma-11256-worldia_turkey_kesici_takimlar_limited_sirketi.html",
+    "https://www.worldia-tools.com/tr/about-worldia/",
+    "https://yandex.com.tr/maps/org/worldia_turkey_kesici_takimlar/114141130616/?lang=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WORLDIA TURKEY KESİCİ TAKIMLAR LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

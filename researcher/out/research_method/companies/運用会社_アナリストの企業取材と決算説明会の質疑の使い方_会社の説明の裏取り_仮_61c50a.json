@@ -8,11 +8,61 @@
  ],
  "context": "会社・一次",
  "kind": "market",
- "researched_at": "2026-12-02T07:57:20.918606+00:00",
+ "researched_at": "2026-12-04T10:05:04.844602+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
+   {
+    "url": "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.saa.or.jp/learning/ir/meeting/company/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://marketing.nikkei.com/column/002004.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nomura-am.co.jp/sodateru/stepup/interview-expert/how_to_find02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ps.nikkei.com/irforum/special/vol8_page02.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokaitokyo.co.jp/otome/investment/glossary/detail_a012.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smd-am.co.jp/glossary/YST0030/",
+    "status": "ok",
+    "method": "http"
+   },
    {
     "url": "https://note.com/tatsuya_sabato/n/nab4489b3f022",
     "status": "ok",
@@ -24,27 +74,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/loots/n/nfc33babc30c0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/masatana/n/n4e0515cd58d9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/yappyy/n/naeeacf78ce9d",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://irprimelive.fieldcaster.net/blog/kessan-setsumeikai-qa-junbi.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japaneseinvestor.jp/jilist/column/488/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hubloom.jp/blog/2026/09/22/financial-analyst-kw-46/",
     "status": "ok",
     "method": "http"
    },
@@ -54,52 +94,47 @@
     "method": "http"
    },
    {
-    "url": "https://www.tr.mufg.jp/new_assets/houjin/jutaku/pdf/unyou_jyoho_202610_no173.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.hubloom.jp/blog/2026/09/22/financial-analyst-kw-46/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://irprimelive.fieldcaster.net/blog/fair-disclosure-kessan-setsumeikai.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.saa.or.jp/journal/titlepdf/380/38045.pdf",
+    "url": "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.bucko.ai/learn/earnings-call-transcript-checklist",
+    "url": "https://www.tr.mufg.jp/new_assets/houjin/jutaku/pdf/unyou_jyoho_202610_no173.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.streetofwalls.com/finance-training-courses/hedge-fund-training/hedge-fund-interview/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.koyfin.com/data-coverage/transcripts/",
+    "url": "https://soreno.ai/articles/hedge-fund-analyst-interview-questions",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://guides.lib.uci.edu/business/finance/analyst",
+    "url": "https://mergersandinquisitions.com/asset-management-interview-questions/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.bucko.ai/learn/earnings-call-note-template",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.marketbeat.com/earnings/transcripts/",
+    "url": "https://sg.indeed.com/career-advice/interviewing/fund-manager-interview-questions",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.peakframeworks.com/post/taking-notes",
+    "url": "https://dataford.io/interview-guides/voya-investment-management/financial-analyst",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://resumeworded.com/interview-questions/investment-analyst",
     "status": "ok",
     "method": "http"
    }
@@ -109,98 +144,122 @@
   {
    "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） site:note.com",
    "results": [
-    "https://note.com/tatsuya_sabato/n/nab4489b3f022",
-    "https://note.com/yappyy/n/n6291713bbdfd",
-    "https://note.com/loots/n/nfc33babc30c0",
-    "https://note.com/masatana/n/n4e0515cd58d9",
-    "https://note.com/yappyy/n/naeeacf78ce9d",
-    "https://note.com/nakanoam/n/nc638baf1b1d1",
-    "https://note.com/masatana/n/n42095b322750"
+    "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "https://www.youtube.com/watch?v=rYJMNG-VLkQ",
+    "https://www.saa.or.jp/learning/ir/meeting/company/index.html",
+    "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://marketing.nikkei.com/column/002004.html",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.tokaitokyo.co.jp/otome/investment/glossary/detail_a012.html",
+    "https://www.smd-am.co.jp/glossary/YST0030/",
+    "https://note.com/masatana/n/n4e0515cd58d9"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） note",
    "results": [
-    "https://note.com/tatsuya_sabato/n/nab4489b3f022",
-    "https://note.com/yappyy/n/n6291713bbdfd",
-    "https://irprimelive.fieldcaster.net/blog/kessan-setsumeikai-qa-junbi.html",
-    "https://otemachiprep.com/glossary/earnings-call/",
-    "https://www.tr.mufg.jp/new_assets/houjin/jutaku/pdf/unyou_jyoho_202610_no173.pdf",
-    "https://www.hubloom.jp/blog/2026/09/22/financial-analyst-kw-46/",
-    "https://irprimelive.fieldcaster.net/blog/fair-disclosure-kessan-setsumeikai.html"
+    "https://www.nomura-am.co.jp/sodateru/stepup/interview-expert/how_to_find02.html",
+    "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "https://www.youtube.com/watch?v=rYJMNG-VLkQ",
+    "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://ps.nikkei.com/irforum/special/vol8_page02.html",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.tokaitokyo.co.jp/otome/investment/glossary/detail_a012.html",
+    "https://www.smd-am.co.jp/glossary/YST0030/",
+    "https://note.com/tatsuya_sabato/n/nab4489b3f022"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） やり方",
    "results": [
-    "https://note.com/tatsuya_sabato/n/nab4489b3f022",
-    "https://irprimelive.fieldcaster.net/blog/kessan-setsumeikai-qa-junbi.html",
-    "https://note.com/yappyy/n/n6291713bbdfd",
-    "https://www.hubloom.jp/blog/2026/09/22/financial-analyst-kw-46/",
-    "https://otemachiprep.com/glossary/earnings-call/",
-    "https://irprimelive.fieldcaster.net/blog/fair-disclosure-kessan-setsumeikai.html",
-    "https://www.saa.or.jp/journal/titlepdf/380/38045.pdf"
+    "https://www.nomura-am.co.jp/sodateru/stepup/interview-expert/how_to_find02.html",
+    "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "https://www.youtube.com/watch?v=rYJMNG-VLkQ",
+    "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://ps.nikkei.com/irforum/special/vol8_page02.html",
+    "https://www.tokaitokyo.co.jp/otome/investment/glossary/detail_a012.html",
+    "https://www.smd-am.co.jp/glossary/YST0030/",
+    "https://irprimelive.fieldcaster.net/blog/kessan-setsumeikai-qa-junbi.html"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） 事例",
    "results": [
-    "https://note.com/tatsuya_sabato/n/nab4489b3f022",
-    "https://note.com/yappyy/n/n6291713bbdfd",
-    "https://irprimelive.fieldcaster.net/blog/kessan-setsumeikai-qa-junbi.html",
-    "https://otemachiprep.com/glossary/earnings-call/",
-    "https://www.tr.mufg.jp/new_assets/houjin/jutaku/pdf/unyou_jyoho_202610_no173.pdf",
-    "https://www.hubloom.jp/blog/2026/09/22/financial-analyst-kw-46/",
-    "https://irprimelive.fieldcaster.net/blog/fair-disclosure-kessan-setsumeikai.html"
+    "https://www.youtube.com/watch?v=rYJMNG-VLkQ",
+    "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "https://www.saa.or.jp/learning/ir/meeting/company/index.html",
+    "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://marketing.nikkei.com/column/002004.html",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://www.tokaitokyo.co.jp/otome/investment/glossary/detail_a012.html",
+    "https://www.dir.co.jp/report/research/law-research/securities/20161021_011341.pdf",
+    "https://note.com/tatsuya_sabato/n/nab4489b3f022"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "fund manager company interview earnings call verification analyst note",
    "results": [
-    "https://www.bucko.ai/learn/earnings-call-transcript-checklist",
-    "https://www.koyfin.com/data-coverage/transcripts/",
-    "https://guides.lib.uci.edu/business/finance/analyst",
-    "https://www.bucko.ai/learn/earnings-call-note-template",
-    "https://www.marketbeat.com/earnings/transcripts/",
-    "https://www.peakframeworks.com/post/taking-notes",
-    "https://news.alphastreet.com/transcripts/"
+    "https://www.streetofwalls.com/finance-training-courses/hedge-fund-training/hedge-fund-interview/",
+    "https://soreno.ai/articles/hedge-fund-analyst-interview-questions",
+    "https://mergersandinquisitions.com/asset-management-interview-questions/",
+    "https://sg.indeed.com/career-advice/interviewing/fund-manager-interview-questions",
+    "https://dataford.io/interview-guides/voya-investment-management/financial-analyst",
+    "https://resumeworded.com/interview-questions/investment-analyst",
+    "https://www.youtube.com/watch?v=aLew1nJu7ZM",
+    "https://www.quantt.co.uk/resources/verition-fund-management-interview",
+    "https://www.cleverprep.com/companies/carlyle/investor-relations-analyst",
+    "https://www.bucko.ai/learn/earnings-call-transcript-checklist"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note）",
    "results": [
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://note.com/nakanoam/n/nc638baf1b1d1",
+    "https://note.com/alm_sta/n/n7164e2c700c0",
+    "https://note.com/nifty_ixora2994/n/n984e81119a2a",
+    "https://note.com/brainy_orchid962/n/n014b7211dac9",
     "https://note.com/tatsuya_sabato/n/nab4489b3f022",
-    "https://note.com/yappyy/n/n6291713bbdfd",
-    "https://note.com/masatana/n/n4e0515cd58d9",
-    "https://note.com/loots/n/nfc33babc30c0",
-    "https://note.com/masatana/n/n42095b322750",
-    "https://note.com/yappyy/n/naeeacf78ce9d",
-    "https://note.com/kaburobo/n/n338dbf11dc85"
+    "https://note.com/tatsuya_sabato/n/n6cb897a3b0f2",
+    "https://note.com/konkon4192/n/nc04b0ed3a10f",
+    "https://note.com/insideir/n/n567215353d72",
+    "https://note.com/masatana/n/n4e0515cd58d9"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "site:x.com 運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note）",
@@ -208,13 +267,13 @@
     "https://x.com/healiospr/status/2090015662639141179",
     "https://x.com/toushikuma/status/2116501814996783317",
     "https://x.com/spiderplusir/status/2037386816018592017",
-    "https://x.com/NxeraPharma/status/2036003388538941674",
     "https://x.com/IGoldeneggs/status/2058793946906788063",
-    "https://x.com/analysis_pr_lab/status/2052251018587746536",
-    "https://x.com/NintendoCoLtd/status/2118675214372671730"
+    "https://x.com/NxeraPharma/status/2036003388538941674",
+    "https://x.com/NintendoCoLtd/status/2118675214372671730",
+    "https://x.com/Laabmooo/status/2062323623768252876"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
@@ -222,28 +281,12 @@
    "query": "site:linkedin.com 運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note）",
    "results": [
     "https://jp.linkedin.com/learning/creating-and-giving-business-presentations-3/2876211",
-    "https://jp.linkedin.com/pulse/企業のlinkedin運用のやり方と事例解説採用営業ブランディングに活かす方法-嘉一-中島-618uc",
+    "https://business.linkedin.com/hire/talent-insights",
     "https://www.linkedin.com/company/日本証券アナリスト協会",
     "https://jp.linkedin.com/in/sarah-usami",
-    "https://www.linkedin.com/posts/mckinsey-japan_2025年5月21日開催の記者発表会マッキンゼーが想定するエネルギーシナリオ-activity-7331135439078072322-Nf_w",
+    "https://jp.linkedin.com/posts/auncon_ir2026年5月期の決算発表決算説明会に関するお知らせ-決算発表-2026-activity-7475083683356401664-A43a",
     "https://jp.linkedin.com/posts/astellaspharmainc_公益社団法人-日本証券アナリスト協会-activity-7123103751019663360-RGNT",
-    "https://jp.linkedin.com/posts/auncon_ir2026年5月期の決算発表決算説明会に関するお知らせ-決算発表-2026-activity-7475083683356401664-A43a"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note）",
-   "results": [
-    "https://www.facebook.com/medicalnet.inc/posts/皆さんこんにちは株式会社メディカルネットfacebook担当です先月7月29日木にメディカルネットグループの決算説明会が日本証券アナリスト協会にて行われましたそ/4546079945429310/",
-    "https://www.facebook.com/minsetsu/posts/みんせつでアナリストレポートが読めるようになりました先ずは独立系リサーチ会社シェアードリサーチカバレッジ130社以上による決算速報や訪問取材レポートを配信します/913462682121153/",
-    "https://www.facebook.com/minsetsu/",
-    "https://www.facebook.com/creekandriver/posts/2027年2月期第1四半期-決算説明会の動画を公開しました2027年2月期第37期第1四半期-決算報告成長戦略-連峰経営による持続可能な成長モデルについて質疑応/1666867962105690/",
-    "https://www.facebook.com/SoftBank/videos/ソフトバンク株式会社の2026年3月期-決算説明会では新たな中期計画に関する質問が多く寄せられました質疑応答の一部を抜粋してご紹介しますhttpsstnmbso/2457853631294805/",
-    "https://www.facebook.com/syuzainogakkou/posts/編集後記掲載情報取材の学校10期の勝田慶ですこのたび中小企業診断協会の会報誌企業診断ニュース2026年7月号にて特集推し活と中小企業熱狂を味方につける経営戦略の/1502600128333061/",
-    "https://www.facebook.com/DENSOCorporation/videos/デンソーの事業戦略を説明するダイアログデーを初めて開催-english-below-5月24日投資家やアナリストメディア約160人を招きデンソーダイアログデーを/403658280221674/"
+    "https://www.linkedin.com/posts/mckinsey-japan_2025年5月21日開催の記者発表会マッキンゼーが想定するエネルギーシナリオ-activity-7331135439078072322-Nf_w"
    ],
    "engines": [
     "ddgs:google"
@@ -251,52 +294,80 @@
    "n_hits": 7
   },
   {
-   "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） note 社長",
-   "results": [
-    "https://note.com/tatsuya_sabato/n/nab4489b3f022",
-    "https://note.com/yappyy/n/n6291713bbdfd",
-    "https://irprimelive.fieldcaster.net/blog/kessan-setsumeikai-qa-junbi.html",
-    "https://otemachiprep.com/glossary/earnings-call/",
-    "https://www.hubloom.jp/blog/2026/09/22/financial-analyst-kw-46/",
-    "https://www.tr.mufg.jp/new_assets/houjin/jutaku/pdf/unyou_jyoho_202610_no173.pdf",
-    "https://irprimelive.fieldcaster.net/blog/fair-disclosure-kessan-setsumeikai.html"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） X 投稿",
+   "query": "site:facebook.com 運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note）",
    "results": [],
    "engines": [],
    "n_hits": 0
   },
   {
-   "query": "fund manager company interview earnings call verification analyst note site:linkedin.com",
+   "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） note 社長",
    "results": [
-    "https://www.linkedin.com/jobs/keel-infrastructure-corp-management-commentary-earnings-call-interview-analyst-note-jobs",
-    "https://www.linkedin.com/jobs/fund-analyst-jobs",
-    "https://uk.linkedin.com/in/james-buckley-3523b78",
-    "https://in.linkedin.com/in/kamal-gada-4b059017",
-    "https://ca.linkedin.com/in/nathan-turner-a9a1b510",
-    "https://in.linkedin.com/in/anand-laddha-b64437171",
-    "https://za.linkedin.com/in/sheree-francis-0061773a"
+    "https://www.nomura-am.co.jp/sodateru/stepup/interview-expert/how_to_find02.html",
+    "https://www.meti.go.jp/policy/intellectual_assets/pdf/shitenn/ch3.pdf",
+    "https://www.youtube.com/watch?v=rYJMNG-VLkQ",
+    "https://www.am-one.co.jp/warashibe/article/chiehako-20190621-1.html",
+    "https://www.nomura.co.jp/wealthstyle/article/0150/",
+    "https://note.com/nakanoam/n/nafb26eef1ed8",
+    "https://ps.nikkei.com/irforum/special/vol8_page02.html",
+    "https://www.tokaitokyo.co.jp/otome/investment/glossary/detail_a012.html",
+    "https://www.smd-am.co.jp/glossary/YST0030/",
+    "https://note.com/tatsuya_sabato/n/nab4489b3f022"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
+  },
+  {
+   "query": "運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note） X 投稿",
+   "results": [
+    "https://note.com/marinabay/n/n2eb2d0865c87",
+    "https://www.meti.go.jp/policy/economy/keiei_innovation/kigyoukaikei/pdf/itoreport.pdf",
+    "https://labo.rheos.jp/magazines",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/newsroom/2025/09/documents/ey-tmt-industry-futures-vol2.pdf",
+    "https://unistyleinc.com/columns/830",
+    "https://www.siif.or.jp/wp-content/uploads/2022/04/%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%82%A4%E3%83%B3%E3%83%91%E3%82%AF%E3%83%88%E6%8A%95%E8%B3%87%E3%81%AE%E7%8F%BE%E7%8A%B6%E3%81%A8%E8%AA%B2%E9%A1%8C2021%E5%B9%B4%E5%BA%A6%E8%AA%BF%E6%9F%BB%E5%A0%B1%E5%91%8A%E6%9B%B8_%E8%A6%8B%E9%96%8B%E3%81%8D.pdf",
+    "https://corporate.jp.canon/-/media/Project/Canon/CanonJP/Corporate/ir/library/pdf/2026/report2026-print.pdf?sc_lang=ja-JP&hash=EC89ED247FEDA4EFC716D8F1D62A78FA",
+    "https://blog.myasp.jp/play-the-long-game/",
+    "https://note.com/tatsuya_sabato/n/nab4489b3f022",
+    "https://irprimelive.fieldcaster.net/blog/kessan-setsumeikai-qa-junbi.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "fund manager company interview earnings call verification analyst note site:linkedin.com",
+   "results": [
+    "https://www.linkedin.com/posts/yash-chandorkar-8ba7461b6_you-have-an-equity-research-analyst-interview-activity-7489508248740573184-qa6A",
+    "https://www.linkedin.com/posts/yash-chandorkar-8ba7461b6_20-must-prepare-buy-side-equity-research-activity-7480127918036348928-7qWP",
+    "https://www.linkedin.com/posts/yash-chandorkar-8ba7461b6_buyside-equity-research-interview-questions-activity-7497664454684327936-Hyb-",
+    "https://www.linkedin.com/posts/rakshitgoyal_if-i-had-an-interview-at-google-for-a-finance-activity-7444803382315393024-bqfa",
+    "https://www.linkedin.com/top-content/career/preparing-for-job-interviews/how-to-prepare-for-a-fund-finance-interview/",
+    "https://www.linkedin.com/posts/parveen-kumar-207794119_financial-analyst-interview-questions-premium-activity-7516416055297150976-hYZN",
+    "https://www.linkedin.com/top-content/career/preparing-for-job-interviews/common-finance-interview-questions/",
+    "https://www.linkedin.com/company/capital-group",
+    "https://www.linkedin.com/posts/njordcv_finance-analyst-interview-is-not-an-excel-activity-7515251659518824448-ZAvq",
+    "https://business.linkedin.com/hire/resources/how-to-hire-guides/finance-manager-interview-questions"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ18頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ18頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ18頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ18頁・検索12回）",
-  "実例": "記載なし（読んだ18頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ25頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ25頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ25頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ25頁・検索12回）",
+  "実例": "記載なし（読んだ25頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T20:45:03.470186+00:00"
 }

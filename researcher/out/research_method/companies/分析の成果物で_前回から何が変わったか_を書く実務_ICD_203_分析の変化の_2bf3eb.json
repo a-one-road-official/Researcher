@@ -8,82 +8,8 @@
  ],
  "context": "書き方",
  "kind": "market",
- "researched_at": "2026-12-02T09:43:07.788732+00:00",
+ "researched_at": "2026-12-04T10:11:18.959985+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "standards, taking steps to anticipate challenges, and set the conditions for the IC",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(1) Properly describes quality and credibility of underlying sources, data, and methodologies",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "“more effective methods for creating, exploiting, and sharing databases”25 and",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "and credibility of underlying sources, data, and methodologies. ” (emphasis added)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Methodologies casts a wide enough net that it could include adding a descriptor or",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Framework for Artificial Intelligence46 and any AI governing policies",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "of data which may have been processed using AI/ML methods.47",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "2’s review will develop recommendations on how to avoid potential pitfalls",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "46 See Artificial Intelligence Ethics Framework for the Intelligence Community v. 1.0 as of June 2020; AI_Ethics_",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Framework_for_the_Intelligence_Community_10.pdf (dni.gov)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Every product has to describe the quality and credibility of its underlying sources, data, and methodologies, so a reader can tell whether a judgment rests on a single human source with a mixed track record or on several corroborating intercepts. A separate directive, ICD 206, governs the specific sourcing descriptors analysts use in disseminated products.",
-    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The current edition of ICD 203 was issued on January 2, 2015, replacing the original 2007 directive. The 2015 revision expanded the tradecraft list from eight standards to nine by adding the requirement for accurate judgments and assessments, and formally established the ODNI Analytic Ombuds within the directive’s compliance framework.",
-    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "実例": [
    {
     "quote": "imply meaning where it had not existed. As an example, if an AI-T",
@@ -154,6 +80,162 @@
    {
     "quote": "41 As an example, Harvard University offers an FAQ page related to AI guidance and use in academia. Three sample",
     "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "NSAEBB129/nie.pdf",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "15 Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "16 Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)). In both instances, the Directive appears to have been adjusted to",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "files/2020-09/AI-Definitions-HAI.pdf",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "1, Number 5; Nov. 2002; https:/ /www.cia.gov/static/Kent-Profession-Intel-Analysis.pdf; Barnes, Bart, “CIA Official",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Machines; January 16, 2019; AIM-Strategy.pdf (dni.gov)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "39 Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "when new developments indicate a modification is necessary. See ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Recruiters;” Working Paper. Falling+Asleep+at+the+Wheel+-+Fabrizio+DellAcqua.pdf (squarespace.com)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Framework_for_the_Intelligence_Community_10.pdf (dni.gov)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "In the wake of the faulty 2002 National Intelligence Estimate (NIE) on Iraq’s",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "standards, taking steps to anticipate challenges, and set the conditions for the IC",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(1) Properly describes quality and credibility of underlying sources, data, and methodologies",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "“more effective methods for creating, exploiting, and sharing databases”25 and",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "and credibility of underlying sources, data, and methodologies. ” (emphasis added)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Methodologies casts a wide enough net that it could include adding a descriptor or",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Framework for Artificial Intelligence46 and any AI governing policies",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "of data which may have been processed using AI/ML methods.47",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "2’s review will develop recommendations on how to avoid potential pitfalls",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "46 See Artificial Intelligence Ethics Framework for the Intelligence Community v. 1.0 as of June 2020; AI_Ethics_",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Framework_for_the_Intelligence_Community_10.pdf (dni.gov)",
+    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Every product has to describe the quality and credibility of its underlying sources, data, and methodologies, so a reader can tell whether a judgment rests on a single human source with a mixed track record or on several corroborating intercepts. A separate directive, ICD 206, governs the specific sourcing descriptors analysts use in disseminated products.",
+    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The current edition of ICD 203 was issued on January 2, 2015, replacing the original 2007 directive. The 2015 revision expanded the tradecraft list from eight standards to nine by adding the requirement for accurate judgments and assessments, and formally established the ODNI Analytic Ombuds within the directive’s compliance framework.",
+    "url": "https://fedlaws.org/icd-203-analytic-standards-for-the-intelligence-community/",
     "pass": 3,
     "first_seen": "2026-11-05"
    }
@@ -273,201 +355,74 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "NSAEBB129/nie.pdf",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "15 Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "16 Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)). In both instances, the Directive appears to have been adjusted to",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "files/2020-09/AI-Definitions-HAI.pdf",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "1, Number 5; Nov. 2002; https:/ /www.cia.gov/static/Kent-Profession-Intel-Analysis.pdf; Barnes, Bart, “CIA Official",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Machines; January 16, 2019; AIM-Strategy.pdf (dni.gov)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "39 Intelligence Community Directive 203; ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf (dni.gov)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "when new developments indicate a modification is necessary. See ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Recruiters;” Working Paper. Falling+Asleep+at+the+Wheel+-+Fabrizio+DellAcqua.pdf (squarespace.com)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Framework_for_the_Intelligence_Community_10.pdf (dni.gov)",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "In the wake of the faulty 2002 National Intelligence Estimate (NIE) on Iraq’s",
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/shinu/n/n92a701e0f992",
+    "url": "https://note.com/taketori_ponzoo/n/ne8cca64da3af",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/naruhiko_007/n/n54d8724400d9",
+    "url": "https://note.com/fukumaru_ns/n/n9499309dc10f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/hirokimiyano/n/n20730f1639a8",
+    "url": "https://note.com/ai_reha_senmon/n/n4280f29f1f52",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/etale_cohomology/n/nc8dbdc6270a0",
+    "url": "https://note.com/caremanenote/n/n8b464b888fde",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/n/nc066813442e3",
+    "url": "https://note.com/sasimi09/n/n920c7b7480bd",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/everprogress/n/nde8351a93d60",
+    "url": "https://note.com/hiro_freedom_/n/nc1520a77091b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/read0015932/works/6484648?lang=ja",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://training.fema.gov/emiweb/is/icsresource/icsforms/",
+    "url": "https://qiita.com/yoshisen/items/8c963ec32110a0c81241",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://joblit.jp/manuscript/13449",
+    "url": "https://itdojp.github.io/engineering-documentation-book/chapters/chapter-01/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
+    "url": "https://asana.com/ja/resources/reflection",
     "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://irdb.nii.ac.jp/analysis/shousai.php?ir_no=82",
-    "status": "http_404",
     "method": "http"
    },
    {
-    "url": "https://www.jil.go.jp/institute/siryo/2020/documents/224.pdf",
+    "url": "https://lifeshift-inc.com/houmon-kango-shorui-guide/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000175088.pdf",
+    "url": "https://caremane-mikata.com/kaisetsu/kadai-bunseki/",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://markezine.jp/article/detail/45157",
+    "url": "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_203.pdf",
     "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://enterprisezine.jp/article/detail/5013",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://jp.indeed.com/career-advice/career-development/how-to-write-an-analysis",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://researchmap.jp/read0128413/misc/38536240",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://iap-jp.org/jlcs/paper/Paper/detail?pdf=25-4_248.pdf&&year=2021&month=10",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.tpu.ac.jp/wp/wp-content/uploads/2026/09/bfb773d1ad81e4d3d5b11d67aa2424c1.pdf",
-    "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.moj.go.jp/content/001458511.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/hojokin/dl/29_15010101-01.pdf",
-    "status": "ok",
+    "url": "https://www.intel.gov/assets/documents/intelligence-community-directives/ICD_203.pdf",
+    "status": "http_403",
     "method": "pdf"
    },
    {
@@ -476,28 +431,18 @@
     "method": "pdf"
    },
    {
-    "url": "https://www.armyupress.army.mil/Journals/Military-Review/English-Edition-Archives/March-April-2021/Kwoun-Tradecraft-Standards/",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://quizlet.com/study-guides/icd-203-analytic-standards-overview-9f91d1c5-d52a-4436-a8da-5a1c25dea1b0",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://pangearesearch.substack.com/p/why-analytic-standards-exist",
+    "url": "https://www.dodig.mil/Reports/Audits-and-Evaluations/Article/3480460/evaluation-of-controls-over-the-application-of-analytic-standards-by-the-servic/",
     "status": "http_403",
     "method": "http"
    },
    {
     "url": "https://www.intelligence.gov/mission/our-values/objectivity",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://tjaglcs.army.mil/Periodicals/The-Army-Lawyer/tal-2025-issue-4/Post/9533/Practice-Notes-Thirteen-Tools-for-Legal-Professionals-from-Intelligence-Community-Directive-203",
+    "status": "ok",
     "method": "http"
    }
   ]
@@ -506,165 +451,13 @@
   {
    "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） site:note.com",
    "results": [
-    "https://note.com/shinu/n/n92a701e0f992",
-    "https://note.com/naruhiko_007/n/n54d8724400d9",
-    "https://note.com/hirokimiyano/n/n20730f1639a8",
-    "https://note.com/etale_cohomology/n/nc8dbdc6270a0",
-    "https://note.com/everprogress/n/nc066813442e3",
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://note.com/hirokimiyano/n/n58137fa92cf7",
-    "https://note.com/minimona32/n/n576294f00b2f",
-    "https://note.com/tasty_yak6599/n/n81a889943323",
-    "https://note.com/miraino_fashion/n/n8c2215b72039"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） note",
-   "results": [
-    "https://researchmap.jp/read0015932/works/6484648?lang=ja",
-    "https://training.fema.gov/emiweb/is/icsresource/icsforms/",
-    "https://joblit.jp/manuscript/13449",
-    "https://hai.stanford.edu/assets/files/ai_index_report_2026.pdf",
-    "https://irdb.nii.ac.jp/analysis/shousai.php?ir_no=82",
-    "https://www.jil.go.jp/institute/siryo/2020/documents/224.pdf",
-    "https://www.tpu.ac.jp/wp/wp-content/uploads/2026/09/bfb773d1ad81e4d3d5b11d67aa2424c1.pdf",
-    "https://www.youtube.com/watch?v=kCHa9-3buQA&vl=ja",
-    "https://synapsesocial.com/ja/papers/69a67f1ff353c071a6f0b09a",
-    "https://note.com/fukumaru_ns/n/n9499309dc10f"
-   ],
-   "engines": [
-    "ddgs:yahoo",
-    "yahoo_jp"
-   ],
-   "n_hits": 16
-  },
-  {
-   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） やり方",
-   "results": [
-    "https://www.mhlw.go.jp/file/06-Seisakujouhou-12400000-Hokenkyoku/0000175088.pdf",
-    "https://markezine.jp/article/detail/45157",
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "https://enterprisezine.jp/article/detail/5013",
-    "https://jp.indeed.com/career-advice/career-development/how-to-write-an-analysis",
-    "https://researchmap.jp/read0128413/misc/38536240",
-    "https://aiacademy.com/aa_t/aa_t200607.htm",
-    "https://hirosakiuniversity.sharepoint.com/:v:/s/msteams_8370d5/IQD7ymonMUM1TauotC1wekAoAY5AZXhcJIZbMZyEKVtifgI?e=Vu5GmL",
-    "https://trexlabel.com/ja/glossary/670/"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） 事例",
-   "results": [
-    "https://markezine.jp/article/detail/45157",
-    "https://enterprisezine.jp/article/detail/5013",
-    "https://www.jil.go.jp/institute/siryo/2020/documents/224.pdf",
-    "https://iap-jp.org/jlcs/paper/Paper/detail?pdf=25-4_248.pdf&&year=2021&month=10",
-    "https://www.tpu.ac.jp/wp/wp-content/uploads/2026/09/bfb773d1ad81e4d3d5b11d67aa2424c1.pdf",
-    "https://www.youtube.com/watch?v=kCHa9-3buQA&vl=ja",
-    "https://www.moj.go.jp/content/001458511.pdf",
-    "https://irdb.nii.ac.jp/analysis/shousai.php?ir_no=82",
-    "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/roudoukijun/rousai/hojokin/dl/29_15010101-01.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "analytic standards change in analytic judgment explain what changed ICD 203 tradecraft",
-   "results": [
-    "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
-    "https://www.armyupress.army.mil/Journals/Military-Review/English-Edition-Archives/March-April-2021/Kwoun-Tradecraft-Standards/",
-    "https://www.belfercenter.org/sites/default/files/2024-08/Gerald%20McMahon%20Belfer%20Report%20IntelProject_AI_AnalyticTradecraft.pdf",
-    "https://quizlet.com/study-guides/icd-203-analytic-standards-overview-9f91d1c5-d52a-4436-a8da-5a1c25dea1b0",
-    "https://pangearesearch.substack.com/p/why-analytic-standards-exist",
-    "https://www.intelligence.gov/mission/our-values/objectivity",
-    "https://www.dodig.mil/reports.html/article/3480460/evaluation-of-controls-over-the-application-of-analytic-standards-by-the-servic/",
-    "https://www.linkedin.com/pulse/value-icd-203-analytical-tradecraft-standards-private-eric-ford",
-    "https://www.tandfonline.com/doi/full/10.1080/02684527.2012.746415",
-    "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_203.pdf"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 13
-  },
-  {
-   "query": "site:note.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
-   "results": [
-    "https://note.com/shinu/n/n92a701e0f992",
-    "https://note.com/naruhiko_007/n/n54d8724400d9",
-    "https://note.com/everprogress/n/nc066813442e3",
-    "https://note.com/hirokimiyano/n/n58137fa92cf7",
-    "https://note.com/everprogress/n/nde8351a93d60",
-    "https://note.com/tasty_yak6599/n/n81a889943323",
-    "https://note.com/miraino_fashion/n/n8c2215b72039",
-    "https://note.com/tasty_yak6599/n/nd11342bc684d",
-    "https://note.com/id_sugar_salt/n/n536a06ec5937",
-    "https://note.com/nn1112/n/nedb2da3e718b"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 17
-  },
-  {
-   "query": "site:x.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
-   "results": [
-    "https://x.com/d_encourage_ksw",
-    "https://x.com/nendonad",
-    "https://x.com/HiroGallery/status/2118160488706286019",
-    "https://x.com/shacho_meshi/status/2123239603775709455",
-    "https://x.com/narukun_ai/status/2121347379228299371",
-    "https://x.com/michinorioimai/status/2099471734282027205",
-    "https://x.com/yura_ai123/status/2103599748578189504",
-    "https://x.com/MacopeninSUTABA/status/2086649486600782188",
-    "https://x.com/Fukugyo_clinic/status/2099241727479710028",
-    "https://x.com/Find_Route_/status/2115583967877628005"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 10
-  },
-  {
-   "query": "site:linkedin.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
-   "results": [
-    "https://jp.linkedin.com/learning/project-management-foundations-2/730076",
-    "https://mx.linkedin.com/jobs/occ-mundial-empleos",
-    "https://jp.linkedin.com/posts/issoh-techblog_業務分析とは手法と進め方の5段階システム化の前に決める範囲と成果物-activity-7524396587717005312-z2GB",
-    "https://www.linkedin.com/posts/takeru-tsuzuki-319590273_ノウハウを残す-何か開発をした時にそこで得た知見がどのくらい残されて-まとめられて-activity-7083093031339360256-Wa7P",
-    "https://www.linkedin.com/posts/gdx株式会社_週刊-aiニュース紹介人の役割は細かく指示するから入口で見極めるへ-ai-activity-7483817177519767552-oz-E",
-    "https://jp.linkedin.com/pulse/how-connect-babok-techniques-real-life-deliverables-rvoxc?tl=ja",
-    "https://jp.linkedin.com/pulse/止まっているのに誰も気づかなかった4つの自動化-終了コードではなく成果物を見る監視へ-makoto-mizuguchi-d9iwe"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:facebook.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
-   "results": [
-    "https://www.facebook.com/100063517418740/posts/総合教育センターwebページ-研究成果物掲載のお知らせ令和４年11月28日に当センターのホームページをリニューアルしていますこちらではこれまでと同様に研修や研究/678390580954850/",
-    "https://www.facebook.com/arimototaichi1964/videos/day-40phase-2でターゲット課題商品成果物価格対象外市場提案シートまで作りましたここで更に新しいサービスを足す必要はありません必要なのは全部が一本につ/1383316493341781/",
-    "https://www.facebook.com/fumihiko.kanzaki/photos/酒井-淳平先生の誤解だらけの探究学習を読んだ本書が指摘する探究が手順をこなす学習になっていること外部コンテストや入試を意識して成果物の見栄えが優先されていること/27456457707381848/",
-    "https://www.facebook.com/sukoburuCMS/posts/清水から帰ってきました今日はついでに２組織にchatogptの分析データや成果物マニュアルを持参プレゼン１つセミナーが拾えそうです超ラッキーアメリカはカードゲー/8859040157506656/",
-    "https://www.facebook.com/thinkmngmnt/posts/成果物の種類まとめてみました成果物には紙の資料も電子データも含まれる最終成果物と納品物って同じ意味クライアントから受け取った資料も成果物わかっているようで実はや/996670130410747/",
-    "https://www.facebook.com/reel/1271237067247751/",
-    "https://www.facebook.com/KazunariYokoyama/videos/2時間の講演動画がたった1枚の図解になりました動画のリンクを貼るだけでaiが内容を読み取り要点を整理してくれます100メガバイトを超える分厚いpdfも読み込ませ/1387939343475607/"
+    "https://note.com/taketori_ponzoo/n/ne8cca64da3af",
+    "https://note.com/fukumaru_ns/n/n9499309dc10f",
+    "https://note.com/ai_reha_senmon/n/n4280f29f1f52",
+    "https://note.com/caremanenote/n/n8b464b888fde",
+    "https://note.com/sasimi09/n/n920c7b7480bd",
+    "https://note.com/hiro_freedom_/n/nc1520a77091b",
+    "https://note.com/ncs_nurscode/n/n3ffcdfbc51f0"
    ],
    "engines": [
     "ddgs:bing"
@@ -672,64 +465,144 @@
    "n_hits": 7
   },
   {
-   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） note 社長",
+   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） note",
    "results": [
-    "https://note.com/hik0107/n/ne240d47572c9",
-    "https://biz.loyalty.co.jp/column/136/",
-    "https://note.com/tetsuya_maeda/n/n60d07fc755ed",
-    "https://note.com/keisuke_miura/n/n1cf533f00ea7",
-    "https://trexlabel.com/ja/glossary/516/",
-    "https://researchmap.jp/nakashimay/presentations/55368050",
-    "https://enterprisezine.jp/article/detail/5013",
-    "https://note.com/masayukiabe7/n/n134344d07b3a",
-    "https://www.mhlw.go.jp/bunya/kenkou/seikatsu/pdf/ikk-j.pdf"
+    "https://note.com/fukumaru_ns/n/n9499309dc10f",
+    "https://note.com/caremanenote/n/n8b464b888fde",
+    "https://qiita.com/yoshisen/items/8c963ec32110a0c81241",
+    "https://itdojp.github.io/engineering-documentation-book/chapters/chapter-01/",
+    "https://asana.com/ja/resources/reflection",
+    "https://lifeshift-inc.com/houmon-kango-shorui-guide/",
+    "https://caremane-mikata.com/kaisetsu/kadai-bunseki/"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 9
+   "n_hits": 7
+  },
+  {
+   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） やり方",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） 事例",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "analytic standards change in analytic judgment explain what changed ICD 203 tradecraft",
+   "results": [
+    "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_203.pdf",
+    "https://www.intel.gov/assets/documents/intelligence-community-directives/ICD_203.pdf",
+    "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
+    "https://www.dodig.mil/Reports/Audits-and-Evaluations/Article/3480460/evaluation-of-controls-over-the-application-of-analytic-standards-by-the-servic/",
+    "https://www.intelligence.gov/mission/our-values/objectivity",
+    "https://tjaglcs.army.mil/Periodicals/The-Army-Lawyer/tal-2025-issue-4/Post/9533/Practice-Notes-Thirteen-Tools-for-Legal-Professionals-from-Intelligence-Community-Directive-203",
+    "https://archive.dni.gov/index.php/how-we-work/objectivity"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
+   "results": [
+    "https://note.com/taketori_ponzoo/n/ne8cca64da3af",
+    "https://note.com/fukumaru_ns/n/n9499309dc10f",
+    "https://note.com/ai_reha_senmon/n/n4280f29f1f52",
+    "https://note.com/caremanenote/n/n8b464b888fde",
+    "https://note.com/sasimi09/n/n920c7b7480bd",
+    "https://note.com/ncs_nurscode/n/n3ffcdfbc51f0",
+    "https://note.com/hiro_freedom_/n/nc1520a77091b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
+   "results": [
+    "https://x.com/shacho_meshi/status/2123239603775709455",
+    "https://x.com/michinorioimai/status/2099471734282027205",
+    "https://x.com/narukun_ai/status/2121347379228299371",
+    "https://x.com/Fukugyo_clinic/status/2099241726116602113",
+    "https://x.com/yura_ai123/status/2103599748578189504",
+    "https://x.com/MacopeninSUTABA/status/2086649486600782188",
+    "https://x.com/Fukugyo_clinic/status/2099241727479710028"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
+   "results": [
+    "https://jp.linkedin.com/posts/issoh-techblog_業務分析とは手法と進め方の5段階システム化の前に決める範囲と成果物-activity-7524396587717005312-z2GB",
+    "https://jp.linkedin.com/learning/project-management-foundations-2/730076",
+    "https://www.linkedin.com/posts/gdx株式会社_週刊-aiニュース紹介人の役割は細かく指示するから入口で見極めるへ-ai-activity-7483817177519767552-oz-E",
+    "https://www.linkedin.com/posts/章子-大久保-6853581b7_行政のデジタル化の道のりは遠いその２-入管への申請がオンラインでできるようになり-activity-7097120407685656577-R3xh",
+    "https://jp.linkedin.com/pulse/止まっているのに誰も気づかなかった4つの自動化-終了コードではなく成果物を見る監視へ-makoto-mizuguchi-d9iwe",
+    "https://jp.linkedin.com/posts/facta-9-827904403_aiへの頼み方ひとつで成果物の質はここまで変わります-差はたった一行です-activity-7482207988561231872-QS5X",
+    "https://jp.linkedin.com/pulse/getting-clear-deliverables-moves-results-quint-studer-bunfc?tl=ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え）",
+   "results": [
+    "https://www.facebook.com/arimototaichi1964/videos/day-40phase-2でターゲット課題商品成果物価格対象外市場提案シートまで作りましたここで更に新しいサービスを足す必要はありません必要なのは全部が一本につ/1383316493341781/",
+    "https://www.facebook.com/reel/1271237067247751/",
+    "https://www.facebook.com/100063517418740/posts/総合教育センターwebページ-研究成果物掲載のお知らせ令和４年11月28日に当センターのホームページをリニューアルしていますこちらではこれまでと同様に研修や研究/678390580954850/",
+    "https://www.facebook.com/FCAEVA/videos/aiに仕事を増やされる何でもできるaiに丸投げしていい感じの成果物が増えていくでも作った本人はポイントを説明できないai導入の現場で起きているあるあるを加藤文康/1161402019663510/",
+    "https://www.facebook.com/KazunariYokoyama/videos/2時間の講演動画がたった1枚の図解になりました動画のリンクを貼るだけでaiが内容を読み取り要点を整理してくれます100メガバイトを超える分厚いpdfも読み込ませ/1387939343475607/",
+    "https://www.facebook.com/thinkmngmnt/posts/成果物の種類まとめてみました成果物には紙の資料も電子データも含まれる最終成果物と納品物って同じ意味クライアントから受け取った資料も成果物わかっているようで実はや/996670130410747/",
+    "https://www.facebook.com/tanaboo0502/videos/2143587876169879/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "分析の成果物で「前回から何が変わったか」を書く実務（ICD 203・分析の変化の説明・判断の言い換え） X 投稿",
-   "results": [
-    "https://www.j-csam.org/jcsamen/article/html/20210111",
-    "https://rde.ac/DOIx.php?id=10.5395/rde.2009.34.3.177",
-    "https://scii-my.sharepoint.com/:b:/g/personal/yoshida_kengo_cii_shizuoka_ac_jp/IQCCvzr9MIhPTZwWCGgBnPtbAWDGfN9F4HStuSdinahX0lw?e=qTZ1F3",
-    "https://www.nihs.go.jp/drug/section3/Q14%20enhanced%20approach%20CTD%20mock_d8.5.pdf",
-    "https://www.sanamedi.jp/2019/04/2365.html",
-    "https://unipa.fit.ac.jp/uprx/up/jg/jga005/Jga00502.xhtml",
-    "https://www.asi.ac/DesktopModules/AdvancedArticles/ArticleDetail.aspx?ItemId=355&ModuleId=5007&TabId=217&PortalId=5&Lang=en-US",
-    "https://researchmap.jp/multidatabases/multidatabase_contents/download/272549/5c28bdc01daabc7ddd426ee1d3d52ad9/42251?col_no=2&frame_id=645753",
-    "https://www.shimadzu.co.jp/sgs/service/pdf/valid_timetable.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "analytic standards change in analytic judgment explain what changed ICD 203 tradecraft site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/value-icd-203-analytical-tradecraft-standards-private-eric-ford",
     "https://www.linkedin.com/pulse/ai-enabled-intelligence-advancing-tradecraft-through-icd-joshua-gobin-m6yze",
-    "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-analyticstandards-activity-7424124125759299584-GtvN",
-    "https://www.linkedin.com/pulse/accountability-mandate-why-corporate-intelligence-requires-gobin-0flse",
-    "https://www.linkedin.com/pulse/foundation-missing-why-corporate-intelligence-without-joshua-gobin-w4mec",
-    "https://www.linkedin.com/pulse/ai-enabled-intelligence-osint-tradecraft-gap-im-seeing-joshua-gobin-fjvee",
-    "https://www.linkedin.com/pulse/general-theory-intelligence-analysis-stephen-marrin",
-    "https://www.linkedin.com/posts/molly-g-hickman_integrated-strategic-forecasting-activity-7498132341664546817--Wvz",
-    "https://ca.linkedin.com/in/davidtoddington",
-    "https://www.linkedin.com/top-content/writing/writing-annual-reports/incorporating-charts-and-graphs/"
+    "https://www.linkedin.com/posts/jessicastutzman_intelligencefundamentalsproject-intelligenceanalysis-activity-7426960069356867584-4bFY",
+    "https://lk.linkedin.com/posts/ole-donner_nnfc-analytic-tradecraft-checklist-activity-7057202033828777984-QXcy",
+    "https://in.linkedin.com/posts/akshata-kumavat-79479a117_nnfc-analytic-tradecraft-checklist-activity-7057280314120835072-fr5J",
+    "https://se.linkedin.com/pulse/value-icd-203-analytical-tradecraft-standards-private-eric-ford?tl=sv",
+    "https://pe.linkedin.com/posts/edward-valla-3aa63148_analytic-tradecraft-standards-in-an-age-of-activity-7233150900918272001-BJw2",
+    "https://de.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-analyticstandards-activity-7424124125759299584-GtvN?tl=de"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 15
+   "n_hits": 7
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 21,
+ "runs": 22,
  "first_researched_at": "2026-11-05T14:44:56.858439+00:00"
 }

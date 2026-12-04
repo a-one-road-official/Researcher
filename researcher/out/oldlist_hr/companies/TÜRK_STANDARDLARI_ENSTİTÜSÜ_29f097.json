@@ -1,0 +1,535 @@
+{
+ "name": "TÜRK STANDARDLARI ENSTİTÜSÜ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T10:22:07.180653+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "TÜRK STANDARDLARI ENSTİTÜSÜ TURKISH STANDARDS ... — TÜRK STANDARDLARI ENSTİTÜSÜ TURKISH STANDARDS ... Gültekin Pres Döküm Su Armatürleri PDF https://gtn.com.tr > dokumanlar",
+    "url": "https://gtn.com.tr/dokumanlar/16a06b64b90528.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "TÜRK STANDARDLARI ENSTİTÜSÜ İthalat Merkezi Başkanlığı — TÜRK STANDARDLARI ENSTİTÜSÜ İthalat Merkezi Başkanlığı İstanbul Anadolu Yakası Organize Sanayi Bölgesi PDF https://www.iayosb.com > uploads > 2026/08 > TSE",
+    "url": "https://www.iayosb.com/wp-content/uploads/2026/08/TSE.pdf",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.iso.org/member/2168.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tse.org.tr/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://www.egolf.global/member-profiles/tse-turk-standardlari-enstitusu-258.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iso.org/member/2168.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tse.org.tr/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://gtn.com.tr/dokumanlar/16a06b64b90528.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.iso.org/ru/member/2168.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iso.org/member/2168.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tse.org.tr/",
+    "status": "network_error:ConnectTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/tsekurumsal",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.egolf.global/member-profiles/tse-turk-standardlari-enstitusu-258.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factbird.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webthesis.biblio.polito.it/21650/1/tesi.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://business.bt.com/insights/case-studies/manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oecd.org/en/publications/financing-smes-and-entrepreneurs-2026_bb7fc5c4-en/turkiye_911fc51e-en.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pivot.proquest.com/funding_opps/631ee108-2fb1-4452-9873-c1ba83cf049b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://theforum.erf.org.eg/2019/02/05/ownership-structure-multinationals-productivity-evidence-turkey/",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ",
+   "results": [
+    "https://www.tse.org.tr/",
+    "https://www.turkiye.gov.tr/turk-standardlari-enstitusu",
+    "https://www.iso.org/member/2168.html",
+    "https://x.com/TSEKurumsal",
+    "https://tr.wikipedia.org/wiki/T%C3%BCrk_Standardlar%C4%B1_Enstit%C3%BCs%C3%BC",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü",
+    "http://www.tse.org.tr/",
+    "https://www.sayistay.gov.tr/reports/download/V5g6BLKgBP-turk-standardlari-enstitusu"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社TÜRK STANDARDLARI ENSTİTÜSÜ",
+   "results": [
+    "https://www.iso.org/member/2168.html",
+    "https://www.tse.org.tr/",
+    "https://www.egolf.global/member-profiles/tse-turk-standardlari-enstitusu-258.html",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.facebook.com/TSEKurumsal/",
+    "https://x.com/TSEKurumsal",
+    "https://www.turkiye.gov.tr/turk-standardlari-enstitusu",
+    "https://rocketreach.co/turk-standardlari-enstitusu-profile_b5cabb2ef42e0bd5",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ 株式会社",
+   "results": [
+    "https://www.iso.org/member/2168.html",
+    "https://www.tse.org.tr/",
+    "https://www.egolf.global/member-profiles/tse-turk-standardlari-enstitusu-258.html",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.facebook.com/TSEKurumsal/",
+    "https://oaib.org.tr/haber-detay/turk-standardlari-enstitusu-tse-uzmanlari-ile-dis-ticarette-genel-ve-ulke-bazinda-tse-uygulamalari",
+    "https://tbloc.com.tr/public/dokuman/1790865317.pdf",
+    "https://www.turkiye.gov.tr/turk-standardlari-enstitusu",
+    "http://www.tse.org.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "ＴÜＲＫ　ＳＴＡＮＤＡＲＤＬＡＲＩ　ＥＮＳＴİＴÜＳÜ",
+   "results": [
+    "https://www.tse.org.tr/",
+    "https://www.turkiye.gov.tr/turk-standardlari-enstitusu",
+    "https://www.iso.org/member/2168.html",
+    "https://x.com/TSEKurumsal",
+    "https://tr.wikipedia.org/wiki/T%C3%BCrk_Standardlar%C4%B1_Enstit%C3%BCs%C3%BC",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü",
+    "http://www.tse.org.tr/",
+    "https://www.iso.org/organization/2168.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "TÜRKSTANDARDLARIENSTİTÜSÜ",
+   "results": [
+    "https://pinarsan.com.tr/doc/TS%20EN%2061386-21%20R%C4%B0J%C4%B0T%20BORU-2022-TR.PDF",
+    "https://www.iso.org/member/2168.html",
+    "https://smiic.org/en/member/7",
+    "https://www.tse.org.tr/",
+    "https://managementsystems.world/institution/turkish-standards-institution-tse",
+    "https://www.facebook.com/TSEKurumsal/about/",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://www.lisungroup.com/standards/tse-turkish-standards-institution/?srsltid=AY6E961iz-5hHgLscBfAwSwmRPqj1AL2Id4nlvIANR4prxlotSTgq5y_",
+    "https://yenaengineering.nl/turkish-standards-institution-tse/",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ Japan",
+   "results": [
+    "https://www.iso.org/member/2168.html",
+    "https://www.tse.org.tr/",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.egolf.global/member-profiles/tse-turk-standardlari-enstitusu-258.html",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://x.com/TSEKurumsal",
+    "https://www.lisungroup.com/standards/tse-turkish-standards-institution.html?srsltid=AY6E961LzbuSsrHefA9xBNhlSV4woUo1OmZF9VtEqZuQKfiZRcGa526O",
+    "https://www.youtube.com/watch?v=0jcSpJ1O0AY",
+    "https://www.facebook.com/TSEKurumsal/",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ 日本",
+   "results": [
+    "https://www.iso.org/member/2168.html",
+    "https://www.tse.org.tr/",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.facebook.com/TSEKurumsal/",
+    "https://www.butkon.com/files/tse-butkon---tr---2025.pdf",
+    "https://www.iso.org/ru/member/2168.html",
+    "https://www.turkiye.gov.tr/turk-standardlari-enstitusu",
+    "https://www.peri.com.tr/dam/jcr:4e315ed0-00a4-4fba-9686-bd9684be1d55/ts-en-1263-1-g%C3%BCvenlik-a%C4%9Flar%C4%B1.pdf",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ K.K.",
+   "results": [
+    "https://www.tse.org.tr/",
+    "https://x.com/TSEKurumsal",
+    "https://www.iso.org/member/2168.html",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.turkiye.gov.tr/turk-standardlari-enstitusu",
+    "https://tr.wikipedia.org/wiki/T%C3%BCrk_Standardlar%C4%B1_Enstit%C3%BCs%C3%BC",
+    "https://www.kmtso.org.tr/uploads/static/33/tse.html",
+    "https://kalite.omu.edu.tr/turk-standartlari-enstitusu-tse/",
+    "http://www.sp.gov.tr/upload/xSPRapor/files/CHsQa+TSE_2020_YILI_IDARE_FAALIYET_RAPORU.pdf",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ 日本 導入",
+   "results": [
+    "https://www.iso.org/member/2168.html",
+    "https://www.tse.org.tr/",
+    "https://www.egolf.global/member-profiles/tse-turk-standardlari-enstitusu-258.html",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.izocam.com.tr/pdffiles/certificatepdf/TS%20EN%2013162%20-%20TY%20TSE%20CertificateTS%20EN%2013162%20-%20TY%20TSE%20Certificate638.pdf",
+    "https://www.butkon.com/files/tse-butkon---tr---2025.pdf",
+    "https://ytong.com.tr/dosyalar/user/Lento%20%20TS%20Uygunluk%20Belgesi-Dilovas%C4%B1.pdf",
+    "https://www.toscelik.com.tr/uploads/file/0e6fc61c88869076014d6d4f32756172-1790235520042.pdf",
+    "http://www.tse.org.tr/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.iso.org/member/2168.html",
+    "https://www.tse.org.tr/",
+    "https://gtn.com.tr/dokumanlar/16a06b64b90528.pdf",
+    "https://www.iso.org/ru/member/2168.html",
+    "https://www.iayosb.com/wp-content/uploads/2026/08/TSE.pdf",
+    "https://doxa.com.tr/media/ncpp1ix2/ts-en-527-1.pdf",
+    "http://www.sp.gov.tr/upload/xSPRapor/files/Dun6u+02042018171505-1.pdf",
+    "https://www.tseglobal.com.tr/about-us?lg=en",
+    "https://www.emci.com.tr/media/file/dokuman/turk-standartlari-enstitusu-1744196972.pdf",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ Japan",
+   "results": [
+    "https://www.iso.org/member/2168.html",
+    "https://www.tse.org.tr/",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.egolf.global/member-profiles/tse-turk-standardlari-enstitusu-258.html",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://x.com/TSEKurumsal",
+    "https://www.lisungroup.com/standards/tse-turkish-standards-institution.html?srsltid=AY6E962nEZBHuN7PQju7l2yx9JNvJCc8LoyOnx-pYeU-RSs-n_0ojnq_",
+    "https://www.facebook.com/TSEKurumsal/",
+    "https://www.youtube.com/watch?v=0jcSpJ1O0AY",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ manufacturing customer case study",
+   "results": [
+    "https://www.factbird.com/resources/case-studies",
+    "https://webthesis.biblio.polito.it/21650/1/tesi.pdf",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://business.bt.com/insights/case-studies/manufacturing/",
+    "https://www.alisqi.com/en/resources/cases",
+    "https://ketiv.com/customer-stories/",
+    "https://cadtalk.com/cadtalk-case-studies-for-manufacturers/",
+    "https://www.tuvsud.com/en-gb/resource-centre/case-studies",
+    "https://cdn.ymaws.com/www.businessarchitectureguild.org/resource/resmgr/case_studies/manufacturing_company_case_s.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ white label OR reseller OR partner program",
+   "results": [
+    "https://webinone.com/reseller-program",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.youtube.com/watch?v=AMYjabw_oEA",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://www.tse.org.tr/",
+    "https://sales-label.com/tr/blog/white-label-reseller",
+    "https://wappblaster.com/partner/whitelabel-reseller-program/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ founded funding employees revenue",
+   "results": [
+    "https://www.oecd.org/en/publications/financing-smes-and-entrepreneurs-2026_bb7fc5c4-en/turkiye_911fc51e-en.html",
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://pivot.proquest.com/funding_opps/631ee108-2fb1-4452-9873-c1ba83cf049b",
+    "https://theforum.erf.org.eg/2019/02/05/ownership-structure-multinationals-productivity-evidence-turkey/",
+    "https://www.tse.org.tr/",
+    "https://www.govinfo.gov/content/pkg/GOVPUB-C13-ce2f71ea9d187e374e440c45a6243de0/pdf/GOVPUB-C13-ce2f71ea9d187e374e440c45a6243de0.pdf",
+    "https://datahub.itu.int/data/?i=12047&e=TUR",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://startinturkiye.gov.tr/funds/technology-and-innovation-fund",
+    "https://fr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com TÜRK STANDARDLARI ENSTİTÜSÜ",
+   "results": [
+    "https://note.com/lopra_lab/n/n503cd6cf1561",
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/fab_kanano",
+    "https://note.com/worldpeace2024",
+    "https://note.com/tag/イラン情勢",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com TÜRK STANDARDLARI ENSTİTÜSÜ",
+   "results": [
+    "https://x.com/TSEKurumsal",
+    "https://x.com/TSEKurumsal/all",
+    "https://x.com/TSEKurumsal/status/2073011721816379466",
+    "https://x.com/denizliso/status/2094715497329676553",
+    "https://x.com/TSEKurumsal/status/2127805879797813286",
+    "https://x.com/adanaticodasi/status/2127772061535817773",
+    "https://x.com/TC_Balikesir/status/2100520829473742893",
+    "https://x.com/m_samisahin",
+    "https://x.com/MehmetGenc2727",
+    "https://x.com/kariyerhaberler/status/2086213116812304593"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com TÜRK STANDARDLARI ENSTİTÜSÜ",
+   "results": [
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://tr.linkedin.com/in/türk-standartları-enstitüsü-bb8427205",
+    "https://www.linkedin.com/in/enes-karaman-55b87930b",
+    "https://www.linkedin.com/company/tse-sojuztest-metroloji-ve-kalibrasyon-merkezi",
+    "https://tr.linkedin.com/in/türk-standartları-enstitüsü-bb8427205/en",
+    "https://tr.linkedin.com/in/isa-enes-yilmaz-a72733177",
+    "https://tr.linkedin.com/in/hakan-ozan-b57615135"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TÜRK STANDARDLARI ENSTİTÜSÜ",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ note 社長",
+   "results": [
+    "https://en.wikipedia.org/wiki/Turkish_Standards_Institution",
+    "https://tr.wikipedia.org/wiki/Türk_Standardları_Enstitüsü",
+    "http://www.tse.org.tr/",
+    "https://tr.linkedin.com/in/hakan-ozan-b57615135",
+    "https://tr.linkedin.com/company/tsekurumsal",
+    "https://www.signalhire.com/companies/turk-standardlari-enstitusu/employees",
+    "https://www.facebook.com/TSEKurumsal/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TÜRK STANDARDLARI ENSTİTÜSÜ X 投稿",
+   "results": [
+    "https://www.turkiye.gov.tr/turk-standardlari-enstitusu",
+    "https://www.instagram.com/tsekurumsal/",
+    "http://www.tse.org.tr/",
+    "https://basvuruportal.tse.org.tr/Genel/StandartUcretSorgula.aspx",
+    "https://basvuruportal.tse.org.tr/YetkiliKisi/Giris.aspx",
+    "http://ikbsdis.tse.org.tr/",
+    "https://yetki.tse.org.tr/Login.aspx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

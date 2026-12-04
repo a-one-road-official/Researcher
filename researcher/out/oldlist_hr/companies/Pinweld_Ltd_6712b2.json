@@ -1,0 +1,535 @@
+{
+ "name": "Pinweld Ltd",
+ "aliases": [],
+ "context": "旧営業リスト｜JOINING_WELDING｜未接触",
+ "researched_at": "2026-12-04T10:06:44.131154+00:00",
+ "official_url": "https://www.pinweld.co.uk/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Breakthrough development and now the ultimate refinement supported by Innovate UK to get AI (Artificial Intelligence) and Machine Learning integral within the process. Pinweld is on schedule to deliver one of the most advanced plastic welding methods ever and a world first for automated manufacturing.",
+    "url": "https://www.pinweld.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Notable about Pinweld, is that the energy used is significantly lower than all other plastic welding methods as the heat is localised in just the welding pin and together with the dynamic forces generated within the process, this promotes a stronger and more ductile weld.",
+    "url": "https://www.pinweld.co.uk/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With the latest industry statistics (Plastikmedia 2024) manufacturers in the plastics industry say that expenditure on energy accounts for over 20% of their costs. Consequently, seeking out ways to reduce costs and mitigate the impact of ever rising costs, places an added focus on adopting a new way of working using advanced processes like Pinweld to manufacture parts.",
+    "url": "https://www.pinweld.co.uk/manufacturing",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Breakthrough development and now the ultimate refinement supported by Innovate UK to get AI (Artificial Intelligence) and Machine Learning integral within the process. Pinweld is on schedule to deliver one of the most advanced plastic welding methods ever and a world first for automated manufacturing.",
+    "url": "https://www.pinweld.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "As a direct result of the advancements made during the current Government supported grant, Pinweld are entering a new funding phase and talking with potential collaborators and investors to further commercialise a range of manufacturing and licensing opportunities, both in the UK and abroad.",
+    "url": "https://www.pinweld.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Everything Pinweld does is focused on developing this welding technology – all with the eventual goal of contributing to less waste, lower emissions and increased circularity with the use and reuse of plastics enabling manufacturers to move away from traditional unsustainable material usage and its high energy consumption.",
+    "url": "https://www.pinweld.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Porte Marsh Industrial Estate",
+    "url": "https://www.pinweld.co.uk/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing | Pinweld",
+    "url": "https://www.pinweld.co.uk/manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "With the latest industry statistics (Plastikmedia 2024) manufacturers in the plastics industry say that expenditure on energy accounts for over 20% of their costs. Consequently, seeking out ways to reduce costs and mitigate the impact of ever rising costs, places an added focus on adopting a new way of working using advanced processes like Pinweld to manufacture parts.",
+    "url": "https://www.pinweld.co.uk/manufacturing",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Pinweld Ltd | LinkedIn — Pinweld Ltd | LinkedIn LinkedIn https://uk.linkedin.com > pinweld-ltd",
+    "url": "https://uk.linkedin.com/company/pinweld-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Airway Medical Ltd (@airwaymedicall1) / Posts / X Apr 10, 2020 · Keven Chappell, Technical Director @pinweld_plastic: \"We look at how different manufacturing processes can ultimately benefit users. Instead of replacing whole items, why don't we make the manufacturing modular?",
+    "url": "https://x.com/airwaymedicall1",
+    "pass": 3
+   },
+   {
+    "quote": "\"#polyethylenepipes\" - Results on X | Live Posts & Updates @TWI_Ltd is working with a new Industrial Member company, Pinweld Ltd, to develop a new process for joining polyethylene pipes.Discover more: bit.ly/2S1a7Xg #Polyethylene #PolyethylenePipes #PlasticsIndustry #plastics #PlasticsEngineering",
+    "url": "https://x.com/hashtag/polyethylenepipes",
+    "pass": 3
+   },
+   {
+    "quote": "Soinspired Web Technology (@Soinspired_) / Posts / X May 3, 2013 · @SimonWa98403837 @W_G_S @pinweld_plastic @AS_Consultancy @turnerstephen @PSPGroupCo @TrainingBAM @EmbroideryUKLTD @FAC_LTD @EFA_Training @renew_flooring @townsendprinter @PriorityIT @lettsey666 @SafewellOHS @Cre8tiveint @kennetsign",
+    "url": "https://x.com/Soinspired_",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Pinweld Ltd | LinkedIn Pinweld Ltd | LinkedIn LinkedIn https://uk.linkedin.com > pinweld-ltd",
+    "url": "https://uk.linkedin.com/company/pinweld-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "Stephen Perris - Commercial Director at Pinweld Ltd | LinkedIn Stephen Perris - Commercial Director at Pinweld Ltd | LinkedIn LinkedIn https://uk.linkedin.com > stephen-per...",
+    "url": "https://uk.linkedin.com/in/stephen-perris-04172211",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pinweld Ltd | Calne - Facebook Pinweld Ltd | Calne - Facebook Facebook https://www.facebook.com > ... > Commercial & Industrial",
+    "url": "https://www.facebook.com/Pinweld/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.pinweld.co.uk/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pinweld.co.uk/manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pinweld.co.uk/media/65e27d133147ed750961e8c5963e7d53/lady-with-clipboard.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.pinweld.co.uk/media/9d3c0b6805b5c234e48dc537966ca42f/robot-arm.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.pinweld.co.uk/app/assets/imgs/cover-image-manufacturing.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.pitneybowes.com/content/dam/pitneybowes/Japan/jp/Case%20Studies/junpukai.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.weilli.com/case-20230531.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.intra-mart.jp/topics/006554.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pinewood.ai/ja/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dumbbell.info/agents/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://portablewinch.jp/portablewinch-importer-rights.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kikukawa.co.jp/company/office/overseas-office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.winckler.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://uk.linkedin.com/company/pinweld-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=WHUPIDBOvxc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://weld-jp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.paperlessparts.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963JVMqrpVT0OeKxlUCY3mIStGKPzxbLDWPWk0tBzrWO0gcIb6JO",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.guidewheel.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Weld",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://equityzen.com/company/pinwheel7871/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://bullfincher.io/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fnex.com/rippling-stock/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/airwaymedicall1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/polyethylenepipes",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Soinspired_",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/pinweld-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/in/stephen-perris-04172211",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Pinweld/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/pinweld-ltd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Pinweld/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pinweld Ltd 日本 導入",
+   "results": [
+    "https://www.pitneybowes.com/content/dam/pitneybowes/Japan/jp/Case%20Studies/junpukai.pdf",
+    "https://www.weilli.com/case-20230531.html",
+    "https://www.intra-mart.jp/topics/006554.html",
+    "https://pinewood.ai/ja/",
+    "https://www.youtube.com/watch?v=4yVz15tR150",
+    "https://picocela.com/news/case-study/",
+    "https://www.binzel-abicor.com/JP/jpn/products/robotic-systems/spool-welding-robot-swr/",
+    "https://www.itohdenki.co.jp/news/notice-14123/",
+    "https://powderkegtech.com/ja/support-case-studies/",
+    "https://www.pinweld.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pinweld Ltd 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dumbbell.info/agents/",
+    "https://portablewinch.jp/portablewinch-importer-rights.html",
+    "https://www.kikukawa.co.jp/company/office/overseas-office/",
+    "https://www.winckler.co.jp/",
+    "https://www.yolo-japan.com/ja/work/company/5431",
+    "https://next.gaishishukatsu.com/companies/2878",
+    "https://member.nichibenren.or.jp/general_search/corporate/770",
+    "https://compalyze.co.jp/company-report/8040001014715",
+    "https://pwb.co.jp/en/solution_/",
+    "https://www.pinweld.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pinweld Ltd Japan",
+   "results": [
+    "https://www.pinweld.co.uk/",
+    "https://uk.linkedin.com/company/pinweld-ltd",
+    "https://www.youtube.com/watch?v=WHUPIDBOvxc",
+    "https://weld-jp.com/",
+    "https://www.tokyoweld.com/en/",
+    "https://www.weld.nipponsteel.com/en/",
+    "https://uk.linkedin.com/in/stephen-perris-04172211",
+    "https://weldsupplyco.com/",
+    "https://www.nihonwel.co.jp/en/",
+    "https://www.pinweld.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pinweld Ltd manufacturing customer case study",
+   "results": [
+    "https://www.paperlessparts.com/case-studies/",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E963JVMqrpVT0OeKxlUCY3mIStGKPzxbLDWPWk0tBzrWO0gcIb6JO",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://www.guidewheel.com/case-studies",
+    "https://www.twi-global.com/innovation-network/media-and-events/case-studies/pinweld-novel-plastic-and-composite-parts-joining-technology",
+    "https://www.athenaswc.com/case-studies/",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.impinj.com/library/customer-stories",
+    "https://ebindustries.com/case-studies/",
+    "https://pinweld.com/manufacturing"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Pinweld Ltd white label OR reseller OR partner program",
+   "results": [
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://wishpond.com/latest-press-release/wishpond-launches-new-white-label-reseller-program-for-salescloser-ai-empowering-businesses-with-ai-powered-sales-solutions/",
+    "https://webinone.com/reseller-program",
+    "https://www.mastercard.com/us/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.youtube.com/watch?v=K5irRmNExp4",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/white-label-software-to-resell/",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://simvoly.com/website-reseller",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pinweld Ltd founded funding employees revenue",
+   "results": [
+    "https://growjo.com/company/Weld",
+    "https://equityzen.com/company/pinwheel7871/",
+    "https://bullfincher.io/",
+    "https://fnex.com/rippling-stock/",
+    "https://getlatka.com/companies/pindrop.com",
+    "https://www.pinwheelapi.com/resources/news/series-b",
+    "https://www.insidedesk.com/press/insidedesk-secures-12-6-million-growth-financing-led-by-pender-ventures-to-accelerate-ai-powered-dental-revenue-cycle-management",
+    "https://www.pendo.io/news/pendo-raises-150-million-to-help-companies-deliver-software-that-meets-rising-user-expectations/",
+    "https://www.alleywatch.com/2022/01/pinwheel-company-payroll-connectivity-data-income-api-platform-financial-fintech-open-banking-kurtis-lin/",
+    "https://prospeo.io/c/pinweld-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Pinweld Ltd",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/tag/工藤公康",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/seigo77",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/ipusiro/n/nc92ad555b463",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Pinweld Ltd",
+   "results": [
+    "https://x.com/",
+    "https://x.com/airwaymedicall1",
+    "https://x.com/hashtag/polyethylenepipes",
+    "https://x.com/Soinspired_",
+    "https://x.com/adcutech",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/Didiss_15/status/2105919191639380435"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Pinweld Ltd",
+   "results": [
+    "https://uk.linkedin.com/company/pinweld-ltd",
+    "https://uk.linkedin.com/in/stephen-perris-04172211",
+    "https://www.linkedin.com/posts/stephen-perris-04172211_introducing-pinweld-automated-multi-axis-activity-7188247307023187969-ApjA",
+    "https://uk.linkedin.com/in/pete-eden-1357a4129",
+    "https://www.linkedin.com/pub/dir/Steve/Perris",
+    "https://www.linkedin.com/pub/dir/+/Simcott",
+    "https://www.linkedin.com/company/pin",
+    "https://uk.linkedin.com/in/stephen-maddern-15020227",
+    "https://uk.linkedin.com/in/holly-perris"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:facebook.com Pinweld Ltd",
+   "results": [
+    "https://www.facebook.com/Pinweld/",
+    "https://www.facebook.com/groups/1494427604106723/posts/4045401192342672/",
+    "https://www.facebook.com/GasketMan11/posts/greene-tweed-launches-wr-650-a-composite-with-superior-dry-run-traits-greene-twe/646582942760064/",
+    "https://www.facebook.com/JDIFirearms/posts/san-swissarms-sg551-sig551-short-barrel-with-pinweld-extension-to-take-to-16-bar/2286246881400077/",
+    "https://www.facebook.com/groups/2397660713872016/posts/3303037746667637/",
+    "https://www.facebook.com/saints.engine/posts/crankshaft-pin-weld-its-been-my-experience-that-it-is-unnecessary-to-weld-comple/1885766144898595/",
+    "https://www.facebook.com/BrianStocksOregon/posts/finally-got-around-to-doing-one-of-these-can-either-be-pistol-config-pinweld-rif/2119121771940159/",
+    "https://www.facebook.com/groups/191684058259421/posts/1646427716118374/",
+    "https://www.facebook.com/groups/1463006190824162/posts/1895445020913608/",
+    "https://www.facebook.com/Pinweld/photos/121447069792163/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Pinweld Ltd note 社長",
+   "results": [
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/pineal",
+    "https://x.com/sadaaki",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://diamond.jp/articles/-/388572",
+    "https://note.com/project_holdings",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://ja.wikipedia.org/wiki/加藤貞顕"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Pinweld Ltd X 投稿",
+   "results": [
+    "https://uk.linkedin.com/company/pinweld-ltd",
+    "https://www.pinweld.co.uk/",
+    "https://www.facebook.com/Pinweld/",
+    "https://www.youtube.com/watch?v=WHUPIDBOvxc",
+    "https://www.pinweld.com/about",
+    "https://x.com/_Pinlin",
+    "https://www.pintxflaw.com/?page_id=66",
+    "https://www.threads.com/@pinxpwd.x",
+    "https://pundix.com/",
+    "https://www.pinweld.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式4頁／PDF・画像1件／外部31頁・検索12回）"
+ }
+}

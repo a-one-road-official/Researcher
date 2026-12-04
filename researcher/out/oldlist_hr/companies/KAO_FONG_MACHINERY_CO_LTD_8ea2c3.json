@@ -1,0 +1,539 @@
+{
+ "name": "KAO FONG MACHINERY CO, LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T09:40:34.345439+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.kafocn.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kafo.com.tw/en/About",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=16",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kafocn.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kafo.com.tw/en/About",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jimtof.org/2016/search/jp/ExhibitorDetails?b=E7006",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kafocn.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kafo.com.tw/en/About",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=W2b1J2dqkjw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kafo.com.tw/en/About",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kafocn.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E9635OvIqjwEzESRa53hy8HAtC30GJSqi5gRQdaKxZkSXKX9_fSwN",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.kafocn.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kafo.com.tw/en/About",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.scribd.com/document/158696056/Kafo-Oper-Manual-3-12",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.perplexity.ai/finance/4510.TWO?comparing=4510.TWO,6101.T,6104.T,1528.TW,4526.TW,1583.TW",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://finance.yahoo.com/quote/4510.TWO/",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kafo.com.tw/en/About",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "KAO FONG MACHINERY CO, LTD",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.youtube.com/watch?v=W2b1J2dqkjw",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.timtos.com.tw/en/exhibitor/5A055839D1314C8BB407CD33C69A8AE77E2C60E7F2CA960E/info.html",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=9",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=16",
+    "https://www.findcompany.com.tw/en/KAO+FONG+MACHINERY+CO.,+LTD.",
+    "https://stockanalysis.com/quote/tpex/4510/company/",
+    "https://www.findcompany.com.tw/en/高鋒工業股份有限公司"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "株式会社KAO FONG MACHINERY CO, LTD",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.mtb2b.tw/en/exhibitors/1963/catalog",
+    "https://jp.investing.com/equities/kao-fong-machinery-co-ltd",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3713",
+    "https://www.digrin.com/stocks/detail/4510.TWO/",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=21",
+    "https://www.kafo.com.tw/en/contact",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=16"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD 株式会社",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.mtb2b.tw/en/exhibitors/1963/catalog",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://jp.investing.com/equities/kao-fong-machinery-co-ltd",
+    "https://www.ezb2b.com/eng/cpi1249",
+    "https://www.kaoming.com/",
+    "https://www.buffalo-machinery.com/",
+    "https://www.tdt-machinetools.co.uk/brand/kafo/",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=16"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＫＡＯ　ＦＯＮＧ　ＭＡＣＨＩＮＥＲＹ　ＣＯ，　ＬＴＤ",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.youtube.com/watch?v=W2b1J2dqkjw",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.timtos.com.tw/en/exhibitor/5A055839D1314C8BB407CD33C69A8AE77E2C60E7F2CA960E/info.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 5
+  },
+  {
+   "query": "KAOFONGMACHINERYCO,LTD",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.canadianmetalworking.com/directory/showroom/kao-fong-machinery-co-ltd",
+    "https://nz.finance.yahoo.com/quote/4510.TWO/profile/",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.mtb2b.tw/en/exhibitors/1963/catalog",
+    "https://www.ge-fong.com/",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=10096",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.fleetlift.com.tw/en/about/",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=9"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD Japan",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=16",
+    "https://www.tdt-machinetools.co.uk/brand/kafo/",
+    "https://www.ezb2b.com/eng/cpi1249",
+    "https://www.kaoming.com/",
+    "https://www.youtube.com/watch?v=LxA25TekguU",
+    "https://www.lathes.co.uk/kao-fong/",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD 日本",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.mtb2b.tw/en/exhibitors/1963/catalog",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://jp.investing.com/equities/kao-fong-machinery-co-ltd",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=21",
+    "https://www.ezb2b.com/eng/cpi1249",
+    "https://www.kafo.com.tw/en/contact",
+    "https://jp.tradingview.com/symbols/TPEX-4510/",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=16"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD K.K.",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.mtb2b.tw/en/exhibitors/1963/catalog",
+    "https://www.tdt-machinetools.co.uk/wp-content/uploads/2015/04/march-to-the-top-of-technology.pdf",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3713",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=21",
+    "https://www.youtube.com/watch?v=LxA25TekguU",
+    "https://www.kafo.com.tw/en/contact",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=16"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD 日本 導入",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=16",
+    "https://www.jimtof.org/2016/search/jp/ExhibitorDetails?b=E7006",
+    "https://www.kafo.com.tw/en",
+    "https://www.taiwanexcellence.org/jp/product/110100",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=15",
+    "https://kr.investing.com/equities/kao-fong-machinery-co-ltd-company-profile",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=15"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.jimtof.org/2016/search/jp/ExhibitorDetails?b=E7006",
+    "https://www.kaoming.com/",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=15",
+    "https://www.kafo.com.tw/en/contact",
+    "https://www.jp.usedmachinery.bz/manufacturers/list/11756",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=16",
+    "https://www.emis.com/php/company-profile/TW/Kao_Fong_Machinery_Co_Ltd__高锋工业股份有限公司___高锋工业股份有限公司__Kao_Fong_Machinery_Co_Ltd___en_2644529.html"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 21
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD Japan",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.youtube.com/watch?v=W2b1J2dqkjw",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.canadianmetalworking.com/directory/showroom/kao-fong-machinery-co-ltd",
+    "https://www.crunchbase.com/organization/kao-fong-machinery-co-ltd",
+    "https://www.timtos.com.tw/en/exhibitor/5A055839D1314C8BB407CD33C69A8AE77E2C60E7F2CA960E/info.html",
+    "https://www.mtb2b.tw/en/exhibitors/1963/catalog",
+    "https://www.tdt-machinetools.co.uk/brand/kafo/",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD manufacturing customer case study",
+   "results": [
+    "https://www.kafo.com.tw/en/About",
+    "http://www.kafocn.com/en/",
+    "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E9635OvIqjwEzESRa53hy8HAtC30GJSqi5gRQdaKxZkSXKX9_fSwN",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.tdt-machinetools.co.uk/wp-content/uploads/2015/04/march-to-the-top-of-technology.pdf",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.practicalmachinist.com/forum/threads/kao-fong-1987-milling-machine-help.379790/",
+    "https://www.okuma.com/knowledge-center/case-studies",
+    "https://www.emis.com/php/company-profile/TW/Kao_Fong_Machinery_Co_Ltd__%E9%AB%98%E9%94%8B%E5%B7%A5%E4%B8%9A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E9%AB%98%E9%94%8B%E5%B7%A5%E4%B8%9A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Kao_Fong_Machinery_Co_Ltd___en_2644529.html",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=16"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD white label OR reseller OR partner program",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.scribd.com/document/158696056/Kafo-Oper-Manual-3-12",
+    "https://www.buffalo-machinery.com/",
+    "https://www.mtb2b.tw/en/search?search_type=company&category=23",
+    "https://www.tmts.tw/en/product/1323",
+    "http://www.kafocn.com/en/index.php?m=content&c=index&a=lists&catid=16",
+    "https://www.machinecenter.com.tw/Pd_Show.asp?PidNo=200603220006",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD founded funding employees revenue",
+   "results": [
+    "https://www.perplexity.ai/finance/4510.TWO?comparing=4510.TWO,6101.T,6104.T,1528.TW,4526.TW,1583.TW",
+    "https://finance.yahoo.com/quote/4510.TWO/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "http://www.kafocn.com/en/",
+    "https://www.emis.com/php/company-profile/TW/Kao_Fong_Machinery_Co_Ltd__%E9%AB%98%E9%94%8B%E5%B7%A5%E4%B8%9A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8___%E9%AB%98%E9%94%8B%E5%B7%A5%E4%B8%9A%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8__Kao_Fong_Machinery_Co_Ltd___en_2644529.html",
+    "https://www.taiwantrade.com/suppliers/detail.html?companyid=3713",
+    "https://www.tdt-machinetools.co.uk/brand/kafo/",
+    "https://mfgtechupdate.com/kafo-selects-fatty-tuna-india-as-their-channel-partner-for-west-south-india/",
+    "https://stockanalysis.com/quote/tpex/4510/financials/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com KAO FONG MACHINERY CO, LTD",
+   "results": [
+    "https://note.com/hashtag/ギャンブル依存症",
+    "https://note.com/tag/クレイフェイス",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/dashboard",
+    "https://note.com/tag/ポケカ",
+    "https://note.com/unmetempathy0111/n/nc00e8abad42a",
+    "https://note.com/chikama_teppei/n/nd5b65fb5e514"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com KAO FONG MACHINERY CO, LTD",
+   "results": [
+    "https://x.com/FongKee168",
+    "https://x.com/KaoMingMachiner",
+    "https://jf.x.com/images/media-preview/2125534072269427022",
+    "https://x.com/taifonghk",
+    "https://x.com/KumFong",
+    "https://x.com/Kaoacademy",
+    "https://x.com/kao_826826"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com KAO FONG MACHINERY CO, LTD",
+   "results": [
+    "https://tw.linkedin.com/in/i-yin-chen-621022161",
+    "https://tw.linkedin.com/in/johnstone-chen-03a921369",
+    "https://www.linkedin.com/company/promoil",
+    "https://tw.linkedin.com/company/axile-machine",
+    "https://in.linkedin.com/in/mayank-chhabra-06783779",
+    "https://cn.linkedin.com/in/jackson-lee-7b15042ba",
+    "https://tw.linkedin.com/in/jing-yi-pan-a643a5220",
+    "https://www.linkedin.com/pub/dir/Wen-chi/Huang",
+    "https://www.linkedin.com/pub/dir/Chia-jung/Wu",
+    "https://tw.linkedin.com/in/vivi-chien-8119b8165"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com KAO FONG MACHINERY CO, LTD",
+   "results": [
+    "https://www.facebook.com/photo.php?fbid=2456710174571706&set=a.766617688039820&type=3",
+    "https://www.facebook.com/AxileMachining/",
+    "https://www.facebook.com/AxileMachining/posts/%E9%AB%98%E9%8B%92-%E9%81%94%E4%BD%9B%E7%BE%85%E5%BC%B7%E6%94%BB%E9%AB%98%E9%9A%8E%E4%BA%94%E8%BB%B8%E6%96%B0%E5%B8%83%E5%B1%80%E5%8F%B0%E7%81%A3%E5%B7%A5%E5%85%B7%E6%A9%9F%E7%94%A2%E6%A5%AD%E6%AD%A3%E8%BF%8E%E4%BE%86%E6%96%B0%E7%9A%84%E9%97%9C%E9%8D%B5%E8%BD%89%E6%8A%98%E9%AB%98%E9%8B%92%E5%B7%A5%E6%A5%AD%E4%BB%8A%E5%B9%B4-5-%E6%9C%88%E5%85%A5%E4%B8%BB%E9%81%94%E4%BD%9B%E7%BE%85%E5%BE%8C%E9%A6%96%E5%BA%A6%E5%9C%A8%E4%B8%AD%E7%A7%91%E5%BB%A0%E8%88%89%E8%BE%A6%E7%B2%BE%E6%BA%96%E4%BA%94%E8%BB%B8%E9%A9%85%E5%8B%95%E6%9C%AA%E4%BE%86%E4%BA%94%E8%BB%B8%E6%96%B0%E7%94%A2%E5%93%81%E7%99%BC%E8%A1%A8%E6%9C%83%E6%AD%A3%E5%BC%8F%E5%AE%A3%E5%91%8A-%E9%81%94%E4%BD%9B%E7%BE%85%E5%AE%8C/1335878365220240/",
+    "https://www.facebook.com/p/ONSE-Machine-Tools-PVT-LTD-61581475144939/",
+    "https://www.facebook.com/100057334634418/posts/delivery-new-taiwan-kafo-vmc-1688-heavy-duty-cnc-machining-center-320mm-4th-axis/1025924482662030/",
+    "https://www.facebook.com/AxileMachining/posts/axile-microcut-%E9%9B%99%E5%93%81%E7%89%8C%E7%94%A2%E5%93%81%E8%AA%AA%E6%98%8E%E6%9C%832025-%E7%9A%84%E5%B7%A5%E5%85%B7%E6%A9%9F%E7%94%A2%E5%93%81%E8%AA%AA%E6%98%8E%E6%9C%83%E5%8F%AF%E4%BB%A5%E4%B8%8D%E4%B8%80%E6%A8%A31212%E6%88%91%E5%80%91%E8%88%87-7-%E9%96%93%E5%8D%94%E5%8A%9B%E5%BB%A0%E5%95%86%E4%B8%80%E8%B5%B7%E8%88%89%E8%BE%A6-axile-microcut-%E9%9B%99%E5%93%81%E7%89%8C/1320650550076355/",
+    "https://www.facebook.com/YCMAlliance/posts/patrick-chen-general-manager-of-yeong-chin-machinery-industries-co-ltd-ycm-%E6%B0%B8%E9%80%B2%E6%A9%9F%E6%A2%B0-/634794436159326/",
+    "https://www.facebook.com/takisawacnclathe/posts/taiwan-takisawa-vtl-760-vertical-lathe-in-jimtos-2024/964401025720481/",
+    "https://www.facebook.com/groups/2358404160882226/posts/29137697269192885/",
+    "https://www.facebook.com/p/KAFO-kao-fong-machinery-co-LTD-100068310034502/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD note 社長",
+   "results": [
+    "https://www.scribd.com/document/158696056/Kafo-Oper-Manual-3-12",
+    "https://www.kao.com/global/en/corporate/outline/officers/",
+    "https://www.mmindia.co.in/article/2765/going-beyond-traditional-machine-tools",
+    "https://tw.linkedin.com/company/axile-machine",
+    "https://www.eternal-group.com/EN/Docs/Upload/WC2026061100008/2025%20Annual%20Report.pdf",
+    "https://note.com/alphadrive_diary/m/m96a77a00636b",
+    "https://www.duro.co.th/Form56/upload_Form%2056-1%20Annual%20Report%202024%20(Final%2026.3.25).pdf",
+    "https://note.com/khanh_heya/n/n4d7b6b45fe6b",
+    "https://www.bloomberg.com/profile/person/16302128",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=16"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "KAO FONG MACHINERY CO, LTD X 投稿",
+   "results": [
+    "http://www.kafocn.com/en/",
+    "https://www.kafo.com.tw/en/About",
+    "https://www.mtb2b.tw/en/exhibitors/1963/catalog",
+    "https://www.taiwanpavilion-twmt.tw/company/103/kao-fong-machinery-co-ltd",
+    "https://www.perplexity.ai/finance/4510.TWO?comparing=4510.TWO,6101.T,6104.T,1528.TW,4526.TW,1583.TW",
+    "https://www.scribd.com/document/158696056/Kafo-Oper-Manual-3-12",
+    "https://www.ezb2b.com/eng/cnd558",
+    "https://www.digrin.com/stocks/detail/4510.TWO/",
+    "https://www.info-clipper.com/en/company/china/kao-fong-machinery-co-ltd.cnd91ezdc.html",
+    "http://www.kafocn.com/en/index.php?a=lists&catid=9"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

@@ -1,0 +1,1309 @@
+{
+ "name": "RENISHAW K.K.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T10:03:18.352144+00:00",
+ "official_url": "https://www.renishaw.com/",
+ "identified_by": "search:yahoo_jp:RENISHAW",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Precision engineering solutions | Renishaw",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Global leaders in precision metrology, additive manufacturing and position measurement",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering intelligent measurement and manufacturing solutions that power world‑class efficiency and scientific discovery. Our technologies help customers solve complex challenges and achieve reliable results in high-precision environments.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Founded in 1973 by Sir David McMurtry and John Deer, Renishaw has spent over 50 years engineering change. The touch-trigger probe — invented by Sir David while working on Concorde engines — revolutionised precision engineering and set the direction for decades of innovation.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Renishaw’s precision manufacturing and motion control solutions, including industry-leading probing systems, high‑performance encoders and additive manufacturing technologies.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover our products",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Renishaw technology drives precision and performance across global industries, from aerospace and automotive manufacturing to electronics, machine building, healthcare and scientific research.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how our precision technologies help customers improve performance and solve complex challenges across diverse industries and applications worldwide.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore our latest news and insights, from product and technical updates, to industry perspectives from our global experts.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Meet our experts at events worldwide to see our latest technologies in action, gain practical insight, and learn how we work with customers on complex engineering challenges.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximise your factory’s potential with Renishaw Central, a smart manufacturing data platform designed to collect and action real-time metrology data. Discover how to optimise your processes, reduce downtime, and drive end-to-end efficiency through actionable manufacturing insights.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Get expert advice, connect with local support, explore our training courses or visit our online store.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Buy Renishaw products",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our proven 3D modeler with 30 years of experience",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "The new comprehensive meshing solution based on MeshGems algorithms",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "The proven 3D application development framework",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Product Releases & News",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, is a world leading engineering and scientific technology company supplying industrial automation and process control solutions and services across a wide range of industries.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "solutions and services . Renishaw wanted to move away from an STL-centric file import process and its limitations while minimizing engineering effort.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "is an established world leader in engineering technologies, with a strong history of innovation in product development and manufacturing. Today, this history of innovation extends to the design, development and production of advanced metal",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "systems for direct manufacturing of 3D-printed metallic components.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "3D printing",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": ", it is necessary to generate the printer’s laser scan paths that fuse the powder layers to each other to additively form a part. Build preparation software is thus key to generating the high-quality part builds. To maximize build quality on its own printers and to provide its industrial customers with a simple UI in which to orient, support and set build parameters, Renishaw has developed its own",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "build preparation tool",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "QuantAM is designed specifically for Renishaw AM platforms, providing tight integration to the machine control software and the ability to accurately and rapidly review all build files prior to production.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Digitally driven additive manufacturing systems require a file preparation stage to take the original CAD geometry and format it into a machine-readable build file. The most common CAD export format is",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Regardless of the number of triangles used to describe a surface, it is still an approximation, for example, a sphere described as a collection of triangles can only approach the accuracy of a parameterized model of a sphere (and never achieve the simplicity of the description).",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "If the wrong triangle density is chosen at the time of export, it can have an impact on the resulting print quality. An end user has to have a good understanding of what the print resolution of the equipment is.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Because an STL representation is an approximation, it both limits and complicates the ability to edit the model.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "No support for product and manufacturing information (PMI).",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "A major change to the QuantAM solution was to move to the ACIS modeling kernel and away from the reliance solely on an STL representation of the model. This move to a native modeling kernel delivers significant advantages to both Renishaw and their customers.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "3D ACIS Modeler provides access to a powerful set of functions and routines that can handle these tough modeling problems of stitching, geometry simplification and gap tightening. The 3D ACIS Modeler add-on,",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": ", provides QuantAM access to robust and powerful polygonal healing capabilities on tessellated data — an important capability because STL imported data is often imperfect, obscuring the intent of the model.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "By using CGM Polyhedra and the 3D ACIS Modeler, QuantAM now benefits from precise",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "capabilities. For example, CGM Polyhedra can recognize canonic surfaces, such as planes, cylinders, cones, toroids, and spheres in an STL model, converting these structures to precise representations, and thus preserving the intent of the original model.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "As a result, the team does not have to deal with the usual issues when rolling out new code to customers. Moreover, due to the maturity and robustness of the solution set, the number of support issues is greatly reduced. Renishaw’s customers benefit from any code fixes and improvements needed by the Spatial community.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Renishaw tackled their engineering challenges with Spatial's SDKs. Download the complete case study to explore the approach, solution, and outcomes.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Kawasaki Heavy Industries needed advanced 3D modeling and visualization capabilities to enhance their offline robot programming solution and streamline manufacturing automation processes",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw has reported record revenue and a significant improvement in profitability for its financial year ended 30 June 2026, with accelerating demand from semiconductor, aerospace and defence customers helping drive growth across all three of its newly defined business segments.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Group revenue increased 14% to £815.8 million, compared with £713.0 million in FY2025, or 17.3% at constant exchange rates. Adjusted operating profit increased 36% to £152.9 million, while the adjusted operating margin rose from 15.7% to 18.7%. Statutory profit before tax increased 27% to £150.0 million.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw’s Industrial Metrology segment generated revenue of £447.4 million, an increase of 4% year on year, or 7% at constant exchange rates. Adjusted operating profit increased 2% to £76.7 million, although the operating margin declined slightly from 17.5% to 17.1%.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The strongest financial contribution came from Position Measurement, where revenue increased 26% to £260.9 million. Adjusted operating profit rose 53% to £71.5 million, taking the segment’s operating margin from 22.5% to 27.4%.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The semiconductor opportunity also illustrates how Renishaw’s measurement technologies increasingly sit upstream of the manufacturing process itself. The company’s encoders provide position feedback within the equipment used to manufacture advanced semiconductor devices, linking Renishaw’s performance to the continuing investment in increasingly precise and automated production systems.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Moves Into Profit",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Specialised Technologies was Renishaw’s fastest-growing segment during FY2026. Revenue increased 43% to £107.5 million, while adjusted operating profit moved from a £9.9 million loss in FY2025 to a £4.7 million profit.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The company attributed the improvement primarily to sharply higher demand for its additive manufacturing systems, particularly from aerospace and defence customers. Renishaw said it secured multiple machine orders from existing customers while also gaining market share.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw also highlighted its AM software developments, including LIBERTAS, introduced at Formnext, together with its TEMPUS technology. The company sees software and process capability as important elements in increasing the value delivered by its additive manufacturing systems.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The results provide further evidence of Renishaw’s broader move from component-level measurement technologies towards integrated measurement, manufacturing and software solutions.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The company has reorganised its business around three segments: Industrial Metrology, Position Measurement and Specialised Technologies. Renishaw says the structure is intended to align the organisation more closely with customers and end-user markets while giving each segment responsibility across the product-delivery cycle.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The improvement in profitability was not solely the result of higher sales. Renishaw said its cost reduction and restructuring programme generated approximately £20 million of cost savings during FY2026, equivalent to around 2.5 percentage points of operating-margin improvement.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "At the same time, higher sales volumes generated operating leverage, contributing a further 4.4 percentage points of margin improvement. This was partly offset by product and geographic mix and currency effects.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking ahead, Renishaw expects further progress in revenue, profit and operating margin during FY2027. The company specifically points to the continuing upturn in semiconductor manufacturing equipment demand, while its emerging metrology systems, software and additive manufacturing businesses provide additional areas for growth.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "KISTERS has announced the newly available integration of KISTERS 3DViewStation WebViewer with Aras Innovator, allowing seamless access of high-performance CAD viewing and analysis within the product lifecycle management (PLM) environment to accelerate processes far beyond engineering.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "As the world's leading Tier-1 electronic manufacturer, Foxconn provides sophisticated hardware and software integration powering the world's most recognizable consumer electronics, electric vehicle platforms, and AI-driven smart city infrastructure. Today, the company is undergoing a fundamental transformation: moving beyond assembly to the manufacturing of intelligence.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexxbotics Introduces Industrial AI for Prescriptive Manufacturing Optimization",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexxbotics, the autonomous manufacturing platform company, has announced a new Intelligence Application option, called Prescriptive Optimization, which operates across its four platform solutions to help companies securely apply Industrial AI to uncover hidden capacity, predict production problems, and recommend potential performance gains.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Billions of dollars are being committed to new factories, advanced production technologies, automation and artificial intelligence. For the metrology industry, understanding where this investment is going – and why – may be just as important as following the latest measurement technology developments.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "ZEISS Research & Quality Solutions and KVS Ltd., developer of QUICKSURFACE 3D reverse engineering software, have entered into a partnership aimed at advancing industrial Scan-to-CAD workflows. The collaboration brings together ZEISS' portfolio of precision 3D measurement technologies with QUICKSURFACE's specialist software for converting scanned physical components into fully editable CAD models.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "It happens on almost every new tool. The first-off samples come out of the press, still warm, and go straight to the CMM because everyone wants an answer before the end of the shift. A bore is 0.2 mm out and a flange is bowed. By the afternoon there's talk of putting the tool back in the toolroom.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "First Article Inspection Across Borders: Proving Quality Before Production",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Global leaders in precision metrology, additive manufacturing and position measurement",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Delivering intelligent measurement and manufacturing solutions that power world‑class efficiency and scientific discovery. Our technologies help customers solve complex challenges and achieve reliable results in high-precision environments.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Explore Renishaw’s precision manufacturing and motion control solutions, including industry-leading probing systems, high‑performance encoders and additive manufacturing technologies.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "See how Renishaw technology drives precision and performance across global industries, from aerospace and automotive manufacturing to electronics, machine building, healthcare and scientific research.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Smart manufacturing data platform",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Maximise your factory’s potential with Renishaw Central, a smart manufacturing data platform designed to collect and action real-time metrology data. Discover how to optimise your processes, reduce downtime, and drive end-to-end efficiency through actionable manufacturing insights.",
+    "url": "https://www.renishaw.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Renishaw Case Study | Spatial",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "InnovMetric Case Study",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study / Metrology, Manufacturing",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "How 3D InterOp became the industry-driven go-to CAD interoperability solution for design, engineering, and manufacturing applications.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw, is a world leading engineering and scientific technology company supplying industrial automation and process control solutions and services across a wide range of industries.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Manufacturing",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "industrial automation",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "is an established world leader in engineering technologies, with a strong history of innovation in product development and manufacturing. Today, this history of innovation extends to the design, development and production of advanced metal",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "additive manufacturing",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "systems for direct manufacturing of 3D-printed metallic components.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": ", it is necessary to generate the printer’s laser scan paths that fuse the powder layers to each other to additively form a part. Build preparation software is thus key to generating the high-quality part builds. To maximize build quality on its own printers and to provide its industrial customers with a simple UI in which to orient, support and set build parameters, Renishaw has developed its own",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Digitally driven additive manufacturing systems require a file preparation stage to take the original CAD geometry and format it into a machine-readable build file. The most common CAD export format is",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "No support for product and manufacturing information (PMI).",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Download the full case study",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how Renishaw tackled their engineering challenges with Spatial's SDKs. Download the complete case study to explore the approach, solution, and outcomes.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Download the Case Study",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Kawasaki Heavy Industries needed advanced 3D modeling and visualization capabilities to enhance their offline robot programming solution and streamline manufacturing automation processes",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Prototek Released Advanced Digital Manufacturing Quoting",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Prototek IQ, empowered by Spatial components allow instant quoting for 3D models. It saves customers’ time, alleviates administrative tasks, and opens new opportunities in digital manufacturing.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "A leading CAM software provider for sheet metal manufacturing used 3D ACIS Modeler for robust 3D modeling and simulation.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "InnovMetric provided their automotive and aerospace customers with top CAD translators in PolyWorks® by selecting Spatial InterOp software.",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Reports Record Revenue as Semiconductor and Aerospace Drives Growth – Metrology and Quality News - Online Magazine",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Reports Record Revenue as Semiconductor and Aerospace Drives Growth",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw has reported record revenue and a significant improvement in profitability for its financial year ended 30 June 2026, with accelerating demand from semiconductor, aerospace and defence customers helping drive growth across all three of its newly defined business segments.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw’s Industrial Metrology segment generated revenue of £447.4 million, an increase of 4% year on year, or 7% at constant exchange rates. Adjusted operating profit increased 2% to £76.7 million, although the operating margin declined slightly from 17.5% to 17.1%.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw attributed much of this growth to increased demand for position encoders from semiconductor and electronics manufacturing equipment manufacturers. The company has been benefiting from increased investment associated with the expansion of semiconductor manufacturing capacity and the demand generated by artificial intelligence computing.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "APAC was particularly important, with regional revenue increasing 17% at constant exchange rates to £381.9 million. Renishaw said the growth was mainly driven by position encoder demand from semiconductor and electronics manufacturing equipment builders.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The semiconductor opportunity also illustrates how Renishaw’s measurement technologies increasingly sit upstream of the manufacturing process itself. The company’s encoders provide position feedback within the equipment used to manufacture advanced semiconductor devices, linking Renishaw’s performance to the continuing investment in increasingly precise and automated production systems.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing Moves Into Profit",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The company attributed the improvement primarily to sharply higher demand for its additive manufacturing systems, particularly from aerospace and defence customers. Renishaw said it secured multiple machine orders from existing customers while also gaining market share.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw also highlighted its AM software developments, including LIBERTAS, introduced at Formnext, together with its TEMPUS technology. The company sees software and process capability as important elements in increasing the value delivered by its additive manufacturing systems.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "From Measurement to Manufacturing Intelligence",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The results provide further evidence of Renishaw’s broader move from component-level measurement technologies towards integrated measurement, manufacturing and software solutions.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The company has reorganised its business around three segments: Industrial Metrology, Position Measurement and Specialised Technologies. Renishaw says the structure is intended to align the organisation more closely with customers and end-user markets while giving each segment responsibility across the product-delivery cycle.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking ahead, Renishaw expects further progress in revenue, profit and operating margin during FY2027. The company specifically points to the continuing upturn in semiconductor manufacturing equipment demand, while its emerging metrology systems, software and additive manufacturing businesses provide additional areas for growth.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "From Data Silos to Integrated Quality Management in Regulated Manufacturing",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Foxconn Transforming Manufacturing Into Intelligence",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "As the world's leading Tier-1 electronic manufacturer, Foxconn provides sophisticated hardware and software integration powering the world's most recognizable consumer electronics, electric vehicle platforms, and AI-driven smart city infrastructure. Today, the company is undergoing a fundamental transformation: moving beyond assembly to the manufacturing of intelligence.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexxbotics Introduces Industrial AI for Prescriptive Manufacturing Optimization",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexxbotics, the autonomous manufacturing platform company, has announced a new Intelligence Application option, called Prescriptive Optimization, which operates across its four platform solutions to help companies securely apply Industrial AI to uncover hidden capacity, predict production problems, and recommend potential performance gains.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Investment Is Reshaping the Future of Industrial Metrology",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Billions of dollars are being committed to new factories, advanced production technologies, automation and artificial intelligence. For the metrology industry, understanding where this investment is going – and why – may be just as important as following the latest measurement technology developments.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "ZEISS and QUICKSURFACE Partner to Advance Industrial Reverse Engineering",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "ZEISS Research & Quality Solutions and KVS Ltd., developer of QUICKSURFACE 3D reverse engineering software, have entered into a partnership aimed at advancing industrial Scan-to-CAD workflows. The collaboration brings together ZEISS' portfolio of precision 3D measurement technologies with QUICKSURFACE's specialist software for converting scanned physical components into fully editable CAD models.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Volvo Cars Trains Hexagon Robotics’ Humanoids for Manufacturing",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Ghent Belgium, is the first Volvo Cars plant to try humanoid robots, which are currently learning alongside employees and existing automation ahead of a factory pilot in 2027.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Renishawは工作機械のための最初オン機械超音波厚さの測定の調査を導入します | Metalworking 日本",
+    "url": "https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99",
+    "pass": 3
+   },
+   {
+    "quote": "日本のCNC製造向けロボットマシンテンディングの導入",
+    "url": "https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99",
+    "pass": 3
+   },
+   {
+    "quote": "160-0004 東京都新宿区四谷4-29-8 レニショービル",
+    "url": "https://www.soran.net/maker/maker_disp.php?code=440",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "レニショー は、 日本 法人設立40周年を迎えました - Renishaw — レニショー は、 日本 法人設立40周年を迎えました - Renishaw Renishaw https://www.renishaw.com > ...",
+    "url": "https://www.renishaw.com/jp/40--47401?srsltid=AY6E9609Yc6YYJXJ2XpgUyIdv7hprhRhTJJjIYQEHV-wtDtgVh90J10y",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw は工作機械のための最初オン機械超音波厚さの測定 ... — Renishaw は工作機械のための最初オン機械超音波厚さの測定 ... metalworkingmag.jp https://www.metalworkingmag.jp > news > 112983-renish...",
+    "url": "https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99",
+    "pass": 3
+   },
+   {
+    "quote": "工作機械用ワーク/工具計測システム - Renishaw — 工作機械用ワーク/工具計測システム - Renishaw Renishaw https://www.renishaw.com > probing-and-tool-measureme...",
+    "url": "https://www.renishaw.com/jp/probing-and-tool-measurement-systems-for-machine-tools--6073?srsltid=AY6E961TiCMamk8a86fA1OaynsZvvU2O3uvoTa7fnmw9k0eOIpH3_Q-Q",
+    "pass": 3
+   },
+   {
+    "quote": "自動車の製造工程に不可欠な要素になった レニショー の 5 軸 ... — 自動車の製造工程に不可欠な要素になった レニショー の 5 軸 ... Renishaw https://pg.info.renishaw.net > APAC-Japan-23-08-31-WB...",
+    "url": "https://pg.info.renishaw.net/APAC-Japan-23-08-31-WBN-REVO_for_automotive_02-On-demand-LP.html",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw : レニショー 、工作機械向け初のオンマシン超音波厚 ... — Renishaw : レニショー 、工作機械向け初のオンマシン超音波厚 ... Renishaw https://www.renishaw.com > transforming-inspection-on-...",
+    "url": "https://www.renishaw.com/jp/transforming-inspection-on-machine-tools-renishaws-first-on-machine-ultrasonic-thickness-measurement-probe-for-machine-tools--50145?srsltid=AY6E961IYXIrOCC2jRd267YMLLDz4doyAm7ML_r9jMAgZljG1cMiE6p7",
+    "pass": 3
+   },
+   {
+    "quote": "エンジニアによるサポート - Renishaw — エンジニアによるサポート - Renishaw Renishaw https://www.renishaw.com > engineer-support--41952",
+    "url": "https://www.renishaw.com/jp/engineer-support--41952?srsltid=AY6E9603_aZcWyQ0Hc992o6pj4JqR6oC_HsSseV3HUujVvKUweKmekqQ",
+    "pass": 3
+   },
+   {
+    "quote": "レニショー オフィス - 日本 - Renishaw — レニショー オフィス - 日本 - Renishaw Renishaw https://www.renishaw.com > 世界各国のレニショー > Tok...",
+    "url": "https://www.renishaw.com/contacts/jp/%E4%B8%96%E7%95%8C%E5%90%84%E5%9B%BD%E3%81%AE%E3%83%AC%E3%83%8B%E3%82%B7%E3%83%A7%E3%83%BC?/JP/Precision-measurement/Sales-and-support/Tokyo&srsltid=AY6E963MdHm6XGfR1I1Vt8vCdKunSXBQsuxfxdai0BeXL8-OE_n-ZjfF",
+    "pass": 3
+   },
+   {
+    "quote": "Japan - Renishaw offices — Japan - Renishaw offices Renishaw https://www.renishaw.com > contacts",
+    "url": "https://www.renishaw.com/contacts/en/worldwide-offices?/JP/Position-and-motion-control/Sales-and-support/Tokyo&srsltid=AY6E963oYTepX2KW54d32UcM8jyEk46bDDLGtr3xJk7W7HLMEaS6qWpB",
+    "pass": 3
+   },
+   {
+    "quote": "レニショー : 精密製造ソリューション — レニショー : 精密製造ソリューション Renishaw https://www.renishaw.com > ja-JP",
+    "url": "https://www.renishaw.com/ja-JP?srsltid=AY6E963UqznMbJaB4LI2N42l8Lbv6bd-CEc8WryDhPUE5Ds4_M7sHgWX",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw - LinkedIn — Renishaw - LinkedIn LinkedIn https://jp.linkedin.com > company > renishaw",
+    "url": "https://jp.linkedin.com/company/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "レニショー オフィス - 日本 - Renishaw — レニショー オフィス - 日本 - Renishaw Renishaw https://www.renishaw.com > 世界各国のレニショー > Tok...",
+    "url": "https://www.renishaw.com/contacts/jp/%E4%B8%96%E7%95%8C%E5%90%84%E5%9B%BD%E3%81%AE%E3%83%AC%E3%83%8B%E3%82%B7%E3%83%A7%E3%83%BC?/JP/Precision-measurement/Sales-and-support/Tokyo&srsltid=AY6E960YHso5wAxxn_LatZNwh2CqajIv5-tlnk8sD_IBbR57GcKXrzeo",
+    "pass": 3
+   },
+   {
+    "quote": "Case studies - Renishaw — Case studies - Renishaw Renishaw https://www.renishaw.com > case-stud...",
+    "url": "https://www.renishaw.com/en/case-studies--44560?srsltid=AY6E9625uszVm60TPryRFKJdiov6x06olPymChe4bGzCx8gw__jmlpbD",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing case studies - Renishaw — Additive manufacturing case studies - Renishaw Renishaw https://www.renishaw.com > additive-...",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9605WGCfYalw5vawqnJ0vWi4yoRhpn4ctsstgiAYL0lLjKFr9PyL",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Case Study - Spatial Corp — Renishaw Case Study - Spatial Corp Spatial Corp https://www.spatial.com > renishaw",
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Additive manufacturing customer case study videos - Renishaw — Additive manufacturing customer case study videos - Renishaw Renishaw https://www.renishaw.com > additive-...",
+    "url": "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9622WPRbcVaY4C9QDUPLJ2t7nc3-P0R6FH6vy4IEGxs0M6QG9-jI",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study - Renishaw - UKAS — Case Study - Renishaw - UKAS UKAS https://www.ukas.com > ... > Resources",
+    "url": "https://www.ukas.com/resources/resources/case-study-renishaw/",
+    "pass": 3
+   },
+   {
+    "quote": "Sempre joins Renishaw Channel Partner Programme — Sempre joins Renishaw Channel Partner Programme Renishaw https://www.renishaw.com > ...",
+    "url": "https://www.renishaw.com/en/47374.aspx?srsltid=AY6E963km2k7l7J2LHfK5rq78OUL0piCLfoEGPgKi8PNYrIo0blG8jWk",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw - 2026 Company Profile & Team - Tracxn — Renishaw - 2026 Company Profile & Team - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/renishaw/__VVajNR-FMpLvHX0bV3CLnAIv2yFD_vpyCpEE8NSEHbk",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw's Competitors, Revenue , Number of Employees ... — Renishaw's Competitors, Revenue , Number of Employees ... Owler https://www.owler.com > renishaw",
+    "url": "https://www.owler.com/company/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw — Renishaw Renishaw PDF https://www.renishaw.com > media > pdf",
+    "url": "https://www.renishaw.com/media/pdf/en/bf4a6012384b42278f711ed0ab5e2357.pdf?srsltid=AY6E960-ilvqHSBoaXQoKZpVhdTDo-FDZ2569mOT2O7vmY-cJlRTi1dl",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Reports Record Revenue as Semiconductor and ... — Renishaw Reports Record Revenue as Semiconductor and ... Metrology and Quality News https://metrology.news > renishaw-re...",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw 2026 Company Profile - PitchBook — Renishaw 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/60432-58",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Renishaw Reports Record Revenue as Semiconductor and Aerospace Drives Growth – Metrology and Quality News - Online Magazine",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Reports Record Revenue as Semiconductor and Aerospace Drives Growth",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw has reported record revenue and a significant improvement in profitability for its financial year ended 30 June 2026, with accelerating demand from semiconductor, aerospace and defence customers helping drive growth across all three of its newly defined business segments.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Group revenue increased 14% to £815.8 million, compared with £713.0 million in FY2025, or 17.3% at constant exchange rates. Adjusted operating profit increased 36% to £152.9 million, while the adjusted operating margin rose from 15.7% to 18.7%. Statutory profit before tax increased 27% to £150.0 million.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw’s Industrial Metrology segment generated revenue of £447.4 million, an increase of 4% year on year, or 7% at constant exchange rates. Adjusted operating profit increased 2% to £76.7 million, although the operating margin declined slightly from 17.5% to 17.1%.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "The strongest financial contribution came from Position Measurement, where revenue increased 26% to £260.9 million. Adjusted operating profit rose 53% to £71.5 million, taking the segment’s operating margin from 22.5% to 27.4%.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "APAC was particularly important, with regional revenue increasing 17% at constant exchange rates to £381.9 million. Renishaw said the growth was mainly driven by position encoder demand from semiconductor and electronics manufacturing equipment builders.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Specialised Technologies was Renishaw’s fastest-growing segment during FY2026. Revenue increased 43% to £107.5 million, while adjusted operating profit moved from a £9.9 million loss in FY2025 to a £4.7 million profit.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking ahead, Renishaw expects further progress in revenue, profit and operating margin during FY2027. The company specifically points to the continuing upturn in semiconductor manufacturing equipment demand, while its emerging metrology systems, software and additive manufacturing businesses provide additional areas for growth.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Evident Inspection Technologies has introduced the new high-resolution portable EPOCH 700 ultrasonic flaw detector designed to enhance every signal and bring more confidence to a wide array of inspection challenges. As the first portable ultrasonic testing (UT) flaw detector to support open, verifiable .nde files, it enables the seamless connection of critical data across inspection workflows.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "Ghent Belgium, is the first Volvo Cars plant to try humanoid robots, which are currently learning alongside employees and existing automation ahead of a factory pilot in 2027.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   },
+   {
+    "quote": "KVS Ltd., developer of QUICKSURFACE 3D reverse engineering software, has introduced QUICKSURFACE AI, a new capability designed to automate aspects of the conversion of 3D scan data into fully editable parametric CAD models. The technology forms part of QUICKSURFACE 2027 and aims to reduce one of the most time-consuming stages of industrial reverse engineering.",
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "UK's Renishaw introduces non-contact magnetic encoders for ... UK's Renishaw introduces non-contact magnetic encoders for ... note https://note.com > 科学・テクノロジー > ロボット技術",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "UK's Renishaw introduces non-contact magnetic encoders for humanoid robots｜NPO法人ロボットビジネス支援機構",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "UK's Renishaw introduces non-contact magnetic encoders for humanoid robots",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In October 2023, the UK-based company Renishaw introduced its non-contact magnetic encoders, which enable stable walking motion and balance control, using humanoid robots for various applications, such as the \"REEM-C\" developed by Spain's PAL Robotics, as examples.",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "One of the major challenges in designing humanoid robots is maintaining balance while walking, something humans do naturally. To achieve this, it is necessary to simultaneously generate and execute trajectories for multiple degrees of freedom while interacting with the environment.",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The non-contact magnetic encoders developed by Renishaw's affiliate, RLS, include rotary encoders such as \"AksIM\" and \"Orbis\" integrated into knee, wrist, and elbow joints, as well as the component-level incremental encoder \"RoLin.\" These encoders provide high-quality feedback for servo control of each joint, enabling precise control of joint angles in terms of position, velocity, and acceleration",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Case Studies, October 2023",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.renishaw.com/en/pal-robotics-integrates-magnetic-encoder-technology-into-robots-to-achieve-balance--43036",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Robot Report, October 1, 2023",
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Renishaw Inc. on X: \"Thanks for following us, @SANSmaching ... Renishaw Inc. on X: \"Thanks for following us, @SANSmaching ... X https://x.com > @RenishawUSA",
+    "url": "https://x.com/RenishawUSA/status/1352255848274391040",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Primary Sch (@RenishawPrimary) / X Renishaw Primary Sch (@RenishawPrimary) / X X https://x.com > RenishawPrimary",
+    "url": "https://x.com/RenishawPrimary",
+    "pass": 3
+   },
+   {
+    "quote": "electionmapsuk on X: \"Eckington South & Renishaw (North ... electionmapsuk on X: \"Eckington South & Renishaw (North ... X https://x.com > @electionmapsuk",
+    "url": "https://x.com/electionmapsuk/status/2098332510086176995",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Greenpower Team در X / X Renishaw Greenpower Team در X / X X https://x.com > @RenishawGP",
+    "url": "https://x.com/renishawgp/status/987723769908269056?lang=fa",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Inc. on X : \"Thanks for following us, @SANSmaching ... Renishaw Inc. on X : \"Thanks for following us, @SANSmaching ... X https://x.com > @RenishawUSA",
+    "url": "https://x.com/RenishawUSA/status/1352255848274391040",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Renishaw - LinkedIn Renishaw - LinkedIn LinkedIn https://uk.linkedin.com > renishaw",
+    "url": "https://uk.linkedin.com/company/renishaw",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw USA - LinkedIn Renishaw USA - LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/renishaw-usa",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw India - LinkedIn Renishaw India - LinkedIn LinkedIn India https://in.linkedin.com > renishaw-in",
+    "url": "https://in.linkedin.com/company/renishaw-in",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Canada Ltd - LinkedIn Renishaw Canada Ltd - LinkedIn LinkedIn https://ca.linkedin.com > company > r...",
+    "url": "https://ca.linkedin.com/company/renishawcanada",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Renishaw Engineering | Wotton-under-Edge - Facebook Renishaw Engineering | Wotton-under-Edge - Facebook Facebook https://www.facebook.com > ... > Engineering Service",
+    "url": "https://www.facebook.com/RenishawEngineering/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw Canada | Mississauga ON - Facebook Renishaw Canada | Mississauga ON - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/renishawcanada/",
+    "pass": 3
+   },
+   {
+    "quote": "Renishaw CMC | Facebook Renishaw CMC | Facebook Facebook https://www.facebook.com > Facebook Groups",
+    "url": "https://www.facebook.com/groups/2325986661046484/",
+    "pass": 3
+   },
+   {
+    "quote": "Does anyone use Renishaw probes for part measurement and ... Does anyone use Renishaw probes for part measurement and ... Facebook https://www.facebook.com > ... > MACHINIST | Facebook",
+    "url": "https://www.facebook.com/groups/769782850345135/posts/1394404017883012/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.renishaw.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pg.info.renishaw.net/APAC-Japan-23-08-31-WBN-REVO_for_automotive_02-On-demand-LP.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2427",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/22085/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/renishaw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.soran.net/maker/maker_disp.php?code=440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.spatial.com/case-studies/renishaw",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://journeybee.io/resources/top-100-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/renishaw/__VVajNR-FMpLvHX0bV3CLnAIv2yFD_vpyCpEE8NSEHbk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.owler.com/company/renishaw",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/RenishawUSA/status/1352255848274391040",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RenishawPrimary",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/electionmapsuk/status/2098332510086176995",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/renishawgp/status/987723769908269056?lang=fa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://uk.linkedin.com/company/renishaw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/renishaw-usa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/renishaw-in",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/renishawcanada",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/RenishawEngineering/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/renishawcanada/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/2325986661046484/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/769782850345135/posts/1394404017883012/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RenishawUSA/status/1352255848274391040",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "RENISHAW",
+   "results": [
+    "https://www.renishaw.com/?srsltid=AY6E963snbzkzZwcdL6yBIXpIyaOH9h6m69uVIFKPx6fZXib3e6NaPkY",
+    "https://uk.linkedin.com/company/renishaw",
+    "https://en.wikipedia.org/wiki/Renishaw_plc",
+    "https://www.youtube.com/renishaw",
+    "https://ja.wikipedia.org/wiki/RINGS_(Hawaiian6のアルバム)",
+    "https://grokipedia.com/page/Renishaw_plc",
+    "https://www.renishaw.com/en-US",
+    "https://www.renishaw.com/en/products--32083",
+    "https://store.renishaw.com/en-US",
+    "https://store.renishaw.com/en-US/category/styli-renishaw"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "RENISHAW 日本 導入",
+   "results": [
+    "https://www.renishaw.com/jp/40--47401?srsltid=AY6E9609Yc6YYJXJ2XpgUyIdv7hprhRhTJJjIYQEHV-wtDtgVh90J10y",
+    "https://www.metalworkingmag.jp/news/112983-renishaw%E3%81%AF%E5%B7%A5%E4%BD%9C%E6%A9%9F%E6%A2%B0%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E6%9C%80%E5%88%9D%E3%82%AA%E3%83%B3%E6%A9%9F%E6%A2%B0%E8%B6%85%E9%9F%B3%E6%B3%A2%E5%8E%9A%E3%81%95%E3%81%AE%E6%B8%AC%E5%AE%9A%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%97%E3%81%BE%E3%81%99",
+    "https://www.renishaw.com/jp/probing-and-tool-measurement-systems-for-machine-tools--6073?srsltid=AY6E961TiCMamk8a86fA1OaynsZvvU2O3uvoTa7fnmw9k0eOIpH3_Q-Q",
+    "https://pg.info.renishaw.net/APAC-Japan-23-08-31-WBN-REVO_for_automotive_02-On-demand-LP.html",
+    "https://www.renishaw.com/jp/transforming-inspection-on-machine-tools-renishaws-first-on-machine-ultrasonic-thickness-measurement-probe-for-machine-tools--50145?srsltid=AY6E961IYXIrOCC2jRd267YMLLDz4doyAm7ML_r9jMAgZljG1cMiE6p7",
+    "https://pg.info.renishaw.net/APAC-Japan-23-01-01-WBN-Basicknowledgeofon-machinemeasurementwithtouchprobes_01-On-demand-LP.html",
+    "https://www.engineering-japan.com/companies/869-renishaw-news",
+    "https://metoree.com/companies/22085/distributors/",
+    "https://www.renishaw.com/ja-JP?srsltid=AY6E960V7fMPZnEcqMs75Vmoz-kBQ_dQzD3CiU2pGT3k253qXjdV3IVl"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "RENISHAW 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2427",
+    "https://metoree.com/companies/22085/distributors/",
+    "https://www.renishaw.com/jp/engineer-support--41952?srsltid=AY6E9603_aZcWyQ0Hc992o6pj4JqR6oC_HsSseV3HUujVvKUweKmekqQ",
+    "https://www.renishaw.com/contacts/jp/%E4%B8%96%E7%95%8C%E5%90%84%E5%9B%BD%E3%81%AE%E3%83%AC%E3%83%8B%E3%82%B7%E3%83%A7%E3%83%BC?/JP/Precision-measurement/Sales-and-support/Tokyo&srsltid=AY6E963MdHm6XGfR1I1Vt8vCdKunSXBQsuxfxdai0BeXL8-OE_n-ZjfF",
+    "https://metoree.com/companies/22085/distributors/tokyo/",
+    "https://doda.jp/DodaFront/View/Company/j_id__10010243176/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2427&prefcd=13&rgcd=3",
+    "https://www.renishaw.com/jp/40--47401?srsltid=AY6E960Yn-ULUirl-T9grZRCavVtu7N1marzuiN2HaI9RIhvxSBzOCsQ",
+    "https://www.incom.co.jp/corporation/top.php?company_id=3028",
+    "https://www.yusaki.jp/Renishaw-製品販売_日本-5427"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "RENISHAW Japan",
+   "results": [
+    "https://www.renishaw.com/contacts/en/worldwide-offices?/JP/Position-and-motion-control/Sales-and-support/Tokyo&srsltid=AY6E963oYTepX2KW54d32UcM8jyEk46bDDLGtr3xJk7W7HLMEaS6qWpB",
+    "https://www.renishaw.com/ja-JP?srsltid=AY6E963UqznMbJaB4LI2N42l8Lbv6bd-CEc8WryDhPUE5Ds4_M7sHgWX",
+    "https://jp.linkedin.com/company/renishaw",
+    "https://www.soran.net/maker/maker_disp.php?code=440",
+    "https://www.renishaw.com/contacts/jp/%E4%B8%96%E7%95%8C%E5%90%84%E5%9B%BD%E3%81%AE%E3%83%AC%E3%83%8B%E3%82%B7%E3%83%A7%E3%83%BC?/JP/Precision-measurement/Sales-and-support/Tokyo&srsltid=AY6E960YHso5wAxxn_LatZNwh2CqajIv5-tlnk8sD_IBbR57GcKXrzeo",
+    "https://www.engineering-japan.com/companies/869-renishaw-news",
+    "https://www.facebook.com/pages/Renishaw-Japan/253860478066548",
+    "https://doda.jp/DodaFront/View/CompanyJobs/j_id__10010243176/",
+    "https://www.daijob.com/jobs/company/17531",
+    "https://www.renishaw.com/contacts/en/worldwide-offices?/JP/Position-and-motion-control/Sales-and-support/Tokyo"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "RENISHAW manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/case-studies--44560?srsltid=AY6E9625uszVm60TPryRFKJdiov6x06olPymChe4bGzCx8gw__jmlpbD",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E9605WGCfYalw5vawqnJ0vWi4yoRhpn4ctsstgiAYL0lLjKFr9PyL",
+    "https://www.spatial.com/case-studies/renishaw",
+    "https://www.renishaw.com/en/additive-manufacturing-customer-case-study-videos--44548?srsltid=AY6E9622WPRbcVaY4C9QDUPLJ2t7nc3-P0R6FH6vy4IEGxs0M6QG9-jI",
+    "https://www.ukas.com/resources/resources/case-study-renishaw/",
+    "https://www.3ds.com/partners/partner-details/200000000085008_RENISHAW_PLC",
+    "https://blog.spatial.com/customer-interview-renishaw-with-tom-lewis",
+    "https://uk.linkedin.com/company/renishaw",
+    "https://ldra.com/industrial-energy-articles-case-studies/",
+    "https://www.renishaw.com/en/case-studies--44560"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "RENISHAW white label OR reseller OR partner program",
+   "results": [
+    "https://www.renishaw.com/en/47374.aspx?srsltid=AY6E963km2k7l7J2LHfK5rq78OUL0piCLfoEGPgKi8PNYrIo0blG8jWk",
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://journeybee.io/resources/top-100-reseller-programs",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.nuwebgroup.com/blog/entrepreneur/everything-you-need-to-know-about-white-label-reseller-programs",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "RENISHAW founded funding employees revenue",
+   "results": [
+    "https://tracxn.com/d/companies/renishaw/__VVajNR-FMpLvHX0bV3CLnAIv2yFD_vpyCpEE8NSEHbk",
+    "https://www.owler.com/company/renishaw",
+    "https://www.renishaw.com/media/pdf/en/bf4a6012384b42278f711ed0ab5e2357.pdf?srsltid=AY6E960-ilvqHSBoaXQoKZpVhdTDo-FDZ2569mOT2O7vmY-cJlRTi1dl",
+    "https://metrology.news/renishaw-reports-record-revenue-as-semiconductor-and-aerospace-demand-drives-growth/",
+    "https://pitchbook.com/profiles/company/60432-58",
+    "https://www.reveliolabs.com/companies/renishaw/employees",
+    "https://www.zoominfo.com/c/renishaw-plc/231539082",
+    "https://6figr.com/company/renishaw",
+    "https://www.globaldata.com/company-profile/renishaw-plc/",
+    "https://www.renishaw.com/en/financial-reports--22583"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com RENISHAW",
+   "results": [
+    "https://note.com/robizy/n/n60a8fd9f0ac1?hl=en",
+    "https://note.com/izuku_idea/n/n17030cb63eb7",
+    "https://note.com/china_case/n/n9409df8799c0",
+    "https://note.com/depu/n/n5dfb99f8a52d",
+    "https://note.com/hozenfighter/n/n833ef6b174c1",
+    "https://note.com/depu/n/nb0cbea7bd51d",
+    "https://note.com/markusui/n/naea1ae77e131?hl=en",
+    "https://note.com/rica_melanthera/n/nac179b162d49?hl=en",
+    "https://note.com/iqoys/n/n318eac7197d3?hl=en",
+    "https://note.com/robizy/n/n60a8fd9f0ac1"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com RENISHAW",
+   "results": [
+    "https://x.com/RenishawUSA/status/1352255848274391040",
+    "https://x.com/RenishawPrimary",
+    "https://x.com/electionmapsuk/status/2098332510086176995",
+    "https://x.com/renishawgp/status/987723769908269056?lang=fa",
+    "https://x.com/therobotreport",
+    "https://x.com/CMMManager",
+    "https://x.com/RenishawGP/status/1562157897747931137",
+    "https://x.com/annarileynews/status/1765347402880311583/photo/3",
+    "https://x.com/poll_checker/status/2098324926784504298",
+    "https://x.com/RenishawUSA"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com RENISHAW",
+   "results": [
+    "https://uk.linkedin.com/company/renishaw",
+    "https://www.linkedin.com/company/renishaw-usa",
+    "https://in.linkedin.com/company/renishaw-in",
+    "https://ca.linkedin.com/company/renishawcanada",
+    "https://uk.linkedin.com/in/ganixon",
+    "https://uk.linkedin.com/company/renishaw-uk-ireland",
+    "https://uk.linkedin.com/in/marcsaunders68",
+    "https://www.linkedin.com/in/jeff-seliga-0698b79",
+    "https://uk.linkedin.com/showcase/renishaw-additive-manufacturing/",
+    "https://www.linkedin.com/company/renishaw"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:facebook.com RENISHAW",
+   "results": [
+    "https://www.facebook.com/RenishawEngineering/",
+    "https://www.facebook.com/renishawcanada/",
+    "https://www.facebook.com/groups/2325986661046484/",
+    "https://www.facebook.com/groups/769782850345135/posts/1394404017883012/",
+    "https://www.facebook.com/RenishawEngineering/posts/celebrating-15-years-at-miskin-and-completion-of-first-phase-development-we-rece/1937529587702107/",
+    "https://www.facebook.com/groups/769782850345135/posts/1839829940007082/",
+    "https://www.facebook.com/groups/769782850345135/posts/1386731168650297/",
+    "https://www.facebook.com/renishawcanada/videos/discover-cutting-edge-versatility-in-on-machine-probing-with-the-rmp400s-this-in/1087199637330706/",
+    "https://www.facebook.com/groups/769782850345135/posts/1419446085378805/",
+    "https://www.facebook.com/renishawusa/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "RENISHAW note 社長",
+   "results": [
+    "https://www.renishaw.com/media/pdf/en/0871c62da9b24423ab97f5a0844418e1.pdf?srsltid=AY6E962bAYLHP34d1KUNH7LeaSypc9quR5rUhYnT5BSVnsRxf1FriVy0",
+    "https://x.com/sadaaki",
+    "https://www.youtube.com/watch?v=ukDOPFuGGAU",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://uk.linkedin.com/in/ganixon",
+    "https://note.com/shacho_homon/m/m1bd972cc202e",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.renishaw.com/jp/47241--47241"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "RENISHAW X 投稿",
+   "results": [
+    "https://www.renishaw.com/en/webinars--45497?srsltid=AY6E962J8yMfnyaCXJwSuItNQghBlxVpeuAVRqBw3XQvKsilRRxN_q8J",
+    "https://x.com/RenishawUSA/status/1352255848274391040",
+    "https://www.reddit.com/r/CNC/comments/1i0p7ii/renishaw_driving_me_crazy/",
+    "https://www.youtube.com/renishaw",
+    "https://www.instagram.com/renishawengineering/",
+    "https://finance.yahoo.com/markets/stocks/articles/renishaw-h2-earnings-call-highlights-090223188.html",
+    "https://www.youtube.com/watch?v=TGiDnd4rP_w",
+    "https://www.renishaw.com/en/custom-raman-solutions--6881?srsltid=AY6E960P2WgkNZIBUgK3tl_aViwzJ4ZDOhu48U4zIimze-2k3kmyGBvP",
+    "https://x.com/RenishawUSA",
+    "https://x.com/RenishawMFG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）"
+ }
+}

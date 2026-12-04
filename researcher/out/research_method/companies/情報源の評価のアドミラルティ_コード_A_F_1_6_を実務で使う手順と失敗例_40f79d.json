@@ -8,8 +8,16 @@
  ],
  "context": "手法",
  "kind": "market",
- "researched_at": "2026-12-02T09:38:43.394606+00:00",
+ "researched_at": "2026-12-04T09:56:23.104620+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "Information Credibility: Triangulation",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "手順・やり方": [
    {
     "quote": "How the Admiralty (NATO) system grades source reliability A to F and information credibility 1 to 6, why most open-source items start at F6, how corroboration moves grades, and how to grade results from aggregated data sources.",
@@ -332,6 +340,38 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "Filing history and accounts consistent",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Register shows active status and recent filing",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": ". One account reaches 100+ third-party data sources, OneScan runs your input across the sources you choose and keeps attribution on every result so you can grade each provider properly, Cases in Forensic Mode keep the search history behind every grade, shared team Cases make calibration easy, and SargeBot can draft a PDF report that you verify, grade and sign.",
+    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Does the source’s reporting infrastructure reach the target location, or is it filing from a distance based on secondary information?",
+    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "How close was the source to the information it is reporting? Primary sources that have direct knowledge are generally more reliable than secondary sources that are passing along information.",
+    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "実例": [
    {
     "quote": "support-example.example.com",
@@ -435,46 +475,6 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Information Credibility: Triangulation",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Filing history and accounts consistent",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Register shows active status and recent filing",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": ". One account reaches 100+ third-party data sources, OneScan runs your input across the sources you choose and keeps attribution on every result so you can grade each provider properly, Cases in Forensic Mode keep the search history behind every grade, shared team Cases make calibration easy, and SargeBot can draft a PDF report that you verify, grade and sign.",
-    "url": "https://usersearch.com/resources/intel-hub/blog/admiralty-code-osint-source-grading/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Does the source’s reporting infrastructure reach the target location, or is it filing from a distance based on secondary information?",
-    "url": "https://intelligencenotes.com/08-Guides--and--Manuals/OSINT-Methodologies/Source-Verification-Framework",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "How close was the source to the information it is reporting? Primary sources that have direct knowledge are generally more reliable than secondary sources that are passing along information.",
-    "url": "https://kravensecurity.com/source-reliability-and-information-credibility/",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
   ]
  },
  "figures": {},
@@ -491,11 +491,6 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/kangokenkyu/n/na46468549b97",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/food_diet_fuwari/n/nfa7924b5721a",
     "status": "ok",
     "method": "http"
@@ -506,27 +501,27 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
+    "url": "https://note.com/takamo8/n/n243b27184120",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/shore9999/n/ncbe0fb8eb5ca",
+    "url": "https://note.com/etale_cohomology/n/nc8dbdc6270a0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://catill.bitbucket.io/CM/5_1_5_1.html",
+    "url": "https://note.com/export_control/n/nd6e140cf7e3b",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "url": "https://note.com/sennai/n/nb6d7f844fee9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
+    "url": "https://kasahara-e.fukuroi.ed.jp/json/blogs/saveLikeJson/1/2/10702",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -536,58 +531,8 @@
     "method": "http"
    },
    {
-    "url": "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://prompt.or.jp/blog/page/9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://cp.pfa.or.jp/benesse/about/assets/file/1_06_2.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://academy.maritspace.com/academy/question/37?lang=ja",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.mign.io/articles/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://it-trend.jp/api/article/manual_preparation_tool/758-15667/contents",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://udai.c-learning.jp/s/class/index/cn46310620",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://app.harutaka.jp/interview/questions/256870",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.sgk.ac.jp/news/assets/docs/PV160817-19.pdf",
-    "status": "network_error:ConnectTimeout",
+    "url": "https://researchmap.jp/Antenna/misc/44106552/attachment_file.pdf",
+    "status": "http_403",
     "method": "pdf"
    },
    {
@@ -596,9 +541,64 @@
     "method": "browser"
    },
    {
-    "url": "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
+    "url": "https://www.iplove.net/pdf/miyamoto-wit2001.pdf",
     "status": "ok",
     "method": "pdf"
+   },
+   {
+    "url": "https://yellowfinjp.atlassian.net/wiki/spaces/yfcurrent/pages/1901641",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cps-jp.org/~lisa/LISA_database_files/No%20Image_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "http://atoh.github.io/contents/entry2/entry.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.itkaigo.jp/mamoru/assignments",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://zenn.dev/aquaxis/books/fpga-guidebook00/viewer/chapter06",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/blogs/blog_entries/view/143851/cf29de114fa73c109536ac188d7e0345?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yashio-chuo-hoikuen.com/data_files/view/8210",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.mign.io/articles/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://joblit.jp/manuscript/13449",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hackers.ac/lecture/489494",
+    "status": "ok",
+    "method": "browser"
    },
    {
     "url": "https://eosgmbh.com/en/admiralty-code-for-the-verification-of-information/",
@@ -638,12 +638,12 @@
    "results": [
     "https://note.com/ocaml/n/n25a2c177afc3",
     "https://note.com/goldmist1959/n/n88276ab96488",
-    "https://note.com/kangokenkyu/n/na46468549b97",
     "https://note.com/food_diet_fuwari/n/nfa7924b5721a",
     "https://note.com/kensho_note/n/n80379e531cfb",
-    "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
+    "https://note.com/takamo8/n/n243b27184120",
+    "https://note.com/etale_cohomology/n/nc8dbdc6270a0",
     "https://note.com/feriko_392/n/n75e9eee0d6f8",
-    "https://note.com/takamo8/n/n243b27184120"
+    "https://note.com/aoyamacpa/n/nc8ef58a5e67a"
    ],
    "engines": [
     "ddgs:google",
@@ -654,39 +654,39 @@
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 note",
    "results": [
-    "https://note.com/shore9999/n/ncbe0fb8eb5ca",
-    "https://catill.bitbucket.io/CM/5_1_5_1.html",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
+    "https://note.com/export_control/n/nd6e140cf7e3b",
+    "https://note.com/sennai/n/nb6d7f844fee9",
+    "https://kasahara-e.fukuroi.ed.jp/json/blogs/saveLikeJson/1/2/10702",
     "https://nan.ac/solutions/23743",
-    "https://futana-e.esnet.ed.jp/json/blogs/saveLikeJson/1/21/4606",
-    "https://researchmap.jp/blogs/blog_entries/view/143851/cf29de114fa73c109536ac188d7e0345?lang=en",
-    "https://it-trend.jp/api/article/cms/34-15648/contents",
-    "https://en.wikipedia.org/wiki/Admiralty_code",
-    "https://qiita.com/etale_cohomology/items/0f5d415143cb209cc3d5"
+    "https://researchmap.jp/Antenna/misc/44106552/attachment_file.pdf",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://app.amanote.com/note-taking/document/eI941HMBKQvf0Bhio7L4",
+    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
+    "https://zenn.dev/aquaxis/books/fpga-guidebook00/viewer/chapter06",
+    "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 やり方",
    "results": [
-    "https://prompt.or.jp/blog/page/9",
-    "https://ja.exploratory.io/note/kanaugust/2825695731264545/note_content/note.html",
+    "https://www.iplove.net/pdf/miyamoto-wit2001.pdf",
+    "https://yellowfinjp.atlassian.net/wiki/spaces/yfcurrent/pages/1901641",
+    "https://www.cps-jp.org/~lisa/LISA_database_files/No%20Image_1.pdf",
+    "http://atoh.github.io/contents/entry2/entry.html",
     "https://nan.ac/solutions/23743",
-    "https://cp.pfa.or.jp/benesse/about/assets/file/1_06_2.pdf",
-    "https://academy.maritspace.com/academy/question/37?lang=ja",
-    "https://www.mign.io/articles/",
-    "https://it-trend.jp/api/article/manual_preparation_tool/758-15667/contents",
-    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
-    "https://www.yashio-chuo-hoikuen.com/data_files/view/8210",
+    "https://www.itkaigo.jp/mamoru/assignments",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://zenn.dev/aquaxis/books/fpga-guidebook00/viewer/chapter06",
+    "https://www.fcss.jp/lm/LecturerPages/DownLoad/ProcedureManualOutput",
     "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -694,15 +694,15 @@
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 事例",
    "results": [
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://udai.c-learning.jp/s/class/index/cn46310620",
-    "https://app.harutaka.jp/interview/questions/256870",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
     "https://nan.ac/solutions/23743",
-    "https://www.sgk.ac.jp/news/assets/docs/PV160817-19.pdf",
-    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
-    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
-    "https://researchmap.jp/weilintu/presentations/36260572/attachment_file.pdf",
-    "https://www.fcss.jp/lm/LecturerPages/DownLoad/ProcedureManualOutput",
+    "https://researchmap.jp/blogs/blog_entries/view/143851/cf29de114fa73c109536ac188d7e0345?lang=en",
+    "https://www.yashio-chuo-hoikuen.com/data_files/view/8210",
+    "https://www.mign.io/articles/",
+    "https://joblit.jp/manuscript/13449",
+    "https://www.hackers.ac/lecture/489494",
+    "https://it-trend.jp/api/article/manual_preparation_tool/758-15667/contents",
+    "https://chugai-tec.actibookone.com/content/detail?param=eyJjb250ZW50TnVtIjo3NzUyMjJ9&detailFlg=1&pNo=1&utm_source=cnlab&utm_medium=referral",
     "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
@@ -722,14 +722,12 @@
     "https://apophis133.medium.com/the-admiralty-system-in-cti-bad6134c567f",
     "https://sosintel.co.uk/evaluating-osint-why-it-matters-and-how-to-do-it-right/",
     "https://github.com/Hack23/riksdagsmonitor/blob/main/analysis/methodologies/osint-tradecraft-standards.md",
-    "https://www.dogesec.com/blog/representing_admiralty_codes_in_stix/",
     "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "site:note.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
@@ -737,11 +735,11 @@
     "https://note.com/ocaml/n/n25a2c177afc3",
     "https://note.com/food_diet_fuwari/n/nfa7924b5721a",
     "https://note.com/kensho_note/n/n80379e531cfb",
-    "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
-    "https://note.com/feriko_392/n/n75e9eee0d6f8",
     "https://note.com/takamo8/n/n243b27184120",
+    "https://note.com/etale_cohomology/n/nc8dbdc6270a0",
+    "https://note.com/aoyamacpa/n/nc8ef58a5e67a",
     "https://note.com/clean_broom590/n/nb8198d6f9107",
-    "https://note.com/frank_marketing/n/ncf9ee3c182b0"
+    "https://note.com/feriko_392/n/n75e9eee0d6f8"
    ],
    "engines": [
     "ddgs:google",
@@ -751,68 +749,61 @@
   },
   {
    "query": "site:x.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
-   "results": [
-    "https://x.com/hashtag/アドミラルティ・コード",
-    "https://jf.x.com/images/media-preview/2106005528241422751",
-    "https://jf.x.com/images/media-preview/2122533549693976869",
-    "https://help.x.com/ja/using-x/qr-codes",
-    "https://x.com/hiroho150cm/status/2071730434191593486",
-    "https://x.com/broadmann/status/2059208301997621654",
-    "https://help.x.com/ja/resources/addressing-misleading-info"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
    "results": [
     "https://ca.linkedin.com/in/asaadelmoudi",
+    "https://jp.linkedin.com/pulse/what-single-source-truth-zentso-v6rme?tl=ja",
     "https://jp.linkedin.com/pulse/source-credibility-theory-timeless-progress-from-navlakha-phd--gz08f?tl=ja",
-    "https://jp.linkedin.com/pulse/訪日外国人は日本旅行の何を参考にするのかsns動画ブログ口コミの最新導線を整理-susumu-shimoda-cozaf",
-    "https://www.linkedin.com/posts/株式会社技術トランスファーサービス_第１１１回知財実務オンライン弁理士サーチャーが明かす実務における特許調査の-activity-6978650850927783936-VOOZ",
     "https://jp.linkedin.com/pulse/story-lead-time-land-asot-lewis-kennebrew-bchac?tl=ja",
-    "https://jp.linkedin.com/posts/tofukata_経営企画事業開発を自社で回す実務-activity-7508375051033870336-l1ip",
-    "https://jp.linkedin.com/pulse/data-behind-ai-understanding-where-artificial-gets-its-gaz-hall-fh9de?tl=ja"
+    "https://jp.linkedin.com/learning/acrobat-dc-2017-new-features/680391",
+    "https://jp.linkedin.com/pulse/data-behind-ai-understanding-where-artificial-gets-its-gaz-hall-fh9de?tl=ja",
+    "https://jp.linkedin.com/pulse/rag-types-concise-guide-graphrag-agentic-crag-cag-kag-jordi-arquimbau-3nrge?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "site:facebook.com 情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例",
    "results": [
+    "https://ja-jp.facebook.com/business/help/341102040382165",
+    "https://ja-jp.facebook.com/business/help/538391223253327",
     "https://www.facebook.com/excel.sozoku/posts/上場株式の評価明細書をエクセルで作成するシステムファイルが完成しました-単純なテンプレートですので無料で公開しております私のhpに無料版をアップしてありますので/2998721613507803/",
-    "https://www.facebook.com/jpn.et.net/",
     "https://www.facebook.com/AIJGAKKAI.FB/posts/建築構造設計アンブレラコード部材検定と応答評価案の発行について/649370691190078/",
     "https://www.facebook.com/takaaki.abe/",
     "https://www.facebook.com/100063888799200/posts/トヨタフォークリフトのエラーコードf5-1-f5-4-お久しぶりでございます-今日はよくあるトヨタさんのエラーコードです-車両は使えてるけどエラーコードf5-1/722219633250990/",
     "https://www.facebook.com/money.study.fp/posts/fp6分野の最新改正fp業務を発展させる集客it法律顧客の満足度を高めるテクニックなどfp業務で役立つ話題をたくさんお届けします-皆さんのご参加をお待ちしていま/359303802728359/",
-    "https://www.facebook.com/med.niigatauniv.resp/posts/先週の抄読会担当は木村先生でしたとりあげた論文は喘息コントロール不良患者における3剤併用療法テリルジーと2剤併用療法レルベアの有効性と安全性の比較-第3a相試験/2895297164092855/"
+    "https://www.facebook.com/100034441975270/posts/小寺教授がメディアリテラシーに関する取材を受けました国際社会学部-国際社会学科-小寺敦之教授のインタビュー記事が情報サイトナレッジアートに掲載されました2026/1477211793436872/",
+    "https://www.facebook.com/admiralsangyo/videos/2年連続のlighter-of-the-yearを受賞-lighter-of-the-year2017は超薄型フルフルusbライターです11月-全国の喫煙者10/1865738433737635/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 note 社長",
    "results": [
-    "https://note.com/shore9999/n/ncbe0fb8eb5ca",
-    "https://note.com/kenji_tocho/n/n2c60480396d6",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
-    "https://researchmap.jp/blogs/blog_entries/view/143851/cf29de114fa73c109536ac188d7e0345?lang=en",
-    "https://it-trend.jp/api/article/cms/34-15648/contents",
-    "https://ikenplus.cfa.go.jp/api/file/6FJEJKZPY",
-    "https://prompt.or.jp/blog/page/9",
-    "https://www.uobei.info/recommend/?topics_id=4702",
-    "https://help.extlink.co.jp/books/a02ff/page/d947b/revisions/727",
+    "https://note.com/export_control/n/nd6e140cf7e3b",
+    "https://kasahara-e.fukuroi.ed.jp/json/blogs/saveLikeJson/1/2/10702",
+    "https://nan.ac/solutions/23743",
+    "https://note.com/sennai/n/nb6d7f844fee9",
+    "https://fserc.kyoto-u.ac.jp/wp/blog/archives/date/2016/08",
+    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
+    "https://app.amanote.com/note-taking/document/eI941HMBKQvf0Bhio7L4",
+    "https://zenn.dev/aquaxis/books/fpga-guidebook00/viewer/chapter06",
+    "https://www.naganokenshin.jp/img/solution/pdf_solution_04.pdf",
     "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -820,15 +811,15 @@
   {
    "query": "情報源の評価のアドミラルティ・コード（A〜F×1〜6）を実務で使う手順と失敗例 X 投稿",
    "results": [
-    "https://library.shiga-u.ac.jp/drupal/ja/node/1406",
-    "https://app.harutaka.jp/interview/questions/256870",
-    "https://springernature.sharepoint.com/:x:/s/Japan_TA-TA_HP/EU2v5LL49AFDmTqBhLkl-ugBoZ0mDTEj6i5LOJLkD4M2Nw",
-    "http://atoh.github.io/contents/entry2/entry.html",
+    "https://nii-auth.atlassian.net/wiki/spaces/gakuninmappublic/pages/44532128",
+    "https://www.youtube.com/watch?v=0-42EmA68FQ",
+    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://mita-js.minato-tky.ed.jp/json/blogs/saveLikeJson/1/13/14912",
+    "https://ikenplus.cfa.go.jp/api/file/6175EUA2W",
     "https://prompt.or.jp/blog/page/9",
-    "https://secure.freee.co.jp/manual_journals/generic_import_v2",
-    "https://www.hackers.ac/site/lecture/lecture_201_champ_list.php?loc=1&no=1&level=%B1%E2%BA%BB,%C1%DF%B1%DE",
-    "https://zenn.dev/aquaxis/books/fpga-guidebook00/viewer/chapter06",
-    "https://note.kogakuin.ac.jp/kogakuin/n/n92bee155823e",
+    "https://help.extlink.co.jp/books/1/page/4/revisions/89",
+    "https://www.hackers.ac/lecture/484792",
+    "https://it-trend.jp/api/article/manual_preparation_tool/758-15667/contents",
     "https://en.wikipedia.org/wiki/Admiralty_code"
    ],
    "engines": [
@@ -840,26 +831,24 @@
   {
    "query": "admiralty code source grading practical OSINT analysts mistakes site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/in/doel-santos",
-    "https://uk.linkedin.com/in/adamgoss1",
-    "https://in.linkedin.com/in/anuja-chaudhari-a0897b130",
-    "https://uk.linkedin.com/in/polthill",
-    "https://www.linkedin.com/in/josephrharrison",
-    "https://www.linkedin.com/in/anthonykimery",
-    "https://www.linkedin.com/top-content/science/science-journalism-insights/evaluating-sources-in-science-reporting/",
-    "https://pk.linkedin.com/in/abdul-wahid022",
-    "https://de.linkedin.com/in/ahmed-nabil-al-eryani",
-    "https://www.linkedin.com/in/bardh-hasani-98953428b"
+    "https://www.linkedin.com/posts/jessicastutzman_osint-opensourceintelligence-intelligenceanalysis-activity-7432120971609714688-IopK",
+    "https://www.linkedin.com/pulse/assessing-source-credibility-osint-applying-admiralty-matthias-wilson-chqif",
+    "https://www.linkedin.com/posts/forensicosint_matthias-wilsonrecently-shared-a-practical-activity-7333477156246667266-FlIV",
+    "https://www.linkedin.com/posts/vaishnavi-gupta-006_osint-for-geopolitical-analysis-a-practical-activity-7418230386461290496-ok6j",
+    "https://www.linkedin.com/posts/undercodetesting_osint-the-soc-analysts-secret-weapon-for-activity-7437310049187840001-kpg2",
+    "https://www.linkedin.com/pulse/osint-gone-wrong-risks-failures-james-grew-ni15e",
+    "https://www.linkedin.com/pulse/challenges-osint-analysis-concerning-digital-evidence-paul-wright-yutrc",
+    "https://www.linkedin.com/top-content/technology/osint-analysis-methods/transparency-in-osint-analysis/",
+    "https://www.linkedin.com/posts/omri-timianker_one-of-the-hardest-things-in-intelligence-activity-7524047859269373953-2hAc"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 9
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T14:58:24.107007+00:00"
 }

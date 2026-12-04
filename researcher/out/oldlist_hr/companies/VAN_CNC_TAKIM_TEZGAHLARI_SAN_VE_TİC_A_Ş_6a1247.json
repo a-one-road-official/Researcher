@@ -1,0 +1,400 @@
+{
+ "name": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T10:42:15.062395+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. | Machineer — VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. - Metal İşleme Makineleri - Gebze, Kocaeli. Metal işleme ve yan sanayi firmalarını, ürünlerini ve satın alma talep...",
+    "url": "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "pass": 3
+   },
+   {
+    "quote": "About Us: Van CNC Takım Tezgahları | Van MakinaVAN CNC TAKIM TEZGAHLARI SAN. TİC. A.Ş. - SAHA İstanbulVan Makina | Yerli CNC Kayar Otomat Üreticisi, Ø7–38 mmVAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.VAN CNC TAKIM TEZGAHLARI SANAYİ TİCARET A.Ş. — CNC MachineryVAN CNC - Artı & Artı — Van Makina is a Turkish machine tool brand founded in 2019 that builds CNC Swiss-type lathes in Gebze. Discover our s",
+    "url": "https://vanmakina.com/en/about-van/",
+    "pass": 3
+   },
+   {
+    "quote": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. — Supported by an experienced engineering team, strong R&D, and a quality-driven manufacturing philosophy, VAN CNC delivers long-term value and dependable partnerships to customers worldwide.",
+    "url": "https://www.maktekfuari.com/en/exhibitor-list/van-cnc-takim-tezgahlari-san-ve-tic-as-145164-3162",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://vanmakina.com/en/about-van/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vanmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vanmakina.com/en/about-van/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vanmakina.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/SHI_International_Corp",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dor.wa.gov/manage-business/my-dor-help/reseller-permit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vanmakina.com/en/about-van/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/van-cnc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/van-cnc-takim-tezgahlari-santicas-profile_b7f00981c25dc0f6",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://vanmakina.com/",
+    "https://vanmakina.com/en/about-van/",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://turkishship.com/en/company/van-cnc-takim-tezgahlari-sanayi-ti-caret-a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://vanmakina.com/",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://vanmakina.com/en/about-van/",
+    "https://en.industryarena.com/vanmakina"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. 株式会社",
+   "results": [
+    "https://vanmakina.com/",
+    "https://vanmakina.com/en/about-van/",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://turkishship.com/en/company/van-cnc-takim-tezgahlari-sanayi-ti-caret-a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＶＡＮ　ＣＮＣ　ＴＡＫＩＭ　ＴＥＺＧＡＨＬＡＲＩ　ＳＡＮ．　ＶＥ　ＴİＣ．　Ａ．Ş．",
+   "results": [
+    "https://vanmakina.com/",
+    "https://vanmakina.com/kurumsal/",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.makinaturkiye.com/vankayarotomat/hakkimizda",
+    "https://kimuretir.com/tr/company/van-cnc-takim-tezgahlari-san-ve-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VANCNCTAKIMTEZGAHLARISAN.VETİC.A.Ş.",
+   "results": [
+    "https://en.industryarena.com/vanmakina",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://www.geposb.com.tr/tr/van-cnc-takim-tezgahlari-san-tic-as",
+    "https://metalrehber.com.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s-4430",
+    "https://www.maktekfuari.com/en/exhibitor-list/van-cnc-takim-tezgahlari-san-ve-tic-as-145164-3162"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://vanmakina.com/en/about-van/",
+    "https://vanmakina.com/",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://turkishship.com/en/company/van-cnc-takim-tezgahlari-sanayi-ti-caret-a",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. 日本",
+   "results": [
+    "https://vanmakina.com/en/about-van/",
+    "https://vanmakina.com/",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://turkishship.com/en/company/van-cnc-takim-tezgahlari-sanayi-ti-caret-a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. K.K.",
+   "results": [
+    "https://vanmakina.com/",
+    "https://vanmakina.com/en/about-van/",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://turkishship.com/en/company/van-cnc-takim-tezgahlari-sanayi-ti-caret-a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. Japan",
+   "results": [
+    "https://vanmakina.com/en/about-van/",
+    "https://vanmakina.com/",
+    "https://machineer.com.tr/tr/firmalar/van-cnc-takim-tezgahlari",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://turkishship.com/en/company/van-cnc-takim-tezgahlari-sanayi-ti-caret-a",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. manufacturing customer case study",
+   "results": [
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://vanmakina.com/en/about-van/",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://vanmakina.com/",
+    "https://www.maktekfuari.com/en/exhibitor-list/van-cnc-takim-tezgahlari-san-ve-tic-as-145164-3162",
+    "https://turkishship.com/en/company/van-cnc-takim-tezgahlari-sanayi-ti-caret-a",
+    "https://www.artivearti.com/basari-hikayeleri/yazilim-cozumleri/van-cnc-makina/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/SHI_International_Corp",
+    "https://partner.vw.com/",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://dor.wa.gov/manage-business/my-dor-help/reseller-permit",
+    "https://www.nutanix.com/partners/become-a-partner",
+    "https://www.evc.de/en/product/ols/reseller/reseller.asp",
+    "https://www.varonis.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. founded funding employees revenue",
+   "results": [
+    "https://vanmakina.com/en/about-van/",
+    "https://www.crunchbase.com/organization/van-cnc",
+    "https://rocketreach.co/van-cnc-takim-tezgahlari-santicas-profile_b7f00981c25dc0f6",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://vanmakina.com/kurumsal/",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://tr.linkedin.com/company/vancnc"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://note.com/yui_joly",
+    "https://note.com/draft_hakkutsu/n/nc5837ff147d7",
+    "https://note.com/draft_candidate/n/nb92d198ae5d1",
+    "https://note.com/yuyadachi/n/n509ef67b2d6c",
+    "https://note.com/arafune/n/n46ff1958407e",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/minami_kurashi/n/nc5f5b5010278"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş.",
+   "results": [
+    "https://www.facebook.com/FANUCTurkey/videos/fanuc-van-makina-tr/406645154881182/",
+    "https://www.facebook.com/vancnctech/",
+    "https://www.facebook.com/kitigawagroup/",
+    "https://www.facebook.com/TezsanLtd/",
+    "https://www.facebook.com/100065599235144/",
+    "https://www.facebook.com/people/BEST-CNC-Takım-Tezgahları-San-ve-Tic-Ltd-Şti/100066431596788/",
+    "https://www.facebook.com/stargroupmakineas/posts/bilgi-ve-irtibat-içinstar-kayar-otomat-ve-cnc-takim-tezgahlari-san-tic-aşcumhuri/2092172167727921/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VAN CNC TAKIM TEZGAHLARI SAN. VE TİC. A.Ş. X 投稿",
+   "results": [
+    "https://vanmakina.com/",
+    "https://vanmakina.com/en/about-van/",
+    "https://www.sahaistanbul.org.tr/en/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.sahaistanbul.org.tr/firma/van-cnc-takim-tezgahlari-san-tic-a-s",
+    "https://www.linkedin.com/posts/van-cnc-takim-tezgahlari-san-ti̇c-a-ş_van-cncnin-üretimine-100-fanuc-desteği-activity-7064936014670118912-HmgE",
+    "https://www.dnb.com/business-directory/company-profiles.van_cnc_takim_tezgahlari_sanayi_ticaret_anonim_sirketi.93836b61ad130a151342c6b6e55a2452.html",
+    "https://www.yenibiris.com/firma/van-cnc-takim-tezgahlari-sanayi-ticaret-anonim-sirketi/279222"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

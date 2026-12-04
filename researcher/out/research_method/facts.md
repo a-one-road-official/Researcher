@@ -10997,6 +10997,8 @@
 ## 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）（market sizing top-down bottom-up reconcile assumptions table）
 - 文脈：推定
 - 手順・やり方：
+  - 「戦略・業務・IT・DX／AI・PMOの5領域を対象に、各領域の役割、プロジェクトの進め方、課題解決の手…」（https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5）
+  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法」（https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5）
   - 「The TAM, SAM, and SOM framework establishes three nested levels of market potential, targetable reach, and near-term market capture.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「To conduct a top-down assessment, an analyst starts with the largest relevant macroeconomic dataset. The analyst then applies successive filter percentages to isolate the target customer cohort. This method helps teams evaluate new product categories quickly before investing resources in micro-level research.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「Bottom-up market sizing estimates total market value by multiplying quantifiable micro-level units—such as prospective customer accounts or product volumes—by the average realized selling price. This method grounds forecasts in operational transaction mechanics, customer counts, and verifiable sales channel capacity.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
@@ -11010,9 +11012,9 @@
   - 「Applying these reconciliation steps produces a defensible market size range that corporate leadership and procurement teams can trust for strategic resource allocation.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「will find that formal certification and structured methodology training provide a clear competitive edge during hiring and promotional evaluations.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「To master advanced research methodologies, spend analysis, and strategic sourcing tools, explore the industry-recognized」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
-  - 「市場機会分析5つの実践手順でTAM/SAM/SOMを正しく算出し新規参入の失敗を防ぐ調査設計法｜Insight Journal」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「市場機会分析の中核を成すのがTAM/SAM/SOMという3層の市場規模フレームワークです」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
 - 突き合わせ・推定：
+  - 「新規事業開発・市場参入戦略の実務｜顧客検証から事業モデル設計・参入判断・撤退基準まで」（https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5）
+  - 「市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法」（https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5）
   - 「Bottom-up market sizing estimates total market value by multiplying quantifiable micro-level units—such as prospective customer accounts or product volumes—by the average realized selling price. This method grounds forecasts in operational transaction mechanics, customer counts, and verifiable sales channel capacity.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「Overly optimistic revenue estimates driven by unverified filter percentages.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「How Do You Reconcile Discrepancies Between Top-Down and Bottom-Up Estimates?」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
@@ -11026,8 +11028,6 @@
   - 「ボトムアップ方式では、潜在顧客数×平均購買単価×購買頻度という計算式で推定します」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「筆者の経験では、両方の方式で算出し、結果を照合することで推定精度が高まります」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
   - 「意思決定では、楽観シナリオ、標準シナリオ、悲観シナリオの3パターンを用意し、最悪の場合でも事業が成立するかを検証します」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「TAMの算出では、健康志向菓子市場全体が1200億円というトップダウンのデータと、ターゲット人口×購買頻度×単価で算出したボトムアップの数字を照合し、800億円と設定しました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
-  - 「結果、SAMは200億円と推定されました」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
 - 一次情報の探し方：
   - 「Secondary research establishes the foundation of any market model. Analysts gather verified data points from government statistical offices, financial regulatory filings, trade publications, and established industry reports. These sources provide macro unit counts, regional import and export volumes, and broad industry spending categories.」（https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide）
   - 「二つ目の失敗は、既存統計データの無批判な引用です」（https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/）
@@ -12056,11 +12056,11 @@
 
 ## 分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203）（analytic tradecraft research log search hits accepted sources unreachable primary ICD 203 confidence likelihood separate）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ25頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ25頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ25頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
-- 実例：記載なし（読んだ25頁・検索12回）
+- 手順・やり方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
+- 実例：記載なし（読んだ30頁・検索12回）
 
 ## PDFの表の読み取りの確かめ方（文字の誤りと行・列・単位・注記の取り違えを分ける・印刷のページとファイルのページ）-求人 -就活（verify PDF table extraction errors footnote units row column journalist data checking）
 - 文脈：手法
@@ -13184,11 +13184,11 @@
 
 ## 運用会社・アナリストの企業取材と決算説明会の質疑の使い方（会社の説明の裏取り・仮説を先に持つ・ファンドマネージャーやアナリストの note）（fund manager company interview earnings call verification analyst note）
 - 文脈：会社・一次
-- 手順・やり方：記載なし（読んだ18頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ18頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ18頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ18頁・検索12回）
-- 実例：記載なし（読んだ18頁・検索12回）
+- 手順・やり方：記載なし（読んだ25頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ25頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ25頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ25頁・検索12回）
+- 実例：記載なし（読んだ25頁・検索12回）
 
 ## 情報の格付けと取り扱いの印（3x5x2・Admiralty・共有の範囲・出どころを伏せた写しの再評価）（intelligence grading 3x5x2 handling code dissemination OSINT）
 - 文脈：検証

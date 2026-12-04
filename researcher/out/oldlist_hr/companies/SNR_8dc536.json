@@ -1,0 +1,1718 @@
+{
+ "name": "SNR",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T10:30:56.287798+00:00",
+ "official_url": "https://hearmetrics.com/",
+ "identified_by": "search:ddgs:google:SNR",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Enter your hearing profile",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "— Drag audiogram sliders or pick a preset.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "— See cumulative SNR impact and press play to hear simulated audio.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Typical improvements you can expect from each technology layer:",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Typical SNR Improvement",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Higher percentages mean more of the conversation is intelligible. Even a 10–15% improvement can change a frustrating situation into a manageable one.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A remote mic near the talker captures cleaner speech before distance and room noise degrade it. This often improves effective SNR more than processing alone.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Hearing aids provide some improvement, but the benefit is often limited in difficult environments like restaurants. Most premium hearing aids improve signal-to-noise ratio by 3-7 dB, which helps but rarely makes noisy speech feel effortless.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "A remote microphone is a small device placed near the speaker that wirelessly streams their voice directly to your hearing aids. It bypasses distance and room noise, typically improving SNR by +10-15 dB — far more than any hearing aid processing alone.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "SNR (signal-to-noise ratio) is the difference between the speech level and the noise level, measured in decibels. It's the single most important factor determining whether you can understand speech in noise. Even small SNR improvements (2-3 dB) can meaningfully improve clarity.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The simulator models relative differences between devices and environments using published clinical data and SNR research. It demonstrates how various technologies affect speech clarity, but actual results vary based on individual hearing profiles, device fitting, and listening conditions.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Most hearing aid reviews focus on features, comfort, and general impressions. HearMetrics focuses on something more specific and measurable:",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "— the quantitative measure of how well a hearing aid separates speech from noise. This is the single strongest predictor of whether you'll understand conversation in a noisy restaurant, a family gathering, or a busy workplace.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "The platform provides:",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "— Content grounded in peer-reviewed research, not marketing claims",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Cliff Olson's YouTube channel has introduced millions of people to real-ear measurements, evidence-based fitting, and the importance of choosing the right hearing aid. His clinical demonstrations and patient fittings provide perspective that no lab test can replicate.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "But his videos focus on fittings, features, and patient experience — not standardized speech-in-noise comparisons between brands. If you've watched his reviews and want to see",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": ", that's exactly what HearMetrics provides.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "The number one complaint among hearing aid wearers is difficulty understanding speech in background noise. Studies consistently show that even premium hearing aids recover only a fraction of normal hearing ability in noisy environments.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Yet most hearing aid marketing emphasizes features like Bluetooth streaming, rechargeable batteries, and app connectivity. These features matter — but they don't address the core problem.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "HearMetrics exists because this information should be accessible to everyone — not buried in audiology journals or obscured by manufacturer marketing.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "HearMetrics is independently operated and does not accept manufacturer sponsorships, affiliate commissions, or advertising revenue from hearing aid brands. There is no financial relationship with any manufacturer, clinic, or retailer.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "This independence is essential because the hearing aid industry has a transparency problem. Consumers often cannot compare brands on objective performance data — the kind of data that would be standard in almost any other technology category. HearMetrics aims to change that by making speech-in-noise performance data accessible, understandable, and comparable.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "— Clinical fitting demonstrations, real-ear measurement advocacy, and patient experience. His videos show what hearing aids look and feel like in a professional setting — but don't typically include standardized SNR comparisons between brands",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "— Independent lab testing with standardized SNR measurements. Provides the most rigorous objective data, but results are not personalized to your hearing loss",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "— Consumer reviews and professional ratings with broad coverage of hearing aid models and features",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "The best approach is to use multiple sources. Watch Dr. Cliff for clinical perspective. Check HearAdvisor for lab data. Use HearMetrics to model how brands would perform for your specific hearing loss. Then work with your audiologist to make the final decision.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "HearMetrics is an independent platform that analyzes hearing aid performance in noise using signal-to-noise ratio (SNR) data, speech-in-noise simulations, and published clinical research. It helps consumers and professionals compare hearing aids based on quantitative performance data.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Cliff provides valuable clinical perspective through patient fittings, feature demonstrations, and real-ear measurement advocacy. HearMetrics complements his work by providing quantitative speech-in-noise comparison data across brands — something his videos do not typically include. Both sources together give a more complete picture.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Read our full analysis of Dr. Cliff's approach",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "No. HearMetrics is independently operated and does not accept manufacturer sponsorships, affiliate commissions, or advertising from hearing aid brands.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "No. HearMetrics provides educational simulations and comparisons based on the audiogram you enter. It cannot diagnose hearing loss or replace a professional evaluation. Always work with a licensed audiologist for clinical decisions. See the",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Scott Johnson analyzes hearing aid signal processing and speech-in-noise performance. His work focuses on signal-to-noise ratio (SNR), directional microphones, and real-world hearing aid technology evaluation.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "HearMetrics uses a data-driven model to estimate how different hearing aid technologies perform in noisy environments. This page explains what the model calculates, why we focus on speech in noise, and how to interpret results responsibly.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "that a hearing aid technology or accessory provides in a simulated noisy listening environment. Specifically, it calculates the effective improvement in decibels (dB) that each technology adds to the SNR at the listener's ear compared with unaided listening or a baseline omnidirectional microphone.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Research consistently shows that SNR is the single strongest predictor of speech understanding in noise. Small improvements of 2–3 dB can increase word recognition by 15–30 percentage points in the critical listening range where most real-world conversations occur.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Speech understanding in noise is the number-one complaint among hearing aid users and the primary reason people seek hearing help. While modern hearing aids perform well in quiet environments, noisy settings like restaurants, family gatherings, and workplaces remain a persistent challenge.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Traditional hearing aid evaluations often measure performance in quiet, which does not predict real-world satisfaction. Research by Kochkin (2010) and others has shown that dissatisfaction with hearing aids is most strongly correlated with difficulty hearing in noise—not with performance in quiet.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Population Averages, Not Individual Predictions",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "All SNR benefit values in the model are derived from group averages reported in published clinical studies. Individual performance varies widely based on factors including degree and configuration of hearing loss, auditory processing ability, cognitive function, acclimatization to amplification, and device fitting quality.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Technology Values Are Approximations",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "No Cognitive or Processing Factors",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "The model does not account for individual differences in auditory processing, working memory, or cognitive function—all of which significantly affect speech understanding in noise beyond what SNR alone predicts.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "The HearMetrics model is not a substitute for professional audiological evaluation. Always consult a qualified audiologist for personalized hearing aid recommendations and fitting.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "How to Interpret Results",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "When using the HearMetrics tool, results should be interpreted as",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "rather than absolute predictions. The model is most useful for understanding:",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Which technology or configuration provides more SNR benefit than another in the modeled scenario. If Technology A shows 5 dB of benefit and Technology B shows 3 dB, the relative 2 dB advantage is meaningful—even if the absolute values may differ from what a specific individual would experience.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "The model clearly demonstrates that remote microphones provide substantially more SNR benefit than on-ear technologies alone, and that advanced beamforming outperforms basic directional processing. These category-level patterns are robust and well-supported by clinical evidence.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Results should not be used to make specific purchasing decisions without professional guidance, nor should they be interpreted as guarantees of real-world performance for any individual listener.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "The same hearing aid can perform very differently depending on how well it is programmed to match the individual's hearing loss. Real-ear measurement verification, which ensures the hearing aid output matches prescriptive targets, is associated with significantly better outcomes but is not universally performed.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "A restaurant with hard surfaces and high ceilings creates very different acoustic conditions than a carpeted living room. The same hearing aid technology may provide 5 dB of directional benefit in one setting and only 2 dB in another, depending on the spatial distribution and spectral characteristics of the noise.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "New hearing aid users often show improved speech-in-noise performance over the first several months of consistent use as the auditory system adapts to amplified input. Initial performance may underrepresent long-term benefit.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "When discussing the HearMetrics results with patients, emphasize that the tool shows general technology capabilities and relative differences. Individual results will depend on their unique hearing profile, device programming, and the specific listening situations they encounter.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "The HearMetrics model estimates the signal-to-noise ratio (SNR) benefit provided by different hearing aid technologies and accessories in a simulated noisy environment. It calculates the effective SNR improvement based on published clinical data for directional microphones, beamforming, noise reduction, and remote microphone systems.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "The model provides directional estimates based on published clinical averages. Individual results will vary based on hearing loss configuration, device fitting, room acoustics, and other personal factors. It is designed for educational comparison, not as a diagnostic or fitting tool.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Speech understanding in noise is the most common and most impactful challenge reported by hearing aid users. Research consistently shows that SNR at the ear is the primary predictor of speech intelligibility, making it the most meaningful metric for comparing hearing aid performance.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "No. The HearMetrics model is an educational tool that uses population-level averages from published research. It cannot account for individual auditory processing abilities, cochlear dead regions, cognitive factors, or the specific fitting parameters of a user's hearing aids. A clinical evaluation by a qualified audiologist is always recommended.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "When the SNR drops below a certain threshold, word recognition falls off sharply. A person with mild hearing loss might need +3 dB SNR to understand 80% of words. Someone with moderate loss might need +7 dB or more. The technology in a hearing aid determines how much it can improve that ratio.",
+    "url": "https://hearmetrics.com/hearing-aids-background-noise",
+    "pass": 1
+   },
+   {
+    "quote": "Technology and SNR Improvement",
+    "url": "https://hearmetrics.com/hearing-aids-background-noise",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "reaching the microphones. If speech and noise arrive at similar levels, amplification boosts both.",
+    "url": "https://hearmetrics.com/",
+    "pass": 1
+   },
+   {
+    "quote": "HearMetrics is independently operated and does not accept manufacturer sponsorships, affiliate commissions, or advertising revenue from hearing aid brands. There is no financial relationship with any manufacturer, clinic, or retailer.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Narrow beam using multiple microphone arrays",
+    "url": "https://hearmetrics.com/hearing-aids-background-noise",
+    "pass": 1
+   },
+   {
+    "quote": "A remote microphone solves this by capturing speech at the source — typically within 15–20 cm of the talker's mouth. At this close distance, the speech signal is strong and clean. The microphone then transmits this signal wirelessly to the hearing aid, effectively replacing the degraded signal that would have arrived through the room.",
+    "url": "https://hearmetrics.com/remote-mics",
+    "pass": 1
+   },
+   {
+    "quote": "Fixed directional microphones reduce sensitivity to sounds arriving from the sides and behind, providing roughly 3 dB of SNR improvement. Adaptive directional systems that track and suppress the dominant noise source can achieve 4–5 dB in favorable conditions. However, performance decreases in reverberant or diffuse-noise environments.",
+    "url": "https://hearmetrics.com/snr",
+    "pass": 1
+   },
+   {
+    "quote": "First, decibels are logarithmic. A 3 dB increase represents a doubling of sound intensity. When translated to speech understanding, this doubling pushes the listener past the steepest part of the intelligibility curve.",
+    "url": "https://hearmetrics.com/snr",
+    "pass": 1
+   },
+   {
+    "quote": "A standard hearing aid has two microphone ports separated by about 10–12 mm. By delaying the signal from one microphone and subtracting it from the other, the hearing aid creates a directional polar pattern—typically cardioid (heart-shaped) or hypercardioid. This pattern attenuates sounds arriving from behind the listener by 3–6 dB relative to sounds from the front.",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Beamforming represents the most advanced form of directional processing. It uses the microphone arrays from both hearing aids simultaneously—effectively creating a four-microphone array spanning the width of the listener's head (approximately 17 cm). This wider aperture allows for a narrower, more focused beam pattern than any single hearing aid can achieve alone.",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Both aids coordinate a narrow beam",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Beamforming uses both hearing aids as a single system to create a narrower, more effective directional pattern than either aid can achieve alone.",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "At 0.5 meters from the talker, speech arrives at approximately 71 dB SPL → SNR = −4 dB",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "With a remote mic 20 cm from the talker's mouth, speech arrives at approximately 80 dB SPL → effective SNR = +5 dB",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "When noise arrives equally from all directions (common in restaurants), directional benefit is lower than when noise comes from behind",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Yes. Standard directional microphones reduce rear noise by 3–5 dB using a simple cardioid or hypercardioid pattern. Beamforming uses both hearing aids' microphones simultaneously to create a narrower spatial filter, achieving 4–6 dB of improvement. Some systems like Phonak StereoZoom 2.0 adaptively steer the beam toward the talker for even better performance in multi-talker environments.",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "NTN Europe's new headquarters will open in mid-2026. This iconic project combines environmental performance and well-being at work. It is part of the group's overall industrial transformation strategy.",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "NTN BEARING-MALAYSIA SDN.BHD. Ipoh Branch",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "SNR & Company Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SNR & Company Revenue",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SNR & Company",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SNR & Company?",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SNR & Company generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SNR & Company have?",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Systems Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SNR Systems",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SNR Systems?",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Systems generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SNR Systems have?",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "表面コイル・phased arrayコイルは使用不可",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Independent, data-driven hearing aid performance analysis. No manufacturer sponsorships. No affiliate links. Just the numbers that matter for hearing in noise.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "HearMetrics exists because this information should be accessible to everyone — not buried in audiology journals or obscured by manufacturer marketing.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer-published specifications",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "HearMetrics is independently operated and does not accept manufacturer sponsorships, affiliate commissions, or advertising revenue from hearing aid brands. There is no financial relationship with any manufacturer, clinic, or retailer.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "From peer-reviewed audiology research, manufacturer-published specifications, independent lab testing sources like HearAdvisor, and established speech perception models. All sources are cited on the",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "No. HearMetrics is independently operated and does not accept manufacturer sponsorships, affiliate commissions, or advertising from hearing aid brands.",
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturer-reported performance data may be measured under optimized laboratory conditions that do not fully reflect real-world use. Independent clinical studies sometimes report different values than manufacturer specifications. The model uses the best available published data but acknowledges this inherent uncertainty.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "The model draws on published peer-reviewed studies, manufacturer technical specifications, and independent review data from sources such as HearAdvisor. All SNR benefit values represent averages reported in the clinical literature.",
+    "url": "https://hearmetrics.com/about-the-model",
+    "pass": 1
+   },
+   {
+    "quote": "Evaluating manufacturer and reviewer claims with evidence",
+    "url": "https://hearmetrics.com/hearing-aids-background-noise",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced binaural beamforming—where both hearing aids communicate wirelessly to create a focused beam—can yield 5–6 dB of SNR benefit. This represents the current upper limit of on-ear microphone technology for most manufacturers.",
+    "url": "https://hearmetrics.com/snr",
+    "pass": 1
+   },
+   {
+    "quote": "Real-world performance is typically 1–3 dB less than lab results. Always set patient expectations based on real-world estimates, not manufacturer claims.",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "The following table compares the current flagship hearing aids from major manufacturers, focusing specifically on their speech-in-noise performance as measured by on-ear SNR improvement from directional processing and beamforming.",
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "pass": 1
+   },
+   {
+    "quote": "Products & Kits Automotive Aftermarket",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace inspection and repair",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Training - Automotive aftermarket products",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial process - Distribution",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive and heavy goods vehicles - OEM",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Aftermarket",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Universal industrial solutions",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial distribution",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "NTN Europe's new headquarters will open in mid-2026. This iconic project combines environmental performance and well-being at work. It is part of the group's overall industrial transformation strategy.",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Bearing manufacturers : NTN SNR, leader for for linear modules, distribution rollers",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "AMERICAN NTN BEARING MFG.CORP. Elgin Plant",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "AMERICAN NTN BEARING MFG.CORP. Schiller Park Plant",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN BEARING CORP.OF AMERICA - NTN Automotive Center",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN BEARING CORP.OF AMERICA Industrial Engineering Dept (R&D)",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN BEARING CORP.OF CANADA LTD. - NTN Bearing Manufacturing of Canada",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Calle 22 No.2645, Zona Industrial",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN MANUFACTURING DE MEXICO,S.A.DE C.V.",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Circuito Progreso No.120, Parque Industrial de Logistica Automotoriz (PILA)",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN ROLAMENTOS DO BRASIL LTDA. Curitiba Plant",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Av. das Industrias, 380 - Parque Industrial",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN-BOWER CORP. Hamilton Plant",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN-BOWER CORP. Macomb Plant",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Edificio-A Planta Baja Drcha",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Zona Industriala-Vest",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "No.3 Zhengfu Road, Opto-Mechatronics Industrial Park",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "No.6 building No.1666 Nanle Road, Songjiang Industrial Zone,Songjiang",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "No.6 building No.1666 Nanle Road, Songjiang Industrial Zone, Songjiang",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "No.200 Chuangxin Road (Electronic Industrial Park)",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "No.1666, Nanle Road, Songjiang Industrial Zone, Songjiang",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "No.1555 Rongle Road.(E), Songjiang Industrial Zone",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Shanghai Tung Pei Enterprise Co., Ltd. Shanghai Plant",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "No.36 Shenzhen Ave. Shenzhen Industrial Park, Hi-tech Development Zone",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Business HQ. HAMAMATSU AUTOMOTIVE SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Business HQ. HIROSHIMA AUTOMOTIVE SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN-SNR was founded in 2007 by merger of Japanese company NTN and French company SNR. NTN-SNR Group is one of the world's top three manufacturers of bearings, represented in all sectors - from automotive and aerospace industries to mining and wind power.",
+    "url": "https://asg.ua/en/brands/ntn-snr",
+    "pass": 3
+   },
+   {
+    "quote": "NTN company was founded in 1918 in Mie Prefecture near the city of Nagoya (Japan). History of SNR begins from the opening of the first factory in 1916 in the town of Annecy (France). The two companies began their journey as manufacturers of bearings, so the cumulative experience of the production of two members of the group is more than 180 years.",
+    "url": "https://asg.ua/en/brands/ntn-snr",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Manufacturing — Precision CNC Machining",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Manufacturing designs and machines precision CNC parts and equipment for industrial and commercial applications — from first prototype to full production runs.",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Built on the shop floor,",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Manufacturing specializes in CNC machine manufacturing and precision machining for industrial and commercial applications. We focus on accuracy, repeatability, and performance in every job that comes through the door.",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Custom CNC solutions for industrial applications",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer-focused manufacturing solutions",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "CNC Machine Manufacturing",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Design and manufacturing of precision CNC machines built for accuracy, reliability, and high-performance industrial production.",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Detailed engineering and fabrication services focused on accurate, durable manufacturing components.",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tell us what you need machined and attach any drawings or reference files. Your request will be emailed directly to SNR Manufacturing.",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "PIC-Precision Industrial",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Automotive and heavy goods vehicles - OEM",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Machine tool bearings : NTN SNR, japanese excellence for bearings",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "NTN, JAPANESE EXCELLENCE",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "N°1 in the market for bearings for machine tools in Japan, NTN collaborates with the world leaders and offers you a wide range of state of the art technology. We guarantee you high-technology bearings and expert assistance during the development of your machine tool.",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Aftermarket Business HQ. CENTRAL JAPAN SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Aftermarket Business HQ. EAST JAPAN SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Aftermarket Business HQ. WEST JAPAN SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka 550-0003",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive Business HQ. OSAKA AUTOMOTIVE SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Business HQ. OSAKA SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Business HQ. TOKYO SALES OFFICE",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "Osaka 586-0009",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN-SNR was founded in 2007 by merger of Japanese company NTN and French company SNR. NTN-SNR Group is one of the world's top three manufacturers of bearings, represented in all sectors - from automotive and aerospace industries to mining and wind power.",
+    "url": "https://asg.ua/en/brands/ntn-snr",
+    "pass": 3
+   },
+   {
+    "quote": "NTN company was founded in 1918 in Mie Prefecture near the city of Nagoya (Japan). History of SNR begins from the opening of the first factory in 1916 in the town of Annecy (France). The two companies began their journey as manufacturers of bearings, so the cumulative experience of the production of two members of the group is more than 180 years.",
+    "url": "https://asg.ua/en/brands/ntn-snr",
+    "pass": 3
+   },
+   {
+    "quote": "正確な試験情報は日本磁気共鳴専門技術者認定機構の公式資料をご確認ください",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、JMRTS（日本MRI専門技術者認定機構）の公式要件とSNR測定の基本に基づき、受験資格として通用するSNR測定方法について整理します",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Machine tool bearings : NTN SNR, japanese excellence for bearings — N°1 in the market for bearings for machine tools in Japan, NTN - SNR collaborates with the world leaders and offers you a wide range of state of the art technology. We guarantee you high-technology bearings and expert assistance during the development of your machine tool.",
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "pass": 3
+   },
+   {
+    "quote": "Bearing manufacturers : NTN SNR, leader for for linear ... — NTN SNR EUROPE designs, develops, and manufactures bearings, constant-velocity joints, linear modules, distribution rollers, suspension parts, and provides associated training and services.",
+    "url": "https://www.ntn-snr.com/our-locations",
+    "pass": 3
+   },
+   {
+    "quote": "NTN-SNR - ASG — NTN-SNR was founded in 2007 by merger of Japanese company NTN and French company SNR. NTN-SNR Group is one of the world's top three manufacturers of bearings, represented in all sectors - from automotive and aerospace industries to mining and wind power. NTN company was founded in 1918 in Mie Prefecture near the city of Nagoya (Japan).",
+    "url": "https://asg.ua/en/brands/ntn-snr",
+    "pass": 3
+   },
+   {
+    "quote": "SNR – FZ bearings — SNR NTN -SNR EUROPE is the European division of NTN Corporation with manufacturing facilities in 19 countries. The Japanese company NTN was established in 1918 and originally specialized in the production of ball bearings. In 1961, a subsidiary was established in Germany.",
+    "url": "https://famousbearings.com/product__brand/snr/",
+    "pass": 3
+   },
+   {
+    "quote": "Automation Case Studies | Real Results from SNR AUTOMATIONS — Case Studies Real Results from Real Projects See how we've helped businesses save time, reduce costs, and scale efficiently through automation and custom solutions.",
+    "url": "https://www.snrautomations.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Home | SNR Manufacturing — SNR Manufacturing specializes in CNC machine manufacturing, delivering precision-engineered equipment and machining solutions for industrial and commercial applications. We focus on quality, accuracy, and performance in every project.",
+    "url": "https://www.snrmanufacturing.ca/",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Manufacturing — Precision CNC Machining — Precision cut. Every pass. SNR Manufacturing designs and machines precision CNC parts and equipment for industrial and commercial applications — from first prototype to full production runs.",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - SNR Creative — Case Studies with Results Our range of successful client projects spans industries, company size, and geography. Explore our case studies below to see how we've helped companies grow their brands and businesses in big ways.",
+    "url": "https://snr-creative.com/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies — Real Results from Indian Businesses | SNR ... — See how SNR Digital Marketing helped Indian businesses grow online. Real case studies with measurable results — leads, rankings, and revenue growth.",
+    "url": "https://www.snrdigitalmarketing.com/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "SNR & Company Revenue, Funding & Valuation - prospeo.io — SNR & Company has revenue of $10,400,000, estimated valuation of $33,200,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Systems Revenue, Funding & Valuation - prospeo.io — SNR Systems has revenue of $15,500,000, estimated valuation of $49,300,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Solutions 2026 Company Profile: Valuation, Funding ... — Information on valuation, funding, cap tables, investors, and executives for SNR Solutions. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/601530-58",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Denton – Company Profile & Market Insights – 2026 — Discover SNR Denton's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/snr-denton",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Systems Stock Price, Funding, Valuation, Revenue ... — Oct 7, 2026 · See SNR Systems funding rounds, investors, investments, exits and more. Evaluate their financials based on SNR Systems's post-money valuation and revenue.",
+    "url": "https://www.cbinsights.com/company/snr-systems/financials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Tell us what you need machined and attach any drawings or reference files. Your request will be emailed directly to SNR Manufacturing.",
+    "url": "https://snrmanufacturing.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【MRI認定試験 攻略講座⑨】SNRを決める因子 — 加算・FOV・スライス厚... Jul 4, 2026 · 放射線ジョブチャンネル運営者のギシオです。 第1回でTR・TEがSNRを動かすことに触れました。今回はSNR（信号雑音比）を決める因子を総ざらいします。SNRは画質の土台であり、分解能・撮像時間との“三すくみ”として毎年問われます。「何を上げると何が犠牲になるか」を体で覚えるのが目標 ...",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "【性能評価試験】SNR測定のやり方を実提出レポート・NEMA規格から解説... Aug 3, 2026 · MR専門技術者認定試験の受験申請では、SNR（信号雑音比）・均一性・スライス厚・T1/T2値の4項目について、性能評価試験を実施しレポートを提出する必要があります。",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "MRI専門試験:SNR測定試験完全ガイド｜磁場Cat．MRI Jan 9, 2026 · MRI専門試験の受験資格要件では、均一ファントムを用いたSNR測定（信号対雑音比の測定）が精度管理項目の一つとして求められています。本記事では、JMRTS（日本MRI専門技術者認定機構）の公式要件とSNR測定の基本に基づき、受験資格として通用するSNR測定方法について整理します。専門的な ...",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 3, Part 2 | Timeframe Rules for SNR and Trendlines In the previous article, we explained rejections against SNR and how confirmation conditions vary depending on the timeframe. This time, starting from that rejection, we will explain on which timeframe you should confirm the breakout. In MSNR, just because the price reacted to a higher-timeframe SNR ...",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【MRI認定試験 攻略講座⑨】SNRを決める因子 — 加算・FOV・スライス厚・コイル｜ギシ｜MRI認定試験勉強を支援する者",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "【MRI認定試験 攻略講座⑨】SNRを決める因子 — 加算・FOV・スライス厚・コイル",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "放射線ジョブチャンネル運営者のギシオです。",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "第1回でTR・TEがSNRを動かすことに触れました。今回はSNR（信号雑音比）を決める因子を総ざらいします。SNRは画質の土台であり、",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "として毎年問われます。「何を上げると何が犠牲になるか」を体で覚えるのが目標です。",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "因子の暗記に入る前に、言葉の意味を押さえておきます。",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "SNR（Signal-to-Noise Ratio・信号雑音比）＝「本当に見たい信号の大きさ」と「余計なノイズの大きさ」の比",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "：励起されたプロトンが発する、横磁化由来のMR信号そのもの（第7回：横磁化がコイルに誘導する電流）",
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "pass": 3
+   },
+   {
+    "quote": "【性能評価試験】SNR測定のやり方を実提出レポート・NEMA規格から解説｜ギシ｜MRI認定試験勉強を支援する者",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "【性能評価試験】SNR測定のやり方を実提出レポート・NEMA規格から解説",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "MR専門技術者認定試験の受験申請では、SNR（信号雑音比）・均一性・スライス厚・T1/T2値の4項目について、性能評価試験を実施しレポートを提出する必要があります。このシリーズでは4項目を1つずつ、実際に提出・受理されたレポート、NEMA規格、学術資料を突き合わせて解説します。今回はSNR測定編です。",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "計算式や手順を解説した記事は他にもありますが、この記事は",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "実際に受理されたレポートの数値で検算し、複数の学術資料とも突き合わせて相違がないことを確認した内容",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "です。数値を入れて自分で検算しながら読み進めてください。",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "頭部用ファントム（直径10cm以上、または保証範囲の85%のいずれか大きい方）",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "体幹部用ファントム（直径20cm以上、または保証範囲の85%）",
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "pass": 3
+   },
+   {
+    "quote": "MRI専門試験:SNR測定試験完全ガイド｜磁場Cat．MRI",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "の受験資格要件では、均一ファントムを用いた",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "（信号対雑音比の測定）が精度管理項目の一つとして求められています。本記事では、JMRTS（日本MRI専門技術者認定機構）の公式要件とSNR測定の基本に基づき、受験資格として通用するSNR測定方法について整理します。専門的な内容ですが、放射線技師の方にとってわかりやすいように解説していきます。",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "最後に有料にはなりますが、私が実際提出したレポートのｐｄｆを添付します。参考にされたい方は是非。",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "まず、MRI専門試験の受験要件としてJMRTS公式サイトで示されている",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "以下の条件を満たす均一ファントムを使用すること。",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "が直径10 cmの円、またはRFコイル補償範囲の85%のうち大きい方を満たすこと。",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "が直径20 cmの円、または補償範囲85%のうち大きい方を満たすこと。",
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 3, Part 2 | Timeframe Rules for SNR and Trendlines｜けーくん",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Chapter 3, Part 2 | Timeframe Rules for SNR and Trendlines",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the previous article, we explained rejections against SNR and how confirmation conditions vary depending on the timeframe.",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This time, starting from that rejection, we will explain on which timeframe you should confirm the breakout.",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In MSNR, just because the price reacted to a higher-timeframe SNR does not mean that a QM or breakout on any timeframe becomes valid.",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The specific timeframe on which to confirm a breakout is determined according to the timeframe of the SNR or trendline.",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding these timeframe relationships forms the foundation for the Storyline that we will explain going forward.",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "1. What Are HTF and LTF?",
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SNR (@SNR_OW) / X 1 624 SNR @SNR_OW Sep 28 Late birthday celebration with the family 🙏 Keg always hits :D this was the year of realization and this next year will be amazing I know it 😎 2",
+    "url": "https://x.com/SNR_OW",
+    "pass": 3
+   },
+   {
+    "quote": "S&R Membership Shopping (@snr_official) / X Follow our other socials too! 🤝 FB: S&R Membership Shopping IG: snr_official",
+    "url": "https://x.com/snr_official",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Interactive (@Snr_Interactive) / X As the Snr interactive team, we develop immersive, story-driven FMV and interactive games. Our 1st project: Love: Fall in Death. Website: snrinteractive.com ...",
+    "url": "https://x.com/Snr_Interactive",
+    "pass": 3
+   },
+   {
+    "quote": "Snr. Cde. Robert Kabushenga (@rkabushenga) / X 2 1K Snr. Cde. Robert Kabushenga @rkabushenga Nov 19 @benmwine it was @nahabwe ’s idea to invite me🤣🤣🤣🤣",
+    "url": "https://x.com/rkabushenga",
+    "pass": 3
+   },
+   {
+    "quote": "ニスイ (@o_snr__) / X Nov 30, 2021 · ꧁ 最 新 話 ꧂ 💜💙𝟵/𝟭𝟭 𝟬:𝟬𝟬 シーモア先行配信開始💙💜 〖笑面夜叉 〗 ニスイ先生 (@o_snr__) *⋆⸜.𝐊𝐄𝐘𝐖𝐎𝐑𝐃.⸝⋆* 🏷背中のキスマーク 💋 🏷〖 負けんなよ 〗 🏷因縁・須藤との再会――.ᐟ💥 🏷「おやじ」と呼ばれる男🥀 ※他 ...",
+    "url": "https://x.com/o_snr__",
+    "pass": 3
+   },
+   {
+    "quote": "SNR (@SNRclub2019) / X 【ご報告】 SNRの今後について、 画像にまとめさせていただきました。 ご一読いただけますと幸いです。 質問等ございましたら、こちらの投稿にコメントしていただけたらご回答申し上げます。 皆様、本当にありがとうございました！ S💚N💛R🩷",
+    "url": "https://x.com/SNRclub2019",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SNR - LinkedIn SNR Venture Capital and Private Equity Principals About us Website https://snr.vc/ Industry Venture Capital and Private Equity Principals Company size 1 employee Type Partnership",
+    "url": "https://www.linkedin.com/company/snrvc",
+    "pass": 3
+   },
+   {
+    "quote": "Amit Gupta - Investing @ SNR; Partnering with founders in ...SNR & Company | LinkedInSNR Bank (A Rural Bank)/ Rural Bank of San Narciso Inc ...David Morgan - Snr. Director, Procurement & Supply Chain ...Snr. Information Security Analyst (Remote) at KnowBe4 ...SNR EDATAS PRIVATE LIMITED | LinkedIn Investing @ SNR; Partnering with founders in robotics, science, and AI infrastructure (Frontier/1, Coc",
+    "url": "https://www.linkedin.com/in/amitgupta6",
+    "pass": 3
+   },
+   {
+    "quote": "SNR & Company | LinkedIn SNR & Company is a leading Chartered Accountants' Firm in India, headquartered in Delhi with branch offices in Pune and Bangalore, delivering high-quality professional services to businesses across India and globally. We specialize in comprehensive financial, regulatory, and advisory solutions designed to help organizations grow sustainably, stay compliant, and make inform",
+    "url": "https://in.linkedin.com/company/snr-&-company",
+    "pass": 3
+   },
+   {
+    "quote": "SNR Bank (A Rural Bank)/ Rural Bank of San Narciso Inc ... SNR Bank (A Rural Bank)/ Rural Bank of San Narciso Inc. | 1,040 (na) tagasubaybay sa LinkedIn. Kaagapay Mula 1957 – Empowering communities, supporting MSMEs, and building brighter futures across Central Luzon. | RB San Narciso is a rural bank established in 1957. OUR MISSION: 1. We shall be a financial partner that provides solutions for b",
+    "url": "https://ph.linkedin.com/company/officialsnrbankph",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "S&R Membership Shopping | Taguig - FacebookS&R Careers - FacebookSNR - FacebookSierra Nevada Realtors | Reno NV - FacebookSNR Electrical Services LLC | Houston TX - FacebookColinas Verdes - Coming soon S&R San Jose Del ... - FacebookSNR Photography - Facebook S&R Membership Shopping, Taguig. 1,656,446 followers · 7,344 talking about this · 16,977 were here. World-class Shopping Experience 🌐🛒 📩 For",
+    "url": "https://www.facebook.com/snrmembershipshopping/",
+    "pass": 3
+   },
+   {
+    "quote": "S&R Careers - FacebookSNR - FacebookSierra Nevada Realtors | Reno NV - FacebookSNR Electrical Services LLC | Houston TX - FacebookColinas Verdes - Coming soon S&R San Jose Del ... - FacebookSNR Photography - Facebook 2 days ago · S&R Careers. 83,800 followers · 235 talking about this. Join our team and unlock opportunities to grow and succeed. Stay with us, Grow with us, Build your future with us!",
+    "url": "https://www.facebook.com/snrcareers/",
+    "pass": 3
+   },
+   {
+    "quote": "SNR - FacebookSierra Nevada Realtors | Reno NV - FacebookSNR Electrical Services LLC | Houston TX - FacebookColinas Verdes - Coming soon S&R San Jose Del ... - FacebookSNR Photography - Facebook Jan 25, 2020 · SNR. 13,298 followers. California-grown, Indian origin. I turn my feelings into music. I created Adrenalin Room. Oct 22, 2026 · Sierra Nevada Realtors, Reno. 3,774 followers · 82 talking abo",
+    "url": "https://www.facebook.com/snrmusic/",
+    "pass": 3
+   },
+   {
+    "quote": "Sierra Nevada Realtors | Reno NV - FacebookSNR Electrical Services LLC | Houston TX - FacebookColinas Verdes - Coming soon S&R San Jose Del ... - FacebookSNR Photography - Facebook Oct 22, 2026 · Sierra Nevada Realtors, Reno. 3,774 followers · 82 talking about this · 3,816 were here. The Sierra Nevada REALTORS® is a trade organization of industry professionals. Nov 12, 2026 · SNR Electrical Servic",
+    "url": "https://www.facebook.com/sierranevadarealtors/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://hearmetrics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hearmetrics.com/about-hearmetrics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hearmetrics.com/about-the-model",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hearmetrics.com/hearing-aids-background-noise",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hearmetrics.com/remote-mics",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hearmetrics.com/snr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hearmetrics.com/hearing-aids-in-noise-guide",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://wiki.supernewroles.com/ja/%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://github-wiki-see.page/m/SuperNewRoles/SuperNewRoles/wiki/%E5%B0%8E%E5%85%A5%E6%96%B9%E6%B3%95",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wiki.supernewroles.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.westjr.co.jp/press/article/2026/11/18/items/261118_00_press_section_insulator.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/SIN_JAPAN",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ntn-snr.com/our-locations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://asg.ua/en/brands/ntn-snr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snrautomations.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.snrmanufacturing.ca/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://snrmanufacturing.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://snr-creative.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/snr-company-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/snr-systems-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/601530-58",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/snr-denton",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/radjobch/n/ncd9bf804db2d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/radjobch/n/nbd75d3299f45",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SNR_OW",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/snr_official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Snr_Interactive",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rkabushenga",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/snrvc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/amitgupta6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/snr-&-company",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ph.linkedin.com/company/officialsnrbankph",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/snrmembershipshopping/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/snrcareers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/snrmusic/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/sierranevadarealtors/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/o_snr__",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SNRclub2019",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SNR",
+   "results": [
+    "https://ja.wikipedia.org/wiki/SNR",
+    "https://en.wikipedia.org/wiki/Signal-to-noise_ratio",
+    "https://hearmetrics.com/snr",
+    "https://www.steelers.com/audio/snr-live",
+    "https://grokipedia.com/page/schweizerische_numismatische_rundschau",
+    "https://www.steelers.com/audio/steelers-audio-network/snr",
+    "https://snr.realtor/",
+    "https://www.geeksforgeeks.org/physics/signal-to-noise-ratio-formula/",
+    "https://www.snrshopping.com/page/welcome-to-sr"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SNR 日本 導入",
+   "results": [
+    "https://wiki.supernewroles.com/ja/導入方法",
+    "https://github-wiki-see.page/m/SuperNewRoles/SuperNewRoles/wiki/導入方法",
+    "https://wiki.supernewroles.com/",
+    "https://www.westjr.co.jp/press/article/2026/11/18/items/261118_00_press_section_insulator.pdf",
+    "https://www.mri.co.jp/knowledge/column/20250729.html",
+    "https://www.jaif.or.jp/information/nea-smr2025",
+    "https://www.wsew.jp/hub/ja-jp/blog/article_69.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SNR 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://note.com/yamamoto_ec/n/ncc92bffa3f69",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SNR Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/SIN_JAPAN",
+    "https://www.ntn-snr.com/ntn-snr-japanese-excellence",
+    "https://www.ntn-snr.com/our-locations",
+    "https://asg.ua/en/brands/ntn-snr",
+    "https://famousbearings.com/product__brand/snr/",
+    "https://www.kuken.com/en/affiliated-company/",
+    "https://www.snr.jp/",
+    "https://www.snr.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "SNR manufacturing customer case study",
+   "results": [
+    "https://www.snrautomations.com/case-studies",
+    "https://www.snrmanufacturing.ca/",
+    "https://snrmanufacturing.com/",
+    "https://snr-creative.com/case-studies",
+    "https://www.snrdigitalmarketing.com/case-studies/",
+    "https://f.hubspotusercontent20.net/hubfs/6326022/Etude+de+cas/Case+Study_NTN-SNR_EN.pdf?hsCtaTracking=41ad940c-f602-47b7-95ed-5bc3e83de2bb|189b4f3b-5150-463f-981b-ce1dc795ac8e",
+    "https://rox-snr.com/wp-content/uploads/rox-bearing-snr-ntn-case-study-success-story-automated-vertical-storage-solution.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SNR white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://www.seoreseller.com/",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SNR founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/snr-company-revenue",
+    "https://prospeo.io/c/snr-systems-revenue",
+    "https://pitchbook.com/profiles/company/601530-58",
+    "https://compworth.com/company/snr-denton",
+    "https://www.cbinsights.com/company/snr-systems/financials",
+    "https://pitchbook.com/profiles/company/249719-59",
+    "https://compworth.com/company/snr-systems"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SNR",
+   "results": [
+    "https://note.com/radjobch/n/ncd9bf804db2d",
+    "https://note.com/radjobch/n/nbd75d3299f45",
+    "https://note.com/safe_thyme6019/n/n3f4126ea19e4",
+    "https://note.com/calm_panda9078/n/n8449efba214f?hl=en",
+    "https://note.com/calm_panda9078/n/n0fbd1f32162d?hl=en",
+    "https://note.com/seigo77",
+    "https://note.com/keen_marten9206/n/n780bb9ca1f33?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SNR",
+   "results": [
+    "https://x.com/SNR_OW",
+    "https://x.com/snr_official",
+    "https://x.com/Snr_Interactive",
+    "https://x.com/rkabushenga",
+    "https://x.com/THE_SNR_SNIPER",
+    "https://x.com/o_snr__",
+    "https://x.com/SNR_ALEXANDER"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SNR",
+   "results": [
+    "https://www.linkedin.com/company/snrvc",
+    "https://www.linkedin.com/in/amitgupta6",
+    "https://in.linkedin.com/company/snr-&-company",
+    "https://ph.linkedin.com/company/officialsnrbankph",
+    "https://uk.linkedin.com/in/david-morgan-49551937",
+    "https://uk.linkedin.com/jobs/view/snr-information-security-analyst-remote-at-knowbe4-4479350973",
+    "https://in.linkedin.com/company/snr-edatas-private-limited"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SNR",
+   "results": [
+    "https://www.facebook.com/snrmembershipshopping/",
+    "https://www.facebook.com/snrcareers/",
+    "https://www.facebook.com/snrmusic/",
+    "https://www.facebook.com/sierranevadarealtors/",
+    "https://www.facebook.com/snrelectricalservices/",
+    "https://www.facebook.com/MMDRealtyMarketing/posts/coming-soon-sr-san-jose-del-monte-bulacanlocationparadise-village-quirino-hwy-sj/1599017485574118/",
+    "https://www.facebook.com/p/SNR-Photography-100066902346139/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SNR note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/saiyou_dekirukun/all",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://ir.note.jp/message",
+    "https://note.com/koala_president"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SNR X 投稿",
+   "results": [
+    "https://zh.wikipedia.org/zh-tw/信噪比",
+    "https://x.com/o_snr__",
+    "https://x.com/SNRclub2019",
+    "https://snr-daily.github.io/",
+    "https://anonymous-post.mobi/archives/77561",
+    "https://www.m-chemical.co.jp/products/departments/mcc/performance_film/product/1200450_9350.html",
+    "https://syosetu.com/bbstopic/top/topicid/8140/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部42頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部42頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部42頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部42頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部42頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式7頁／PDF・画像0件／外部42頁・検索13回）"
+ }
+}

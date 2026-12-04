@@ -1,0 +1,506 @@
+{
+ "name": "SOFIX CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T10:13:58.776384+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "SOFIX CO., LTD. Company Profile | YOKOHAMA, KANAGAWA ... — Find company research, competitor information, contact details & financial data for SOFIX CO., LTD. of YOKOHAMA, KANAGAWA. Get the latest business insights from Dun & Bradstreet.",
+    "url": "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "pass": 3
+   },
+   {
+    "quote": "SOFIX CO., LTD. | Japan Machine Tool Builders' Association — Address: Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan E-mail: imd28@jmtba.or.jp",
+    "url": "https://www.jmtba.or.jp/english/memberlists/sofix-co-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "SOFIX CO., LTD. Company Profile | YOKOHAMA, KANAGAWA ...会社沿革 | 会社案内 | Simple & Direct 株式会社ソフィックスSOFIX合同会社プレハブ・トイレ|レンタル・販売 | プレハブ,ユニットハウス,サイン... — Find company research, competitor information, contact details & financial data for SOFIX CO., LTD. of YOKOHAMA, KANAGAWA. Get the latest business insights from Dun & Bradstreet. 製造業向けのソフトウェアの受託開発を行う会社です。 FA・工作機械・ロボット制御や画像処理、AIを使ったシステムの開発を請け負います。 May 9, ",
+    "url": "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "pass": 3
+   },
+   {
+    "quote": "SOFIX CO., LTD. Company Profile | YOKOHAMA, KANAGAWA ...SOFIX Co. - Crunchbase Company Profile & FundingSofix - Crunchbase Company Profile & FundingSOFIX CORPORATION Company Profile | SHINAGAWA-KU, TOKYO ... — Find company research, competitor information, contact details & financial data for SOFIX CO., LTD. of YOKOHAMA, KANAGAWA. Get the latest business insights from Dun & Bradstreet. SOFIX devel",
+    "url": "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "SOFIX CO., LTD. | Japan Machine Tool Builders' Association",
+    "url": "https://www.jmtba.or.jp/english/memberlists/sofix-co-ltd/",
+    "pass": 3
+   },
+   {
+    "quote": "Room 104, Kikai Shinko Bldg., 3-5-8 Shibakoen, Minato-ku, Tokyo 105-0011, Japan",
+    "url": "https://www.jmtba.or.jp/english/memberlists/sofix-co-ltd/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://sofixbio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sofixbio.com/news/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BEsofix%E3%82%92%E8%A8%AD%E7%AB%8B%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%97%E3%81%9F/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mysofix.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/sofix-co-ltd/460178294",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://dairitenboshu.com/column/detail/soudairiten",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jmtba.or.jp/english/memberlists/sofix-co-ltd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sofixbio.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mysofix.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sofixbiz.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.garrisonminerals.com/sofix-case-study-2022",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/sofix-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.phxequip.com/casestudy-detail/170/sofix-specialty-chemical-plant-equipment-acquisition-removal-remarketing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.appsruntheworld.com/customers-database/customers/view/sofix-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/sofix-profile_b7e087c3c02758ef",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/sofix-co-ltd/460178294",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/sofix-corp/346954083",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SOFIX CO., LTD.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://find-and-update.company-information.service.gov.uk/company/08885555",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_corporation.dc445d6f10b731fdabd153087d1dde78.html",
+    "https://flowntro.com/companies/sofix",
+    "https://www.mysofix.co.jp/",
+    "https://www.sofixpro.com/",
+    "https://www.sofix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SOFIX CO., LTD.",
+   "results": [
+    "https://sofixbio.com/",
+    "https://sofixbio.com/company/",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://www.sofix.co.jp/",
+    "https://www.mysofix.co.jp/",
+    "https://www.sofix.co.jp/company/history/",
+    "https://www.sofix-ip.co.jp/info.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. 株式会社",
+   "results": [
+    "https://www.sofix.co.jp/",
+    "https://sofixbio.com/",
+    "https://sofixbio.com/company/",
+    "https://www.mysofix.co.jp/company/",
+    "https://www.sofix-ip.co.jp/info.html",
+    "https://www.mysofix.co.jp/",
+    "https://www.sofix.co.jp/company/history/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＯＦＩＸ　ＣＯ．，　ＬＴＤ．",
+   "results": [
+    "https://www.sofix.co.jp/",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://www.sofix.co.jp/company/history/",
+    "https://find-and-update.company-information.service.gov.uk/company/08885555",
+    "https://www.zoominfo.com/c/sofix-co-ltd/460178294",
+    "https://mono.ipros.com/en/company/detail/2043853/",
+    "https://www.sofixpro.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIXCO.,LTD.",
+   "results": [
+    "https://www.crunchbase.com/organization/sofix",
+    "https://companycheck.co.uk/company/13829275/ISOFIX-LTD/companies-house-data",
+    "https://exhibition.vifaexpo.com/exhibitor-profile/vifa-expo-2026-comfort-sofa-co-ltd/",
+    "https://th.jobsdb.com/profiles/แววตะวัน-นาวายุทธ-f7Z760ZvPq",
+    "https://sofco.org/",
+    "https://markets.businessinsider.com/index/sofix",
+    "https://find-and-update.company-information.service.gov.uk/company/00842846"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. Japan",
+   "results": [
+    "https://sofixbio.com/",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://www.mysofix.co.jp/",
+    "https://sofixbiz.co.jp/",
+    "https://www.sofix.co.jp/",
+    "https://www.sofix-japan.jp/",
+    "https://www.sofix.co.jp/company/history/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. 日本",
+   "results": [
+    "https://sofixbio.com/",
+    "https://sofixbio.com/company/",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://sofixbiz.co.jp/",
+    "https://www.mysofix.co.jp/",
+    "https://www.sofix.co.jp/",
+    "https://www.sofix.co.jp/company/information/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. K.K.",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://jpn.bizdirlib.com/node/374703",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_corporation.dc445d6f10b731fdabd153087d1dde78.html",
+    "https://find-and-update.company-information.service.gov.uk/company/08885555",
+    "https://rocketreach.co/sofix-profile_b7e087c3c02758ef",
+    "https://sofixbio.com/",
+    "https://www.sofix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. 日本 導入",
+   "results": [
+    "https://sofixbio.com/",
+    "https://sofixbio.com/news/株式会社sofixを設立いたしました/",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://www.mysofix.co.jp/",
+    "https://www.mysofix.co.jp/products/",
+    "https://www.sofix.co.jp/",
+    "https://www.sofix.co.jp/business/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.zoominfo.com/c/sofix-co-ltd/460178294",
+    "https://dairitenboshu.com/column/detail/soudairiten",
+    "https://www.jmtba.or.jp/english/memberlists/sofix-co-ltd/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.sofix.co.jp/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.sofmap.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. Japan",
+   "results": [
+    "https://sofixbio.com/",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://www.mysofix.co.jp/",
+    "https://sofixbiz.co.jp/",
+    "https://www.sofix.co.jp/",
+    "https://www.sofix-japan.jp/",
+    "https://www.sofix.co.jp/company/history/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.garrisonminerals.com/sofix-case-study-2022",
+    "https://www.linkedin.com/company/sofix-llc",
+    "https://www.phxequip.com/casestudy-detail/170/sofix-specialty-chemical-plant-equipment-acquisition-removal-remarketing",
+    "https://www.appsruntheworld.com/customers-database/customers/view/sofix-japan",
+    "https://www.syspro.com/customer-success/",
+    "https://www.sofix.co.jp/products/sofixcan_omega/PDF/ΩEyeCaseStudy_Rev011.pdf",
+    "https://www.sofix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.shopify.com/partners",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/sofix-profile_b7e087c3c02758ef",
+    "https://www.zoominfo.com/c/sofix-co-ltd/460178294",
+    "https://www.zoominfo.com/c/sofix-corp/346954083",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://www.crunchbase.com/organization/sofix-co",
+    "https://www.crunchbase.com/organization/sofix",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_corporation.dc445d6f10b731fdabd153087d1dde78.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SOFIX CO., LTD.",
+   "results": [
+    "https://note.com/like_seal480",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/brave_raven4464",
+    "https://note.com/kentabright",
+    "https://note.com/kizantei/n/nc899936a8f4b?hl=en",
+    "https://note.com/yuugure0_0/n/n4206f473e528"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SOFIX CO., LTD.",
+   "results": [
+    "https://x.com/sofix_11",
+    "https://x.com/sofix_lopezoshd",
+    "https://x.com/_Sofix_",
+    "https://x.com/sofixinvest",
+    "https://x.com/hashtag/SOFIX",
+    "https://x.com/SofixSg",
+    "https://x.com/sofix8_1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SOFIX CO., LTD.",
+   "results": [
+    "https://www.linkedin.com/company/sofix-ai",
+    "https://www.linkedin.com/company/sofix-llc",
+    "https://in.linkedin.com/company/sosuv-consulting-private-limited",
+    "https://co.linkedin.com/in/sofix",
+    "https://rs.linkedin.com/in/dragan-panić-6a1229375",
+    "https://ae.linkedin.com/in/james-w-clay",
+    "https://www.linkedin.com/company/sofix-global-consulting"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SOFIX CO., LTD.",
+   "results": [
+    "https://www.facebook.com/SofixproSG/",
+    "https://www.facebook.com/p/Sofix-Prints-Ltd-100051506456384/",
+    "https://www.facebook.com/p/The-Sofix-61559175007623/",
+    "https://www.facebook.com/people/Sofix-Lab/61593928644809/",
+    "https://www.facebook.com/sofixdata/",
+    "https://www.facebook.com/sofix47/",
+    "https://www.facebook.com/SofixAccessTechnologies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.dnb.com/business-directory/company-profiles.sofix_co_ltd.927b42ad7ae94ac1bdd53de7cc555c7a.html",
+    "https://shachomeikan.jp/industry_article/2464",
+    "https://sofixbio.com/company/",
+    "https://www.sofix.co.jp/",
+    "https://www.sofix.co.jp/company/message/",
+    "https://shachomeikan.jp/corporations/22668"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SOFIX CO., LTD. X 投稿",
+   "results": [
+    "https://x.com/sofix_11",
+    "https://www.instagram.com/x._.sofix/",
+    "https://x.com/sofix_xr",
+    "https://www.instagram.com/x.sofix_/",
+    "https://www.instagram.com/_.sofix.x_/",
+    "https://x.com/_Sofix_",
+    "https://www.sofix.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

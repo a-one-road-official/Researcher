@@ -1,0 +1,986 @@
+{
+ "name": "SINICO",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T10:19:14.871252+00:00",
+ "official_url": "https://sinico.com/",
+ "identified_by": "search:ddgs:google:SINICO",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "La nostra impronta nel tempo",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Per un servizio rapido e professionale.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dal 2016 Sinico è presente nel territorio statunitense alla periferia di Cleveland “Sinico US”, un importante punto di riferimento per i clienti americani che possono contare su un stretto servizio di assistenza, installazione e ricambistica in tempi estremamente ridotti.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sempre al fianco del nostro cliente",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La nostra missione è creare macchine sempre più veloci.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Produttività macchina fino a",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", diametro di presa fino a 80mm, lunghezza pezzo finito fino a 120mm.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", diametro di presa fino a 190mm,",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", diametro di presa fino a 10-115mm, lunghezza pezzo finito fino a 300-2050mm.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Macchina di finitura ISO dotata con 50 mandrini e 3 + 3 assi CNC per lavorazione pesanti e precise",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Smussatura – Sfacciatura – Foratura in asse e fuori asse – Foratura profonda in asse e fuori asse – Filettatura – Tornitura con pezzo statico – Barenatura – Fresatura – Profilatura",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "E’ totalmente protetta nel suo intero perimetro di una barriera di sicurezza ed è provvista dell’Integrazione completa della normativa CE.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Vuoi maggiori informazioni sui prodotti offerti dalla nostra azienda?",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Sinico OPENDAYS 2025 Welcome to the Sinico workshop! Please step in, immerse yourself in the distinctive and unique sound of our parts production. See how our machines components come to…",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Il valore della nostra azienda Lavorazioni più complesse per rendere più versatili le nostre macchine La produzione di questi componenti è resa possibile grazie a un significativo aggiornamento dei nostri…",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intensive Speaking Practice",
+    "url": "https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn real English with videos.",
+    "url": "https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Level up your English with YouTube videos.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding Sinico-Japanese cultural fusion can enhance our appreciation of both traditions.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Learn real English with videos.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "please sign in below to access the content.",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Set display preferences",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Revision of the OED is a long-term project, and oed.com is a living text, updated every three months. Modifications may include:",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "corrections and revisions to definitions, especially to improve clarity, accuracy, or intelligibility;",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "new or updated pronunciations (transcriptions and audio files);",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "new or revised etymological information and improved coverage of variant spellings;",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "new senses or phrases added in print and online updates since OED2 (1989).",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Oxford University Press. (n.d.).",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier Profile of SINICO MANUFACTURING SRL | Top Customers - Top Products",
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "pass": 3
+   },
+   {
+    "quote": "VIA DEL PROGRESSO, 28",
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "pass": 3
+   },
+   {
+    "quote": "From left to right: Mr. Alessandro Casalini, Sales Engineer, NUM Italy, Mr. Christian Cisco, Production Manager SINICO, Mr. Marco Battistotti, NTC Manager NUM Italy.",
+    "url": "https://www.num.com/references/sinico/",
+    "pass": 3
+   },
+   {
+    "quote": "The two Flexium 68 CNCs on the TOP 21000 (Flexium is already used as the standard CNC system on SINICO’s other machine families) provide the ultimate flexibility for a machine of this size; they offer almost unlimited customisation potential for performing a whole array of operations.",
+    "url": "https://www.num.com/references/sinico/",
+    "pass": 3
+   },
+   {
+    "quote": "The combination of a strong and reliable machine with a flexible, high-performance control unit is the key for successful production and fast changeover from one production phase to the next. With the collaboration of SINICO and NUM, another highly competitive and future orientated machine has been realised, targeting the production and assembly lines of the world’s market.",
+    "url": "https://www.num.com/references/sinico/",
+    "pass": 3
+   },
+   {
+    "quote": "Operating Profit Margin",
+    "url": "https://yra.no/en/company/936858171/finances",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ", diametro barre da 6 a 95mm, lunghezza pezzo finito fino a 400mm.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", diametro barre da 10 a 115 mm, lunghezza pezzo finito fino a 1050 mm.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", diametro barre da 4 a 55 mm, lunghezza pezzo finito fino a 200mm.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": ", diametro barre da 6 a 110mm, lunghezza pezzo finito fino a 700mm.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Lavorazione delle estremità di barre, tubi, stampati e forgiati per mezzo di 2 teste contrapposte aventi ognuna massimo 3 mandrini.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Macchina per la lavorazione alle estremità, dotata di caricatore/dispositivo di trasferimento barre con passo del pellegrino per barre pesanti.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "E’ totalmente protetta nel suo intero perimetro di una barriera di sicurezza ed è provvista dell’Integrazione completa della normativa CE.",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nippli: settori di applicazione e tipologie",
+    "url": "https://sinico.com/",
+    "pass": 1
+   },
+   {
+    "quote": "meanings listed in OED's entry for the word",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Originally published as part of the entry for",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "The two Flexium 68 CNCs on the TOP 21000 (Flexium is already used as the standard CNC system on SINICO’s other machine families) provide the ultimate flexibility for a machine of this size; they offer almost unlimited customisation potential for performing a whole array of operations.",
+    "url": "https://www.num.com/references/sinico/",
+    "pass": 3
+   },
+   {
+    "quote": "Double turning carriag.",
+    "url": "https://www.num.com/references/sinico/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Sinico- とは 日本語訳と意味 | Goong.com - 新世代の辞書",
+    "url": "https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "We studied the Sinic influences on Japanese art.",
+    "url": "https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "（私たちは日本の芸術に対する中国の影響を研究しました",
+    "url": "https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico-Japanese とは 日本語訳と意味 | Goong.com - 新世代の辞書",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico-Japanese とは 日本語訳と意味",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "「Sinico-Japanese」について詳しく説明します",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "シニコ・ジャパニーズ（Sinico-Japanese）",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "「シニコ・ジャパニーズ」とは、中国と日本の文化、言語、または民族に関連する特徴を指す言葉です",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "この用語は、特に日本語における中国語の影響や、日本の文化における中国の要素に焦点を当てています",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "言語的には、中国語から借用した語彙や文法構造を含み、日本の漢字や漢文学にも関係しています",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "The Sinico-Japanese influence is evident in many aspects of Japanese art.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "シニコ・ジャパニーズの影響は、多くの日本の芸術に見られます",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Scholars often study Sinico-Japanese relations to understand historical interactions.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "The Sinico-Japanese vocabulary in modern Japanese demonstrates the evolution of language.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "現代日本語におけるシニコ・ジャパニーズの語彙は、言語の進化を示しています",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Many Sinico-Japanese terms have become integral to Japanese literature.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "多くのシニコ・ジャパニーズの用語は、日本文学に不可欠なものとなっています",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Understanding Sinico-Japanese cultural fusion can enhance our appreciation of both traditions.",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "「シニコ」は「中国的な」という意味の「シニック（Sinic）」から派生しており、「ジャパニーズ」は「日本的な」という意味の「Japanese」に由来します",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "この組み合わせは、中国と日本の関係の深さを示しています",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "シニコ・ジャパニーズ (Sinico-Japanese) の発音は英語に近く、「シニコジャパニーズ」とも表記されます",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Sino-Japanese (シノ・ジャパニーズ)",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "China-Japan relationship (中日関係)",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Purely Japanese (純粋な日本の) (純日本的な)",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "以上のように、「シニコ・ジャパニーズ」という言葉は、中国と日本の言語や文化の相互作用を理解する上で重要です",
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico-Japanese, adj. & n. meanings, etymology and more | Oxford English Dictionary",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico-Japanese, adj. & n.",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Entry history for Sinico-Japanese, adj. & n.",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   },
+   {
+    "quote": "Factsheet for Sinico-Japanese, adj. & n.",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Sinico- とは 日本語訳と意味 | Goong.com - 新世代の辞書 — Sinico- とは 日本語訳と意味 「Sinico-」は、特に言語学や文化に関連する用語で、主に中国に関連する事柄を指します。これは「中国的」または「中国に関連する」という意味合いを持っており、通常、言語、文化、または地理的なコンテキストで使用されます。 定義と説明 「Sinico-」は ...",
+    "url": "https://goong.com/ja/word/sinico-とは-日本語訳と意味/",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico-Japanese とは 日本語訳と意味 | Goong.com - 新世代の辞書 — Many Sinico-Japanese terms have become integral to Japanese literature. 多くのシニコ・ジャパニーズの用語は、日本文学に不可欠なものとなっています。 Understanding Sinico-Japanese cultural fusion can enhance our appreciation of both traditions.",
+    "url": "https://goong.com/ja/word/sinicojapanese-とは-日本語訳と意味/",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico Service Srlのすべてのカタログと技術パンフレット — Sinico Service Srlのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/sinico-service-srl-244677.html",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico - Automatic cutting and end-finishing machines — Our company produces machine tools for different sectors: Automotive, Railway, Naval, Aerospace, Construction and we are constantly evolving.",
+    "url": "https://sinico.com/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Company - Discover the over 50-years lasting history of ... — Our operating philosophy is born from the experience of the company’s founder, Egidio Sinico. This same philosophy continues to inspire his adult children, leaving a permanent imprint of devotion to work, product quality and correct market placement. The experience acquired in more than 50 years of business serves as a valuable guid",
+    "url": "https://sinico.com/about/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "SINICO-JAPANESE Definition & Meaning - Merriam-Webster — The meaning of SINICO-JAPANESE is Chinese as adapted and used in Japanese.",
+    "url": "https://www.merriam-webster.com/dictionary/Sinico-Japanese",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico-Japanese, adj. & n. meanings, etymology and more ... — What is the etymology of the word Sinico-Japanese? Sinico-Japanese is formed within English, by compounding. Etymons: Sinico- comb. form, Japanese adj.",
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico-Japanese とは 日本語訳と意味 | Goong.com - 新世代の辞書 — The Sinico-Japanese vocabulary in modern Japanese demonstrates the evolution of language. 現代日本語におけるシニコ・ジャパニーズの語彙は、言語の進化を示しています。 Many Sinico-Japanese terms have become integral to Japanese literature.",
+    "url": "https://goong.com/ja/word/sinicojapanese-とは-日本語訳と意味/",
+    "pass": 3
+   },
+   {
+    "quote": "Custom Carpet Solutions | SINICO — SINICO provides custom carpet solutions for hotels, casinos, airports, cruise ships and commercial spaces, from design and production to installation.",
+    "url": "https://sinicocarpet.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico MTM US - Sinico Service — Sinico Machine Tool Manufacturing USA boasts a team specialized in the assistance and installation of machinery from the Italian headquarters, a warehouse with spare parts and dedicated personnel.",
+    "url": "https://sinico.com/sinico-mtm-us/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "Supplier Profile of SINICO MANUFACTURING SRL - Matchory — Get verified and independent inside information about the customer relations of SINICO MANUFACTURING SRL.",
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "pass": 3
+   },
+   {
+    "quote": "SINICO - NUM — SINICO’s headquarters and production facility are based in Montebello Vicentino in Italy’s north-east. The modern and highly organised company employs a staff of 50 and its owner follows a strict policy based on research, innovation and investment, channelling efforts into the pursuit of new solutions and ideas for a dynamic, constantly ...",
+    "url": "https://www.num.com/references/sinico/",
+    "pass": 3
+   },
+   {
+    "quote": "SINICO AS - 936858171 - Finance Info — Detailed yearly finacials for SINICO AS, revenues, net income, total assets, total equity, tax, balance sheet, cash flow, income statement, financial ratios, and more.",
+    "url": "https://yra.no/en/company/936858171/finances",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico Service - Crunchbase Company Profile & Funding — Sinico Service designs and manufactures CNC transfer machines for cutting and processing pipes and bars.",
+    "url": "https://www.crunchbase.com/organization/sinico-service",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico B.V., Beringen, Belgium - North Data — Cash on hand Cost of materials Earnings Earnings CAGR Employee number Equity Equity ratio Liabilities Number of public fundings per year Patents per year Pension provisions Real estate Receivables Return on equity Return on sales Revenue Revenue CAGR Revenue per employee Taxes Tax ratio Total assets Total public funding per year Trademarks per ...",
+    "url": "https://www.northdata.com/Sinico+B·V·,+Beringen/KBO+0472.701.388",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Supplier Profile of SINICO MANUFACTURING SRL | Top Customers - Top Products",
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "pass": 3
+   },
+   {
+    "quote": "SINICO MANUFACTURING SRL",
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "pass": 3
+   },
+   {
+    "quote": "Customers of SINICO MANUFACTURING SRL",
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "pass": 3
+   },
+   {
+    "quote": "Top Customers of SINICO MANUFACTURING SRL",
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery and Plant Facilities",
+    "url": "https://yra.no/en/company/936858171/finances",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Luca Sinico (@luca_sinico) / X It is interesting to see the various ways people approach the concept of \"growth\", especially since I have to discuss this topic as a manager, and also when mentoring people People always want to \"grow\", but aren't often aware whether how to exactly do that 22 Luca Sinico @luca_sinico May 9, 2024 GIF DG MEME 🇪🇺",
+    "url": "https://x.com/luca_sinico",
+    "pass": 3
+   },
+   {
+    "quote": "sinico (@dam_lokote) / X sinico’s posts @dam_lokote hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/dam_lokote",
+    "pass": 3
+   },
+   {
+    "quote": "becka sinico (@_Rebeckasinico) / Posts / X 🤍 0 0 📎 becka sinico _Rebeckasinico Feb 11 O que fazer quando você quer curtir o carnavalzinho mas trabalha amanhã",
+    "url": "https://x.com/_Rebeckasinico",
+    "pass": 3
+   },
+   {
+    "quote": "JP El Sinico (@JP_ElSinico) / Posts / X JP El Sinico (@JP_ElSinico) - Posts - A QUIEN ME DIO SABIDURÍA DARÉ GLORIA COMPOSITOR - PROD. Y ALGO + Booking - elsinisoyyo@gmail.c... | X (formerly Twitter)",
+    "url": "https://x.com/JP_ElSinico",
+    "pass": 3
+   },
+   {
+    "quote": "Simon Nicholas (@sinico) / Posts / X Feb 10, 2009 · Simon Nicholas (@sinico) - Posts - | X (formerly Twitter) sinico Location: Manchester, England Joined: Feb 10, 2009 1051 152 91",
+    "url": "https://x.com/sinico",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico (@doubletthink) / X 99 followers · 546 following. Joined Jul 2015. See the latest conversations with @doubletthink",
+    "url": "https://x.com/doubletthink",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Sinico MTM US - LinkedIn Sinico MTM US | 183 followers on LinkedIn. The Sinico company has been designing and manufacturing machine tools for cutting and machining at the ends since 1962. The baggage accumulated in 60 ...",
+    "url": "https://www.linkedin.com/company/sinico-mtm-us-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "400+ \"Sinico\" profiles | LinkedIn View the profiles of professionals named \"Sinico\" on LinkedIn. There are 400+ professionals named \"Sinico\", who use LinkedIn to exchange information, ideas, and opportunities.",
+    "url": "https://www.linkedin.com/pub/dir/+/Sinico/",
+    "pass": 3
+   },
+   {
+    "quote": "Simone Sinico - Capo area Comunicazione e Innovazione ...Federico Sinico - Strategic Purchasing, Supplier Development ...Mirko Sinico - KU Leuven | LinkedInSINICO Charles - Propriétaire gérant | LinkedInMirko Sinico - SGI Group Ltd | LinkedIn Simone Sinico Capo area Comunicazione e Innovazione Confindustria Vicenza Vicenza, Veneto, Italia 1808 follower Oltre 500 collegamenti Vedi i collegamenti in",
+    "url": "https://it.linkedin.com/in/simone-sinico",
+    "pass": 3
+   },
+   {
+    "quote": "Federico Sinico - Strategic Purchasing, Supplier Development ...Mirko Sinico - KU Leuven | LinkedInSINICO Charles - Propriétaire gérant | LinkedInMirko Sinico - SGI Group Ltd | LinkedIn Strategic Purchasing, Supplier Development & Quality · Strategic Sourcing Manager / Category Manager with 15+ years experience within Supply Chain Management, in the marine and energy market, shows strong competenc",
+    "url": "https://it.linkedin.com/in/federico-sinico-4151271a7",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Sinico Service | Montebello Vicentino - FacebookSinico | Camisano Vicentino - FacebookGrazia Sinico (@mariagrazia.sinico) • Facebook, Connect with ...Amy Sinico (@amy.sinico) • Facebook, Connect with friendsSelena Sinico (@selena.sinico) • Facebook, Connect with friendsSamuele Sinico - FacebookEl Sinico - Facebook Dec 15, 2025 · Sinico Service, Montebello Vicentino. 459 followers · 1 talking about",
+    "url": "https://www.facebook.com/Sinicoservice/",
+    "pass": 3
+   },
+   {
+    "quote": "Sinico | Camisano Vicentino - Facebook Jun 9, 2026 · Sinico, Camisano Vicentino. 32,125 likes · 1 talking about this. Jewellery Made in Italy Since 1969 - Find Out the Collection Chicca Make a Wish!",
+    "url": "https://www.facebook.com/SinicoJewels/",
+    "pass": 3
+   },
+   {
+    "quote": "Grazia Sinico (@mariagrazia.sinico) • Facebook, Connect with ... Grazia Sinico is on Facebook. Join Facebook to connect with Grazia Sinico and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/mariagrazia.sinico/",
+    "pass": 3
+   },
+   {
+    "quote": "Amy Sinico (@amy.sinico) • Facebook, Connect with friends Amy Sinico is on Facebook. Join Facebook to connect with Amy Sinico and others you may know. Facebook gives people the power to share and makes the world more open and connected.",
+    "url": "https://www.facebook.com/amy.sinico/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://sinico.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://goong.com/ja/word/sinico-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/sinico-service-srl-244677.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://shincoh.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinkohir.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinco-inc.com/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.syensqo.com/ja/japan/syensqo-japan-ltd",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sino-Japanese",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/Sinico-Japanese",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oed.com/dictionary/sinico-japanese_adj?tl=true",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://goong.com/ja/word/sinicojapanese-%E3%81%A8%E3%81%AF-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3%E3%81%A8%E6%84%8F%E5%91%B3/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sinicocarpet.com/",
+    "status": "http_520",
+    "method": "http"
+   },
+   {
+    "url": "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.num.com/references/sinico/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://getlatka.com/companies/ncino.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yra.no/en/company/936858171/finances",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sinico-service",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.com/company-revenue-lookup/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/luca_sinico",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/dam_lokote",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_Rebeckasinico",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/JP_ElSinico",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/sinico-mtm-us-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pub/dir/+/Sinico/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/simone-sinico",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/in/federico-sinico-4151271a7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Sinicoservice/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SinicoJewels/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/mariagrazia.sinico/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/amy.sinico/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sinico",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/doubletthink",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SINICO",
+   "results": [
+    "https://ja.wikipedia.org/wiki/Sing_Out!",
+    "https://grokipedia.com/page/crambus_sinicolellus",
+    "https://sinico.com/sinico-mtm-us/?lang=en",
+    "https://www.merriam-webster.com/dictionary/Sinico-",
+    "https://sinico.com/?lang=en",
+    "https://sipilounickel.com/",
+    "https://enciclopediaiberoamericana.com/cinico-o-sinico/",
+    "https://dle.rae.es/sínico",
+    "https://www.spanishdict.com/translate/cínico"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SINICO 日本 導入",
+   "results": [
+    "https://goong.com/ja/word/sinico-とは-日本語訳と意味/",
+    "https://goong.com/ja/word/sinicojapanese-とは-日本語訳と意味/",
+    "https://pdf.directindustry.com/ja/pdf/sinico-service-srl-244677.html",
+    "https://sinico.com/?lang=en",
+    "https://sinico.com/about/?lang=en",
+    "https://diamond.jp/articles/-/403540",
+    "https://www.kk-shinko.com/case/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINICO 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://shincoh.co.jp/",
+    "https://www.shinkohir.co.jp/en/",
+    "https://sinco-inc.com/",
+    "https://www.syensqo.com/ja/japan/syensqo-japan-ltd",
+    "https://shinkokiki.co.jp/",
+    "https://www.sunco.co.jp/",
+    "https://www.nittoshinko.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINICO Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Sino-Japanese",
+    "https://www.merriam-webster.com/dictionary/Sinico-Japanese",
+    "https://www.oed.com/dictionary/sinico-japanese_adj",
+    "https://goong.com/ja/word/sinicojapanese-とは-日本語訳と意味/",
+    "https://sendico.com/",
+    "https://en.wiktionary.org/wiki/Sinico-Japanese",
+    "https://sinico.com/?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINICO manufacturing customer case study",
+   "results": [
+    "https://sinicocarpet.com/",
+    "https://sinico.com/sinico-mtm-us/?lang=en",
+    "https://matchory.com/supplier/sinico-manufacturing-srl",
+    "https://www.num.com/references/sinico/",
+    "https://sinch.com/customer-stories/",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://sinico.com/?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINICO white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINICO founded funding employees revenue",
+   "results": [
+    "https://getlatka.com/companies/ncino.com",
+    "https://yra.no/en/company/936858171/finances",
+    "https://www.crunchbase.com/organization/sinico-service",
+    "https://companydata.com/company-revenue-lookup/",
+    "https://www.northdata.com/Sinico+B·V·,+Beringen/KBO+0472.701.388",
+    "https://www.dealstreetasia.com/stories/sg-fintech-startup-ipid-raises-16m-in-series-a-funding-497091",
+    "https://www.thecentersquare.com/national/article_a4fd35d7-7285-4275-9640-7988f1642de3.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SINICO",
+   "results": [
+    "https://note.com/tag/php2shell",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SINICO",
+   "results": [
+    "https://x.com/luca_sinico",
+    "https://x.com/dam_lokote",
+    "https://x.com/_Rebeckasinico",
+    "https://x.com/JP_ElSinico",
+    "https://x.com/cinisioracing",
+    "https://x.com/doubletthink",
+    "https://x.com/chemiometria"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SINICO",
+   "results": [
+    "https://www.linkedin.com/company/sinico-mtm-us-inc.",
+    "https://www.linkedin.com/pub/dir/+/Sinico/",
+    "https://it.linkedin.com/in/simone-sinico",
+    "https://it.linkedin.com/in/federico-sinico-4151271a7",
+    "https://be.linkedin.com/in/mrksnc",
+    "https://fr.linkedin.com/in/sinico-charles-56a11888",
+    "https://lt.linkedin.com/in/mirkosinico"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SINICO",
+   "results": [
+    "https://www.facebook.com/Sinicoservice/",
+    "https://www.facebook.com/SinicoJewels/",
+    "https://www.facebook.com/mariagrazia.sinico/",
+    "https://www.facebook.com/amy.sinico/",
+    "https://www.facebook.com/selena.sinico/",
+    "https://www.facebook.com/samuele.sinico/",
+    "https://www.facebook.com/100068108634429/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINICO note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.com/daichi_shiraiwa",
+    "https://sinico.com/?lang=en",
+    "https://newscast.jp/smart/news/3312996"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SINICO X 投稿",
+   "results": [
+    "https://x.com/sinico",
+    "https://x.com/doubletthink",
+    "https://sinico.com/?lang=en",
+    "https://x.com/SonicOfficialJP",
+    "https://x.com/dazaibisexuau/status/2127567670312644710",
+    "https://www.yomiuri.co.jp/national/incident/20261110-GYT1T00360/",
+    "https://xclyp.com/?lang=zh-TW"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部36頁・検索13回）"
+ }
+}

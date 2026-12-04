@@ -1,0 +1,900 @@
+{
+ "name": "Shahaf PY Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜CONCRETE_ADDITIVE_MANUFACTURING｜未接触",
+ "researched_at": "2026-12-04T10:43:55.215101+00:00",
+ "official_url": "https://www.shahaf-py.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We produce autonomous 3D printers that utilize your everyday local concrete, ensuring optimal cost efficiency and perfect suitability for your specific use case.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "ORDER YOUR PRINTER TODAY",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We partner with you to design, customize, and implement 3D concrete printing solutions precisely tailored to your vision, empowering you to build your business efficiently and confidently across housing, infrastructure, renewable energy, security, ocean structures, and beyond.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Building tomorrow, today: Smart, advanced, and mobile construction printers",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Next generation, cutting-edge, advanced software for intelligent 3D printing",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fully customized 3D concrete printing mixes that uses your local concrete",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From consultation to setup, and from printing support to mix development - we're with you every step of the way.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re committed to reducing waste, pollution, and inefficiency through smarter, greener building processes.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "From autonomous mobile printers to AI-powered software and customized mixes - we’ll upgrade your capabilities.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   },
+   {
+    "quote": "WE ARE LEADING THE FUTURE OF 3D CONCRETE PRINTING WITH THE DAILY CONCRETE YOU USE EVERY DAY",
+    "url": "https://www.shahaf-py.com/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Leading the future of 3D concrete printing using your local daily concrete mix",
+    "url": "https://www.shahaf-py.com/vision",
+    "pass": 1
+   },
+   {
+    "quote": "At Shahaf PY, our vision is clear: to revolutionize the global construction industry through 3D concrete printing, based on sustainability, innovation, and excellence. By integrating environmental, social, and governance (ESG) principles into everything we do, we are setting the standard for responsible, advanced construction.",
+    "url": "https://www.shahaf-py.com/vision",
+    "pass": 1
+   },
+   {
+    "quote": "is committed to making construction simple and accessible. Through quality, scalability, and innovation - we lead the 3D concrete printing revolution.",
+    "url": "https://www.shahaf-py.com/vision",
+    "pass": 1
+   },
+   {
+    "quote": "We are committed to simplifying the construction process and transforming how the world builds. By focusing on quality, scalability, and innovation, Shahaf PY is poised to lead the 3D concrete printing revolution.",
+    "url": "https://www.shahaf-py.com/vision",
+    "pass": 1
+   },
+   {
+    "quote": "Research priority signal",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Priority signal means this entry may be worth researching within the Claw & Talon thesis. It does not mean investable, suitable, endorsed, available, or likely to produce returns.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Mobile autonomous robotic concrete-printing systems for on-site or factory deployment",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Real-time management of changing concrete material properties during deposition",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Open local-material workflow using standard delivered concrete rather than a proprietary mix",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated printing heads, pumps, mixers, and robotic components",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Intelligent digital planning and software control for geometry-to-structure production",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Coordinated multi-robot printing, including synchronized KUKA systems",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Rapid production of customized housing and low-rise building structures",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "On-demand precast architectural elements, molds, urban furniture, and landscape components",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Roads and complex infrastructure elements made without bespoke conventional formwork",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Protective barriers, hardened utility enclosures, and temporary defense or security structures",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Renewable-energy, industrial, and logistics-site structures produced near deployment locations",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Service-bureau production for architects, engineers, developers, and industrial design partners",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is based on public-source research, Claw & Talon curation, and editorial judgment. Inclusion does not imply endorsement, partnership, investment, or a recommendation to transact. Readers should still confirm current status, customers, funding, and product claims before relying on this profile.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "explains how profiles are researched, where automated drafting is used, and how corrections work; the",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "documents how evidence is graded, what counts as an independent source, and why some profiles are excluded from search indexing.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies the canonical company website, mobile construction printers, intelligent printing software, local-concrete materials lab, housing and infrastructure positioning, defense or government collaboration invitation, and Kibbutz Moran, Israel contact location.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Israel Innovation Authority company profile: Shahaf PY Ltd",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies the Israeli company profile, registration context, 2020 establishment listing, 22 employees, initial-revenues stage, autonomous 3D-printing technology, real-time material-management description, Eran Carmi and Tom Shaked leadership, and Innovation Authority support.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "A third-generation stonemason is looking to transform construction with 3D printing (CTech)",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies Shahaf PY’s independent-startup origin story, reported 2023 founding, $1.5M latest and $2.5M total investment, 25 employees, standard-local-concrete approach, hardware-software-materials architecture, strategic collaborations, defense and infrastructure applications, customer segments, and active production floor.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies the Moran location, 11-50 employee range, autonomous local-concrete printer positioning, coordinated KUKA printing update, production activity, first-home competition, and public team references.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY CEO Eran Carmi announces production division and first Israeli 3D-concrete home",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies the company-reported production-division launch, first-home printing milestone, use of locally sourced standard concrete, integrated machine/software/design/execution workflow, and named technical and strategic contributors.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY Expands into Concrete 3D Printing Manufacturing - Israel Electronics News",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY Expands into Concrete 3D Printing Manufacturing",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "The company plans service bureaus and robotic platforms for construction and defense, aiming to scale from prototyping to serial production in 3D-printed concrete",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY, a company based in Kibbutz Moran and active in 3D concrete printing for the construction industry, is looking to expand its business model beyond supplying printing systems and build a full manufacturing operation — from service bureaus for prototyping and production runs to the future deployment of robots on construction sites and in defense applications.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "The company’s roots lie in the world of complex architectural projects. About five years ago, it decided to enter the field of printed architecture after identifying a gap between the design vision of architects and engineers and the production capabilities available in the market.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "“We went out into the world looking for printers capable of producing facades and complex architectural elements, and realized there were no printers truly designed for architecture, design, and construction,” Carmi said. “The challenge was both scale and raw material, and that is where we realized our advantage would be in concrete printing.”",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "To address this challenge, the company has also developed software that manages the printing process, plans work paths, supports BIM integration, and aims to translate complex design into industrial execution.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "According to Carmi, the technology’s main advantage is its ability to break free from the constraints of traditional formwork and molds. Instead of producing each component according to a rigid قالب, different and complex shapes can be printed in customized form, with relatively fast transitions between versions and products.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "“Architects today do not want to remain loyal to a mold,” he said. “Partly because AI tools now allow designs to be generated very quickly, there is a growing need for much more flexible execution.” In his view, the combination of digital planning, robotic printing, and material control opens a new space for formal freedom alongside functional manufacturing.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "For Shahaf, this is not only a technological opportunity but also a business opportunity: offering the construction sector a way to produce complex components faster, with greater flexibility, and with more precise use of material.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "A full platform, from AI-based design to on-site printing",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "“In my opinion, the major breakthrough between prototype manufacturing and serial production will happen דווקא in concrete,” Carmi said.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Alongside its civilian activity, Shahaf also sees potential in the defense market. According to Carmi, work in this sector began after October 7, with the rapid printing of fortifications for communities. Since then, the company has also been examining ballistic protection applications and direct field printing.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "His longer-term vision is a system that could move on a tracked platform, connect to a concrete source, and print in the field according to the required geometry, with as high a level of autonomy as possible. “The goal is for the end user to be able to do everything in the field,” he said.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking ahead, Carmi sees Shahaf as a company that connects digital design, AI, and industrial manufacturing. One of the capabilities the company is developing is software that can convert a design generated in AI tools into a plan that is adapted for execution by the printer.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "If that direction matures, Shahaf will seek to position itself not only as a supplier of printing systems, but as a manufacturing platform for printed concrete — one that links architecture, engineering, robotics, and materials, and is aimed at serving the construction, infrastructure, and defense markets.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "3D Printing",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Gilat to Lead Chile’s Tsunami Warning Project",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "The AI Price War: Meta and xAI Take Aim at OpenAI and Anthropic’s Moat",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Nexar Launches BADAS 2.0 Accident Prediction Model",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Cognata’s Surprising Military Box",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "At Shahaf PY, we believe that the way to revolutionize construction is by collaborating with people who care. Construction companies, architects, defense or government agencies - we welcome partnerships with those who share our vision.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Mobile autonomous robotic concrete-printing systems for on-site or factory deployment",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Renewable-energy, industrial, and logistics-site structures produced near deployment locations",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Service-bureau production for architects, engineers, developers, and industrial design partners",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Provides independent ecosystem corroboration of the active Israeli company, Moran location, mobile 3D-concrete printers, standard-concrete and local-supply-chain positioning, 11-50 employee range, and construction, infrastructure, and industrial-automation categories.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies CEO Eran Carmi’s public explanation of Shahaf PY’s defense and industrial resilience thesis, including local robotic production of infrastructure and reduced dependence on imported materials; the statements are company-positioning evidence, not proof of a qualified military deployment.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "What export-control, supply-chain, manufacturing, or classified-market constraints could affect U.S. and allied adoption?",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY Expands into Concrete 3D Printing Manufacturing - Israel Electronics News",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY Expands into Concrete 3D Printing Manufacturing",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY, a company based in Kibbutz Moran and active in 3D concrete printing for the construction industry, is looking to expand its business model beyond supplying printing systems and build a full manufacturing operation — from service bureaus for prototyping and production runs to the future deployment of robots on construction sites and in defense applications.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "To address this challenge, the company has also developed software that manages the printing process, plans work paths, supports BIM integration, and aims to translate complex design into industrial execution.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "“Architects today do not want to remain loyal to a mold,” he said. “Partly because AI tools now allow designs to be generated very quickly, there is a growing need for much more flexible execution.” In his view, the combination of digital planning, robotic printing, and material control opens a new space for formal freedom alongside functional manufacturing.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "“In my opinion, the major breakthrough between prototype manufacturing and serial production will happen דווקא in concrete,” Carmi said.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Looking ahead, Carmi sees Shahaf as a company that connects digital design, AI, and industrial manufacturing. One of the capabilities the company is developing is software that can convert a design generated in AI tools into a plan that is adapted for execution by the printer.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "If that direction matures, Shahaf will seek to position itself not only as a supplier of printing systems, but as a manufacturing platform for printed concrete — one that links architecture, engineering, robotics, and materials, and is aimed at serving the construction, infrastructure, and defense markets.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Dassault Systèmes Brings AI Agents to Engineering and Manufacturing",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Valens Appointed Dean Martin to Lead the Automotive Business Unit",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Model Poisoning and AI Manipulation: New Cyber Risks Reach the Automotive Industry",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Hardware & Industrial",
+    "url": "https://innovationisrael.org.il/en/importWinner/516922044/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Protective barriers, hardened utility enclosures, and temporary defense or security structures",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "The links below are visible public references used for source discipline around company identity, status, funding, customer, acquisition, public-company, or other material claims where available.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies the Israeli company profile, registration context, 2020 establishment listing, 22 employees, initial-revenues stage, autonomous 3D-printing technology, real-time material-management description, Eran Carmi and Tom Shaked leadership, and Innovation Authority support.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Verifies Shahaf PY’s independent-startup origin story, reported 2023 founding, $1.5M latest and $2.5M total investment, 25 employees, standard-local-concrete approach, hardware-software-materials architecture, strategic collaborations, defense and infrastructure applications, customer segments, and active production floor.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "What customer, revenue, product, and technical evidence supports the company story?",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "What evidence verifies Shahaf PY's current customer traction, deployment status, and revenue concentration?",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "sector page for market context, related subcategories, and other Israeli companies in this part of the database.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Elbit Systems Acquired Cananda-based International Submarine Engineering (ISE)",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Visitor comments may be checked through an automated spam detection service. All our processors and third party providers comply with GDPR requirements and apply privacy by design and necessary measure to ensure that personal data is being processed and handled in accordance with requirements. The list of our third party service providers and processors is listed above.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HOME | Shahaf PY — At Shahaf PY, we believe that the way to revolutionize construction is by collaborating with people who care. Construction companies, architects, defense or government agencies - we welcome partnerships with those who share our vision.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SOFTWARE | Shahaf PY — Shahaf PY | We produce and deliver advanced mobile 3D printers, ready to work with your local concrete anywhere in the world. Our software.",
+    "url": "https://www.shahaf-py.com/software",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY | Israeli Robotics & Autonomy Startup — Sep 3, 2026 · Shahaf PY emerged from the operating context of Shahaf Stone & Marble, giving the company a practical connection to architectural elements, stone processing, fabrication, and customer requirements that a university-only spinout might lack.",
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "תדפיס לי בית בבקשה: המהפכה הישראלית בבנייה — Jun 1, 2026 · ערן כרמי, מנכ\"ל חברת SHAHAF PY שאחראית על המיזם ומפתחת מדפסות טכנולוגיות להדפסה תלת ממדית בבטון עבור יישומי בנייה מתקדמים, מספר בראיון ל\"ממון\" מה עומד מאחורי המיזם שאותו הוא מגדיר \"היסטוריה בשוק ...",
+    "url": "https://www.ynet.co.il/economy/article/yokra14786085",
+    "pass": 3
+   },
+   {
+    "quote": "HOME | Shahaf PY — Shahaf PY | We produce and deliver advanced mobile 3D printers, ready to work with your local concrete anywhere in the world.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 3
+   },
+   {
+    "quote": "SOFTWARE - Shahaf PY — Shahaf PY | We produce and deliver advanced mobile 3D printers, ready to work with your local concrete anywhere in the world. Our software.",
+    "url": "https://www.shahaf-py.com/software",
+    "pass": 3
+   },
+   {
+    "quote": "MATERIALS LAB | Shahaf PY — We mix Shahaf PY’s materials lab focuses on adapting traditional construction mixes to fit 3D printing.",
+    "url": "https://www.shahaf-py.com/materials",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY — Robotics Hardware & Autonomous Systems Dossier — Shahaf PY develops robotic three-dimensional concrete-printing systems for buildings, infrastructure and industrial structures. Its printers combine multi-axis motion, pumping and extrusion with digital toolpaths that turn parametric designs into layered concrete forms.",
+    "url": "https://www.kmeans.io/company/shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY Expands into Concrete 3D Printing Manufacturing — Mar 19, 2026 · Looking ahead, Carmi sees Shahaf as a company that connects digital design, AI, and industrial manufacturing. One of the capabilities the company is developing is software that can convert a design generated in AI tools into a plan that is adapted for execution by the printer.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY LTD — Shahaf PY's core of the company's technology is the ability to manage material that changes in real time. Different and complex shapes can be printed in a customized manner, with a relatively quick transition from version to version and product to product.",
+    "url": "https://innovationisrael.org.il/en/importWinner/516922044/",
+    "pass": 3
+   },
+   {
+    "quote": "HOME | Shahaf PY — From consultation to setup, and from printing support to mix development - we're with you every step of the way. We’re committed to reducing waste, pollution, and inefficiency through smarter, greener building processes.",
+    "url": "https://www.shahaf-py.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MATERIALS LAB | Shahaf PY — Our lab leads continuous R&D in mixes, additives, and rheology control to improve every aspect of the printing process. Local materials = lower transport costs = lower environmental impact. Our clients save money and reduce emissions.",
+    "url": "https://www.shahaf-py.com/materials",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "We collect personal data such as email address and names on various forms - all forms present in this website include consent checkboxes and clear reason for collecting the data: general inquiries on our products, newsletter subscription, professional inquiries job applications. All forms are designed in accordance with GDPR requirements.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "An anonymized string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service privacy policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "We use Mailchimp to collect email addresses and send periodical marketing materials to our customers.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Handling and management of all email addresses and mailing operations is conducted under GDPR terms and guidelines provided by Mailchimp.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Primary Contact (a.k.a. \"Notification Email Address\"):",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "- this email is designated for receiving notices under the Google Ads Data Processing Terms.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "Request for Receiving Data Associated with One’s Email Address",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "In order to request access for all data associated with a given email address, users may submit the request",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": ". Users then receive an email with a link to a page with all related information.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "The link is valid for 24 hours. Users may submit additional request for the same email address once in every 24 hours.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "A request for anonymization should be sent separately: User may select the data he or she wishes the site owner to anonymize so it cannot be linked to his or her email address any longer. An email confirmation will be sent once linked data has been successfully anonymized.",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   },
+   {
+    "quote": "For all privacy-specific concerns inquiries, you may contact us at",
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Shahaf PY - LinkedIn But we’re more than just a hardware company. Shahaf 3D delivers complete, end-to-end solutions for businesses looking to adopt 3D concrete printing quickly and effectively.",
+    "url": "https://www.linkedin.com/company/shahaf-py",
+    "pass": 3
+   },
+   {
+    "quote": "#בניה #חדשנות #3dcp #constructiondurable - LinkedIn Last week, we received an additional 5 robot arms, KUKA and ABB, at Shahaf PY’s premises to be assembled for our 3D concrete printers for global partners. 🤖🌍 Why?",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7264576789841104896/",
+    "pass": 3
+   },
+   {
+    "quote": "Eran Carmi - ערן כרמי - Founder & CEO at SHAHAF PY | 3D ...Shahaf PY Office - תלמידים ב-ORT Colleges | LinkedInShahaf PY’s Post - LinkedInShahaf PY Develops Custom Concrete Formulations for ...Shahaf PY’s Post - LinkedIn At SHAHAF PY, my team and I are working to expand what industries can design and manufacture with concrete. We develop advanced 3D concrete printing technologies, combining Materi",
+    "url": "https://il.linkedin.com/in/eran-carmi",
+    "pass": 3
+   },
+   {
+    "quote": "Shahaf PY Office - תלמידים ב-ORT Colleges | LinkedIn תלמידים ב-ORT Colleges · חינוך: ORT Colleges · מיקום: Tiberias. הצג Shahaf PY Office פרופיל ב-LinkedIn, קהילה מקצועית של מיליארד חברים.",
+    "url": "https://il.linkedin.com/in/shahaf-py-office-b079a6381",
+    "pass": 3
+   },
+   {
+    "quote": "Eran Carmi - ערן כרמי - Founder & CEO at SHAHAF PY | 3D ...SHAHAF PY LTD - Israel Company Information加藤貞顕 - WikipediaShahaf PY | Additive Manufacturing Company - AMPulseShahaf PY LTD At SHAHAF PY, my team and I are working to expand what industries can design and manufacture with concrete. We develop advanced 3D concrete printing technologies, combining Materials, Movement... Jan 15, 2024 · Israel",
+    "url": "https://il.linkedin.com/in/eran-carmi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.shahaf-py.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shahaf-py.com/vision",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/shahaf_py/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/Shopify",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/shahaf_py/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://clawandtalon.capital/startup-shahaf-py",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://techtime.news/2026/03/19/shahaf-py/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://innovationisrael.org.il/en/importWinner/516922044/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shopify.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/shahaf-py",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7264576789841104896/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/eran-carmi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/shahaf-py-office-b079a6381",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://il.linkedin.com/in/eran-carmi",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Shahaf PY 日本 導入",
+   "results": [
+    "https://www.shahaf-py.com/",
+    "https://www.shahaf-py.com/software",
+    "https://clawandtalon.capital/startup-shahaf-py",
+    "https://www.instagram.com/shahaf_py/",
+    "https://www.ynet.co.il/economy/article/yokra14786085",
+    "https://www.jfpi.or.jp/greenprinting/product/detail/id=6809",
+    "https://prtimes.jp/main/html/rd/p/000000034.000032190.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shahaf PY 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/Shopify",
+    "https://www.shahaf-py.com/",
+    "https://www.shahaf-py.com/software",
+    "https://www.instagram.com/shahaf_py/",
+    "https://il.linkedin.com/company/shahaf-py",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shahaf PY Japan",
+   "results": [
+    "https://www.shahaf-py.com/",
+    "https://www.shahaf-py.com/materials",
+    "https://www.instagram.com/shahaf_py/",
+    "https://clawandtalon.capital/startup-shahaf-py",
+    "https://www.kmeans.io/company/shahaf-py",
+    "https://www.kycisrael.com/companies/516922044/shahaf-py-ltd/",
+    "https://il.linkedin.com/company/shahaf-py"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shahaf PY manufacturing customer case study",
+   "results": [
+    "https://clawandtalon.capital/startup-shahaf-py",
+    "https://techtime.news/2026/03/19/shahaf-py/",
+    "https://innovationisrael.org.il/en/importWinner/516922044/",
+    "https://www.shahaf-py.com/",
+    "https://www.shahaf-py.com/materials",
+    "https://il.linkedin.com/company/shahaf-py",
+    "https://www.calcalistech.com/ctechnews/article/id38khxqn"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shahaf PY white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.shopify.com/partners",
+    "https://partner.vw.com/",
+    "https://www.seoreseller.com/",
+    "https://www.shopify.com/partners/blog/shopify-partner-program-tiers",
+    "https://dictionary.cambridge.org/us/dictionary/english/reseller",
+    "https://partners.adobe.com/digitalexperience/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shahaf PY founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Shahaf PY",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/kentabright",
+    "https://note.com/inokun/n/n7efa91c9eeb2",
+    "https://note.com/asakoi_558",
+    "https://note.com/keigosakatsume",
+    "https://note.com/yasaitokudamono_/n/n55d5f026f21a",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Shahaf PY",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Shahaf PY",
+   "results": [
+    "https://www.linkedin.com/company/shahaf-py",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7264576789841104896/",
+    "https://il.linkedin.com/in/eran-carmi",
+    "https://il.linkedin.com/in/shahaf-py-office-b079a6381",
+    "https://www.linkedin.com/posts/shahaf-py_constructionmaterials-materialscience-activity-7416113568007434240-Lbcw",
+    "https://www.linkedin.com/posts/shahaf-py_sustainableconstruction-3dconcreteprinting-activity-7172926493780492289-e1mf",
+    "https://www.linkedin.com/posts/shahaf-py_activity-7091743028939255808-bvMB"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Shahaf PY",
+   "results": [
+    "https://www.facebook.com/shahafya/",
+    "https://www.facebook.com/capoya/",
+    "https://www.facebook.com/shahafxy/",
+    "https://www.facebook.com/orshahaf/",
+    "https://www.facebook.com/ShahafDan25/",
+    "https://www.facebook.com/shahaf.livnat/",
+    "https://www.facebook.com/100090576168586/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shahaf PY note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.shahaf-py.com/",
+    "https://www.shahaf-py.com/team",
+    "https://il.linkedin.com/in/eran-carmi",
+    "https://www.kycisrael.com/companies/516922044/shahaf-py-ltd/",
+    "https://www.ampulse.online/company/shahaf-py",
+    "https://innovationisrael.org.il/en/importWinner/516922044/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Shahaf PY X 投稿",
+   "results": [
+    "https://www.shahaf-py.com/",
+    "https://x.com/_shahaf_",
+    "https://www.instagram.com/shahaf_py/",
+    "https://x.com/PerezShahaf",
+    "https://www.instagram.com/x.shahaf__/",
+    "https://www.instagram.com/p/DbI8OU3td8s/",
+    "https://x.com/sahaf______/status/2127731015359606954"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部18頁・検索12回）"
+ }
+}

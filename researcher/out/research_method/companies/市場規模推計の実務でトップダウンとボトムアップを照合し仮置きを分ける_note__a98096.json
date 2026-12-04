@@ -8,185 +8,21 @@
  ],
  "context": "推定",
  "kind": "market",
- "researched_at": "2026-12-02T09:42:08.062492+00:00",
+ "researched_at": "2026-12-04T09:59:20.489780+00:00",
  "evidence": {
-  "実例": [
-   {
-    "quote": "Analysts reconcile model discrepancies by isolating conversion assumptions and conducting sensitivity analyses across best-case, base-case, and worst-case scenarios.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, consider an enterprise supply chain software tool designed for mid-market manufacturing companies. An analyst might start with total worldwide enterprise software spend. From there, the analyst applies percentage filters to isolate supply chain management software, mid-sized manufacturing organizations, and specific geographic territories.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Serviceable Addressable Market represents the portion of the TAM that fits an organization's specific product features, geographic boundaries, compliance limitations, and distribution channels. For example, if software supports only English-speaking markets and mid-sized enterprises, SAM includes only businesses meeting those exact criteria.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Build probabilistic sensitivity models: Rather than relying on a single static number, construct best-case, base-case, and worst-case scenarios by adjusting key variables across a standard range.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "筆者がこれまで支援してきた企業の多くは、市場規模を過大評価したまま参入し、事業計画が破綻する事例を繰り返してきました",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "筆者が支援したある消費財メーカーでは、市場機会分析を実施せずに新カテゴリーに参入した結果、想定市場規模の5分の1しか存在せず、3年で撤退を余儀なくされました",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "理論上の全市場規模をそのまま自社の獲得可能市場として扱い、売上予測を立ててしまうケースが後を絶ちません",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "結果として計画の大幅な見直しを迫られ、初期投資の多くが無駄になりました",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "例えば「健康食品市場」ではなく「30-40代女性向けの機能性表示食品で、月額5000円以上の継続購買層を対象とする通販市場」というレベルまで具体化します",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "筆者の経験では、両方の方式で算出し、結果を照合することで推定精度が高まります",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "例えば全国展開が難しい場合は特定地域に限定し、ECのみの販売なら店舗購買層を除外します",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "市場浸透率の設定では、類似カテゴリーの過去事例を参考にしますが、市場環境の違いを考慮した補正が必要です",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "ある食品メーカーが健康志向の高まりを受けて、プロテイン入り菓子市場への参入を検討したケースを紹介します",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "結果、SAMは200億円と推定されました",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "で購買意向率30%を確認し、CLT調査で試食評価を実施した結果、味と食感の改良が必要と判明しました",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "事前の市場機会分析が、現実的な計画立案と経営陣の承認獲得に貢献した事例です",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "別の事例として、ある",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "企業が中小企業向けCRMツール市場への参入を検討した際、市場機会分析の結果、参入を見送った判断も重要です",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "市場機会分析の結果は、単なる数字の羅列ではなく、経営判断を支える戦略ストーリーとして提示する必要があります",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "※実在する市場統計と仮想ケースの計算を明確に分けます",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば「日本のアパレル市場」と「国内の衣類・服装雑貨BtoC-EC市場」は一致しません",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば基準市場100億円、条件Aに当てはまる割合20%、そのうち実際に提供可能な割合50%なら、対象市場は10億円です",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "弱点は、最上位の統計が正しくても、途中で使う顧客比率や到達可能性が弱い仮定なら、結果全体が不確実になることです",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば100万セッション、CVR2%、注文当たり売上2万円の場合、年間注文数は2万件、売上は4億円です",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "例えば仮想市場が2023年100億円、2025年121億円であれば、2年間のCAGRは10%です",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "市場規模推計表の最小項目は、①行ID、②市場定義、③基準年、④基準市場規模、⑤絞り込み条件、⑥適用係数、⑦推計結果、⑧単位、⑨根拠資料、⑩確度、⑪レビュー状況です",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "9．仮想アパレルA社のケース｜市場の大きさから投資判断まで",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "［1］経済産業省「令和7年度電子商取引に関する市場調査の結果を取りまとめました」（2026年10月21日）",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "［3］経済産業省「令和6年度電子商取引に関する市場調査の結果を取りまとめました」（2025年8月26日）",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "新規事業開発・市場参入戦略の実務｜顧客検証から事業モデル設計・参入判断・撤退基準まで",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Bottom-up market sizing estimates total market value by multiplying quantifiable micro-level units—such as prospective customer accounts or product volumes—by the average realized selling price. This method grounds forecasts in operational transaction mechanics, customer counts, and verifiable sales channel capacity.",
     "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
@@ -386,135 +222,19 @@
     "first_seen": "2026-11-07"
    }
   ],
-  "一次情報の探し方": [
-   {
-    "quote": "Secondary research establishes the foundation of any market model. Analysts gather verified data points from government statistical offices, financial regulatory filings, trade publications, and established industry reports. These sources provide macro unit counts, regional import and export volumes, and broad industry spending categories.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "二つ目の失敗は、既存統計データの無批判な引用です",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "業界団体の発表する市場規模や調査会社のレポートをそのまま使用し、自社の事業特性に合わせた再計算を怠るパターンです",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "これらの統計は市場全体の動向把握には有用ですが、特定セグメントや新しい製品カテゴリーの機会評価には不十分です",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "トップダウン方式では、既存の市場統計や業界レポートから総市場規模を特定し、自社の定義に合わせて調整します",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "既存カテゴリーへの参入なら、市場統計や業界レポートの総市場規模を自社の定義に合わせて調整するトップダウン方式が向いています",
-    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "※実在する市場統計と仮想ケースの計算を明確に分けます",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "金額で示す際は、「どの取引が含まれ、含まれないか」を定義しないと、異なる統計を比較して誤った結論になります",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "企業の売上は会計上の収益認識や返品控除等の基準で集計される一方、市場調査は別の取引額定義を採用することがあります",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "特に重要なのは、最初に見つけた公的統計を、そのまま自社のTAMと呼ばないことです",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「衣類・服装雑貨等」全体の統計には、A社が扱わない低価格帯や顧客層も入っています",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "3．公開統計の正しい使い方｜実在データと推計の境界",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、統計値は丸められているため、掲載値から再計算した増減率には小さな差が生じることがあります",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "実務では、①公的統計を選ぶ、②自社が扱わない範囲を除外する、③セグメント比率の根拠を集める、④集計の重複を確認する、⑤仮定値に範囲を持たせる、という手順で行います",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "弱点は、最上位の統計が正しくても、途中で使う顧客比率や到達可能性が弱い仮定なら、結果全体が不確実になることです",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "「公的統計を使っているから推計が正しい」とは言えません",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "経産省のEC調査、政府統計、業界団体の公開資料、各社の決算資料、自社POS・ECデータなどを集め、資料名・公表日・対象期間・URL・担当者を残します",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "計算式・単位・統計の範囲、顧客セグメント重複、経営計画との整合をレビューします",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "M01｜国内衣類・服装雑貨等BtoC-EC｜2025年｜28,941億円｜経産省公表・二次資料照合｜確認済みの公開市場統計",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗①：広い業界統計を自社TAMと呼んでしまう",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "失敗⑤：トップダウンとボトムアップが合わないのに都合の良い数字だけ採用する",
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "戦略・業務・IT・DX／AI・PMOの5領域を対象に、各領域の役割、プロジェクトの進め方、課題解決の手…",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "The TAM, SAM, and SOM framework establishes three nested levels of market potential, targetable reach, and near-term market capture.",
     "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
@@ -877,45 +597,319 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "Secondary research establishes the foundation of any market model. Analysts gather verified data points from government statistical offices, financial regulatory filings, trade publications, and established industry reports. These sources provide macro unit counts, regional import and export volumes, and broad industry spending categories.",
+    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "二つ目の失敗は、既存統計データの無批判な引用です",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "業界団体の発表する市場規模や調査会社のレポートをそのまま使用し、自社の事業特性に合わせた再計算を怠るパターンです",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "これらの統計は市場全体の動向把握には有用ですが、特定セグメントや新しい製品カテゴリーの機会評価には不十分です",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "トップダウン方式では、既存の市場統計や業界レポートから総市場規模を特定し、自社の定義に合わせて調整します",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "既存カテゴリーへの参入なら、市場統計や業界レポートの総市場規模を自社の定義に合わせて調整するトップダウン方式が向いています",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "※実在する市場統計と仮想ケースの計算を明確に分けます",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "金額で示す際は、「どの取引が含まれ、含まれないか」を定義しないと、異なる統計を比較して誤った結論になります",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "企業の売上は会計上の収益認識や返品控除等の基準で集計される一方、市場調査は別の取引額定義を採用することがあります",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "特に重要なのは、最初に見つけた公的統計を、そのまま自社のTAMと呼ばないことです",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「衣類・服装雑貨等」全体の統計には、A社が扱わない低価格帯や顧客層も入っています",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "3．公開統計の正しい使い方｜実在データと推計の境界",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、統計値は丸められているため、掲載値から再計算した増減率には小さな差が生じることがあります",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "実務では、①公的統計を選ぶ、②自社が扱わない範囲を除外する、③セグメント比率の根拠を集める、④集計の重複を確認する、⑤仮定値に範囲を持たせる、という手順で行います",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "弱点は、最上位の統計が正しくても、途中で使う顧客比率や到達可能性が弱い仮定なら、結果全体が不確実になることです",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "「公的統計を使っているから推計が正しい」とは言えません",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "経産省のEC調査、政府統計、業界団体の公開資料、各社の決算資料、自社POS・ECデータなどを集め、資料名・公表日・対象期間・URL・担当者を残します",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "計算式・単位・統計の範囲、顧客セグメント重複、経営計画との整合をレビューします",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "M01｜国内衣類・服装雑貨等BtoC-EC｜2025年｜28,941億円｜経産省公表・二次資料照合｜確認済みの公開市場統計",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗①：広い業界統計を自社TAMと呼んでしまう",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "失敗⑤：トップダウンとボトムアップが合わないのに都合の良い数字だけ採用する",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "Analysts reconcile model discrepancies by isolating conversion assumptions and conducting sensitivity analyses across best-case, base-case, and worst-case scenarios.",
+    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "For example, consider an enterprise supply chain software tool designed for mid-market manufacturing companies. An analyst might start with total worldwide enterprise software spend. From there, the analyst applies percentage filters to isolate supply chain management software, mid-sized manufacturing organizations, and specific geographic territories.",
+    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Serviceable Addressable Market represents the portion of the TAM that fits an organization's specific product features, geographic boundaries, compliance limitations, and distribution channels. For example, if software supports only English-speaking markets and mid-sized enterprises, SAM includes only businesses meeting those exact criteria.",
+    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Build probabilistic sensitivity models: Rather than relying on a single static number, construct best-case, base-case, and worst-case scenarios by adjusting key variables across a standard range.",
+    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "筆者がこれまで支援してきた企業の多くは、市場規模を過大評価したまま参入し、事業計画が破綻する事例を繰り返してきました",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "筆者が支援したある消費財メーカーでは、市場機会分析を実施せずに新カテゴリーに参入した結果、想定市場規模の5分の1しか存在せず、3年で撤退を余儀なくされました",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "理論上の全市場規模をそのまま自社の獲得可能市場として扱い、売上予測を立ててしまうケースが後を絶ちません",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "結果として計画の大幅な見直しを迫られ、初期投資の多くが無駄になりました",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "例えば「健康食品市場」ではなく「30-40代女性向けの機能性表示食品で、月額5000円以上の継続購買層を対象とする通販市場」というレベルまで具体化します",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "筆者の経験では、両方の方式で算出し、結果を照合することで推定精度が高まります",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "例えば全国展開が難しい場合は特定地域に限定し、ECのみの販売なら店舗購買層を除外します",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "市場浸透率の設定では、類似カテゴリーの過去事例を参考にしますが、市場環境の違いを考慮した補正が必要です",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "ある食品メーカーが健康志向の高まりを受けて、プロテイン入り菓子市場への参入を検討したケースを紹介します",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "結果、SAMは200億円と推定されました",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "で購買意向率30%を確認し、CLT調査で試食評価を実施した結果、味と食感の改良が必要と判明しました",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "事前の市場機会分析が、現実的な計画立案と経営陣の承認獲得に貢献した事例です",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "別の事例として、ある",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "企業が中小企業向けCRMツール市場への参入を検討した際、市場機会分析の結果、参入を見送った判断も重要です",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "市場機会分析の結果は、単なる数字の羅列ではなく、経営判断を支える戦略ストーリーとして提示する必要があります",
+    "url": "https://researto.com/column/market-opportunity-analysis-tam-sam-som-calculation-research-design/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "※実在する市場統計と仮想ケースの計算を明確に分けます",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば「日本のアパレル市場」と「国内の衣類・服装雑貨BtoC-EC市場」は一致しません",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば基準市場100億円、条件Aに当てはまる割合20%、そのうち実際に提供可能な割合50%なら、対象市場は10億円です",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "弱点は、最上位の統計が正しくても、途中で使う顧客比率や到達可能性が弱い仮定なら、結果全体が不確実になることです",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば100万セッション、CVR2%、注文当たり売上2万円の場合、年間注文数は2万件、売上は4億円です",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "例えば仮想市場が2023年100億円、2025年121億円であれば、2年間のCAGRは10%です",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "市場規模推計表の最小項目は、①行ID、②市場定義、③基準年、④基準市場規模、⑤絞り込み条件、⑥適用係数、⑦推計結果、⑧単位、⑨根拠資料、⑩確度、⑪レビュー状況です",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "9．仮想アパレルA社のケース｜市場の大きさから投資判断まで",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "［1］経済産業省「令和7年度電子商取引に関する市場調査の結果を取りまとめました」（2026年10月21日）",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "［3］経済産業省「令和6年度電子商取引に関する市場調査の結果を取りまとめました」（2025年8月26日）",
+    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/kakizaway/n/n0922fa9c4878",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/pingdun/n/nfe1ecc79b94b",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ote_walk/n/n84135dbb9b34",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/daikichi_con/n/n7a54ae90a327",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/shijochosa_labo/n/n8cac054490c1",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://otemachiprep.com/glossary/bottom-up-vs-top-down-forecasting/",
-    "status": "ok",
-    "method": "browser"
    },
    {
     "url": "https://note.com/bespokepartner/n/n3b0e4b414ebc",
@@ -923,12 +917,12 @@
     "method": "http"
    },
    {
-    "url": "https://asana.com/ja/resources/top-down-approach",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/paradigm_shifter/n/nff367609a508",
+    "url": "https://note.com/sakurasaku_negio/n/n0f1005afeb98",
     "status": "ok",
     "method": "http"
    },
@@ -938,7 +932,42 @@
     "method": "http"
    },
    {
-    "url": "https://zac.go.oro.com/news/news-2076.html",
+    "url": "https://note.com/michinaru/n/ncec350323d2c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/good_deer4202/n/nd7256de96f3e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/hennge/n/n170cda672e51",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://keisemi.github.io/empirical_business_economics/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/goodaction/n/n54ebe2003083",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digital-shift.jp/platformer/221222",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shacho-college.com/courses/sp-management-second/lectures/412954",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://otemachiprep.com/glossary/bottom-up-vs-top-down-forecasting/",
     "status": "ok",
     "method": "http"
    },
@@ -958,9 +987,9 @@
     "method": "http"
    },
    {
-    "url": "https://www.hrpro.co.jp/series_detail.php?t_no=4078",
+    "url": "https://asana.com/ja/resources/top-down-approach",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
    },
    {
     "url": "https://hr-trend-lab.mynavi.jp/column/organizational-development/9196/",
@@ -968,14 +997,29 @@
     "method": "http"
    },
    {
-    "url": "https://www.sbbit.jp/article/cont1/29620",
+    "url": "https://note.com/superworm/n/ncdb74277abad",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scholar.google.com/citations?user=ScVidKwAAAAJ&hl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.keio.ac.jp/en/researcher/100011488/published-papers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://researchmap.jp/nakashimay/presentations/55368062",
     "status": "ok",
     "method": "browser"
    },
    {
-    "url": "https://takakuka.jp/column/organization/top-down-old.html",
+    "url": "https://www.sanno.ac.jp/undergraduate/library/cpir4n0000006hnm-att/260201.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://www.roadtooffer.com/blog/market-sizing-step-by-step",
@@ -1013,31 +1057,35 @@
   {
    "query": "市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など） site:note.com",
    "results": [
-    "https://note.com/kakizaway/n/n0922fa9c4878",
     "https://note.com/pingdun/n/nfe1ecc79b94b",
-    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://note.com/daikichi_con/n/n7a54ae90a327",
-    "https://note.com/shijochosa_labo/n/n8cac054490c1",
-    "https://note.com/shijochosa_labo/n/n7648b1cfab60"
+    "https://note.com/bespokepartner/n/n3b0e4b414ebc",
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "https://note.com/sakurasaku_negio/n/n0f1005afeb98",
+    "https://note.com/go_go_career/n/ne53c2a53c2cd",
+    "https://note.com/michinaru/n/ncec350323d2c",
+    "https://note.com/toshi_iwamoto/n/n4757202c64fb",
+    "https://note.com/ikemori/n/n56d0e99e999f",
+    "https://note.com/keigo_yoshida/n/nfd375b9b4b63",
+    "https://note.com/p_on_management/n/n73b7d278400c"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など） note",
    "results": [
-    "https://otemachiprep.com/glossary/bottom-up-vs-top-down-forecasting/",
-    "https://note.com/pingdun/n/nfe1ecc79b94b",
     "https://note.com/bespokepartner/n/n3b0e4b414ebc",
-    "https://asana.com/ja/resources/top-down-approach",
-    "https://note.com/paradigm_shifter/n/nff367609a508",
-    "https://note.com/go_go_career/n/ne53c2a53c2cd",
-    "https://zac.go.oro.com/news/news-2076.html",
-    "https://comemo.nikkei.com/n/n4836083ea750",
-    "https://industry-co-creation.com/management/99711"
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "https://note.com/good_deer4202/n/nd7256de96f3e",
+    "https://note.com/hennge/n/n170cda672e51",
+    "https://keisemi.github.io/empirical_business_economics/",
+    "https://note.com/goodaction/n/n54ebe2003083",
+    "https://digital-shift.jp/platformer/221222",
+    "https://shacho-college.com/courses/sp-management-second/lectures/412954",
+    "https://researchmap.jp/nakashimay/presentations/55368062"
    ],
    "engines": [
     "yahoo_jp"
@@ -1054,8 +1102,8 @@
     "https://sony-acceleration-platform.com/article807.html",
     "https://note.com/pingdun/n/nfe1ecc79b94b",
     "https://asana.com/ja/resources/top-down-approach",
-    "https://www.hrpro.co.jp/series_detail.php?t_no=4078",
-    "https://hr-trend-lab.mynavi.jp/column/organizational-development/9196/"
+    "https://hr-trend-lab.mynavi.jp/column/organizational-development/9196/",
+    "https://jp.smartsheet.com/top-down-bottom-up-approach"
    ],
    "engines": [
     "yahoo_jp"
@@ -1065,20 +1113,19 @@
   {
    "query": "市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など） 事例",
    "results": [
-    "https://otemachiprep.com/glossary/bottom-up-vs-top-down-forecasting/",
-    "https://sony-acceleration-platform.com/article807.html",
-    "https://note.com/paradigm_shifter/n/nff367609a508",
-    "https://asana.com/ja/resources/top-down-approach",
-    "https://note.com/pingdun/n/nfe1ecc79b94b",
-    "https://note.com/bespokepartner/n/n3b0e4b414ebc",
-    "https://zac.go.oro.com/news/news-2076.html",
-    "https://www.sbbit.jp/article/cont1/29620",
-    "https://takakuka.jp/column/organization/top-down-old.html"
+    "https://note.com/goodaction/n/n54ebe2003083",
+    "https://note.com/superworm/n/ncdb74277abad",
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "https://scholar.google.com/citations?user=ScVidKwAAAAJ&hl=ja",
+    "https://www.keio.ac.jp/en/researcher/100011488/published-papers/",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
+    "https://note.com/hennge/n/n170cda672e51",
+    "https://www.sanno.ac.jp/undergraduate/library/cpir4n0000006hnm-att/260201.pdf"
    ],
    "engines": [
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 8
   },
   {
    "query": "market sizing top-down bottom-up reconcile assumptions table",
@@ -1103,18 +1150,22 @@
   {
    "query": "site:note.com 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）",
    "results": [
-    "https://note.com/pingdun/n/nfe1ecc79b94b",
-    "https://note.com/jgiajfid_5293/n/nfff6807ef5ed",
-    "https://note.com/ote_walk/n/n84135dbb9b34",
-    "https://note.com/daikichi_con/n/n7a54ae90a327",
-    "https://note.com/kakizaway/n/n0922fa9c4878",
-    "https://note.com/shijochosa_labo/n/n8cac054490c1",
-    "https://note.com/shijochosa_labo/n/n7648b1cfab60"
+    "https://note.com/bespokepartner/n/n3b0e4b414ebc",
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "https://note.com/good_deer4202/n/nd7256de96f3e",
+    "https://note.com/ikemori/n/n56d0e99e999f",
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426",
+    "https://note.com/sho1nakagawa/n/n827bd007a19d",
+    "https://note.com/ogataka/n/n12a422558a6d",
+    "https://note.com/ainc_corporate/n/n1b1510d36159",
+    "https://note.com/explaza_inc/n/n2b9acf6ef2ba",
+    "https://note.com/shoji_sakamoto/n/na48a34997207"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   },
   {
    "query": "site:x.com 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）",
@@ -1123,9 +1174,9 @@
     "https://x.com/TadokoroMasa/status/1626786694421942272",
     "https://x.com/kurokensu/status/1704410073592942972",
     "https://x.com/dx_saru/status/2070120572923891787",
-    "https://x.com/harada_mso26/status/2098887098124415144",
-    "https://x.com/naoki0311/status/2066725885454241952",
-    "https://x.com/rintaroyouseful/article/2089218979403534785"
+    "https://x.com/data_analyst_/status/2072288171174543835",
+    "https://x.com/buffett_code/status/1609012264295870464",
+    "https://x.com/homelesstaizo/status/2039651580207907120"
    ],
    "engines": [
     "ddgs:google"
@@ -1134,20 +1185,14 @@
   },
   {
    "query": "site:linkedin.com 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
-  },
-  {
-   "query": "site:facebook.com 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）",
    "results": [
-    "https://www.facebook.com/shigeomorimoto/posts/トップダウンとかボトムアップとか指示ゼロ経営とかティール組織とかポンコツリーダーシップとかいろいろな組織論が語られてきたけど次世代の組織はそれらのいいところをフ/28073831802213827/",
-    "https://www.facebook.com/masa.tadokoro/posts/市場規模算出におけるsamとsomの求め方ボトムアップ版を４ステップで解説してみた事例はスニーカーメンテ-スタートアップ①３つの大要素に分解ユーザー数x単価x頻/10230966462888791/",
-    "https://www.facebook.com/masa.tadokoro/posts/世界一簡単に市場規模算出におけるsamとsomの求め方ボトムアップ版を４ステップで解説してみた事例はスニーカーメンテ事業で数字は適当です①３つの大要素に分解ユー/10230209810092944/",
-    "https://www.facebook.com/miyuki.ozu/photos/社員が自走する組織のつくり方トップダウンとボトムアップの使い分け五感思考day2997先日クライアントの社長からこんなご質問をいただきました社長トップダウンとボ/26592188947110410/",
-    "https://www.facebook.com/imajinaBR/posts/トップダウンボトムアップの意味違いとは適している組織も紹介企業における方式としてトップダウンボトムアップの2つがありますトップダウンとボトムアップの意味や違いそ/782520216313287/",
-    "https://www.facebook.com/PwCJapan/posts/トップダウンとボトムアップの両方から-dx推進-を実現する意味とはpwcあらたは現場を巻き込みdxを推進するためには経営戦略に沿ったトップダウン型の変革だけでな/3697284840307140/",
-    "https://www.facebook.com/PwCJapan/posts/4541043472597935/"
+    "https://jp.linkedin.com/pulse/guesstimates-consulting-top-down-bottom-up-approaches-sajal-roy-27xqf?tl=ja",
+    "https://jp.linkedin.com/pulse/market-sizing-top-down-vs-bottom-up-when-use-which-kashish-malhotra-tkdjc?tl=ja",
+    "https://jp.linkedin.com/pulse/market-sizing-garvit-gulati-dfbuc?tl=ja",
+    "https://jp.linkedin.com/pulse/market-sizing-techniques-accurate-business-forecasting-munish-syal-cqgpf?tl=ja",
+    "https://jp.linkedin.com/pulse/how-i-forecast-revenue-inventory-one-spreadsheet-top-down-kesina-skxbc?tl=ja",
+    "https://jp.linkedin.com/pulse/tam-what-how-size-rob-wilkinson?tl=ja",
+    "https://jp.linkedin.com/pulse/top-down-vs-bottom-up-analytics-how-drive-real-anders-johansson-78e6f?tl=ja"
    ],
    "engines": [
     "ddgs:bing"
@@ -1155,17 +1200,52 @@
    "n_hits": 7
   },
   {
+   "query": "site:facebook.com 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）",
+   "results": [
+    "https://www.facebook.com/shohei.nonaka/",
+    "https://www.facebook.com/shigeomorimoto/posts/トップダウンとかボトムアップとか指示ゼロ経営とかティール組織とかポンコツリーダーシップとかいろいろな組織論が語られてきたけど次世代の組織はそれらのいいところをフ/28073831802213827/",
+    "https://www.facebook.com/masa.tadokoro/posts/市場規模算出におけるsamとsomの求め方ボトムアップ版を４ステップで解説してみた事例はスニーカーメンテ-スタートアップ①３つの大要素に分解ユーザー数x単価x頻/10230966462888791/",
+    "https://www.facebook.com/masa.tadokoro/posts/世界一簡単に市場規模算出におけるsamとsomの求め方ボトムアップ版を４ステップで解説してみた事例はスニーカーメンテ事業で数字は適当です①３つの大要素に分解ユー/10230209810092944/",
+    "https://www.facebook.com/miyuki.ozu/photos/社員が自走する組織のつくり方トップダウンとボトムアップの使い分け五感思考day2997先日クライアントの社長からこんなご質問をいただきました社長トップダウンとボ/26592188947110410/",
+    "https://www.facebook.com/PwCJapan/posts/トップダウンとボトムアップの両方から-dx推進-を実現する意味とはpwcあらたは現場を巻き込みdxを推進するためには経営戦略に沿ったトップダウン型の変革だけでな/3697284840307140/",
+    "https://www.facebook.com/PwCJapan/posts/4541043472597935/",
+    "https://www.facebook.com/imajinaBR/posts/トップダウンボトムアップの意味違いとは適している組織も紹介企業における方式としてトップダウンボトムアップの2つがありますトップダウンとボトムアップの意味や違いそ/782520216313287/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
    "query": "市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など） note 社長",
    "results": [
     "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
     "https://note.com/goodaction/n/n54ebe2003083",
     "https://note.com/good_deer4202/n/nd7256de96f3e",
-    "https://www.youtube.com/watch?v=5ttyS0oGPuU",
     "https://note.com/hennge/n/n170cda672e51",
+    "https://www.youtube.com/watch?v=gIZ9wKqSHuw&vl=ja",
     "https://note.com/ikemori/n/n56d0e99e999f",
     "https://digital-shift.jp/platformer/221222",
-    "https://www.youtube.com/watch?v=EbRwCMsSDAU",
     "https://agenda-note.com/serialization/?contents_type=88"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など） X 投稿",
+   "results": [
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E6%88%A6%E7%95%A5%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%83%88",
+    "https://jp.weforum.org/stories/leadership/people-who-think-further-into-the-future-less-likely-to-take-risks",
+    "https://note.com/ikemori/n/n56d0e99e999f",
+    "https://x.com/hakutoshobo",
+    "https://monoist.itmedia.co.jp/mn/articles/2609/14/news002.html",
+    "https://note.com/jgiajfid_5293/m/me8c7fd89e426",
+    "https://www.youtube.com/watch?v=2gYG9Kk9Oqw",
+    "http://twitter.com/infocubic_japan/statuses/5288472476"
    ],
    "engines": [
     "yahoo_jp"
@@ -1173,217 +1253,57 @@
    "n_hits": 9
   },
   {
-   "query": "市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など） X 投稿",
-   "results": [
-    "https://note.com/daikichi_con/n/n7a54ae90a327"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 1
-  },
-  {
    "query": "market sizing top-down bottom-up reconcile assumptions table site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/pulse/market-sizing-top-down-vs-bottom-up-when-use-which-kashish-malhotra-tkdjc",
     "https://www.linkedin.com/advice/0/what-advantages-disadvantages-using-top-down",
+    "https://www.linkedin.com/posts/niharika-sikka_market-sizing-top-down-vs-bottom-up-when-activity-7410541206226685952-cVbL",
+    "https://www.linkedin.com/posts/gradnextconsulting_market-sizing-top-down-vs-bottom-up-when-activity-7408057277447888896-v3rZ",
+    "https://www.linkedin.com/advice/0/how-can-you-prepare-market-sizing-question-strategy-interview-fhe4e",
+    "https://www.linkedin.com/top-content/finance/economic-growth-metrics/market-size-estimations/",
+    "https://www.linkedin.com/posts/180-degrees-consulting-maitreyi_the-top-down-approach-activity-7501351804354461696--NZV",
     "https://www.linkedin.com/pulse/tam-sam-som-comprehensive-guide-strategic-market-sizing-mohidul-alam-cjefc",
-    "https://www.linkedin.com/top-content/sales/best-practices-for-sales-forecasting/best-practices-for-forecasting-in-competitive-markets/",
-    "https://in.linkedin.com/company/valcore-analytics",
-    "https://www.linkedin.com/pulse/revenue-forecasting-best-practices-saas-software-brandon-pfeffer-cma-hcg0e",
-    "https://www.linkedin.com/posts/marciadwilliams_forecasts-are-not-created-equal-this-infographic-activity-7440369235127676928-CvZy",
-    "https://in.linkedin.com/in/aniket-roy-10101996",
-    "https://www.linkedin.com/in/darsei",
-    "https://www.linkedin.com/posts/marciadwilliams_sop-is-not-fpa-financial-planning-analysis-activity-7416466874538024961-i_nG",
-    "https://www.linkedin.com/pulse/market-sizing-top-down-vs-bottom-up-when-use-which-kashish-malhotra-tkdjc/"
+    "https://www.linkedin.com/top-content/business-strategy/business-forecasting-methods/proven-methods-for-market-sizing/",
+    "https://id.linkedin.com/pulse/market-sizing-top-down-vs-bottom-up-when-use-which-kashish-malhotra-tkdjc?tl=id"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 14
   }
  ],
  "missing": {},
  "new_this_run": {
-  "実例": [
-   {
-    "quote": "Analysts reconcile model discrepancies by isolating conversion assumptions and conducting sensitivity analyses across best-case, base-case, and worst-case scenarios.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, consider an enterprise supply chain software tool designed for mid-market manufacturing companies. An analyst might start with total worldwide enterprise software spend. From there, the analyst applies percentage filters to isolate supply chain management software, mid-sized manufacturing organizations, and specific geographic territories.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Serviceable Addressable Market represents the portion of the TAM that fits an organization's specific product features, geographic boundaries, compliance limitations, and distribution channels. For example, if software supports only English-speaking markets and mid-sized enterprises, SAM includes only businesses meeting those exact criteria.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Build probabilistic sensitivity models: Rather than relying on a single static number, construct best-case, base-case, and worst-case scenarios by adjusting key variables across a standard range.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "突き合わせ・推定": [
    {
-    "quote": "Bottom-up market sizing estimates total market value by multiplying quantifiable micro-level units—such as prospective customer accounts or product volumes—by the average realized selling price. This method grounds forecasts in operational transaction mechanics, customer counts, and verifiable sales channel capacity.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "quote": "新規事業開発・市場参入戦略の実務｜顧客検証から事業モデル設計・参入判断・撤退基準まで",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Overly optimistic revenue estimates driven by unverified filter percentages.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "quote": "市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "How Do You Reconcile Discrepancies Between Top-Down and Bottom-Up Estimates?",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Analysts reconcile discrepancies between top-down and bottom-up models by isolating underlying variable differences, calibrating pricing definitions, and running sensitivity analyses. When estimates diverge, analysts triangulate data sources to identify unrealistic adoption assumptions and produce a balanced forecast range.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "In practical research scenarios, top-down and bottom-up figures rarely match on the first calculation. Top-down estimates often skew high because macro filters fail to capture operational friction. Conversely, bottom-up estimates often skew low because they miss secondary sales channels or emerging demand pockets.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Top-down sizing relies on broad percentage filters that often underestimate operational friction, customer hesitation, and distribution bottlenecks. Bottom-up sizing calculates revenue from demonstrable customer accounts and confirmed sales capacity, producing more conservative figures.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Top-down sizing is preferred during early-stage exploratory research when rapid preliminary estimates are required and detailed customer data is unavailable. It is also useful for cross-checking macroeconomic category ceilings against broader industry trends.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The most common mistake is failing to apply realistic operational constraints when defining the Serviceable Obtainable Market (SOM). Analysts frequently overestimate sales capacity, ignore established competitor relationships, or assume unrealistic customer conversion speeds.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Secondary research establishes the foundation of any market model. Analysts gather verified data points from government statistical offices, financial regulatory filings, trade publications, and established industry reports. These sources provide macro unit counts, regional import and export volumes, and broad industry spending categories.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "手順・やり方": [
    {
-    "quote": "The TAM, SAM, and SOM framework establishes three nested levels of market potential, targetable reach, and near-term market capture.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "quote": "戦略・業務・IT・DX／AI・PMOの5領域を対象に、各領域の役割、プロジェクトの進め方、課題解決の手…",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "To conduct a top-down assessment, an analyst starts with the largest relevant macroeconomic dataset. The analyst then applies successive filter percentages to isolate the target customer cohort. This method helps teams evaluate new product categories quickly before investing resources in micro-level research.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
+    "quote": "市場規模推計・TAM/SAM/SOMの実務｜市場成長率と売上計画を根拠ある数字でつなぐ方法",
+    "url": "https://note.com/jgiajfid_5293/m/me8c7fd89e426/hashtag/%E4%BA%8B%E6%A5%AD%E6%88%A6%E7%95%A5",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Bottom-up market sizing estimates total market value by multiplying quantifiable micro-level units—such as prospective customer accounts or product volumes—by the average realized selling price. This method grounds forecasts in operational transaction mechanics, customer counts, and verifiable sales channel capacity.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Analysts construct a bottom-up model using a four-step sequence:",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Both methodologies offer distinct strengths when applied properly. Top-down models highlight overall category growth and macroeconomic ceilings. Bottom-up models highlight operational bottlenecks, realistic customer acquisition rates, and production constraints.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Technological adoption has accelerated how analysts gather inputs for both methods. By using advanced research workflows and analytical automation, research teams can extract secondary industry benchmarks and verify transactional unit volumes much faster than traditional manual workflows.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Structuring market opportunities through the TAM, SAM, and SOM framework prevents organizations from confusing total industry revenue with immediate sales potential. Each tier represents a specific operational boundary that guides strategic decision-making.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Primary research refines those secondary baseline figures by gathering real-world data directly from market participants. Analysts use several primary research methods:",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "offered by IIPMR—provide systematic frameworks for combining primary data collection with quantitative market forecasting.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "When reconciling conflicting market sizing numbers, follow this systematic four-step troubleshooting workflow:",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Applying these reconciliation steps produces a defensible market size range that corporate leadership and procurement teams can trust for strategic resource allocation.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "will find that formal certification and structured methodology training provide a clear competitive edge during hiring and promotional evaluations.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "To master advanced research methodologies, spend analysis, and strategic sourcing tools, explore the industry-recognized",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "What is the most common mistake made in TAM SAM SOM calculations?",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The most common mistake is failing to apply realistic operational constraints when defining the Serviceable Obtainable Market (SOM). Analysts frequently overestimate sales capacity, ignore established competitor relationships, or assume unrealistic customer conversion speeds.",
-    "url": "https://iipmr.com/blogs/top-down-vs-bottom-up-market-sizing-guide",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 11,
+ "runs": 12,
  "first_researched_at": "2026-11-07T05:01:36.044173+00:00"
 }

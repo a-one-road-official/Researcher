@@ -1,0 +1,371 @@
+{
+ "name": "STEINMEYER Test ve Kalibrasyon Sistemleri",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T10:43:01.871215+00:00",
+ "official_url": "https://www.azeotomasyon.com/",
+ "identified_by": "search:ddgs:google:STEINMEYER Test ve Kalibrasyon Sistemleri",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "AZEPAS-H1 laboratuvar ve üretim sahası şartlarında çalışabilen masaüstü video ölçüm sistemi, Türkçe yazılım ile kolay programlanabilir ve kolay kullanılabilir özelliktedir. Çap, boy, mesafe, açı, diş ölçüleri, geometrik toleranslar da dahil[…]",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "özel tasarım projeler ile ihtiyaçlarınıza göre çözümler üretiyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "İhtiyaçlarınızı göz önünde bulundurarak sürekli ofisimizde bulunan demo sistemlerimizle projenize özel bir çalışma hazırlıyor, sonuçlarını size raporluyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "3. TEKLİF, PROJELENDİRME",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tarafınızla son detayları netleştirdikten sonra, tüm detayları değerlendirip titizlikle hazırladığımız Proje Değerlendirme Raporu’na göre teklif ve tasarımımızı oluşturuyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tüm süreçleri planlanmış olan projemize yönelik tarafınızdan gelen onay ile birlikte kurulum ve devreye alma hizmetlerini gerçekleştiriyoruz.",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@azeotomasyon.com",
+    "url": "https://www.azeotomasyon.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "STEINMEYER Test ve Kalibrasyon Sistemleri Temsilci Firma — STEINMEYER Test ve Kalibrasyon Sistemleri Temsilci Firma in İstanbul: verified machines, processes, materials and certificates.",
+    "url": "https://kimuretir.com/en/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...Steinmeyer Information - RocketReachSteinmeyer - Products, Competitors, Financials, Employees ...Steinmeyer - Crunchbase Company Profile & FundingSTEINMEYER Test ve Kalibrasyon Sistemleri Temsilci FirmaSteinmeyer - Overview, News & Competitors | ZoomInfo.comSteinmeyer’s Competitors, Revenue, Number of Employees ... — Nov 16, 2026 · What is",
+    "url": "https://incfact.com/company/steinmeyer-burlington-ma/",
+    "pass": 3
+   },
+   {
+    "quote": "Steinmeyer Information - RocketReachSteinmeyer - Products, Competitors, Financials, Employees ...Steinmeyer - Crunchbase Company Profile & FundingSTEINMEYER Test ve Kalibrasyon Sistemleri Temsilci FirmaSteinmeyer - Overview, News & Competitors | ZoomInfo.comSteinmeyer’s Competitors, Revenue, Number of Employees ... — Steinmeyer is a Mechanical or Industrial Engineering, Industrial Machinery & Equi",
+    "url": "https://rocketreach.co/steinmeyer-profile_b5c8c2fef42e3666",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.azeotomasyon.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkstest.com.tr/en/about/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.steinmeyer.com/en/home-page/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.steinmeyer-group.com/en/products-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.steinmeyer.com/en/industry-sectors/metrology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.steinmeyer.com/en/steinmeyer/competence/quality-assurance/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.steinmeyer.com/en/home-page/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tkstest.com.tr/en/about/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://incfact.com/company/steinmeyer-burlington-ma/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/steinmeyer-profile_b5c8c2fef42e3666",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/steinmeyer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/steinmeyer",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri",
+   "results": [
+    "https://www.azeotomasyon.com/aze/urun-ve-hizmetlerimiz/steinmeyer-test-ve-kalibrasyon-sistemleri/",
+    "https://www.maktekfuari.com/en/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "https://www.maktekfuari.com/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "https://kimuretir.com/tr/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "https://kimuretir.com/en/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "https://www.steinmeyer.com/en/home-page/",
+    "https://www.azeotomasyon.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://www.tkstest.com.tr/en/about/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://www.u-blox.com/en/about-us/sales-network-offices/japan-2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "https://www.steinmeyer.com/en/home-page/",
+    "https://www.steinmeyer-group.com/en/products-services/",
+    "https://www.steinmeyer.com/en/industry-sectors/metrology/",
+    "https://kimuretir.com/en/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "https://www.steinmeyer-group.com/en/homepage/",
+    "https://www.maktekfuari.com/en/brand/steinmeyer-test-ve-kalibrasyon-sistemleri"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri manufacturing customer case study",
+   "results": [
+    "https://www.steinmeyer.com/en/steinmeyer/competence/quality-assurance/",
+    "https://www.maktekfuari.com/en/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "https://www.steinmeyer.com/en/home-page/",
+    "https://www.tkstest.com.tr/en/about/",
+    "https://kimuretir.com/en/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "https://www.sterling-engineering.com/project_category/manufacturing-eng/",
+    "https://www.linkedin.com/posts/steinmeyer_case-study-optislite-smooth-running-ball-activity-6237356453930237953-Cysk"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.servicenow.com/partners.html",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.cohesity.com/partners/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri founded funding employees revenue",
+   "results": [
+    "https://incfact.com/company/steinmeyer-burlington-ma/",
+    "https://rocketreach.co/steinmeyer-profile_b5c8c2fef42e3666",
+    "https://www.cbinsights.com/company/steinmeyer",
+    "https://www.crunchbase.com/organization/steinmeyer",
+    "https://kimuretir.com/en/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "https://www.zoominfo.com/c/steinmeyer-co/467713798",
+    "https://www.owler.com/company/steinmeyer"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com STEINMEYER Test ve Kalibrasyon Sistemleri",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/urumaicizhi",
+    "https://note.com/topic/language_learning",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n6e436359bf96",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/taida_reizi/n/nce434b91bd49"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com STEINMEYER Test ve Kalibrasyon Sistemleri",
+   "results": [
+    "https://x.com/uvetest",
+    "https://x.com/gazetory/status/2076879609959002562",
+    "https://x.com/hashtag/apologies",
+    "https://x.com/EppoTjuchem/status/2126987912956784680",
+    "https://x.com/surajit_ghosh2/status/2119095573248897377",
+    "https://x.com/TDavenport_NFL/status/2123151312934084792",
+    "https://x.com/Gambo987/status/2126435348616294822"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com STEINMEYER Test ve Kalibrasyon Sistemleri",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com STEINMEYER Test ve Kalibrasyon Sistemleri",
+   "results": [
+    "https://www.facebook.com/tkstestofficial/",
+    "https://www.facebook.com/tkstestofficial/posts/-stoktathc-ma-sıcaklık-nem-kalibrasyon-ve-test-kabini-sahip-olduğu-yüksek-stabil/922082733593216/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/tkstestofficial/posts/-kalibrasyon-ve-test-laboratuvarlarınızın-tüm-ihtiyaçlarına-kapsamlı-çözümler-su/769582075509950/",
+    "https://www.facebook.com/tkstestofficial/posts/️-çok-fonksiyonlu-kalibratörler-ile-laboratuvar-ve-sahada-multimetre-kalibrasyon/1070270615441093/",
+    "https://www.facebook.com/tkstestofficial/posts/-tks-olarak-test-ve-kalibrasyon-alanındaki-uzmanlığımızı-akademiyle-buluşturduğu/885864440548379/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "STEINMEYER Test ve Kalibrasyon Sistemleri X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/en/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "https://kimuretir.com/en/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "https://www.azeotomasyon.com/aze/urun-ve-hizmetlerimiz/steinmeyer-test-ve-kalibrasyon-sistemleri/",
+    "https://www.maktekfuari.com/product-detail/steinmeyer-test-ve-kalibrasyon-sistemleri",
+    "https://kimuretir.com/tr/company/steinmeyer-test-ve-kalibrasyon-sistemleri-temsilci-firma",
+    "https://www.steinmeyer.com/en/home-page/",
+    "https://www.steinmeyer-group.com/en/products-services/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部20頁・検索13回）"
+ }
+}

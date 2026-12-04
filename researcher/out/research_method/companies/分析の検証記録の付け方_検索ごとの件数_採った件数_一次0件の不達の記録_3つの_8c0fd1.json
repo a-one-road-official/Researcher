@@ -9,110 +9,135 @@
  ],
  "context": "裏取り",
  "kind": "market",
- "researched_at": "2026-12-02T07:55:34.313254+00:00",
+ "researched_at": "2026-12-04T09:57:35.762814+00:00",
  "evidence": {},
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/metalify/n/n187a591b2dff",
+    "url": "https://www.stata.com/manuals14/dicd10.pdf",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kaeru_742/n/n9e9eea2676c2",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/pmt_fx/n/ncdb78acfa0ea",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ready_avocet7661/n/n8ff027610441",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/zashiki_0831/n/n7a378c34a8b9",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kaeru_742/n/nd7d72fd913bf",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lefixea.jp/mfg/articles/manufacturing-gap-prototype-workflow-114",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://ez-hygiene.com/article/haccp-procedure-11-12",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.exseal.co.jp/blog/taxonomy-07/5503/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/naoki_domain/n/n50552fe1997e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://lassic.co.jp/media/column/haccp-eisei-kanri/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kouteinavi.com/articles/inspection-records-and-iso9001/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://trader-mrk.com/fx-backtest/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://signalath.com/method/shuho-kensho",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.jutapon.com/media/fx/method/method-kensho/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://reckoner.io/rec_blog/other-blog/how-to-data-analysis/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://tebiki.jp/genba/useful/food-haccp-verification/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://forval-shoukei.jp/shokuhin_lp/column/haccp-kanzen-guide.html",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://info-study.com/data-analysis-strategy-performance-improvement/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_203.pdf",
-    "status": "http_403",
     "method": "pdf"
+   },
+   {
+    "url": "https://icdgenie.cancer.gov/getting-started",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://icd.who.int/browse10/2019/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mhlw.go.jp/toukei/sippei/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.byomei.org/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1244/final-projects/ArjunJainDevanshuLadsariaRishiRajVerma.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.rde.ac/journal/view.php?doi=10.5395/rde.2010.35.2.126",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://jams.med.or.jp/dic/h29material_s2.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.kis-soft.net/media/column/icd10",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deviantart.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deviantart.com/kaijusamurai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.deviantart.com/sxdeluxe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.amed.go.jp/content/000034152.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://hybrid-analysis.com/sample/d089db3a168456b030cc8198c85dc98c8b4ab39356370305e7db3ad188314324/5a61fb717ca3e161c879f563",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.med.hirosaki-u.ac.jp/~uro/research/Statistical_Analysis_v3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nihs.go.jp/drug/section3/AQbDMock.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://prc.nao.ac.jp/publication/NAOJnews/NN0168/OEBPS/text/index.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rwd.datack.jp/prevalence-estimation-claims-database/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.esri.cao.go.jp/jp/stat/report/report_2_1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hackers.ac/lecture/489494",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://minds.jcqhc.or.jp/docs/materials/minds/archives/BodyofEvidence.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://columbia.jp/~naja/repo/p01.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.armyupress.army.mil/Journals/Military-Review/English-Edition-Archives/March-April-2021/Kwoun-Tradecraft-Standards/",
+    "status": "http_403",
+    "method": "http"
    },
    {
     "url": "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
@@ -120,22 +145,22 @@
     "method": "pdf"
    },
    {
-    "url": "https://policycommons.net/artifacts/18285675/analytic-standards/19186147/",
+    "url": "https://www.intelligence.gov/mission/our-values/objectivity",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://wphillipmoore.github.io/the-infrastructure-mindset/research/R0052-methodology-claims/2026-03-31-02/C001-icd203-nine-standards/assessment/",
+    "url": "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://archive.dni.gov/index.php/how-we-work/objectivity",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/08850607.2023.2235078",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://www.intelligence.gov/mission/our-values/objectivity",
+    "url": "https://quizlet.com/study-guides/icd-203-analytic-standards-overview-9f91d1c5-d52a-4436-a8da-5a1c25dea1b0",
     "status": "http_403",
     "method": "http"
    }
@@ -145,204 +170,255 @@
   {
    "query": "分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203） site:note.com",
    "results": [
-    "https://note.com/metalify/n/n187a591b2dff",
-    "https://note.com/kaeru_742/n/n9e9eea2676c2",
-    "https://note.com/pmt_fx/n/ncdb78acfa0ea",
-    "https://note.com/ready_avocet7661/n/n8ff027610441",
-    "https://note.com/zashiki_0831/n/n7a378c34a8b9",
-    "https://note.com/kaeru_742/n/nd7d72fd913bf",
-    "https://note.com/loots/n/n2c425bd9d9dd"
+    "https://www.stata.com/manuals14/dicd10.pdf",
+    "https://icdgenie.cancer.gov/getting-started",
+    "https://docs.aws.amazon.com/ja_jp/comprehend-medical/latest/dev/ontology-icd10.html",
+    "https://icd.who.int/browse10/2019/en",
+    "https://www.mhlw.go.jp/toukei/sippei/",
+    "https://www.byomei.org/",
+    "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1244/final-projects/ArjunJainDevanshuLadsariaRishiRajVerma.pdf",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://jams.med.or.jp/dic/h29material_s2.pdf",
+    "https://bookkeeper360.com/services/bookkeeping/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 39
   },
   {
    "query": "分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203） note",
    "results": [
-    "https://note.com/zashiki_0831/n/n7a378c34a8b9",
-    "https://lefixea.jp/mfg/articles/manufacturing-gap-prototype-workflow-114",
-    "https://ez-hygiene.com/article/haccp-procedure-11-12",
-    "https://www.exseal.co.jp/blog/taxonomy-07/5503/",
-    "https://note.com/naoki_domain/n/n50552fe1997e",
-    "https://lassic.co.jp/media/column/haccp-eisei-kanri/",
-    "https://kouteinavi.com/articles/inspection-records-and-iso9001/"
+    "https://www.stata.com/manuals14/dicd10.pdf",
+    "https://icdgenie.cancer.gov/getting-started",
+    "https://docs.aws.amazon.com/ja_jp/comprehend-medical/latest/dev/ontology-icd10.html",
+    "https://www.mhlw.go.jp/toukei/sippei/",
+    "https://www.byomei.org/",
+    "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1244/final-projects/ArjunJainDevanshuLadsariaRishiRajVerma.pdf",
+    "https://www.rde.ac/DOIx.php?id=10.5395/rde.2010.35.2.126",
+    "https://jams.med.or.jp/dic/h29material_s2.pdf",
+    "https://www.kis-soft.net/media/column/icd10",
+    "https://www.deviantart.com/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203） やり方",
    "results": [
-    "https://trader-mrk.com/fx-backtest/",
-    "https://signalath.com/method/shuho-kensho",
-    "https://www.jutapon.com/media/fx/method/method-kensho/",
-    "https://note.com/zashiki_0831/n/n7a378c34a8b9",
-    "https://note.com/naoki_domain/n/n50552fe1997e",
-    "https://lefixea.jp/mfg/articles/manufacturing-gap-prototype-workflow-114",
-    "https://reckoner.io/rec_blog/other-blog/how-to-data-analysis/"
+    "https://www.amed.go.jp/content/000034152.pdf",
+    "https://www.jcroa.or.jp/wp-content/uploads/2025/11/070bb57caf22fbe7c206ee4e85e2603b.pdf",
+    "https://hybrid-analysis.com/sample/d089db3a168456b030cc8198c85dc98c8b4ab39356370305e7db3ad188314324/5a61fb717ca3e161c879f563",
+    "https://www.med.hirosaki-u.ac.jp/~uro/research/Statistical_Analysis_v3.pdf",
+    "https://www.nihs.go.jp/drug/section3/AQbDMock.pdf",
+    "https://prc.nao.ac.jp/publication/NAOJnews/NN0168/OEBPS/text/index.html",
+    "https://www2.kobe-u.ac.jp/~bunji/files/lecture/MVA/mva-03-preprocess.pdf",
+    "https://rwd.datack.jp/prevalence-estimation-claims-database/",
+    "https://www.fmu.ac.jp/gendeqsp/data/file/manual_statistics_01.pdf",
+    "https://www.hotelexcelsior-lisboa.com/en/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203） 事例",
    "results": [
-    "https://ez-hygiene.com/article/haccp-procedure-11-12",
-    "https://lassic.co.jp/media/column/haccp-eisei-kanri/",
-    "https://tebiki.jp/genba/useful/food-haccp-verification/",
-    "https://www.exseal.co.jp/blog/taxonomy-07/5503/",
-    "https://forval-shoukei.jp/shokuhin_lp/column/haccp-kanzen-guide.html",
-    "https://note.com/zashiki_0831/n/n7a378c34a8b9",
-    "https://info-study.com/data-analysis-strategy-performance-improvement/"
+    "https://www.amed.go.jp/content/000034152.pdf",
+    "https://www.med.hirosaki-u.ac.jp/~uro/research/Statistical_Analysis_v3.pdf",
+    "https://hybrid-analysis.com/sample/d089db3a168456b030cc8198c85dc98c8b4ab39356370305e7db3ad188314324/5a61fb717ca3e161c879f563",
+    "https://www.nihs.go.jp/drug/section3/AQbDMock.pdf",
+    "https://rwd.datack.jp/prevalence-estimation-claims-database/",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_2_1.pdf",
+    "https://www.hackers.ac/lecture/489494",
+    "https://minds.jcqhc.or.jp/docs/materials/minds/archives/BodyofEvidence.pdf",
+    "https://columbia.jp/~naja/repo/p01.html",
+    "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "analytic tradecraft research log search hits accepted sources unreachable primary ICD 203 confidence likelihood separate",
    "results": [
-    "https://www.intelligence.gov/assets/documents/intelligence-community-directives/ICD_203.pdf",
+    "https://www.armyupress.army.mil/Journals/Military-Review/English-Edition-Archives/March-April-2021/Kwoun-Tradecraft-Standards/",
     "https://archive.dni.gov/files/documents/ICD/ICD-203.pdf",
-    "https://policycommons.net/artifacts/18285675/analytic-standards/19186147/",
-    "https://wphillipmoore.github.io/the-infrastructure-mindset/research/R0052-methodology-claims/2026-03-31-02/C001-icd203-nine-standards/assessment/",
-    "https://archive.dni.gov/index.php/how-we-work/objectivity",
     "https://www.intelligence.gov/mission/our-values/objectivity",
-    "https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf"
+    "https://pangearesearch.substack.com/p/analytic-tradecraft-standard-2-uncertainty",
+    "https://www.tandfonline.com/doi/full/10.1080/08850607.2023.2235078",
+    "https://quizlet.com/study-guides/icd-203-analytic-standards-overview-9f91d1c5-d52a-4436-a8da-5a1c25dea1b0",
+    "https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf",
+    "https://www.jcs.mil/Portals/36/Documents/Doctrine/Education/jpme_papers/rojas_t.pdf?ver=2017-12-29-142154-987",
+    "https://ndupress.ndu.edu/Joint-Force-Quarterly/Joint-Force-Quarterly-110/Article/Article/3450035/improving-analytic-tradecraft-the-benefit-of-a-multilateral-foundational-traini/",
+    "https://en.m.wikipedia.org/wiki/Analytic"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 19
   },
   {
    "query": "site:note.com 分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203）",
    "results": [
-    "https://note.com/metalify/n/n187a591b2dff",
-    "https://note.com/kaeru_742/n/n9e9eea2676c2",
-    "https://note.com/zashiki_0831/n/n7a378c34a8b9",
-    "https://note.com/pmt_fx/n/ncdb78acfa0ea",
-    "https://note.com/mydayai/n/n62a329879047",
-    "https://note.com/ready_avocet7661/n/n8ff027610441",
-    "https://note.com/dr_scalping/n/n05beb55fad7c"
+    "https://note.com/genial_robin6007/n/n62159335353d",
+    "https://en.wikipedia.org/wiki/Oklahoma_Sooners",
+    "https://en.wikipedia.org/wiki/2026_Oklahoma_Sooners_football_team",
+    "https://soonersports.com/",
+    "https://www.ourlads.com/ncaa-football-depth-charts/depth-chart/oklahoma/91556",
+    "https://soonersports.com/sports/football/roster",
+    "https://sports.yahoo.com/ncaaf/teams/oklahoma/?fr=sycsrp_catchall",
+    "https://www.espn.com/college-football/team/roster/_/id/201/oklahoma-sooners"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:x.com 分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203）",
    "results": [
-    "https://help.x.com/ja/using-x/x-advanced-search",
-    "https://x.com/kakuritsu_uma",
-    "https://x.com/kabe_lab71",
-    "https://help.x.com/ja/using-x/view-counts",
-    "https://x.com/kotsukotsuken",
-    "https://x.com/CorneliaEm82718/status/2126884684932280738",
-    "https://x.com/kensyou_x"
+    "https://www.yelp.com/biz/marias-fargo",
+    "https://techcommunity.microsoft.com/category/microsoft365/discussions/word",
+    "https://techcommunity.microsoft.com/category/windows/discussions/windowsinsiderprogram",
+    "https://techcommunity.microsoft.com/blog/plannerblog/introducing-a-refreshed-design-task-chat-and-more-in-microsoft-planner/4495440",
+    "https://techcommunity.microsoft.com/blog/skills-hub-blog/the-ai-job-boom-is-here-are-you-ready-to-showcase-your-skills/4494128",
+    "https://techcommunity.microsoft.com/blog/microsoftteamsblog/whats-new-in-microsoft-teams--august---september-2026/4556438",
+    "https://support.microsoft.com/en-us/forms/sign-in-to-microsoft-forms",
+    "https://support.microsoft.com/en-gb/contactus",
+    "https://www.microsoft.com/en-us/",
+    "https://support.microsoft.com/en-us/accounts-billing/work-school/sign-in-to-your-work-or-school-account-using-two-step-verification"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "ddgs:google"
    ],
-   "n_hits": 7
+   "n_hits": 11
   },
   {
    "query": "site:linkedin.com 分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203）",
    "results": [
-    "https://au.linkedin.com/in/mandakini",
-    "https://jp.linkedin.com/posts/hiroyuki-nagase_処理が完了でも受け取った件数と合っていますか-例えば架空の申請10件を整理-activity-7522485185746120704-PI0b",
-    "https://jp.linkedin.com/pulse/how-validate-your-data-analytics-results-techniques-vkfpf?tl=ja",
-    "https://jp.linkedin.com/posts/shigun-shou-9aa07b1b8_成果につながるデータ分析の基本課題定義構造化仮説検証で本質をつかむ-qiita-activity-7470042988489072640-VnEO",
-    "https://jp.linkedin.com/learning/learning-data-analytics-1-foundations-21067048/4231547",
-    "https://jp.linkedin.com/learning/excel-power-query-365-2019/2916798",
-    "https://jp.linkedin.com/learning/excel-power-query-365-2019/2917858"
+    "https://www.youtube.com/watch?v=BZRgEwaSINM",
+    "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/public/dvspubsforms/bdl/bdl-manuals/pa-drivers-manual-non-commercial/spanish/pub+95s.pdf",
+    "https://www.imdb.com/title/tt32125125/",
+    "https://www.mediasetinfinity.es/dizi/el-circulo/temporada-1/episodios/episodio-24-40_018386518/player/",
+    "https://www.youtube.com/playlist?list=PL4IOoUq9TU9f2YNKb7hlo9dhaN9klkYOM",
+    "https://hilalplay.com/es/watch/the-circle-s1-e24",
+    "https://circulo24.com/",
+    "https://www.imdb.com/title/tt36743307/",
+    "https://www.primevideo.com/-/es_419/detail/0PLOU46DV6CU3F52FSF52J3412",
+    "https://www.netflix.com/mx/title/80217807"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 7
+   "n_hits": 30
   },
   {
    "query": "site:facebook.com 分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203）",
    "results": [
-    "https://www.facebook.com/AmagasakiMunicipalArchives/photos/新型コロナウイルス感染症記録と検証プロジェクト報告書尼崎市ではこの間尼崎市立歴史博物館-あまがさきアーカイブズ-を事務局として市の新型コロナウイルス感染症への対/911200777716659/",
-    "https://www.facebook.com/kintone/posts/kintone新機能検索aiを徹底検証マイナビtechさんがkintoneの新機能検索aiを実際に試し実際の活用例も交えて詳しくしてくださいましたkintone/1166966585461328/",
-    "https://www.facebook.com/hottocom/posts/指導法は変わるのかスポーツ指導者向け検証記録茂木ゆういち-定点007-2014-009指導法改善の一連の流れ-スポーツ指導者向け-検証記録-3つの定点を診断宣言/1529848635769698/",
-    "https://www.facebook.com/WITH.volleyball/posts/20210314-②午後からは学校に戻って記録の書き方の勉強会を実施前からいる45年生は実際に試合で記録をつけた事がなく今年度に入部した子の中には試合そのものを/772095446833615/",
-    "https://www.facebook.com/treboxPF/videos/treasurebox2-操作紹介web予約にどれくらいアクセスがあったか途中離脱した件数はどれくらいかカウントできる分析画面が登場instagramやhpなど/1096706008978211/",
-    "https://www.facebook.com/UPWARD.jp/videos/住宅業界の皆さま必見アーカイブ動画配信中活動入力件数-約60増加17時以降の報告-50減少を実現した営業組織dxのリアルとは施工業者や販売代理店など多くの顧客接/1636509974612526/",
-    "https://www.facebook.com/isoo.myth/videos/ライブのセトリ記録してる参戦したライブをその日ごとに丸ごと残せるアプリ作りましたセトリ写真チケット感想をひとつにあとで縦タイムラインで追体験できるセトリからプレ/3324643161176124/"
+    "https://ja-jp.facebook.com/business/help/341102040382165",
+    "https://ja-jp.facebook.com/business/help/785455638255832",
+    "https://en.wikipedia.org/wiki/Wągniki,_Kętrzyn_County",
+    "https://www.lawyerit.pl/en/2025/03/22/verification-of-company-registration-in-poland-a-practical-guide-part-1/",
+    "https://exploreyourlife.eu/en/what-to-see-in-olsztyn-a-complete-guide/",
+    "https://www.richelieu.com/ca/en/",
+    "https://mapcarta.com/27408384",
+    "https://info-ketrzyn24.pl/",
+    "https://www.otodom.pl/pl/wyniki/sprzedaz/dom/warminsko--mazurskie"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203） note 社長",
    "results": [
-    "https://ez-hygiene.com/article/haccp-procedure-11-12",
-    "https://note.com/zashiki_0831/n/n7a378c34a8b9",
-    "https://lefixea.jp/mfg/articles/manufacturing-gap-prototype-workflow-114",
-    "https://www.exseal.co.jp/blog/taxonomy-07/5503/",
-    "https://lassic.co.jp/media/column/haccp-eisei-kanri/",
-    "https://tebiki.jp/genba/useful/food-haccp-verification/",
-    "https://kouteinavi.com/articles/inspection-records-and-iso9001/"
+    "https://iris.who.int/bitstreams/160b02af-7453-4db4-8da3-613b3d08fc71/download",
+    "https://neurology-jp.org/Journal/public_pdf/051121199.pdf",
+    "https://www.soumu.go.jp/main_content/000355893.pdf",
+    "https://www2.rikkyo.ac.jp/web/tdms/SSI2023/SSI2023Proceedings.pdf",
+    "https://www.nao.ac.jp/contents/about/reports/annual-report-ja/annual2023-j.pdf",
+    "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-82125.pdf",
+    "https://www.mhlw.go.jp/file/05-Shingikai-10801000-Iseikyoku-Soumuka/0000015572.pdf",
+    "https://evaluationjp.org/files/Vol07_No1.pdf",
+    "https://www.jsnr.or.jp/journal/files/34_3.pdf",
+    "https://locator.biz/ua/velyka-krucha/en/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 32
   },
   {
    "query": "分析の検証記録の付け方（検索ごとの件数・採った件数・一次0件の不達の記録・3つの仮説・確率と確信度の分離・ICD 203） X 投稿",
    "results": [
-    "https://lassic.co.jp/media/column/haccp-eisei-kanri/",
-    "https://lefixea.jp/mfg/articles/manufacturing-gap-prototype-workflow-114",
-    "https://tebiki.jp/genba/useful/food-haccp-verification/",
-    "https://ez-hygiene.com/article/haccp-procedure-11-12",
-    "https://www.exseal.co.jp/blog/taxonomy-07/5503/",
-    "https://forval-shoukei.jp/shokuhin_lp/column/haccp-kanzen-guide.html",
-    "https://info-study.com/data-analysis-strategy-performance-improvement/"
+    "https://www.amed.go.jp/content/000034152.pdf",
+    "https://www.med.hirosaki-u.ac.jp/~uro/research/Statistical_Analysis_v3.pdf",
+    "https://hybrid-analysis.com/sample/d089db3a168456b030cc8198c85dc98c8b4ab39356370305e7db3ad188314324/5a61fb717ca3e161c879f563",
+    "https://www.nihs.go.jp/drug/section3/AQbDMock.pdf",
+    "https://rwd.datack.jp/prevalence-estimation-claims-database/",
+    "https://www.esri.cao.go.jp/jp/stat/report/report_2_1.pdf",
+    "https://www.hackers.ac/lecture/489494",
+    "https://minds.jcqhc.or.jp/docs/materials/minds/archives/BodyofEvidence.pdf",
+    "https://columbia.jp/~naja/repo/p01.html",
+    "https://docs.google.com/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 29
   },
   {
    "query": "analytic tradecraft research log search hits accepted sources unreachable primary ICD 203 confidence likelihood separate site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-uncertainty-activity-7424445658461364224-vrE7",
-    "https://www.linkedin.com/posts/jessicastutzman_intelligence-intelligenceanalysis-analyticstandards-activity-7424124125759299584-GtvN",
-    "https://lk.linkedin.com/posts/ole-donner_nnfc-analytic-tradecraft-checklist-activity-7057202033828777984-QXcy",
-    "https://in.linkedin.com/company/tradecraft-clinical-research",
-    "https://www.linkedin.com/pulse/ai-enabled-intelligence-advancing-tradecraft-through-icd-joshua-gobin-m6yze?tl=en",
-    "https://www.linkedin.com/posts/klaritee_defensetech-deterministicai-defenseinnovation-activity-7495605613972996096-8uwn",
-    "https://pe.linkedin.com/pulse/four-ts-intelligence-analysis-prioritizing-whats-present-stickley-bl3ae"
+    "https://www.linkedin.com/posts/john-cush-48965b4_metanalysis-of-40-papers-486465-ra-pts-activity-7253450057134358528-GhFT",
+    "https://en.m.wikipedia.org/wiki/Analytic",
+    "https://en.m.wikipedia.org/wiki/Analytics",
+    "https://developers.google.com/analytics/",
+    "https://www.merriam-webster.com/dictionary/analytic",
+    "https://marketingplatform.google.com/about/analytics/",
+    "https://dictionary.cambridge.org/dictionary/english/analytic",
+    "https://www.dictionary.com/browse/analytic",
+    "https://www.vocabulary.com/dictionary/analytic",
+    "https://developers.google.com/analytics?hl=fr"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 11
   }
  ],
  "missing": {
-  "手順・やり方": "記載なし（読んだ25頁・検索12回）",
-  "突き合わせ・推定": "記載なし（読んだ25頁・検索12回）",
-  "一次情報の探し方": "記載なし（読んだ25頁・検索12回）",
-  "失敗・落とし穴": "記載なし（読んだ25頁・検索12回）",
-  "実例": "記載なし（読んだ25頁・検索12回）"
+  "手順・やり方": "記載なし（読んだ30頁・検索12回）",
+  "突き合わせ・推定": "記載なし（読んだ30頁・検索12回）",
+  "一次情報の探し方": "記載なし（読んだ30頁・検索12回）",
+  "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）",
+  "実例": "記載なし（読んだ30頁・検索12回）"
  },
  "new_this_run": {},
- "runs": 9,
+ "runs": 10,
  "first_researched_at": "2026-11-07T13:58:05.770111+00:00"
 }

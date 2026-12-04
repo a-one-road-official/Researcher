@@ -12,6 +12,7 @@
 - 拠点：加工機へのテンディング（https://www.kyocera.co.jp/prdct/business_assignment.html・1回目）
 - 拠点：メモリ書き込みへのテンディング（https://www.kyocera.co.jp/prdct/business_assignment.html・1回目）
 - 株主構成：
+  - 「上場企業の決算発表日程や株主総会の日程を事前に確認することができます」（https://www.nikkei.com/nkd/company/news/?scode=6971・3回目）
   - 「資本効率の向上に向けては政策保有株式の縮減を進めるとともに、株式売却により得られる資金を設備投資等の事業投資や株主還元に活用してまいります」（https://irbank.net/E01182/task・3回目）
   - 「当社は、より安定的・継続的な配当を実施するため、翌連結会計年度以降はDOE(株主資本*に対する配当金の比率)を配当指標に用いるとともに、1株当たり配当金を維持もしくは増額する累進配当を採用します」（https://irbank.net/E01182/task・3回目）
   - 「あわせて自己株式の取得を適宜実施することで、今後の株主資本の適正化を推進します」（https://irbank.net/E01182/task・3回目）
@@ -23,7 +24,6 @@
   - 「京セラ【6971】の大株主と資本異動情報｜株探（かぶたん）」（https://kabutan.jp/stock/holder?code=6971・3回目）
   - 「京セラ(6971) 大株主・大量保有報告書」（https://kabutan.jp/stock/holder?code=6971・3回目）
   - 「親会社の所有者に帰属する持分 （百万円） 3,226,634 3,265,364 3,339,431」（https://www.kyocera.co.jp/ir/pdf/FY27_2Q_hanki.pdf・2回目）
-  - 「基本的1株当たり親会社の所有者に」（https://www.kyocera.co.jp/ir/pdf/FY27_2Q_hanki.pdf・2回目）
 - 創業年度：
   - 「【マネックス松本大取締役会議長】半年待てば億万長者だったのに…ゴールドマンを辞めてマネックスを創業した松本大が､ソニーに頼んで断られたこと【#リーダーの器】#マネックス #プレジデント」（https://www.youtube.com/watch?v=RoMLgKD3Bqg・3回目）
   - 「66,076回視聴 • 2022/08/30 • ＃稲盛和夫 ＃京セラ創業者 ＃アメーバ経営」（https://www.youtube.com/watch?v=RoMLgKD3Bqg・3回目）
@@ -90,18 +90,18 @@
   - 「前中間連結会計期間及び当中間連結会計期間の仕向地別に基づいた、外部顧客への地域別売上高情報は次のとおりで」（https://www.kyocera.co.jp/ir/pdf/FY27_2Q_hanki.pdf・2回目）
   - 「（注）外部顧客への売上高は、販売仕向地別に基づいています」（https://www.kyocera.co.jp/ir/pdf/FY27_2Q_hanki.pdf・2回目）
 - 顧客の顧客が求めること（調達方針・要求）：
+  - 「東京都及び公益財団法人東京都環境公社では、2050年のゼロエミッション東京の実現に当たり、東京の脱炭素化を推進するとともに、東京の産業の振興と、更なる経済成長の礎である、安定的で経済合理性のあるエネルギーシステムのより一層の確立に資するため、」（https://www.metro.tokyo.lg.jp/information/press/2026/03/2026033130・3回目）
+  - 「リユース・リサイクル対象の選別に資する寿命予測技術を組み合わせ、脱炭素・循環型社会の実現に貢献する技術・製品を提供する」（https://www.metro.tokyo.lg.jp/information/press/2026/03/2026033130・3回目）
+  - 「だからこそ、品質・コスト・安定調達のすべてにおいて無理なく成立することが大切です」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
+  - 「再生材は、新品の材料と比べて品質にばらつきが出やすく、」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
+  - 「用途に応じた品質をどう安定させるかが課題になります」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
+  - 「現場で使える品質と、事業として続けられるコストを両立させることが、本質的な資源循環への挑戦だと考えています」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
+  - 「ただし再び原料として使える状態にするには、細かく砕いたり、焼成したりするなど様々な工程が必要になり、品質や処理コストとのバランスが課題となります」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
+  - 「購入や調達、廃棄物の管理、実際に使う現場、品質や運用面の確認など、多くの部門を巻き込む必要があります」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
+  - 「それぞれの立場で重視するポイントが違うからこそ、品質、コスト、運用面の条件を一つずつ確認しながら、関係者が「これならやれる」と思える形を探しています」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
   - 「ソリューション事業は、多様な製品とサービスを活かしたイノベーションの創出と、「顧客との価値共創」を重視した事業ポートフォリオへの転換を目指し、高品質・高性能を追求した「モノづくり」に、顧客の課題解決に貢献する「コト」を加えた「モノ×コト売り」中心の事業への進化を図ります」（https://irbank.net/E01182/task・3回目）
   - 「業務プロセスコンサルタント ／ 「滋賀」エンジニアリング_IE技術者（採算／品質／生産性の分析から自動化／IoT化設備仕様検討及び新規製造ライン設計／量産立上げまで）」（https://jp.stanby.com/search?q=%E4%BA%AC%E3%82%BB%E3%83%A9+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
   - 「(5) 当社の生産活動に用いられる原材料のサプライヤーの供給能力及びその価格の変動」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
-  - 「(17) 地震その他の自然災害によって当社の本社や主要な事業関連施設並びに当社のサプライヤーや顧客が被害を受ける事態」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
-  - 「当社の生産活動に用いられる原材料のサプライヤーの供給能力及びその価格の変動」（https://www.kyocera.co.jp/ir/news/pdf/261119_KDDI.pdf・2回目）
-  - 「地震その他の自然災害によって当社の本社や主要な事業関連施設並びに当社のサプライヤーや顧客が被害を受ける事態」（https://www.kyocera.co.jp/ir/news/pdf/261119_KDDI.pdf・2回目）
-  - 「さらに、 当社の一次サプライヤーの皆様と共にこ」（https://www.kyoceradocumentsolutions.com/content/dam/kdc/public/global/sustainability/download/other/Supply-chain_CSR_Procurement_Guidelines_Ver5_ja.pdf.coredownload.inline.pdf・3回目）
-  - 「4. 満足いただける商品を提供するための品質と価格の追求、 安定供給の確保について、お」（https://www.kyoceradocumentsolutions.com/content/dam/kdc/public/global/sustainability/download/other/Supply-chain_CSR_Procurement_Guidelines_Ver5_ja.pdf.coredownload.inline.pdf・3回目）
-  - 「6. 品質および製品安全」（https://www.kyoceradocumentsolutions.com/content/dam/kdc/public/global/sustainability/download/other/Supply-chain_CSR_Procurement_Guidelines_Ver5_ja.pdf.coredownload.inline.pdf・3回目）
-  - 「私たちは、「 京セラ品質方針」および「京セラ製品安全方針」を目指すべき指針とします」（https://www.kyoceradocumentsolutions.com/content/dam/kdc/public/global/sustainability/download/other/Supply-chain_CSR_Procurement_Guidelines_Ver5_ja.pdf.coredownload.inline.pdf・3回目）
-  - 「9. 事業継続計画 (BCP)」（https://www.kyoceradocumentsolutions.com/content/dam/kdc/public/global/sustainability/download/other/Supply-chain_CSR_Procurement_Guidelines_Ver5_ja.pdf.coredownload.inline.pdf・3回目）
-  - 「私たちは、 事業継続計画 BCP(Business Continuity Plan)を策定し、 災害等により供給」（https://www.kyoceradocumentsolutions.com/content/dam/kdc/public/global/sustainability/download/other/Supply-chain_CSR_Procurement_Guidelines_Ver5_ja.pdf.coredownload.inline.pdf・3回目）
 - 顧客の競合：
   - 「そのため当社は、翌連結会計年度より、従来のアメーバ経営に基づく採算管理に加え、将来性・持続性・事業競争力・市場魅力度等の定性評価及びROICを基準とする判断を基に、成長・注力領域の設定や事業ポートフォリオの評価、戦略立案を実施することとしました」（https://irbank.net/E01182/task・3回目）
   - 「部品事業は、祖業のファインセラミック分野で培った技術力と強固な顧客基盤を活用し、主に先端半導体やモビリティ市場でのシェア拡大と収益性向上に向けて、顧客の課題解決に貢献する高付加価値カスタム製品やソリューションの提供に適した事業ポートフォリオへの進化を図ります」（https://irbank.net/E01182/task・3回目）
@@ -116,6 +116,7 @@
   - 「スマホ・EV・データセンターに搭載される受動部品(MLCC、インダクタ、水晶振動子等)で世界シェア上位を握り、時価総額でも国内トップクラスに並ぶ」（https://note.com/company_scope/n/nd79b423ddb2e・3回目）
   - 「MLCC世界シェア40%で「利益の9割がMLCC」の集中モデルを守る村田、バッテリー・受動・センサの4本柱で幅を作るTDK、そしてセラミック技術を軸にコアコンポーネント・電子部品・ソリューションと多角化する京セラ」（https://note.com/company_scope/n/nd79b423ddb2e・3回目）
 - 自社の競合（すでに入っている売り手）：
+  - 「トランザクションとパルコが資本業務提携に向け基本合意」（https://www.nihon-ma.co.jp/columns/2022/x20231124-97/・3回目）
   - 「②自己株式取得に係る委託契約に基づく市場買付け」（https://www.kyocera.co.jp/ir/news/pdf/261203_jikokabu.pdf・2回目）
   - 「販売パートナー一覧 | 京セラドキュメントソリューションズ」（https://www.kyoceradocumentsolutions.co.jp/s_base/partner_base/・3回目）
   - 「お客様のご要望に、最適なご提案でお応えできる、「正規販売パートナー」をご紹介いたします」（https://www.kyoceradocumentsolutions.co.jp/s_base/partner_base/・3回目）
@@ -127,7 +128,6 @@
   - 「(6) 外部委託先や社内工程における製造の遅延又は不良の発生」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
   - 「年にわたり取引関係や協業関係等を維持しております」（https://www.kyocera.co.jp/ir/news/pdf/261119_KDDI.pdf・2回目）
   - 「外部委託先や社内工程における製造の遅延又は不良の発生」（https://www.kyocera.co.jp/ir/news/pdf/261119_KDDI.pdf・2回目）
-  - 「2008年 3月 ㈱サン・キャピタル・パートナーズ・ジャパン」（https://www.kyocera.co.jp/ir/pdf/FY27_2Q_hanki.pdf・2回目）
 - 採用（足りない人・職種）：
   - 「先輩のES・選考レポートを無料で見る（会員登録）東宝・東映・松竹の平均年収・平均年齢・勤続年数・採用人数ランキング最後に、3社の平均年収・平均年齢・平均勤続年数・採用人数を比較します」（https://unistyleinc.com/techniques/1890・3回目）
   - 「数字だけで比べるのではなく、各社の採用ページで募集職種や仕事内容を確認し、自分がやりたい仕事ができる会社かどうかを見極めることが大切です」（https://unistyleinc.com/techniques/1890・3回目）
@@ -142,6 +142,7 @@
   - 「「今春に向けて数十名採用予定」／40／50代も活躍／世界的ラグジュアリーグループ／ハイジュエリー販売」（https://jp.stanby.com/search?q=%E4%BA%AC%E3%82%BB%E3%83%A9+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
   - 「【応募資格】 [必須] 【必須条件】 ・国内外資ブランド問わず時計宝飾販売経験もしくは外資ラグジュアリーファッションブランド販売経験 [歓迎] 【尚可条件】外商販売経験 【フィットする人物像】 ・起業家精神・キャッチアップの早さ・スピード感・チャレンジ精神 【弊社からの直近の採用実績】 ・ラグジュアリーファッション(アウトレットのみ)・20代男性 ・アフォータプルブランド・30代女性 ・国内ジュエリーブランド・30代女性 ・外資時計ブランド・30代男性 ・外資シューズブランド・40代女性 ・外資化粧品・40代女性 ・ラグジュアリーファッションブランド・30代男性 等、外資ジュエリーブラ」（https://jp.stanby.com/search?q=%E4%BA%AC%E3%82%BB%E3%83%A9+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
 - 発言（社長・役員）：
+  - 「企業経営に関する幅広いトピックを取り扱ったオリジナル記事やインタビューを提供します」（https://bizgate.nikkei.com/article/DGXMZO3110686029052018000000・3回目）
   - 「代表者名 代表取締役社長 執行役員社長 最高経営責任者」（https://www.kyocera.co.jp/ir/news/pdf/261203_jikokabu.pdf・2回目）
   - 「代表者名 代表取締役社長 執行役員社長 最高経営責任者」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
   - 「代表者名 代表取締役社長 執行役員社長 最高経営責任者」（https://www.kyocera.co.jp/ir/news/pdf/261119_KDDI.pdf・2回目）
@@ -153,20 +154,19 @@
   - 「ここで紹介する社風は、各社の企業理念や採用メッセージなどから読み取れる特徴です」（https://unistyleinc.com/techniques/1890・3回目）
   - 「「理系」という括りの多様性、商社の事業を理解する難しさ、面接で専門知識を語る際の注意点など、理系学生として商社を目指す際に考えたことを取り上げます」（https://unistyleinc.com/techniques/1890・3回目）
   - 「の2セグメント構成と極めてシンプルで、社員も「利益の9割がMLCC」と語る集中モデルを維持する」（https://note.com/company_scope/n/nd79b423ddb2e・3回目）
-  - 「小型バッテリーの方ではトップクラスの業績」と語る」（https://note.com/company_scope/n/nd79b423ddb2e・3回目）
 - 政治（法・補助・規制）：
+  - 「住友電工、米国で再生タングステンを5割増産 中国輸出規制で需要増」（https://www.nikkei.com/nkd/company/news/?scode=6971・3回目）
+  - 「新エネルギー推進技術開発支援 令和7年度採択事業を決定|3月|都庁総合ホームページ」（https://www.metro.tokyo.lg.jp/information/press/2026/03/2026033130・3回目）
+  - 「新エネルギー推進技術開発支援 令和7年度採択事業を決定」（https://www.metro.tokyo.lg.jp/information/press/2026/03/2026033130・3回目）
+  - 「新エネルギー推進に係る技術開発支援事業 令和7年度採択事業を決定しました！」（https://www.metro.tokyo.lg.jp/information/press/2026/03/2026033130・3回目）
+  - 「このたび、以下の事業を新たな支援事業として採択することが決定しましたのでお知らせします」（https://www.metro.tokyo.lg.jp/information/press/2026/03/2026033130・3回目）
+  - 「京セラの着脱式軽量太陽光、東京都の技術開発支援に採択 2027年ごろ実証へ | 全国の太陽光発電・蓄電池ならECO信頼サービス株式会社」（https://eco-shinrai-service.com/%E8%BB%BD%E9%87%8F%E3%83%BB%E7%9D%80%E8%84%B1%E5%BC%8F%E3%81%AE%E5%A4%AA%E9%99%BD%E5%85%89%E3%83%91%E3%83%8D%E3%83%AB%E3%82%92%E4%BD%8E%E8%80%90%E8%8D%B7%E9%87%8D%E5%B1%8B%E6%A0%B9%E3%81%AB%E3%80%80/・3回目）
+  - 「京セラの着脱式軽量太陽光、東京都の技術開発支援に採択 2027年ごろ実証へ」（https://eco-shinrai-service.com/%E8%BB%BD%E9%87%8F%E3%83%BB%E7%9D%80%E8%84%B1%E5%BC%8F%E3%81%AE%E5%A4%AA%E9%99%BD%E5%85%89%E3%83%91%E3%83%8D%E3%83%AB%E3%82%92%E4%BD%8E%E8%80%90%E8%8D%B7%E9%87%8D%E5%B1%8B%E6%A0%B9%E3%81%AB%E3%80%80/・3回目）
+  - 「京セラは2026年6月17日、開発中の着脱式軽量太陽光発電システムが、東京都と東京都環境公社の技術開発支援事業に採択されたと発表しました」（https://eco-shinrai-service.com/%E8%BB%BD%E9%87%8F%E3%83%BB%E7%9D%80%E8%84%B1%E5%BC%8F%E3%81%AE%E5%A4%AA%E9%99%BD%E5%85%89%E3%83%91%E3%83%8D%E3%83%AB%E3%82%92%E4%BD%8E%E8%80%90%E8%8D%B7%E9%87%8D%E5%B1%8B%E6%A0%B9%E3%81%AB%E3%80%80/・3回目）
+  - 「採択事業の実施期間は2026年4月から2029年3月までで、2027年ごろの実証を予定しています」（https://eco-shinrai-service.com/%E8%BB%BD%E9%87%8F%E3%83%BB%E7%9D%80%E8%84%B1%E5%BC%8F%E3%81%AE%E5%A4%AA%E9%99%BD%E5%85%89%E3%83%91%E3%83%8D%E3%83%AB%E3%82%92%E4%BD%8E%E8%80%90%E8%8D%B7%E9%87%8D%E5%B1%8B%E6%A0%B9%E3%81%AB%E3%80%80/・3回目）
+  - 「2030年から本格的な適用が開始される、一見すると厳しい規制ですが、京セラでは先回りして、積極的に再生材への切り替え対応を始めています」（https://note.com/kyocera_pr/n/n050874fc92cb・3回目）
   - 「電子帳簿保存法/在宅勤務/補助金・助成金/複合機・プリンター活用/マルチコピー/サーバー導入/デジタルサイネージ」（https://www.kyoceradocumentsolutions.co.jp/s_base/partner_base/・3回目）
   - 「京セラの機能性太陽光パネル（東京都）で使える補助金（対象18製品）」（https://leon-strategy.com/seihin/setsubi/kinousei-pv/f98d70f6・3回目）
-  - 「〇宮崎労働局及び県内のハローワークにおける係長相当職の業務 ＊職業相談業務（キャリアコンサルティング含む） ＊求人者支援業務（窓口での相談や事業所訪問） ＊雇用保険業務（適用・給付）や各種助成金の審査等 ＊係長相当職には、担当業務に関して問題把握や課題対応、計 画的かつ確実に業務を遂行する能力、上司や部下と協力的な 関係を構築する能力などが求められます」（https://jp.stanby.com/search?q=%E4%BA%AC%E3%82%BB%E3%83%A9+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
-  - 「(13) 既存の法規制又は新たな法規制への意図しない抵触」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
-  - 「(14) 環境規制の強化による環境に関わる賠償責任及び遵守義務の負担」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
-  - 「既存の法規制又は新たな法規制への意図しない抵触」（https://www.kyocera.co.jp/ir/news/pdf/261119_KDDI.pdf・2回目）
-  - 「環境規制の強化による環境に関わる賠償責任及び遵守義務の負担」（https://www.kyocera.co.jp/ir/news/pdf/261119_KDDI.pdf・2回目）
-  - 「経済同友会・山口代表幹事「国を建て直すため、共助成長が機能する社会を」」（https://business.nikkei.com/atcl/NBD/19/00119/00186/・3回目）
-  - 「障害者雇用ビジネス規制へ､厚労省が法改正･ガイドライン策定を検討､問われる業者…」（https://toyokeizai.net/articles/-/574401?display=b・3回目）
-  - 「Plug and Play Japan採択スタートアップとのミーティング回数: 300回以上」（https://japan.plugandplaytechcenter.com/insight/09-06-partner-interview-kyocera・3回目）
-  - 「規制当局の認可が取れているかは確認しますが、あまり大きな問題ではないと思っています」（https://japan.plugandplaytechcenter.com/insight/09-06-partner-interview-kyocera・3回目）
-  - 「同日都内で開いた事業戦略説明会で、京セラの作島史朗社長兼最高経営責任者（CEO）は米中間選挙でAIの規制に前向きとされる野党・民主党の大勝を踏まえて「顧客から需要を減らすという話はない」（https://www.nikkei.com/article/DGXZQOUF261Z30W6A121C2000000/・3回目）
 - 経済（売上・利益・投資額）：
   - 「1,089億円」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
   - 「2027年 3月期の個別決算において、投資有価証券売却益1,089億円を特別利益として計上いた」（https://www.kyocera.co.jp/ir/news/pdf/261120_KDDI_result.pdf・2回目）
@@ -194,18 +194,18 @@
   - 「コアコンポーネントは、主に AI データセンター向け半導体パッケージおよび半導体製造装置向け」（https://www.kyocera.co.jp/ir/pdf/FY27_2Q_transcript.pdf・2回目）
   - 「電子部品は、高付加価値な小型高容量 MLCC やタンタルコンデンサ等の販売が AI データセンター」（https://www.kyocera.co.jp/ir/pdf/FY27_2Q_transcript.pdf・2回目）
 - 検索結果の抜粋：
+  - 「有価証券報告書 - 京セラ — 有価証券報告書 - 京セラ 京セラ株式会社 PDF https://www.kyocera.co.jp > pdf > yuho > yuho14」（https://www.kyocera.co.jp/ir/library/pdf/yuho/yuho14.pdf・3回目）
+  - 「販売 代理店一覧(国外) | お問合せ - 電子部品 | 京セラ - Kyocera — 販売 代理店一覧(国外) | お問合せ - 電子部品 | 京セラ - Kyocera KYOCERA GROUP GLOBAL SITE https://ele.kyocera.com > contact > dealership > global」（https://ele.kyocera.com/ja/contact/dealership/global/・3回目）
+  - 「「 京セラ 」の代理店・取扱店 - indexPro — 「 京セラ 」の代理店・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=118・3回目）
+  - 「【 京セラ 】[6971]ニュース・最新情報 | 日経電子版 — 【 京セラ 】[6971]ニュース・最新情報 | 日経電子版 日本経済新聞 https://www.nikkei.com > nkd > company > news」（https://www.nikkei.com/nkd/company/news/?scode=6971・3回目）
+  - 「京セラ 、滋賀・野洲に印刷デモ施設 インクジェット体験 — 京セラ 、滋賀・野洲に印刷デモ施設 インクジェット体験 日刊工業新聞 https://www.nikkan.co.jp > articles > view」（https://www.nikkan.co.jp/articles/view/792936・3回目）
+  - 「京セラ 募集職種 キャリアの求人情報をすべて見る （10,813,650件） — 京セラ 募集職種 キャリアの求人情報をすべて見る （10,813,650件） スタンバイ」（https://jp.stanby.com/search?q=%E4%BA%AC%E3%82%BB%E3%83%A9+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
+  - 「京セラ 株式会社の 特許 登録一覧 - IP Force — 京セラ 株式会社の 特許 登録一覧 - IP Force IP Force https://ipforce.jp > applicant-449」（https://ipforce.jp/applicant-449・3回目）
   - 「販売 代理店一覧(国内) | お問合せ - 電子部品 | 京セラ - Kyocera — 販売 代理店一覧(国内) | お問合せ - 電子部品 | 京セラ - Kyocera KYOCERA GROUP GLOBAL SITE https://ele.kyocera.com > contact > dealership > japan」（https://ele.kyocera.com/ja/contact/dealership/japan/・3回目）
   - 「「 京セラ 」の代理店480社 注目ランキング【2026年】 - Metoree — 「 京セラ 」の代理店480社 注目ランキング【2026年】 - Metoree Metoree https://metoree.com > 会社一覧 > 京セラ株式会社」（https://metoree.com/companies/319/distributors/・3回目）
   - 「販売 代理店一覧(国外) | お問合せ | 電子部品 | 京セラ — 販売 代理店一覧(国外) | お問合せ | 電子部品 | 京セラ KYOCERA GROUP GLOBAL SITE https://ele.kyocera.com > contact > dealership > global」（https://ele.kyocera.com/ja/contact/dealership/global/・3回目）
   - 「TDK・ 京セラ ・村田製作所…大手8社が当期減益、電子部品 ... — TDK・ 京セラ ・村田製作所…大手8社が当期減益、電子部品 ... ニュースイッチ by 日刊工業新聞社 https://newswitch.jp > ...」（https://newswitch.jp/p/39307・3回目）
   - 「プロフィール | 稲盛和夫について - 京セラ — プロフィール | 稲盛和夫について - 京セラ 京セラ株式会社 https://www.kyocera.co.jp > TOP > 稲盛和夫について」（https://www.kyocera.co.jp/inamori/about/profile.html・3回目）
-  - 「京セラ 、5年間の設備投資9000億円 AI・DC向け部品増産 — 京セラ 、5年間の設備投資9000億円 AI・DC向け部品増産 日刊工業新聞 https://www.nikkan.co.jp > articles > view」（https://www.nikkan.co.jp/articles/view/798262・3回目）
-  - 「京セラ が設備投資9000億円､AIDC･半導体装置向け部品増産 ... — 京セラ が設備投資9000億円､AIDC･半導体装置向け部品増産 ... ニュースイッチ by 日刊工業新聞社 https://newswitch.jp > ...」（https://newswitch.jp/p/50941・3回目）
-  - 「京セラ 、通期見通し上方修正 売上高最高 | 日刊工業新聞 電子版 — 京セラ 、通期見通し上方修正 売上高最高 | 日刊工業新聞 電子版 日刊工業新聞 https://www.nikkan.co.jp > articles > view」（https://www.nikkan.co.jp/articles/view/796161・3回目）
-  - 「京セラ 、 設備投資 に約9000億円を投入 AI周辺部品の売上は ... — 京セラ 、 設備投資 に約9000億円を投入 AI周辺部品の売上は ... ビジネス+IT https://www.sbbit.jp > トップページ > 経営戦略 > 設備投資」（https://www.sbbit.jp/article/st/188771・3回目）
-  - 「京セラ 募集職種 キャリアの求人情報をすべて見る （10,425,296件） — 京セラ 募集職種 キャリアの求人情報をすべて見る （10,425,296件） スタンバイ」（https://jp.stanby.com/search?q=%E4%BA%AC%E3%82%BB%E3%83%A9+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
-  - 「有価証券報告書 - 京セラ — 有価証券報告書 - 京セラ 京セラ株式会社 PDF https://www.kyocera.co.jp > library > pdf > yuho」（https://www.kyocera.co.jp/ir/library/pdf/yuho/FY26_4Q_yuho.pdf・3回目）
-  - 「京セラ [6971] - 対処すべき課題 | Ullet（ユーレット） — 京セラ [6971] - 対処すべき課題 | Ullet（ユーレット） Ullet（ユーレット） https://www.ullet.com > summary > type > task」（https://www.ullet.com/6971/summary/type/task.html・3回目）
 - 株主：記載なし（3回確認済み：公式40頁／PDF・画像24件／外部54頁・検索22回）
 - 設立：記載なし（3回確認済み：公式40頁／PDF・画像24件／外部54頁・検索22回）
 - 代表者：記載なし（3回確認済み：公式40頁／PDF・画像24件／外部54頁・検索22回）
@@ -305,6 +305,11 @@
   - 「研究開発部門と連携した新技術（次世代燃料・機能性材料など）の量産化・プロセス開発」（https://www.idemitsu.com/jp/recruit/career/index.html・1回目）
   - 「全固体電池のキーマテリアルである固体電解質をはじめ、次世代材料・高機能材料など、中長期的な研究開発を担います」（https://www.idemitsu.com/jp/recruit/career/index.html・1回目）
 - 顧客の顧客（主要取引先・発注元）：
+  - 「脱炭素に向けた社会的な動きが変化する中においても、ブルーアンモニアやSAF（持続可能な航空燃料）の事業化検討、リチウム固体電解質のパイロット装置建設に関する意思決定、使用済みプラスチックの油化設備の完工、モビリティサービスに特化した「apolloONE」の展開など、社会や顧客のニーズに応じたソリューション提供に向けた準備を着実に進めています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「３．各セグメントの販売実績は、外部顧客への売上高を記載しています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「（特定融資枠契約） 当社グループは、運転資金の効率的な調達や十分な流動性確保、また、災害発生時の円滑な資金調達のため、取引先銀行で作られるシンジケート団と短期借入を実行できる特定融資枠契約2,100億円を締結し、機動的・安定的な資金調達が可能な体制を敷いています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「３つの海外研究開発拠点と連携し、各地域の市場特性や顧客ニーズに応じた環境対応型商品の開発をグローバルに展開するとともに、既存事業の競争力強化と成長分野への展開を進めています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「・高機能防錆油（商品名：ダフニースーパーコートRS）は、水置換性及び防錆性に優れ、洗浄工程と防錆工程の統一を可能にすることで、顧客の生産性向上に寄与します」（https://yuho-navi.jp/company/E01084・3回目）
   - 「仕入先・取引先 | 企業情報 | カナセキユニオンコーポレートサイト」（https://kanaseki.co.jp/company/customer/・3回目）
   - 「業界地図で保険グループと傘下の保険会社の関係を整理し、4大生保・3メガ損保など大手各社の主な事業・顧客層・販売チャネルを同じ項目で解説します」（https://unistyleinc.com/techniques/526・3回目）
   - 「化設備の完工、モビリティサービスに特化した「apolloONE」の展開など、社会や顧客のニーズに応じたソリュー」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
@@ -312,11 +317,6 @@
   - 「は、次世代燃料の製造・供給拠点となり、燃料油や基礎化学品などの事業セグメントにおける顧客への新たな収益」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
   - 「既存の石油化学品の製造工程を活用しつつ、顧客から回収した使用済みプラスチックを原料とし」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
   - 「スステーション（SS）におけるモビリティ関連サービス及びデジタル顧客基盤「Drive On」の普及拡大などの取り」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「当社グループは、Scope１+２排出量を削減しつつ、顧客及びサプライ・チェーンとの協働によるScope３排出量の」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「中長期の事業環境を想定したうえで、低/脱炭素化に向けた様々なシナリオ・顧客ニーズを踏まえた事業開発を推進」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「当社グループは、原油・ナフサ輸入の大宗を中東地域に依存していますが、安定調達を目的として主要な中東産」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「また、当社グループの営業秘密が、従業員や取引先、その他の関係者によって不適切に取り扱われる可能性があ」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「当社グループは、石油製品販売、電力小売り、クレジットカード事業等で顧客の個人情報を多数取り扱っていま」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
 - 顧客の顧客が求めること（調達方針・要求）：
   - 「脱炭素に向けた社会的な動きが変化する中においても、ブルーアンモニアやSAF（持続可能な航」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
   - 「一方、欧米を中心に進んできた脱炭素政策については、エネルギー安全保障や経済合理性の観点から、化石燃料」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
@@ -331,6 +331,11 @@
   - 「GRIT、新たな成長領域の創出を実現するGROWTH、カーボンニュートラル実現に伴う諸課題の解決及び低/脱炭素事」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
   - 「社会の低/脱炭素化に伴う国内化石燃料需要の減少（「気候関連のリスク及び機会の一覧」におけるTR１）につい」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
 - 顧客の競合：
+  - 「明確な経営指標（ROE/ROIC）と強固な資本政策を背景に、エネルギー転換期における競争優位性の確立を目指す」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「① 石油製品の生産体制最適化 ② 長期的な視野に立ったエネルギーの安定供給基盤の構築 ③ 両社の機能やインフラの相互活用や一元化によるコスト競争力の強化 ④ 低炭素エネルギーの供給体制の構築 (3) 企業結合日 2025年11月５日 (4) 企業結合の法的形式 現金を対価とする株式の取得 (5) 結合後企業の名称 変更はありません」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「(2) 高機能材セグメント 高機能材セグメントでは、環境に配慮した潤滑油製品の開発、機能舗装材（アスファルト）の開発、機能材料及び樹脂加工製品の競争力強化に向けた保有技術の改良や新規材料の開発、電子材料事業、農薬・機能性飼料事業における研究開発を推進しています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「３つの海外研究開発拠点と連携し、各地域の市場特性や顧客ニーズに応じた環境対応型商品の開発をグローバルに展開するとともに、既存事業の競争力強化と成長分野への展開を進めています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「④ 管理的地位にある労働者に占める女性労働者の割合、男性労働者の育児休業取得率及び労働者の男女の賃金の額の差異 ア. 提出会社 当事業年度 管理的地位にある労働者に占める女性労働者の割合（％） （注）１、２ 男性労働者の育児休業取得率（％） （注）１、３ 労働者の男女の賃金の額の差異（％） （注）１、２、４ 全労働者 正規雇用労働者 パート・有期労働者 98 75.9 75.2 62.1 （注）１．提出会社から他社への出向者は、提出会社に含んで集計しています」（https://yuho-navi.jp/company/E01084・3回目）
   - 「【AIバブル崩壊は東南アジアから始まるのか？】東南アジアのAIデータセンタ建設大ブーム／中国AI計算能力の25％は東南アジア／AI規制でどう変わるか？／ビックテックはさらに強くなる／3つのシナリオ」（https://www.youtube.com/watch?v=q2VDPaLxIAA・3回目）
   - 「電力・ガス業界や競合他社との違いを整理し、過去の経験から一貫して志望理由を語れたことが評価につながったという声があります」（https://unistyleinc.com/techniques/526・3回目）
   - 「最終面接では、周りからの評価や他社の選考状況、「本当に出光が第一志望か、その根拠は」を聞かれました」（https://unistyleinc.com/techniques/526・3回目）
@@ -338,12 +343,8 @@
   - 「RECEPTIONIST上場会見、来訪者管理システム市場で売上金額シェア1位 受付・会議室・電話業務を省人化」（https://finance.logmi.jp/articles/384789・3回目）
   - 「CEO不倫相手は中国スパイ？AIブーム牽引『エヌビディア』が独立調査へ【報道ステーション】(2026年11月9日)」（https://www.youtube.com/watch?v=q2VDPaLxIAA・3回目）
   - 「御社と競合の違い 274,562回視聴 11 か月前」（https://www.youtube.com/watch?v=KzqBeq4LMmA・3回目）
-  - 「その後、中国大陸等の海外へ進出」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「出光（上海）投資有限公司 中国上海 千人民元」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「が、原油価格の変動が大きい場合や国内石油市場の激しい競争等により国内の市場価格が低迷した場合、財政状態」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「市場における激しい競争等の要因により、ナフサ価格変動の製品価格への反映が限定的と」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「日本を含むアジアの基礎化学品市場は激しい競争状況にあり、需要の変動や供給の増加の影響を受けます」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
 - 自社の競合（すでに入っている売り手）：
+  - 「(1) 被取得企業の名称及び事業の内容 被取得企業の名称 富士石油(株) 事業の内容 原油の輸入、石油精製及び石油化学製品の製造・販売 (2) 企業結合を行った主な理由 当社及び富士石油(株)の両社グループは、富士石油(株)を非公開化し、同一の企業組織・同一の経営方針の下で事業活動を行うことにより、一層踏み込んだ協業体制を実現し、意思決定の柔軟化及び迅速化も図られ、富士石油(株)を持分法適用会社化した際よりも、次のような一層のシナジーを追求することを通じて両社の燃料油事業を更に発展させることができると考えています」（https://yuho-navi.jp/company/E01084・3回目）
   - 「カッパーリーフの社長ポール・サクルゼフスキーは、「出光興産は、日本の極めて重要かつ戦略的な石油セクターに影響力があり、同社が AIPM のソフトウェアパートナーとしてカッパーリーフを選んでいただいたことに感激しています」と述べており、また、「出光興産に採用いただいたことを光栄に思います」（https://www.copperleaf.com/ja/news/%E8%A3%BD%E6%B2%B9%E6%89%80%E3%83%BB%E4%BA%8B%E6%A5%AD%E6%89%80%E3%81%AE%E8%A8%AD%E5%82%99%E6%8A%95%E8%B3%87%E8%A8%88%E7%94%BB%E7%AE%A1%E7%90%86%E3%83%84%E3%83%BC%E3%83%AB%E3%81%A8%E3%81%97%E3%81%A6/・3回目）
   - 「ナインシグマは、「技術」に特化し、「技術的なイノベーション」がもたらす可能性を信じて、これまでも企業や技術パートナーに出会いの場をもたらしてまいりました」（https://www.ninesigma.com/jp/news/2023-0420/・3回目）
   - 「当社はトヨタ自動車株式会社（以下「トヨタ」）と協業し、2027～2028年に全固体電池を搭載した電気自動車（以下「BEV」）を実用化することを目指しています」（https://prtimes.jp/main/html/rd/p/000000629.000023740.html・3回目）
@@ -355,7 +356,6 @@
   - 「これらの取り組みを５つの事業セグメント横断で推進するとともに、パートナーとの共創を通じて、企業価値の」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
   - 「ターをハブとして、世界のベストパートナーとの共創を推進し、事業化の蓋然性と速度を向上させます」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
   - 「る陸上・海上輸送の遅延・停滞が発生した場合には、出荷先のお客様や物流パートナーである運輸関連企業などの」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「まえ、LNG事業会社であるMidOcean Energy社との戦略的パートナーシップを締結しました」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
 - 採用（足りない人・職種）：
   - 「3社はいずれも石油事業を中心にしながら、事業の広がり方や企業文化、新卒採用の応募先となる会社の形に違いがあります」（https://unistyleinc.com/techniques/526・3回目）
   - 「グループ全体を束ねる持株会社と、新卒採用で実際に応募する事業会社が異なる場合があること」（https://unistyleinc.com/techniques/526・3回目）
@@ -370,6 +370,8 @@
   - 「１）BusinessConsultant：10月1日（木）正午２）TechnologyConsultant：10月1日（木）正午３）StrategyConsultant：10月26日（月）正午４）M&AFinancialAdvisor：11月16日（月）正午本選考へのエントリーはこちら国内本選考(ActuaryConsultant)■募集職種ActuaryConsultant規制改革や経済の不確実性、技術革新による変化、消費者の期待の高まりなどは、保険や共済などを提供する企業にとって収益性の鍵を握る課題となっています」（https://unistyleinc.com/techniques/526・3回目）
   - 「本選考へのエントリーはこちらハウス食品志望者向けの企業別LINEオープンチャットはこちらハウス食品の企業研究ページ(選考通過者ES・本選考レポート・選考対策記事)はこちらジャパン・アドバンスト・セミコンダクター・マニュファクチャリング(JASM)2028年新卒採用選考■応募方法マイページよりエントリーシートを提出してください」（https://unistyleinc.com/techniques/526・3回目）
 - 発言（社長・役員）：
+  - 「執行役員・執行理事は取締役会又は社長により選任され、関係取締役と連携して業務を執行しています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「経営の監視の仕組みとしては、取締役会による監督、監査役監査、会計監査のほか、専属スタッフからなる各執行部門から独立した社長直轄の「内部監査室」を設置し、「内部監査規程」に基づく内部監査及び「財務報告に係る内部統制評価規程」に基づく内部統制評価を行っています」（https://yuho-navi.jp/company/E01084・3回目）
   - 「【日立社長 vs. 忖度ナシ社員】「大企業病は治っていない」／NVIDIA・OpenAIが日立を選んだ理由／ジョブ型人事は成功か？／株価は10年で5倍／GAFAMはライバルではない【CEO Chat】」（https://www.youtube.com/watch?v=q2VDPaLxIAA・3回目）
   - 「次の標的は誰？】トランプの資産／NIVIDA株を大量保有／迂回輸出の異常な規模／ファンCEOの奢り／テック企業への波及／AI相場への影響は？」（https://www.youtube.com/watch?v=q2VDPaLxIAA・3回目）
   - 「21卒の先輩は、ガクチカ・自己PR・強みでチームワークに関する経験を一貫して話し、社員インタビューを読み込んで入社後に携わりたい業務を具体的に語ったことが評価されたそうです」（https://unistyleinc.com/techniques/526・3回目）
@@ -380,9 +382,12 @@
   - 「“3000億円超”の事業買収の勝算は？海外事業の売上比率を５割へ！ エネオスHD宮田知秀社長インタビュー未公開版【トップを直撃（WBS）】」（https://www.youtube.com/watch?v=KzqBeq4LMmA・3回目）
   - 「CEO不倫相手は中国スパイ？AIブーム牽引『エヌビディア』が独立調査へ【報道ステーション】(2026年11月9日)」（https://www.youtube.com/watch?v=q2VDPaLxIAA・3回目）
   - 「【代表者の役職氏名】 代表取締役社長 酒井 則明」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「特に、気候関連のリスク及び機会の監督については、取締役会の指名に基づき、代表取締役副社長 副社長執行」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
-  - 「取締役会の指名に基づき、代表取締役副社長 副社長執行役員（経営戦略、CNX戦略、人財戦略担当）が、CNX 戦」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
 - 政治（法・補助・規制）：
+  - 「NSRPプロジェクトにおける政治経済情勢、規制等の影響」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「統合的リスクマネジメント（ERM）体制を構築し、地政学リスク、原油・ナフサの調達リスク、気候変動、環境規制等に対し、シナリオ分析を用いた評価とPDCAサイクルによる管理を実施」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「また、気候変動への対応、規制動向、技術革新の進展等により、事業を取り巻くリスクは多様化・複雑化しています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「また、地政学リスクを踏まえた経済安全保障など、高度な専門性が求められる分野に係る課題については、アドバイザリーボードや役員トレーニングにおいて外部専門家を招聘することで、適宜補完しています」（https://yuho-navi.jp/company/E01084・3回目）
+  - 「積水化成品工業 CDP2026「気候変動」「水セキュリティ」の情報開示でA-スコアに認定」（https://chemical-news.com/2026/02/10/%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3%E3%80%804-12%E6%9C%88%E6%9C%9F%E6%B1%BA%E7%AE%97%EF%BC%882026%E5%B9%B42%E6%9C%8810%E6%97%A5%EF%BC%89/・3回目）
   - 「石油連盟会長、ガソリン補助金「長きにわたりすぎ」 段階縮小に対応」（https://www.nikkei.com/nkd/company/?scode=5019・3回目）
   - 「〇宮崎労働局及び県内のハローワークにおける係長相当職の業務 ＊職業相談業務（キャリアコンサルティング含む） ＊求人者支援業務（窓口での相談や事業所訪問） ＊雇用保険業務（適用・給付）や各種助成金の審査等 ＊係長相当職には、担当業務に関して問題把握や課題対応、計 画的かつ確実に業務を遂行する能力、上司や部下と協力的な 関係を構築する能力などが求められます」（https://jp.stanby.com/search?q=%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
   - 「固体電解質の量産化へ向けた技術開発は、国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）の「グリーンイノベーション基金事業／次世代蓄電池・次世代モーターの開発」の一つとして採択されており、補助を受けながら計画通りに進行しています」（https://prtimes.jp/main/html/rd/p/000000629.000023740.html・3回目）
@@ -390,11 +395,6 @@
   - 「基準・認証、規制」（https://www.jetro.go.jp/biznews/2026/10/67f70067bef1fa3f.html・3回目）
   - 「ガソリンは高いのに、なぜ石油元売りは最高益？――補助金と在庫評価益の裏にある「儲けの構造」」（https://note.com/tag/%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3・3回目）
   - 「日本の石油・天然ガス業界TOP10 政府補助金で最高益？高いガソリン代に苦しむ国民と石油企業の利益構造を徹底分析」（https://note.com/tag/%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3・3回目）
-  - 「【石油元売り3社が過去最高益!?】ガソリン補助金は誰のため？苦しむ国民、巨額利益の石油大手！補助金に群がる大企業と国の「癒着」はないのか？」（https://note.com/tag/%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3・3回目）
-  - 「【AIバブル崩壊は東南アジアから始まるのか？】東南アジアのAIデータセンタ建設大ブーム／中国AI計算能力の25％は東南アジア／AI規制でどう変わるか？／ビックテックはさらに強くなる／3つのシナリオ」（https://www.youtube.com/watch?v=q2VDPaLxIAA・3回目）
-  - 「新規性・進歩性の判断、および均等論における本質的部分の認定」（https://ipforce.jp/applicant-947・3回目）
-  - 「新規性・進歩性の判断、および均等論における本質的部分の認定」（https://ipforce.jp/applicant-947/publication・3回目）
-  - 「【中間選挙後の米政治】共和党大敗でトランプ時代終焉？前田耕教授が解説／AIデータセンター規制、カギは住民投票／次期大統領選、民主党は“ユダヤ系”、共和党は“非トランプ系”に注目／トランプ次の一手は？」（https://www.newsweekjapan.jp/articles/-/339788?display=b・3回目）
 - 経済（売上・利益・投資額）：
   - 「売上高 （百万円） 6,686,761 9,456,281 8,719,201 9,190,225 8,105,891」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
   - 「経常利益 （百万円） 459,275 321,525 385,246 214,764 229,646」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YCS3.pdf・3回目）
@@ -422,6 +422,10 @@
   - 「Idemitsu Hokkaido “Drawing Contest”」（https://www.idemitsu.com/jp/ir/library/annual/index.html・1回目）
   - 「Forest Maintenance in Idemitsu」（https://www.idemitsu.com/jp/ir/library/annual/index.html・1回目）
 - 検索結果の抜粋：
+  - 「出光興産 が2025年度通期決算と 2026 -2030年度の中期経営 ... — 出光興産 が2025年度通期決算と 2026 -2030年度の中期経営 ... BSRweb https://bsrweb.jp > article」（https://bsrweb.jp/article/364655?srsltid=AY6E963XjswddqOG_0Tt8-u_zYXu1JreHWqFsE9WPVqPAV-Setzsv5Lz・3回目）
+  - 「出光興産 募集職種 キャリアの求人情報をすべて見る （10,780,435件） — 出光興産 募集職種 キャリアの求人情報をすべて見る （10,780,435件） スタンバイ」（https://jp.stanby.com/search?q=%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
+  - 「出光興産 [5019]：主要 株主 の異動に関するお知らせ 2025年11 ... — 出光興産 [5019]：主要 株主 の異動に関するお知らせ 2025年11 ... 日本経済新聞 https://www.nikkei.com > nkd > disclosure > tdnr」（https://www.nikkei.com/nkd/disclosure/tdnr/20251121508033/・3回目）
+  - 「ニュース リリース一覧 - 出光興産 — ニュース リリース一覧 - 出光興産 出光興産 https://www.idemitsu.com > news」（https://www.idemitsu.com/jp/news/index.html・3回目）
   - 「出光興産 株式会社｜ 有価証券報告書 ・年度比較 — 出光興産 株式会社｜ 有価証券報告書 ・年度比較 yuho-navi.jp https://yuho-navi.jp > company」（https://yuho-navi.jp/company/E01084・3回目）
   - 「サステナブル 調達 ガイドライン | 会社情報 - 出光興産 — サステナブル 調達 ガイドライン | 会社情報 - 出光興産 出光興産 https://www.idemitsu.com > governance > guideline」（https://www.idemitsu.com/jp/company/governance/guideline/index.html・3回目）
   - 「東京 工業 品取引所、 出光興産 の市場会員加入を承認 — 東京 工業 品取引所、 出光興産 の市場会員加入を承認 日刊工業新聞 https://www.nikkan.co.jp > articles > view」（https://www.nikkan.co.jp/articles/view/00015582・3回目）
@@ -430,33 +434,31 @@
   - 「研究開発・CVC | 会社情報 - 出光興産 — 研究開発・CVC | 会社情報 - 出光興産 出光興産 https://www.idemitsu.com > company」（https://www.idemitsu.com/jp/company/rd/index.html・3回目）
   - 「出光興産 （5019） 中期経営計画説明会（ 2026 ～2030年度） — 出光興産 （5019） 中期経営計画説明会（ 2026 ～2030年度） YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=q2VDPaLxIAA・3回目）
   - 「出光興産 （5019） 2026 年3月期第3四半期決算説明 — 出光興産 （5019） 2026 年3月期第3四半期決算説明 BigGo ファイナンス https://finance.biggo.jp > quote > JP_5019.T_2026-02-13」（https://finance.biggo.jp/quote/5019.T/earnings-call/JP_5019.T_2026-02-13・3回目）
-  - 「出光興産 募集職種 キャリアの求人情報をすべて見る （11,161,307件） — 出光興産 募集職種 キャリアの求人情報をすべて見る （11,161,307件） スタンバイ」（https://jp.stanby.com/search?q=%E5%87%BA%E5%85%89%E8%88%88%E7%94%A3+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
-  - 「募集 要項・選考フロー | 新卒 採用 情報 - 出光興産 — 募集 要項・選考フロー | 新卒 採用 情報 - 出光興産 出光興産 https://www.idemitsu.com > future > recruit > information」（https://www.idemitsu.com/jp/recruit/future/recruit/information.html・3回目）
-  - 「出光興産 （5019）の 大株主 一覧 - IRBANK — 出光興産 （5019）の 大株主 一覧 - IRBANK IRBANK https://irbank.net > 石油・石炭製品 > 出光興産」（https://irbank.net/E01084/holder・3回目）
-  - 「出光興産 株式会社（5019）の 有価証券報告書 — 出光興産 株式会社（5019）の 有価証券報告書 J-LiC 上場企業サーチ https://j-lic.com > 上場企業一覧 > 出光興産株式会社」（https://j-lic.com/companies/5019/annual-report・3回目）
-- 株主：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部53頁・検索22回）
-- 設立：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部53頁・検索22回）
-- 役員：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部53頁・検索22回）
-- 取引銀行：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部53頁・検索22回）
-- 許認可：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部53頁・検索22回）
+- 株主：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部55頁・検索22回）
+- 従業員数：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部55頁・検索22回）
+- 設立：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部55頁・検索22回）
+- 役員：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部55頁・検索22回）
+- 取引先：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部55頁・検索22回）
+- 取引銀行：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部55頁・検索22回）
+- 許認可：記載なし（3回確認済み：公式40頁／PDF・画像23件／外部55頁・検索22回）
 
 ## 藤倉コンポジット
 - 公式URL：https://www.fujikuracomposites.jp/（search:yahoo_jp:藤倉コンポジット）
-- 創業年度：設立：1901年10月25日（https://www.r-agent.com/company/46090/・3回目）
 - 創業年度：設立年月日：1920年4月1日（https://www.nikkei.com/nkd/company/gaiyo/?scode=5121・3回目）
+- 創業年度：設立：1901年10月25日（https://www.r-agent.com/company/46090/・3回目）
 - 株主：毎年9月30日（https://www.fujikuracomposites.jp/ir/stock/・1回目）
 - 株主：毎年3月31日（https://www.fujikuracomposites.jp/ir/stock/・1回目）
 - 株主：三井住友信託銀行株式会社（https://www.fujikuracomposites.jp/ir/stock/・1回目）
 - 資本金：38億429万円（https://www.fujikuracomposites.jp/company/・1回目）
-- 資本金：3,804百万円（https://www.r-agent.com/company/46090/・3回目）
 - 資本金：3,804(百万円) 
                                             (2026/3現在) 
                                             日本基準（https://www.nikkei.com/nkd/company/gaiyo/?scode=5121・3回目）
+- 資本金：3,804百万円（https://www.r-agent.com/company/46090/・3回目）
 - 従業員数：2,509人（連結）（2026年3月末日現在）（https://www.fujikuracomposites.jp/company/・1回目）
-- 従業員数：1,043人（https://www.r-agent.com/company/46090/・3回目）
 - 従業員数：743 人（https://www.nikkei.com/nkd/company/gaiyo/?scode=5121・3回目）
-- 代表者：森田　健司（https://www.r-agent.com/company/46090/・3回目）
+- 従業員数：1,043人（https://www.r-agent.com/company/46090/・3回目）
 - 代表者：森田　健司（https://www.nikkei.com/nkd/company/gaiyo/?scode=5121・3回目）
+- 代表者：森田　健司（https://www.r-agent.com/company/46090/・3回目）
 - 代表者：1名の在任期間（https://the-shashi.com/tse/5121/ceo/・3回目）
 - 役員：https://www.fujikuracomposites.jp/focus/governance-corporate/（https://www.fujikuracomposites.jp/main/wp-content/uploads/2026/06/corporate-governance-report.pdf・2回目）
 - 所在地：〒141-0031 東京都品川区西五反田8-4-13 五反田ＪＰビルディング4F（https://www.fujikuracomposites.jp/company/・1回目）
@@ -535,6 +537,9 @@
   - 「投資家との面談には私たち社外役員も積極的に参加し、説明責任を果たしていきたいと考えています」（https://www.fujikuracomposites.jp/focus/outside-director/・1回目）
   - 「会社の将来に向けた投資と成長のストーリーをしっかりと投資家に説明することが、長期的な評価につながるはずです」（https://www.fujikuracomposites.jp/focus/outside-director/・1回目）
 - 顧客の顧客（主要取引先・発注元）：
+  - 「高級ブランドにコスパの波、グッチは3割値下げ 顧客7割「価格に不満」」（https://business.nikkei.com/atcl/gen/19/00611/110600059/・3回目）
+  - 「医療関連部品を含む制御機器部門は、決算短信によると、医療関連部品が顧客の在庫調整や製品立ち上げの遅れで低調だった一方、AI向け半導体需要を背景に半導体製造装置関連部品が好調で、増収となり営業損失が縮小しました」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
+  - 「医療関連部品は中間期に顧客の在庫調整や製品立ち上げの遅れで低調だった」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
   - 「当社は、顧客ニーズに柔軟に応えるものづくりを強みとし、歴史ある企業として事業展開を続けています」（https://job.mynavi.jp/28/pc/search/corp52091/outline.html・3回目）
   - 「◆具体的な業務内容 【経理・数字管理業務（使用ソフト：ICS）】 ◎請求書の作成および提出（取引先の大半が「月末締め・翌月3営業日以内請求」、一部20日締めあり） ◎経理支払い対応（毎月10日、27日、月末の月3回） ◎売上推移の管理・データ入力、利益率の計算と管理 ◎代表への売上・給与合計の定期報告（毎月10日報告） 【労務・人事業務】 ◎給与計算および明細書の送付（毎月25日にPDF化」（https://jp.stanby.com/search?q=%E8%97%A4%E5%80%89%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
   - 「シャフトメーカーにとっての顧客はゴルファーではなくクラブメーカーであり、品質に違いがあっても、ゴルファーにはそれを確かめる手段がなく、違いは「打感」という曖昧な言葉で語られるだけでした」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
@@ -544,10 +549,8 @@
   - 「シャフトメーカーにとっての顧客はゴルファーではなくクラブメーカーであり、品質に違いがあっても、ゴルファーにはそれを確かめる手段がなく、違いは「打感」という曖昧な言葉で語られるだけでした」（https://hibiki-investment-news.com/eng/fc_20261201/・3回目）
   - 「当社の米国OEM市場でのシェアが2025年時点で1割強にとどまる中、純正シャフトを使用するゴルファーのうち、フィッティングを通じてシャフト交換を希望する層は、当社のアフターマーケット潜在顧客となり得ます」（https://hibiki-investment-news.com/eng/fc_20261201/・3回目）
   - 「に上り、高付加価値シャフトの潜在需要を支える大きな顧客基盤が存在します」（https://hibiki-investment-news.com/eng/fc_20261201/・3回目）
-  - 「市場規模で言えば、コアゴルファー約1,300万人が平均5年に一度ドライバーを買い替えると仮定すると、年間約260万本相当の潜在的な買い替え需要が計算上見込まれ、こうした顧客基盤の中に、純正シャフトからの乗り換え需要を開拓する余地があると考えています」（https://hibiki-investment-news.com/eng/fc_20261201/・3回目）
-  - 「背景には、ナフサ価格の上昇を受けて産業用資材の顧客が在庫を前倒しで積んでいる可能性や、VENTUSの新製品効果の一巡への警戒があるのでしょう」（https://www.hibiki-path-advisors.com/engagement/post-6301/・3回目）
-  - 「で拝見した気の遠くなるような技能の積み重ねが、精度に最もうるさい顧客に届き始めている点を頼もしく感じるとともに、今後の更なる構造改革の成果刈り取りを楽しみに待ちたいと思います」（https://www.hibiki-path-advisors.com/engagement/post-6301/・3回目）
 - 顧客の顧客が求めること（調達方針・要求）：
+  - 「ノーリツ「お湯」から脱炭素、75年の蓄積を成長領域へ」（https://business.nikkei.com/atcl/gen/19/00611/110600059/・3回目）
   - 「シャフトメーカーにとっての顧客はゴルファーではなくクラブメーカーであり、品質に違いがあっても、ゴルファーにはそれを確かめる手段がなく、違いは「打感」という曖昧な言葉で語られるだけでした」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
   - 「シャフトメーカーにとっての顧客はゴルファーではなくクラブメーカーであり、品質に違いがあっても、ゴルファーにはそれを確かめる手段がなく、違いは「打感」という曖昧な言葉で語られるだけでした」（https://hibiki-investment-news.com/eng/fc_20261201/・3回目）
   - 「ハ 技術改善や生産方式の見直しに積極的に取り組み、高い品質基準の日本企業との永年の取引の中で培ってきた」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
@@ -559,8 +562,10 @@
   - 「外部認証機関（LRQA）によるISO14001：2015の外部審査を2025年度は5月と11月に実施しました」（https://www.fujikuracomposites.jp/focus/environment-management/・1回目）
   - 「5月および11月の定期審査では特に重大な指摘事項はなく、認証は継続となりました」（https://www.fujikuracomposites.jp/focus/environment-management/・1回目）
   - 「2024年にISO14001およびISO9001においてマネジメントシステム規格に気候変動への配慮が追加されたこともあり、これら環境および品質の内部監査を同室に対して実施し、これらの規格に則った運用ができていることを毎年継続して確認しています」（https://www.fujikuracomposites.jp/focus/environment-climate-change/・1回目）
-  - 「脱炭素技術に対応した原材料調達コスト高騰および開発」（https://www.fujikuracomposites.jp/focus/environment-climate-change/・1回目）
 - 顧客の競合：
+  - 「中国においては低迷する市況のなかで輸出品を中心に増収となり、ベトナムにおいても北米向け、インド向けの輸出品の需要が高まり増収となった」（https://www.nikkei.com/article/DGXZRST0516394Q6A810C2000000/・3回目）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZRST0516394Q6A810C2000000/・3回目）
+  - 「4. 競合他社との比較」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
   - 「代理店注目ランキングは、2026年12月時点での藤倉コンポジットの代理店ページ内でのクリックシェアを基に算出しています」（https://metoree.com/companies/3188/distributors/・3回目）
   - 「クリックシェアは、対象期間内の全企業の総クリック数を各企業のクリック数で割った値を指します」（https://metoree.com/companies/3188/distributors/・3回目）
   - 「「課題」「競争」「協力」～アント・フィナンシャルの成長の軌跡～（2021年 新年のご挨拶 Part2）」（https://www.hibiki-path-advisors.com/engagement/post-5194/・3回目）
@@ -570,22 +575,19 @@
   - 「スポーツ用品事業がグローバルに圧倒的な競争力と高いROAを有する一方、産業用資材事業は資産の配分が大きい中、十分な利益水準を確保できておらず、全社ベースでの資本効率向上という観点で改善余地が大きい事業となっていました」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
   - 「今年5月に当社は加須工場の閉鎖を発表し、キャッシュアロケーションの中では、①FC工業用品事業の再編に約30億円を投入し、生産拠点の統廃合と自動化・省人化設備投資を進め、②約15～25億円を投じて中国拠点の見直しを行う方針が明示されています」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
   - 「競合企業との比較を行うと、ROEが特に高いスポーツ用品企業や、産業用資材の一部企業を除けば、当社の純資産比率は高い水準に位置しています」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
-  - 「図4：藤倉コンポジットと競合の純資産比率、ROE比較」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
-  - 「経理（財務会計） ／ 「東京勤務／フレックス勤務」グロース上場企業でキャリアアップ／シェアード拡大につきコアメンバーを募集／経理スタッフ職」（https://jp.stanby.com/search?q=%E8%97%A4%E5%80%89%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
-  - 「【職種】 データ入力・タイピング 【仕事内容】 《完全在宅★》 未経験OK◎マニュアル通りに案内♪同業務多数！ ◆企業へヒアリングの電話対応 L加工・製造の方法、どれぐらいの生産量か等」（https://jp.stanby.com/search?q=%E8%97%A4%E5%80%89%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
 - 自社の競合（すでに入っている売り手）：
+  - 「12月3日、医療機器事業の強化に向けて、MRI（磁気共鳴画像装置）の強い磁場の中で動く手術支援ロボットを開発する米国のスタートアップ、POLARITY SURGICALと資本業務提携を結び、同社株式457,105株を50万米ドルで取得すると発表しました」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
+  - 「1. 資本業務提携とファンド出資の内容」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
+  - 「今回は、協業相手への「直接投資」と、海外の技術動向を早くつかむための「間接投資（ファンド出資）」を両輪で進めるとしています」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
+  - 「藤倉コンポジットは、MRI誘導の手術支援ロボットを開発する米POLARITY SURGICALに50万米ドルを出資し、駆動部品の共同開発に乗り出します」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
+  - 「足元の利益はゴルフシャフトなどスポーツ用品が支えており、医療関連部品の回復と共同開発の進捗を確認したいところです」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
+  - 「藤倉コンポジット「医療機器事業の強化に向けた米POLARITY SURGICALとの資本業務提携およびベンチャーキャピタルファンドへの出資に関するお知らせ」（2026年12月3日、TDnet）https://tdnet-pdf.kabutan.jp/20261203/140120261202590943.pdf」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
   - 「2026年1月より、3D Investment Partners Pte. Ltd.へ事業統合されました」（https://hibiki-investment-news.com/eng/fc_20260610/・3回目）
   - 「now integrated into 3D Investment Partners Pte. Ltd.」（https://www.hibiki-path-advisors.com/engagement/post-5194/・3回目）
   - 「2025年11月28日 ー 3D Investment Partnersへの事業統合に関するお知らせ」（https://www.hibiki-path-advisors.com/engagement/post-5194/・3回目）
   - 「2025年6月17日 ー IGポートのサンリオとの資本業務提携について」（https://www.hibiki-path-advisors.com/engagement/post-5194/・3回目）
   - 「藤倉コンポジット[5121]：医療機器事業の強化に向けた米POLARITY SURGICALとの資本業務提携およびベンチャーキャピタルファンドへの出資に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL：日本経済新聞」（https://www.nikkei.com/nkd/disclosure/tdnr/20261202590943/・3回目）
   - 「藤コンポは堅調、米スタートアップ企業と資本・業務提携締結し医療機器事業を強化 - 株探」（https://s.kabutan.jp/news/n202612030478/・3回目）
-  - 「藤コンポは堅調、米スタートアップ企業と資本・業務提携締結し医療機器事業を強化」（https://s.kabutan.jp/news/n202612030478/・3回目）
-  - 「きょう寄り前、米国の医療機器スタートアップ企業メディカル・デバイシーズ・コーナーと資本・業務提携契約を締結したと発表しており、株価の支援材料となっているようだ」（https://s.kabutan.jp/news/n202612030478/・3回目）
-  - 「藤コンポは５０万ドルを投じ、第三者割当により提携先の株式４５万７１０５株を取得」（https://s.kabutan.jp/news/n202612030478/・3回目）
-  - 「日本総研とNECが包括提携で挑む次世代金融サービス創出」（https://business.nikkei.com/atcl/gen/19/00611/110600059/・3回目）
-  - 「2026年1月より、3D Investment Partners Pte. Ltd.へ事業統合されました」（https://hibiki-investment-news.com/eng/fc_20261201/・3回目）
-  - 「加藤産商、加藤事務所との協業により拡大はかる」（https://gomuhouchi.com/business/72919/・3回目）
 - 採用（足りない人・職種）：
   - 「過去3年間の新卒採用者数（男女別）」（https://job.mynavi.jp/28/pc/search/corp52091/outline.html・3回目）
   - 「過去3年間の新卒採用者数・」（https://job.mynavi.jp/28/pc/search/corp52091/outline.html・3回目）
@@ -613,6 +615,7 @@
   - 「1992年６月 同社取締役社長」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
   - 「当社には、社長を含め役職名ではなく「さん」付けで呼び合うような、フラットで風通しの良い風土が根付いています」（https://www.fujikuracomposites.jp/focus/outside-director/・1回目）
 - 政治（法・補助・規制）：
+  - 「〇宮崎労働局及び県内のハローワークにおける係長相当職の業務 ＊職業相談業務（キャリアコンサルティング含む） ＊求人者支援業務（窓口での相談や事業所訪問） ＊雇用保険業務（適用・給付）や各種助成金の審査等 ＊係長相当職には、担当業務に関して問題把握や課題対応、計 画的かつ確実に業務を遂行する能力、上司や部下と協力的な 関係を構築する能力などが求められます」（https://jp.stanby.com/search?q=%E8%97%A4%E5%80%89%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
   - 「補助金収入 33,576 18,953」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
   - 「補助金収入 ― 11,733」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
   - 「法規制に対する定期的な情報収集および迅速な対応」（https://www.fujikuracomposites.jp/focus/environment-climate-change/・1回目）
@@ -624,20 +627,19 @@
   - 「当社グループは、日本の不正競争防止法、米国の海外腐敗行為防止法（Foreign Corrupt Practices Act）、英国の贈収賄禁止法（Bribery Act）をはじめとする、当社グループが事業を展開するあらゆる国・地域における贈収賄規制を全て遵守します」（https://www.fujikuracomposites.jp/ir/governance/compliance/・1回目）
   - 「ことが伝えられていますし、半導体材料大手のJSR株式会社や近接業界では新光電気工業株式会社は、経済安全保障的視点も含めた、半導体関連業界の強化を目的に、官民ファンドである産業革新投資機構（JICC）により相次いで非公開化されております」（https://hibiki-investment-news.com/eng/jpc_20251027/・1回目）
   - 「¡WBAはドラッグ水平統合中心で資産効率悪化、さらに2015年のRiteAid買収で規制」（https://hibiki-investment-news.com/wp-content/uploads/2022/03/202203_MKCC_IR-Presentation-Proposal.pdf・2回目）
-  - 「補助金給付対象 藤倉コンポジット株式会社製」（https://shimatonet.co.jp/news202401242・3回目）
 - 経済（売上・利益・投資額）：
+  - 「となる34億円以上という野心的な計画を設定しています」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
+  - 「今年5月に当社は加須工場の閉鎖を発表し、キャッシュアロケーションの中では、①FC工業用品事業の再編に約30億円を投入し、生産拠点の統廃合と自動化・省人化設備投資を進め、②約15～25億円を投じて中国拠点の見直しを行う方針が明示されています」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
+  - 「更に、成長投資として、産業用資材事業の成長分野でもある、医療、液体検知センサ、次世代インフラ、次世代モビリティ、半導体領域に、約40～50億円を振り向ける構えです」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
+  - 「* 売上、営業利益は開示情報」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
+  - 「純利益は27/3期は開示情報、28/3期は27/3期の純利益対営業利益比率で推計、株主還元は90億円を前提に、26/3期実施分以外を27/3期と28/3期で按分、純資産は前期金額に純利益を加算し、株主還元を減算」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
+  - 「総資産は、売掛金及び在庫は売上に連動、その他減価償却見合い投資以外で、27/3期と28/3期で各15億円程度の積極投資を実施する前提」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
   - 「(2) ROE17%目標の設定及び自己資本比率60%の必達に向けた株主還元の強化（DOE12％及び3年間合計100億円弱の自己株取得）」（https://www.hibiki-path-advisors.com/engagement/post-5194/・3回目）
   - 「実際に当社が開示した資料を見ると、2022年をピークにセグメント営業利益率は低迷してきましたが、足元では収益性を改善する構造改革が進展したことにより、26/3期の産業用資材セグメント営業利益は、」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
   - 「となる7.3億円に大幅に増加しました」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
   - 「27/3期のセグメント営業利益は前年比+80％の13.1億円、営業利益率も3.1％から5.6％へ上昇する見通しです」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
   - 「また、28/3期のセグメント利益は27/3期計画比で約91％増加となる25億円を見込んでおり、次期中計最終年度となる31/3期計画の営業利益は、」（https://www.hibiki-path-advisors.com/engagement/post-5867/・3回目）
   - 「当社もこの追い風を受けた一社ですが、スポーツ用品事業の売上高は、2018年3月期の68億円から2026年3月期には128億円へと約1.9倍に、営業利益率は14.6％から36.7％へと上がり、営業利益は約10億円から47億円へと約5倍に達しています」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
-  - 「今では、セグメント資産の2割ほどにすぎないスポーツ用品事業が、連結営業利益の97％を稼ぎ出しています」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
-  - 「スポーツ用品事業の営業利益率が2020年3月期の11.4％から2022年3月期には37.3％へと跳ね上がったのは、偶然追い風に乗ったのではなく、構造変化を読み、売る相手を選び直した当社ならではの経営戦略の結果だったと私どもは考えています」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
-  - 「当社は、スポーツ用品事業の売上高を、2026年3月期の128億円から2031年3月期には160億円へ、5年で約25％、年率（CAGR）にして約4.6％伸ばす計画を掲げています」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
-  - 「2018年3月期の営業利益は売上高と営業利益率からの弊社計算」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
-  - 「売上高 (千円) 30,457,836 30,606,056 31,667,501 33,958,689 33,438,621」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
-  - 「経常利益 (千円) 1,557,580 1,354,924 1,759,098 2,233,169 838,113」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
 - 技術（特許・開発）：
   - 「従来の精密性を持った空圧機器をユニット化し付加価値が高い製品開発に注力して参りました」（https://www.fujikuracomposites.jp/exhibition/1311/・1回目）
   - 「2002年９月 ベトナムハイフォン市にFUJIKURA COMPOSITES HAIPHONG,Inc.(現連結子会社)を設立」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
@@ -652,6 +654,11 @@
   - 「2019年5月29日に発売するなど、新製品開発にも積極的に取り組んでおります」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
   - 「５ 【研究開発活動】」（https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100GJVT.pdf・3回目）
 - 検索結果の抜粋：
+  - 「2026年7月6日 － 藤倉コンポジット 構造改革と資本政策の道筋 — 2026年7月6日 － 藤倉コンポジット 構造改革と資本政策の道筋 hibiki-path-advisors.com https://www.hibiki-path-advisors.com > ... > Message 2026」（https://www.hibiki-path-advisors.com/ja/engagement/post-5867/・3回目）
+  - 「2026 年12月1日 ー 藤倉コンポジット ゴルフシャフト事業の ... — 2026 年12月1日 ー 藤倉コンポジット ゴルフシャフト事業の ... hibiki-path-advisors.com https://www.hibiki-path-advisors.com > ... > Message 2026」（https://www.hibiki-path-advisors.com/engagement/post-6320/・3回目）
+  - 「2026 年7月6日 － 藤倉コンポジット 構造改革と資本政策の道筋 — 2026 年7月6日 － 藤倉コンポジット 構造改革と資本政策の道筋 Hibiki Investment News https://hibiki-investment-news.com > eng > fc_20260706」（https://hibiki-investment-news.com/eng/fc_20260706/・3回目）
+  - 「藤倉コンポジット 募集職種 キャリアの求人情報をすべて見る （10,780,600件） — 藤倉コンポジット 募集職種 キャリアの求人情報をすべて見る （10,780,600件） スタンバイ」（https://jp.stanby.com/search?q=%E8%97%A4%E5%80%89%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
+  - 「【 藤倉コンポジット 】（5121）MRI誘導の手術支援ロボットを ... — 【 藤倉コンポジット 】（5121）MRI誘導の手術支援ロボットを ... note https://note.com > ビジネス > スタートアップ・VC」（https://note.com/kabu_times/n/nacf30afb3dd8・3回目）
   - 「「 藤倉コンポジット 」の代理店14社 注目ランキング【2026年】 — 「 藤倉コンポジット 」の代理店14社 注目ランキング【2026年】 Metoree https://metoree.com > ... > 藤倉コンポジット株式会社」（https://metoree.com/companies/3188/distributors/・3回目）
   - 「「 藤倉コンポジット 」の代理店・取扱店 - indexPro — 「 藤倉コンポジット 」の代理店・取扱店 - indexPro indexPro https://www.indexpro.co.jp > ... > メーカー名から探す」（https://www.indexpro.co.jp/distributor/list-distributor?mcid=4868・3回目）
   - 「2026年6月10日 ー 藤倉コンポジット 大量保有に関わる変更 ... — 2026年6月10日 ー 藤倉コンポジット 大量保有に関わる変更 ... Hibiki Investment News https://hibiki-investment-news.com > eng」（https://hibiki-investment-news.com/eng/fc_20260610/・3回目）
@@ -659,11 +666,6 @@
   - 「2025年11月14日 ― 藤倉コンポジット 株式会社 企業価値向上 ... — 2025年11月14日 ― 藤倉コンポジット 株式会社 企業価値向上 ... hibiki-path-advisors.com https://www.hibiki-path-advisors.com > ... > Message 2025」（https://www.hibiki-path-advisors.com/ja/engagement/post-5194/・3回目）
   - 「藤倉コンポジット (株)【東証プライム市場上場】 - マイナビ — 藤倉コンポジット (株)【東証プライム市場上場】 - マイナビ マイナビ https://job.mynavi.jp > search > corp52091 > outline」（https://job.mynavi.jp/28/pc/search/corp52091/outline.html・3回目）
   - 「藤倉コンポジット (5121) の企業概要・業績・財務・IR資料 — 藤倉コンポジット (5121) の企業概要・業績・財務・IR資料 crex-data.com https://www.crex-data.com > 企業」（https://www.crex-data.com/company/5121・3回目）
-  - 「[ 先進技術戦略室 ] 社員 インタビュー ｜人を知る — [ 先進技術戦略室 ] 社員 インタビュー ｜人を知る 藤倉コンポジット株式会社 https://www.fujikuracomposites.jp > ... > 入社」（https://www.fujikuracomposites.jp/recruit/member/104/・3回目）
-  - 「経営ひと言／ 藤倉コンポジット ・森田健司社長「自動化へ布石」 — 経営ひと言／ 藤倉コンポジット ・森田健司社長「自動化へ布石」 日刊工業新聞 https://www.nikkan.co.jp > articles > view」（https://www.nikkan.co.jp/articles/view/665803・3回目）
-  - 「藤倉コンポジット 募集職種 キャリアの求人情報をすべて見る （10,753,617件） — 藤倉コンポジット 募集職種 キャリアの求人情報をすべて見る （10,753,617件） スタンバイ」（https://jp.stanby.com/search?q=%E8%97%A4%E5%80%89%E3%82%B3%E3%83%B3%E3%83%9D%E3%82%B8%E3%83%83%E3%83%88+%E5%8B%9F%E9%9B%86%E8%81%B7%E7%A8%AE+%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2&sr_fr=job_dd&utm_source=yahoosearch&utm_medium=shortcut&utm_campaign=yj_jobquery_st・3回目）
-  - 「CFRP｜研究・開発｜ 藤倉コンポジット 株式会社 — CFRP｜研究・開発｜ 藤倉コンポジット 株式会社 藤倉コンポジット株式会社 https://www.fujikuracomposites.jp > fjk > research > cfrp」（https://www.fujikuracomposites.jp/fjk/satellite/research/cfrp.html・3回目）
-  - 「数字で見る 藤倉コンポジット （2026年3月期） — 数字で見る 藤倉コンポジット （2026年3月期） 藤倉コンポジット株式会社 https://www.fujikuracomposites.jp > focus > numbers」（https://www.fujikuracomposites.jp/focus/numbers/・3回目）
 - 設立：記載なし（3回確認済み：公式38頁／PDF・画像17件／外部47頁・検索22回）
 - 売上高：記載なし（3回確認済み：公式38頁／PDF・画像17件／外部47頁・検索22回）
 - 取引先：記載なし（3回確認済み：公式38頁／PDF・画像17件／外部47頁・検索22回）

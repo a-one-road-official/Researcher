@@ -1,0 +1,511 @@
+{
+ "name": "STAR MICRONICS CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T10:29:08.913036+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "スター精密 - Wikipedia — スター精密株式会社 （スターせいみつかぶしきがいしゃ、 英: STAR MICRONICS CO.,LTD.[2]）は、 静岡県 静岡市 駿河区 に本社を置く、 日本 の 電子機器 ・ 工作機械 メーカー。 時計や自動車、歯科用の精密部品を加工する工作機械で高い世界シェアを持つ。",
+    "url": "https://ja.wikipedia.org/wiki/スター精密",
+    "pass": 3
+   },
+   {
+    "quote": "Star Micronics - Wikipedia — Star Micronics Co., Ltd. (スター精密株式会社, Sutā Seimitsu Kabushiki-gaisha) is a Japanese multinational electronic components and printer manufacturing company headquartered in Shizuoka, Japan.",
+    "url": "https://en.wikipedia.org/wiki/Star_Micronics",
+    "pass": 3
+   },
+   {
+    "quote": "Star Micronics (TYO:7718) Revenue - Stock Analysis — Mar 12, 2026 · Current and historical revenue information for Star Micronics Co., Ltd. (TYO:7718) stock, including a chart and comparison to related stocks.",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "· Delayed Price · Currency is JPY",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Inactive · Last trade price",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Tool Business (Incl. Precision Part Business)",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Power Products Business",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is JPY",
+    "url": "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Inactive · Last trade price",
+    "url": "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Tool Business (Incl. Precision Part Business)",
+    "url": "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Power Products Business",
+    "url": "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Machine Tool Business (Incl. Precision Part Business) Growth",
+    "url": "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "pass": 3
+   },
+   {
+    "quote": "Power Products Business Growth",
+    "url": "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Star Micronics (TYO:7718) Revenue",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Star Micronics Revenue",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "In the year 2025, Star Micronics had annual revenue of 74.57B JPY with 14.73% growth. Star Micronics had revenue of 22.93B in the quarter ending December 31, 2025, with 35.28% growth.",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Michael Hanson - Executive Vice President | LinkedInStar Micronics EMEA - LinkedInStar Micronics GB - LinkedInStar Micronics GB - Market leaders in sliding head lathes up ...Kevin Terao - Star Micronics - Executive Officer General ...Stars Microelectronics (Thailand) | LinkedIn With over 25 years of company experience, I have gained the trust from the Board of Directors of Star Micronics Co., LTD.",
+    "url": "https://www.linkedin.com/in/michael-hanson-8b714114",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E7%B2%BE%E5%AF%86",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://star-m.jp/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starmicronics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sp-support.star-m.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Star_Micronics",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://star-m.jp/eng/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starmicronics.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://starmicronics.com/Contact",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/shorts/mfASoocezg8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/2356868454775088/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/star-micronics-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/star-micronics/m0rfylfdm6erbfwk9",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/michael-hanson-8b714114",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "STAR MICRONICS CO., LTD.",
+   "results": [
+    "https://grokipedia.com/page/star_micronics",
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/",
+    "https://starmicronics.com/",
+    "https://star-m.jp/eng/company-info/",
+    "https://starmicronics.com/Contact",
+    "https://www.bloomberg.com/profile/company/7718:JP",
+    "https://www.starmicronics.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社STAR MICRONICS CO., LTD.",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スター精密",
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/",
+    "https://starmicronics.com/",
+    "https://starmicronics.com/about",
+    "https://star-m.jp/eng/company/index.html",
+    "https://www.smjp.star-m.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. 株式会社",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スター精密",
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/",
+    "https://star-m.jp/eng/company/about.html",
+    "https://starmicronics.com/",
+    "https://www.smjp.star-m.jp/",
+    "https://starmicronics.com/about"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＴＡＲ　ＭＩＣＲＯＮＩＣＳ　ＣＯ．，　ＬＴＤ．",
+   "results": [
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://ja.wikipedia.org/wiki/スター精密",
+    "https://starmicronics.com/",
+    "https://star-m.jp/eng/",
+    "https://starmicronics.com/Contact",
+    "https://star-m.jp/eng/company/about.html",
+    "https://www.starmicronics.de/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STARMICRONICSCO.,LTD.",
+   "results": [
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/",
+    "https://star-m.jp/eng/company/about.html",
+    "https://starmicronics.ch/en/about-us/",
+    "https://starmicronics.com/",
+    "https://starmicronics.com/Contact",
+    "https://www.starmicronicscloud.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/",
+    "https://starmicronics.com/",
+    "https://starmicronics.com/Contact",
+    "https://www.bloomberg.com/profile/company/7718:JP",
+    "https://star-emea.com/about-us/",
+    "https://star-m.jp/eng/company/office/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. 日本",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スター精密",
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/",
+    "https://star-m.jp/eng/company/about.html",
+    "https://starmicronics.com/",
+    "https://starmicronics.com/about",
+    "https://www.smjp.star-m.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スター精密",
+    "https://star-m.jp/eng/",
+    "https://starmicronics.com/",
+    "https://sp-support.star-m.jp/",
+    "https://www.smjp.star-m.jp/",
+    "https://star-m.jp/eng/products/index.html",
+    "https://www.smjp.star-m.jp/news"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/",
+    "https://starmicronics.com/",
+    "https://starmicronics.com/Contact",
+    "https://www.bloomberg.com/profile/company/7718:JP",
+    "https://star-emea.com/about-us/",
+    "https://star-m.jp/eng/company/office/index.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.youtube.com/shorts/mfASoocezg8",
+    "https://www.facebook.com/groups/2356868454775088/",
+    "https://dictionary.cambridge.org/dictionary/english/reseller",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://starmicronics.com/thermal-pos-receipt-printers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://stockanalysis.com/quote/tyo/7718/revenue/",
+    "https://prospeo.io/c/star-micronics-revenue",
+    "https://www.thecompanycheck.com/company/b/star-micronics/m0rfylfdm6erbfwk9",
+    "https://stockanalysis.com/quote/tyo/7718/financials/",
+    "https://compworth.com/company/star-micronics",
+    "https://star-m.jp/eng/ir/library/earning/index.html",
+    "https://star-m.jp/eng/ir/library/annual/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com STAR MICRONICS CO., LTD.",
+   "results": [
+    "https://note.com/topsalesnet/n/n1a7b22b555e5?hl=en",
+    "https://note.com/sankituushin/n/ncc758782ae26?hl=en",
+    "https://note.com/mariroom/n/nbda1fca6fc65?hl=en",
+    "https://note.com/sankituushin/n/n023a89430848?hl=en",
+    "https://note.com/kanraku1204/n/ncaf20685e2d6?hl=en",
+    "https://note.com/sankituushin/n/nc54257b1eb43?hl=en",
+    "https://note.com/disclosure_picks/n/n14782f5d231b?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com STAR MICRONICS CO., LTD.",
+   "results": [
+    "https://x.com/starmicronicsgb",
+    "https://x.com/StarMicronics/status/1846183746975801603",
+    "https://x.com/AaronGleeman/status/2126765139332415872",
+    "https://x.com/hashtag/iosPrinting",
+    "https://x.com/Shindoaresp2",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://x.com/hashtag/udoncarbonara"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com STAR MICRONICS CO., LTD.",
+   "results": [
+    "https://cn.linkedin.com/company/star-micronics",
+    "https://www.linkedin.com/in/michael-hanson-8b714114",
+    "https://www.linkedin.com/company/star-micronics-emea",
+    "https://uk.linkedin.com/company/starmicronicsgb",
+    "https://uk.linkedin.com/in/starmicronicsgb",
+    "https://jp.linkedin.com/in/kevin-terao-3462a7b6",
+    "https://th.linkedin.com/company/smtthailand"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com STAR MICRONICS CO., LTD.",
+   "results": [
+    "https://www.facebook.com/StarMicronicsSMA/",
+    "https://www.facebook.com/pages/Star-Micronics-Co-Ltd/158648470870792/",
+    "https://www.facebook.com/starmicronicskhmer/",
+    "https://www.facebook.com/StarMicronicsEMEA/",
+    "https://www.facebook.com/starmicronicsgb/",
+    "https://www.facebook.com/StarMicronicsInLA/",
+    "https://www.facebook.com/starmicronicsgb/videos/1254871109658797/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スター精密",
+    "https://en.wikipedia.org/wiki/Star_Micronics",
+    "https://star-m.jp/eng/company/about.html",
+    "https://star-m.jp/company/about.html",
+    "https://www.theofficialboard.com/biography/mamoru-sato-58d93",
+    "https://www.bloomberg.com/profile/person/16187221",
+    "https://www.bloomberg.com/profile/company/7718:JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "STAR MICRONICS CO., LTD. X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/スター精密",
+    "https://star-m.jp/eng/",
+    "https://starmicronics.com/",
+    "https://starmicronics.com/support/",
+    "https://star-m.com.cn/",
+    "https://www.starmicronics.de/en/index.html",
+    "https://star-m.jp/eng/news/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部17頁・検索20回）"
+ }
+}

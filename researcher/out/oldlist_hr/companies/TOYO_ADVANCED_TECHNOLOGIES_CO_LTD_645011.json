@@ -1,0 +1,399 @@
+{
+ "name": "TOYO ADVANCED TECHNOLOGIES CO., LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T10:25:06.084428+00:00",
+ "official_url": "https://www.toyo-at.co.jp/",
+ "identified_by": "search:ddgs:google:TOYO ADVANCED TECHNOLOGIES CO., LTD.",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "トーヨーエイテック株式会社 | Toyo Advanced Technologies Co.,Ltd.",
+    "url": "https://www.toyo-at.co.jp/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Toyo Advanced Technologies Co.,Ltd. — Toyo Advanced Technologies Co., Ltd. A subsidiary of Mazda, supplies high precision internal/external grinders, honing, scroll milling, super finishing machines, semiconductor manufacturing equipment, oil pump for automatic transmission of motor vehicles and commissioned processing of hard coating.",
+    "url": "https://www.toyo-at.co.jp/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Company profile | Corporate Guide | Toyo Advanced ... — Toyo Advanced Technologies Co., Ltd. A subsidiary of Mazda, supplies high precision internal/external grinders, honing, scroll milling, super finishing machines, semiconductor manufacturing equipment, oil pump for automatic transmission of motor vehicles and commissioned processing of hard coating.",
+    "url": "https://www.toyo-at.co.jp/en/corporate/overview.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toyo Advanced Technologies - Overview, News & Similar ... — Toyo Advanced Technologies Co., Ltd., established in 1950, is a prominent Japanese manufacturer specializing in advanced machining technology. The company offers a comprehensive portfolio of precision grinding machines and sophisticated surface treatment solutions, crucial for high-efficiency and high-accuracy production. Their expertise ",
+    "url": "https://www.zoominfo.com/c/toyo-advanced-technologies-co-ltd/427045893",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Guide | Toyo Advanced Technologies Co., Ltd. — Among the company's many milestones, Toyo introduced CVD coating technology into Japan with the aim of creating super-hard surfaces in combustion chambers of the automotive engines. This, together with a host of other innovative technologies, has provided major growth for our Hard Coating Division.",
+    "url": "https://www.toyo-at.co.jp/en/corporate/index.html",
+    "pass": 3
+   },
+   {
+    "quote": "Toyo Advanced Technologies Co Ltd - Company Profile and News — Toyo Advanced Technologies Co., Ltd. manufactures machine tools and automotive parts. The Company provides contract processing of hard coatings, and manufactures and sells tools, molds,...",
+    "url": "https://www.bloomberg.com/profile/company/7818385Z:JP",
+    "pass": 3
+   },
+   {
+    "quote": "Toyo Advanced Technologies - Overview, News & Similar ... — Toyo Advanced Technologies Co.,Ltd. specializes in advanced machining technology, offering a wide range of precision grinding machines and surface treatment solutions.",
+    "url": "https://www.zoominfo.com/c/toyo-advanced-technologies-co-ltd/427045893",
+    "pass": 3
+   },
+   {
+    "quote": "TOYO ADVANCED TECHNOLOGIES CO., LTD.: verified company record ... — TOYO ADVANCED TECHNOLOGIES CO., LTD. is a Japanese manufacturer based in Hiroshima, Japan. Its registered business covers manufacturing and sales of automotive components, machine tools and surface treatment.",
+    "url": "https://sourcefromjapan.com/company/toyo-advanced-technologies/",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Guide | Toyo Advanced Technologies Co., Ltd. — The result was the creation of Toyo Advanced Technologies Company Limited. Building on the base of our expertise and experience in building internal grinding machines, we look forward to making the Toyo name synonymous with a continuous tradition of craftsmanship and technical expertise.",
+    "url": "https://www.toyo-at.co.jp/en/corporate/index.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Fumio Masamori - Staff Manager at TOYO Advanced Technologies ... Staff Manager at TOYO Advanced Technologies Co., Ltd. · 職歴: TOYO Advanced Technologies Co., Ltd. · 場所: 広島。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInでFumio...",
+    "url": "https://jp.linkedin.com/in/fumio-masamori-7b73473a4",
+    "pass": 3
+   },
+   {
+    "quote": "Khanakor Donchalee - Senior Accounting at Toyo Advanced ... Senior Accounting at Toyo Advanced Technologies Automobile Components (Thailand) Co.,Ltd. · ประสบการณ์: Toyo advanced technologes automobill component thailan co.th · สถานที่ตั้ง: ระยอง...",
+    "url": "https://th.linkedin.com/in/khanakor-donchalee-b07a0b42b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Toyo Advanced Technologies Automobile Components Thailand Co ... Jan 16, 2019 · Toyo Advanced Technologies Automobile Components Thailand Co.,Ltd. Interest · Unofficial Page Home",
+    "url": "https://www.facebook.com/pages/Toyo-Advanced-Technologies-Automobile-Components-Thailand-CoLtd/316333428986597/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.toyo-at.co.jp/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://toyo-asia.co.jp/index_en.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%A8%E3%82%A4%E3%83%86%E3%83%83%E3%82%AF",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7818385Z:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bloomberg.com/profile/company/7818385Z:JP",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/toyo-advanced-technologies-co-ltd/427045893",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/advanced-technology-services/case-study/toyo-tire-generates-57-million-in-savings-and-avoidance-over-3-years-by-expanding-relationship-with-ats",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.toyo-mc-mfg.co.jp/special/e/case/index.html",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/toyo/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/489611-89",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/in/fumio-masamori-7b73473a4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://th.linkedin.com/in/khanakor-donchalee-b07a0b42b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Toyo-Advanced-Technologies-Automobile-Components-Thailand-CoLtd/316333428986597/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD.",
+   "results": [
+    "https://www.toyo-at.co.jp/en/",
+    "https://www.toyo-at.co.jp/en/corporate/overview.html",
+    "https://toyo-adtec.com/",
+    "https://www.bloomberg.com/profile/company/7818385Z:JP",
+    "https://www.enfsolar.com/toyo-advanced-technologies",
+    "https://www.zoominfo.com/c/toyo-advanced-technologies-co-ltd/427045893",
+    "https://discovery.patsnap.com/company/toyo-advanced-technologies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/トーヨーエイテック",
+    "https://www.toyo-at.co.jp/en/",
+    "https://www.toyo-at.co.jp/en/corporate/overview.html",
+    "https://toyo-asia.co.jp/index_en.html",
+    "https://nihon-toyo.com/",
+    "https://www.toyo-at.jp/library/5e3a2256cc68bebb2cb22151/6178ffe07adbec984cb679e2.pdf",
+    "https://www.toyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/トーヨーエイテック",
+    "https://www.toyo-at.co.jp/en/",
+    "https://www.toyo-at.co.jp/en/corporate/overview.html",
+    "https://www.bloomberg.com/profile/company/7818385Z:JP",
+    "https://www.zoominfo.com/c/toyo-advanced-technologies-co-ltd/427045893",
+    "https://www.toyo-at.jp/corporate",
+    "https://panjiva.com/Toyo-Advanced-Technologies-Co-Ltd/32968706"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. Japan",
+   "results": [
+    "https://www.toyo-at.co.jp/en/",
+    "https://www.toyo-at.co.jp/en/corporate/index.html",
+    "https://www.bloomberg.com/profile/company/7818385Z:JP",
+    "https://www.zoominfo.com/c/toyo-advanced-technologies-co-ltd/427045893",
+    "https://sourcefromjapan.com/company/toyo-advanced-technologies/",
+    "https://www.toyo-at.jp/corporate",
+    "https://www.toyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. manufacturing customer case study",
+   "results": [
+    "https://www.toyo-at.co.jp/en/corporate/index.html",
+    "https://www.toyo-at.co.jp/en/",
+    "https://www.casestudies.com/company/advanced-technology-services/case-study/toyo-tire-generates-57-million-in-savings-and-avoidance-over-3-years-by-expanding-relationship-with-ats",
+    "https://www.toyo-mc-mfg.co.jp/special/e/case/index.html",
+    "https://www.3ds.com/sites/default/files/2020-05/toyo-tires-case-study-web-2020.pdf",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/advanced-technology-services_toyo-tires_None.pdf",
+    "https://www.advancedtech.com/wp-content/uploads/2019/06/Toyo-Tire-Generates-5.7M-in-Savings-Partnering-with-ATS_Case-Study.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.superantispyware.com/reseller-program",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. founded funding employees revenue",
+   "results": [
+    "https://www.toyo-at.co.jp/en/corporate/overview.html",
+    "https://www.toyo-at.co.jp/en/corporate/index.html",
+    "https://stockanalysis.com/stocks/toyo/revenue/",
+    "https://pitchbook.com/profiles/company/489611-89",
+    "https://www.stocktitan.net/sec-filings/TOYO/6-k-toyo-co-ltd-current-report-foreign-issuer-8f32499117eb.html",
+    "https://www.zoominfo.com/c/toyo-advanced-technologies-co-ltd/427045893",
+    "https://investors.toyo-solar.com/financials/quarterly-results/default.aspx"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TOYO ADVANCED TECHNOLOGIES CO., LTD.",
+   "results": [
+    "https://note.com/pocoa_420/n/n211d7ac93bbd?hl=en",
+    "https://note.com/pocoa_420/n/n0e18ebf9be9a?hl=en",
+    "https://note.com/toyoforgingworks/n/n5960460c3e6d?hl=en",
+    "https://note.com/toyo_engineering/n/n7c714c3a76d2?hl=en",
+    "https://note.com/toyo_engineering/n/n11991f91ece7?hl=en",
+    "https://note.com/quantnest/n/n3f6dd88ec9f2?hl=en",
+    "https://note.com/toyo_engineering/n/nf170f77c4c58?hl=en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TOYO ADVANCED TECHNOLOGIES CO., LTD.",
+   "results": [
+    "https://x.com/TOYO_CO_JAPAN",
+    "https://x.com/toyoenterprise",
+    "https://jf.x.com/images/media-preview/2110385136613081264",
+    "https://jf.x.com/images/media-preview/2120784740542484672",
+    "https://x.com/toyo1126Q17",
+    "https://x.com/toyosteel_jp",
+    "https://x.com/toyo1126Q17/status/2100065500776820987"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TOYO ADVANCED TECHNOLOGIES CO., LTD.",
+   "results": [
+    "https://jp.linkedin.com/in/fumio-masamori-7b73473a4",
+    "https://www.linkedin.com/company/bigtoyo",
+    "https://www.linkedin.com/company/toyo-engineering-corporation-japan/",
+    "https://th.linkedin.com/in/khanakor-donchalee-b07a0b42b",
+    "https://sg.linkedin.com/company/toyo-adtec-pte-ltd-",
+    "https://tw.linkedin.com/company/toyo-adtec-pte-ltd-",
+    "https://jp.linkedin.com/company/トーヨーエイテック（株）"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TOYO ADVANCED TECHNOLOGIES CO., LTD.",
+   "results": [
+    "https://www.facebook.com/Toyo-Advanced-technologies-266988446506514/",
+    "https://www.facebook.com/pages/Toyo-Advanced-Technologies-Automobile-Components-Thailand-CoLtd/316333428986597/",
+    "https://www.facebook.com/Toyo-advanced-Technologies-Automobile-Components-105108358934800/",
+    "https://www.facebook.com/Toyo-Advanced-Technologies-Automobile-Components-Thailand-coLtd-462817257257758/",
+    "https://www.facebook.com/toyohoistss/",
+    "https://www.facebook.com/TOYOROBOT/",
+    "https://www.facebook.com/Toyo-Advanced-724166811086782/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/トーヨーエイテック",
+    "https://www.toyo-at.co.jp/en/corporate/index.html",
+    "https://www.toyo-at.co.jp/en/corporate/overview.html",
+    "https://investors.toyo-solar.com/governance/board-of-directors/default.aspx",
+    "https://www.toyo.co.jp/company/profile/",
+    "https://www.bloomberg.com/profile/person/17938857",
+    "https://www.toyo.co.jp/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TOYO ADVANCED TECHNOLOGIES CO., LTD. X 投稿",
+   "results": [
+    "https://zh.wikipedia.org/zh-hk/東洋先進機床",
+    "https://zh.wikipedia.org/wiki/東洋先進機床",
+    "https://www.toyo-at.co.jp/en/corporate/index.html",
+    "https://toyo-adtec.com/",
+    "https://patents.justia.com/inventor/toyo-advanced-technologies-co-ltd",
+    "https://www.toyo-at.co.jp/en/",
+    "https://www.toyo.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部17頁・検索13回）"
+ }
+}
