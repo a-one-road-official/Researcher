@@ -1,0 +1,925 @@
+{
+ "name": "Jagenberg",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T17:27:24.845086+00:00",
+ "official_url": "http://www.jagenberg.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "\"Together\" is the digital magazine of the Jagenberg Group. It features exciting articles and interviews about our projects and the people who create the future with us. Discover our world and find out what makes us tick!",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a specialist in machinery and plants for processing web-shaped materials, the Jagenberg Group stands for high-quality solutions.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cutting and winding technology from Kampf has been contributing to the high-quality production and processing of web-shaped materials for many decades. As a competence leader, the company drives technological developments and intelligently links its machines with upstream and downstream processes through automation and digitalization.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "As a specialty machine builder with more than 100 years of experience, Kampf LSF develops solutions for processing and finishing web-shaped materials. Tailor-made to meet the high requirements of demanding industries, Kampf LSF develops and adapts both near-standard components and machines as well as individually designed systems.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Jagenberg Converting Solutions supplies turnkey solutions for finishing demanding web-shaped materials from a single source. The portfolio includes solutions for printing, varnishing and coating. Here, the company focuses on extremely demanding applications for technical films from the decorative printing and lithium-ion battery sectors.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The company WDB Systemtechnik GmbH is an owner-managed, medium-sized company and has been based in Herford (Enger) NRW since 1995. Since then we have been dealing with machines for the paper, foil and printing industry. We have set our main focus especially in machine and plant construction.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The mainstay of the US subsidiary Zima is equipment for efficient wastewater treatment and for textile and carpet finishing. As a high-end developer and manufacturer, the company, which is one of the world's leading producers of dyeing and finishing equipment, specializes in particular in stainless steel plants.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine builders and operators rely on our comprehensive portfolio of services for plant drive, control and automation technology.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With digital products and services, Jagenberg Digital Solutions creates added value in production. The integrative IIOT platform the@vanced offers manufacturers from a wide range of industries a powerful basis for digital communication between machines and planning systems, serves as an enabler for data-based services and thus ensures efficiency in manufacturing.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Press releases, News & Exhibition dates",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By focusing on the three business areas Machinery & Plants, Automation, Drives & CE-Safety and Digital, we are pursuing the overarching goal of developing solutions with a high technological standard in Jagenberg Group. Digitalization plays a key role in generating new products and business models that meet the current and future requirements of our customers.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "To the solution providers",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "As a partner to machine builders and operators, our Automation, Drives & CE-Safety business area is characterized by its ability to provide comprehensive, solution-oriented advice to customers in a wide range of industries. Our core competence is drive, control and automation technology for machines and systems for processing web materials.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "To this end, we are working intensively on new digital products for the future topics we have defined. This includes intensive collaboration within the Jagenberg Group as well as partnership and investment in promising startups and cooperation with universities and external partners.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "Jagenberg Converting Solutions supplies turnkey solutions for finishing demanding web-shaped materials from a single source. The portfolio includes solutions for printing, varnishing and coating. Here, the company focuses on extremely demanding applications for technical films from the decorative printing and lithium-ion battery sectors.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The company WDB Systemtechnik GmbH is an owner-managed, medium-sized company and has been based in Herford (Enger) NRW since 1995. Since then we have been dealing with machines for the paper, foil and printing industry. We have set our main focus especially in machine and plant construction.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "With digital products and services, Jagenberg Digital Solutions creates added value in production. The integrative IIOT platform the@vanced offers manufacturers from a wide range of industries a powerful basis for digital communication between machines and planning systems, serves as an enabler for data-based services and thus ensures efficiency in manufacturing.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The planning, design and installation of drive and automation technology as well as data systems is closely associated with the name Lebbing. The portfolio of the innovative company includes project planning and realization of drive and automation technology for new plants as well as modernization and optimization (retrofitting) of existing machine technology.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The mainstay of the US subsidiary Zima is equipment for efficient wastewater treatment and for textile and carpet finishing. As a high-end developer and manufacturer, the company, which is one of the world's leading producers of dyeing and finishing equipment, specializes in particular in stainless steel plants.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "Slitting and winding technology from Kampf has been contributing to the high-quality production and processing of web-shaped materials for many decades. As a competence leader, the company drives technological developments and intelligently links its machines with upstream and downstream processes through automation and digitalization.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The planning, design and installation of drive and automation technology as well as data systems is closely associated with the name Lebbing. The portfolio of the innovative company includes project planning and realization of drive and automation technology for new plants as well as",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "Decor printing & battery systems",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "Press releases, News & Exhibition dates",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "Let’s scale your Roll‑2‑Roll Process!",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenbau und Prozessexpertise aus einer Hand.",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Skalierung, Optimierung, Fehlerbehebung: Umfassende und methodische Prozessanalysen, praktisch durch Begehungen vor Ort, analytisch auf …",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Wir modernisieren nicht nur Maschinen. Wir analysieren Prozesse, identifizieren Engpässe und entwickeln Retrofit-Lösungen, die Produktivität, Qualität, Sicherheit und Energieeffizienz nachhaltig verbessern.",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Von der Produktidee zur produktionsreifen Lösung.",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Wenn eine Neumaschine die beste Lösung ist, begleiten wir Sie von der ersten Spezifikation bis zur Inbetriebnahme. Wir verstehen Ihren Prozess, bevor wir konstruieren. So entsteht keine Standardmaschine, sondern …",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Jede Produktionsanlage hat ihre eigene Historie, individuellen Herausforderungen und ungenutzes Potenzial. JCS untersucht Produktionsprozesse und Anlagen systematisch, identifiziert technische und organisatorische Optimierungspotenziale und schafft die Datengrundlage für eine erfolgreiche Umsetzung.",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Wir analysieren Ihre bestehende Anlage, identifizieren Optimierungspotenziale und entwickeln daraus eine maßgeschneiderte Retrofit-Lösung. Von der Bestandsaufnahme über Engineering und Umsetzung bis hin zu Installation und Inbetriebnahme begleiten wir den gesamten Prozess – für mehr Produktivität, Qualität, Sicherheit und Energieeffizienz.",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "„Together“ ist das Digitalmagazin der Jagenberg Gruppe. Es berichtet in spannenden Beiträgen und Interviews von unseren Projekten und den Menschen, die bei uns Zukunft gestalten. Gewinnen Sie Einblicke in unsere Welt und erfahren Sie, was uns bewegt!",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Sehr kompakte Andruckpresse / very compact Case Bender Jagenberg 800",
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "pass": 3
+   },
+   {
+    "quote": "Andruckpresse / Case Bender Jagenberg 800",
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "pass": 3
+   },
+   {
+    "quote": "transfer section Press/delivery section Conveyor-type delivery Linear",
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "pass": 3
+   },
+   {
+    "quote": "panel Safety equipment (protective guards, emergency stop, etc.)",
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "pass": 3
+   },
+   {
+    "quote": "-プレブレーカー (Pre breaker)",
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "pass": 3
+   },
+   {
+    "quote": "DUP Compressors Trading GmbH",
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "pass": 3
+   },
+   {
+    "quote": "Let’s scale your Roll‑2‑Roll Process!",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical engineering and process expertise—all from a single source.",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Identify potential. Understand root causes. Improve performance.",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Upscaling, optimization, troubleshooting: Comprehensive and methodical process analysis, conducted through on-site assessments and analytically through ...",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We don't just modernize machines. We analyze processes, identify bottlenecks, and develop retrofit solutions that sustainably improve productivity, quality, safety, and energy efficiency.",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "From product concept to production-ready solution.",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "If a new machine is the best solution, we’ll guide you every step of the way—from the initial specifications to commissioning. We take the time to understand your process before we begin designing. The result isn’t a run-of-the-mill machine, but …",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Every production and process has its own history, unique challenges and untapped potential. JCS systematically analyzes production processes and machinery, identifies opportunities for technical and organizational optimization, and establishes the data foundation for successful implementation.",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We analyze your existing equipment, identify areas for optimization and use this to develop a customized retrofit solution. From the initial assessment through to engineering and implementation, right through to installation and commissioning, we support you throughout the entire process – for greater productivity, quality, safety and energy efficiency.",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Together\" is the digital magazine of the Jagenberg Group. It features exciting articles and interviews about our projects and the people who create the future with us. Discover our world and find out what makes us tick!",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With innovative digital products and services, Jagenberg Digital creates added value in production. Our integrative IIOT platform the@vanced offers manufacturers from a wide range of industries a powerful basis for digital communication between machines, components and planning systems. It serves as an enabler for data-based services and thus ensures efficiency in manufacturing.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "\"Together\" is the digital magazine of the Jagenberg Group. It features exciting articles and interviews about our projects and the people who create the future with us. Discover our world and find out what makes us tick!",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The Digital business area focuses on improving processes in production and thus optimizing the efficiency of companies across the entire value chain.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "With the@vanced integrative platform, we have created a holistic solution for this purpose. It provides connectivity and operability for the various systems of our customers as well as partners from neighboring industries intelligently. Based on the aggregated data, our customers are able to leverage synergy effects and tap new potential on their own.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In order to continuously develop our existing digital product portfolio, we are already working intensively on our future topics: ensuring technological progress, seizing the opportunities of digitization, and addressing climate change.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "To this end, we are cooperating both within the Group and with other companies. Investments in promising start-ups and cooperation with universities complement these and secure our position as one of the leading providers of digital solutions in the mechanical engineering sector.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "As an elementary component of this, we have developed the integrative IIoT platform the@vanced, which conveniently offers intelligent services and more. It is aimed specifically at companies that process web-shaped materials or are active in an affiliated industry.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "the@vanced offers digital intelligence for manufacturing. The IIOT platform (Industrial Internet of Things) connects machines, production and companies. It monitors production and bundles all relevant information for high production quality, resource conservation and low downtimes:",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Detailed operating and process logs",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Maintenance videos and instructions",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Thanks to state-of-the-art web technology, the@vanced delivers this data on machinery, process flows and also the human factor conveniently and easily to the decision-makers' mobile devices - anywhere, anytime.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "In this way, the platform enables safe, efficient production around the clock. Important decisions can be made quickly and objectively based on data.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "As a specialist in machinery and plants for processing web-shaped materials, the Jagenberg Group stands for high-quality solutions.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The company WDB Systemtechnik GmbH is an owner-managed, medium-sized company and has been based in Herford (Enger) NRW since 1995. Since then we have been dealing with machines for the paper, foil and printing industry. We have set our main focus especially in machine and plant construction.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The mainstay of the US subsidiary Zima is equipment for efficient wastewater treatment and for textile and carpet finishing. As a high-end developer and manufacturer, the company, which is one of the world's leading producers of dyeing and finishing equipment, specializes in particular in stainless steel plants.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine builders and operators rely on our comprehensive portfolio of services for plant drive, control and automation technology.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "With digital products and services, Jagenberg Digital Solutions creates added value in production. The integrative IIOT platform the@vanced offers manufacturers from a wide range of industries a powerful basis for digital communication between machines and planning systems, serves as an enabler for data-based services and thus ensures efficiency in manufacturing.",
+    "url": "http://www.jagenberg.com/",
+    "pass": 1
+   },
+   {
+    "quote": "By focusing on the three business areas Machinery & Plants, Automation, Drives & CE-Safety and Digital, we are pursuing the overarching goal of developing solutions with a high technological standard in Jagenberg Group. Digitalization plays a key role in generating new products and business models that meet the current and future requirements of our customers.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "As a partner to machine builders and operators, our Automation, Drives & CE-Safety business area is characterized by its ability to provide comprehensive, solution-oriented advice to customers in a wide range of industries. Our core competence is drive, control and automation technology for machines and systems for processing web materials.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The company WDB Systemtechnik GmbH is an owner-managed, medium-sized company and has been based in Herford (Enger) NRW since 1995. Since then we have been dealing with machines for the paper, foil and printing industry. We have set our main focus especially in machine and plant construction.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "With digital products and services, Jagenberg Digital Solutions creates added value in production. The integrative IIOT platform the@vanced offers manufacturers from a wide range of industries a powerful basis for digital communication between machines and planning systems, serves as an enabler for data-based services and thus ensures efficiency in manufacturing.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The planning, design and installation of drive and automation technology as well as data systems is closely associated with the name Lebbing. The portfolio of the innovative company includes project planning and realization of drive and automation technology for new plants as well as modernization and optimization (retrofitting) of existing machine technology.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The mainstay of the US subsidiary Zima is equipment for efficient wastewater treatment and for textile and carpet finishing. As a high-end developer and manufacturer, the company, which is one of the world's leading producers of dyeing and finishing equipment, specializes in particular in stainless steel plants.",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "The planning, design and installation of drive and automation technology as well as data systems is closely associated with the name Lebbing. The portfolio of the innovative company includes project planning and realization of drive and automation technology for new plants as well as",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 1
+   },
+   {
+    "quote": "With innovative digital products and services, Jagenberg Digital creates added value in production. Our integrative IIOT platform the@vanced offers manufacturers from a wide range of industries a powerful basis for digital communication between machines, components and planning systems. It serves as an enabler for data-based services and thus ensures efficiency in manufacturing.",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "the@vanced offers digital intelligence for manufacturing. The IIOT platform (Industrial Internet of Things) connects machines, production and companies. It monitors production and bundles all relevant information for high production quality, resource conservation and low downtimes:",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "The intelligent services of the Digital business unit enable manufacturing at a new level. The basis is formed by the three pillars of efficiency:",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital logs of all manufacturing elements",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Boosting Battery Production Efficiency: Why OEE Matters in Electrode Manufacturing",
+    "url": "https://www.jagenberg-converting.com/newsroom/news/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Welcome to Jagenberg Group - Jagenberg Group - innovative ... — Welcome to Jagenberg Group - Jagenberg Group - innovative ... Jagenberg Group https://www.jagenberg.com",
+    "url": "https://www.jagenberg.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Newsroom - innovative solutions to new challenges! — Newsroom - innovative solutions to new challenges! Jagenberg Group https://www.jagenberg.com > newsroom",
+    "url": "https://www.jagenberg.com/newsroom/",
+    "pass": 3
+   },
+   {
+    "quote": "pioneering spirit for over 140 years - Jagenberg Group — pioneering spirit for over 140 years - Jagenberg Group Jagenberg Group https://www.jagenberg.com > The Group",
+    "url": "https://www.jagenberg.com/the-group/history/",
+    "pass": 3
+   },
+   {
+    "quote": "Jagenberg -Werke AGが新工場に引越す | 文献情報 - J-Global — Jagenberg -Werke AGが新工場に引越す | 文献情報 - J-Global J-GLOBAL 科学技術総合リンクセンター https://jglobal.jst.go.jp > detail",
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602014594542906",
+    "pass": 3
+   },
+   {
+    "quote": "Rolle-zu-Rolle-Beschichtung skalierbar — Rolle-zu-Rolle-Beschichtung skalierbar Jagenberg Converting Solutions https://www.jagenberg-converting.com > ...",
+    "url": "https://www.jagenberg-converting.com/de/",
+    "pass": 3
+   },
+   {
+    "quote": "JAGENBERG 中古機械 販売中 (21) — JAGENBERG 中古機械 販売中 (21) resale.info https://www.resale.info > jagenberg > 中古-jagenberg",
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "pass": 3
+   },
+   {
+    "quote": "Jagenberg 社 より優れた技術によりマーケットシェアを獲得 — Jagenberg 社 より優れた技術によりマーケットシェアを獲得 J-Global https://jglobal.jst.go.jp > detail",
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=200902173018314960",
+    "pass": 3
+   },
+   {
+    "quote": "Locations - Jagenberg Group - innovative solutions to new ... — Locations - Jagenberg Group - innovative solutions to new ... Jagenberg Group https://www.jagenberg.com > The Group",
+    "url": "https://www.jagenberg.com/the-group/locations/",
+    "pass": 3
+   },
+   {
+    "quote": "Jagenberg Converting Solutions: Roll-to-Roll Coating at Scale — Jagenberg Converting Solutions: Roll-to-Roll Coating at Scale Jagenberg Converting Solutions https://www.jagenberg-converting.com",
+    "url": "https://www.jagenberg-converting.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Digital Solutions - Jagenberg Digital Solutions - Connect ... — Digital Solutions - Jagenberg Digital Solutions - Connect ... Jagenberg Digital Solutions https://www.jagenberg-digital.com",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Japack Pro Heidelberg / Jagenberg - YouTube — Japack Pro Heidelberg / Jagenberg - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=tALKXxHAoTU",
+    "pass": 3
+   },
+   {
+    "quote": "ONE GOAL - The Jagenberg business segments and areas — ONE GOAL - The Jagenberg business segments and areas Jagenberg Group https://www.jagenberg.com > business-segments",
+    "url": "https://www.jagenberg.com/business-segments/",
+    "pass": 3
+   },
+   {
+    "quote": "Kampf achieves record turnover - Jagenberg Group — Kampf achieves record turnover - Jagenberg Group Jagenberg Group https://www.jagenberg.com > Newsroom > News Detail",
+    "url": "https://www.jagenberg.com/newsroom/news-detail/news/kampf-achieves-record-sales/",
+    "pass": 3
+   },
+   {
+    "quote": "Jagenberg 2026 Company Profile - PitchBook — Jagenberg 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/124674-49",
+    "pass": 3
+   },
+   {
+    "quote": "News and Press Releases - Jagenberg Converting Solutions — News and Press Releases - Jagenberg Converting Solutions Jagenberg Converting Solutions https://www.jagenberg-converting.com > Newsroom",
+    "url": "https://www.jagenberg-converting.com/newsroom/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Jagenberg Converting - 2026 Company Profile - Tracxn — Jagenberg Converting - 2026 Company Profile - Tracxn Tracxn https://tracxn.com > ... > Companies",
+    "url": "https://tracxn.com/d/companies/jagenberg-converting/__CYIE7nxBJGRRalRohrHZvbngk4_AxiVx3psCchzERU4",
+    "pass": 3
+   },
+   {
+    "quote": "Kampf Slitting and Winding ... - Why Jagenberg Group? — Kampf Slitting and Winding ... - Why Jagenberg Group? Jagenberg Group https://www.kampf.de > Career",
+    "url": "https://www.kampf.de/career/why-jagenberg-group/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@jagenberg-digital.com",
+    "url": "https://www.jagenberg-digital.com/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "FMP Technology becomes part of Jagenberg Converting Solutions.",
+    "url": "https://www.jagenberg-converting.com/newsroom/news/",
+    "pass": 3
+   },
+   {
+    "quote": "In this second part of our two-part interview…",
+    "url": "https://www.jagenberg-converting.com/newsroom/news/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Jagenberg Converting Solutions | LinkedIn Jagenberg Converting Solutions | LinkedIn LinkedIn https://de.linkedin.com > company > j...",
+    "url": "https://de.linkedin.com/company/jagenberg-converting-solutions",
+    "pass": 3
+   },
+   {
+    "quote": "Jagenberg Group - LinkedIn Jagenberg Group - LinkedIn LinkedIn https://de.linkedin.com > company > j...",
+    "url": "https://de.linkedin.com/company/jagenberg-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "European Li-ion battery production initiative: Jagenberg ... European Li-ion battery production initiative: Jagenberg ... LinkedIn https://www.linkedin.com > pulse > e...",
+    "url": "https://www.linkedin.com/pulse/european-li-ion-battery-production-initiative-jagenberg-converting-vnzte",
+    "pass": 3
+   },
+   {
+    "quote": "Jagenberg Group's Post - LinkedIn Jagenberg Group's Post - LinkedIn LinkedIn https://www.linkedin.com > posts > ja...",
+    "url": "https://www.linkedin.com/posts/jagenberg-gmbh_createfuturetogether-jagenberggroup-internationalbusiness-activity-7486041196214128640-CI5e",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "2002 JAGENBERG DIANA 115-3 Year 2002 Model Diana 115 ... 2002 JAGENBERG DIANA 115-3 Year 2002 Model Diana 115 ... Facebook https://www.facebook.com > josemarin9 > posts > 2002-ja...",
+    "url": "https://www.facebook.com/josemarin9/posts/2002-jagenberg-diana-115-3-year-2002-model-diana-115-3-gluing-system-hhs-cold-ma/25783245817968251/",
+    "pass": 3
+   },
+   {
+    "quote": "Ellen Jagenberg - Facebook Ellen Jagenberg - Facebook Facebook https://www.facebook.com > ellen.jagenberg",
+    "url": "https://www.facebook.com/ellen.jagenberg/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.jagenberg.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jagenberg.com/business-segments/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.jagenberg.com/_assets/b8c0a186bcb3a3b2b31c2d8aeedf0921/Images/Logos/Group-Holding/Logo-Jagenberg-Group-grau.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.jagenberg.com/_assets/b8c0a186bcb3a3b2b31c2d8aeedf0921/Images/Logos/Group-Holding/Logo-Jagenberg-Group-weiss.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.jagenberg.com/_assets/b8c0a186bcb3a3b2b31c2d8aeedf0921/Images/Logos/Group-Holding/Logo-Jagenberg-Group-grau.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "http://www.jagenberg.com/fileadmin/Images/_Gemeinsame_Bilder/Logos_fuer_Geschaeftsfelder/Logos_fuer_Teaser/Jagenberg-Kampf_Logo-RGB_V3.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602014594542906",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.jagenberg-converting.com/de/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jagenberg-converting.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jagenberg-digital.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E962kgfWxlBCV3Uqvz0_4TkDozxKus3HrKiq_KZamrZcrp8JDOdic",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/124674-49",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jagenberg-converting.com/newsroom/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/jagenberg-converting/__CYIE7nxBJGRRalRohrHZvbngk4_AxiVx3psCchzERU4",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/jagenberg-converting-solutions",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/jagenberg-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/european-li-ion-battery-production-initiative-jagenberg-converting-vnzte",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/jagenberg-gmbh_createfuturetogether-jagenberggroup-internationalbusiness-activity-7486041196214128640-CI5e",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/josemarin9/posts/2002-jagenberg-diana-115-3-year-2002-model-diana-115-3-gluing-system-hhs-cold-ma/25783245817968251/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/ellen.jagenberg/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Jagenberg 日本 導入",
+   "results": [
+    "https://www.jagenberg.com/",
+    "https://www.jagenberg.com/newsroom/",
+    "https://www.jagenberg.com/the-group/history/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602014594542906",
+    "https://www.qiagen.com/jp/shop/automated-solutions/pcr-and-liquid-handling-setup/qiagility/",
+    "https://portal.brexa-tech.jp/node/2916",
+    "https://nsksystem.co.jp/introductory/jirei_links.html",
+    "https://www.jmtba.or.jp/english/company/j/",
+    "https://www.youtube.com/watch?v=tDsTa4yOr70",
+    "https://www.yusaki.ne.jp/ブランド/Jagenberg"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Jagenberg 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.jagenberg.com/",
+    "https://www.jagenberg.com/the-group/history/",
+    "https://www.jagenberg-converting.com/de/",
+    "https://www.resale.info/jagenberg/%E4%B8%AD%E5%8F%A4-jagenberg/",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=200902173018314960",
+    "https://www.getinge.com/jp/company/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=721",
+    "https://kobapage.com/jp/support/local-distributor-information",
+    "https://jmgs.jp/agency/dealer.html",
+    "https://ja.wikipedia.org/wiki/フィリップモリス"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jagenberg Japan",
+   "results": [
+    "https://www.jagenberg.com/the-group/locations/",
+    "https://www.jagenberg-converting.com/",
+    "https://www.jagenberg.com/the-group/history/",
+    "https://www.jagenberg-digital.com/",
+    "https://www.youtube.com/watch?v=tALKXxHAoTU",
+    "https://www.voith.com/corp-en/papermaking/jagenberg-winders-upgrade-and-voith-paper.html",
+    "https://de.linkedin.com/company/jagenberg-converting-solutions",
+    "https://www.kampf.de/cn/%E6%96%B0%E9%97%BB-1/%E6%96%B0%E9%97%BB/%E6%B6%88%E6%81%AF/news/lithium-ion-technology-vip-visit-to-japan/",
+    "http://www.jagenberg.com/",
+    "https://demo.jagenberg-dev.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Jagenberg manufacturing customer case study",
+   "results": [
+    "https://www.factory-twin.com/casestudies",
+    "https://www.jagenberg.com/",
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E962kgfWxlBCV3Uqvz0_4TkDozxKus3HrKiq_KZamrZcrp8JDOdic",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.l2l.com/case-studies",
+    "https://safetychain.com/resources/case-studies",
+    "https://emarketingplatform.com/blog/marketing-for-manufacturers-how-to-create-engaging-case-studies-for-your-customers/",
+    "https://www.factbird.com/resources/case-studies",
+    "https://www.insightsoftware.com/resources/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "Jagenberg white label OR reseller OR partner program",
+   "results": [
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://www.jagenberg.com/business-segments/",
+    "https://wayfront.com/features/resellers",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://www.megameeting.com/news/use-cases-white-label-reseller-programs",
+    "https://www.agencyplatform.com/seo-reseller-program/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Jagenberg founded funding employees revenue",
+   "results": [
+    "https://www.jagenberg.com/newsroom/news-detail/news/kampf-achieves-record-sales/",
+    "https://pitchbook.com/profiles/company/124674-49",
+    "https://www.jagenberg-converting.com/newsroom/news/",
+    "https://tracxn.com/d/companies/jagenberg-converting/__CYIE7nxBJGRRalRohrHZvbngk4_AxiVx3psCchzERU4",
+    "https://www.kampf.de/career/why-jagenberg-group/",
+    "https://www.kampf-uk.com/cn/company/jagenberg-group/",
+    "https://www.jagenberg.com/the-group/history/",
+    "https://www.paperfirst.info/jagenberg-relaunch/",
+    "https://www.northdata.com/Jagenberg%20Converting%20Solutions%20GmbH,%20Hamburg/Amtsgericht%20Krefeld%20HRB%2018086",
+    "https://incfact.com/company/jagenbergus-spartanburg-sc/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Jagenberg",
+   "results": [
+    "https://note.com/akiranaito/n/n60505abb4530",
+    "https://note.com/qy_research/n/naf533764a686",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sitake1010/n/ndc808e9980ce",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/inuro/n/n4c0e865e210f"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com Jagenberg",
+   "results": [
+    "https://x.com/miseemily99",
+    "https://x.com/gakken_ehon/status/2109573947574603889",
+    "https://x.com/OGUNO_notebook/status/2125504003819917584",
+    "https://x.com/TenStructuresAR",
+    "https://x.com/iamDurgapur/status/1858379503912816815",
+    "https://x.com/OGUNO_notebook",
+    "https://x.com/OGUNO_notebook/status/2125504003819917584/video/1",
+    "https://x.com/",
+    "https://about.x.com/en",
+    "https://x.com/IanJaeger29/status/1887619204574253328"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com Jagenberg",
+   "results": [
+    "https://de.linkedin.com/company/jagenberg-converting-solutions",
+    "https://de.linkedin.com/company/jagenberg-gmbh",
+    "https://www.linkedin.com/pulse/european-li-ion-battery-production-initiative-jagenberg-converting-vnzte",
+    "https://www.linkedin.com/posts/jagenberg-gmbh_createfuturetogether-jagenberggroup-internationalbusiness-activity-7486041196214128640-CI5e",
+    "https://www.linkedin.com/pulse/prof-dr-eggerath-how-jagenberg-groups-technologies-make-future-zkz3e",
+    "https://cm.linkedin.com/company/lebbing-automation-drives-gmbh",
+    "https://www.linkedin.com/posts/kusters-calico-machinery-pvt-ltd_kusterscalico-kampf-jagenberg-activity-7022086346194206720-6Mua",
+    "https://www.linkedin.com/posts/jagenberg-converting-solutions_safety-jagenbergconvertingsolutions-hamburg-activity-7221780427529760768-sUzc",
+    "https://www.linkedin.com/posts/jagenberg-gmbh_jagenberg-health-wdb-activity-7163117136083685378-xnkk",
+    "https://www.linkedin.com/company/jagenberg-gmbh"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com Jagenberg",
+   "results": [
+    "https://www.facebook.com/josemarin9/posts/2002-jagenberg-diana-115-3-year-2002-model-diana-115-3-gluing-system-hhs-cold-ma/25783245817968251/",
+    "https://www.facebook.com/ellen.jagenberg/",
+    "https://www.facebook.com/hairegroup/posts/this-italian-born-machine-has-unparalleled-flexibility-set-up-while-run-capabili/1263136295813915/",
+    "https://www.facebook.com/Kampf.Machinery/about/",
+    "https://www.facebook.com/100063772352092/photos/?locale=zh_CN",
+    "https://www.facebook.com/sonya.harrisjagenberg/",
+    "https://www.facebook.com/BringMeTheNews/posts/south-minnetonka-police-have-issued-an-update-on-its-investigation-into-the-body/838808388826843/",
+    "https://www.facebook.com/adam.jagenberg.37/",
+    "https://www.facebook.com/adam.jagenberg.37/photos/4595737000704788/",
+    "https://lite.facebook.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Jagenberg note 社長",
+   "results": [
+    "https://www.jagenberg.com/",
+    "https://www.jagenberg-converting.com/about-us/",
+    "https://www.kampf.de/company/jagenberg-group/",
+    "https://www.jagenberg.com/newsroom/",
+    "https://www.paperfirst.info/jagenberg-relaunch/",
+    "https://x.com/sadaaki",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/searchfield/m/md777a13925e9",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://shachojp.com/p/note/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Jagenberg X 投稿",
+   "results": [
+    "https://x.com/jensenhuang/media",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=200902173018314960",
+    "https://twitter.com/Jbn3ex/status/1662707471738077184",
+    "https://dentsu-ho.com/articles/5312",
+    "https://jglobal.jst.go.jp/detail?JGLOBAL_ID=201602014594542906",
+    "https://www.itmedia.co.jp/news/article/1705/02/1170502082/",
+    "https://www.advertimes.com/20170403/article247642/",
+    "https://x.com/JACKJEANNE_JP/status/1371258477016883201?lang=ja",
+    "https://proglobal-ks.com/shopdetail/1fa3c1805636"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像4件／外部20頁・検索12回）"
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "name": "ZMT BULGARIA LTD.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T17:47:55.779605+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "ZMT BULGARIA LTD. - maktekfuari.com — Founded in 2020, ZMT Bulgaria Ltd. has been providing sales, technical service, and consulting activities to its customers both domestically and internationally, particularly in the field of CNC machines and technologies.",
+    "url": "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "pass": 3
+   },
+   {
+    "quote": "ZMT BULGARIA LTD. — Founded in 2020, ZMT Bulgaria Ltd. has been providing sales, technical service, and consulting activities to its customers both domestically and internationally, particularly in the field of CNC machines and technologies.",
+    "url": "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "ZMT | Sofia - FacebookZMT Ltd OOD - FacebookZMT - Groupage Transport Between Italy and Bulgaria – Fast ...Zmt electrical - FacebookZMT Logistics - FacebookZmt Pvt Ltd. - FacebookZMT Construction Pvt Ltd - Facebook ZMT, лидер в транспорта и логистиката в цяла Европа, направи голяма крачка напред в ефективността, проследимостта и оперативния контрол, като си партнира с FTS Bulgaria. ZMT Ltd OOD Aug ",
+    "url": "https://www.facebook.com/zmtsolutions/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Roberto Zappa - CEO at ZMT ltd | LinkedInZMT BULGARIA LTD. - maktekfuari.comНачало - ZМТSofia - Bulgaria \" NOTE ABZMT - LinkedInZmt OOD (Зет Ем Ти ООД) Company Profile - Bulgaria ...ZMT-ltd CEO at ZMT ltd · Roberto has always enjoyed solving problems and facing new challenges. Naturally he looked to achieve dynamics in his field of work so he trained to become a Dental Technician,... Founded in 20",
+    "url": "https://bg.linkedin.com/in/robertozappa",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/zmt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/BG/Zmt_OOD__%D0%97%D0%B5%D1%82_%D0%95%D0%BC_%D0%A2%D0%B8_%D0%9E%D0%9E%D0%94___%D0%97%D0%B5%D1%82_%D0%95%D0%BC_%D0%A2%D0%B8_%D0%9E%D0%9E%D0%94__Zmt_OOD___en_13268271.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zmt-ltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/BG/Zmt_OOD__%D0%97%D0%B5%D1%82_%D0%95%D0%BC_%D0%A2%D0%B8_%D0%9E%D0%9E%D0%94___%D0%97%D0%B5%D1%82_%D0%95%D0%BC_%D0%A2%D0%B8_%D0%9E%D0%9E%D0%94__Zmt_OOD___en_13268271.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.infobel.com/en/bulgaria/zmt_bulgaria/asenovgrad/BG101016294/businessdetails.aspx",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://registri.bg/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://zmtmachinery.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.zmt-ltd.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zmtmachinery.com/cases/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=lEXxL3394gE",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://zmmbulgaria.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/zmt-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emis.com/php/company-profile/BG/Zmt_OOD__%D0%97%D0%B5%D1%82_%D0%95%D0%BC_%D0%A2%D0%B8_%D0%9E%D0%9E%D0%94___%D0%97%D0%B5%D1%82_%D0%95%D0%BC_%D0%A2%D0%B8_%D0%9E%D0%9E%D0%94__Zmt_OOD___en_13268271.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/zmt",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/zmt-group/471463742",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/zmtsolutions/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://bg.linkedin.com/in/robertozappa",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "ZMT BULGARIA LTD.",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "https://www.linkedin.com/company/zmt",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "https://www.jctrans.com/en/company/07f1wvh/",
+    "http://www.zmt-ltd.com/",
+    "https://zmtgroup.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社ZMT BULGARIA LTD.",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "http://www.zmt-ltd.com/",
+    "https://www.linkedin.com/company/zmt",
+    "https://zmtgroup.com/",
+    "https://zmtgroup.com/en/home-2/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. 株式会社",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ＺＭＴ　ＢＵＬＧＡＲＩＡ　ＬＴＤ．",
+   "results": [
+    "http://www.zmt-ltd.com/",
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://zmtgroup.com/",
+    "https://www.linkedin.com/company/zmt",
+    "https://zmtmachinery.com/bg/",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "http://www.zmt-ltd.com/about.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMTBULGARIALTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "ZMT BULGARIA LTD. Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "https://zmtmachinery.com/bg/",
+    "http://www.zmt-ltd.com/",
+    "https://www.linkedin.com/company/zmt",
+    "https://zmtgroup.com/",
+    "https://zmtgroup.com/en/home-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. 日本",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "https://www.linkedin.com/company/zmt",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "http://www.zmt-ltd.com/",
+    "https://zmtgroup.com/",
+    "https://zmtgroup.com/en/contact-us/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. K.K.",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "http://www.zmt-ltd.com/",
+    "https://www.linkedin.com/company/zmt",
+    "https://zmtgroup.com/",
+    "https://zmtgroup.com/en/home-2/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.linkedin.com/company/zmt",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "http://www.zmt-ltd.com/",
+    "https://zmtgroup.com/en/home-2/",
+    "https://zmtgroup.com/",
+    "https://www.jetro.go.jp/biznews/2026/11/9fd87381a1a75ab2.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "https://www.infobel.com/en/bulgaria/zmt_bulgaria/asenovgrad/BG101016294/businessdetails.aspx",
+    "https://registri.bg/en/",
+    "http://www.zmt-ltd.com/",
+    "https://www.mtm.bg/",
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. Japan",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "https://zmtmachinery.com/bg/",
+    "http://www.zmt-ltd.com/",
+    "https://www.linkedin.com/company/zmt",
+    "https://zmtgroup.com/",
+    "https://zmtgroup.com/en/home-2/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. manufacturing customer case study",
+   "results": [
+    "https://zmtmachinery.com/cases/",
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.youtube.com/watch?v=lEXxL3394gE",
+    "https://zmmbulgaria.com/en/",
+    "https://fts-eu.com/customer-stories/zmt-group-sustainable-growth-and-operational-efficiency-with-navitrans-and-fts/",
+    "http://www.zmt-ltd.com/",
+    "https://zmtgroup.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://reseller.brivo.com/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/zmt-revenue",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "https://www.crunchbase.com/organization/zmt",
+    "https://www.zoominfo.com/c/zmt-group/471463742",
+    "https://www.dnb.com/business-directory/company-profiles.zmt_bulgaria_eood.cfe27db79dcdfac46689259dcc909c15.html",
+    "https://www.infobel.com/en/bulgaria/zmt/sofia/BG100769448/businessdetails.aspx",
+    "https://finansi.bg/zmt-balgaria"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com ZMT BULGARIA LTD.",
+   "results": [
+    "https://note.com/ready_guppy3801",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com ZMT BULGARIA LTD.",
+   "results": [
+    "https://x.com/ZMTabloid",
+    "https://x.com/zmtvfx",
+    "https://x.com/ZMT_Community",
+    "https://x.com/zachthompsonart",
+    "https://x.com/zmtclinics",
+    "https://x.com/",
+    "https://x.com/zmt"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com ZMT BULGARIA LTD.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com ZMT BULGARIA LTD.",
+   "results": [
+    "https://www.facebook.com/zmtsolutions/",
+    "https://www.facebook.com/ZMT-Ltd-OOD-108508787357043/",
+    "https://www.facebook.com/zmtsolutions/photos/-groupage-transport-between-italy-and-bulgaria-fast-reliable-efficientare-you-lo/792053636504237/",
+    "https://www.facebook.com/zmtelectrical/",
+    "https://www.facebook.com/tzlogistics/",
+    "https://www.facebook.com/Zmt-Pvt-Ltd-111380723919033/",
+    "https://www.facebook.com/p/ZMT-Construction-Pvt-Ltd-61573807565759/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. note 社長",
+   "results": [
+    "https://bg.linkedin.com/in/robertozappa",
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.note-ems.com/en/contact/sofia-bulgaria/",
+    "https://www.linkedin.com/company/zmt",
+    "https://www.emis.com/php/company-profile/BG/Zmt_OOD__Зет_Ем_Ти_ООД___Зет_Ем_Ти_ООД__Zmt_OOD___en_13268271.html",
+    "http://www.zmt-ltd.com/",
+    "https://zmtgroup.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ZMT BULGARIA LTD. X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/zmt-bulgaria-ltd",
+    "https://www.linkedin.com/company/zmt",
+    "https://papagal.bg/eik/203612200/bd79",
+    "https://x.com/zmt",
+    "http://www.zmt-ltd.com/",
+    "https://zmtgroup.com/en/home-2/",
+    "https://zmtgroup.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部26頁・検索20回）"
+ }
+}

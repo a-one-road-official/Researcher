@@ -1,0 +1,357 @@
+{
+ "name": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T17:20:51.189547+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Founded by an expert team with over 30 years of academic background and field experience, our company successfully carries out the sales and marketing of both world-leading brands and high-tech products developed in-house. Combining our deep engineering expertise with technical support from our international partners, we deliver seamless, end-to-end solutions to our customers.",
+    "url": "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Founded by an expert team with over 30 years of academic background and field experience, our company successfully carries out the sales and marketing of both world-leading brands and high-tech products developed in-house. Combining our deep engineering expertise with technical support from our international partners, we deliver seamless, end-to-end solutions to our customers.",
+    "url": "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. — Tedor 3D Laser Marking Machine ̇ TLS PWM generator ̇ Measuring instruments, quality control devices and equipment T200-1200 Spectrum Meter ̇ Measuring instruments, quality control devices and equipment Lens, Mirror, Protective glass ̇",
+    "url": "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tlslaser.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.bulurum.com/CaptchaPage?url=%2fdetails%2f3k7c0d6d3ea__h633i03156ka45d0j4e&token=",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tlslaser.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.lazeroem.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.tendata.com/en/buyer/tls-lazer-urunleri-sanayi-ve-dis-ticltd-sti-TURI541a5ab037a5a8df63b30475c3719531.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://reseller.brivo.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.tlslaser.com/",
+    "https://www.tlslaser.com/insan1.html",
+    "https://kimuretir.com/tr/company/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://kimuretir.com/en/company/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.bulurum.com/details/3k7c0d6d3ea__h633i03156ka45d0j4e"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. 株式会社",
+   "results": [
+    "https://www.tlslaser.com/",
+    "https://www.tlslaser.com/hakkimizda1.html",
+    "https://www.lazeroem.com/",
+    "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://turkishexporter.net/en/companies/tls-lazer-urunleri-san-tic-ltd-sti_N20481",
+    "https://www.firmatlas.com/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti/",
+    "https://www.birmes.com.tr/firma/188/tls-lazer-urunleri-firma-bilgileri.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＴＬＳ　ＬＡＺＥＲ　ÜＲÜＮＬＥＲİ　ＳＡＮ．　ＶＥ　ＤＩŞ　ＴİＣ．　ＬＴＤ．　ŞＴİ．",
+   "results": [
+    "https://www.tlslaser.com/",
+    "https://www.tlslaser.com/insan1.html",
+    "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.maktekfuari.com/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://kimuretir.com/tr/company/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.lazeroem.com/",
+    "https://kimuretir.com/en/company/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLSLAZERÜRÜNLERİSAN.VEDIŞTİC.LTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.tlslaser.com/",
+    "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.lazeroem.com/",
+    "https://www.tendata.com/en/buyer/tls-lazer-urunleri-sanayi-ve-dis-ticltd-sti-TURI541a5ab037a5a8df63b30475c3719531.html",
+    "https://www.tlslaser.com/hakkimizda1.html",
+    "https://www.maktekfuari.com/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://turkishexporter.net/en/companies/tls-lazer-urunleri-san-tic-ltd-sti_N20481"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. 日本",
+   "results": [
+    "https://www.tlslaser.com/",
+    "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.lazeroem.com/",
+    "https://kimuretir.com/en/company/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://turkishexporter.net/en/companies/tls-lazer-urunleri-san-tic-ltd-sti_N20481",
+    "https://www.tendata.com/en/buyer/tls-lazer-urunleri-sanayi-ve-dis-ticltd-sti-TURI541a5ab037a5a8df63b30475c3719531.html",
+    "https://www.maktekfuari.com/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. K.K.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.tlslaser.com/",
+    "https://www.bulurum.com/details/3k7c0d6d3ea__h633i03156ka45d0j4e",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://www.instagram.com/ms.sue1979/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. Japan",
+   "results": [
+    "https://www.tlslaser.com/",
+    "https://www.maktekfuari.com/en/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://www.lazeroem.com/",
+    "https://www.tendata.com/en/buyer/tls-lazer-urunleri-sanayi-ve-dis-ticltd-sti-TURI541a5ab037a5a8df63b30475c3719531.html",
+    "https://www.tlslaser.com/hakkimizda1.html",
+    "https://www.maktekfuari.com/brand/tls-lazer-urunleri-san-ve-dis-tic-ltd-sti",
+    "https://turkishexporter.net/en/companies/tls-lazer-urunleri-san-tic-ltd-sti_N20481"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://reseller.brivo.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.techtarget.com/searchitchannel/definition/reseller",
+    "https://www.upcounsel.com/reseller-agreement"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ.",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/quruli/n/n35d2b6cdc37a",
+    "https://note.com/dsm_niigata/n/n8640134d27c2",
+    "https://note.com/semi_shigure_60/n/na7017fe2f73a",
+    "https://note.com/chidaism/n/n1e3a1ee69802"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ.",
+   "results": [
+    "https://x.com/unlakss",
+    "https://x.com/Lazermak",
+    "https://jf.x.com/images/media-preview/2101752963480129540",
+    "https://x.com/remlazercelik",
+    "https://x.com/lazerisi",
+    "https://x.com/TeknikCizgi",
+    "https://help.x.com/en/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/tls-lazer-ürünleri-593170101",
+    "https://www.linkedin.com/jobs/view/office-coordinator-at-tls-lazer-ürünleri-sanayi-ve-dış-ticaret-limited-şirketi-4237404221",
+    "https://tr.linkedin.com/in/dt-lazer-makina-sanayi-tic-ve-ltd-şti-7ba05b229/en",
+    "https://www.linkedin.com/company/egesan-lazer-metal-ürünleri̇-san-ve-ti̇c-ltd-şti̇",
+    "https://www.linkedin.com/company/laseral",
+    "https://tr.linkedin.com/in/dt-lazer-makina-sanayi-tic-ve-ltd-şti-7ba05b229",
+    "https://tr.linkedin.com/in/ümran-kilıç-11b2242b3"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ.",
+   "results": [
+    "https://www.facebook.com/tls.asansor.yuruyen.merdiven.san.ve.tic.ltd.sti/",
+    "https://www.facebook.com/lazerisi/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/p/Tcy-Group-Cosmetic-Teknology-Laser-System-San-Ve-Tic-Ltd-Şti-100075914232195/",
+    "https://www.facebook.com/lazerbicak/",
+    "https://www.facebook.com/mirpaslanmaz/",
+    "https://www.facebook.com/lavenkimyasal/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TLS LAZER ÜRÜNLERİ SAN. VE DIŞ TİC. LTD. ŞTİ. X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部12頁・検索20回）"
+ }
+}

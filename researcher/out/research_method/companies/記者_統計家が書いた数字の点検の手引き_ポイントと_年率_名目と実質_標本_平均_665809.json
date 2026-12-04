@@ -8,8 +8,322 @@
  ],
  "context": "",
  "kind": "market",
- "researched_at": "2026-12-02T12:52:54.798756+00:00",
+ "researched_at": "2026-12-04T17:11:37.620920+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements - PMC",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "checked PolitiFact fact-checks 77.4% of the time (22.6% selection disagreement). Moderate agreement was observed for deceptiveness scaling. Nearly complete agreement was observed for bottom-line attributed veracity. Additional cross-checking with other sources (Snopes,",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ") compared in their assessment of statements fact-checked. We therefore evaluated the extent to which fact-checkers are checking the same statements and if cross-validation is possible. The ability to cross-check and, by implication, the ability of fact-check readers to trust results across multiple fact-checking organizations leads to our second research question:",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "We took a layered approach to evaluate how often statements fact-checked by other popular sources were cross-checked with PolitiFact. First, we evaluated only statements from",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "= 513 statements during Trump’s presidency). We could not cross-check",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Cross-checking PolitiFact and",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "for more details). Coders resolved cross-checking discrepancies after discussion and re-performing the fact-checks together to ensure the right cross-check occurred. Please see the",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "for examples of five representative and successful cross-checks across",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "and PolitiFact. Note, since this coding procedure was a simple cross-checking task and did not involve thematic interpretation akin to qualitative coding, special coding software was not required. Please see the",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Cross-checking PolitiFact with Snopes and",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Cross-checking selection agreement",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Our cross-checking revealed 22.6% of statements fact-checked by PolitiFact did not appear in",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Table 1. Summary of cross-checking results across analyses for President Trump data.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Cross-check selection agreement (%)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The U.S. newsroom workforce has declined roughly 60% since its 2008 peak, but digital-native outlets have added an estimated 15,000+ positions since 2020.",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Freelance journalists now account for an estimated 30-35% of all bylined content in major U.S. publications.",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The U.S. Bureau of Labor Statistics estimates approximately",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "When editors, photojournalists, producers, and digital content roles are included, the broader newsroom workforce in the U.S. sits at an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Digital-native news organizations have created an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The average tenure of a journalist at a single outlet has dropped to an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Despite enrollment growth, only an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Hispanic and Latino journalists remain the most underrepresented group relative to population share, comprising an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "U.S. newspaper print advertising revenue has fallen to an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Digital news subscriptions across all U.S. outlets are estimated at",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "in the U.S. earn at least a portion of their income from freelance journalism, including contributing writers, photojournalists, and video producers. (Freelancers Union estimates)",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Freelancers produce an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Platforms connecting freelancers with editors (including JournalistDB, Contently, and nDash) have grown their user bases by an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "International freelance journalism has expanded significantly, with an estimated",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ", collectively reaching an estimated 30-40 million subscribers.",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "You should be skeptical of any headline that says the number of jobs in the United States has changed by fewer than about 105,000 since last month. That’s because the monthly jobs growth estimate has a",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "It couldn’t have been long before someone thought of counting by letting each of the chosen stand for 10, but millennia passed before anyone was able to estimate the accuracy of this process.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This formula makes it possible to tally the number of ways to get a sample with any particular number of unemployed people. Dividing the number of possible samples for each level of unemployment by the total of 2,118,760 possible samples gives the probability of seeing each possible unemployment estimate.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Estimated Unemployment",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Because this interval covers a 40% range, and our best estimate is right in the middle, we say that the estimate has a margin of error of 20%. The",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "And that’s it. We’ve now calculated the margin of error on our unemployment estimate. There many different ways of phrasing our result, which all mean the same thing.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This is how we know the error in our monthly unemployment estimates. The Current Population Survey samples 150,000 people out of 300,000,000. The Bureau of Labor statistics has run the math and worked out that it’ll get within 300,000 of the true unemployment rate 90 percent of the time, which corresponds to 0.2% difference in the national unemployment rate.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Large counts are usually estimates, which differ from the true value by some amount.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "it’s very tempting to interpret something as meaningful when it could just as easily be a coincidence—especially if it makes a good story. But dumb luck is always in the running as an explanation for your data. To try to untangle chance from other factors, we can estimate the probability of sheer coincidence.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "But is it really “extremely improbable?” Nate Silver has estimated the odds:",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "your data. This comes out in the mathematical derivation of the method, which says we need to multiply our Bayes factor of 2.3 to 1 by the prior odds to get a final estimate.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "There is a lot more to say about this method of comparing the likelihood that different models generated your data. The method here only applies to multiple-choice questions, whereas real work often estimates a parameter: how",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ". Thus, dying in a terrorist attack can seem just as probable as being struck by lightning even though a conservative estimate puts lighting at least ten times more likely. Telling people the actual numbers does not change this perception, because their perception is not based on numbers!",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Lifetime odds of being struck by lightning estimated at 1 in 12,000 by NOAA, based on 2004–2013 averages.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Estimated reading time: 6 minutes",
+    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Cross-check with independent sources.",
+    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Fact-checking is a discipline built on curiosity, patience, and clear method: define the claim, find the source, cross-check, consider context, and document your work. Whether you aspire to be a reporter or simply a more informed reader, these habits matter. To keep building your skills, explore the journalism and communication courses available on Cursa.",
+    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "general population, and so there will be uncertainty in our estimate of what the population thinks about a particular issue. We",
+    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Uncertainty can be communicated in a range of ways.10 It could be wording about a lack of data (‘this estimate is based on a small",
+    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "(‘the figure is estimated to be between 190 and 210’ instead of just ‘ 200’) or providing a range of possible scenarios that could",
+    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "an estimated rise of 38,000 people out of work over three months. However, this figure was provided with uncertainty of ± 87,000.",
+    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "This uncertainty is over twice the size of the estimate itself, telling us to treat the estimate with caution. The range provided",
+    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "http://www.americanpressinstitute.org/wp-content/uploads/2015/04/The-Growth-of-Fact-Checking.pdf",
@@ -566,6 +880,122 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "]. People, however, may question the credibility of fact-checkers for different reasons, including the perception that fact-checkers are biased, concerns around disinformation, or a general distrust in the media or institutions. A crucial question is: How do we know the fact-checkers are accurate? The answer is to check and compare the fact-checkers [",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ") was low and the total number of reviewed statements was small as well, which would bias reliability calculations. Discrepancies were resolved after discussion and coders re-performing the fact-checks together.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "One concern with our analysis relates to the perceived liberal political bias that fact-checking organizations might have against a Republican president such as Donald Trump. To address this issue, all available fact-checks during President Biden’s first 100 days were extracted from",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". This analysis helped to indicate if a subtle, yet unknown fact-checking bias existed for",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "because of a person’s unique Google history and what Google assumes the searcher would be interested in. Algorithmic bias in fact-checking and citizens’ experiences should be acknowledged.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Luo M, Hancock JT, Markowitz DM. Credibility perceptions and detection accuracy of fake news headlines on social media: Effects of truth-bias and endorsement cues. Communication Research. 2022;49: 171–195. doi: 10.1177/0093650220921321",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "actively avoid the news at least some of the time, citing emotional fatigue and perceived bias as the top reasons. This is up from 38% in 2017. (Reuters Institute)",
+    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Four tips to avoid math mistakes",
+    "url": "https://journaliststoolbox.ai/writing-with-numbers/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "This guidance note discusses how to report statistics and data, while avoiding some of the pitfalls. Advice in assessing the creditability of data-based stories; statistical checking or how to report statistics can be sought from",
+    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Often outliers can be chance phenomena or due to experimental abnormality, data error or measuring mistake. As such, they may not reveal anything unusual or scientifically significant at all and a story based on such an outlier may need to be rejected.",
+    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "But not all outliers are mistakes, and these unrepresentative numbers might mark something significant. So, consideration should be given to whether outliers are credible, given existing evidence. If in doubt, ask the producer of the statistics and check with other experts in the field.",
+    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Consider unemployment again. A survey asks a few questions of many people, so that we can count how many people are unemployed. We can also find patterns of connection between employment status and location, education, age, and so on. To see these patterns truly, without bias, we must either count every single person or take a random sample. That is, a random sample is a",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The crimes that get reported are always the most serious. Content analysis has shown that coverage is biased toward victims who are young, female, white, and famous, as well as crimes which are particularly gruesome or sexual. Yet these examples are the stuff from which our perceptions are formed. it’s enough to make a media researcher weep:",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Not only is crime reporting biased in a statistical sense, but the psychological dominance of examples means that readers end up believing almost the opposite of the truth. This is a type of media bias that is seldom discussed or criticized.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Not everyone is on Twitter, not everyone is Tweeting, and even fewer are speaking on the topic of your story. This data has a bias toward certain types of people, and you don’t really know which kind of people those are. There is surely useful information to be got from social media, but it is not the same kind of information you can get from a random sample.",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Ruth Hamill, Timothy DeCamp Wilson, and Richard E. Nisbett, “Insensitivity to Sample Bias: Generalizing From Atypical Cases,” Journal of Personality and Social Psychology, 4 (1980).",
+    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Even careful professionals make mistakes. What distinguishes trustworthy journalism is how errors are handled. Correct them promptly, state clearly what was wrong, and explain what the accurate information is. Hiding or quietly deleting mistakes damages trust far more than an honest correction does.",
+    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "• Beware emotional biases and confirmation bias – statistics may be shared to evoke particular emotions, and people",
+    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "• Ed Humpherson for Real World Data Science, ‘Pseudo data science’ and other pitfalls: lessons from the UK’s Stats",
+    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "実例": [
    {
     "quote": "Relatedly, some fact-checkers scale the nature of false and misleading statements by providing a “grade” for their deceptiveness. PolitiFact, for example, rates false statements on their Truth-O-Meter from",
@@ -975,436 +1405,6 @@
     "pass": 3,
     "first_seen": "2026-11-05"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "]. People, however, may question the credibility of fact-checkers for different reasons, including the perception that fact-checkers are biased, concerns around disinformation, or a general distrust in the media or institutions. A crucial question is: How do we know the fact-checkers are accurate? The answer is to check and compare the fact-checkers [",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ") was low and the total number of reviewed statements was small as well, which would bias reliability calculations. Discrepancies were resolved after discussion and coders re-performing the fact-checks together.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "One concern with our analysis relates to the perceived liberal political bias that fact-checking organizations might have against a Republican president such as Donald Trump. To address this issue, all available fact-checks during President Biden’s first 100 days were extracted from",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". This analysis helped to indicate if a subtle, yet unknown fact-checking bias existed for",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "because of a person’s unique Google history and what Google assumes the searcher would be interested in. Algorithmic bias in fact-checking and citizens’ experiences should be acknowledged.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Luo M, Hancock JT, Markowitz DM. Credibility perceptions and detection accuracy of fake news headlines on social media: Effects of truth-bias and endorsement cues. Communication Research. 2022;49: 171–195. doi: 10.1177/0093650220921321",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "actively avoid the news at least some of the time, citing emotional fatigue and perceived bias as the top reasons. This is up from 38% in 2017. (Reuters Institute)",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Four tips to avoid math mistakes",
-    "url": "https://journaliststoolbox.ai/writing-with-numbers/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "This guidance note discusses how to report statistics and data, while avoiding some of the pitfalls. Advice in assessing the creditability of data-based stories; statistical checking or how to report statistics can be sought from",
-    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Often outliers can be chance phenomena or due to experimental abnormality, data error or measuring mistake. As such, they may not reveal anything unusual or scientifically significant at all and a story based on such an outlier may need to be rejected.",
-    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "But not all outliers are mistakes, and these unrepresentative numbers might mark something significant. So, consideration should be given to whether outliers are credible, given existing evidence. If in doubt, ask the producer of the statistics and check with other experts in the field.",
-    "url": "https://www.bbc.co.uk/editorialguidelines/guidance/reporting-statistics-and-data/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Consider unemployment again. A survey asks a few questions of many people, so that we can count how many people are unemployed. We can also find patterns of connection between employment status and location, education, age, and so on. To see these patterns truly, without bias, we must either count every single person or take a random sample. That is, a random sample is a",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The crimes that get reported are always the most serious. Content analysis has shown that coverage is biased toward victims who are young, female, white, and famous, as well as crimes which are particularly gruesome or sexual. Yet these examples are the stuff from which our perceptions are formed. it’s enough to make a media researcher weep:",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Not only is crime reporting biased in a statistical sense, but the psychological dominance of examples means that readers end up believing almost the opposite of the truth. This is a type of media bias that is seldom discussed or criticized.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Not everyone is on Twitter, not everyone is Tweeting, and even fewer are speaking on the topic of your story. This data has a bias toward certain types of people, and you don’t really know which kind of people those are. There is surely useful information to be got from social media, but it is not the same kind of information you can get from a random sample.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Ruth Hamill, Timothy DeCamp Wilson, and Richard E. Nisbett, “Insensitivity to Sample Bias: Generalizing From Atypical Cases,” Journal of Personality and Social Psychology, 4 (1980).",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Even careful professionals make mistakes. What distinguishes trustworthy journalism is how errors are handled. Correct them promptly, state clearly what was wrong, and explain what the accurate information is. Hiding or quietly deleting mistakes damages trust far more than an honest correction does.",
-    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "• Beware emotional biases and confirmation bias – statistics may be shared to evoke particular emotions, and people",
-    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "• Ed Humpherson for Real World Data Science, ‘Pseudo data science’ and other pitfalls: lessons from the UK’s Stats",
-    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements - PMC",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Cross-checking journalistic fact-checkers: The role of sampling and scaling in interpreting false and misleading statements",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "checked PolitiFact fact-checks 77.4% of the time (22.6% selection disagreement). Moderate agreement was observed for deceptiveness scaling. Nearly complete agreement was observed for bottom-line attributed veracity. Additional cross-checking with other sources (Snopes,",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ") compared in their assessment of statements fact-checked. We therefore evaluated the extent to which fact-checkers are checking the same statements and if cross-validation is possible. The ability to cross-check and, by implication, the ability of fact-check readers to trust results across multiple fact-checking organizations leads to our second research question:",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "We took a layered approach to evaluate how often statements fact-checked by other popular sources were cross-checked with PolitiFact. First, we evaluated only statements from",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "= 513 statements during Trump’s presidency). We could not cross-check",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Cross-checking PolitiFact and",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "for more details). Coders resolved cross-checking discrepancies after discussion and re-performing the fact-checks together to ensure the right cross-check occurred. Please see the",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "for examples of five representative and successful cross-checks across",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "and PolitiFact. Note, since this coding procedure was a simple cross-checking task and did not involve thematic interpretation akin to qualitative coding, special coding software was not required. Please see the",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Cross-checking PolitiFact with Snopes and",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Cross-checking selection agreement",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Our cross-checking revealed 22.6% of statements fact-checked by PolitiFact did not appear in",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Table 1. Summary of cross-checking results across analyses for President Trump data.",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Cross-check selection agreement (%)",
-    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368232/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The U.S. newsroom workforce has declined roughly 60% since its 2008 peak, but digital-native outlets have added an estimated 15,000+ positions since 2020.",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Freelance journalists now account for an estimated 30-35% of all bylined content in major U.S. publications.",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The U.S. Bureau of Labor Statistics estimates approximately",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "When editors, photojournalists, producers, and digital content roles are included, the broader newsroom workforce in the U.S. sits at an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Digital-native news organizations have created an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The average tenure of a journalist at a single outlet has dropped to an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Despite enrollment growth, only an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Hispanic and Latino journalists remain the most underrepresented group relative to population share, comprising an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "U.S. newspaper print advertising revenue has fallen to an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Digital news subscriptions across all U.S. outlets are estimated at",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "in the U.S. earn at least a portion of their income from freelance journalism, including contributing writers, photojournalists, and video producers. (Freelancers Union estimates)",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Freelancers produce an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Platforms connecting freelancers with editors (including JournalistDB, Contently, and nDash) have grown their user bases by an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "International freelance journalism has expanded significantly, with an estimated",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ", collectively reaching an estimated 30-40 million subscribers.",
-    "url": "https://journalistdb.com/journalism-industry-statistics-2026/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "You should be skeptical of any headline that says the number of jobs in the United States has changed by fewer than about 105,000 since last month. That’s because the monthly jobs growth estimate has a",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "It couldn’t have been long before someone thought of counting by letting each of the chosen stand for 10, but millennia passed before anyone was able to estimate the accuracy of this process.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This formula makes it possible to tally the number of ways to get a sample with any particular number of unemployed people. Dividing the number of possible samples for each level of unemployment by the total of 2,118,760 possible samples gives the probability of seeing each possible unemployment estimate.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Estimated Unemployment",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Because this interval covers a 40% range, and our best estimate is right in the middle, we say that the estimate has a margin of error of 20%. The",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "And that’s it. We’ve now calculated the margin of error on our unemployment estimate. There many different ways of phrasing our result, which all mean the same thing.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This is how we know the error in our monthly unemployment estimates. The Current Population Survey samples 150,000 people out of 300,000,000. The Bureau of Labor statistics has run the math and worked out that it’ll get within 300,000 of the true unemployment rate 90 percent of the time, which corresponds to 0.2% difference in the national unemployment rate.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Large counts are usually estimates, which differ from the true value by some amount.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "it’s very tempting to interpret something as meaningful when it could just as easily be a coincidence—especially if it makes a good story. But dumb luck is always in the running as an explanation for your data. To try to untangle chance from other factors, we can estimate the probability of sheer coincidence.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "But is it really “extremely improbable?” Nate Silver has estimated the odds:",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "your data. This comes out in the mathematical derivation of the method, which says we need to multiply our Bayes factor of 2.3 to 1 by the prior odds to get a final estimate.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "There is a lot more to say about this method of comparing the likelihood that different models generated your data. The method here only applies to multiple-choice questions, whereas real work often estimates a parameter: how",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ". Thus, dying in a terrorist attack can seem just as probable as being struck by lightning even though a conservative estimate puts lighting at least ten times more likely. Telling people the actual numbers does not change this perception, because their perception is not based on numbers!",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Lifetime odds of being struck by lightning estimated at 1 in 12,000 by NOAA, based on 2004–2013 averages.",
-    "url": "https://www.cjr.org/tow_center_reports/the_curious_journalists_guide_to_data.php",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Estimated reading time: 6 minutes",
-    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Cross-check with independent sources.",
-    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Fact-checking is a discipline built on curiosity, patience, and clear method: define the claim, find the source, cross-check, consider context, and document your work. Whether you aspire to be a reporter or simply a more informed reader, these habits matter. To keep building your skills, explore the journalism and communication courses available on Cursa.",
-    "url": "https://cursa.app/en/article/fact-checking-basics-how-journalists-verify-information-before-publishing",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "general population, and so there will be uncertainty in our estimate of what the population thinks about a particular issue. We",
-    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Uncertainty can be communicated in a range of ways.10 It could be wording about a lack of data (‘this estimate is based on a small",
-    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "(‘the figure is estimated to be between 190 and 210’ instead of just ‘ 200’) or providing a range of possible scenarios that could",
-    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "an estimated rise of 38,000 people out of work over three months. However, this figure was provided with uncertainty of ± 87,000.",
-    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "This uncertainty is over twice the size of the estimate itself, telling us to treat the estimate with caution. The range provided",
-    "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
   ]
  },
  "figures": {},
@@ -1416,17 +1416,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/mahaseg/n/n75990fd3b329",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/rapid_pika6189/n/nbfcd6ee70987",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/fancy_shrew2220/n/n2eb04bc4fcd5",
+    "url": "https://note.com/ikeppasan/n/ne59dda95052e",
     "status": "ok",
     "method": "http"
    },
@@ -1436,74 +1426,24 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/biostat_lab/n/na4d52855b4ad",
+    "url": "https://note.com/kind_rail6975/n/n2233faa496ec",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "url": "https://note.com/mahaseg/n/n75990fd3b329",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://www.stat.go.jp/training/2kenkyu/research/pdf/resear40.pdf",
+    "url": "https://note.com/fancy_shrew2220/n/n2eb04bc4fcd5",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
    },
    {
-    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/science-rpt/pdf/point.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://researchmap.jp/munemasa/presentations/48785626/attachment_file.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://libopac.jica.go.jp/images/report/12376422.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://www.ja-nishimikawa.or.jp/about/magazine/pdf/magazine_2612.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.cps-jp.org/~lisa/LISA_database_files/No%20Image_1.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nishi.or.jp/kotsu/keikan/keikan/shingikai/shingikai/1_keikanshingikai.files/190726keikanshin4.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.e2r.jp/export/ja/msad2028/images/is_ss_practice.pdf",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://plas.soka.ac.jp/csp/plassm/logout.html",
+    "url": "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
     "status": "ok",
     "method": "browser"
-   },
-   {
-    "url": "https://nan.ac/solutions/24072",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://researcherslinks.com/base/livestatistics.php?jid=20%E7%B5%85%E5%B8%91%EF%BD%A8%E3%82%86%E8%90%A9%EF%BE%8Feditorial-workflow&acid=1&aid=12675",
-    "status": "http_404",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tsukuba.ac.jp/about/disclosure-statistics/",
-    "status": "ok",
-    "method": "pdf"
    },
    {
     "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM3_ESM.pdf",
@@ -1516,14 +1456,84 @@
     "method": "pdf"
    },
    {
+    "url": "https://www.zentsuken.net/journal/file/173_1.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
     "url": "https://www.nier.go.jp/17chousakekkahoukoku/factsheet/data/17p_426_2.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://researchmap.jp/taroimawaka/presentations/49546902",
+    "url": "https://www.tsukuba.ac.jp/about/disclosure-statistics/",
     "status": "ok",
-    "method": "browser"
+    "method": "pdf"
+   },
+   {
+    "url": "https://lit.fpark.tmu.ac.jp/lit/contents/office2019/statistics/01/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emuyn.net/stats/lecture/%E3%83%87%E3%83%BC%E3%82%BF%E5%B0%BA%E5%BA%A6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zenn.dev/zenkigen_tech/articles/8ffcd1b39e1e5f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_09.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://bellcurve.jp/ex/function/mediantest.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.toukei-kentei.jp/preparation/books/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://warp.da.ndl.go.jp/collections/https://www.nier.go.jp/science-rpt/pdf/point.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.stat.go.jp/training/2kenkyu/research/pdf/resear40.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://researchmap.jp/munemasa/presentations/48785626/attachment_file.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.tsuji.ac.jp/report/cat670/webmetizen.html?135029=&fapp=1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-RM312-FullJ.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://researchguides.journalism.cuny.edu/factchecking-verification/fact-check-your-work",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://fullfact.org/files/making_sense_of_statistics.pdf",
@@ -1536,19 +1546,14 @@
     "method": "http"
    },
    {
-    "url": "https://researchguides.journalism.cuny.edu/factchecking-verification/fact-check-your-work",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://journalistsresource.org/home/math-journalist-numbers-statistics-research/",
+    "url": "https://blogs.acu.edu/reporting/files/2012/11/Working_with_Numbers_and_Statistics.pdf",
     "status": "ok",
-    "method": "http"
+    "method": "pdf"
    },
    {
     "url": "https://libguides.calstatela.edu/c.php?g=1339340&p=9871561",
@@ -1562,29 +1567,29 @@
    "query": "記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact） site:note.com",
    "results": [
     "https://note.com/juicy_flea4475/n/n2035a68af2b4",
-    "https://note.com/mahaseg/n/n75990fd3b329",
-    "https://note.com/rapid_pika6189/n/nbfcd6ee70987",
-    "https://note.com/fancy_shrew2220/n/n2eb04bc4fcd5",
+    "https://note.com/ikeppasan/n/ne59dda95052e",
     "https://note.com/vivid_lupine4435/n/nea84418cf8c3",
-    "https://note.com/biostat_lab/n/na4d52855b4ad"
+    "https://note.com/kind_rail6975/n/n2233faa496ec",
+    "https://note.com/mahaseg/n/n75990fd3b329",
+    "https://note.com/fancy_shrew2220/n/n2eb04bc4fcd5"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:yahoo"
    ],
    "n_hits": 6
   },
   {
    "query": "記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact） note",
    "results": [
-    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "https://www.stat.go.jp/training/2kenkyu/research/pdf/resear40.pdf",
-    "https://www.nier.go.jp/science-rpt/pdf/point.pdf",
-    "https://researchmap.jp/munemasa/presentations/48785626/attachment_file.pdf",
-    "https://libopac.jica.go.jp/images/report/12376422.pdf",
-    "https://www.ja-nishimikawa.or.jp/about/magazine/pdf/magazine_2612.pdf",
-    "https://www.ja-shinmiyagi.or.jp/about/magazine/pdf/2612.pdf",
-    "https://oist.repo.nii.ac.jp/records/852",
-    "https://www.jstat.or.jp/mwbhpwp/wp-content/uploads/openstatistics_data_description_202103.pdf"
+    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
+    "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM3_ESM.pdf",
+    "https://www.mizumot.com/method/mizumoto-takeuchi.pdf",
+    "https://www.zentsuken.net/journal/file/173_1.html",
+    "https://www.nier.go.jp/17chousakekkahoukoku/factsheet/data/17p_426_2.pdf",
+    "https://www.tsukuba.ac.jp/public/statistics/nenji14/pdf/258.pdf",
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/c46ad207-dfe3-4a06-b6d6-93292fecd881/",
+    "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
+    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/200_r4_07.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -1594,53 +1599,35 @@
   {
    "query": "記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact） やり方",
    "results": [
-    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
-    "https://www.nier.go.jp/science-rpt/pdf/point.pdf",
-    "https://www.stat.go.jp/training/2kenkyu/research/pdf/resear40.pdf",
-    "https://www.cps-jp.org/~lisa/LISA_database_files/No%20Image_1.pdf",
-    "https://www.nishi.or.jp/kotsu/keikan/keikan/shingikai/shingikai/1_keikanshingikai.files/190726keikanshin4.pdf",
-    "https://www.e2r.jp/export/ja/msad2028/images/is_ss_practice.pdf",
-    "https://plas.soka.ac.jp/csp/plassm/p040211g.csp",
-    "https://nan.ac/solutions/24072",
-    "https://researchmap.jp/munemasa/presentations/48785626/attachment_file.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact） 事例",
-   "results": [
-    "https://researcherslinks.com/base/livestatistics.php?jid=20%E7%B5%85%E5%B8%91%EF%BD%A8%E3%82%86%E8%90%A9%EF%BE%8Feditorial-workflow&acid=1&aid=12675",
-    "https://www.tsukuba.ac.jp/public/statistics/nenji14/pdf/258.pdf",
-    "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM3_ESM.pdf",
+    "https://lit.fpark.tmu.ac.jp/lit/contents/office2019/statistics/01/index.html",
     "https://www.mizumot.com/method/mizumoto-takeuchi.pdf",
-    "https://www.nier.go.jp/17chousakekkahoukoku/factsheet/data/17p_426_2.pdf",
-    "https://researchmap.jp/taroimawaka/presentations/49546902",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/4da38521-5bf1-4dde-9d3c-e72f070c4330/",
-    "https://hosei.ecats-library.jp/da/repository/00025394/gradse_63_19R8105.pdf",
-    "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
-    "https://fact-lab.net/how-we-make/"
+    "https://www.emuyn.net/stats/lecture/%E3%83%87%E3%83%BC%E3%82%BF%E5%B0%BA%E5%BA%A6",
+    "https://zenn.dev/zenkigen_tech/articles/8ffcd1b39e1e5f",
+    "https://www.stat.go.jp/data/roudou/kaisetsu/pdf/hndbk3_09.pdf",
+    "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM3_ESM.pdf",
+    "https://bellcurve.jp/ex/function/mediantest.html",
+    "https://www.toukei-kentei.jp/preparation/books/",
+    "https://researchmap.jp/lsdn/teaching_experience/41904915",
+    "https://gemini.google.com/?hl=ja"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:bing",
     "yahoo_jp"
    ],
    "n_hits": 16
   },
   {
-   "query": "journalist guide checking numbers statistics percentage points compound inflation sample Full Fact RSS",
+   "query": "記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact） 事例",
    "results": [
-    "https://fullfact.org/files/making_sense_of_statistics.pdf",
-    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
-    "https://researchguides.journalism.cuny.edu/factchecking-verification/fact-check-your-work",
-    "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
-    "https://journalistsresource.org/home/math-journalist-numbers-statistics-research/",
-    "https://libguides.calstatela.edu/c.php?g=1339340&p=9871561",
-    "https://www.census.gov/programs-surveys/acs/library/handbooks/journalists.html",
-    "https://blogs.acu.edu/reporting/files/2012/11/Working_with_Numbers_and_Statistics.pdf",
-    "https://libguides.csun.edu/journalism/statistics"
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "https://www.nier.go.jp/science-rpt/pdf/point.pdf",
+    "https://www.stat.go.jp/training/2kenkyu/research/pdf/resear40.pdf",
+    "https://researchmap.jp/munemasa/presentations/48785626/attachment_file.pdf",
+    "https://www.tsuji.ac.jp/report/cat670/webmetizen.html?135029=&fapp=1",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-RM312-FullJ.pdf",
+    "http://toshichan.be.fukui-nct.ac.jp/okumura/2013/sisetsu/toukeigaku.pdf",
+    "https://oist.repo.nii.ac.jp/records/852",
+    "https://www.gsj.jp/data/gcn/gsj_cn_vol14.no7.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -1648,19 +1635,41 @@
    "n_hits": 9
   },
   {
+   "query": "journalist guide checking numbers statistics percentage points compound inflation sample Full Fact RSS",
+   "results": [
+    "https://researchguides.journalism.cuny.edu/factchecking-verification/fact-check-your-work",
+    "https://fullfact.org/files/making_sense_of_statistics.pdf",
+    "https://www.ukjournohub.com/data-journalism/statistics-for-journalists",
+    "https://rss.org.uk/RSS/media/File-library/Policy/2024/RSS-guide-to-statistics-on-social-media.pdf",
+    "https://blogs.acu.edu/reporting/files/2012/11/Working_with_Numbers_and_Statistics.pdf",
+    "https://libguides.calstatela.edu/c.php?g=1339340&p=9871561",
+    "https://aapor.org/journalist-guide-to-understanding-polls-surveys/",
+    "https://libguides.csun.edu/journalism/statistics",
+    "https://trustingnews.org/data-points-research-every-journalist-should-know/",
+    "https://journaliststoolbox.ai/writing-with-numbers/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
    "query": "site:note.com 記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact）",
    "results": [
     "https://note.com/juicy_flea4475/n/n2035a68af2b4",
-    "https://note.com/rapid_pika6189/n/nbfcd6ee70987",
     "https://note.com/ikeppasan/n/ne59dda95052e",
-    "https://note.com/vivid_lupine4435/n/nea84418cf8c3",
     "https://note.com/kind_rail6975/n/n2233faa496ec",
-    "https://note.com/mahaseg/n/n75990fd3b329"
+    "https://note.com/vivid_lupine4435/n/nea84418cf8c3",
+    "https://note.com/rapid_pika6189/n/nbfcd6ee70987",
+    "https://note.com/biz_ai_lab/n/n199bbbdbfce0",
+    "https://note.com/elefant_zuma/n/n5b33a7d8b275"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "ddgs:yahoo"
    ],
-   "n_hits": 6
+   "n_hits": 7
   },
   {
    "query": "site:x.com 記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact）",
@@ -1669,39 +1678,59 @@
     "https://x.com/ryomakom",
     "https://x.com/biostat0718",
     "https://x.com/st_data_science",
-    "https://x.com/nakimushiyanga/status/2122117449273552990",
+    "https://x.com/toukei_er",
     "https://x.com/mainichi_kotoba/status/2085670260951167162",
-    "https://x.com/toukei_er"
+    "https://x.com/nakimushiyanga/status/2122117449273552990"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
   {
    "query": "site:linkedin.com 記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://tw.linkedin.com/in/建明-陳-14a9181bb",
+    "https://jp.linkedin.com/pulse/how-fake-numbers-were-spotted-using-basic-statistical-jeric-lam?tl=ja",
+    "https://jp.linkedin.com/pulse/from-numbers-narratives-biostatisticians-guide-yogita-kolekar-thoke-bwiif?tl=ja",
+    "https://jp.linkedin.com/pulse/valuation-meets-statistics-secret-sauce-behind-numbers-sayantan-das-vru9f?tl=ja",
+    "https://jp.linkedin.com/posts/katsushi-tamagawa_国はなぜ数えるのか-戸籍度量衡統計で読む数字の出所-activity-7505103851054886912-NW7k",
+    "https://jp.linkedin.com/pulse/データ分析の本質数字の独り歩きを防ぐには-michio-okazaki-m8vfc",
+    "https://jp.linkedin.com/pulse/cenote-32-making-numbers-count-how-avoid-boring-yoga-samsugiharja?tl=ja"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
   },
   {
    "query": "site:facebook.com 記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact）",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.facebook.com/tokokenworkingstudio/posts/サナエノミクスとタカイチノミクス城内実大臣は毎日新聞の報道を否定し片山さつき大臣は日本経済新聞の記者を問いただす高市政権の経済閣僚とマスメディアの間で本人取材の/1713639730771868/",
+    "https://www.facebook.com/jun.nakatsubo/videos/昨日のスタジオで使ったスネアをよく見てみるとなにやら数字が書いてある-そうボルトを締める順番が書いてあるではないかっ-まあ俺はそんな順番は無視して純番で締めます/1190894333470078/",
+    "https://www.facebook.com/groups/782935725186897/posts/3732408053572968/",
+    "https://www.facebook.com/akio.sasajima.9/videos/政治家の嘘を見抜けなければいけない新コロの死亡数に関する記者の質問に答えた当時の厚労大臣の文言これをよく聞いてくださいその時点での死亡数に関しては陽性で亡くなっ/1113199258321101/",
+    "https://www.facebook.com/kazuhiko.ogawa.967/posts/gdpが年率14に上方修正されたことは数字の上ではもちろん良いニュースだと思います少なくとも日本経済が引き続き成長していることを示しているからですただ内容をよく/28290885257243036/",
+    "https://www.facebook.com/personalbrains/photos/本日6月27日はメディアリテラシーの日ですtoppointではこれまでにニュースの数字をどう読むか-統計にだまされないための22章やナンバーセンス-ビッグデータ/756043043436748/",
+    "https://www.facebook.com/KiyoharaKeikoMitaka/posts/文部科学省統計業務の質の向上に向けた専門家会議副主査に就任信頼される統計の確立を目指して3月27日文部科学省において統計業務の質の向上に向けた専門家会議の第1回/1398200245654199/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
   },
   {
    "query": "記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact） note 社長",
    "results": [
-    "https://www.tsukuba.ac.jp/public/statistics/nenji14/pdf/258.pdf",
-    "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM3_ESM.pdf",
-    "https://www.mizumot.com/method/mizumoto-takeuchi.pdf",
-    "https://www.nier.go.jp/17chousakekkahoukoku/factsheet/data/17p_426_2.pdf",
-    "https://researchmap.jp/YAMAMOTOH/misc/47944008?lang=ja",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/12a5dbce-dfce-440d-a10d-30052be002a8/",
-    "https://norudakeset-ishikawa.net/wp-content/uploads/9.pdf",
-    "https://www.jasendai.or.jp/about/magazine/pdf/kawara/200_r4_04.pdf",
-    "https://www.shukugawasakura.com/report/kessan_r5.pdf"
+    "https://www.cirje.e.u-tokyo.ac.jp/research/reports/R-15-1.pdf",
+    "https://www.jstat.or.jp/toukei_y24/editinal_note/",
+    "https://www.nier.go.jp/science-rpt/pdf/point.pdf",
+    "https://www.centralbank-project.jp/wp-content/uploads/2019/12/%E3%80%8C%E7%B5%B1%E8%A8%88%E5%95%8F%E9%A1%8C%E3%81%AE%E6%9C%AC%E8%B3%AA%E3%80%8D_%E7%B5%8C%E6%B8%88%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC6%E3%83%BB7%E6%9C%88%E5%8F%B7_%E8%A5%BF%E6%9D%91.pdf",
+    "https://researchmap.jp/read-ky012/misc/44288582/attachment_file.pdf",
+    "https://www.stat.go.jp/library/opac/Newly_arrived?tmtl=1&ppg=50&idx=7",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
+    "https://www.nistep.go.jp/wp/wp-content/uploads/NISTEP-RM312-FullJ.pdf",
+    "http://toshichan.be.fukui-nct.ac.jp/okumura/2013/sisetsu/toukeigaku.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -1712,33 +1741,45 @@
    "query": "記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact） X 投稿",
    "results": [
     "https://researcherslinks.com/base/livestatistics.php?jid=20%E7%B5%85%E5%B8%91%EF%BD%A8%E3%82%86%E8%90%A9%EF%BE%8Feditorial-workflow&acid=1&aid=12675",
-    "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-026-11251-7/MediaObjects/41586_2026_11251_MOESM4_ESM.pdf",
-    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
-    "https://www.tsukuba.ac.jp/public/statistics/nenji14/pdf/258.pdf",
+    "https://griffith.service-now.com/esc?id=kb_article&sysparm_article=KB0010233",
+    "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-026-01234-8/MediaObjects/43587_2026_1234_MOESM3_ESM.pdf",
     "https://www.lifescience.co.jp/yk/ronbun.pdf",
     "https://www.mizumot.com/method/mizumoto-takeuchi.pdf",
+    "https://researchmap.jp/mkitahar/misc/15708045",
     "https://www.nier.go.jp/17chousakekkahoukoku/factsheet/data/17p_426_2.pdf",
-    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/f1cada7a-1ae3-4748-8df9-394efcaed15f/",
-    "https://www.nishi.or.jp/kurashi/anshin/shobokyoku/koshu/kikenbutusinsakijyun.files/43.siryou3.pdf"
+    "https://imis.igaku-shoin.co.jp/journal/contents/_internal/b1f9fa22-d5f3-4f50-b146-da8b0d44718a/",
+    "https://www.nishi.or.jp/kurashi/anshin/shobokyoku/koshu/kikenbutusinsakijyun.files/43.siryou3.pdf",
+    "https://x.com/"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "journalist guide checking numbers statistics percentage points compound inflation sample Full Fact RSS site:linkedin.com",
    "results": [
-    "https://in.linkedin.com/in/priyanka-madan111"
+    "https://www.linkedin.com/posts/steve-nowottny-838b671_how-long-have-you-been-at-full-fact-someone-activity-7387173308758245376-DTN1",
+    "https://www.linkedin.com/posts/fullfact_now-you-can-be-the-fact-checker-were-delighted-activity-7454484343588020225-AgWt",
+    "https://www.linkedin.com/top-content/communication/combating-disinformation/fact-checking-in-modern-journalism/",
+    "https://www.linkedin.com/top-content/communication/combating-disinformation/tips-for-fact-checking-information/",
+    "https://www.linkedin.com/top-content/communication/combating-disinformation/fact-checking-techniques-in-real-world-scenarios/",
+    "https://www.linkedin.com/pulse/state-fact-checking-independents-yearly-results-weekly",
+    "https://www.linkedin.com/pulse/fact-checking-news-sources-what-you-need-know-priyanshu-jha",
+    "https://www.linkedin.com/advice/0/heres-how-you-can-fact-check-information-using-innovative-gxkqc",
+    "https://www.linkedin.com/posts/paydesk_video-google-tools-for-fact-checkers-activity-7343956381273636865-Y09S",
+    "https://www.linkedin.com/in/sbailly2"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 1
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 21,
+ "runs": 22,
  "first_researched_at": "2026-11-05T13:07:35.513856+00:00"
 }

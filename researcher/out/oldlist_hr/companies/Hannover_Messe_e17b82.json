@@ -1,0 +1,1746 @@
+{
+ "name": "Hannover Messe",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T17:14:23.418585+00:00",
+ "official_url": "https://www.vdma.eu/de/messe-search",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "製造業の実績": [
+   {
+    "quote": "Nur Orte mit geplanten Veranstaltungen werden angezeigt.",
+    "url": "https://www.vdma.eu/de/messe-search",
+    "pass": 1
+   },
+   {
+    "quote": "欧州が主導するデータ連携基盤のコンソーシアム「Manufacturing-X」が中小企業への本格普及フェ…",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing Indonesia",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "DMP Greater Bay Area Industrial Expo",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 Field Report: The Year Manufacturing Stopped Selling Machines and Started Selling Data",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026: Manufacturing's Shift From Machines to Data Strategy | On Time Edge",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 — the world's largest industrial technology trade fair",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturers know data matters, but cannot articulate what they need or what impact it will have on the business",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Winners will be defined by their business outcomes and their manufacturing data strategy, not their equipment list",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The Conversation Has Changed: From Machines to Manufacturing Data Strategy",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": ". What I saw there changed the way I think about the next 18 months of manufacturing technology.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "That is not a trend. That is a structural shift in how manufacturing technology gets bought, sold, and deployed. If you are responsible for how a plant runs, how operations scale, or how IT and OT work together, the next 18 months of your strategy depend on understanding what changed — and what it demands from you.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Here are six things I saw on the floor that every manufacturing leader needs to act on.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The connected worker showed up in every functional area on this floor. Operators paired with AI agents for real-time decision support. Supervisors getting live production data instead of shift-end reports. Quality teams running continuous verification instead of batch sampling. Every role is being redesigned around a human-plus-agent pairing. New manufacturing personas will need to be created.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Ergonomic monitoring on production lines. Process mining at the operation level. Quality data is captured at every step rather than sampled at the end. Several of the companies presenting this year were not on the floor two or three years ago. The category is being rebuilt in real time.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "This matters because the quality and speed of your data collection determine the quality and speed of every downstream decision. Remove the clipboard. Remove the sampling lag. You do not just get better data — you get a faster, more responsive plant with data you can trust.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Most manufacturers we work with are collecting data in more places than they realize — and using it in fewer places than they should.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "5. Manufacturers Know Data Matters — But Cannot Articulate What They Need",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Ask a manufacturer what data they are looking for, and most struggle to answer. Not because they are unsophisticated. Because they have not fully thought through the purpose of the data they are collecting. They are gathering it. They are not challenging it.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "But when a manufacturer takes the time to define what data they actually need — and what decisions that data must support — the gains are dramatic.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "McElroy Manufacturing, a thermoplastic pipe maker in business since 1954",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The smartest manufacturers I talked to at the show are starting to think differently. They are asking: how do I clean this data, transform it, and use it not just for this quarter's problem, but for the problem I cannot see yet — the one that surfaces three to six months from now?",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "One development worth flagging: as robotics deployments scale, manufacturers are building digital twins and digital threads for the robots themselves. Tracking utilization, maintenance windows, mean time between failures, and downtime drivers.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "A quick aside from the floor: one of the more striking displays this year was outside the manufacturing data conversation entirely — IBM's Quantum System Two. It is a useful reminder that the compute layer underneath the data we are collecting is also evolving fast. The manufacturers who will benefit first are the ones who have already done the work to make their data fit for purpose.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "How to Build a Manufacturing Data Strategy That Works: Three Rules",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Frequently Asked Questions: Hannover Messe 2026 and Manufacturing Data Strategy",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The center of gravity in manufacturing technology has moved from machines to data. At Hannover Messe 2026, no machine OEM was willing to lead with the machine — every meaningful conversation arrived at what the data does for the customer. This represents a structural shift in how manufacturing technology gets bought, sold, and deployed over the next 18 months.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "What is a manufacturing data strategy, and why does it matter in 2026?",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Why can't most manufacturers articulate what data they need?",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Brazil’s AI-based solutions for industrial energy efficiency",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial AI & AI Platforms",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "The Stefanini Group will present AI-based solutions for industrial energy efficiency at HANNOVER MESSE 2026. At the Brazilian joint booth, the globally active technology company will underscore its pioneering role in the field of smart manufacturing and combine innovation with global industrial excellence",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "As a company with an “AI-First” approach and Brazilian roots, the Stefanini Group will demonstrate how its comprehensive, AI-driven manufacturing solutions—which encompass SAP, applications, cybersecurity, infrastructure, and digital workplace services—can deliver tangible business value to the global industrial sector.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Event titled “AI and Industrial Energy”",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Tailored for the manufacturing industry, the Stefanini Group offers a comprehensive digital consulting framework designed to drive high-level industrial transformation. This approach uses in-depth root cause analysis to identify specific areas for improvement, with a particular focus on increasing energy and operational efficiency.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond identifying opportunities, the framework serves as an integration engine that seamlessly aligns manufacturing with the broader Stefanini Group ecosystem while ensuring that every optimization is secured by safety protocols—via Stefanini Cyber.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Requirements of Today’s Industrial Ecosystem",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "With a focus on maximizing operational and energy efficiency while improving quality control, Stefanini’s expert-developed AI tools provide the framework for automated decision-making and optimized production. These solutions are specifically designed to minimize risks by preventing costly downtime and paving the way for industrial modernization.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026: The Technology Is Ready. Are Manufacturers? | Bain & Company",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026: The Technology Is Ready. Are Manufacturers?",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 made one thing clear: Manufacturing has entered a new phase. Industry 4.0 technology is largely ready. Most manufacturers are not. Across the show floor and in keynote discussions, four themes stood out.",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "The tools to transform manufacturing are in place. The challenge is deploying them systematically. Companies that embed digital, automation, and AI into a unified production system will pull ahead. Those that continue to pilot will find it increasingly difficult to keep pace.",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Manufacturing & Services",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026: Industrial AI and the Future of Manufacturing",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026: 7 Insights and 3 Pieces of Advice on Industrial AI, Manufacturing, and the Future of the Factory",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 ran from April 20 to 24 in Hannover, Germany, and it delivered. Under the theme “Think Tech Forward”, the show brought together over 130,000 visitors from more than 150 countries, 4,000 exhibitors, and 300+ start-ups across industrial automation, software, and hardware.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Brazil was this year’s partner country, and the event itself got a makeover: a new hall layout, a revamped thematic structure, and a brand-new Defense Production Park zone, reflecting just how much the scope of industrial technology has shifted.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "The industrial metaverse is developing as a hyper-contextual decision-making environment",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing runs on deterministic sequences. Agentic AI is inherently non-deterministic. Reconciling these two realities is the governance challenge",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology is advancing faster than most organisations can absorb. The strategic risk for many manufacturers is not deploying too slowly, but it is scaling before the organisational substrate is ready.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology is evolving faster than any list can stay current. Vendors and manufacturers alike should resist chasing every new capability appearing on the horizon, and rather concentrate on first principle-based, core solutions that foster data integration for autonomy and decision-making improvement.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Associate Research Director, IDC Manufacturing Insights",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Lorenzo Veronesi is an associate research director for IDC Manufacturing Insights EMEA.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "In this role, Veronesi leads the Worldwide Smart Manufacturing research program and supports all the IDC MI research services for EMEA, by looking at Digital Transformation drivers in multiple manufacturing industry sub-verticals. He is also often involved in consulting projects across the world for end-users, IT vendors and public authorities.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "During the last decade his research has focused across key processes such as manufacturing operations management, supply chain management, and product lifecycle management in multiple manufacturing verticals, including - among others - automotive, aerospace, machinery, high-tech, chemicals, CPG, and fashion.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Before joining IDC, Veronesi worked as analyst in multiple projects including research in the industrial logistics sector and as advisor for public authorities in Italy.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "World’s Leading Trade Fair for the Manufacturing Industry",
+    "url": "https://www.hannovermesse.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE brings together technology providers, industrial users and decision-makers from around the world. It creates opportunities for international business relationships, cross-industry collaboration and industrial value creation.",
+    "url": "https://www.hannovermesse.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The World of Industrial Technology",
+    "url": "https://www.hannovermesse.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "From smart automation and industrial AI to components, systems, energy supply and applied research. Discover how technologies and solutions work together across the entire industrial value chain.",
+    "url": "https://www.hannovermesse.de/en/",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "今回は、昨今の地政学リスクの高まりを受けてか、新たに「防衛生産（Defense Production）エリア」も設置された",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば主催者のショップでは、「Compressed Air & Vacuum」と「Motion & Drives」の2025年の出展者に向けて、2027年の再予約の期限を2025年4月30日としていました（",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "主催者のサイトには、出展者や製品、講演の情報を横断して検索できる「Exhibitors & Products」のページと、サイドイベントの講演者を紹介する「Speaker Overview」のページがあります（",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "Exhibitors & Products",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "Aashirwad Press Tools",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "aashirwadpresstools.com",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Services provider / Consulting firm",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Director Sales & Marketing",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "PSI - Trade Show for the Promotional Product Industry",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "主催者は、マーケティング費（Marketing Fee）がすべての出展形態に含まれ、別にはかからないとしています",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "The robots were still there. AMRs/AGVs, vision systems, automated cells, sensor demos — all present, all impressive. But walking booth after booth, I could not find a single machine OEM willing to lead with the machine.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "\"You can't even go to a machine OEM and talk about anything besides data. Everybody's talking about data — and providing that data to their customers and suppliers.\"",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Robotics and AMRs/AGVs have moved past the demo phase. What used to be flashy booth displays is now load-bearing infrastructure — moving inventory, running production cells, executing quality checks, automating step-by-step work that used to belong to people.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "But the real story is not that the automation finally works. Nobody is pretending that humans will go away, as demonstrated in the",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The connected worker showed up in every functional area on this floor. Operators paired with AI agents for real-time decision support. Supervisors getting live production data instead of shift-end reports. Quality teams running continuous verification instead of batch sampling. Every role is being redesigned around a human-plus-agent pairing. New manufacturing personas will need to be created.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "That question changes what you buy, what you build, and what you hire for next.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The tooling has matured two to three times over the past 12 months. That is not marketing math. You can see it in the booths. Event brokers, unified namespaces, common information models, and real-time data movement between OT and IT — what was theoretical at last year's show is now in production deployments.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The implications are significant. Shop-floor data is finally flowing into ERP, financial costing, supply chain optimization, and analytics layers that were previously completely cut off from the source. The end-to-end plumbing that everyone talked about for years exists. In production. Even quality data models are being discussed at a whole different level.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Ergonomic monitoring on production lines. Process mining at the operation level. Quality data is captured at every step rather than sampled at the end. Several of the companies presenting this year were not on the floor two or three years ago. The category is being rebuilt in real time.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "maps your current data environment against your operational goals and identifies the specific gaps holding you back. It takes 30 minutes. You walk away with a prioritized action plan.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Data Quality, Lineage, and Provenance. Fitness for evidence. Those questions get skipped in the rush to ingest and store. And that creates a dangerous pattern: a growing mountain of data that appears to be progress but does not actually drive decisions.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "We see this pattern constantly in our own engagements. Data ownership is lost. Use of data is a second thought. The discipline of cleaning the data and using it to produce positive outcomes never takes hold.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The smartest manufacturers I talked to at the show are starting to think differently. They are asking: how do I clean this data, transform it, and use it not just for this quarter's problem, but for the problem I cannot see yet — the one that surfaces three to six months from now?",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "One development worth flagging: as robotics deployments scale, manufacturers are building digital twins and digital threads for the robots themselves. Tracking utilization, maintenance windows, mean time between failures, and downtime drivers.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The same playbook used for production assets is now being applied to the automation. That is a sign of maturity. It means the industry is treating automation as a system to be managed — not a silver bullet to be installed and forgotten.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "A floor like Hannover Messe is overwhelming by design. Hundreds of vendors, dozens of overlapping categories, every booth promising the answer. Here is the framework I would hand you if you are building your roadmap based on what you saw — or on what you are reading here.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Rule 1: Define the problem and the data goal before you pick a tool.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "What problem are you actually solving? Be precise. \"Improve OEE\" is not a problem statement — it is a goal. Name the specific constraint underneath the goal. Then name the data goal that would resolve it. Tools follow that order, not the other way around. Reverse it, and you will buy three platforms that do not talk to each other.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "These three rules are where we start every engagement at On Time Edge. Not with a product demo. Not with a feature list. With the question:",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "what problem are you solving, and does your data support the answer?",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The pace of change in data orchestration, process mining, ergonomic monitoring, and edge computing is fast enough now that reading about it is not the same as standing in front of it. The conversation has shifted from machine data to",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "kind of operational data — process, quality, human factors, supply chain. Companies that were not on the floor two years ago are now driving the category forward.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The center of gravity in manufacturing technology has moved from machines to data. At Hannover Messe 2026, no machine OEM was willing to lead with the machine — every meaningful conversation arrived at what the data does for the customer. This represents a structural shift in how manufacturing technology gets bought, sold, and deployed over the next 18 months.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Most manufacturers we talk to know their data is a problem. What they need is someone who can",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "define the problem precisely",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "15 April 2026",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "The Stefanini Group will present AI-based solutions for industrial energy efficiency at HANNOVER MESSE 2026. At the Brazilian joint booth, the globally active technology company will underscore its pioneering role in the field of smart manufacturing and combine innovation with global industrial excellence",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "As a company with an “AI-First” approach and Brazilian roots, the Stefanini Group will demonstrate how its comprehensive, AI-driven manufacturing solutions—which encompass SAP, applications, cybersecurity, infrastructure, and digital workplace services—can deliver tangible business value to the global industrial sector.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Digital Consulting Framework",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Tailored for the manufacturing industry, the Stefanini Group offers a comprehensive digital consulting framework designed to drive high-level industrial transformation. This approach uses in-depth root cause analysis to identify specific areas for improvement, with a particular focus on increasing energy and operational efficiency.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Beyond identifying opportunities, the framework serves as an integration engine that seamlessly aligns manufacturing with the broader Stefanini Group ecosystem while ensuring that every optimization is secured by safety protocols—via Stefanini Cyber.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Automated Decision-Making and Optimized Production",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "With a focus on maximizing operational and energy efficiency while improving quality control, Stefanini’s expert-developed AI tools provide the framework for automated decision-making and optimized production. These solutions are specifically designed to minimize risks by preventing costly downtime and paving the way for industrial modernization.",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Content added to saved items",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Despite a decade of investment, many companies remain stuck in Industry 4.0 pilots. Only a few have reached scale. The constraint is no longer technology. It’s the absence of a coherent production system that unifies lean, digital, and sustainability—and the organizational alignment to support it.",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Leading COOs are moving toward the Lighthouse Operating System. Bosch, Schneider Electric, and Siemens are among those building integrated systems that compound results over time. Others continue to run disconnected pilots and fall behind. Even with the right system, progress stalls without alignment across leadership and functions.",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "The tools to transform manufacturing are in place. The challenge is deploying them systematically. Companies that embed digital, automation, and AI into a unified production system will pull ahead. Those that continue to pilot will find it increasingly difficult to keep pace.",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Performance Improvement",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "April 29, 2026",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 ran from April 20 to 24 in Hannover, Germany, and it delivered. Under the theme “Think Tech Forward”, the show brought together over 130,000 visitors from more than 150 countries, 4,000 exhibitors, and 300+ start-ups across industrial automation, software, and hardware.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Brazil was this year’s partner country, and the event itself got a makeover: a new hall layout, a revamped thematic structure, and a brand-new Defense Production Park zone, reflecting just how much the scope of industrial technology has shifted.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Context is the new competitive asset. Whoever owns it, then owns the process. And physics-aware data fabrics are the competitive moat",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Forget upskilling. The connected worker is all about context generation and retention",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "What does this mean in practice? Three implications stand out.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Complexity demands simplicity: Focus on fundamental problems, not exhaustive use-case catalogues",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Technology is evolving faster than any list can stay current. Vendors and manufacturers alike should resist chasing every new capability appearing on the horizon, and rather concentrate on first principle-based, core solutions that foster data integration for autonomy and decision-making improvement.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": ". If any of these perspectives challenge your thinking or connect to your priorities, we would be glad to continue the discussion via our",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "In this role, Veronesi leads the Worldwide Smart Manufacturing research program and supports all the IDC MI research services for EMEA, by looking at Digital Transformation drivers in multiple manufacturing industry sub-verticals. He is also often involved in consulting projects across the world for end-users, IT vendors and public authorities.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "During the last decade his research has focused across key processes such as manufacturing operations management, supply chain management, and product lifecycle management in multiple manufacturing verticals, including - among others - automotive, aerospace, machinery, high-tech, chemicals, CPG, and fashion.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Before joining IDC, Veronesi worked as analyst in multiple projects including research in the industrial logistics sector and as advisor for public authorities in Italy.",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "マツダ、デンソー、ブラザー工業、YKK APなどが策定に関わったものづくり業務情報の日本標準モデルが、「HANNOVER MESSE 2026」で国際展示会の…",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "みずほもライオンも選んだ中国AI、日本企業に浸透 コスト20分の1の衝撃",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "決算調査で判明、日本の大規模ITプロジェクトの真実",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "日本流、フィジカルAIのつくり方",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "楽天G、衛星スマホ通信で狙う日本主権 大型アンテナでカバー広く",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "東京ドームシティ、遊戯機器の客席落下で死亡事故 安全管理体制に課題",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋梁",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE 2027 視察モデルプラン - 視察旅行ネットのTCIジャパン株式会社",
+    "url": "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "pass": 3
+   },
+   {
+    "quote": "6日間：4月4日（日）～4月9日（金）日本着",
+    "url": "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "pass": 3
+   },
+   {
+    "quote": "全日空（NH）、日本航空（JL）、ルフトハンザドイツ航空（LH）、エールフランス（AF）、KLMオランダ航空（KL）、エミレーツ航空（EK）、トルコ航空（TK）、カタール航空（QR）等",
+    "url": "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "pass": 3
+   },
+   {
+    "quote": "ハノーバーメッセ2027：日程・出展費用・視察の準備 | TSM株式会社",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "金額は、主催者または日本の代理店に見積もりを依頼して確かめることになります",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "海外の来場者の多い国として、中国、ブラジル、米国、日本、韓国が挙げられています（",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "視察に行くと、同じ日本の競合企業や顧客候補と会場で顔を合わせる可能性があることを前提に計画してください",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "他社のブログや代理店のサイトに金額が出ていることがありますが、年度や条件がわからない数字を予算の根拠にするのは避けてください",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "ジェトロのJ-messeは、ハノーバーメッセの日本の代理店としてInternational Linkage社を掲載しています（",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語で条件を確認したい場合の最初の問い合わせ先になります",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "ジェトロは2024年の会期に自らのブースを出すと案内し、日本企業とのサプライチェーンとオープンイノベーションをテーマにしたセミナーを予定していました（",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツに拠点のない日本企業がドイツで支払ったVATは、条件を満たせば還付を申請できます",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "展示内容、価格帯の打ち出し方、ブースで強調している導入事例を記録します",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "：代理店、システムインテグレーター、商社",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "たとえば「自社の価格帯でもドイツの顧客は検討してくれるか」「現地の競合は保守サービスをどう売っているか」「代理店はどの分野の製品を探しているか」のように、答えがイエスかノーで出る問いにします",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "主催者または日本の代理店に見積もりを依頼してください",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語で問い合わせできる窓口はありますか？",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "ジェトロのJ-messeは、日本の代理店としてInternational Linkage社を掲載しています（",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "TSM株式会社では、日系企業のドイツ市場調査として、見本市の視察計画づくり、出展者の事前調査、商談相手の選定、帰国後の評価のまとめを日本語で支援しています",
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, 日本",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "スタンダードブースか主催者のパッケージブースで機器・部品を見せ、欧州のインテグレーターや販売代理店を選んで招待し、双方確認後にブースで面談",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE 2027はいつ開かれ、日本企業はどう参加できますか？",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "2027年はスタンダードブースか主催者のパッケージブースで出展し、ドイツ・欧州のインテグレーターや販売代理店を招待して、双方確認後にブースで面談します",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年に日本から出展した企業・団体（主催者の出展者名録から集計）",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "欧州の販路を開拓する日本の産業機器・部品メーカー向けの総合評価",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "2026年の来場者の国別順位で、日本はドイツを含めて5位（主催者の来場者データによる）",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "2024年はJETROがHall 13に自らブースを出し、日本企業3社が登壇するセミナーを開きました（JETROの発表による）",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "会期中はドイツが夏時間のため、時差7時間（日本が先）",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "欧州の販路を開きたい日本のメーカーにとって、この回の役割は販路づくりです",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "スタンダードブースでドイツと欧州のインテグレーターや販売代理店と会い、技術の打ち合わせやサンプルに進む相手を見つけて持ち帰ります",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "今回 · HANNOVER MESSE 2027（4月5日〜8日、販路づくり）：スタンダードブースで面談した欧州のインテグレーターと販売代理店のうち、技術の打ち合わせやサンプルに進む相手と、仕様と価格帯、認証の課題を持ち帰ります",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "ブースで機器・部品を見たドイツと欧州のシステムインテグレーター、販売代理店、製造業の調達担当のうち、どこが技術の打ち合わせやサンプルに進むか",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "ブースで面談した買い手との商談記録、サンプルと見積の依頼、インテグレーター・販売代理店が次に進めたいこと、求められた認証の書類、「継続・修正・見送り」の判断材料",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "スタンダードブースまたは主催者のパッケージブース：会期前にインテグレーター・販売代理店との商談を約束し（目標8〜10件）、ブースで機器・部品を見せながら面談します",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "評価の対象：ドイツとEUへの販路を開拓する日本の産業機器・自動化機器・部品メーカー",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "日本からの出展は2026年に約17の企業・団体で（主催者の出展者名録から集計）、日本の同業が並ぶ形ではありません",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツと欧州のシステムインテグレーター、販売代理店、製造業の調達担当です",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "会期前に約束したインテグレーターや販売代理店とブースで会い、求められる仕様と認証の書類を商談で確かめます",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "4月5日〜8日、約束した時間にドイツと欧州のインテグレーター、販売代理店、製造業の調達担当をブースに迎え、機器・部品を実演しながら商談します",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "主催者のサイドイベントとして独日経済フォーラム（German-Japanese Economic Forum）も開かれ、第19回は2026年4月20日でした",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "会期中の昼食会・夕食会に、重点のインテグレーター、販売代理店、製造業の調達担当をお招きします",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "役割で選ぶ：CEの書類をそろえ、インテグレーターや販売代理店を見つける販路づくりにはスタンダードブース",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツと欧州のインテグレーターや販売代理店が返信し、サンプルや見積を求め、再訪した場合だけを進捗と数えます",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "目標設定シート：今回の役割、会うべき欧州のインテグレーターと販売代理店、効果の測り方",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツと欧州のシステムインテグレーター、販売代理店、製造業の調達担当の候補リスト",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026で見た、製造業AIの「PoC終了」——グローバルでは本番段階、日本はまだ認識ギャップの中｜AI×製造業ニュース",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026で見た、製造業AIの「PoC終了」——グローバルでは本番段階、日本はまだ認識ギャップの中",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "しかし日本語メディアと日本企業の多くは、まだ「AI導入の課題」「デジタル人材」という段階の認識にある",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "このギャップが、今の日本製造業の最大の危機であり、同時に機会でもある",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "個人的に注目しているのは、このグローバル転換が日本語メディアからほぼ消えているという点だ",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "HANNOVER MESSE | ドイツメッセ 日本 代表部 — HANNOVER MESSE | ドイツメッセ 日本 代表部 International Linkage https://intl-linkage.co.jp > hannovermesse",
+    "url": "https://intl-linkage.co.jp/dm/hannovermesse/",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE 2026 - 日経クロステック（xTECH） — HANNOVER MESSE 2026 - 日経クロステック（xTECH） 日経クロステック https://xtech.nikkei.com > atcl > nxt > column",
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE 2027 視察モデルプラン - TCIジャパン — HANNOVER MESSE 2027 視察モデルプラン - TCIジャパン TCIジャパン https://tcijapan.co.jp > engineering > HANNOVER-MESSE",
+    "url": "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE の詳細情報-展示会名探しならOpenEXPO — HANNOVER MESSE の詳細情報-展示会名探しならOpenEXPO open-expo.net https://www.open-expo.net > 展示会名検索",
+    "url": "https://www.open-expo.net/detail/248",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE 2027：会期と出展者一覧 | Kuration AI — HANNOVER MESSE 2027：会期と出展者一覧 | Kuration AI Kuration AI https://kurationai.com > ホーム > 展示会カレンダー",
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE 2027 ハノーファー｜会期・出展料 ... — HANNOVER MESSE 2027 ハノーファー｜会期・出展料 ... terravista.co.jp https://terravista.co.jp > global > hannover-messe",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE 2027 視察モデルプラン - TCI ジャパン — HANNOVER MESSE 2027 視察モデルプラン - TCI ジャパン TCIジャパン https://tcijapan.co.jp > engineering > HANNOVER-MESSE",
+    "url": "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "pass": 3
+   },
+   {
+    "quote": "19th German-Japanese Economic Forum - HANNOVER MESSE — 19th German-Japanese Economic Forum - HANNOVER MESSE HANNOVER MESSE https://www.hannovermesse.de > for",
+    "url": "https://www.hannovermesse.de/event/19th-german-japanese-economic-forum/for/41603",
+    "pass": 3
+   },
+   {
+    "quote": "【開催終了】 Hannover Messe 2026 \" Japan Industrial Park ... — 【開催終了】 Hannover Messe 2026 \" Japan Industrial Park ... たけびしFAWEB https://www.faweb.net > news > hannovermesse_202604_jp",
+    "url": "https://www.faweb.net/news/detail/hannovermesse_202604_jp",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 Field Report: The Year Manufacturing ... — Hannover Messe 2026 Field Report: The Year Manufacturing ... On Time Edge https://www.ontimeedge.com > blog",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Brazil's AI-based solutions for industrial energy efficiency — Brazil's AI-based solutions for industrial energy efficiency HANNOVER MESSE https://www.hannovermesse.de > news",
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026: The Technology Is Ready. Are ... — Hannover Messe 2026: The Technology Is Ready. Are ... Bain & Company https://www.bain.com > insights > hannover-messe-2026-t...",
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026: Industrial AI and the Future of ... - IDC — Hannover Messe 2026: Industrial AI and the Future of ... - IDC IDC | Trusted Tech Intelligence https://www.idc.com > blog > hannov...",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial AI in action at Hannover Messe 2026 - Avanade — Industrial AI in action at Hannover Messe 2026 - Avanade Avanade https://www.avanade.com > hmi",
+    "url": "https://www.avanade.com/en/insights/events/hmi",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE — HANNOVER MESSE HANNOVER MESSE https://www.hannovermesse.de > ...",
+    "url": "https://www.hannovermesse.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Production Scheduling at Hannover Messe 2026 — Production Scheduling at Hannover Messe 2026 On Time Edge https://www.ontimeedge.com > events",
+    "url": "https://www.ontimeedge.com/en/events/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 | Phoenix Contact — Hannover Messe 2026 | Phoenix Contact Phoenix Contact https://www.phoenixcontact.com > ha...",
+    "url": "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Canada at HANNOVER MESSE — Canada at HANNOVER MESSE ISED Canada https://ised-isde.canada.ca > site > ised",
+    "url": "https://ised-isde.canada.ca/site/ised/en/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026 - SYNAOS & Schaeffler - YouTube — Hannover Messe 2026 - SYNAOS & Schaeffler - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=WMxwH8CSG-s&vl=ja",
+    "pass": 3
+   },
+   {
+    "quote": "Startups - HANNOVER MESSE — Startups - HANNOVER MESSE HANNOVER MESSE https://www.hannovermesse.de > start...",
+    "url": "https://www.hannovermesse.de/en/for-exhibitors/display-categories/research-innovation/startups/",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE : Driving the Future of Industrial Innovation — HANNOVER MESSE : Driving the Future of Industrial Innovation EFFRA https://www.effra.eu > news > hannov...",
+    "url": "https://www.effra.eu/news/hannover-messe-driving-the-future-of-industrial-innovation/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@terravista.co.jp",
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "pass": 3
+   },
+   {
+    "quote": "Once you have requested a free ticket and the newsletter via the Phoenix Contact order form, you will receive an email asking for confirmation. After confirming your ticket, you will also receive the ticket code by email. Use this ticket code to request a ticket free of charge on the official Hannover Messe website.",
+    "url": "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "jp-info@interactanalysis.com",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "The robots were still there. AMRs/AGVs, vision systems, automated cells, sensor demos — all present, all impressive. But walking booth after booth, I could not find a single machine OEM willing to lead with the machine.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "\"You can't even go to a machine OEM and talk about anything besides data. Everybody's talking about data — and providing that data to their customers and suppliers.\"",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "— not just collected. Machine OEMs have shifted in particular. You cannot have a conversation with one without data being central to it. They are in the data business now, whether they planned to be or not.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The center of gravity in manufacturing technology has moved from machines to data. At Hannover Messe 2026, no machine OEM was willing to lead with the machine — every meaningful conversation arrived at what the data does for the customer. This represents a structural shift in how manufacturing technology gets bought, sold, and deployed over the next 18 months.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Every meaningful conversation arrived at the same question:",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "I will be honest: IT/OT convergence has been a disappointment for the better part of a decade across this industry. We talked about it endlessly. We did not deliver it.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "The center of gravity in manufacturing technology has moved from machines to data. At Hannover Messe 2026, no machine OEM was willing to lead with the machine — every meaningful conversation arrived at what the data does for the customer. This represents a structural shift in how manufacturing technology gets bought, sold, and deployed over the next 18 months.",
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "pass": 3
+   },
+   {
+    "quote": "Develop and maintain a hybrid working model that benefits both our employees and business partners",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Encourage employees to measure, minimize and collaborate on reducing energy consumption at home and in the office",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Engaging employees and promoting active participation in environmental and sustainability initiatives",
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "pass": 3
+   },
+   {
+    "quote": "Zero in on revenue leak patterns",
+    "url": "https://www.ontimeedge.com/en/events/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Execution-driven production scheduling. Live APS demos with PlanetTogether, performance benchmarks showing where 2–5% of revenue leaks between planning and execution, and implementation architecture for manufacturers across pharma, food & beverage, automotive, and discrete.",
+    "url": "https://www.ontimeedge.com/en/events/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "A free 30-minute assessment that benchmarks your scheduling performance against anonymized industry patterns. It quantifies where revenue leaks between planning and execution, isolates the root cause, and determines whether there’s a business case for advanced planning and scheduling. Available virtually anytime or in person at Hannover Messe (limited on-site availability during show hours).",
+    "url": "https://www.ontimeedge.com/en/events/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "A free 30-minute assessment that benchmarks your scheduling performance against anonymized industry patterns. It quantifies where 2 to 5 percent of revenue leaks between planning and execution, isolates the root cause, and determines whether there is a business case for advanced planning and scheduling.",
+    "url": "https://www.ontimeedge.com/en/events/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "2–5% of your revenue is disappearing between planning and execution. Our free 30-minute diagnostic shows you exactly where. We benchmark your performance against anonymized industry patterns, isolate the root cause, and tell you whether there's a business case worth pursuing.",
+    "url": "https://www.ontimeedge.com/en/events/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Arrival by Deutsche Bahn long-distance train:",
+    "url": "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "If you are arriving by train, you can reach the trade fair grounds via the Hannover/Laatzen trade show train station, which is approx. 400 m from the WEST entrance. Alternatively, you can reach the trade fair grounds via the main train station and from there by U-Bahn lines 8 or 18.",
+    "url": "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Arrival from Hannover Airport (HAJ):",
+    "url": "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "Along with the opening ceremony, Hannover Messe also includes many other events, conference stages, award ceremonies, and activities. The entire supporting program will be listed here shortly before the trade fair opens:",
+    "url": "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "pass": 3
+   },
+   {
+    "quote": "2025 financial year with revenue of €305 million and net profit of €18 million",
+    "url": "https://www.messe.de/en/newsroom/press-releases/deutsche-messe-ag/press-release_10752",
+    "pass": 3
+   },
+   {
+    "quote": "Deutsche Messe AG successfully concluded the 2025 financial year and continues to drive its strategic transformation forward with determination. With revenue of €305 million and a net profit of €18 million, the company performed well despite the continued challenging economic environment.",
+    "url": "https://www.messe.de/en/newsroom/press-releases/deutsche-messe-ag/press-release_10752",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Hannover Messe 2026で見た、製造業AIの「PoC終了」 - note Hannover Messe 2026で見た、製造業AIの「PoC終了」 - note note https://note.com > 科学・テクノロジー > AI・機械学習",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "展示会レポート｜ HANNOVER MESSE 2026 の注目テーマ - note 展示会レポート｜ HANNOVER MESSE 2026 の注目テーマ - note note https://note.com > 科学・テクノロジー > ロボット技術",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Hannover Messe 2026で見た、製造業AIの「PoC終了」——グローバルでは本番段階、日本はまだ認識ギャップの中｜AI×製造業ニュース",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026で見た、製造業AIの「PoC終了」——グローバルでは本番段階、日本はまだ認識ギャップの中",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "2026年4月20～24日のHannover Messe 2026では、NVIDIA、Siemens、SAP等がPhysical AI（ロボット）とAgentic AI（自律エージェント）を融合させた完全自動化システムを実装段階で展示した。その中核がSiemensの「Eigen」エンジニアリングエージェント（初の商用AI自動化エージェント）と、HMND 01ヒューマノイドロボット（既にドイツの工場で本番運用中）だ。これらは「研究段階」ではなく「商用本番段階」の証である。",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "同時に、Apple（中小企業150社へのAI導入支援）、Samsung（2030年全工場AI化宣言）、Georgia-Pacific（年間100万ドル/台の損失削減実績）など大手企業が、AI-Driven Factoryへの全社的転換を加速させている。市場全体では採用率47%、効率向上31%、停止時間削減43%という数字も出ている。つまり、グローバル製造業は既に「本番運用段階」に入っている。",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "しかし日本語メディアと日本企業の多くは、まだ「AI導入の課題」「デジタル人材」という段階の認識にある。このギャップが、今の日本製造業の最大の危機であり、同時に機会でもある。",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messe 2026——Physical AIが工場に降りてきた",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "Hannover Messeは北米・欧州の産業見本市の中でも特に影響力を持つイベントだ。2026年版は、出展3,000社、来場者130,000名以上という規模で開催された。これまでのHannover Messeは「デジタルツイン」「IoTセンサー」といった個別技術の展示が中心だったが、2026年版は明らかに異なっていた。テーマが「完全統合されたAI-native工場」そのものへと転換していたのだ。",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "その象徴が、HMND 01というロボットの実装例だ。このロボットは単なるプロトタイプではなく、既にSiemensのドイツ・エアランゲン工場で日次運用されている。複雑な工場環境で自律的に障害物を避けながら物流タスクをこなす。従来のロボットは「事前プログラム」に依存していた。一方、HMND 01はリアルタイムのビジョンと推論を使って自分で判断して動く。これが「Physical AI」の本質だ。",
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "pass": 3
+   },
+   {
+    "quote": "展示会レポート｜HANNOVER MESSE 2026 の注目テーマ｜Interact Analysis",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   },
+   {
+    "quote": "展示会レポート｜HANNOVER MESSE 2026 の注目テーマ",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSEは、再び明確な方向性を取り戻しつつあるように見受けられる。それは、過去の規模へ回帰することによってではなく、より限定され、かつ明確な産業上の優先課題へ焦点を絞ることによって実現されている。",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   },
+   {
+    "quote": "2026年の最大の変化は、幅広く探索的なイノベーション展示から、実行可能性を重視したユースケース中心の展示へ移行した点にある。これらのユースケースは、実際の導入効果や運用インパクトとの結び付きが従来以上に明確であった。",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSEは方向性を取り戻したのか？",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   },
+   {
+    "quote": "近年、展示領域が従来の産業オートメーションの枠を超えて拡大するにつれ、HANNOVER MESSEはやや焦点を欠いているように見える場面もあった。しかし、今年の展示内容からは、より明確な方向性が形成されつつあることが確認できた。",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   },
+   {
+    "quote": "産業AI、デジタル化、エネルギーインフラは、多くのサプライヤーの展示ブースにおいて継続的に取り上げられており、閉ループ型の生産最適化など、共通するユースケースも複数確認された。各社の展示は明らかに実用途に根差した内容へ収束しており、例えばAIを活用して機械パラメータをリアルタイムに調整するデモンストレーションなどが代表例である。",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   },
+   {
+    "quote": "これは過去数年間との明確な変化を示している。以前のユースケースは、より分散的かつ探索的であり、具体的な運用課題よりも「技術ありき」の印象を与えるものも少なくなかった。",
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "HANNOVER MESSE (@hannover_messe) / X HANNOVER MESSE (@hannover_messe) / X X https://x.com > hannover_messe",
+    "url": "https://x.com/hannover_messe",
+    "pass": 3
+   },
+   {
+    "quote": "hannover messe - X hannover messe - X X https://x.com > @hannover_messe",
+    "url": "https://x.com/hannover_messe/status/1962802685339652136",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "HANNOVER MESSE - LinkedIn HANNOVER MESSE - LinkedIn LinkedIn https://www.linkedin.com > showcase",
+    "url": "https://www.linkedin.com/showcase/hannovermesse/",
+    "pass": 3
+   },
+   {
+    "quote": "Key Takeaways from Hannover Messe 2026 - LinkedIn Key Takeaways from Hannover Messe 2026 - LinkedIn LinkedIn https://www.linkedin.com > pulse > k...",
+    "url": "https://www.linkedin.com/pulse/key-takeaways-from-hannover-messe-2026-rockwell-automation-3z7je",
+    "pass": 3
+   },
+   {
+    "quote": "HANNOVER MESSE - LAPP GROUP - LinkedIn HANNOVER MESSE - LAPP GROUP - LinkedIn LinkedIn https://www.linkedin.com > posts > hannovermesse_lapp-...",
+    "url": "https://www.linkedin.com/posts/hannovermesse_lapp-group-activity-7420042554836008960-ugdy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "HANNOVER MESSE | Hanover - Facebook HANNOVER MESSE | Hanover - Facebook Facebook https://www.facebook.com > Pages > Other > Event",
+    "url": "https://www.facebook.com/hannovermesse.fanpage/",
+    "pass": 3
+   },
+   {
+    "quote": "hannover messe - Facebook hannover messe - Facebook Facebook https://www.facebook.com > posts > in-the-1960s-hannov...",
+    "url": "https://www.facebook.com/hannovermesse.fanpage/posts/in-the-1960s-hannover-messe-grew-alongside-its-exhibitors-a-key-milestone-came-i/1614878060667276/",
+    "pass": 3
+   },
+   {
+    "quote": "\" Hannover Messe 2027 is the place to be because...\" We ... \" Hannover Messe 2027 is the place to be because...\" We ... Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/hannovermesse.fanpage/videos/hannover-messe-2027-is-the-place-to-be-because-we-asked-our-team-to-finish-the-s/1792521938783046/",
+    "pass": 3
+   },
+   {
+    "quote": "it's Hannover Messe Bingo time. Rules: spot the tech, film the ... it's Hannover Messe Bingo time. Rules: spot the tech, film the ... Facebook https://www.facebook.com > ... > Siemens > Videos",
+    "url": "https://www.facebook.com/Siemens/videos/stop-scrolling-its-hannover-messe-bingo-time-rules-spot-the-tech-film-the-eviden/4478052912428271/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.vdma.eu/de/messe-search",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://intl-linkage.co.jp/dm/hannovermesse/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Jvlg1fckFw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Jvlg1fckFw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://intl-linkage.co.jp/dm/hannovermesse/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=8Jvlg1fckFw",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.hannovermesse.de/event/19th-german-japanese-economic-forum/for/41603",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hannovermesse.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ontimeedge.com/en/events/hannover-messe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ised-isde.canada.ca/site/ised/en/hannover-messe",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.messe.de/en/newsroom/press-releases/deutsche-messe-ag/press-release_10752",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hannovermesse.de/en/discover/startups/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.effra.eu/news/hannover-messe-driving-the-future-of-industrial-innovation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/posts/andrea-williams-07138a51_hm26-germany-automation-activity-7452452523178913793-3imd",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/interactanalysis/n/n46142c105762",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hannover_messe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hannover_messe/status/1962802685339652136",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/hannovermesse/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/pulse/key-takeaways-from-hannover-messe-2026-rockwell-automation-3z7je",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/hannovermesse_lapp-group-activity-7420042554836008960-ugdy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hannovermesse.fanpage/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hannovermesse.fanpage/posts/in-the-1960s-hannover-messe-grew-alongside-its-exhibitors-a-key-milestone-came-i/1614878060667276/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hannovermesse.fanpage/videos/hannover-messe-2027-is-the-place-to-be-because-we-asked-our-team-to-finish-the-s/1792521938783046/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Siemens/videos/stop-scrolling-its-hannover-messe-bingo-time-rules-spot-the-tech-film-the-eviden/4478052912428271/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://note.com/light_turtle699/n/nd91b3120249a",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/hannover_messe",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/hannovermesse.fanpage/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Hannover Messe 日本 導入",
+   "results": [
+    "https://intl-linkage.co.jp/dm/hannovermesse/",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/03584/",
+    "https://www.youtube.com/watch?v=8Jvlg1fckFw",
+    "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "https://www.open-expo.net/detail/248",
+    "https://globaldeal.io/finder/ja/articles/hannover-messe-2027-exhibition-guide",
+    "https://www.ifm.com/jp/ja/shared/events/trade-fair/hannover-messe",
+    "https://agenda-note.com/global/detail/id=8446",
+    "https://www.ecomottblog.com/?p=20398",
+    "https://note.com/schneider_jp/n/n71050ca23d3b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Hannover Messe 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.tsm.tokyo/blog/2026-11-29-%E3%83%8F%E3%83%8E%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A1%E3%83%83%E3%82%BB2027%E5%87%BA%E5%B1%95/",
+    "https://kurationai.com/ja/trade-shows/hannover-messe",
+    "https://www.youtube.com/watch?v=8Jvlg1fckFw",
+    "https://terravista.co.jp/ja-trade-shows/global/hannover-messe/",
+    "https://globaldeal.io/finder/ja/articles/hannover-messe-2027-exhibition-guide",
+    "https://intl-linkage.co.jp/dm/hannovermesse/",
+    "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "https://www.abeam.com/jp/ja/events/20260420/",
+    "https://www.open-expo.net/detail/248",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Hannover Messe Japan",
+   "results": [
+    "https://intl-linkage.co.jp/dm/hannovermesse/",
+    "https://tcijapan.co.jp/mihon/engineering/HANNOVER-MESSE",
+    "https://www.youtube.com/watch?v=8Jvlg1fckFw",
+    "https://www.hannovermesse.de/event/19th-german-japanese-economic-forum/for/41603",
+    "https://www.faweb.net/news/detail/hannovermesse_202604_jp",
+    "https://www.ifm.com/jp/ja/shared/events/trade-fair/hannover-messe",
+    "https://www.ipa.go.jp/en/pressrelease/press20260203.html",
+    "https://www.djw.de/de/veranstaltungen/djw-veranstaltungen/19th-german-japanese-economic-forum",
+    "https://www.jetro.go.jp/germany/Wirtschaft/_366963.html",
+    "https://www.hannovermesse.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Hannover Messe manufacturing customer case study",
+   "results": [
+    "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "https://www.hannovermesse.de/en/news/brazil-s-ai-based-solutions-for-industrial-energy-efficiency",
+    "https://www.bain.com/insights/hannover-messe-2026-the-technology-is-ready-are-manufacturers/",
+    "https://www.idc.com/resource-center/blog/hannover-messe-2026-industrial-ai-manufacturing/",
+    "https://www.avanade.com/en/insights/events/hmi",
+    "https://blogs.sw.siemens.com/nx-manufacturing/siemens-digital-manufacturing-takes-center-stage-at-hannover-messe-2026/",
+    "https://www.industryweek.com/technology-and-iiot/digital-tools/article/22005865/hannover-messe-us-manufacturing-is-resilient-innovative-increasingly-digital",
+    "https://news.sap.com/2026/04/hannover-messe-live-ai-use-cases-manufacturing-scm/",
+    "https://www.messe.de/en/newsroom/press-releases/deutsche-messe-ag/press-release_9664",
+    "https://www.mattsonpr.com/case-study-hannover-messe/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Hannover Messe white label OR reseller OR partner program",
+   "results": [
+    "https://www.hannovermesse.de/en/",
+    "https://www.ontimeedge.com/en/events/hannover-messe",
+    "https://www.phoenixcontact.com/en-pc/hannover-messe",
+    "https://ised-isde.canada.ca/site/ised/en/hannover-messe",
+    "https://www.youtube.com/watch?v=WMxwH8CSG-s&vl=ja",
+    "https://www.highbyte.com/company/events/hannover-messe-2026",
+    "https://www.deloitte.com/global/en/events/deloitte-hannover-messe.html",
+    "https://www.accenture.com/en/about/events/hannover-messe",
+    "https://www.siemens.com/en-us/events/hannover-messe/partners-hm/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Hannover Messe founded funding employees revenue",
+   "results": [
+    "https://www.messe.de/en/newsroom/press-releases/deutsche-messe-ag/press-release_10752",
+    "https://www.hannovermesse.de/en/for-exhibitors/display-categories/research-innovation/startups/",
+    "https://www.effra.eu/news/hannover-messe-driving-the-future-of-industrial-innovation/",
+    "https://www.linkedin.com/posts/andrea-williams-07138a51_hm26-germany-automation-activity-7452452523178913793-3imd",
+    "https://www.ontimeedge.com/blog/hannover-messe-2026-manufacturing-data-strategy",
+    "https://www.amatiglobal.com/wp-content/uploads/2026/05/Hannover-Messe-FINAL-1.pdf",
+    "https://single-market-economy.ec.europa.eu/industry/hannover-messe_en",
+    "https://en.wikipedia.org/wiki/Hannover_Messe",
+    "https://www.linkedin.com/posts/deutsche-messe-ag_deutsche-messe-economic-impact-activity-7508112479781068800-KwHP",
+    "https://en.wikipedia.org/wiki/Deutsche_Messe_AG"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com Hannover Messe",
+   "results": [
+    "https://note.com/light_turtle699/n/nd91b3120249a",
+    "https://note.com/schneider_jp/n/n71050ca23d3b",
+    "https://note.com/interactanalysis/n/n46142c105762",
+    "https://note.com/andykondo",
+    "https://note.com/shiodome_098/n/n88b20fed0204",
+    "https://note.com/shiodome_098/n/n73df6d4fc694",
+    "https://note.com/sankituushin/n/n652bd140a3a8",
+    "https://note.com/belken/n/n07bed7a18327",
+    "https://note.com/hiroki_morishima/n/nf06a3bb2061c?hl=en",
+    "https://note.com/sawakami_letter/n/n806cfe8d06ad"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:x.com Hannover Messe",
+   "results": [
+    "https://x.com/hannover_messe",
+    "https://x.com/hannover_messe/status/1962802685339652136",
+    "https://x.com/fairmessage_?lang=ar-x-fm",
+    "https://x.com/deutschemesse",
+    "https://x.com/hannover_messe/status/1107582425520050177",
+    "https://x.com/hannover_messe/status/966601904972271616",
+    "https://x.com/MicrosoftDE/reposts",
+    "https://x.com/hannover_messe/status/988044364877266944",
+    "https://x.com/ClassiqTech/status/2043944580177862657",
+    "https://x.com/E_Boeminghaus/status/2125179499033604581"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Hannover Messe",
+   "results": [
+    "https://www.linkedin.com/showcase/hannovermesse/",
+    "https://de.linkedin.com/in/hubertus-von-monschaw-1801ab147",
+    "https://www.linkedin.com/pulse/key-takeaways-from-hannover-messe-2026-rockwell-automation-3z7je",
+    "https://www.linkedin.com/posts/hannovermesse_lapp-group-activity-7420042554836008960-ugdy",
+    "https://www.linkedin.com/pulse/hannover-messe-2025-insights-takeaways-greg-l-orloff-porsc",
+    "https://de.linkedin.com/showcase/hannovermesse/",
+    "https://www.linkedin.com/posts/jeroenvandervlugt_hannover-messe-is-the-largest-industrial-activity-7454458013223956480-gCfR",
+    "https://www.linkedin.com/posts/schaeffler_highlights-from-our-press-activity-schaeffler-activity-7452280105801932800-AQXO",
+    "https://www.linkedin.com/company/hannover-messe-america",
+    "https://de.linkedin.com/in/hannover-messe-4ab410b5"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Hannover Messe",
+   "results": [
+    "https://www.facebook.com/hannovermesse.fanpage/",
+    "https://www.facebook.com/hannovermesse.fanpage/posts/in-the-1960s-hannover-messe-grew-alongside-its-exhibitors-a-key-milestone-came-i/1614878060667276/",
+    "https://www.facebook.com/hannovermesse.fanpage/videos/hannover-messe-2027-is-the-place-to-be-because-we-asked-our-team-to-finish-the-s/1792521938783046/",
+    "https://www.facebook.com/Siemens/videos/stop-scrolling-its-hannover-messe-bingo-time-rules-spot-the-tech-film-the-eviden/4478052912428271/",
+    "https://www.facebook.com/DassaultSystemes/videos/hello-hannover/2389543324848097/",
+    "https://www.facebook.com/GermanEmbassyUK/videos/the-worlds-largest-industrial-trade-fair-hannover-messe-is-underway-with-3000-co/1263068562683223/",
+    "https://www.facebook.com/festo.global/videos/festo-at-hannover-messe-the-countdown-is-on-starting-tomorrow-theres-so-much-to/560216573752679/",
+    "https://www.facebook.com/116518721729309",
+    "https://www.facebook.com/media/set/?set=a.2208037489278374&type=3",
+    "https://www.facebook.com/Deutsche.Messe.AG/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Hannover Messe note 社長",
+   "results": [
+    "https://agenda-note.com/global/detail/id=8446",
+    "https://note.com/schneider_jp/n/n71050ca23d3b",
+    "https://note.com/light_turtle699/n/nd91b3120249a",
+    "https://dev.classmethod.jp/articles/hannover-messe-2026-preview/",
+    "https://aras.com/ja/blog/collaboration-drives-ai-forward-at-hannover-messe",
+    "https://www.youtube.com/watch?v=umn2hz52yJU",
+    "https://note.com/hiroki_morishima/n/n3a5d7599c6dc",
+    "https://agenda-note.com/serialization/?contents_type=531",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.hannovermesse.de/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "Hannover Messe X 投稿",
+   "results": [
+    "https://x.com/hannover_messe",
+    "https://www.hannovermesse.de/en/",
+    "https://www.youtube.com/user/hannovermesse",
+    "https://www.facebook.com/hannovermesse.fanpage/",
+    "https://www.phoenixcontact.com/ja-jp/hannover-messe",
+    "https://www.youtube.com/watch?v=5rjt0QYGWUg&vl=ja",
+    "https://www.wirtschaftsfoerderung-hannover.de/de/Microsites/Hannover_Messe/HannoverMesse_en.php",
+    "https://www.siemens.com/en-us/events/hannover-messe/",
+    "https://www.visit-hannover.com/en/Messen-Kongresse/Messestadt-Hannover/Messekalender-Hannover/HANNOVER-MESSE/HANNOVER-MESSE-2027",
+    "https://www.messe.de/en/messen/details/hannover-messe-2"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部38頁・検索12回）"
+ }
+}

@@ -1,0 +1,760 @@
+{
+ "name": "Linde Material Handling",
+ "aliases": [],
+ "context": "旧営業リスト｜Robotics / Automation｜未接触",
+ "researched_at": "2026-12-04T17:36:43.811428+00:00",
+ "official_url": "https://www.linde-mh.com/en/About-us/Company/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We also offer services and solutions for intralogistics and have been setting standards in the areas of industrial trucks, fleet management, driver assistance systems, and service offerings for more than 70 years. As a global provider of solutions for internal material flow, we are part of the",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "We are present at more than",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Value Proposition",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "As in other industries, digital networking, automation, and the demand for more and more individual products are also driving technological change in intralogistics. However, this change affects every company differently. At Linde Material Handling, we help our customers align their material management with these new challenges.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient forklift trucks are the backbone of efficient intralogistics. Together with intelligent software and comprehensive service packages, operators are able to achieve lasting competitive advantages.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "The best solutions arise when humans and technology work together in perfect harmony. The principle of ergonomic design therefore strongly informs the development of Linde Material Handling’s trucks and services.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde Material Handling is passionate about your success. For over 100 years, we have been providing products and services that help your business flow and grow. Based on the trust we have earned, we will continue to be at your side with material handling solutions that really work – exactly the way you need them to.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "When we talk about performance, we mean business. Our intelligent vehicles help you work faster and in a more productive manner. Equipped with state-of-the-art technology, they integrate seamlessly into your material flow and enable data-driven optimization. Regardless of your size or budget, we offer solutions that take your business to the next level.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "From the maneuverability and ergonomics of our vehicles to intelligent interfaces that communicate seamlessly with your systems: user-friendliness is the focus of our products. Intuitive operation and fast familiarization are matched by superior safety standards, so everyone in your business immediately feels at ease with our solutions.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "We offer the most comprehensive range of vehicles and services on the market. Our motto: Nothing is impossible. Together, we will choose from countless options to find the right solution for your requirements. If further customization is required, we provide individual engineering to meet your unique business needs.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "We stand for reliability. We want to exceed your expectations every time we interact with you—our goal is to build a lasting partnership. You can rely on our solutions in the long term. Even under the toughest operating conditions, our products function smoothly and do exactly what they are supposed to do.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Karoline Jung-Senssfelder has worked in various roles within the KION GROUP since 2010, and has been responsible for Finance since 2023 as a member of the Executive Board of Linde Material Handling. Previously, she was Senior Vice President Corporate Strategy of the KION GROUP.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Ulrike Just has been Executive Vice President Sales & Service for Linde Material Handling in EMEA since 2023 and a member of the Executive Board of Linde Material Handling GmbH since 2024. Previously, she headed the management of Linde Material Handling in the United Kingdom and Ireland as Senior Vice President.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Frank Schepp has held various positions within the KION GROUP since 2001. Responsible for Operations as a member of the Executive Board of Linde Material Handling since 2006, he was previously Senior Vice President Operations, managing the Linde Material Handling plants in and around Aschaffenburg.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "2021 | April",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "The millionth counterbalanced forklift truck rolls off the production line at the Aschaffenburg plant, marking a significant milestone in the company's history. The anniversary vehicle, a 3.5-ton diesel forklift truck of the latest generation, is delivered to long-standing Spanish customer Colorobbia España S.A. and celebrated with fireworks and cake.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde MH celebrates the production of the 111,111th 386 series electric forklift truck. The E12 to E20 trucks were launched in 2006. Its unmatched versatility and reliability make it the best-selling electric forklift of its kind and the most successful in the world.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde Material Handling celebrates the production of its 750,000th forklift truck. The first World of Material Handling (WoMH), a customer event hosted by Linde MH, attracts more than 6,000 professional visitors. At WoMH the Linde Safety Pilot also celebrates its debut. The electronic assistance system supports drivers and helps them to avoid dangerous situations.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde Material Handling presents prototypes with alternative drives such as fuel cells or hybrid systems consisting of fuel cells and lithium-ion batteries for the first time. Since 2010, Linde MH has been the first industrial truck manufacturer in Europe to offer fuel cell trucks in series production.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "At the Hanover Fair, Linde's first electric forklift truck celebrates its world premiere.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "The ancestor of all Linde Material Handling forklift trucks is produced in Aschaffenburg. The Hubtrac is the first forklift truck with hydrostatic transmission. Powered by a diesel engine, the first hubtrac can carry loads of 2 tonnes before later increasing to 2.5 tonnes. At the Hanover Fair in 1960, the series is officially presented to the public.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Nippon Linde Products 日本リンデプロダクツ",
+    "url": "https://lindejp.com/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We also offer services and solutions for intralogistics and have been setting standards in the areas of industrial trucks, fleet management, driver assistance systems, and service offerings for more than 70 years. As a global provider of solutions for internal material flow, we are part of the",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "service technicians is always ready to help.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Efficient forklift trucks are the backbone of efficient intralogistics. Together with intelligent software and comprehensive service packages, operators are able to achieve lasting competitive advantages.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Dr. Frank Schepp has held various positions within the KION GROUP since 2001. Responsible for Operations as a member of the Executive Board of Linde Material Handling since 2006, he was previously Senior Vice President Operations, managing the Linde Material Handling plants in and around Aschaffenburg.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde Material Handling celebrates its 50th anniversary in Sweden. What began in 1974 with three electric forklift trucks has developed into a success story: with over 500 employees, five regional offices, and more than 20 service workshops, Linde MH is now one of the leading suppliers of industrial trucks and intralogistics solutions on the Swedish market.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "The millionth counterbalanced forklift truck rolls off the production line at the Aschaffenburg plant, marking a significant milestone in the company's history. The anniversary vehicle, a 3.5-ton diesel forklift truck of the latest generation, is delivered to long-standing Spanish customer Colorobbia España S.A. and celebrated with fireworks and cake.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "With the L-MATIC L HP high-platform truck and the P-MATIC tractor, Linde MH introduces automated industrial trucks for the first time. They are suitable for a wide range of applications in storage and transport. The vehicles can be controlled via warehouse management and ERP systems.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde Material Handling presents prototypes with alternative drives such as fuel cells or hybrid systems consisting of fuel cells and lithium-ion batteries for the first time. Since 2010, Linde MH has been the first industrial truck manufacturer in Europe to offer fuel cell trucks in series production.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde founds a joint venture with the second-largest Chinese forklift truck manufacturer in Xiamen.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "With the acquisition of British forklift manufacturer Lansing Bagnall - the inventor of the reach truck - Linde expands its range of storage technology.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde acquires Fenwick, the largest French forklift manufacturer, and founds the Fenwick-Linde S.A.R.L.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde takes over the US industrial truck manufacturer Baker Material Handling Corporation.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We also offer services and solutions for intralogistics and have been setting standards in the areas of industrial trucks, fleet management, driver assistance systems, and service offerings for more than 70 years. As a global provider of solutions for internal material flow, we are part of the",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "We have a special responsibility toward our customers, business partners, employees, the environment, and society. Clear rules are therefore important for the success of our company. They help to reduce risks, ensure compliance with laws and regulations, and ultimately increase the company's performance. Compliance serves this purpose.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde Material Handling celebrates its 50th anniversary in Sweden. What began in 1974 with three electric forklift trucks has developed into a success story: with over 500 employees, five regional offices, and more than 20 service workshops, Linde MH is now one of the leading suppliers of industrial trucks and intralogistics solutions on the Swedish market.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Linde Material Handling becomes part of the newly formed KION Group.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "With the acquisition of British forklift manufacturer Lansing Bagnall - the inventor of the reach truck - Linde expands its range of storage technology.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "The ancestor of all Linde Material Handling forklift trucks is produced in Aschaffenburg. The Hubtrac is the first forklift truck with hydrostatic transmission. Powered by a diesel engine, the first hubtrac can carry loads of 2 tonnes before later increasing to 2.5 tonnes. At the Hanover Fair in 1960, the series is officially presented to the public.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   },
+   {
+    "quote": "Foundation of the Güldner-Motoren-Gesellschaft in Munich. Three years later the company moved to Aschaffenburg. In 1929 it is acquired by the Gesellschaft für Linde's Eismaschinen AG.",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Want to learn more about Linde Material Handling? Contact us!",
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Nippon Linde Products 日本リンデプロダクツ",
+    "url": "https://lindejp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本リンデプロダクツは、倉庫・工場内の搬送や荷役作業におけるさまざまな課題に対し、Lindeの幅広い製品と技術を活用したソリューションをご提案します",
+    "url": "https://lindejp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本リンデプロダクツは、マテリアルフローと物流レイアウトの最適化を専門とするコンサルタントと協業し、現場分析から改善計画の立案を支援します",
+    "url": "https://lindejp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本のお客様に選ばれているLinde の装備",
+    "url": "https://lindejp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling について - 日本リンデプロダクツ",
+    "url": "https://lindejp.com/linde-material-handling-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 3
+   },
+   {
+    "quote": "日本リンデプロダクツは、Linde Material Handlingの製品・ソリューションを日本のお客様へ提供しています",
+    "url": "https://lindejp.com/linde-material-handling-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Nippon Linde Products 日本リンデプロダクツ — Linde Material Handlingの日本総代理店、日本リンデプロダクツ。フォークリフト、AGF・AMR、自動倉庫、物流自動化システムの導入から保守まで、日本のお客様をサポートします。",
+    "url": "https://lindejp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling について - 日本リンデプロダクツ — フォークリフトから 物流全体のソリューションへ Lindeは、フォークリフトや倉庫内搬送機器の開発で培った技術を基盤に、現在では自動化、エネルギー、安全、デジタル化まで、物流プロセス全体を支えるソリューションを提供しています。",
+    "url": "https://lindejp.com/linde-material-handling-について/",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage Linde Material Handling — Comprehensive solutions for intralogistics and automation from Linde Material Handling: efficient and scalable. For greater productivity, flexibility, and safety in the warehouse.",
+    "url": "https://www.linde-mh.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Nippon Linde Products 日本リンデプロダクツ — Linde Material Handlingの日本総代理店、日本リンデプロダクツ。 フォークリフト、AGF・AMR、自動倉庫、物流自動化システムの導入から保守まで、日本のお客様をサポートします。",
+    "url": "https://lindejp.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling について - 日本リンデプロダクツ — Linde Material Handlingは、ドイツ発祥の世界有数のフォークリフト・倉庫内搬送機器メーカーです。 120年以上にわたり培ってきたエンジニアリングとイノベーションを基盤に、現在ではフォークリフトや倉庫内搬送機器に加え、自動化、エネルギー、安全、デジタル化まで、物流現場を支える幅広いイントラロジスティクス・ソリューションを提供しています。 ドイツ・ミュンヘンで創業。 AschaffenburgでLinde初のフォークリフト「Hubtrac」を発表。 グローバルな事業基盤をさらに拡大。 デジタル技術へとソリューションを拡大。",
+    "url": "https://lindejp.com/linde-material-handling-について/",
+    "pass": 3
+   },
+   {
+    "quote": "Homepage Linde Material Handling — Comprehensive solutions for intralogistics and automation from Linde Material Handling: efficient and scalable. For greater productivity, flexibility, and safety in the warehouse. Exciting application reports and videos as well as articles about technology and different industry sectors.",
+    "url": "https://www.linde-mh.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "LINDE MATERIAL HANDLING JAPAN INC. ( (03)3224-7571) | Japan ... — LINDE MATERIAL HANDLING JAPAN INC. is a Japan company, located in 3-4, Akasaka 2-chome, Minato-ku,Tokyo. more detail is as below.",
+    "url": "https://jpn.bizdirlib.com/node/98764",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling Japan Inc. - 3-4, Akasaka 2 ... - Cybo — Linde Material Handling Japan Inc. is located in Tokyo, Tokyo Prefecture. This business is working in the following industry: Material Handling Equipment Supplier.",
+    "url": "https://www.cybo.com/JP-biz/linde-material-handling-japan-inc",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling - Customer Case Study — Linde Material Handling (Machinery) partnered with F/P Design (Design) to solve key challenges. \"Linde Material Handling - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/fp-design/case-study/linde-material-handling-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "A SHINING EXAMPLE OF SUCCESSFUL AUTOMATION - linde-mh.com — How could the flow of goods within the company be made more reliable and, at the same time, future-proof? The answer came in the form of a successful automation project with Linde Material Handling.",
+    "url": "https://www.linde-mh.com/media/Global-Content/04-About-Linde/Magazine/Fagerhult/Linde_Case_Study_Fagerhult_EN.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling - Customer Case Study — Linde Material Handling (Machinery) partnered with Liganova (Marketing & Advertising) to solve key challenges. \"Linde Material Handling - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/liganova/case-study/linde-material-handling-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Intralogistics and automation solutions | Linde Material Handling — Solutions for automated intralogistics from Linde Material Handling can help your company to work more safely, efficiently, and economically. You will find an overview of the various industries, your requirements, and Linde MH solutions that have already been implemented here.",
+    "url": "https://www.linde-mh.com/en/Solutions/Intralogistics-Automation/User-cases-intralogistics/",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling – Financials, Industry Trends & Fundin… — Discover Linde Material Handling's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/linde-mhcom",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling 2026 Company Profile: Valuation ...Linde (LIN) Revenue 2005-2026 - Stock AnalysisLinde Material Handling - 2025 Company Profile, Funding ...Linde Material Handling - Crunchbase Company Profile & Funding — Mar 31, 2015 · Information on acquisition, funding, investors, and executives for Linde Material Handling. Use the PitchBook Platform to explore the full profile. 20 hours",
+    "url": "https://pitchbook.com/profiles/company/63353-89",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling - 2025 Company Profile, Funding ... — Nov 11, 2025 · Linde Material Handling is a funded company based in Aschaffenburg (Germany), founded in 1904. It operates as a Manufacturer of forklift trucks and warehouse equipment.",
+    "url": "https://tracxn.com/d/companies/linde-material-handling/__DBnameBeXxu4YG-DaOAjzjvpEgmSpnK45tEsk67M13Q",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Türkiye Ajansı on X: \"HASEL ve Linde Material Handling iş ... HASEL ve Linde Material Handling iş birliğinde 30 yıl www. turkiyeajansi. com/haber/hasel-ve-linde-material-handling-is-birliginde-30-yil-124708 #Hasel #LindeMaterialHandling #İstifMakinaları 02 Dec 2026 12:04:57",
+    "url": "https://x.com/turkiyeajansi/status/2128098090582507806",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Linde Material Handling - LinkedIn Linde Material Handling is one of the world's leading manufacturers of forklift trucks and warehouse equipment. In Europe, the company is the market leader with the Linde and Fenwick (France)...",
+    "url": "https://www.linkedin.com/company/linde-material-handling",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling | LinkedIn Linde Material Handling is one of the world's leading manufacturers of forklift trucks and warehouse equipment. In Europe, the company is the market leader with the Linde and Fenwick (France)...",
+    "url": "https://in.linkedin.com/company/linde-material-handling",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling MEA - LinkedIn Linde Material Handling is a full-service provider committed to bring customers’ complete material handling processes to the next level, by providing services and products along the whole...",
+    "url": "https://www.linkedin.com/company/lindematerialhandlingmea",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling Iberica, SA - LinkedIn Linde Material Handling Ibérica es la empresa más reconocida en el mercado ibérico del sector de la manutención, que ofrece soluciones integrales para la manipulación de mercancías.",
+    "url": "https://es.linkedin.com/company/linde-material-handling-iberica-sa",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Linde Material Handling | Aschaffenburg - FacebookLinde Material Handling Australia | Huntingwood NSW - FacebookLinde Material Handling Malaysia | Shah Alam - FacebookLinde Material Handling Asia Pacific | Singapore SingaporeLinde Material Handling UK Ltd - FacebookReliable operations start with... - Linde Material Handling ...Linde Material Handling Italia | Lainate - Facebook To support these op",
+    "url": "https://www.facebook.com/LindeMH/",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling Australia | Huntingwood NSW - FacebookLinde Material Handling Malaysia | Shah Alam - FacebookLinde Material Handling Asia Pacific | Singapore SingaporeLinde Material Handling UK Ltd - FacebookReliable operations start with... - Linde Material Handling ...Linde Material Handling Italia | Lainate - Facebook We're proud to have supported their material handling needs over the ",
+    "url": "https://www.facebook.com/LindeMHAU/",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling Malaysia | Shah Alam - FacebookLinde Material Handling Asia Pacific | Singapore SingaporeLinde Material Handling UK Ltd - FacebookReliable operations start with... - Linde Material Handling ...Linde Material Handling Italia | Lainate - Facebook Ready to take your material handling operations to the next level? Meet the Linde 1292 Electric Counterbalance Truck – an electric ",
+    "url": "https://www.facebook.com/lindemhmy/",
+    "pass": 3
+   },
+   {
+    "quote": "Linde Material Handling Asia Pacific | Singapore SingaporeLinde Material Handling UK Ltd - FacebookReliable operations start with... - Linde Material Handling ...Linde Material Handling Italia | Lainate - Facebook Sep 29, 2026 · Join Linde Material Handling Malaysia at ASEAN Ports & Logistics 2026 and discover how our heavy trucks are transforming port operations with greater efficiency, safety, a",
+    "url": "https://www.facebook.com/lmhsg/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.linde-mh.com/en/About-us/Company/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.linde-mh.com/media/Global-Content/04-About-Linde/Magazine/Grass/Grass-Elektric_Forklift_Truck-E35-Moving-Manufacturing-8763_16x9w320.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://lindejp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lindejp.com/linde-material-handling-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ground-solution.co.jp/plus_solution/59/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Linde_plc",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%AB%E3%83%A1%E3%83%83%E3%83%88",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lindejp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lindejp.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lindejp.com/linde-material-handling-%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jpn.bizdirlib.com/node/98764",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/fp-design/case-study/linde-material-handling-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/liganova/case-study/linde-material-handling-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.upcounsel.com/reseller-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/linde-mhcom",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/lin/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/63353-89",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/stocks/lin/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/turkiyeajansi/status/2128098090582507806",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/linde-material-handling",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/linde-material-handling",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/lindematerialhandlingmea",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/company/linde-material-handling-iberica-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LindeMH/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/LindeMHAU/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lindemhmy/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/lmhsg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/turkiyeajansi/status/2128098090582507806",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Linde Material Handling 日本 導入",
+   "results": [
+    "https://lindejp.com/",
+    "https://lindejp.com/linde-material-handling-について/",
+    "https://www.linde-mh.com/en/",
+    "https://www.ground-solution.co.jp/plus_solution/59/",
+    "https://suntex-circus.com/product/3092/",
+    "https://blog.gettransport.com/ja/news/sustainable-logistics-operations-2024/",
+    "https://www.mhi.com/jp/news/26120101.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Linde Material Handling 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://en.wikipedia.org/wiki/Linde_plc",
+    "https://ja.wikipedia.org/wiki/バルメット",
+    "https://en.wikipedia.org/wiki/Abdul_Latif_Jameel",
+    "https://lindejp.com/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.linde-mh.com/en/technical/Dealer-Finder.html",
+    "https://www.linde.com/global-locations"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Linde Material Handling Japan",
+   "results": [
+    "https://lindejp.com/",
+    "https://lindejp.com/linde-material-handling-について/",
+    "https://www.linde-mh.com/en/",
+    "https://jpn.bizdirlib.com/node/98764",
+    "https://www.cybo.com/JP-biz/linde-material-handling-japan-inc",
+    "https://www.info-clipper.com/en/company/japan/linde-material-handling-japan-inc.jpdbo0wco.html",
+    "https://www.linde-mh.com/en/technical/Location-Finder.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Linde Material Handling manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/fp-design/case-study/linde-material-handling-customer-case-study",
+    "https://www.linde-mh.com/media/Global-Content/04-About-Linde/Magazine/Fagerhult/Linde_Case_Study_Fagerhult_EN.pdf",
+    "https://www.casestudies.com/company/liganova/case-study/linde-material-handling-customer-case-study",
+    "https://www.linde-mh.com/en/Solutions/Intralogistics-Automation/User-cases-intralogistics/",
+    "https://www.linde-mh.us/insights/case-studies/",
+    "https://baseplan.com/linde-material-handling-case-study/",
+    "https://www.lindegroup.com/resources/case-studies/category/Manufacturing"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Linde Material Handling white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.sap.com/partners/partner-program",
+    "https://www.syntech.co.za/become-reseller/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Linde Material Handling founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/linde-mhcom",
+    "https://stockanalysis.com/stocks/lin/financials/",
+    "https://pitchbook.com/profiles/company/63353-89",
+    "https://stockanalysis.com/stocks/lin/revenue/",
+    "https://tracxn.com/d/companies/linde-material-handling/__DBnameBeXxu4YG-DaOAjzjvpEgmSpnK45tEsk67M13Q",
+    "https://www.crunchbase.com/organization/linde-material-handling-cc2b",
+    "https://www.linde.com/investors/financial-reports"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Linde Material Handling",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/brave_raven4464",
+    "https://note.com/winracingclub",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/kentabright",
+    "https://note.com/vueloo_blog/n/nce25cd9b5b61",
+    "https://note.com/careercompass_c/n/nafc4447d0807?hl=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Linde Material Handling",
+   "results": [
+    "https://x.com/turkiyeajansi/status/2128098090582507806",
+    "https://x.com/lindeplc",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/Frontieresmedia/status/2112260730405949728",
+    "https://x.com/JanMolski/status/2119081625644638449",
+    "https://x.com/Heimo_aus_Steyr/status/2110720496346316816",
+    "https://x.com/geenstijl/status/2110010535815102609"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Linde Material Handling",
+   "results": [
+    "https://www.linkedin.com/company/linde-material-handling",
+    "https://in.linkedin.com/company/linde-material-handling",
+    "https://www.linkedin.com/company/lindematerialhandlingmea",
+    "https://es.linkedin.com/company/linde-material-handling-iberica-sa",
+    "https://sg.linkedin.com/company/lindesingaporeforklift",
+    "https://my.linkedin.com/company/lindemalaysiaforklift",
+    "https://de.linkedin.com/in/ulrike-just-886568b9"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Linde Material Handling",
+   "results": [
+    "https://www.facebook.com/LindeMH/",
+    "https://www.facebook.com/LindeMHAU/",
+    "https://www.facebook.com/lindemhmy/",
+    "https://www.facebook.com/lmhsg/",
+    "https://www.facebook.com/Linde-Material-Handling-UK-Ltd-107239335057735/",
+    "https://www.facebook.com/LindeMH/posts/reliable-operations-start-with-an-available-fleet-️at-passion-froid-material-flo/1556254476536613/",
+    "https://www.facebook.com/LindeMHItalia/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Linde Material Handling note 社長",
+   "results": [
+    "https://www.linde.com/about-us/corporate-governance/board-of-directors/sanjiv-lamba",
+    "https://www.linde.com/about-us/leadership",
+    "https://www.linde-mh.com/en/About-us/",
+    "https://www.linde-mh.com/en/",
+    "https://www.linde-mh-emotion.com/en/Legal-Notes/Legal/",
+    "https://www.theofficialboard.com/org-chart/linde-material-handling",
+    "https://www.linde-mh.us/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Linde Material Handling X 投稿",
+   "results": [
+    "https://x.com/turkiyeajansi/status/2128098090582507806",
+    "https://www.linde-mh.com/en/",
+    "https://www.linde-mh.us/",
+    "https://www.instagram.com/linde_mh/",
+    "https://www.linkedin.com/company/linde-material-handling",
+    "https://www.linde-mh.com/en/Landingpage/X-models/",
+    "https://www.lindemh-cn.com/en/home-英文首页"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部30頁・検索12回）"
+ }
+}

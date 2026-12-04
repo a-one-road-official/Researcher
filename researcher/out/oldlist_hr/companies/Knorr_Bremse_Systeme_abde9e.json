@@ -1,0 +1,411 @@
+{
+ "name": "Knorr-Bremse Systeme",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T17:22:10.853785+00:00",
+ "official_url": "https://theorg.com/org/knorr-bremse",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "This security check helps us protect theorg.com from automated traffic. It will only take a moment.",
+    "url": "https://theorg.com/org/knorr-bremse",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Knorr-Bremse Systeme für Nutzfahrzeuge GmbH | LinkedIn Knorr-Bremse is a leading player in electronic brake controls, driver assistance systems and air supply systems, thus making an important contribution to road safety.",
+    "url": "https://www.linkedin.com/company/knorr-bremse-systeme-für-nutzfahrzeuge-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Knorr-Bremse | LinkedIn Knorr-Bremse ist Weltmarkt- und Technologieführer für Bremssysteme und führender Anbieter weiterer innovativer Lösungen für die Bahn- und Nutzfahrzeugindustrie.",
+    "url": "https://de.linkedin.com/company/knorr-bremse",
+    "pass": 3
+   },
+   {
+    "quote": "Knorr-Bremse Rail | LinkedIn Als Weltmarktführer für Bremssysteme und andere Systeme für Schienenfahrzeuge ist die Division Rail Vehicle Systems (RVS) von Knorr-Bremse der weltweite Treiber der Revolution im...",
+    "url": "https://de.linkedin.com/company/knorr-bremse-rail-vehicle-systems",
+    "pass": 3
+   },
+   {
+    "quote": "Knorr-Bremse Systeme fur Schienenfahrzeuge GmbH | LinkedIn Knorr-Bremse Systeme fur Schienenfahrzeuge GmbH | 351 followers on LinkedIn. Knorr-Bremse Systeme fur Schienenfahrzeuge GmbH is a machinery company based out of MOOSACHER STRAßE 80,...",
+    "url": "https://www.linkedin.com/company/knorr-bremse-systeme-fur-schienenfahrzeuge-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Knorr-Bremse Systems for Commercial Vehicles Ltd (UK)Knorr-Bremse TruckServices Eastern Europe - FacebookKnorr-Bremse South East Asia - FacebookKnorr-Bremse Systeme für Schienenfahrzeuge GmbH - FacebookKnorr-Bremse Rail Budapest - FacebookKnorr-Bremse Mödling - FacebookKnorr-Bremse South Africa - Facebook Dec 21, 2023 · Our team will be there to meet you covering the full Knorr-Bremse Systems for ",
+    "url": "https://www.facebook.com/KnorrBremseUK/",
+    "pass": 3
+   },
+   {
+    "quote": "Knorr-Bremse TruckServices Eastern Europe - FacebookKnorr-Bremse South East Asia - FacebookKnorr-Bremse Systeme für Schienenfahrzeuge GmbH - FacebookKnorr-Bremse Rail Budapest - FacebookKnorr-Bremse Mödling - FacebookKnorr-Bremse South Africa - Facebook Oct 21, 2026 · We’re here to help! 📞 With the Knorr-Bremse TruckServices technical hotline, you can contact skilled experts directly, who provide ",
+    "url": "https://www.facebook.com/knorrbremseCEE/",
+    "pass": 3
+   },
+   {
+    "quote": "Knorr-Bremse South East Asia - FacebookKnorr-Bremse Systeme für Schienenfahrzeuge GmbH - FacebookKnorr-Bremse Rail Budapest - FacebookKnorr-Bremse Mödling - FacebookKnorr-Bremse South Africa - Facebook Knorr-Bremse South East Asia. 823 followers · 9 talking about this. World’s leading manufacturer of braking and control systems for commercial vehicles... Jun 1, 2018 · Knorr-Bremse Systeme für Schi",
+    "url": "https://www.facebook.com/AirBrakeSystem/",
+    "pass": 3
+   },
+   {
+    "quote": "Knorr-Bremse Systeme für Schienenfahrzeuge GmbH - Facebook Jun 1, 2018 · Knorr-Bremse Systeme für Schienenfahrzeuge GmbH Automotive, Aircraft & Boat · Unofficial Page",
+    "url": "https://www.facebook.com/Knorr-Bremse-Systeme-für-Schienenfahrzeuge-GmbH-448195428876826/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://theorg.com/org/knorr-bremse",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%AB_(%E4%BC%9A%E7%A4%BE)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.koaglobal.com/corporate/offices/distributors1",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%8E%E3%83%BC%E3%83%AB%E3%83%96%E3%83%AC%E3%83%A0%E3%82%BC",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rail.knorr-bremse.com/en/jp/about-us/knorr-bremse-in-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.knorr-bremse.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://truck.knorr-bremse.com/ja/jp/about-us/knorr-bremse-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://severalnines.com/case-studies/knorr-bremse-case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vector.com/en/industries/automotive/magazine/case-study-knorr-bremse/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.synera.ai/focused-case-study/knorr-bremse-ai-improves-product-quality",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.remanufacturing.eu/studies/89f63fb13fb7757579be.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://brothermobilesolutions.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://insighto.ai/blog/white-label-reseller-programs/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/knorr-bremse",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/knorr-bremse-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tracxn.com/d/companies/knorrbremse/__WHi4JaB8f_Cr_M7lNckH4su37__pxd2e7NLXUGVj4Ao",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/knorr-brake-company-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/knorr-bremse-systeme-für-nutzfahrzeuge-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/knorr-bremse",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/knorr-bremse-rail-vehicle-systems",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/knorr-bremse-systeme-fur-schienenfahrzeuge-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/KnorrBremseUK/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/knorrbremseCEE/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/AirBrakeSystem/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Knorr-Bremse-Systeme-für-Schienenfahrzeuge-GmbH-448195428876826/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Knorr-Bremse Systeme 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Knorr-Bremse Systeme 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/クロール_(会社)",
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://www.koaglobal.com/corporate/offices/distributors1",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Knorr-Bremse Systeme Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/クノールブレムゼ",
+    "https://rail.knorr-bremse.com/en/jp/about-us/knorr-bremse-in-japan/",
+    "https://www.knorr-bremse.com/en/",
+    "https://truck.knorr-bremse.com/ja/jp/about-us/knorr-bremse-japan/",
+    "https://truck.knorr-bremse.com/en/jp/about-us/knorr-bremse-japan/",
+    "https://rail.knorr-bremse.com/ja/jp/about-us/knorr-bremse-in-japan/",
+    "https://apac-cvs.knorr-bremse.com/JP/en_GB/JPY/JP"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Knorr-Bremse Systeme manufacturing customer case study",
+   "results": [
+    "https://severalnines.com/case-studies/knorr-bremse-case-study/",
+    "https://www.vector.com/en/industries/automotive/magazine/case-study-knorr-bremse/",
+    "https://www.synera.ai/focused-case-study/knorr-bremse-ai-improves-product-quality",
+    "https://www.remanufacturing.eu/studies/89f63fb13fb7757579be.pdf",
+    "https://www.scribd.com/document/829491772/Case-study-Rail-Vehicle-Systems-Factory-EN",
+    "https://dam.nttdata.com/api/public/content/2594929067e340aca273610a24f14676?v=e7957495",
+    "https://www.casestudies.com/company/suse/case-study/knorr-bremse-ag-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Knorr-Bremse Systeme white label OR reseller OR partner program",
+   "results": [
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://brothermobilesolutions.com/partners/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.greatpartners.net/reseller-channel/",
+    "https://broan-nutone.com/en-us/authorized-reseller-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Knorr-Bremse Systeme founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/knorr-bremse",
+    "https://prospeo.io/c/knorr-bremse-revenue",
+    "https://tracxn.com/d/companies/knorrbremse/__WHi4JaB8f_Cr_M7lNckH4su37__pxd2e7NLXUGVj4Ao",
+    "https://prospeo.io/c/knorr-brake-company-revenue",
+    "https://www.thecompanycheck.com/company/b/knorrbremse/gfvnzicom0oq7gu81",
+    "https://www.ir.knorr-bremse.com/en/company-information",
+    "https://ir.knorr-bremse.com/en/financial-publications-presentations"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Knorr-Bremse Systeme",
+   "results": [
+    "https://note.com/tag/ブランド・ニュー・デイ",
+    "https://note.com/mori__kei/n/ndda91668ac67?hl=en",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/smjm_novel_lab/n/n176e2a600903",
+    "https://note.com/thomasnano/n/nf976333576bb",
+    "https://note.com/nikkyo/n/n72fbc5c51f5e",
+    "https://note.com/draft_candidate/n/nba693f2e6e5a"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Knorr-Bremse Systeme",
+   "results": [
+    "https://x.com/KnorrBremseAG",
+    "https://x.com/JanMrosik/status/1380534662611763200",
+    "https://x.com/UpdatesChennai/status/2117851141283496241",
+    "https://x.com/knorr",
+    "https://x.com/richardward2012/reposts",
+    "https://x.com/UpdatesChennai/status/2022009460286468373",
+    "https://x.com/Bendix_CVS"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Knorr-Bremse Systeme",
+   "results": [
+    "https://www.linkedin.com/company/knorr-bremse-systeme-für-nutzfahrzeuge-gmbh",
+    "https://de.linkedin.com/company/knorr-bremse",
+    "https://de.linkedin.com/company/knorr-bremse-rail-vehicle-systems",
+    "https://www.linkedin.com/company/knorr-bremse-systeme-fur-schienenfahrzeuge-gmbh",
+    "https://it.linkedin.com/company/knorr-bremse-rail-systems-italia",
+    "https://uk.linkedin.com/company/knorr-bremse-systems-for-commercial-vehicles-ltd-bristol",
+    "https://in.linkedin.com/company/knorr-bremse-commercial-vehicle-systems-pune"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Knorr-Bremse Systeme",
+   "results": [
+    "https://www.facebook.com/KnorrBremseUK/",
+    "https://www.facebook.com/knorrbremseCEE/",
+    "https://www.facebook.com/AirBrakeSystem/",
+    "https://www.facebook.com/Knorr-Bremse-Systeme-für-Schienenfahrzeuge-GmbH-448195428876826/",
+    "https://www.facebook.com/knorrbremserailsystems/",
+    "https://www.facebook.com/KnorrBremseMoedling/",
+    "https://www.facebook.com/KnorrBremseSA/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Knorr-Bremse Systeme note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/クノールブレムゼ",
+    "https://www.knorr-bremse.com/en/company/management/",
+    "https://www.knorr-bremse.com/en/",
+    "https://ir.knorr-bremse.com/en/financial-publications-presentations",
+    "https://digitalmag.theceomagazine.com/eric-bi/",
+    "https://truck.knorr-bremse.com/ja/jp/about-us/knorr-bremse-japan/",
+    "https://rail.knorr-bremse.com/en/de/about-us/worldwide-management/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Knorr-Bremse Systeme X 投稿",
+   "results": [
+    "https://ja.wikipedia.org/wiki/クノールブレムゼ",
+    "https://x.com/KnorrBremseAG",
+    "https://truckservices.knorr-bremse.com/en/de/fleets/technical-documentation/",
+    "https://www.knorr-bremse.com/en/",
+    "https://newsroom.knorr-bremse.com/en/successful-launch-knorr-bremse-rolls-out-latest-generation-of-itebs-x-electronic-trailer-braking-system/",
+    "https://rail.knorr-bremse.com/en/de/",
+    "https://eservicemanuals-truckservices.knorr-bremse.com/video/iTEBS-X/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

@@ -1,0 +1,1137 @@
+{
+ "name": "Schunk",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T18:04:59.873250+00:00",
+ "official_url": "https://schunk.com/us/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Change the country selection to see information on the products, services and contact persons that are relevant for your location.",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "Simple, reliable, and precise changing. Over and over and over again.",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "The new Robot PLUS portfolio offers future-proof end-of-arm solutions for your automation, from a single source.",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "The world of SCHUNK products",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "High quality and reliability for your production",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "High dynamics and productivity for your application",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "\"Only the hand makes Physical AI productive\"",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering, motion, and sensor systems for productive automation",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "Engineering and automation from one source: SCHUNK will showcase new linear direct axes from the SLD family – the SLD Mini and SLD Midi – at the SPS 2026 in Nuremberg. Through the combination of gripping technology, sensor systems, and engineering, we create productive automation solutions – ranging from individual linear axes to integrated applications.",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "Here you will find the latest press releases about SCHUNK.",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "Do you appreciate great teamwork and want to drive the technologies of tomorrow forward with us? Then discover our job offers now.",
+    "url": "https://schunk.com/us/en",
+    "pass": 1
+   },
+   {
+    "quote": "Data-protection Guidelines",
+    "url": "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "pass": 3
+   },
+   {
+    "quote": "Product Marketing Manager",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Setup time reduced by 10 minutes per setup process",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Companies that combine mechanical engineering and materials technology under one roof know the problem: assembly processes, batch manufacturing and continuous manufacturing each follow their own rules. At Schunk, many of these processes ran on paper and depended heavily on the knowledge of individual employees.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "For management, this raised a strategic question. \"We are known in the market for consistently high quality, and we must ensure that Schunk delivers the same consistent quality everywhere in the world,\" says Dr. Alireza Tavakoli, Managing Director Digital Industries at the Schunk Group. With 64 sites in 26 countries, it is hard to keep this promise with paper and tacit knowledge.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "The rollout deliberately started small: in two business units and plants, with multipliers who were keen to implement the first use cases. Dr. Tavakoli sums up the core of this approach: \"Operations1 was a good quick win for us. On the one hand, we had a solution with which we could quickly show good, tangible results, and at the same time we could embed it in our entire IT architecture.\"",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "At the Heuchelheim site, this is what it looks like in practice:",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Maintenance of the gas and compressed air supply",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Daily inspections now run as digital checklists in Operations1. QR codes on the systems lead directly to the correct list, so there is no more searching for documents. If a fault is found, employees then initiate repair and spare parts procurement.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "\"The report is started, the report is completed, it is labeled correctly right away with the appropriate number, and simply filed.\" Anyone who needs access receives a link or a PDF. Because all reports are stored centrally and can be found through filters and search, Schunk can provide full transparency at any time, including to authorities such as the Regierungspräsidium.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Every setup follows a digital step-by-step guide with photos and videos. \"You open your Operations1, click on it, start the report and can tick off everything you've done step by step.\" If problems arise, the team adds images or videos to the instructions afterward so that everyone benefits.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "In the metal center, the weekly TPM plan first shows employees which machine they are standing in front of. Conditional steps adapt the plan: if the press ran this week, additional checkpoints appear; if it stood still, some of them are skipped. Oil levels, screw connections and pressures are checked with sample images, and the target condition is immediately visible.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Across the roughly 350 reports that central maintenance in Heuchelheim produces each month, each report saves about 5 minutes through less documentation effort and faster provision of work materials. The trend is rising.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "10 minutes shorter setup time per setup process:",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Standardized digital setup instructions on mobile devices shorten walking distances and make setups process-reliable. Schunk confirmed this in its own setup analysis with a workshop.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "In day-to-day work, the biggest change is independence. Training for setup itself does not get shorter; new employees are still supported for one to two weeks. However, the many new documents make onboarding better in terms of content, and afterward new colleagues work through orders more independently, with far fewer questions for experienced colleagues.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Last chance! 50% off Falcon Go, Pro, or Enterprise ends Monday.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "International High-Tech Company Protects IT Infrastructure with Cloud-Native CrowdStrike Security",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Securing corporate IT and protecting intellectual property",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "The CrowdStrike Falcon platform and the CrowdStrike® Falcon OverWatch™ managed threat hunting team provide Schunk with a comprehensive IT security solution that enables more visibility and transparency, offers reliable protection against modern threats and protects the company's intellectual property.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Increased transparency enables overview of systems and software and reveals previously unknown vulnerabilities",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "The Schunk Group is an international technology company with 60 companies and over 9,000 employees in 29 countries. Schunk is a leading supplier of products made of high-tech materials, such as carbon, technical ceramics and sintered metal, as well as machines and systems that range from environmental simulation to air conditioning technology and ultrasonic welding to optical machines.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Faced with such modern and ever-increasing security challenges, and having realized that its legacy, signature-based cybersecurity product was no longer able to provide the necessary level of protection, Schunk chose a next-generation security solution built on the advanced, cloud-native CrowdStrike Falcon® platform.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "The CrowdStrike solution quickly showed its value. Thanks to the greatly increased visibility into Schunk's system infrastructure, Maxeiner's team was able to detect things in the network that had remained hidden from the previous product. While these discoveries caused extra work for the team, the potential attack surface was significantly reduced thanks to the vulnerabilities that were fixed.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk Relies on Cloud-Native CrowdStrike Security to Protect Its Networks",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "To be truly effective in protecting against known and unknown threats, Schunk knew it could not rely on technology alone. The company therefore enlisted CrowdStrike’s Falcon OverWatch™ managed threat hunting team, whose expertise is available to Schunk around the clock and ensures that the company is well-equipped against potential attacks of all kinds.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "WH Smith Deploys a Global Proactive Defense with CrowdStrike",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "G.James Strengthens Identity Security and Protects Business Continuity with CrowdStrike",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk 2026 Company Profile: Valuation, Funding & Investors | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Developer and manufacturer of gripping systems and clamping technology products intended for industrial automation and machining applications. The company provides gripping, clamping, and automation products along with maintenance, repair, and training services, enabling industrial customers to improve operational efficiency and product application performance.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Privately Held (backing)",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Want to dig into this profile?",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Developer and manufacturer of gripping systems and clamping technology products intended for industrial automation and m",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Private Equity-Backed",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "PitchBook’s non-financial metrics help you gauge a company’s traction and growth using web presence and social reach.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Secondary Transaction - Private",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Other Commercial Products",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Winkler Präzisionswerkzeuge",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk’s primary industry is Machinery (B2B).",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Is Schunk a private or public company?",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk is a Private company.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Learn more about PitchBook’s research process and data sources.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Source: PitchBook data plus approved external public sources.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNK, D.H and ZIMMERMAN, B.J (1998) Self-Regulated Learning-From Teaching to Self-Reflective Practice-. The Guilford Press",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "シュンク・ジャパン株式会社 | 産業用ロボットハンド、工作機械用ツールホルダー、グリッピング、クランピングメーカー、ロボットハンド、グリッパー、ロボット",
+    "url": "https://schunkjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "DMG森精機株式会社様より「DMG MORI Partner Award 2025 – イノベーション賞」を受賞",
+    "url": "https://schunkjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "2021 シュンク・ジャパン株式会社",
+    "url": "https://schunkjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Schunkの取扱代理店一覧【9社・代理店側の掲載】｜ディスティマップ",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "各代理店が自社サイトで「取り扱っている」と掲載している",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "もので、出典はすべて代理店側のページです",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー公式の代理店一覧では確認できていません",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "各代理店が自社サイトで掲げている取扱い情報を、根拠URLつきで載せています",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "代理店掲載1 ↗",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "代理店掲載2 ↗",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "メーカー公式サイトの代理店一覧では確認できていません",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "代理店各社が自社サイトで取扱いを掲げている9社を掲載しています",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "主な代理店: RYODEN、中西電機工業、日本テクノコントロールス",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "正規代理店はメーカーが公式に認定した販売網です",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "「メーカー公式」はメーカー自身の代理店一覧で確認できたもの、「代理店掲載」は代理店が自社サイトで取扱いを掲げているもので、メーカー側では確認できていません",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Schunkの一次代理店・特約店はどこですか？",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "一次代理店（特約店・正規販売店とも呼ばれます）は、メーカーと直接契約して取り扱う販売会社です",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "緑の「メーカー公式」はメーカー自身の代理店一覧で確認できたもので、その多くが一次代理店にあたります",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "琥珀色の「代理店掲載」は代理店が自社サイトで取扱いを掲げているもので、契約の有無までは確認できていません",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "シュンク・カーボン・テクノロジー・ジャパン株式会社",
+    "url": "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "pass": 3
+   },
+   {
+    "quote": "シュンク・カーボン・テクノロジー・ジャパン株式会社について",
+    "url": "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "pass": 3
+   },
+   {
+    "quote": "当社はシュンク・グループの日本法人として2012年に創立しました",
+    "url": "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "pass": 3
+   },
+   {
+    "quote": "日本では7つの事業を展開しています",
+    "url": "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "pass": 3
+   },
+   {
+    "quote": "シュンク・カーボン・テクノロジー・ジャパン株式会社の専門家および担当者",
+    "url": "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SCHUNK – ツールホールディング、ワークホールディング、グリッピング... — SCHUNKは、自社のツールホルダー製造において、その効果を実証しています。 4つのセルがレーザーマーキング、注油、梱包を自動化し、製造工程における手作業のボトルネックを解消しています。",
+    "url": "https://schunk.com/jp/ja",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNKニュース 現在のニュース一覧｜SCHUNK — SCHUNKは、Bosch Robotics社との新たな共同開発における提携を開始します。 共通の目標は、さまざまなヒューマノイドロボットシステムに組み込むことができる、産業用グレードのヒューマノイドロボットハンドを開発することです。",
+    "url": "https://schunk.com/jp/ja/zui-xinnyusu/nyusu",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNKロボットハンド| SKソリューション — SCHUNK電動グリッパー＋自動フィンガーチェンジャーを採用メリット コンパクトな筐体設計でありながら、ロングストローク且つ高把持力 (EGU/EZU)、SoftGrip機能による脆いワーク把持 (EGK)",
+    "url": "https://www.sk-solution.co.jp/service/robotics/peripheral_device/schunk-2",
+    "pass": 3
+   },
+   {
+    "quote": "シュンク・ジャパン株式会社 | 産業用ロボットハンド、工作機械用ツー... — 工作機械の自動化 工作機械を自働化するSCHUNKの技術をご紹介します",
+    "url": "https://schunkjapan.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "マシンテンディング - それぞれのプロセスに適した工作機械の自動化の... — SCHUNKのMTBダブルグリッパーを使用することで、搬送時間が最大50％速くなり、稼働率が向上します。 またフィンガークイックチェンジシステムBSWS-Rにより、ワークごとにフィンガーを自動交換することで、さらに製造速度を向上させることができます。",
+    "url": "https://schunkjapan.jp/machinetending/",
+    "pass": 3
+   },
+   {
+    "quote": "Schunkの取扱代理店一覧【9社・代理店側の掲載】｜ディスティマップ — SCHUNKはツールホルダ・ワークホルディングと把持技術・自動化技術を手掛けるドイツのメーカー。取扱代理店9社を代理店各社が公開する取扱メーカー情報に基づき掲載。主な代理店: RYODEN、中西電機工業、日本テクノコントロールス。根拠URLつきの代理店データベース。",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk - Customer Case Study — SCHUNK (Machinery Manufacturing) partnered with Nimlok (Advertising Services) to solve key challenges. \"Schunk - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/nimlok/case-study/schunk-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Story | Schunk - operations1.com — Nov 1, 2026 · In 2022, the company collected digital production use cases across the group. What one business unit called a \"worker guidance system,\" another called an \"assistance system.\" These use cases were clustered, and the team then examined which software solutions could cover them.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How SCHUNK Uses Software & Services — Explore case studies featuring SCHUNK as the customer — learn how vendors and partners helped SCHUNK solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk Group Customer Story | CrowdStrike — Schunk is a leading supplier of products made of high-tech materials, such as carbon, technical ceramics and sintered metal, as well as machines and systems that range from environmental simulation to air conditioning technology and ultrasonic welding to optical machines.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Schunk India Optimizes Expense Reporting with Happay — Nov 28, 2025 · SCHUNK commenced its operations in India in 2001. Being a long-time champion of lean processes, everything at the organization was subject to continuous improvements.",
+    "url": "https://happay.com/blog/case-study-schunk/",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk SE & Co. KG - Wikipedia — The company, with more than 3,500 employees, is currently managed by siblings Henrik A. Schunk and Kristina I. Schunk, representing the third generation of family leadership.",
+    "url": "https://en.wikipedia.org/wiki/Schunk_SE_&_Co._KG",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk Group - Wikipedia — After the death of Ludwig Schunk in 1947, the estate of the founder, who had not had any children, passed to the \"Providential Fund\" of Schunk+Ebe oHG. In 1948 and 1949 a construction program was set up to expand the operation from 500 to 1200 employees.",
+    "url": "https://en.wikipedia.org/wiki/Schunk_Group",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk 2026 Company Profile: Valuation, Funding & Investors ... — Jul 24, 2026 · Information on valuation, funding, cap tables, investors, and executives for Schunk. Use the PitchBook Platform to explore the full profile.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNK – Growth Analysis & Alternative Companies – 2026 — SCHUNK’s team and funding include estimated revenue of $949.4M, team of around 1900+ employees, based in Morrisville, helping drive core operations.",
+    "url": "https://compworth.com/company/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk Usa Revenue, Funding & Valuation - prospeo.io — SCHUNK, the family-owned company, is a worldwide leader for equipping modern manufacturing and robot systems. More than 3,500 employees in 9 plants and 34 directly owned subsidiaries ensure an extensive market presence.",
+    "url": "https://prospeo.io/c/schunk-usa-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "KVC Industrial Supplies Sdn. Bhd.",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "GET /api/manufacturers?q=Schunk",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "search_distributors_by_manufacturer(",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "manufacturer=\"Schunk\"",
+    "url": "https://distymap.com/manufacturers/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Mechanical & Plant Engineering",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk Group, technology group (mechanical and plant engineering as well as materials technology)",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Paperless manufacturing with digital checklists in maintenance, setup and TPM",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Companies that combine mechanical engineering and materials technology under one roof know the problem: assembly processes, batch manufacturing and continuous manufacturing each follow their own rules. At Schunk, many of these processes ran on paper and depended heavily on the knowledge of individual employees.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "The rollout deliberately started small: in two business units and plants, with multipliers who were keen to implement the first use cases. Dr. Tavakoli sums up the core of this approach: \"Operations1 was a good quick win for us. On the one hand, we had a solution with which we could quickly show good, tangible results, and at the same time we could embed it in our entire IT architecture.\"",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Setup in manufacturing",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Developer and manufacturer of gripping systems and clamping technology products intended for industrial automation and machining applications. The company provides gripping, clamping, and automation products along with maintenance, repair, and training services, enabling industrial customers to improve operational efficiency and product application performance.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Developer and manufacturer of gripping systems and clamping technology products intended for industrial automation and m",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Supplies and Parts",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "From launch in two business units to use across multiple business units and sites, driven by demand from employees themselves",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Companies that combine mechanical engineering and materials technology under one roof know the problem: assembly processes, batch manufacturing and continuous manufacturing each follow their own rules. At Schunk, many of these processes ran on paper and depended heavily on the knowledge of individual employees.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Daily inspections now run as digital checklists in Operations1. QR codes on the systems lead directly to the correct list, so there is no more searching for documents. If a fault is found, employees then initiate repair and spare parts procurement.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "In the metal center, the weekly TPM plan first shows employees which machine they are standing in front of. Conditional steps adapt the plan: if the press ran this week, additional checkpoints appear; if it stood still, some of them are skipped. Oil levels, screw connections and pressures are checked with sample images, and the target condition is immediately visible.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "The numbers only explain part of the success, though. The decisive effect showed in the demand from within the organization. \"What really strengthened my decision to use Operations1 is that people came to me and asked, 'Could we do that too?'\" says Gerhard Wulz, VP Operations, BU Industry. \"Until then, we wanted this to happen. Now the employees are coming to us.\"",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "In day-to-day work, the biggest change is independence. Training for setup itself does not get shorter; new employees are still supported for one to two weeks. However, the many new documents make onboarding better in terms of content, and afterward new colleagues work through orders more independently, with far fewer questions for experienced colleagues.",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "And the original goal of consistent quality at all sites is within reach: \"Transferring this know-how is relatively easy with Operations1, because it is a visual language. It guides employees, and that enables us to deliver the same quality worldwide.\"",
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "The Schunk Group is an international technology company with 60 companies and over 9,000 employees in 29 countries. Schunk is a leading supplier of products made of high-tech materials, such as carbon, technical ceramics and sintered metal, as well as machines and systems that range from environmental simulation to air conditioning technology and ultrasonic welding to optical machines.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "To be truly effective in protecting against known and unknown threats, Schunk knew it could not rely on technology alone. The company therefore enlisted CrowdStrike’s Falcon OverWatch™ managed threat hunting team, whose expertise is available to Schunk around the clock and ensures that the company is well-equipped against potential attacks of all kinds.",
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "pass": 3
+   },
+   {
+    "quote": "Investments & Acquisitions (6)",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "You’re viewing 5 of 6 investments and acquisitions. Get the full list »",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk has 3,700 total employees.",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "What is Schunk’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Schunk is",
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "シュンクは、1945年にドイツで設立された、ツールホルダー、ワークク... Apr 21, 2025 · SCHUNK – Competence leader for toolholding and workholding, gripping technology and automation technology schunk.com シュンクは、1945年にドイツで設立された、ツールホルダー、ワーククランプ、グリッピング技術、オートメーション技術の分野で世界をリードする企業です。",
+    "url": "https://note.com/vueloo_blog/n/na359be322d6e",
+    "pass": 3
+   },
+   {
+    "quote": "自己調整学習と教科書活用｜わい Dec 30, 2025 · 参考文献 SCHUNK, D.H and ZIMMERMAN, B.J (1998) Self-Regulated Learning-From Teaching to Self-Reflective Practice-. The Guilford Press 木村明憲（2023）『自己調整学習 主体的な学習者を育む方法と実践』明示図書出版社",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "「自己調整学習（Self-Regulated Learning）」というキーワードがずいぶん聞かれるようになりました。",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   },
+   {
+    "quote": "教育課程部会でも「自己調整学習」への言及があり、今後ますます",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   },
+   {
+    "quote": "『何を学ぶか』以上に『どう学ぶか』という自律的なスキル",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   },
+   {
+    "quote": "が、一人ひとりに求められる状況になっていきます。",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   },
+   {
+    "quote": "変化の激しい時代において、自分自身が目標を立て（",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   },
+   {
+    "quote": "この自己調整のサイクルを回せる「自立した学習者」の育成を、授業においても重視していきたい…ということは随分前から言われてきていることでもあります。",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   },
+   {
+    "quote": "本記事では、学習理論である「自己調整学習」を、明日からの授業で実践可能な「理科の三読法」というフレームワークに落とし込んで考察してみます。",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   },
+   {
+    "quote": "1. 自己調整学習（Self-Regulated Learning）",
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "SCHUNK USA (@SCHUNKInc) / Posts / X Visit the SCHUNK booth at the PNAA virtual event today through Thursday and allow us to guide you through your options for improving efficiency in the aerospace supply chain.",
+    "url": "https://x.com/SCHUNKInc",
+    "pass": 3
+   },
+   {
+    "quote": "Evan Schunk (@eschunk8) / X Back in 2020-2022, the true golden era of small caps, the Schunk bros @eschunk8 @chris_sunk shorted every gapper up 50% with a $4 stop regardless of price. They used pen and paper for tracking and not excel.",
+    "url": "https://x.com/eschunk8",
+    "pass": 3
+   },
+   {
+    "quote": "Evan Schunk on X: \" The Golden Age. It will be missed!\" / X Back in 2020-2022, the true golden era of small caps, the Schunk bros @eschunk8 @chris_sunk shorted every gapper up 50% with a $4 stop regardless of price. They used pen and paper for tracking and not excel.",
+    "url": "https://x.com/eschunk8/status/2123059731506065814",
+    "pass": 3
+   },
+   {
+    "quote": "schunk bernard (@BernardSchunk) / X 0 followers · 0 following. Joined Dec 2018. See the latest conversations with @BernardSchunk",
+    "url": "https://x.com/BernardSchunk",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNK USA (@SCHUNKInc) / Posts / X May 19, 2010 · Join Ronald Ruberti, Sales Support Engineer with SCHUNK, as he explores #motioncontrol challenges for servo grippers and how to address them at at MCMA Techcon.",
+    "url": "https://x.com/SCHUNKInc",
+    "pass": 3
+   },
+   {
+    "quote": "M S@町の装置屋さん on X: \"SCHUNKさん 初めて使います。 機能いっぱ... Oct 1, 2026 · SCHUNKさん 初めて使います。 機能いっぱい。 高そう… #SCHUNK",
+    "url": "https://x.com/miyasaka_sekkei/status/2105451481885442247",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SCHUNK - Hand in hand for tomorrow | LinkedIn SCHUNK is a global technology pioneer in toolholding and workholding, gripping and automation, and, with its comprehensive portfolio of components, engineering expertise, and machinery, ensures...",
+    "url": "https://www.linkedin.com/company/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk Group - LinkedIn Thanks to its outstanding engineering competence in materials engineering and mechanical engineering, Schunk is a technology leader and pioneering development partner in numerous industries.",
+    "url": "https://www.linkedin.com/company/schunk-group",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNK - Hand in hand for tomorrow | LinkedIn SCHUNK is a global technology pioneer in toolholding and workholding, gripping and automation, and, with its comprehensive portfolio of components, engineering expertise, and machinery, ensures...",
+    "url": "https://de.linkedin.com/company/schunk",
+    "pass": 3
+   },
+   {
+    "quote": "SCHUNK Brasil | LinkedIn Com um portfólio abrangente de componentes, expertise em engenharia e soluções industriais, a SCHUNK garante segurança de produtividade para seus clientes e parceiros na indústria.",
+    "url": "https://br.linkedin.com/company/schunkbr",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Schunk USA | Morrisville NC - FacebookAlexander Schunk Profiles - FacebookSchunk SE & Co. KG | Lauffen - FacebookSchunk 2.0 - Heizung, Klima, Lüftung, Sanitär | NeuwiedChris Schunk - FacebookSchunk Group | Heuchelheim - FacebookSchunk Carbon Technology Co., Ltd. Thailand - Facebook Nov 11, 2026 · The SCHUNK SLD linear actuator is built for speed, accuracy, and precision, with speeds up to 5 m/s in",
+    "url": "https://www.facebook.com/schunk.usa/",
+    "pass": 3
+   },
+   {
+    "quote": "Alexander Schunk Profiles - Facebook View the profiles of people named Alexander Schunk. Join Facebook to connect with Alexander Schunk and others you may know. Facebook gives people the...",
+    "url": "https://www.facebook.com/public/Alexander+Schunk/",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk SE & Co. KG | Lauffen - FacebookSchunk 2.0 - Heizung, Klima, Lüftung, Sanitär | NeuwiedChris Schunk - FacebookSchunk Group | Heuchelheim - FacebookSchunk Carbon Technology Co., Ltd. Thailand - Facebook Nov 13, 2026 · Unsere SCHUNK Engineering Lösung setzt auf mehrere Greifeinheiten entlang einer Traverse. Dadurch wird die Last verteilt, statt einzelne Punkte zu belasten – für kontrolliertes",
+    "url": "https://www.facebook.com/SCHUNK.HQ/",
+    "pass": 3
+   },
+   {
+    "quote": "Schunk 2.0 - Heizung, Klima, Lüftung, Sanitär | Neuwied Schunk 2.0 - Heizung, Klima, Lüftung, Sanitär, Neuwied. 1,807 likes. 🚀 Willkommen bei Schunk 2.0 GmbH",
+    "url": "https://www.facebook.com/100063643507708/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://schunk.com/us/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.sk-solution.co.jp/service/robotics/peripheral_device/schunk-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://schunkjapan.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/3470/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4333",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://distymap.com/manufacturers/schunk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/nimlok/case-study/schunk-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://operations1.com/en/customer-stories/schunk",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/schunk",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schunk_SE_&_Co._KG",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Schunk_Group",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/107517-43",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/schunk",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/vueloo_blog/n/na359be322d6e",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SCHUNKInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eschunk8",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/eschunk8/status/2123059731506065814",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BernardSchunk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/schunk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/schunk-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/schunk",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/schunkbr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schunk.usa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Alexander+Schunk/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SCHUNK.HQ/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100063643507708/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SCHUNKInc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/miyasaka_sekkei/status/2105451481885442247",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Schunk 日本 導入",
+   "results": [
+    "https://schunk.com/jp/ja",
+    "https://schunk.com/jp/ja/zui-xinnyusu/nyusu",
+    "https://www.sk-solution.co.jp/service/robotics/peripheral_device/schunk-2",
+    "https://schunkjapan.jp/",
+    "https://schunkjapan.jp/machinetending/",
+    "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "https://metoree.com/companies/3470/distributors/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schunk 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/3470/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=4333",
+    "https://distymap.com/manufacturers/schunk",
+    "https://www.schunk-group.com/locations-sites/ja/sct-jp",
+    "https://schunkjapan.jp/",
+    "https://schunkjapan.jp/company/",
+    "https://www.jmtia.gr.jp/directory/modules/member/category.php?categoryID=80&easiestml_lang=ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schunk Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Schunk manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/nimlok/case-study/schunk-customer-case-study",
+    "https://operations1.com/en/customer-stories/schunk",
+    "https://www.casestudies.com/customer/schunk",
+    "https://www.crowdstrike.com/en-us/resources/customer-stories/schunk-group/",
+    "https://happay.com/blog/case-study-schunk/",
+    "https://www.vericut.com/hubfs/Schunk-User+Story-1.pdf",
+    "https://www.crowdstrike.com/wp-content/uploads/2023/01/crowdstrike-schunk-case-study.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schunk white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://upcloud.com/partner-program/",
+    "https://partner.vw.com/partner"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schunk founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Schunk_SE_&_Co._KG",
+    "https://en.wikipedia.org/wiki/Schunk_Group",
+    "https://pitchbook.com/profiles/company/107517-43",
+    "https://compworth.com/company/schunk",
+    "https://prospeo.io/c/schunk-usa-revenue",
+    "https://compworth.com/company/schunk-usa",
+    "https://tracxn.com/d/companies/schunk/__hWGTcLbS4RNthMLVDTtqi7lxzoi8UnYplL4n4qmrT4g"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Schunk",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/vueloo_blog/n/na359be322d6e",
+    "https://note.com/kinominuts/n/n7ec2ce13c6cf",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/inuro/n/n4c0e865e210f"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Schunk",
+   "results": [
+    "https://x.com/SCHUNKInc",
+    "https://x.com/eschunk8",
+    "https://x.com/eschunk8/status/2123059731506065814",
+    "https://x.com/BernardSchunk",
+    "https://x.com/rosefeat/status/2128897152482955529",
+    "https://x.com/GermanAmbIndia/status/2128179690959688072",
+    "https://x.com/schunkill/status/2128228052937376194"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Schunk",
+   "results": [
+    "https://www.linkedin.com/company/schunk",
+    "https://www.linkedin.com/company/schunk-group",
+    "https://de.linkedin.com/company/schunk",
+    "https://br.linkedin.com/company/schunkbr",
+    "https://ca.linkedin.com/company/schunk-can",
+    "https://in.linkedin.com/company/schunk-intec-india",
+    "https://ie.linkedin.com/company/schunk/life"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Schunk",
+   "results": [
+    "https://www.facebook.com/schunk.usa/",
+    "https://www.facebook.com/public/Alexander+Schunk/",
+    "https://www.facebook.com/SCHUNK.HQ/",
+    "https://www.facebook.com/100063643507708/",
+    "https://www.facebook.com/chrissunk/",
+    "https://www.facebook.com/schunkgroup/",
+    "https://www.facebook.com/SchunkThailand/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schunk note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://schunk.com/jp/ja/qi-ye/qi-ye-tong-zhi",
+    "https://shachojp.com/p/note/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://schunk.com/us/en/company/management-board",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.robot-digest.com/contents/?id=1623220673-243679"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Schunk X 投稿",
+   "results": [
+    "https://x.com/SCHUNKInc",
+    "https://x.com/miyasaka_sekkei/status/2105451481885442247",
+    "https://schunk.com/jp/ja",
+    "https://schunk.com/us/en",
+    "https://www.youtube.com/watch?v=QDOlCVa26e4",
+    "https://schunkjapan.jp/",
+    "https://ske48matomember.blogspot.com/2026/12/ske48x622175.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部34頁・検索12回）"
+ }
+}

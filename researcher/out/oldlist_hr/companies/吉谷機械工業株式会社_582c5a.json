@@ -1,0 +1,410 @@
+{
+ "name": "吉谷機械工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T18:15:26.259510+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "吉谷機械工業 LEDシステム導入工事 - パーフェクトエナジー株式会社",
+    "url": "https://perfectenergy.jp/works/%E5%90%89%E8%B0%B7%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E3%80%80led%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B0%8E%E5%85%A5/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "吉谷機械工業 LEDシステム導入工事 - パーフェクトエナジー株式会社 — WORKS 施工事例 LED 吉谷機械工業 LEDシステム導入工事 施工完了：2024年10月 一覧へ戻る ご相談・ご質問等ございましたら、 お気軽にお問い合わせください お問い合わせフォーム パーフェクトエナジーは トライフープ岡山に",
+    "url": "https://perfectenergy.jp/works/吉谷機械工業　ledシステム導入/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "衣浦東部広域連合消防局 安城消防署 艤装: (株)吉谷機械工業 コールサ... resQgf_9539 (S.R.G⚡539). 10 likes 0 replies. 衣浦東部広域連合消防局 安城消防署 艤装: (株)吉谷機械工業 コールサイン:安城1 800Lの水を積載したコンパクトなポンプ車 吸管、ホースカーを装備してます。 市内で発生する火災に出動します。 https://t.co/QOyGAL54TQ",
+    "url": "https://x.com/resQgf_9539/status/2109094335874744807",
+    "pass": 3
+   },
+   {
+    "quote": "北九219 on X: \"有明広域行政事務組合消防本部 荒尾消防署 日野 レン... 平成23年度配備の車両で艤装は、吉谷機械工業。 サイドオーニングなども装備され 積載名に水もあったので、高圧噴霧装置を搭載している？ 長洲町にて行われた救急フェアにて撮影。",
+    "url": "https://x.com/kitakyu219/status/2109251317864825028",
+    "pass": 3
+   },
+   {
+    "quote": "北九219 on X: \"早良区内にて発生した建物火災現場にて活動中の 福岡... 平成31年度更新配備の車両で、艤装はタンク車では唯一の吉谷機械工業。 現行プロフィアのタンクでは唯一の赤グリル。 北九219 @kitakyu219 Show translation",
+    "url": "https://x.com/kitakyu219/status/2113608402404565059",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://perfectenergy.jp/works/%E5%90%89%E8%B0%B7%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E3%80%80led%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0%E5%B0%8E%E5%85%A5/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshitani-kikai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jetro.go.jp/hrportal/company/detail/100435.html?_previewDate_=null&revision=0&viewForce=1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://yoshino-kikai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%BC%E3%83%A1%E3%83%B3%E3%82%B9%E3%83%BB%E3%82%A8%E3%83%8A%E3%82%B8%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yuasa.co.jp/link/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nfes.or.jp/en-fire-equipment/companies/yoshitani-kikai/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yoshitani-kikai.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ystn.midori-gr.com/1-3",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.yoshitani-kikai.co.jp/company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/gyrogear",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/keyence",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/57563-11",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/founded",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/resQgf_9539/status/2109094335874744807",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kitakyu219/status/2109251317864825028",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/kitakyu219/status/2113608402404565059",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "吉谷機械工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/吉谷機械製作所",
+    "https://www.yoshitani-kikai.co.jp/",
+    "https://www.yoshitani-kikai.co.jp/company/outline/",
+    "https://yoshino-kikai.co.jp/",
+    "https://ystn.midori-gr.com/",
+    "https://www.nfes.or.jp/en-fire-equipment/companies/yoshitani-kikai/",
+    "https://active-kitchen.jp/会社概要/",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000027062?preview=false&createdLocale=ja_JP&tabSelected=outline"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "株式会社吉谷機械工業",
+   "results": [
+    "https://www.yoshitani-kikai.co.jp/",
+    "https://www.yoshitani-kikai.co.jp/company/outline/",
+    "https://yoshino-kikai.co.jp/",
+    "https://ystn.midori-gr.com/",
+    "https://active-kitchen.jp/会社概要/",
+    "https://www.nfes.or.jp/en-fire-equipment/companies/yoshitani-kikai/",
+    "https://jgoodtech.smrj.go.jp/corp/info/JC0000000027062?preview=false&createdLocale=ja_JP&tabSelected=outline"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 株式会社",
+   "results": [
+    "https://www.yoshitani-kikai.co.jp/company/outline/",
+    "https://active-kitchen.jp/会社概要/",
+    "https://yoshinaga.co.jp/",
+    "https://www.yoshitani-kikai.co.jp/",
+    "https://ystn.midori-gr.com/",
+    "https://yoshino-kikai.co.jp/",
+    "https://www.nfes.or.jp/en-fire-equipment/companies/yoshitani-kikai/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 日本 導入",
+   "results": [
+    "https://perfectenergy.jp/works/吉谷機械工業　ledシステム導入/",
+    "https://www.yoshitani-kikai.co.jp/",
+    "https://www.jetro.go.jp/hrportal/company/detail/100435.html?_previewDate_=null&revision=0&viewForce=1",
+    "https://yoshino-kikai.co.jp/",
+    "https://www.yoshitani-kikai.co.jp/news/",
+    "http://www.nippon-gear.jp/",
+    "https://fire-rescue-ems.net/manufacturer/yoshitani.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/シーメンス・エナジー",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.yuasa.co.jp/link/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://japanesedistributors.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 Japan",
+   "results": [
+    "https://www.nfes.or.jp/en-fire-equipment/companies/yoshitani-kikai/",
+    "https://www.yoshitani-kikai.co.jp/",
+    "https://ystn.midori-gr.com/1-3",
+    "https://www.yoshitani-kikai.co.jp/company/",
+    "https://www.jetro.go.jp/hrportal/company/detail/100435.html?_previewDate_=null&revision=0&viewForce=1",
+    "https://yoshino-kikai.co.jp/",
+    "https://www.yoshidakikai.co.jp/index.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "吉谷機械工業 white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.ptc.com/en/partners/",
+    "https://www.verkada.com/partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/gyrogear",
+    "https://corpdigest.com/company/keyence",
+    "https://pitchbook.com/profiles/company/57563-11",
+    "https://compworth.com/company/founded",
+    "https://www.verityrank.com/companies/juki",
+    "https://www.nikkiso.com/ir/financial/",
+    "https://www.juki.co.jp/ir/finance/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 吉谷機械工業",
+   "results": [
+    "https://note.com/yoshitani1001/m/md2d1defdef72",
+    "https://note.com/yoshitanigoro",
+    "https://note.com/yoshitani1001/all",
+    "https://note.com/kakikurage",
+    "https://note.com/planetary_gear/n/n741e545c3d76",
+    "https://note.com/seikeireport/n/n938b8f7daaf3",
+    "https://note.com/ai_yoshitani/all"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 吉谷機械工業",
+   "results": [
+    "https://x.com/resQgf_9539/status/2109094335874744807",
+    "https://x.com/kitakyu219/status/2109251317864825028",
+    "https://x.com/kitakyu219/status/2113608402404565059",
+    "https://help.x.com/zh-cn/using-x",
+    "https://x.com/boffin_side/status/2126839064863322608",
+    "https://x.com/resQgf_9539/status/2109271562851676606",
+    "https://x.com/resQgf_9539/status/2111213959584071908"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 吉谷機械工業",
+   "results": [
+    "https://jp.linkedin.com/in/碧海-吉谷-3a58062b7",
+    "https://jp.linkedin.com/in/大輝-吉谷-91a719257",
+    "https://www.linkedin.com/posts/ekk-eagle-industry-co-ltd_ekk-turbomachinery-tribology-activity-7534060651493740544-aI1R",
+    "https://ch.linkedin.com/in/melissa-mulholland",
+    "https://www.linkedin.com/",
+    "https://ch.linkedin.com/in/vasee-moorthy-md-phd-21791599",
+    "https://hu.linkedin.com/in/judit-csenge-vizi"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 吉谷機械工業",
+   "results": [
+    "https://www.facebook.com/yoshitanikikai/",
+    "https://www.facebook.com/吉谷機械製作所-144724078926296/",
+    "https://www.facebook.com/yoshitanikikai/posts/キッチンカーを製作しました当社として初となるキッチンカーを製作床にアルミ製のしま板を張り防水仕様にするなど随所に当社の技術を採用しています2021年3月5日日本/5463353560356583/",
+    "https://www.facebook.com/yoshitanikikai/posts/4453308794694403/",
+    "https://www.facebook.com/yoshitanikikai/photos/今年もお世話になりました早いもので今年も残すところあとわずかとなり本日が仕事納めです本年はinstagramを中心に身近な話題からマニアックな内容まで幅広く情報/1055129703278620/",
+    "https://www.facebook.com/yoshitanikikai/posts/made-iｎ-yoshitani今から約40年前までポンプの部品は自社で鋳造していました鋳造とは金属を高温で溶かして型に注ぎそれを冷まし固める加工方法です因み/4666547673370513/",
+    "https://www.facebook.com/yoshitanikikai/posts/ご祈祷していただきました毎年恒例となりました弊社幹部による新年の宇倍神社の参拝今年も1月30日にご祈祷を受けに行ってまいりました残雪が眩しい青空の下商売繁盛をお/837318421726417/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 note 社長",
+   "results": [
+    "https://note.com/yoshitani1001/n/n6ff413583eec",
+    "https://www.yoshitani-kikai.co.jp/new/1142/",
+    "https://www.yoshitani-kikai.co.jp/company/outline/",
+    "https://compalyze.co.jp/company/7270001000825",
+    "https://x.com/seikei_tottori/status/2078991525879460337",
+    "https://catr.jp/companies/811bd/272534",
+    "https://smbiz.asahi.com/article/14746971"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "吉谷機械工業 X 投稿",
+   "results": [
+    "https://x.com/iwateken_0408/status/2085877750779564249",
+    "https://x.com/boffin_side/status/2126839064863322608",
+    "https://www.yoshitani-kikai.co.jp/",
+    "https://www.instagram.com/p/DfZbB8FgbBm/",
+    "https://www.instagram.com/reel/DeT7TrEJ0LF/",
+    "https://yoshino-kikai.co.jp/",
+    "https://www.yoshitani-kikai.co.jp/news/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部23頁・検索15回）"
+ }
+}

@@ -3978,6 +3978,11 @@
 ## QUASER MACHINE TOOLS（https://www.quaser.com/）
 - 「QUASER MACHINE TOOLS, INC.ON BEHALF(日本) 海关进出口数据 - 贸找找」（https://www.mzhaozhao.com/a/company/58fe19b03d8a5efc6a10f5eae5a838f2）
 
+## RINECK（https://www.rineck.de/）
+- 「Für Informationen zu unseren Vertriebspartnern in Japan wenden Sie sich bitte an unsere Zentrale in Deutschland.」（https://www.rineck.de/international_info/Japan.html）
+- 「For information about our sales partners in Japan please contact our headquarters in Germany.」（https://rineck.de/e/international_info/Japan.html）
+- 「Hakodate, Hakodate-shi, Hokkaido, Japan」（https://www.findagrave.com/memorial/209424096/meiko-rineck）
+
 ## SAMAG（https://www.italianforklifttrucks.com/）
 - 「Toujiki Building 7F, Iwamotocho 3-10-7, Chiyoda, Tokyo, Japan 101-0032.」（https://carfromjapan.com/cheap-used-samag-for-sale）
 - 「Japanese Government License No. Tokyo 305561505308」（https://carfromjapan.com/cheap-used-samag-for-sale）
@@ -4045,6 +4050,9 @@
 - 「UnizlabJapan - Spicule化粧品の発祥国韓国を代表するK-BEAUTYのグローバル先端研究所」（https://unizlab.com/）
 - 「Uniz Lab Japanへのアクセス方法をご案内いたします」（https://unizlab.com/）
 
+## WEIHAI HUADONG AUTOMATION CO. LTD（https://www.hdcncmc.com/）
+- 「MGK28 series main structure adopts Japanese advanced technology,it is suitable for precision grinding of large ring,disk,sleeve and cylinder parts.」（https://www.hdcncmc.com/）
+
 ## WELE Mechatronic Co., Ltd（http://www.welegroup.com/）
 - 「崴立機電是由董事長關永昌先生所創立，由崴立員工出資63%，並接受日本豐田汽車轄下的JTEKT子集團(包括TOYODA豐田工機)投資37%；崴立經營技術團隊主要來自「工業研究院機械研究所」，擁有30多年豐富成功的企業營運經驗」（http://www.welegroup.com/）
 - 「崴立機電股份有限公司由董事長關永昌（台灣大學機械系）所創立，由經營團隊與員工共同出資63%，並接受日本豐田汽車轄下的JTEKT集團投資37%」（http://www.welegroup.com/about）
@@ -4104,6 +4112,24 @@
 ## LICON MT（http://www.licon.com）
 - 「大量生産工場で日本の職人が輝く理由｜魂を込める製造プロセス」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
+
+## Jankowski（https://jankowski.de）
+- 「[OCR] 日本都市社会学会年報 29・2011 (143)」（https://www.jstage.jst.go.jp/article/jpasurban/2011/29/2011_143/_pdf/-char/ja）
+- 「日本都市社会学会年報 29・2011 (145)」（https://www.jstage.jst.go.jp/article/jpasurban/2011/29/2011_143/_pdf/-char/ja）
+- 「日本都市社会学会年報 29・2011 (147)」（https://www.jstage.jst.go.jp/article/jpasurban/2011/29/2011_143/_pdf/-char/ja）
+
+## NORD Drivesystems（https://www.nord.com/en/home-jp.jsp）
+- 「経営陣からのお約束：NORD DRIVESYSTEMSは、駆動技術の新時代を切り拓きます | Engineering Japan」（https://www.engineering-japan.com/technical-articles/38470-%E7%B5%8C%E5%96%B6%E9%99%A3%E3%81%8B%E3%82%89%E3%81%AE%E3%81%8A%E7%B4%84%E6%9D%9F%EF%BC%9Anord-drivesystems%E3%81%AF%E3%80%81%E9%A7%86%E5%8B%95%E6%8A%80%E8%A1%93%E3%81%AE%E6%96%B0%E6%99%82%E4%BB%A3%E3%82%92%E5%88%87%E3%82%8A%E6%8B%93%E3%81%8D%E3%81%BE%E3%81%99）
+- 「NORD Drivesystems | Engineering Japan」（https://www.engineering-japan.com/companies/107-nord-drivesystems/3）
+
+## Porsche Engineering（https://www.northdata.com/Porsche+Engineering+Group+GmbH,+Weissach/HRB_253003）
+- 「Also, Japan's hot and humid climate can be stressful for a Porsche designed in Germany. Especially for older models or vehicles that have not been properly maintained, the load from the Japanese environment becomes a factor that increases the risk of failure. Regular inspections and climate-appropri」（https://note.com/luxurylane/n/nd1d21495ad2c?hl=en）
+- 「However, the actual incidence rate of the IMS problem is said to be about 2%, so it does not necessarily occur just because it is a Porsche. Also, Porsche Japan has conducted service campaigns for the affected vehicles, and it is highly likely that official dealer cars have already been addressed.」（https://note.com/luxurylane/n/nd1d21495ad2c?hl=en）
+- 「The Rumor Spread to Japan as Well」（https://note.com/kuulei_beetle67/n/nbac4eb8d57eb?hl=en）
+
+## Rudolf（https://www.rudolf.com/）
+- 「Japanese description: A majestic horse girl with waist-length brown hair featuring a white streak. A teal crystal earring with a silver frame at the base of her right horse ear (only one), wearing a deep green military-style jacket with a gold sash and seven medals. Depict the Emperor's bearing unde」（https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en）
+- 「Hikami Sake Brewery's "Nanakanba" × Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo Pre-orders Open | 30% Polishing Ratio, 720 ml for 11,000 Yen｜おふじ🍶日本酒レビュー・ニュース発信！」（https://note.com/sake_bibo/n/nc749b96825cd?hl=en）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

@@ -1,0 +1,854 @@
+{
+ "name": "日本機械工業株式会社",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T18:21:42.631093+00:00",
+ "official_url": "https://www.nikki-net.co.jp/",
+ "identified_by": "search:ddgs:yahoo:日本機械工業",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "創業",
+    "value": "創業：大正11年1月",
+    "url": "https://www.nikki-net.co.jp/company/company",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：昭和3年7月",
+    "url": "https://www.nikki-net.co.jp/company/company",
+    "pass": 1
+   },
+   {
+    "label": "設立",
+    "value": "設立：1928年8月",
+    "url": "https://www.nec-nexs.com/solution/case/nikki.html",
+    "pass": 3
+   }
+  ],
+  "従業員数": [
+   {
+    "label": "従業員数",
+    "value": "約200名",
+    "url": "https://www.nikki-net.co.jp/company/company",
+    "pass": 1
+   },
+   {
+    "label": "従業員数",
+    "value": "164名（2012年8月現在）",
+    "url": "https://www.nec-nexs.com/solution/case/nikki.html",
+    "pass": 3
+   },
+   {
+    "label": "従業員数:",
+    "value": "101～500名",
+    "url": "https://www.nec-nexs.com/solution/case/nikki.html",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "所在地",
+    "value": "東京都 八王子市 中野上町 2-31-1 トウキヨウト ハチオウジシ ナカノカミチヨウ 2-31-1",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "日本の担い手": [
+   {
+    "quote": "日本機械工業株式会社から送信するメールのセキュリティ強化について",
+    "url": "https://www.nikki-net.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "親会社（片倉工業株式会社）とマギルス社との日本国内における販売代理店契約の締結について",
+    "url": "https://www.nikki-net.co.jp/",
+    "pass": 1
+   },
+   {
+    "quote": "日本機械工業、本社工場",
+    "url": "https://www.nikki-net.co.jp/company/mind",
+    "pass": 1
+   },
+   {
+    "quote": "創業以来、リーディングカンパニーとして国産消防自動車の歴史をつくってきた日本機械工業",
+    "url": "https://www.nikki-net.co.jp/company/mind",
+    "pass": 1
+   },
+   {
+    "quote": "日本機械工業では、一層の安全性・機動性・操作性を追求し、遠隔操作や制御の自動化、装備の軽量化をはじめさまざまな課題に取り組んでいる",
+    "url": "https://www.nikki-net.co.jp/company/mind",
+    "pass": 1
+   },
+   {
+    "quote": "消防自動車の進化、そして日本機械工業の挑戦に、終わりはない",
+    "url": "https://www.nikki-net.co.jp/company/mind",
+    "pass": 1
+   },
+   {
+    "quote": "消防自動車の歴史を創り上げてきた、日本機械工業の伝統ある歩み",
+    "url": "https://www.nikki-net.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "大正11年の創業以来、リーディングカンパニーとして国産消防自動車の歴史を創ってきた日本機械工業",
+    "url": "https://www.nikki-net.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "日本機械工業の、消防車と共に歩んだ伝統ある歴史をご覧ください",
+    "url": "https://www.nikki-net.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "町野式消防用水管継手の日本、アメリカ、ドイツ三国特許製品の製造販売開始",
+    "url": "https://www.nikki-net.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製PPタフシリーズとして日本初の樹脂製消防車ボディーを参考出展として発表",
+    "url": "https://www.nikki-net.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "樹脂製PPタフシリーズとして日本初の樹脂製消防車ボディー完成納入",
+    "url": "https://www.nikki-net.co.jp/company/history",
+    "pass": 1
+   },
+   {
+    "quote": "創業から続く、日本機械工業のロゴマーク",
+    "url": "https://www.nikki-net.co.jp/company/company",
+    "pass": 1
+   },
+   {
+    "quote": "〒192-0041 東京都八王子市中野上町2-31-1",
+    "url": "https://www.nikki-net.co.jp/company/area",
+    "pass": 1
+   },
+   {
+    "quote": "環境への取り組み | 日本機械工業株式会社",
+    "url": "https://www.nikki-net.co.jp/company/ecology",
+    "pass": 1
+   },
+   {
+    "quote": "（一社）日本自動車車体工業会の会員として、同工業会が促進を図る「商用車架装物リサイクルに関する自主取り組み」に基づき、",
+    "url": "https://www.nikki-net.co.jp/company/ecology",
+    "pass": 1
+   },
+   {
+    "quote": "・東京都八王子市中野上町2-31-1（本社）",
+    "url": "https://www.nikki-net.co.jp/company/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "〒192-0041 東京都八王子市中野上町2-31-1",
+    "url": "https://www.nikki-net.co.jp/company/recruit",
+    "pass": 1
+   },
+   {
+    "quote": "〒192-0041 東京都八王子市中野上町2－31－1",
+    "url": "https://www.nikki-net.co.jp/company/access",
+    "pass": 1
+   },
+   {
+    "quote": "基幹業務パッケージ「EXPLANNER/Ai」 導入事例 | NECネクサソリューションズ",
+    "url": "https://www.nec-nexs.com/solution/case/nikki.html",
+    "pass": 3
+   },
+   {
+    "quote": "消防自動車の歴史を作り上げてきた、伝統ある日本機械工業は、EXPLANNER/Aiを採用して基幹システムのレベルアップを実現",
+    "url": "https://www.nec-nexs.com/solution/case/nikki.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業 | 日本機械工業株式会社公式ホームページ",
+    "url": "http://www.nihonkikai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "〒206-0822 東京都稲城市坂浜1059",
+    "url": "http://www.nihonkikai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "〒206-0822 東京都稲城市坂浜1059 TEL：042-331-0111 FAX：042-331-0117",
+    "url": "http://www.nihonkikai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "(一社) 日本産業機械工業会、(一社) 日本産業車両協会他５団体主催、 2027年3回の国際物流総合展 INNOVATION EXPO 開催のご案内",
+    "url": "http://www.jmf.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "(一社)日本電機工業会 (一社)日本電気制御技術工業会､(一社)日本電気計測器工業会「ＩＩＦＥＳ ２０２７オンライン開催説明会」のお知らせ",
+    "url": "http://www.jmf.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "(一社)日本分析機器工業会他２団体｢2026年度動物用医療機器･体外診断用 医薬品に関する医薬品医療機器等法講習会（Web配信）｣ のご案内",
+    "url": "http://www.jmf.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "(一社)日本ロボット工業会 講演会 「ロボット規制の変化と世界の動向」のご案内",
+    "url": "http://www.jmf.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社の会社情報・決算公告 | 官報決算データベース",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都八王子市中野上町2丁目31番1号",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "片倉工業株式会社(13)",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都 八王子市 中野上町 2-31-1",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区八丁堀三丁目10番6号",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都八王子市中野上町二丁目31番1号",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区明石町6番4号",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "https://ogran-japan.co.jp/",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区外神田四丁目7番7号",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社の商号または名称変更履歴",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社の本店又は主たる事務所の所在地の変更情報",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都八王子市中野上町２丁目３１番１号",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区明石町６番４号",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社 第125期決算公告（2025年3月期）・親会社・グループ情報 | 官報決算データベース",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   },
+   {
+    "quote": "東京都八王子市中野上町二丁目31番1号",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   },
+   {
+    "quote": "片倉工業株式会社(13)",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区八丁堀三丁目10番6号",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   },
+   {
+    "quote": "東京都中央区明石町6番4号",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   },
+   {
+    "quote": "https://ogran-japan.co.jp/",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   },
+   {
+    "quote": "東京都千代田区外神田四丁目7番7号",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "日本機械工業 - Wikipedia — 1936年 （昭和11年） 「日本機械工業株式会社」に社名を変更。 横浜市 鶴見区 鶴見町に新工場を開設し 消防車 の製造を開始。 1943年 （昭和18年） 東京都 八王子市 中野町（現： 中野上町）に八王子工場 [注釈 1] を新設。",
+    "url": "https://ja.wikipedia.org/wiki/日本機械工業",
+    "pass": 3
+   },
+   {
+    "quote": "| 日本機械工業株式会社 — 2025年9月18日 日本機械工業株式会社 お取引先様・お客様 各位 この度、日本機械工業では「なりすましメール」対策としてメール認証技術であるDMARCを導入し2025年9月下旬より運用開始します。 これにより、日本機 … 続きを読む →",
+    "url": "https://www.nikki-net.co.jp/?s",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社 — 消防車メーカーである日本機械工業は「品質第一」に徹し、顧客の信頼と満足を得る消防車を提供します。 ポンプ車からはしご車まで、それぞれがオーダーメイドの消防車を製造しています。",
+    "url": "https://www.nikki-net.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "基幹業務パッケージ「EXPLANNER/Ai」 導入事例 | NECネクサソリューシ...代理店とメーカーの架け橋となる強力な情報共有基盤を整備｜日本機械...機械部品のサプライヤー対応一元化なら新日本工業株式会社日本機械工業、全国の代理店と結ぶ「情報の架け橋」を構築 ～技術継承... — 部品・修理の売上も基幹システムで管理することにより販売データの見える化を実現し、全社的な業務改善に結びつける。 消防自動車の歴史を作り上げてきた、伝統ある日本機械工業は、EXPLANNER/Aiを採用して基幹システムのレベルアップを実現。 導入当初は、社内の営業部門を中心に使い始め、現在は代理店と情報共有基盤として「CommuRing」が稼働しており、代理店を含めて約100社のユーザーの情報共有基盤として拡大を続けています。 新日本工業は1976年の創業以来、300社以上のサプライヤー様とお付き合いさせ",
+    "url": "https://www.nec-nexs.com/solution/case/nikki.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業、全国の代理店と結ぶ「情報の架け橋」を構築 ～技術継承... — 同社では、「CommuRing」の導入により、従来紙ベースで行っていた情報共有をデジタル化し、動画を活用した技術継承や、代理店主体の「技術委員会」活動の活性化など、組織の垣根を越えた連携基盤を構築しました。",
+    "url": "https://www.unirita.co.jp/press/2026/0416_press001.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業 - Wikipedia — 日本機械工業株式会社 （にほんきかいこうぎょう）は 東京都 八王子市に本社を置き 消防車 の製造を手掛ける企業である。消防装備品の設計・製造・販売（消防ポンプ部品及び装備品）ならびに救助防災資機材の開発 [3][4] を行う。",
+    "url": "https://ja.wikipedia.org/wiki/日本機械工業",
+    "pass": 3
+   },
+   {
+    "quote": "代理店 - 日本機械工業株式会社 — 代理店情報のページです。消防車メーカーである日本機械工業は「品質第一」に徹し、顧客の信頼と満足を得る商品を提供します。ポンプ車からはしご車まで、それぞれがオーダーメイドの消防車を製造しています。",
+    "url": "https://www.nikki-net.co.jp/company/agency",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社 — 消防車メーカーである日本機械工業は「品質第一」に徹し、顧客の信頼と満足を得る消防車を提供します。ポンプ車からはしご車まで、それぞれがオーダーメイドの消防車を製造しています。",
+    "url": "https://www.nikki-net.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業 | 日本機械工業株式会社公式ホームページ — 日本機械工業株式会社 〒206-0822 東京都稲城市坂浜1059 建設機械レンタル・建設機械修理・建設機械販売 油圧ホース修理・特定自主検査",
+    "url": "http://www.nihonkikai.com/",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業 - Wikipedia — 日本機械工業 ... 日本機械工業株式会社 （にほんきかいこうぎょう）は 東京都 八王子市に本社を置き 消防車 の製造を手掛ける企業である。 消防装備品の設計・製造・販売（消防ポンプ部品及び装備品）ならびに救助防災資機材の開発 [3][4] を行う。",
+    "url": "https://ja.wikipedia.org/wiki/日本機械工業",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業連合会 - Wikipedia — HPによると、機械工業の総合的な進歩発達をはかり、我が国経済の発展に寄与することを目的に、①機械工業の振興に関する対策の樹立および実現推進、②国会、政府等に対する意見の具申その他機械工業総意の表明、③機械工業に関する行政施策に対する ...",
+    "url": "https://ja.wikipedia.org/wiki/日本機械工業連合会",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業連合会 — 2026.09.18 募集 当会識者・有馬純先生が新刊『脱炭素現実主義』を発刊されました。 2026.09.10 お知らせ 令和9年度税制改正に関する機械業界の要望を提出しました。",
+    "url": "http://www.jmf.or.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業 - Wikipedia — 本社営業部・本社事務所（東京都八王子市中野上町） 本社工場（東京都八王子市中野上町） - 片倉工業（旧片倉製糸紡績株式会社・旧 片倉財閥 系） [12] が1901年（明治34年）に用地を取得 [13]。1943年（昭和18年）より日本機械工業株式会社用地 [注釈 1]。 札幌営業所・北海道工場（札幌市 白石区 ...",
+    "url": "https://ja.wikipedia.org/wiki/日本機械工業",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社の会社情報・決算公告 | 官報決算データベース — Jul 6, 2026 · 日本機械工業株式会社の会社情報を掲載しています。最新の2026年3月期決算は純利益11億8016万6000円、利益剰余金12億8240万9000円、総資産60億7053万8000円です。社会保険被保険者数は208人です。親会社は片倉工業株式会社で、グループ内の子会社13社も確認できます。所在地は東京都八王子市中野 ...",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "日本機械工業株式会社 第125期決算公告（2025年3月期）・親会社・グル... — Mar 31, 2025 · 2025年6月23日に発表された日本機械工業株式会社の第125期決算公告は、純利益5億2840万7000円、利益剰余金1億224万3000円、総資産63億5606万1000円。親会社は片倉工業株式会社で、グループ内の子会社13社も確認できます。所在地は東京都八王子市中野上町二丁目31番1号で、代表者は北橋 昭彦さんです。",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "子会社・関連会社一覧を見る(全13社)",
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "pass": 3
+   },
+   {
+    "quote": "子会社・関連会社一覧を見る(全13社)",
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "官報決算データベース on X: \"日本機械工業株式会社 第126期決算公告 ... 日本機械工業株式会社 第126期決算公告 東京都八王子市 片倉工業 (証券コード: 3001) の関連会社 純利益：11億8016万6000円 (前期比+123.34%) 総資産：60億7053万8000円 (前期比 4.49%) https://t.co/SY09J8aha4",
+    "url": "https://x.com/kessan_db/status/2070038926329516038",
+    "pass": 3
+   },
+   {
+    "quote": "#日本機械工業 - Search / X See posts about #日本機械工業 on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/日本機械工業",
+    "pass": 3
+   },
+   {
+    "quote": "ストライキ情報 on X: \"日本・東京 消防車の製造を行う日本機械工業で... 日本・東京 消防車の製造を行う日本機械工業で働く、JAM日本機械工業労組の組合員たちが13日に時限ストライキを決行しました！ ️ 組合は年末一時金3か月と再雇用者の一時金を正社員並みにすることを要求しています。",
+    "url": "https://x.com/sukunasugi_jp/status/1989951127077675110",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "安部隆一 日本機械工業 - 日本機械工業㈱ - 営業部長 | LinkedInNIPPON PILLAR PACKING CO.,LTD. - LinkedIn 日本Kanadevia Corporation - LinkedInKawabata Co., Ltd. | LinkedInMitsubishi Heavy Industries：職缺 | LinkedIn呂宥憲 - 工程師 | LinkedInnoboru kawaike - 日本機械工業連合会 - 部長 | LinkedIn 日本機械工業㈱ - 営業部長 · 職歴: 日本機械工業㈱ · 場所: 日本 · LinkedInのつながり1人。 10億人のメンバーを擁するプロフェッショナルコミュニティであるLinkedInで安部隆一 日本機械工業さんのプロフィールを閲覧しましょう。 NIPPON PILLAR PACKING CO.",
+    "url": "https://jp.linkedin.com/in/日本機械工業-安部隆一-4b228897",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "日本機械工業株式会社 - Facebook 日本機械工業株式会社",
+    "url": "https://www.facebook.com/pages/日本機械工業株式会社/116678653575888/",
+    "pass": 3
+   },
+   {
+    "quote": "みんなで学ぼう、昔の八王子 | 【南秋寮】 | Facebook Sep 6, 2025 · 【南秋寮】 中野上町にある日本機械工業でかつて社員寮として利用されていた「南秋寮」が昨日通りかかったところ、キレイに撤去されていました。 かなり老朽化は進んでいましたが、歴史ある建物が取り壊されるのはやはり悲しいですね。 ...",
+    "url": "https://www.facebook.com/groups/813986161999144/posts/24728484176789341/",
+    "pass": 3
+   },
+   {
+    "quote": "新日本工機株式会社 | Sakai-shi Osaka - Facebook[日本機械工業株式会社, Nihon Kikai... - HR586 Emergency Collectio...日本メカケミカル株式会社 - Facebook消防車両などを製造するマギルス社が片倉工業（日本機械工業の親会社...OMORI Machinery CO.,ltd. 大森機械工業株式会社 | Koshigaya-shi Sai... Oct 22, 2025 · SNKではものづくりにとどまらず、あらゆる面でお客 様のサポートをして参ります。 今お使いの機械のお困りごとやお悩みごと、新たに機 械を検討したいなど、何かヒントを見つけに是非SNK ブースへお立ち寄り下さい！ 会場：ポートメッセなごや ブースNo.：1E21 Jul 10, 2018 · [日本機械工業株式会社, Nihon Kikai K",
+    "url": "https://www.facebook.com/snk.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "[日本機械工業株式会社, Nihon Kikai... - HR586 Emergency Collectio... Jul 10, 2018 · [日本機械工業株式会社, Nihon Kikai Kogyo Co. Ltd.] [“MULTI FLOW System”搭載車, MULTI FLOW Concept]",
+    "url": "https://www.facebook.com/HR586.Emergency/posts/日本機械工業株式会社-nihon-kikai-kogyo-co-ltdmulti-flow-system搭載車-multi-flow-concept/882703385255229/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.nikki-net.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/message",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/mind",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/environment",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/history",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/area",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/ecology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/agency",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/recruit",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company/access",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikki-net.co.jp/company",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nec-nexs.com/solution/case/nikki.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://www.nihonkikai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD%E9%80%A3%E5%90%88%E4%BC%9A",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "http://www.jmf.or.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nisso.co.jp/en/service/case/?service=contract",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hitachi.com/products/it/case/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A9%9F%E6%A2%B0%E5%B7%A5%E6%A5%AD",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/10cc1/12424",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://corpdigest.com/company/hitachi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/kessan_db/status/2070038926329516038",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/日本機械工業",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/sukunasugi_jp/status/1989951127077675110",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/in/日本機械工業-安部隆一-4b228897",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/日本機械工業株式会社/116678653575888/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/813986161999144/posts/24728484176789341/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/snk.jp/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/HR586.Emergency/posts/日本機械工業株式会社-nihon-kikai-kogyo-co-ltdmulti-flow-system搭載車-multi-flow-concept/882703385255229/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "日本機械工業",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本機械工業",
+    "https://www.nikki-net.co.jp/",
+    "https://www.nikki-net.co.jp/?s",
+    "http://www.nikki-a.co.jp/",
+    "https://www.nk-sign.com/",
+    "http://www.nihonkikai.com/",
+    "http://www.nikki-a.co.jp/company/outline.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本機械工業 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本機械工業",
+    "https://www.nikki-net.co.jp/?s",
+    "https://www.nikki-net.co.jp/",
+    "https://www.nec-nexs.com/solution/case/nikki.html",
+    "https://www.unirita.co.jp/press/2026/0416_press001.html",
+    "https://www.unirita.co.jp/case/production/nikki",
+    "https://snk-co.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本機械工業 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本機械工業",
+    "https://www.nikki-net.co.jp/company/agency",
+    "https://www.nikki-net.co.jp/",
+    "http://www.nihonkikai.com/",
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://www.jmf.or.jp/outline/kaiinmeibo/",
+    "https://b-seeds.com/column/sole-agency-agreement"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本機械工業 Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本機械工業",
+    "https://ja.wikipedia.org/wiki/日本機械工業連合会",
+    "https://www.nikki-net.co.jp/",
+    "http://www.jmf.or.jp/",
+    "https://www.jfmma.or.jp/",
+    "http://jsim.or.jp/",
+    "https://www.nikkaki.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本機械工業 manufacturing customer case study",
+   "results": [
+    "https://www.nisso.co.jp/en/service/case/?service=contract",
+    "https://www.hitachi.com/products/it/case/index.html",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://global.hitachi-solutions.com/customer-stories/",
+    "https://blogs.sw.siemens.com/nx-manufacturing/case-study-accelerating-time-to-market-through-digitalization/",
+    "https://www.oracle.com/jp/industrial-manufacturing/industrial-manufacturing-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本機械工業 white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本機械工業 founded funding employees revenue",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本機械工業",
+    "https://catr.jp/companies/10cc1/12424",
+    "https://catr.jp/companies/10cc1/12424/settlements/38b45/410259",
+    "https://corpdigest.com/company/hitachi",
+    "https://stockanalysis.com/quote/tyo/6135/revenue/",
+    "https://corpdigest.com/company/nec",
+    "https://www.nikkiso.com/ir/financial/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com 日本機械工業",
+   "results": [
+    "https://note.com/shin_tigerjet/n/ndf4f5acb5c6c",
+    "https://note.com/asset_alive/n/ne0abcb9fc3d9",
+    "https://note.com/aiinveststation/n/n2e484cc734bb",
+    "https://note.com/umaki11/n/nb5d74a2fe0c6",
+    "https://note.com/tatsuya_sabato/n/n270c79671b25",
+    "https://note.com/shisanunyouclub/n/naabd5e178a0b",
+    "https://note.com/sankituushin/n/nc8cb1f138264"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com 日本機械工業",
+   "results": [
+    "https://x.com/kessan_db/status/2070038926329516038",
+    "https://x.com/hashtag/日本機械工業",
+    "https://help.x.com/en/x-for-websites-ads-info-and-privacy",
+    "https://x.com/sukunasugi_jp/status/1989951127077675110",
+    "https://x.com/FHR9002/status/2125166524499677488",
+    "https://x.com/mtkentei",
+    "https://x.com/JAMTA19590914"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com 日本機械工業",
+   "results": [
+    "https://jp.linkedin.com/in/日本機械工業-安部隆一-4b228897",
+    "https://jp.linkedin.com/company/日本-工業-株-",
+    "https://www.linkedin.com/company/kanadevia/",
+    "https://tw.linkedin.com/in/宥憲-呂-6556b2143",
+    "https://jp.linkedin.com/in/noboru-kawaike-12076a55",
+    "https://www.linkedin.com/company/kawabatacoltd",
+    "https://tw.linkedin.com/company/mitsubishi-heavy-industries/jobs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com 日本機械工業",
+   "results": [
+    "https://www.facebook.com/pages/日本機械工業株式会社/116678653575888/",
+    "https://www.facebook.com/groups/813986161999144/posts/24728484176789341/",
+    "https://www.facebook.com/snk.jp/",
+    "https://www.facebook.com/HR586.Emergency/posts/日本機械工業株式会社-nihon-kikai-kogyo-co-ltdmulti-flow-system搭載車-multi-flow-concept/882703385255229/",
+    "https://www.facebook.com/nichimecha/",
+    "https://www.facebook.com/jrescue.ikaros/posts/消防車両などを製造するマギルス社が片倉工業日本機械工業の親会社と販売契約を締結した/1318836236911058/",
+    "https://www.facebook.com/omorimachinery/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "日本機械工業 note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "日本機械工業 X 投稿",
+   "results": [
+    "https://www.nikki-net.co.jp/?s",
+    "http://www.jmf.or.jp/",
+    "https://x.com/mtkentei",
+    "https://kikai-news.net/2026/12/02/日本工作機械工業会、2026年10月受注確報を発表/",
+    "http://jsim.or.jp/",
+    "https://x.com/JAMA_jpn",
+    "https://www.jstage.jst.go.jp/browse/transjsme/-char/ja/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索13回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式13頁／PDF・画像0件／外部27頁・検索13回）"
+ }
+}

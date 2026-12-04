@@ -4,21 +4,21 @@
   "HFM"
  ],
  "context": "瀬戸内の地場（広島）採用広報",
- "researched_at": "2026-12-04T06:24:47.982681+00:00",
+ "researched_at": "2026-12-04T17:37:49.534493+00:00",
  "official_url": "https://www.hfm.jp/",
  "identified_by": "given",
  "profile": {
   "創業年度": [
    {
     "label": "設立",
-    "value": "設立：1982年 （ 昭和 57年） 2月27日",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "value": "設立：1982年2月27日",
+    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
     "pass": 3
    },
    {
     "label": "設立",
-    "value": "設立：1982年2月27日",
-    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
+    "value": "設立：1982年 （ 昭和 57年） 2月27日",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "pass": 3
    },
    {
@@ -37,6 +37,12 @@
   "事業内容": [
    {
     "label": "事業内容",
+    "value": "FM",
+    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
+    "pass": 3
+   },
+   {
+    "label": "事業内容",
     "value": "放送法に基づく超短波放送事業",
     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "pass": 3
@@ -49,14 +55,34 @@
    },
    {
     "label": "事業内容",
-    "value": "FM",
+    "value": "ラジオ放送 / イベント",
+    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
+    "pass": 3
+   }
+  ],
+  "資本金": [
+   {
+    "label": "資本金",
+    "value": "8千万円",
     "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
     "pass": 3
    },
    {
-    "label": "事業内容",
-    "value": "ラジオ放送 / イベント",
-    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
+    "label": "資本金",
+    "value": "8000万円 [ 2 ]",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "pass": 3
+   },
+   {
+    "label": "資本金",
+    "value": "発行済株式総数 株主数",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "pass": 3
+   },
+   {
+    "label": "資本金",
+    "value": "授権資本 1株 発行済株式総数 株主数",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "pass": 3
    }
   ],
@@ -71,32 +97,6 @@
     "label": "代表者",
     "value": "代表取締役社長 山口真司",
     "url": "https://madeinlocal.jp/category/companies/hiroshima009",
-    "pass": 3
-   }
-  ],
-  "資本金": [
-   {
-    "label": "資本金",
-    "value": "8000万円 [ 2 ]",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "pass": 3
-   },
-   {
-    "label": "資本金",
-    "value": "8千万円",
-    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
-    "pass": 3
-   },
-   {
-    "label": "資本金",
-    "value": "発行済株式総数 株主数",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "pass": 3
-   },
-   {
-    "label": "資本金",
-    "value": "授権資本 1株 発行済株式総数 株主数",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "pass": 3
    }
   ],
@@ -132,144 +132,15 @@
   ]
  },
  "evidence": {
-  "製造業の顧客": [
+  "SNS・note（note・検索結果の抜粋）": [
    {
-    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "年間2000社工場見学受け入れしております♪ご依頼は随時受付けております🙋‍♀️",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "刈谷本社工場、りんくう常滑スマート工場🏢、どちらもお気軽にお問合せください",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "製造業を元気にするラジオ番組「テル⭐️ラジ」情報も配信中📻✨",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "360°VR工場見学",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "りんくう常滑工場・営業所／検査・出荷センター",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
-    "url": "https://www.tel-mic.co.jp/20241216/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "年間2000社工場見学受け入れしております♪ご依頼は随時受付けております🙋‍♀️",
-    "url": "https://www.tel-mic.co.jp/20241216/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "刈谷本社工場、りんくう常滑スマート工場🏢、どちらもお気軽にお問合せください",
-    "url": "https://www.tel-mic.co.jp/20241216/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "製造業を元気にするラジオ番組「テル⭐️ラジ」情報も配信中📻✨",
-    "url": "https://www.tel-mic.co.jp/20241216/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "「製造業の女性活躍」をテーマに、あいち女性輝きカンパニー異業...",
-    "url": "https://www.tel-mic.co.jp/20241216/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
-  "SNS・note（Facebook・検索結果の抜粋）": [
-   {
-    "quote": "DAYS！ （ 広島FM ） (@hfm.days) - Facebook DAYS！ （ 広島FM ） (@hfm.days) - Facebook Facebook https://www.facebook.com > ... > Radio station",
-    "url": "https://www.facebook.com/hfm.days/",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "広島FM （hfm.jp - Facebook 広島FM （hfm.jp - Facebook Facebook https://www.facebook.com > ... > Radio station",
-    "url": "https://www.facebook.com/hfm.jp/",
+    "quote": "HFM（ 広島エフエム ）のラジオ番組「クラシカルホリデー」に ... HFM（ 広島エフエム ）のラジオ番組「クラシカルホリデー」に ... note https://note.com > 音楽 > ヒーリング・ニューエイジ",
+    "url": "https://note.com/leelamusic/n/n61dff6556ace",
     "pass": 3
    },
    {
-    "quote": "広島FM （hfm.jp) (@hfm.jp) - Videos - Facebook 広島FM （hfm.jp) (@hfm.jp) - Videos - Facebook Facebook https://www.facebook.com > ... > 広島FM （hfm.jp)",
-    "url": "https://www.facebook.com/hfm.jp/videos/",
-    "pass": 3
-   }
-  ],
-  "創業年度": [
-   {
-    "quote": "広島FMは1982年（昭和57年）2月に設立",
-    "url": "https://tabetainjya.com/local/hfm/",
-    "pass": 3,
-    "first_seen": "2026-12-01"
-   },
-   {
-    "quote": "設立: 1982年2月27日",
-    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "これは、設立以来の利益を着実に",
-    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "設立年月日：",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "pass": 3
-   },
-   {
-    "quote": "（自動車会社）の創業家関係が大株主になっている",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "pass": 3
-   },
-   {
-    "quote": "マツダ創業家は、広島エフエム放送のほか、",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "pass": 3
-   },
-   {
-    "quote": "1982年設立の日本企業",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "pass": 3
-   },
-   {
-    "quote": "1982年設立のラジオ局",
-    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "pass": 3
-   },
-   {
-    "quote": "創業から現在に至るまでの歴史",
-    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
-    "pass": 3
-   },
-   {
-    "quote": "創立当初のカープを広島市民ひとりひとりの寄付で救った「樽募金」のエピソードのように、広島の人々が持っている「支え合う心・団結力」は他のエリアよりも強いと感じています",
-    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
+    "quote": "広島FM 「HFM大運動会」に協賛決定！日根野会計事務所が ... 広島FM 「HFM大運動会」に協賛決定！日根野会計事務所が ... note https://note.com > スポーツ > スポーツ全般",
+    "url": "https://note.com/suezo178/n/nabfe459e2497",
     "pass": 3
    }
   ],
@@ -469,49 +340,45 @@
     "pass": 3
    }
   ],
-  "採用・人数": [
+  "SNS・note（X・検索結果の抜粋）": [
    {
-    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "quote": "江本一真のゴッジ( 広島FM ) on X : \"メッセージ 投稿 はこちら ... 江本一真のゴッジ( 広島FM ) on X : \"メッセージ 投稿 はこちら ... X https://x.com > @hfm_godj",
+    "url": "https://x.com/hfm_godj/status/2125418051013382244",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "テルミックでは、各拠点で一緒に働いてくれる仲間を大募集しております！！",
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "quote": "広島FM 徳永真紀のWEEKEND CONNECT - X 広島FM 徳永真紀のWEEKEND CONNECT - X X https://x.com > hfmconnect",
+    "url": "https://x.com/hfmconnect",
     "pass": 3,
-    "first_seen": "2026-11-06"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
-    "url": "https://www.tel-mic.co.jp/20241216/",
+    "quote": "江本一真のゴッジ( 広島FM ) - X 江本一真のゴッジ( 広島FM ) - X X https://x.com > @hfm_godj",
+    "url": "https://x.com/hfm_godj/status/2124797199624069483",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "テルミックでは、各拠点で一緒に働いてくれる仲間を大募集しております！！",
-    "url": "https://www.tel-mic.co.jp/20241216/",
+    "quote": "江本一真のゴッジ( 広島FM ) (@hfm_godj) / X 江本一真のゴッジ( 広島FM ) (@hfm_godj) / X X https://x.com > hfm_godj",
+    "url": "https://x.com/hfm_godj",
     "pass": 3,
-    "first_seen": "2026-11-05"
+    "first_seen": "2026-12-01"
    },
    {
-    "quote": "採用情報はこちら",
-    "url": "https://hfm.jp/company/",
+    "quote": "江本一真のゴッジ( 広島FM ) on X : \"#ライスボール から ... 江本一真のゴッジ( 広島FM ) on X : \"#ライスボール から ... X https://twitter.com > @hfm_godj",
+    "url": "https://twitter.com/hfm_godj/status/2125496216259858558",
+    "pass": 3,
+    "first_seen": "2026-12-01"
+   },
+   {
+    "quote": "Mash The Radio (@hfm_mash) / X Mash The Radio (@hfm_mash) / X X https://x.com > hfm_mash",
+    "url": "https://x.com/hfm_mash",
     "pass": 3
    },
    {
-    "quote": "弊社では現在、事業拡大につき、新卒・中途ともに積極的に採用活動を行っております",
-    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
-    "pass": 3
-   },
-   {
-    "quote": "採用情報はこちら",
-    "url": "https://hfm.jp/company/sales/",
-    "pass": 3
-   },
-   {
-    "quote": "採用情報はこちら",
-    "url": "https://hfm.jp/topics/26724/",
+    "quote": "DAYS！( 広島FM ) (@DAYShfm) / X DAYS！( 広島FM ) (@DAYShfm) / X X https://x.com > DAYShfm",
+    "url": "https://x.com/DAYShfm",
     "pass": 3
    }
   ],
@@ -602,6 +469,83 @@
    {
     "quote": "『ブルーヌード』のご紹介をさせていただきました",
     "url": "https://note.com/leelamusic/n/n61dff6556ace",
+    "pass": 3
+   }
+  ],
+  "採用・人数": [
+   {
+    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "テルミックでは、各拠点で一緒に働いてくれる仲間を大募集しております！！",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
+    "url": "https://www.tel-mic.co.jp/20241216/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "テルミックでは、各拠点で一緒に働いてくれる仲間を大募集しております！！",
+    "url": "https://www.tel-mic.co.jp/20241216/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "採用情報はこちら",
+    "url": "https://hfm.jp/company/",
+    "pass": 3
+   },
+   {
+    "quote": "弊社では現在、事業拡大につき、新卒・中途ともに積極的に採用活動を行っております",
+    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
+    "pass": 3
+   },
+   {
+    "quote": "採用情報はこちら",
+    "url": "https://hfm.jp/company/sales/",
+    "pass": 3
+   },
+   {
+    "quote": "採用情報はこちら",
+    "url": "https://hfm.jp/topics/26724/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "広島FM （hfm.jp - Facebook 広島FM （hfm.jp - Facebook Facebook https://www.facebook.com > hfm.jp > posts > 広島fm恒...",
+    "url": "https://www.facebook.com/hfm.jp/posts/%E5%BA%83%E5%B3%B6fm%E6%81%92%E4%BE%8B%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88hfm%E3%83%A9%E3%83%B3%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%83%AC%E3%81%8C%E3%83%91%E3%83%AF%E3%83%BC%E3%82%A2%E3%83%83%E3%83%97%E4%BB%8A%E5%B9%B4%E3%81%AFhfm%E5%A4%A7%E9%81%8B%E5%8B%95%E4%BC%9A%E3%82%9212%E6%9C%8820%E6%97%A5%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E5%BA%83%E5%B3%B6fm%E3%82%92%E6%99%AE%E6%AE%B5%E3%81%8B%E3%82%89%E8%81%9E%E3%81%84%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95/1792475156215699/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "DAYS！ （ 広島FM ） (@hfm.days) - Facebook DAYS！ （ 広島FM ） (@hfm.days) - Facebook Facebook https://www.facebook.com > ... > Radio station",
+    "url": "https://www.facebook.com/hfm.days/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "広島FM （hfm.jp - Facebook 広島FM （hfm.jp - Facebook Facebook https://www.facebook.com > ... > Radio station",
+    "url": "https://www.facebook.com/hfm.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "広島FM （hfm.jp) (@hfm.jp) - Videos - Facebook 広島FM （hfm.jp) (@hfm.jp) - Videos - Facebook Facebook https://www.facebook.com > ... > 広島FM （hfm.jp)",
+    "url": "https://www.facebook.com/hfm.jp/videos/",
+    "pass": 3
+   }
+  ],
+  "株主構成": [
+   {
+    "quote": "（自動車会社）の創業家関係が大株主になっている",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "pass": 3
    }
   ],
@@ -747,58 +691,126 @@
     "pass": 3
    }
   ],
-  "SNS・note（note・検索結果の抜粋）": [
+  "製造業の顧客": [
    {
-    "quote": "HFM（ 広島エフエム ）のラジオ番組「クラシカルホリデー」に ... HFM（ 広島エフエム ）のラジオ番組「クラシカルホリデー」に ... note https://note.com > 音楽 > ヒーリング・ニューエイジ",
-    "url": "https://note.com/leelamusic/n/n61dff6556ace",
-    "pass": 3
+    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
    },
    {
-    "quote": "広島FM 「HFM大運動会」に協賛決定！日根野会計事務所が ... 広島FM 「HFM大運動会」に協賛決定！日根野会計事務所が ... note https://note.com > スポーツ > スポーツ全般",
-    "url": "https://note.com/suezo178/n/nabfe459e2497",
-    "pass": 3
+    "quote": "年間2000社工場見学受け入れしております♪ご依頼は随時受付けております🙋‍♀️",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "刈谷本社工場、りんくう常滑スマート工場🏢、どちらもお気軽にお問合せください",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "製造業を元気にするラジオ番組「テル⭐️ラジ」情報も配信中📻✨",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "360°VR工場見学",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "りんくう常滑工場・営業所／検査・出荷センター",
+    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "パーソナリティ 工場長、広報担当と一緒に、『ものづくり』や『採用関係』、『テル★ラジ』についてお話させていただきました！！",
+    "url": "https://www.tel-mic.co.jp/20241216/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "年間2000社工場見学受け入れしております♪ご依頼は随時受付けております🙋‍♀️",
+    "url": "https://www.tel-mic.co.jp/20241216/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "刈谷本社工場、りんくう常滑スマート工場🏢、どちらもお気軽にお問合せください",
+    "url": "https://www.tel-mic.co.jp/20241216/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "製造業を元気にするラジオ番組「テル⭐️ラジ」情報も配信中📻✨",
+    "url": "https://www.tel-mic.co.jp/20241216/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "「製造業の女性活躍」をテーマに、あいち女性輝きカンパニー異業...",
+    "url": "https://www.tel-mic.co.jp/20241216/",
+    "pass": 3,
+    "first_seen": "2026-11-05"
    }
   ],
-  "SNS・note（X・検索結果の抜粋）": [
+  "創業年度": [
    {
-    "quote": "江本一真のゴッジ( 広島FM ) on X : \"メッセージ 投稿 はこちら ... 江本一真のゴッジ( 広島FM ) on X : \"メッセージ 投稿 はこちら ... X https://x.com > @hfm_godj",
-    "url": "https://x.com/hfm_godj/status/2125418051013382244",
-    "pass": 3,
-    "first_seen": "2026-12-04"
-   },
-   {
-    "quote": "江本一真のゴッジ( 広島FM ) - X 江本一真のゴッジ( 広島FM ) - X X https://x.com > @hfm_godj",
-    "url": "https://x.com/hfm_godj/status/2124797199624069483",
+    "quote": "広島FMは1982年（昭和57年）2月に設立",
+    "url": "https://tabetainjya.com/local/hfm/",
     "pass": 3,
     "first_seen": "2026-12-01"
    },
    {
-    "quote": "江本一真のゴッジ( 広島FM ) (@hfm_godj) / X 江本一真のゴッジ( 広島FM ) (@hfm_godj) / X X https://x.com > hfm_godj",
-    "url": "https://x.com/hfm_godj",
+    "quote": "設立: 1982年2月27日",
+    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "江本一真のゴッジ( 広島FM ) on X : \"#ライスボール から ... 江本一真のゴッジ( 広島FM ) on X : \"#ライスボール から ... X https://twitter.com > @hfm_godj",
-    "url": "https://twitter.com/hfm_godj/status/2125496216259858558",
+    "quote": "これは、設立以来の利益を着実に",
+    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
     "pass": 3,
-    "first_seen": "2026-12-01"
+    "first_seen": "2026-11-08"
    },
    {
-    "quote": "Mash The Radio (@hfm_mash) / X Mash The Radio (@hfm_mash) / X X https://x.com > hfm_mash",
-    "url": "https://x.com/hfm_mash",
+    "quote": "設立年月日：",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "pass": 3
    },
-   {
-    "quote": "DAYS！( 広島FM ) (@DAYShfm) / X DAYS！( 広島FM ) (@DAYShfm) / X X https://x.com > DAYShfm",
-    "url": "https://x.com/DAYShfm",
-    "pass": 3
-   }
-  ],
-  "株主構成": [
    {
     "quote": "（自動車会社）の創業家関係が大株主になっている",
     "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "pass": 3
+   },
+   {
+    "quote": "マツダ創業家は、広島エフエム放送のほか、",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "pass": 3
+   },
+   {
+    "quote": "1982年設立の日本企業",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "pass": 3
+   },
+   {
+    "quote": "1982年設立のラジオ局",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "pass": 3
+   },
+   {
+    "quote": "創業から現在に至るまでの歴史",
+    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
+    "pass": 3
+   },
+   {
+    "quote": "創立当初のカープを広島市民ひとりひとりの寄付で救った「樽募金」のエピソードのように、広島の人々が持っている「支え合う心・団結力」は他のエリアよりも強いと感じています",
+    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
     "pass": 3
    }
   ],
@@ -1028,6 +1040,12 @@
   ],
   "検索結果の抜粋": [
    {
+    "quote": "広島FM の聴き方 — 広島FM の聴き方 hfm.jp https://hfm.jp > listen",
+    "url": "https://hfm.jp/listen/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
     "quote": "広島 エフエム放送株式会社 - Teamがん対策ひろしま — 広島 エフエム放送株式会社 - Teamがん対策ひろしま 広島県公式ホームページ https://www.pref.hiroshima.lg.jp > site > kigyo-hfm",
     "url": "https://www.pref.hiroshima.lg.jp/site/team-gantaisaku/kigyo-hfm.html",
     "pass": 3,
@@ -1242,8 +1260,8 @@
     "method": "http"
    },
    {
-    "url": "https://hfm.jp/company/",
-    "status": "ok",
+    "url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "status": "http_429",
     "method": "http"
    },
    {
@@ -1252,7 +1270,12 @@
     "method": "http"
    },
    {
-    "url": "https://madeinlocal.jp/category/companies/hiroshima009",
+    "url": "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hiroshima-mac.com/technology_cases/",
     "status": "ok",
     "method": "http"
    },
@@ -1262,12 +1285,12 @@
     "method": "http"
    },
    {
-    "url": "https://www.tel-mic.co.jp/topics/20241216",
+    "url": "https://www.youtube.com/watch?v=xr9jI57zDeY",
     "status": "ok",
-    "method": "http"
+    "method": "browser"
    },
    {
-    "url": "https://www.pref.hiroshima.lg.jp/site/hcm-hatarakikata/telework-seizougyou.html",
+    "url": "https://hfm.jp/company/sales/",
     "status": "ok",
     "method": "http"
    },
@@ -1277,12 +1300,7 @@
     "method": "http"
    },
    {
-    "url": "https://hfm.jp/company/sales/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fmhigashi.jp/ad-price/",
+    "url": "https://freetherock.com/service/radiocm/station/",
     "status": "ok",
     "method": "http"
    },
@@ -1302,12 +1320,7 @@
     "method": "http"
    },
    {
-    "url": "https://x.com/hfm_godj",
-    "status": "robots_disallowed",
-    "method": ""
-   },
-   {
-    "url": "https://x.com/hfm_mash",
+    "url": "https://x.com/hfmconnect",
     "status": "robots_disallowed",
     "method": ""
    },
@@ -1317,12 +1330,12 @@
     "method": ""
    },
    {
-    "url": "https://www.facebook.com/hfm.days/",
+    "url": "https://www.facebook.com/hfm.jp/videos/",
     "status": "robots_disallowed",
     "method": ""
    },
    {
-    "url": "https://x.com/hfm_godj/status/2125418051013382244",
+    "url": "https://www.facebook.com/hfm.jp/posts/%E5%BA%83%E5%B3%B6fm%E6%81%92%E4%BE%8B%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88hfm%E3%83%A9%E3%83%B3%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%83%AC%E3%81%8C%E3%83%91%E3%83%AF%E3%83%BC%E3%82%A2%E3%83%83%E3%83%97%E4%BB%8A%E5%B9%B4%E3%81%AFhfm%E5%A4%A7%E9%81%8B%E5%8B%95%E4%BC%9A%E3%82%9212%E6%9C%8820%E6%97%A5%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E5%BA%83%E5%B3%B6fm%E3%82%92%E6%99%AE%E6%AE%B5%E3%81%8B%E3%82%89%E8%81%9E%E3%81%84%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95/1792475156215699/",
     "status": "robots_disallowed",
     "method": ""
    }
@@ -1335,12 +1348,12 @@
     "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "https://hfm.jp/company/",
     "https://www.chugoku-np.co.jp/articles/-/649733",
+    "https://www.soumu.go.jp/main_content/000531583.pdf",
     "https://www.hiroshima-fm.co.jp/",
+    "https://prtimes.com/finance/7240001009126/settlement",
     "https://madeinlocal.jp/category/companies/hiroshima009",
     "https://www.higashihiroshima-digital.com/report/news-komatsu-2608/",
-    "https://compalyze.co.jp/company/7240001009126",
-    "https://catr.jp/companies/12bc8/14242",
-    "https://www.sbigroup.co.jp/news/2024/1009_14964.html"
+    "http://blog.livedoor.jp/thp_cfm/archives/51607933.html"
    ],
    "engines": [
     "yahoo_jp"
@@ -1353,33 +1366,30 @@
     "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
     "https://hfm.jp/company/",
     "https://madeinlocal.jp/category/companies/hiroshima009",
-    "https://www.soumu.go.jp/main_content/000531583.pdf",
     "https://fmhigashi.jp/about/",
     "https://www.hiroshima-fm.co.jp/",
+    "https://www.soumu.go.jp/main_content/000531583.pdf",
     "https://compalyze.co.jp/company/7240001009126",
     "https://tabetainjya.com/local/hfm/",
-    "https://jpm.sendenkaigi.com/detail/723",
-    "https://ja.wikipedia.org/wiki/広島エフエム放送"
+    "https://jpm.sendenkaigi.com/detail/723"
    ],
    "engines": [
-    "ddgs:bing",
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 22
+   "n_hits": 9
   },
   {
    "query": "エフエム広島 売上高 OR 年商",
    "results": [
-    "https://hfm.jp/company/",
-    "https://prtimes.com/finance/7240001009126/settlement",
-    "https://madeinlocal.jp/category/companies/hiroshima009",
     "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
+    "https://prtimes.com/finance/7240001009126/settlement",
     "https://ryo-nakamura1.hatenablog.jp/entry/2025/09/24/160000_4",
-    "https://www.hiroshima-fm.co.jp/",
+    "https://companies.db.ei-and.co.jp/companies/7240001009126",
     "https://catr.jp/companies/12bc8/14242",
-    "https://compalyze.co.jp/company/7240001009126",
-    "https://fumadata.com/search/detail/1675186"
+    "https://hfm.jp/topics/25863/",
+    "https://fumadata.com/search/detail/1675186",
+    "https://www.digital-dokusho.jp/industry/jfn-fmradiostation/",
+    "https://catr.jp/companies/12bc8/14242/settlements/3bb69/318005"
    ],
    "engines": [
     "yahoo_jp"
@@ -1389,42 +1399,38 @@
   {
    "query": "エフエム広島 製造業 導入事例",
    "results": [
-    "https://www.fmi.co.jp/",
-    "https://www.tel-mic.co.jp/topics/20241216",
-    "https://www.pref.hiroshima.lg.jp/site/hcm-hatarakikata/telework-seizougyou.html",
-    "https://radiko.jp/r_seasons/10018707",
     "https://hiroshima-mac.com/technology_cases/",
-    "https://suite.logosware.com/storm-maker/voice/fmg-mission/",
-    "https://www.instagram.com/p/Clz4StyBk2J/",
+    "https://www.fmi.co.jp/",
     "https://www.youtube.com/watch?v=xr9jI57zDeY",
-    "https://kintone-sol.cybozu.co.jp/cases/",
-    "https://smart-factory.funaisoken.co.jp/blogs/column/factorydx-5900"
+    "https://www.h-jf.jp/",
+    "https://hfm.jp/company/sales/",
+    "https://dx-hiroshima.jp/jirei/",
+    "https://www.tel-mic.co.jp/topics/20241216",
+    "https://mono.ipros.com/search/company/?city=34101",
+    "https://open.spotify.com/show/7fS7ivDRK7jp5SOo1j4YSh"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "エフエム広島 料金",
    "results": [
-    "https://www.radioad.jp/adcharge/chugoku/",
     "https://hfm.jp/company/sales/",
+    "https://www.radioad.jp/adcharge/chugoku/",
+    "https://freetherock.com/service/radiocm/station/",
     "https://fmhigashi.jp/ad-price/",
-    "https://freetherock.com/service/radiocm/station/hfm/",
+    "https://hfm.jp/listen/",
+    "https://otonal.co.jp/radio-cm-price",
     "https://radiocm-pro.com/price-list/",
-    "https://otonal.co.jp/radio-cm-price/chugoku",
     "https://761.jp/fee/",
-    "https://fm777.co.jp/price/",
-    "https://radiko.jp/index/HFM/",
-    "https://radiocmbox.com/tyuushiko/hfm.html"
+    "https://freetherock.com/service/radiocm/station/hfm/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 9
   },
   {
    "query": "エフエム広島 社長 インタビュー",
@@ -1433,98 +1439,90 @@
     "https://hfm.jp/topics/18349/",
     "https://www.keylex.jp/news/entry-295.html",
     "https://ja.wikipedia.org/wiki/%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E6%94%BE%E9%80%81",
-    "https://www.youtube.com/playlist?list=PL_okWFq0n7nuxstOnwd-WYf53qE9uSnHz",
-    "https://www.hitp.ac.jp/article5826/",
-    "https://www.japanfmnetwork.com/association/823",
     "https://madeinlocal.jp/category/companies/hiroshima009",
-    "https://www.d-department.com/item/DD_EVENT_63296.html?srsltid=AY6E9621QwdwqtF3m1aHD6YnopjmMX7hXjP5v4aTTMiqF3T7EU8-SoZu",
-    "https://ja.wikipedia.org/wiki/広島エフエム放送"
+    "https://www.d-department.com/item/DD_EVENT_63296.html?srsltid=AY6E961iLcarSiDhoiXnAjafotUYITefi2J2-Vnl6fSURbLPHBpdESWW",
+    "https://www.japanfmnetwork.com/association/282",
+    "https://www.instagram.com/p/DY9b_3Nkwng/",
+    "https://www.youtube.com/playlist?list=PL_okWFq0n7nuxstOnwd-WYf53qE9uSnHz"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "site:note.com エフエム広島",
    "results": [
     "https://note.com/hitokuchime_1031/n/ncbc4ac4fa20c",
-    "https://note.com/hfmpush/n/nef34a1e4b75f",
     "https://note.com/leelamusic/n/nb728886e0117",
     "https://note.com/tag/%E5%BA%83%E5%B3%B6FM",
     "https://note.com/apt_yucca456/m/mf4673a74414c",
-    "https://note.com/masa197362/n/n8624a315cd8e",
-    "https://note.com/makine_official/n/n6b45efcd421f",
+    "https://note.com/hfmpush/n/nef34a1e4b75f",
     "https://note.com/suezo178/n/n70ad868d5e7c",
-    "https://note.com/subarutk/n/n04a1b151f827",
-    "https://note.com/je3kmz/n/n9a0317ee47d3"
+    "https://note.com/suezo178/n/n46f5c0c6acba",
+    "https://note.com/apt_yucca456",
+    "https://note.com/onsen_photo/n/na73a690457a7"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "site:x.com エフエム広島",
    "results": [
     "https://x.com/hiroshimafm",
     "https://x.com/FM_higashi",
+    "https://x.com/hiroshimafm/status/2128069606258659331",
+    "https://x.com/hfmconnect",
     "https://x.com/hfm_godj",
+    "https://x.com/HFMRIO",
     "https://x.com/hfm_mash",
-    "https://x.com/okubox9",
-    "https://x.com/satoruman50",
-    "https://x.com/officeaugusta/status/2124999929764671784",
-    "https://x.com/hiroshimafm/status/2126608846164738213",
-    "https://x.com/UNIVERSAL_INTER/status/2117157701964988657",
-    "https://help.x.com/zh-cn/managing-your-account"
+    "https://x.com/DAYShfm",
+    "https://x.com/5colors_hfm",
+    "https://x.com/okubox9"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 13
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com エフエム広島",
    "results": [
-    "https://www.linkedin.com/company/fm-recruitment/about/",
-    "https://jp.linkedin.com/in/hirofumi-hr-fm-sugimoto-48449938",
     "https://jp.linkedin.com/posts/kento-iwata-b10a92179_%E5%BA%83%E5%B3%B6%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0%E3%81%AE%E6%AF%8E%E9%80%B1%E7%81%AB%E6%9B%9C%E6%97%A517%E6%99%8235%E5%88%86%E6%94%AF%E5%BA%97%E9%95%B7%E3%81%8C%E3%83%AC%E3%82%AE%E3%83%A5%E3%83%A9%E3%83%BC%E5%87%BA%E6%BC%94%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%9912%E6%9C%88-activity-7382004476985090048-QvW8",
     "https://jp.linkedin.com/in/shiori-hosokawa-34a1a117a",
-    "https://jp.linkedin.com/in/yuichi-emoto-09996742",
-    "https://jp.linkedin.com/jobs/view/construction-engineer-i-c-instrumentation-and-control-at-micron-technology-4457471387",
+    "https://jp.linkedin.com/in/hirofumi-hr-fm-sugimoto-48449938",
     "https://jp.linkedin.com/in/%E7%9B%B4%E6%A8%B9-%E5%BA%83%E5%B3%B6-967bb7116",
-    "https://jp.linkedin.com/jobs/mining-engineer-jobs",
-    "https://jp.linkedin.com/in/manabu-aizawa-215b26a8",
-    "https://www.linkedin.com/company/広島エフエム放送（株）"
+    "https://jp.linkedin.com/in/yuichi-emoto-09996742",
+    "https://jp.linkedin.com/company/%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%82%A8%E3%83%95%E3%82%A8%E3%83%A0",
+    "https://jp.linkedin.com/in/%E5%8B%9D%E6%98%AD-%E5%B0%BE%E6%9C%AC-974b121a9",
+    "https://jp.linkedin.com/in/kie-nakajima-600685433",
+    "https://jp.linkedin.com/in/andrewgibler"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 9
   },
   {
    "query": "site:facebook.com エフエム広島",
    "results": [
     "https://www.facebook.com/hfm.jp/",
-    "https://www.facebook.com/p/FM%E6%9D%B1%E5%BA%83%E5%B3%B6-897MHz-100063172451344/",
-    "https://www.facebook.com/fmhatsukaichi/",
-    "https://www.facebook.com/hfm.days/",
-    "https://www.facebook.com/FMHAMSTAR/",
     "https://www.facebook.com/hfm.jp/videos/",
-    "https://www.facebook.com/ElisabethUniversityofMusic/posts/%E5%BA%83%E5%B3%B6fm%E3%81%AB%E3%81%A6%E6%94%BE%E9%80%81%E4%B8%AD%E3%81%AE%E3%83%A9%E3%82%B8%E3%82%AA%E3%82%A8%E3%83%AA%E3%82%B6%E3%83%99%E3%83%88%E9%9F%B3%E6%A5%BD%E5%A4%A7%E5%AD%A6presents%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%BA%E3%81%AE%E6%89%89-11%E6%9C%8829%E6%97%A512%E6%9C%886%E6%97%A5%E3%81%AE%E6%94%BE%E9%80%81%E3%81%AB%E3%81%AF%E6%BC%94%E5%A5%8F%E5%AD%A6%E7%A7%91%E9%8D%B5%E7%9B%A4%E6%A5%BD%E5%99%A8%E5%B0%82%E6%94%BB%E3%82%88%E3%82%8A%E4%B9%85%E4%BF%9D%E5%8D%83%E5%B0%8B-%E5%87%86%E6%95%99%E6%8E%88%E3%81%8C%E7%99%BB%E5%A0%B4%E3%81%97%E3%81%BE%E3%81%99/1672643871326709/",
+    "https://www.facebook.com/hfm.jp/posts/%E5%BA%83%E5%B3%B6fm%E6%81%92%E4%BE%8B%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88hfm%E3%83%A9%E3%83%B3%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%83%AC%E3%81%8C%E3%83%91%E3%83%AF%E3%83%BC%E3%82%A2%E3%83%83%E3%83%97%E4%BB%8A%E5%B9%B4%E3%81%AFhfm%E5%A4%A7%E9%81%8B%E5%8B%95%E4%BC%9A%E3%82%9212%E6%9C%8820%E6%97%A5%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E5%BA%83%E5%B3%B6fm%E3%82%92%E6%99%AE%E6%AE%B5%E3%81%8B%E3%82%89%E8%81%9E%E3%81%84%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95/1792475156215699/",
+    "https://www.facebook.com/fmhatsukaichi/",
     "https://www.facebook.com/hfm.days/community/?locale=ja_JP",
-    "https://www.facebook.com/sanfrecce.hiroshima.official/posts/up-next-%E6%AC%A1%E3%81%AF%E3%83%9B%E3%83%BC%E3%83%A0%E3%81%A7%E6%A8%AA%E6%B5%9Cfm%E3%81%A8%E5%AF%BE%E6%88%A6%E3%81%97%E3%81%BE%E3%81%99-i%E3%83%9B%E3%83%BC%E3%83%A0%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%81%AF%E3%82%B5%E3%83%B3%E3%83%95%E3%83%AC%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%82%88%E3%82%8A%E3%81%8A%E8%B2%B7%E3%81%84%E6%B1%82%E3%82%81%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84-%E5%AE%8C%E5%A3%B2%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%9F%E8%A9%A6%E5%90%88%E3%82%82%E3%81%94%E8%B3%BC%E5%85%A5%E5%BE%8C%E3%81%AB%E6%9D%A5%E5%A0%B4%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%8F%E3%81%AA%E3%81%A3/1698594158289050/",
-    "https://www.facebook.com/p/%E3%82%AF%E3%83%A9%E3%82%B7%E3%82%AB%E3%83%AB%E3%83%9B%E3%83%AA%E3%83%87%E3%83%BC-100056436083385/"
+    "https://www.facebook.com/100057570245191/posts/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-%E3%81%93%E3%81%AE%E5%BA%A6%E5%BA%83%E5%B3%B6fm-hfm%E7%A5%9E%E5%8E%9F%E9%9A%86%E7%A7%80%E3%81%AEgood-jog-mog-around-hiroshima-%E3%81%A8%E3%81%84%E3%81%86%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%86%85%E3%81%AE%E3%81%8A%E3%81%84%E3%81%97%E3%81%84%E9%A3%9F%E3%81%B9%E7%89%A9%E9%A3%B2%E3%81%BF%E7%89%A9%E3%82%92%E7%B4%B9%E4%BB%8B%E3%81%99%E3%82%8B%E3%82%B3%E3%83%BC%E3%83%8A%E3%83%BC%E3%81%A7%E7%94%B0/1638020954793564/",
+    "https://www.facebook.com/junpei.nagao.9/posts/%E5%BA%83%E5%B3%B6fm%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AE%E8%A1%97%E3%81%A7%E4%BC%9A%E3%81%88%E3%81%9F%E3%82%89%E3%81%84%E3%81%84%E3%81%AD%E6%97%A9%E3%81%84%E3%82%82%E3%81%AE%E3%81%A71%E5%B9%B4%E9%96%93%E7%B6%9A%E3%81%91%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%9D%E3%81%97%E3%81%A6%E5%9B%9E%E6%95%B0%E3%82%8259%E5%9B%9E%E5%BC%95%E3%81%8D%E7%B6%9A%E3%81%8D%E7%B2%BE%E9%80%B2%E3%81%84%E3%81%9F%E3%81%97%E3%81%BE%E3%81%99-%E3%81%9D%E3%81%97%E3%81%A659%E5%9B%9E%E7%9B%AE%E3%81%AE%E3%82%B2%E3%82%B9%E3%83%88%E3%81%AF-%E6%9C%AB%E5%90%89-%E7%90%86-%E3%81%95%E3%82%93%E3%81%AA%E3%82%93%E3%81%A0/37780696858244640/",
+    "https://www.facebook.com/city.higashihiroshima/posts/fm%E6%9D%B1%E5%BA%83%E5%B3%B6897mhz-%E6%9D%B1%E5%BA%83%E5%B3%B6%E3%83%A9%E3%82%A4%E3%83%96%E7%9A%86%E3%81%95%E3%82%93%E3%81%AF%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B%E9%9B%BB%E5%8B%95%E3%82%AD%E3%83%83%E3%82%AF%E3%83%9C%E3%83%BC%E3%83%89%E3%82%84%E9%9B%BB%E5%8B%95%E3%82%A2%E3%82%B7%E3%82%B9%E3%83%88%E8%87%AA%E8%BB%A2%E8%BB%8A%E5%A4%A7%E5%AD%A6%E3%81%A8%E9%80%A3%E6%90%BA%E3%81%97%E3%81%9F%E3%81%BE%E3%81%A1%E3%81%A5%E3%81%8F%E3%82%8A%E5%A4%A7%E5%AD%A6%E3%81%A8%E4%BC%81%E6%A5%AD%E8%A1%8C%E6%94%BF%E3%81%8C%E9%80%A3%E6%90%BA%E3%81%97%E8%AA%B0%E3%82%82%E3%81%8C%E6%9A%AE%E3%82%89%E3%81%97%E3%82%84%E3%81%99%E3%81%84%E3%81%BE/1575921437900424/",
+    "https://www.facebook.com/p/FM%E6%9D%B1%E5%BA%83%E5%B3%B6-897MHz-100063172451344/",
+    "https://www.facebook.com/hfm.days/"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 10
   },
   {
    "query": "エフエム広島 note 社長",
@@ -1535,54 +1533,66 @@
     "https://note.com/tag/%E5%BA%83%E5%B3%B6FM",
     "https://note.com/suezo178/n/n70ad868d5e7c",
     "https://note.com/hitokuchime_1031/n/ncbc4ac4fa20c",
-    "https://note.com/apt_yucca456/m/md8217ce97617",
     "https://note.com/apt_yucca456/m/m5f932a2f7659",
-    "https://ja.wikipedia.org/wiki/広島エフエム放送",
-    "https://leadersclub.chugoku-np.co.jp/posts/093"
-   ],
-   "engines": [
-    "ddgs:google",
-    "yahoo_jp"
-   ],
-   "n_hits": 15
-  },
-  {
-   "query": "エフエム広島 X 投稿",
-   "results": [
-    "https://x.com/hiroshimafm",
-    "https://x.com/hfm_godj/status/2125418051013382244",
-    "https://hfm.jp/request/",
-    "https://news.radiko.jp/article/edit/55506/",
-    "https://hfm.jp/program/carp/",
-    "http://twitter.com/HP_OJISAN",
-    "https://www.instagram.com/hfm_godj/",
-    "https://x.com/hfm_godj/status/2123945354945343670"
+    "https://www.instagram.com/p/DgJvgurBpDU/"
    ],
    "engines": [
     "yahoo_jp"
    ],
    "n_hits": 8
+  },
+  {
+   "query": "エフエム広島 X 投稿",
+   "results": [
+    "https://x.com/hiroshimafm",
+    "https://hfm.jp/",
+    "https://www.youtube.com/watch?v=ByXvrq2IfQw",
+    "http://twitter.com/HP_OJISAN",
+    "https://x.com/hfm_godj",
+    "https://www.instagram.com/hfm.jp/",
+    "https://www.facebook.com/hfm.jp/",
+    "https://hfm.jp/request/",
+    "https://podcasts.apple.com/jp/podcast/%E5%BA%83%E5%B3%B6fm-%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E3%82%B9/id1660224230"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   }
  ],
  "missing": {
-  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
-  "資本金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
-  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
-  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
-  "事業内容": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
-  "許認可": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）",
-  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部23頁・検索12回）"
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "許認可": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）",
+  "代表者": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部22頁・検索12回）"
  },
  "new_this_run": {
   "SNS・note（X・検索結果の抜粋）": [
    {
-    "quote": "江本一真のゴッジ( 広島FM ) on X : \"メッセージ 投稿 はこちら ... 江本一真のゴッジ( 広島FM ) on X : \"メッセージ 投稿 はこちら ... X https://x.com > @hfm_godj",
-    "url": "https://x.com/hfm_godj/status/2125418051013382244",
+    "quote": "広島FM 徳永真紀のWEEKEND CONNECT - X 広島FM 徳永真紀のWEEKEND CONNECT - X X https://x.com > hfmconnect",
+    "url": "https://x.com/hfmconnect",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "広島FM （hfm.jp - Facebook 広島FM （hfm.jp - Facebook Facebook https://www.facebook.com > hfm.jp > posts > 広島fm恒...",
+    "url": "https://www.facebook.com/hfm.jp/posts/%E5%BA%83%E5%B3%B6fm%E6%81%92%E4%BE%8B%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88hfm%E3%83%A9%E3%83%B3%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%81%E3%83%A3%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%83%AC%E3%81%8C%E3%83%91%E3%83%AF%E3%83%BC%E3%82%A2%E3%83%83%E3%83%97%E4%BB%8A%E5%B9%B4%E3%81%AFhfm%E5%A4%A7%E9%81%8B%E5%8B%95%E4%BC%9A%E3%82%9212%E6%9C%8820%E6%97%A5%E6%97%A5%E3%81%AB%E9%96%8B%E5%82%AC%E3%81%97%E3%81%BE%E3%81%99%E5%BA%83%E5%B3%B6fm%E3%82%92%E6%99%AE%E6%AE%B5%E3%81%8B%E3%82%89%E8%81%9E%E3%81%84%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95/1792475156215699/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "広島FM の聴き方 — 広島FM の聴き方 hfm.jp https://hfm.jp > listen",
+    "url": "https://hfm.jp/listen/",
     "pass": 3,
     "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 27,
+ "runs": 28,
  "first_researched_at": "2026-11-04T15:02:00.302442+00:00"
 }

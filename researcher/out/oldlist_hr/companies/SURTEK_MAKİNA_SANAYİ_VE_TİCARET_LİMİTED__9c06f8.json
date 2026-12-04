@@ -1,0 +1,569 @@
+{
+ "name": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T17:30:59.543393+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "This product is provided by the company SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+    "url": "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "pass": 3
+   },
+   {
+    "quote": "Other Products of the Company",
+    "url": "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Industrial auxiliary systems",
+    "url": "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Parts Cleaning Machine",
+    "url": "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.surtek.com.tr/en-US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.surtek.com.tr/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://surtek.net/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=684289145344_1790208000168",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://surtek.net/our-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.surtek.com.tr/en-US",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/surtek-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://usa.urrea.com/brand-surtek",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.athenaswc.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elisaindustriq.com/resources/customer-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.silcotek.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cn.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.surtek.com.tr/en-US/contact/1410",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/surtekmakina/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://surtek.net/our-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/surtek-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/250354-18",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/surtec-international/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/truora",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.surtek.com.tr/",
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.surtek.com.tr/tr-TR/iletisim/6",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://tr.linkedin.com/posts/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti._jewelrycleaning-steamcleaning-surfacefinishing-activity-7366107260680306688-nCkO",
+    "https://rocketreach.co/surtek-endustri-makinalari-sanayi-ve-ticaret-ltd-sti-profile_b40899bdff9030bc",
+    "https://sgpgrid.com/company/surtek-makina-sanayi-ve-ticaret-ltd-ti-ID0000",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.surtek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.surtek.com.tr/en-US",
+    "https://www.surtek.com.tr/en-US/contact/1410",
+    "https://surtek.net/our-services/",
+    "https://cn.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.surtek.com.tr/en-US/about-us/2683",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.surtec.com/en/",
+    "https://www.maktekfuari.com/en/brand/surtek-makina-sanayi-ve-ticaret-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 株式会社",
+   "results": [
+    "https://cn.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.surtek.com.tr/en-US/contact/1410",
+    "https://surtek.net/our-services/",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://usa.urrea.com/brand-surtek",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.surtek.com.tr/en-US",
+    "https://www.linkedin.com/company/surtek-inc.",
+    "https://www.surtek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "ＳＵＲＴＥＫ　ＭＡＫİＮＡ　ＳＡＮＡＹİ　ＶＥ　ＴİＣＡＲＥＴ　ＬİＭİＴＥＤ　ŞİＲＫＥＴİ",
+   "results": [
+    "https://www.surtek.com.tr/",
+    "https://www.surtek.com.tr/en-US",
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.maktekfuari.com/product-detail/brand/surtek-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.surtek.com.tr/en-US/contact/1410",
+    "https://surtek.net/our-services/",
+    "https://www.surteknik.com/",
+    "https://www.surtek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SURTEKMAKİNASANAYİVETİCARETLİMİTEDŞİRKETİ",
+   "results": [
+    "https://cn.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.surtek.com.tr/tr-TR/iletisim/6",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.surtek.com.tr/",
+    "https://www.maktekfuari.com/product-detail/brand/surtek-makina-sanayi-ve-ticaret-limited-sirketi",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://surtek.net/our-services/",
+    "https://yandex.com.tr/maps/org/surtek_endustri_makineleri_san/90183266365/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://www.surtek.com.tr/en-US",
+    "https://surtek.net/our-services/",
+    "https://www.linkedin.com/company/surtek-inc.",
+    "https://usa.urrea.com/brand-surtek",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://www.surtec.com/en/",
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.zerust.com/worldwidecontacts/asia/japan/",
+    "https://www.surtek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本",
+   "results": [
+    "https://www.surtek.com.tr/en-US/contact/1410",
+    "https://surtek.net/our-services/",
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://usa.urrea.com/brand-surtek",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.surtek.com.tr/en-US",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://surtek.net/about-us/",
+    "https://www.sce.com/ja/home",
+    "https://www.surtek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ K.K.",
+   "results": [
+    "https://www.surtek.com.tr/",
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.surtek.com.tr/tr-TR/iletisim/6",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://surtek.net/our-services/",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://usa.urrea.com/brand-surtek",
+    "https://yandex.com.tr/maps/org/surtek_endustri_makineleri_san/90183266365/",
+    "https://www.surtek.com.tr/en/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 日本 導入",
+   "results": [
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.surtek.com.tr/en-US",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://www.maktekfuari.com/en/product-detail/otec-df-standart-serisi",
+    "https://surtek.net/product/",
+    "https://usa.urrea.com/brand-surtek",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.youtube.com/watch?v=0FSC5cJertQ",
+    "https://www.surtek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.surtek.com.tr/",
+    "https://surtek.net/product/",
+    "https://product.torexsemi.com/ja/sample-and-purchase/distributor?_pid=684289145344_1790208000168",
+    "https://smd.co.jp/dealers/",
+    "https://hotas.biz/agency/",
+    "https://www.aokitech.co.jp/company_network_sales_agencies",
+    "https://www.surtek.com.tr/en-US",
+    "https://www.sk-japan.co.jp/company/archives/1083/feed",
+    "https://www.linkedin.com/company/surtek-endüstri-makinaları-sanayi-ve-ticaret-ltd.-şti."
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ Japan",
+   "results": [
+    "https://surtek.net/our-services/",
+    "https://www.surtek.com.tr/en-US",
+    "https://www.linkedin.com/company/surtek-inc.",
+    "https://usa.urrea.com/brand-surtek",
+    "https://www.instagram.com/surtekmakina/",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://www.surtec.com/en/",
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.zerust.com/worldwidecontacts/asia/japan/",
+    "https://www.surtek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ manufacturing customer case study",
+   "results": [
+    "https://www.athenaswc.com/case-studies/",
+    "https://www.elisaindustriq.com/resources/customer-stories",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.silcotek.com/resources/case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://www.factbird.com/resources/case-studies",
+    "https://manufacturo.com/resources/case-studies/",
+    "https://www.surecontrols.com/about/case-study/",
+    "https://safetychain.com/resources/case-studies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ white label OR reseller OR partner program",
+   "results": [
+    "https://cn.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.surtek.com.tr/en-US/contact/1410",
+    "https://www.instagram.com/surtekmakina/",
+    "https://surtek.net/our-services/",
+    "https://www.kariyer.net/firma-profil/surtek-end-makinalari-san-ve-tic-ltd-sti-52659-43580",
+    "https://usa.urrea.com/brand-surtek",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.growtechevents.com/global/exhibit/better-stands/certification/",
+    "https://www.surtek.com.tr/en-US"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ founded funding employees revenue",
+   "results": [
+    "https://www.linkedin.com/company/surtek-inc.",
+    "https://pitchbook.com/profiles/company/250354-18",
+    "https://www.reveliolabs.com/companies/surtec-international/employees",
+    "https://getlatka.com/companies/truora",
+    "https://www.surtek.com.tr/en-US/about-us/2683",
+    "https://ir.surteco.com/financial-reports",
+    "https://www.owler.com/company/surtec",
+    "https://surtek.net/career/",
+    "https://companiesmarketcap.com/startek/revenue/",
+    "https://rocketreach.co/surtek-endustri-makinalari-sanayi-ve-ticaret-ltd-sti-profile_b40899bdff9030bc"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://note.com/tag/CVE-2026-111497",
+    "https://note.com/tag/南田南弁護士は天才肌",
+    "https://note.com/hatomuneotoko/n/naa4bf911c77e",
+    "https://note.com/saiusaruzzz/n/n1282b6470ddf",
+    "https://note.com/46kyouko/n/n429c31a15ead",
+    "https://note.com/ichi_twnovel/n/n63b755c5426c",
+    "https://note.com/cicadasweet/n/n8076ee0afae5",
+    "https://note.com/tag/ブラッサム"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:x.com SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://x.com/KonkordatoTakip/status/2127252100849475592",
+    "https://jf.x.com/images/media-preview/2099974206788366712",
+    "https://x.com/UniversiteEge/status/2127367179037253901",
+    "https://x.com/TCSanayi",
+    "https://x.com/ZamHaberAjans/status/2089676944551948749",
+    "https://x.com/PiyasaOttoman1d/status/2099907326165524840",
+    "https://x.com/ketulbaradas"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://www.linkedin.com/posts/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti._idexistanbul-activity-7194265451462377472-MQwb",
+    "https://www.linkedin.com/company/surtek-inc.",
+    "https://tr.linkedin.com/in/m-enes-gider-15852a134",
+    "https://tr.linkedin.com/posts/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti._dentallife-dentallaboratory-di%C5%9F%C3%A7ilik-activity-7327949562952749056-A-EN",
+    "https://tr.linkedin.com/in/gizem-kilickaya-466b7a1a8",
+    "https://ca.linkedin.com/company/surtek-industries-inc-",
+    "https://tr.linkedin.com/directory/companies/s-7",
+    "https://tr.linkedin.com/company/surteks-kimya-otomotiv-san-tic-ltd-sti-",
+    "https://tr.linkedin.com/company/surtek-endüstri-makinaları-sanayi-ve-ticaret-ltd.-şti."
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ",
+   "results": [
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.facebook.com/SurtekEndMak/photos/",
+    "https://m.facebook.com/surtekherramientas/albums/387302538053032/",
+    "https://www.facebook.com/surtekherramientas/",
+    "https://www.facebook.com/media/set/?vanity=surtekherramientas&set=a.552781163544324",
+    "https://www.facebook.com/surtekherramientas/reels/",
+    "https://www.facebook.com/surtekherramientas/community/?locale=ms_MY",
+    "https://www.facebook.com/surtekherramientas/photos/1634428143340459/",
+    "https://www.facebook.com/ivanbohmanca/videos/herramientas-manuales-surtek/508353160521941/",
+    "https://www.facebook.com/SurtechsInternational/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ note 社長",
+   "results": [
+    "https://www.surtek.com.tr/en-US",
+    "https://tr.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://note.com/note_ir/n/n722b1675e9e7",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://x.com/sadaaki",
+    "https://www.instagram.com/surtekmakina/",
+    "https://note.com/surpass_official/m/m1ea1b611f3e3/hashtag/%E7%A4%BE%E9%95%B7%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%93%E3%83%A5%E3%83%BC",
+    "https://online.nikkei-cnbc.co.jp/vod/65359",
+    "https://www.facebook.com/SurtekEndMak/",
+    "https://www.surtek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SURTEK MAKİNA SANAYİ VE TİCARET LİMİTED ŞİRKETİ X 投稿",
+   "results": [
+    "https://cn.linkedin.com/company/surtek-end%C3%BCstri-makinalar%C4%B1-sanayi-ve-ticaret-ltd.-%C5%9Fti.",
+    "https://x.com/SUSTechSZ/media",
+    "https://www.surtek.com.tr/en-US",
+    "https://surtek.net/",
+    "https://www.facebook.com/surtekherramientas/?locale=ja_KS",
+    "https://www.instagram.com/surtekmakina/",
+    "https://takumi-senpai.com/blog/cutting-industry-x-usage/",
+    "https://www.surtek.com.tr/en-US/contact/1410",
+    "https://yandex.com.tr/maps/org/surtek_endustri_makineleri_san/90183266365/",
+    "https://www.surtek.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索20回）"
+ }
+}

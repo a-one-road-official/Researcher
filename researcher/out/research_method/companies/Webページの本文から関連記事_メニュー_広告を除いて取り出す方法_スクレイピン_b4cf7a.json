@@ -8,17 +8,57 @@
  ],
  "context": "",
  "kind": "market",
- "researched_at": "2026-12-02T12:55:40.210450+00:00",
+ "researched_at": "2026-12-04T17:35:04.258388+00:00",
  "evidence": {
-  "一次情報の探し方": [
-   {
-    "quote": "PDF and Document Extraction",
-    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   }
-  ],
   "手順・やり方": [
+   {
+    "quote": "How to Scrape News Articles from Any Website",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "With the target fields defined, the next decision is how to get them using a script built for one site or a generic extractor built for many.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How to Parse Web Data with Python and Beautifulsoup",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Beautifulsoup is one the most popular libraries in web scraping. In this tutorial, we'll take a hand-on overview of how to use it, what is it good for and explore a real -life web scraping example.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How to Scrape Sitemaps to Discover Scraping Targets",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Usually to find scrape targets we look at site search or category pages but there's a better way - sitemaps! In this tutorial, we'll be taking a look at how to find and scrape sitemaps for target locations.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "containers waiting for a client-side framework to fill them in. Check before reaching for a browser: count the",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How AI agents consume the web, why their fetch layer breaks, and how to build agent-grade web access that holds up in production.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "What Is Boilerplate Removal? Methods and Evaluation",
     "url": "https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal",
@@ -94,7 +134,33 @@
     "first_seen": "2026-11-05"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF and Document Extraction",
+    "url": "https://simpleprog.com/topics/web-scraping/article-text-extraction",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "実例": [
+   {
+    "quote": "\"text\": \"Explanation: What does the new sharpest image of our Sun show? Instability. To be clear, a certain kind of interactive process called the Kelvin-Helmholtz instability (KHI). This instability can create waves and swirls when two streams flow past each other -- in this case variabl...\"",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Beautifulsoup is one the most popular libraries in web scraping. In this tutorial, we'll take a hand-on overview of how to use it, what is it good for and explore a real -life web scraping example.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", for example, listed 477 recent article URLs when tested, each with a",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Label blocks and boundary cases, including repeated content that remains relevant.",
     "url": "https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal",
@@ -191,6 +257,11 @@
  "checked": {
   "pass3": [
    {
+    "url": "https://note.com/stamp_/n/nd9ab3d346f58",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/55clotho/n/n816d179b53ec",
     "status": "ok",
     "method": "http"
@@ -201,12 +272,12 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/darkside_of_nhk/n/n7b80763fb607",
+    "url": "https://note.com/noble_crane1635/n/n016e54282a0f",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/niho__/n/n7363b8e02ffc",
+    "url": "https://note.com/darkside_of_nhk/n/n7b80763fb607",
     "status": "ok",
     "method": "http"
    },
@@ -216,37 +287,32 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/opensourcelab/n/n54dc2f3b1630",
+    "url": "https://qiita.com/y-araki-qiita/items/c9db8c18998e6cb10de7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/taka_gas_ai/n/na7bea2c8a299",
+    "url": "https://ai-inter1.com/webscraping_newspaper_2/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/yanbo_jp/n/n82da9c3dd222",
+    "url": "https://note.com/tag/%E3%82%B9%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%94%E3%83%B3%E3%82%B0",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://kinsta.com/jp/blog/what-is-web-scraping/",
+    "url": "https://blog.tottokug.com/entry/2017/12/09/233000",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/stamp_/n/nd9ab3d346f58",
+    "url": "https://zenn.dev/tab_ki/articles/web_scraping",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://watlab-blog.com/2019/08/04/webscraping-h-extraction/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/ippunkan/n/n0e5d947241d7",
+    "url": "https://programmer-life.work/python/write-to-text",
     "status": "ok",
     "method": "http"
    },
@@ -276,7 +342,7 @@
     "method": "http"
    },
    {
-    "url": "https://qiita.com/Octoparse_Japan/items/902f336d1b328eb38dbf",
+    "url": "https://watlab-blog.com/2019/08/04/webscraping-h-extraction/",
     "status": "ok",
     "method": "http"
    },
@@ -286,27 +352,27 @@
     "method": "http"
    },
    {
-    "url": "https://ai-inter1.com/webscraping_newspaper_2/",
+    "url": "https://udemy.benesse.co.jp/development/python-work/web-scraping.html",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://qiita.com/Octoparse_Japan/items/3a766a5615d82674b873",
+    "url": "https://easegis.jp/blog/readability/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.f5.com/ja_jp/glossary/scraping",
+    "url": "https://note.com/niti_technology/n/nf614a498b089",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.canvas-works.jp/journal/python_scraping/",
+    "url": "https://nititech.jp/blog/trafilatura-content-extraction/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.insource.co.jp/python-gakuin/mail-backnumber/vol15.html",
+    "url": "https://www.octoparse.jp/blog/web-scraping",
     "status": "ok",
     "method": "http"
    },
@@ -316,29 +382,29 @@
     "method": "http"
    },
    {
-    "url": "https://www.sciencedirect.com/science/article/pii/S2352711023002650",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
     "url": "https://brightdata.com/glossary/boilerplate-removal",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.reddit.com/r/webscraping/comments/1ikkr8f/best_way_to_extract_clean_news_articles_around_100/",
-    "status": "robots_disallowed",
-    "method": ""
+    "url": "https://www.sciencedirect.com/science/article/pii/S2352711023002650",
+    "status": "http_403",
+    "method": "http"
    },
    {
-    "url": "https://github.com/AndyTheFactory/article-extraction-dataset",
+    "url": "https://scrapegraphai.com/glossary/data-extraction/how-to-extract-only-the-main-content-from-a-web-page",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stackoverflow.com/questions/4672060/web-scraping-how-to-identify-main-content-on-a-webpage",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
     "status": "ok",
-    "method": "browser"
+    "method": "http"
+   },
+   {
+    "url": "https://www.firecrawl.dev/glossary/web-extraction-apis/how-to-extract-only-main-content-from-web-page",
+    "status": "ok",
+    "method": "http"
    }
   ]
  },
@@ -346,36 +412,36 @@
   {
    "query": "Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例） site:note.com",
    "results": [
+    "https://note.com/stamp_/n/nd9ab3d346f58",
     "https://note.com/55clotho/n/n816d179b53ec",
     "https://note.com/hckn_3104/n/n5d93ee59ab4f",
+    "https://note.com/noble_crane1635/n/n016e54282a0f",
     "https://note.com/darkside_of_nhk/n/n7b80763fb607",
-    "https://note.com/niho__/n/n7363b8e02ffc",
     "https://note.com/saas_serivce/n/n5e9042daac40",
+    "https://note.com/niho__/n/n7363b8e02ffc",
     "https://note.com/opensourcelab/n/n54dc2f3b1630",
     "https://note.com/dw_dev_com/n/n2263d72dfaae",
-    "https://note.com/kubinashi_ai/n/nd1fa65007d52",
-    "https://note.com/syou1024/n/ncf1c4a6d55bd",
-    "https://note.com/takaponpon/n/n5a81967da34d"
+    "https://note.com/furokun/n/n8dd33b6e5ff8"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 16
+   "n_hits": 15
   },
   {
    "query": "Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例） note",
    "results": [
-    "https://note.com/taka_gas_ai/n/na7bea2c8a299",
-    "https://note.com/yanbo_jp/n/n82da9c3dd222",
-    "https://kinsta.com/jp/blog/what-is-web-scraping/",
+    "https://note.com/55clotho/n/n816d179b53ec",
     "https://note.com/stamp_/n/nd9ab3d346f58",
-    "https://watlab-blog.com/2019/08/04/webscraping-h-extraction/",
-    "https://note.com/ippunkan/n/n0e5d947241d7",
+    "https://qiita.com/y-araki-qiita/items/c9db8c18998e6cb10de7",
     "https://ai-inter1.com/webscraping_newspaper_2/",
-    "https://thunderbit.com/ja/blog/beginner-web-scraping-tutorial",
-    "https://neural-opt.com/about-web-scraping/",
-    "https://note.com/55clotho/n/n816d179b53ec"
+    "https://note.com/tag/%E3%82%B9%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%94%E3%83%B3%E3%82%B0",
+    "https://blog.tottokug.com/entry/2017/12/09/233000",
+    "https://zenn.dev/tab_ki/articles/web_scraping",
+    "https://note.com/hckn_3104/n/n5d93ee59ab4f",
+    "https://programmer-life.work/python/write-to-text",
+    "https://easegis.jp/blog/readability/"
    ],
    "engines": [
     "ddgs:google",
@@ -393,12 +459,12 @@
     "https://data.wingarc.com/scraping-27053",
     "https://watlab-blog.com/2019/08/04/webscraping-h-extraction/",
     "https://qiita.com/Octoparse_Japan/items/902f336d1b328eb38dbf",
-    "https://www.youtube.com/watch?v=ku1XLvh49Vw",
+    "https://www.youtube.com/watch?v=-2mV7W2xO_4",
     "https://udemy.benesse.co.jp/development/python-work/web-scraping.html",
     "https://www.octoparse.jp/blog/web-scraping"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -406,15 +472,15 @@
   {
    "query": "Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例） 事例",
    "results": [
+    "https://ai-inter1.com/python-webscraping/",
+    "https://techplay.jp/column/601",
     "https://www.idnet.co.jp/column/page_240.html",
     "https://note.com/chantatsu_shisan/n/n8bac61a7edfd",
     "https://data.wingarc.com/scraping-27053",
-    "https://ai-inter1.com/webscraping_newspaper_2/",
-    "https://qiita.com/Octoparse_Japan/items/3a766a5615d82674b873",
-    "https://www.f5.com/ja_jp/glossary/scraping",
-    "https://www.youtube.com/watch?v=pF4t8HGvf7E",
-    "https://www.canvas-works.jp/journal/python_scraping/",
-    "https://www.insource.co.jp/python-gakuin/mail-backnumber/vol15.html",
+    "https://watlab-blog.com/2019/08/04/webscraping-h-extraction/",
+    "https://udemy.benesse.co.jp/development/python-work/web-scraping.html",
+    "https://www.youtube.com/watch?v=ku1XLvh49Vw",
+    "https://qiita.com/y-araki-qiita/items/c9db8c18998e6cb10de7",
     "https://easegis.jp/blog/readability/"
    ],
    "engines": [
@@ -427,14 +493,14 @@
    "query": "main content extraction boilerplate removal related articles scraping",
    "results": [
     "https://trafilatura.readthedocs.io/en/latest/evaluation.html",
-    "https://www.sciencedirect.com/science/article/pii/S2352711023002650",
     "https://brightdata.com/glossary/boilerplate-removal",
-    "https://www.reddit.com/r/webscraping/comments/1ikkr8f/best_way_to_extract_clean_news_articles_around_100/",
-    "https://github.com/AndyTheFactory/article-extraction-dataset",
-    "https://stackoverflow.com/questions/4672060/web-scraping-how-to-identify-main-content-on-a-webpage",
-    "https://ws-dl.blogspot.com/2017/03/2017-03-20-survey-of-5-boilerplate.html",
-    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3882476",
+    "https://www.sciencedirect.com/science/article/pii/S2352711023002650",
     "https://scrapegraphai.com/glossary/data-extraction/how-to-extract-only-the-main-content-from-a-web-page",
+    "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "https://www.firecrawl.dev/glossary/web-extraction-apis/how-to-extract-only-main-content-from-web-page",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3882476",
+    "https://ws-dl.blogspot.com/2017/03/2017-03-20-survey-of-5-boilerplate.html",
+    "https://keenable.ai/glossary/content-extraction",
     "https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal"
    ],
    "engines": [
@@ -446,18 +512,18 @@
   {
    "query": "site:note.com Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例）",
    "results": [
+    "https://note.com/55clotho/n/n816d179b53ec",
     "https://note.com/daikawai/n/n9e203dd4063a",
     "https://note.com/tata_15/n/n24119fdba6fa",
-    "https://note.com/55clotho/n/n816d179b53ec",
     "https://note.com/ai_hexwrench/n/n9bb6e7c6d135",
     "https://note.com/53___/n/n0e4a04e4ce5b",
     "https://note.com/niti_technology/n/nf614a498b089",
     "https://note.com/stamp_/n/nd9ab3d346f58",
     "https://note.com/tsukurun_d7/n/n1234e9f7262a",
-    "https://note.com/hiro924164/n/n183f3e700578"
+    "https://note.com/hiro924164/n/n982e78afe44e"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 9
@@ -472,31 +538,31 @@
     "https://x.com/lucky_note_lab/status/2126091718709883154",
     "https://x.com/nosuke_moneque/status/2040919622762012698",
     "https://x.com/miharapc",
-    "https://x.com/realgo_math",
-    "https://jf.x.com/images/media-preview/2117905232298672285",
-    "https://jf.x.com/images/media-preview/2111101219049734593"
+    "https://x.com/realgo_math"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 8
   },
   {
    "query": "site:linkedin.com Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例）",
    "results": [
-    "https://www.linkedin.com/help/linkedin/answer/a522475?lang=ja-JP",
-    "https://jp.linkedin.com/learning/",
-    "https://www.linkedin.com/help/linkedin/topic/a189026?lang=ja-JP",
-    "https://www.linkedin.com/help/linkedin/topic/a150004?lang=ja",
-    "https://jp.linkedin.com/posts/niti-technology-株式会社-a1400a363_webスクレイピング本文抽出ツールtrafilaturaの特徴と使い方niti-activity-7435557619198525441-c8km",
-    "https://jp.linkedin.com/pulse/お客さんがlineで御社のurlを送ったとき写真つきのカードは出ていますか-真一-宮崎-hww5e",
-    "https://jp.linkedin.com/learning/outlook-essential-training-microsoft-365-2025/2056098"
+    "https://jp.linkedin.com/pulse/how-we-solved-context-window-problem-large-scale-web-scraping-yadav-a3pmc?tl=ja",
+    "https://jp.linkedin.com/pulse/beyond-data-collection-building-intelligent-ai-assistants-deb-apslf?tl=ja",
+    "https://jp.linkedin.com/pulse/web-scraping-power-ethics-best-practices-gaurav-kumar-azrqc?tl=ja",
+    "https://jp.linkedin.com/pulse/almost-timely-news-3-phases-optimizing-ai-2025-11-23-christopher-penn-mlgge?tl=ja",
+    "https://jp.linkedin.com/pulse/how-testing-gemini-31-tts-turned-open-source-ai-news-podcast-been-kulwf?tl=ja",
+    "https://jp.linkedin.com/in/arisa-yamashita-a665a2142",
+    "https://jp.linkedin.com/in/tomohiro-murakami-tom",
+    "https://jp.linkedin.com/in/wayne-ko-406730150",
+    "https://jp.linkedin.com/in/louis-kenta-kikuchi-17131b2b2",
+    "https://jp.linkedin.com/in/geraldusdharmawijaya"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例）",
@@ -504,7 +570,6 @@
     "https://www.facebook.com/help/instagram/581066165581870?atnct=atpcv_0100n67w00b1g2-b4cf52eb49d93e5fcf37a8ca82543879&locale=ja_JP",
     "https://www.facebook.com/OfficeACT/posts/いつもなるほどと思わせてくれる連載記事今回もお勉強させていただきました/121341331301279/",
     "https://www.facebook.com/sachiko.iwano/videos/種をとるならいちばん大きく完熟した実からなんですがわたし流は採り遅れちゃったりほかの生き物に食べられちゃった実を活用する方法ザルの上で種の部分を水洗いして取り出/4456908421121023/",
-    "https://www.facebook.com/marketplace/item/28227395450242741/",
     "https://www.facebook.com/hidezero/videos/note初心者は最初の5日間が超重要すぐ受取りたい方は一番下へスキップ実はnoteって最初の準備と記事の作り方がかなり大切claudeを活用すれば-人気記事のリ/1121585760504528/",
     "https://www.facebook.com/Microsoft365Japan/videos/-word表からテキストを抽出表を解除してテキストのみの状態にしたいでも表を選択し削除するとテキストも消えてしまうと悩んだことはありませんか実は表の罫線を瞬時に/509216454871278/"
    ],
@@ -512,20 +577,20 @@
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 6
+   "n_hits": 5
   },
   {
    "query": "Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例） note 社長",
    "results": [
-    "https://ai-inter1.com/webscraping_newspaper_2/",
-    "https://data.wingarc.com/scraping-27053",
-    "https://note.com/noble_crane1635/n/n016e54282a0f",
-    "https://blog.tottokug.com/entry/2017/12/09/233000",
-    "https://note.com/dialogs_develop/n/n7dd148351285",
-    "https://docodoor.co.jp/staffblog/web-scraping/",
-    "https://note.com/coffeesummer/n/nc4e0cb10914e",
-    "https://qiita.com/TaichiEndoh/items/c75dee8c2515f5f33365",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html",
+    "https://note.com/tag/Web%E3%82%B9%E3%82%AF%E3%83%AC%E3%82%A4%E3%83%94%E3%83%B3%E3%82%B0",
+    "https://note.com/yanbo_jp/n/n82da9c3dd222",
+    "https://note.com/stamp_/n/nd9ab3d346f58",
+    "https://kinsta.com/jp/blog/what-is-web-scraping/",
+    "https://watlab-blog.com/2019/08/04/webscraping-h-extraction/",
+    "https://note.com/taka_gas_ai/n/na7bea2c8a299",
+    "https://dotpro.net/lab/articles/python-scraping/",
+    "https://note.com/ippunkan/n/n0e5d947241d7",
+    "https://neural-opt.com/about-web-scraping/",
     "https://note.com/55clotho/n/n816d179b53ec"
    ],
    "engines": [
@@ -537,48 +602,119 @@
   {
    "query": "Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例） X 投稿",
    "results": [
-    "https://www.idnet.co.jp/column/page_240.html",
-    "https://qiita.com/Octoparse_Japan/items/3a766a5615d82674b873",
-    "https://data.wingarc.com/scraping-27053",
-    "https://www.kwm.co.jp/blog/web-text-scraper/",
     "https://www.reddit.com/r/webscraping/comments/1bjbyye/xtwitter_scraping/?tl=ja",
+    "https://www.idnet.co.jp/column/page_240.html",
+    "https://data.wingarc.com/scraping-27053",
+    "https://qiita.com/Octoparse_Japan/items/77d23518a22e0055d088",
+    "https://www.kwm.co.jp/blog/web-text-scraper/",
     "https://ai-inter1.com/webscraping_newspaper_2/",
     "https://note.com/stamp_/n/nd9ab3d346f58",
     "https://neural-opt.com/x-twitter-scraping/",
     "https://thunderbit.com/ja/blog/beginner-web-scraping-tutorial",
-    "https://note.com/55clotho/n/n816d179b53ec"
+    "https://easegis.jp/blog/readability/"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 16
   },
   {
    "query": "main content extraction boilerplate removal related articles scraping site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/pulse/data-scraping-guide-learn-how-extract-online-easily-sparkingasia-yit7e",
+    "https://www.linkedin.com/pulse/ai-linkedin-scraping-revolution-thats-creating-legal-disasters-1kywe",
+    "https://www.linkedin.com/top-content/writing/content-creation-techniques/structural-scraping-for-content/",
+    "https://www.linkedin.com/posts/samuiel-abraham_this-free-web-scraper-template-combines-the-activity-7379546049641721858-gj0a",
     "https://www.linkedin.com/pulse/how-llm-tools-actually-read-your-website-joe-robson-v4gge",
     "https://www.linkedin.com/pulse/document-parsing-rag-comprehensive-guide-understand-skugan-venkatesan-nt0bc",
+    "https://www.linkedin.com/posts/naman-goyal1_genai-rag-vectordatabase-activity-7393161224277954560-orv5",
     "https://www.linkedin.com/pulse/how-chatgpt-consumed-internet-web-scale-crawling-data-farid-el-aouadi-obnvf",
     "https://ng.linkedin.com/in/daniel-eniayeju",
-    "https://in.linkedin.com/in/yogesh-mehra-1b4041423",
-    "https://www.linkedin.com/pulse/web-content-mining-daminda-herath",
-    "https://cz.linkedin.com/in/miroslavsekera",
-    "https://www.linkedin.com/posts/hasantoxr_i-just-found-a-100-open-source-python-activity-7436728689498865664-QjYZ",
-    "https://by.linkedin.com/in/maksim-busko-537bbb3a",
-    "https://www.linkedin.com/posts/catherinenelson1_github-catherinenelson1ai-data-scrubber-activity-7386184347864915968-8p6n"
+    "https://www.linkedin.com/posts/hasantoxr_i-just-found-a-100-open-source-python-activity-7436728689498865664-QjYZ"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {
   "失敗・落とし穴": "記載なし（読んだ30頁・検索12回）"
  },
- "new_this_run": {},
- "runs": 21,
+ "new_this_run": {
+  "手順・やり方": [
+   {
+    "quote": "How to Scrape News Articles from Any Website",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "With the target fields defined, the next decision is how to get them using a script built for one site or a generic extractor built for many.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How to Parse Web Data with Python and Beautifulsoup",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Beautifulsoup is one the most popular libraries in web scraping. In this tutorial, we'll take a hand-on overview of how to use it, what is it good for and explore a real -life web scraping example.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How to Scrape Sitemaps to Discover Scraping Targets",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Usually to find scrape targets we look at site search or category pages but there's a better way - sitemaps! In this tutorial, we'll be taking a look at how to find and scrape sitemaps for target locations.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "containers waiting for a client-side framework to fill them in. Check before reaching for a browser: count the",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How AI agents consume the web, why their fetch layer breaks, and how to build agent-grade web access that holds up in production.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "\"text\": \"Explanation: What does the new sharpest image of our Sun show? Instability. To be clear, a certain kind of interactive process called the Kelvin-Helmholtz instability (KHI). This instability can create waves and swirls when two streams flow past each other -- in this case variabl...\"",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Beautifulsoup is one the most popular libraries in web scraping. In this tutorial, we'll take a hand-on overview of how to use it, what is it good for and explore a real -life web scraping example.",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": ", for example, listed 477 recent article URLs when tested, each with a",
+    "url": "https://scrapfly.io/blog/posts/how-to-scrape-news-articles",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ]
+ },
+ "runs": 22,
  "first_researched_at": "2026-11-05T15:19:46.211417+00:00"
 }

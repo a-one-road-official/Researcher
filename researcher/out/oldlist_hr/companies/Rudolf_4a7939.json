@@ -1,0 +1,1277 @@
+{
+ "name": "Rudolf",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T17:50:29.615353+00:00",
+ "official_url": "https://www.rudolf.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$611,000",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Altvaterstr. 58 - 64, Geretsried, 82538, DE",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1922",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Select a different country or region to see content for your location.",
+    "url": "https://www.rudolf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Taking responsibility together - The product carbon footprint at RUDOLF",
+    "url": "https://www.rudolf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our technologies are recognised for their exceptional performance and reliability. We are proud that they improve people's lives every day.",
+    "url": "https://www.rudolf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For all our products, we make every effort to ensure that they are environmentally friendly and do not cause harm, neither during use or at the end of their life.",
+    "url": "https://www.rudolf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For RUDOLF, acting ecologically means challenging the entire manufacturing process to achieve the best possible result. For our customers, for us and for the environment.",
+    "url": "https://www.rudolf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "RUDOLF Chemicals Indonesia and RUDOLF Polymers Indonesia Achieve Halal Certification for 600 Products",
+    "url": "https://www.rudolf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Select a different country or region to see content for your location.",
+    "url": "https://rudolf.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Taking responsibility together - The product carbon footprint at RUDOLF",
+    "url": "https://rudolf.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Founded more than 100 years ago in Germany, we are a family-owned business now in its fourth generation. Dedicated to the success of our customers, driven by science and committed to the protection of our environment, we see ourselves as an agent of positive change.",
+    "url": "https://rudolf.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "We are deeply rooted in the textile industry with additional businesses in the construction, coating and car care industries. We are able to supply our customers reliably from a total of 18 global production sites. And all of our more then 1.900 employees at our 50 locations worldwide stand for our believe in BETTER CHEMISTRY",
+    "url": "https://rudolf.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Being a family-owned company, we take a long-term perspective. Pioneering fluorine-free water repellency is just one example of how we continue to lead the industry by providing more sustainable solutions.",
+    "url": "https://rudolf.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Prioritizing our customer’s success is the foundation for our own growth. That’s why we go far beyond supplying chemistry. Providing exceptional service and our in-depth know-how is what makes us a trusted and reliable partner.",
+    "url": "https://rudolf.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Select a different country or region to see content for your location.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Taking responsibility together - The product carbon footprint at RUDOLF",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "As in science, the principle of \"freedom to perform\" applies to us. Curiosity, empowerment, trust and ambition are the drivers of our success. This enables us to continually develop better and more tailored solutions for our customers.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "RUDOLF is a global service provider to the textile, construction and coatings industries.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Where all the threads come together",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Innovation is one of RUDOLF's greatest passions, and the Research & Development (R&D) department is correspondingly powerful, where new ideas and products are born every day.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "From raw materials to products",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Construction chemicals - Perfect protection for buildings",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Moisture in buildings and building materials costs the economy billions every year. However, much of the damage could be avoided, because modern chemistry has a formula to combat moisture in buildings. RUDOLF develops and manufactures products and additives to protect buildings and building materials from water.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Graduates & young professionals",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Experienced professionals",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Training at RUDOLF offers advantages: a globally active company, optimised production processes, state-of-the-art technical equipment, secure jobs and comprehensive collective bargaining benefits.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "After successful completion of the training, we usually not only take on our trainees, but also offer them further training for other attractive tasks in our company if they show the necessary commitment.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Vocational training at RUDOLF therefore provides an excellent basis for your entry into the world of work.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "We have created a unique graduate trainee programme for the textile industry. Here you will learn about our services, techniques and products before embarking on a successful career.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Are you currently studying, preparing your dissertation or about to graduate and looking to put your university knowledge into practice?",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Do you already have professional experience and are you looking for new challenges?",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Whether in sales or product management, in development, production, logistics or in various commercial areas - RUDOLF is interested in specialists and managers with qualifications and experience in all areas.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "We offer a friendly working environment, attractive remuneration and numerous benefits. The induction programme is individually tailored to each new employee, providing a solid foundation for your personal career at RUDOLF.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Individual further training opportunities",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Johann Heimgreiter - Product Developer",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "For me, RUDOLF is more than just an employer, it is a place of shared creativity and great prospects. From lab technician to bachelor and product developer.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Our application process - what happens after we receive your application",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "Select a different country or region to see content for your location.",
+    "url": "https://rudolf.com/company/carreer/job-offers",
+    "pass": 1
+   },
+   {
+    "quote": "Taking responsibility together - The product carbon footprint at RUDOLF",
+    "url": "https://rudolf.com/company/carreer/job-offers",
+    "pass": 1
+   },
+   {
+    "quote": "Textile Process Optimisation",
+    "url": "https://rudolf.com/company/carreer/job-offers",
+    "pass": 1
+   },
+   {
+    "quote": "Product Carbon Footprint",
+    "url": "https://rudolf.com/company/carreer/job-offers",
+    "pass": 1
+   },
+   {
+    "quote": "Privacy & Data Protection",
+    "url": "https://rudolf.com/company/carreer/job-offers",
+    "pass": 1
+   },
+   {
+    "quote": "DESIGN / CONTENT / COMMUNICATION",
+    "url": "https://rudolf.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Select a different country or region to see content for your location.",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Taking responsibility together - The product carbon footprint at RUDOLF",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our technologies are recognised for their exceptional performance and reliability. We are proud that they improve people's lives every day.",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "For all our products, we make every effort to ensure that they are environmentally friendly and do not cause harm, neither during use or at the end of their life.",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "For RUDOLF, acting ecologically means challenging the entire manufacturing process to achieve the best possible result. For our customers, for us and for the environment.",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF Chemicals Indonesia and RUDOLF Polymers Indonesia Achieve Halal Certification for 600 Products",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "best prepared for the current and future requirements of UDI marking",
+    "url": "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "pass": 3
+   },
+   {
+    "quote": "what role comprehensive services play in laser marking",
+    "url": "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "pass": 3
+   },
+   {
+    "quote": "Founded more than 100 years ago in Germany, we are a family-owned business now in its fourth generation. Dedicated to the success of our customers, driven by science and committed to the protection of our environment, we see ourselves as an agent of positive change.",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are deeply rooted in the textile industry with additional businesses in the construction, coating and car care industries. We are able to supply our customers with more then 1.900 employees at our 50 locations worldwide and 18 global production sites.",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF has approximately",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf Helsinki has approximately",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "For RUDOLF, acting ecologically means challenging the entire manufacturing process to achieve the best possible result. For our customers, for us and for the environment.",
+    "url": "https://www.rudolf.com/",
+    "pass": 1
+   },
+   {
+    "quote": "For RUDOLF, acting ecologically means challenging the entire manufacturing process to achieve the best possible result. For our customers, for us and for the environment.",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Laser Marking Surgical Scissors and Instruments",
+    "url": "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "pass": 3
+   },
+   {
+    "quote": ", a globally succesful manufacturer of medical devices, uses FOBA laser marking systems for the UDI marking of stainless steel surgical instruments and scissors. Read our case study and learn why the Germany-based company is",
+    "url": "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "pass": 3
+   },
+   {
+    "quote": "Download our customer case study \"Rudolf Medical\" now!",
+    "url": "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "pass": 3
+   },
+   {
+    "quote": "Chemical Manufacturing",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We are deeply rooted in the textile industry with additional businesses in the construction, coating and car care industries. We are able to supply our customers reliably from a total of 18 global production sites. And all of our more then 1.900 employees at our 50 locations worldwide stand for our believe in BETTER CHEMISTRY",
+    "url": "https://rudolf.com/company/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "With almost 100 years of tradition, RUDOLF's textile chemicals division is an integral part of the global business model.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "You are also welcome to join us as part of a school placement or during your studies.",
+    "url": "https://rudolf.com/company/carreer",
+    "pass": 1
+   },
+   {
+    "quote": "RUDOLF Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At RUDOLF",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are deeply rooted in the textile industry with additional businesses in the construction, coating and car care industries. We are able to supply our customers with more then 1.900 employees at our 50 locations worldwide and 18 global production sites.",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of RUDOLF?",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does RUDOLF have?",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf Helsinki Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf Helsinki Revenue",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Rudolf Helsinki",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf is your trusted creative partner. Our desire is to create meaningful stories and exciting experiences. No matter what the technology or media, we will ensure that your narrative reaches your customers.",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Rudolf Helsinki?",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf Helsinki generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Rudolf Helsinki have?",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Common pitfalls: The number of medals tends to become random. Keep in mind the seven medals that symbolize seven G1 victories. The teal earring on her right horse ear and the white streak on the left side of her bangs are also crucial details.",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese description: A majestic horse girl with waist-length brown hair featuring a white streak. A teal crystal earring with a silver frame at the base of her right horse ear (only one), wearing a deep green military-style jacket with a gold sash and seven medals. Depict the Emperor's bearing under the moonlight. The prompt is written in Danbooru tag format intended for Illustrious-based models.",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "RuDoLf｜ITとデザインで、ヒトと事業の体験をカタチに — 技術と表現。 その両方から、課題の本質を見つめる。 RuDoLfは、経営からデジタル、空間、職場の体験まで、 構想と実現をつなぎます。 互いの専門性を尊重し、目指す価値を共有する。 対話と信頼を大切に、ともに事業を育む関係を築きます。",
+    "url": "https://rudolf.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF | We are BETTER CHEMISTRY — RUDOLF is an agent of positive change and supports the textile, construction and coating industries with powerful chemical applications.",
+    "url": "https://rudolf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "IT・AI開発・運用 | 事業紹介 | RuDoLf — IT・AI開発・運用 技術の導入を目的にせず、業務やサービスで実現したいことから考えます。 既存の仕組み、扱う情報、利用するヒトを踏まえ、開発と運用の範囲を整理します。 支援の内容・期間・体制は、ご相談内容に応じて個別にご提案します。",
+    "url": "https://rudolf.co.jp/business/technology",
+    "pass": 3
+   },
+   {
+    "quote": "Symboli Rudolf - Wikipedia — In 1984, he became the fourth colt to win the Japanese Triple Crown, and was inducted into the Japan Racing Association Hall of Fame in 1987.",
+    "url": "https://en.wikipedia.org/wiki/Symboli_Rudolf",
+    "pass": 3
+   },
+   {
+    "quote": "RuDoLf｜ITとデザインで、ヒトと事業の体験をカタチに — ITとAIを活用し、企画・設計から開発、導入、運用までをつなぎます。 Web、コンテンツ、広告を通じて、ヒトと事業の接点をつくります。 展示会、商業空間、イベントに、表現と導線を組み合わせた体験を描きます。 健康経営支援サービスとストレスチェックを通じて、働くヒトと職場を支えます。 その先の未来へ。 RuDoLfは、ITとデザインを通じて、ヒトと事業の体験をカタチにします。",
+    "url": "https://rudolf.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Symboli Rudolf - Umamusume Wiki — Nov 17, 2026 · In real life, Symboli Rudolf's maternal grandsire, Speed Symboli, was the first Japanese-trained horse to run in the Prix de l'Arc de Triomphe in France, in 1969.",
+    "url": "https://umamusu.wiki/Symboli_Rudolf",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Case Study Rudolf Medical - FOBA Laser Marking ... — RUDOLF Medical's collaboration with FOBA has resulted in a complete UDI laser marking process, providing a competitive edge in the medical technology sector through advanced marking solutions and comprehensive support services.",
+    "url": "https://pdf.medicalexpo.com/pdf/foba-laser-marking-engraving-alltec-gmbh/customer-case-study-rudolf-medical/113006-231170.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study | Laser Marking Surgical Scissors and Instruments — RUDOLF Medical, a globally succesful manufacturer of medical devices, uses FOBA laser marking systems for the UDI marking of stainless steel surgical instruments and scissors. Read our case study and learn why the Germany-based company is best prepared for the current and future requirements of UDI marking.",
+    "url": "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies Featuring Rudolf Ostermann GmbH as the Customer — Explore case studies featuring Rudolf Ostermann GmbH as the customer — learn how vendors and partners helped Rudolf Ostermann GmbH solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/rudolf-ostermann-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Rudolf reduces cybersecurity costs by 60% with ... — Rudolf, a global chemical solutions provider, faced challenges with a complex patchwork of security tools that created visibility gaps, increased risk, and drove up costs across its 18 worldwide production sites.",
+    "url": "https://www.casestudies.com/company/palo-alto-networks/case-study/rudolf-reduces-cybersecurity-costs-by-60-with-palo-alto-networks",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies - Rudolf Schwarz — After discussing the technical difficulties involved, we realized what the problem was and how to solve it. Prototypes were made and found to be okay. Subsequently the satisfied customer relocated his production from Asia back to Germany, namely to our Rudolf Schwarz business enterprise.",
+    "url": "https://rudolf-schwarz.de/en/case-studies",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF Revenue, Funding & Valuation - prospeo.ioRudolf Helsinki Revenue, Funding & Valuation - prospeo.ioRudolf Group Information - RocketReachRudolf - Crunchbase Company Profile & FundingRudolf’s Competitors, Revenue, Number of Employees, Funding ...Rudolf Riester: Revenue, Worth, Valuation & Competitors 2025Rudolf Dankwardt 2026 Company Profile: Valuation, Funding ... — Founded more than 100 yea",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf Helsinki Revenue, Funding & Valuation - prospeo.io — Rudolf Helsinki has revenue of $342,220, estimated valuation of $1,100,000. Find contacts and company information on Prospeo.",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf Group Information - RocketReachRudolf - Crunchbase Company Profile & FundingRudolf’s Competitors, Revenue, Number of Employees, Funding ...Rudolf Riester: Revenue, Worth, Valuation & Competitors 2025Rudolf Dankwardt 2026 Company Profile: Valuation, Funding ... — Rudolf Group is a Chemicals, Chemicals, Petrochemicals, Glass & Gases, and Manufacturing company located in Geretsried, Bavaria wi",
+    "url": "https://rocketreach.co/rudolf-group-profile_b5d58f05f42e3ab1",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf - Crunchbase Company Profile & FundingRudolf’s Competitors, Revenue, Number of Employees, Funding ...Rudolf Riester: Revenue, Worth, Valuation & Competitors 2025Rudolf Dankwardt 2026 Company Profile: Valuation, Funding ... — Rudolf is a manufacturer of products for textile finishing and construction chemistry. They offer active ingredients for the formulation of household products and produ",
+    "url": "https://www.crunchbase.com/organization/rudolf-e668",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf’s Competitors, Revenue, Number of Employees, Funding ... — Rudolf 's headquarters is in Geretsried, Bavaria. Rudolf has a revenue of $280M, and 1,300 employees. Rudolf has 7 followers on Owler.",
+    "url": "https://www.owler.com/company/rudolfgmbh",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "⭐️ The King of Franken: Rudolf Fürst｜ワインの作り手図鑑 The foundation of the modern-day Rudolf Fürst was built by Paul Fürst and his wife Monika, who took over the family business in 1979 at the young age of 21. At the time they took over the domaine, the German wine world was dominated by white wine, specifically mass-produced sweet wines.",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Day 8 | Symboli Rudolf — The Emperor Standing in the ... Symboli Rudolf was a stallion born in 1981, sired by Partholon. In 1984, he went undefeated in conquering the Satsuki Sho, Tokyo Yushun (Japanese Derby), and Kikuka Sho, becoming the first undefeated Triple Crown horse in JRA history.",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "金田一rudolfフォロバ（単勝複勝馬連ワイド） 17 hours ago · 金田一rudolfフォロバ 金田一rudolfフォロバ（単勝複勝馬連ワイド） 2026年12月4日 19:45 ジッチャンの名にかけてです。 巷には 価格ばっか高くて全然当たらない 競馬等の記事があふれすぎです。 まずは当ててなんぼだと思います。",
+    "url": "https://note.com/lari1012/n/n2acbcd0aff83",
+    "pass": 3
+   },
+   {
+    "quote": "Hikami Sake Brewery's \"Nanakanba\" × Umamusume: Pretty Derby ... Hikami Sake Brewery in Okuizumo, Shimane, began taking pre-orders at 6:00 PM on Monday, November 30 for the Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo, commemorating the 30th anniversary of its brand \"Nanakanba.\" Made exclusively with Yamada Nishiki rice as a limited brew, it is also",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "⭐️ The King of Franken: Rudolf Fürst｜ワインの作り手図鑑",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "⭐️ The King of Franken: Rudolf Fürst",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When people think of German wine, they often imagine fruity, sweet white wines born from a cool climate. Many people likely still hold this stereotype. However, that perception is now becoming a thing of the past. Located in the northwest of the state of Bavaria in southern Germany is the Franken region. This beautiful land, where the Main River meanders gently and is dotted with rich forests and ",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "They are world-renowned masters of the Spätburgunder (French name: Pinot Noir), a red wine grape known for being notoriously difficult to grow. Their reputation extends far beyond Germany, and wine lovers and top sommeliers around the world are now desperately searching for their bottles. This is not due to flashy marketing or gimmicky, cutting-edge technology. It is the crystallization of sincere",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Overview and History of the Producer",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The history of the Fürst family is long. If you look through the records, there is documentation that they were already cultivating grapes in this land of Bürgstadt as early as 1638. For centuries, the family has engaged in agriculture and winemaking, generation after generation, while engaging in a dialogue with the harsh nature of the Franken region. However, it is relatively recently that they,",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The foundation of the modern-day Rudolf Fürst was built by Paul Fürst and his wife Monika, who took over the family business in 1979 at the young age of 21. At the time they took over the domaine, the German wine world was dominated by white wine, specifically mass-produced sweet wines. As for red wine, most of it was pale, watery, and even tasted sweet. It was common knowledge at the time that it",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, Paul's eyes saw things differently. He sensed that the 'red soil' spreading beneath his feet in his vineyards held the potential to rival, or even exceed, the finest vineyards in the Burgundy region of France. He turned his back on the common sense and trends of German wine at the time and traveled many times to visit the great producers of Burgundy. There, he learned everything from cult",
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Day 8 | Symboli Rudolf — The Emperor Standing in the Moonlight, Unshakeable Dignity｜さゆき@AIイラスト",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Day 8 | Symboli Rudolf — The Emperor Standing in the Moonlight, Unshakeable Dignity",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is an unofficial fan article. It is not affiliated with the official \"Umamusume: Pretty Derby.\" The included illustrations are AI-generated. Testing the integration between muse and note.",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "A presence that turns every head, paired with unshakeable composure. Symboli Rudolf's moniker, \"The Emperor,\" is a tribute of respect to both her strength and nobility.",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Highlights of the Finished Illustration",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Standing amidst a serene light reminiscent of moonbeams, this piece places full emphasis on majesty. A white streak flowing through her waist-length hair frames the left side of her face, while her deep green military-style jacket, gold sash, and seven medals give off a quiet gleam. With no flashy movements, the goal was an atmosphere that commands the scene solely through her presence.",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mini Overview of the Real Racehorse",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Symboli Rudolf was a stallion born in 1981, sired by Partholon. In 1984, he went undefeated in conquering the Satsuki Sho, Tokyo Yushun (Japanese Derby), and Kikuka Sho, becoming the first undefeated Triple Crown horse in JRA history. He also won the Arima Kinen that same year, followed by victories in the Tenno Sho (Spring) and Japan Cup in 1985, as well as back-to-back Arima Kinen triumphs. He b",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hikami Sake Brewery's \"Nanakanba\" × Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo Pre-orders Open | 30% Polishing Ratio, 720 ml for 11,000 Yen｜おふじ🍶日本酒レビュー・ニュース発信！",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hikami Sake Brewery's \"Nanakanba\" × Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo Pre-orders Open | 30% Polishing Ratio, 720 ml for 11,000 Yen",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hikami Sake Brewery in Okuizumo, Shimane, began taking pre-orders at 6:00 PM on Monday, November 30 for the Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo, commemorating the 30th anniversary of its brand \"Nanakanba.\" Made exclusively with Yamada Nishiki rice as a limited brew, it is also available in a set that includes a tenugui towel and a wooden masu cup.",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Nanakanba 30th Anniversary Junmai Daiginjo Umamusume: Pretty Derby Symboli Rudolf | Hikami Sake Brewery, Shimane",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Image: From the Meishu Center press release (PR TIMES)",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "720 ml: 11,000 yen (tax included) / Set with tenugui and wooden masu cup: 14,300 yen (tax included) | Rice polishing ratio: 30% | ABV: 16% | Yamada Nishiki",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "📅 Pre-orders open until Sunday, December 20, 23:59",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "🚚 Scheduled for delivery by Saturday, February 20, 2027",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Japanese description: A majestic horse girl with waist-length brown hair featuring a white streak. A teal crystal earring with a silver frame at the base of her right horse ear (only one), wearing a deep green military-style jacket with a gold sash and seven medals. Depict the Emperor's bearing under the moonlight. The prompt is written in Danbooru tag format intended for Illustrious-based models.",
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Hikami Sake Brewery's \"Nanakanba\" × Umamusume: Pretty Derby Symboli Rudolf Junmai Daiginjo Pre-orders Open | 30% Polishing Ratio, 720 ml for 11,000 Yen｜おふじ🍶日本酒レビュー・ニュース発信！",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "(Edogawa Ward, Tokyo): Yoshikawa Toji no Sato from Joetsu City, Niigata will offer tastings and sales of sake crafted with terraced-rice-paddy sake rice and more.",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "📍 Palsystem Tokyo Edogawa Center (Funabori Station / Ichinoe Station)",
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Germar Rudolf (* 1964) (@GermarRudolf) / X Germar Rudolf (* 1964) @GermarRudolf Oct 3 HoloCast, Episode 8: \"Theory of Evidence,\" is now available here or at rumble.com/v7gcb6g",
+    "url": "https://x.com/GermarRudolf",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF (@RUDOLF_GLOBAL) / Posts / X Chemical manufacturer Rudolf talks to WTiN about its new textile finishing products, which contain more bio-based ingredients to manage moisture in a way that doesn’t sacrifice performance for...",
+    "url": "https://x.com/RUDOLF_GLOBAL",
+    "pass": 3
+   },
+   {
+    "quote": "rudolf (@rudolfwtf) / X the purest form of rudolf to exist.",
+    "url": "https://x.com/rudolfwtf",
+    "pass": 3
+   },
+   {
+    "quote": "Symboli Rudolf (@PunnyRudolf) / X The sight of Hell brings its viewers back in. 10 426 Symboli Rudolf @PunnyRudolf Nov 21 Parody account",
+    "url": "https://x.com/PunnyRudolf",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf on X: \"ちなみに起きたら投稿制限 (；´Д`)\" / X Sep 11, 2026 · ちなみに起きたら投稿制限 (；´Д`) 4:52 PM · Sep 11, 2026 49Views 1 Rudolf @Rudolf2199 Sep 12 身体が重すぎる……今日の出撃はギリにしよう (；´Д`) まあ歌謡ショウと違って周りが知り合いだらけという時代でもないロートルですし",
+    "url": "https://x.com/Rudolf2199/status/2098560348756509165",
+    "pass": 3
+   },
+   {
+    "quote": "山下 (@_Rudolf_Papa) / X Nov 22, 2026 · Follow PostsPosts RepliesReplies RepostsReposts MediaMedia 山下 @_Rudolf_Papa 2h ゴ式駿大祭 異世界の謎生物に奉納されるルドルフ",
+    "url": "https://x.com/_Rudolf_Papa",
+    "pass": 3
+   },
+   {
+    "quote": "ルドルフ116 on X: \"rudolf116117の投稿動画を楽しみましょう！#TikTo... rudolf116117の投稿動画を楽しみましょう！#TikTok https://t.co/md5eLbwo6X 29 Nov 2026 15:02:27",
+    "url": "https://x.com/rudolf1173/status/2127055594683265462",
+    "pass": 3
+   },
+   {
+    "quote": "ﾙﾄﾞﾙﾌ=ﾜｰｸﾞﾅｰ＠Acacia歌みた投稿 (@Rudolf_Wagner21) on X Aug 8, 2026 · 📣【新作投稿】📣 アカシア / BUMP OF CHICKEN covered by ルドルフ＝ワーグナー feat. ルドルフ＝グラスナー (UTAU獣人) #歌ってみた #歌い手さんMIX師さん絵師さん動画師さんPさんと繋がりたい ↓↓↓リンク・クレジットはツリーにて↓↓↓",
+    "url": "https://x.com/Rudolf_Wagner21/status/2086075059521900853",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "RUDOLF - LinkedIn With operations and customers around the world, RUDOLF is creating chemistry that enables performance, supports circularity and drives sustainable progress across industries.",
+    "url": "https://www.linkedin.com/company/rudolf",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF - LinkedIn From functional textile finishes and performance coatings to innovative construction chemicals, consumer care solutions and technologies that support PET bottle recycling, RUDOLF combines...",
+    "url": "https://vc.linkedin.com/company/rudolf",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF | LinkedIn From functional textile finishes and performance coatings to innovative construction chemicals, consumer care solutions and technologies that support PET bottle recycling, RUDOLF combines...",
+    "url": "https://in.linkedin.com/company/rudolf",
+    "pass": 3
+   },
+   {
+    "quote": "RUDOLF | LinkedIn From functional textile finishes and performance coatings to innovative construction chemicals, consumer care solutions and technologies that support PET bottle recycling, RUDOLF combines...",
+    "url": "https://br.linkedin.com/company/rudolf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Rudolf Profiles - Facebook View the profiles of people named Rudolf. Join Facebook to connect with Rudolf and others you may know. Facebook gives people the power to share and...",
+    "url": "https://www.facebook.com/public/Rudolf/",
+    "pass": 3
+   },
+   {
+    "quote": "Rudolf Huliak - Strana Vidieka - Facebook Nov 26, 2026 · V najbližších dňoch k nám príde osobne pán minister cestovného ruchu a športu Rudolf Huliak aby si pozrel ako výstavba tejto dôležitej stavby pre celý región napreduje.",
+    "url": "https://www.facebook.com/Rudolf.Huliak.mincrs/",
+    "pass": 3
+   },
+   {
+    "quote": "Westerwälder - Facebook 5 days ago · Kein Problem! Dafür gibt es das WW-Events-Online-Werbepaket ohne Print und WEBKiosk! #veranstaltungenimwesterwald #WWEvents #wweventstickets #karneval2027 - at WW-Events. Rudolf Mai 1 reaction Kristina Frank 1w · Public",
+    "url": "https://business.facebook.com/groups/257219147720175/",
+    "pass": 3
+   },
+   {
+    "quote": "Jeff Rudolf - Facebook 1 day ago · The Sheriff Jeff Rudolf absolutely SENDS The Ghetto Sleigh. What's in store for the heavy hitter in 2027? Tulsa might have played out differently if he didn't break down early! #Racing #Motorsports #DragRacing #NHRA #MWDRS #ProMod",
+    "url": "https://www.facebook.com/GhettoSleigh/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.rudolf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.com/company/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.com/company/carreer",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.com/company/carreer/job-offers",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%B3%E3%83%9C%E3%83%AA%E3%83%AB%E3%83%89%E3%83%AB%E3%83%95",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.co.jp/business/technology",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.reverso.net/%E7%BF%BB%E8%A8%B3/%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%8B%B1%E8%AA%9E/%E7%B7%8F%E4%BB%A3%E7%90%86%E5%BA%97",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Symboli_Rudolf",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolphresearch.com/rudolph-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rudolf.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pdf.medicalexpo.com/pdf/foba-laser-marking-engraving-alltec-gmbh/customer-case-study-rudolf-medical/113006-231170.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/rudolf-ostermann-gmbh",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/palo-alto-networks/case-study/rudolf-reduces-cybersecurity-costs-by-60-with-palo-alto-networks",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/rudolf-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/rudolf-group-profile_b5d58f05f42e3ab1",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/rudolf-e668",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/lari1012/n/n2acbcd0aff83",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/GermarRudolf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/RUDOLF_GLOBAL",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rudolfwtf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/PunnyRudolf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/rudolf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vc.linkedin.com/company/rudolf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/rudolf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/company/rudolf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Rudolf/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Rudolf.Huliak.mincrs/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://business.facebook.com/groups/257219147720175/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/GhettoSleigh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Rudolf2199/status/2098560348756509165",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/_Rudolf_Papa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/rudolf1173/status/2127055594683265462",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Rudolf_Wagner21/status/2086075059521900853",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Rudolf 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/シンボリルドルフ",
+    "https://rudolf.co.jp/",
+    "https://rudolf.com/",
+    "https://rudolf.co.jp/business/technology",
+    "https://rudolphresearch.co.jp/",
+    "https://rudolphresearch.co.jp/automation/",
+    "https://rudolphresearch.com/rudolph-japan/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rudolf 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://rudolf.com/",
+    "https://context.reverso.net/翻訳/日本語-英語/総代理店",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://rudolphresearch.com/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rudolf Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Symboli_Rudolf",
+    "https://rudolf.co.jp/",
+    "https://rudolphresearch.com/rudolph-japan/",
+    "https://rudolf.com/",
+    "https://umamusu.wiki/Symboli_Rudolf",
+    "https://rudolf.com/global-network",
+    "https://rudolphresearch.co.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rudolf manufacturing customer case study",
+   "results": [
+    "https://pdf.medicalexpo.com/pdf/foba-laser-marking-engraving-alltec-gmbh/customer-case-study-rudolf-medical/113006-231170.html",
+    "https://www.fobalaser.com/applications/case-studies/rudolf-medical/",
+    "https://www.casestudies.com/customer/rudolf-ostermann-gmbh",
+    "https://www.casestudies.com/company/palo-alto-networks/case-study/rudolf-reduces-cybersecurity-costs-by-60-with-palo-alto-networks",
+    "https://rudolf-schwarz.de/en/case-studies",
+    "https://www.scheer-ids.com/success-stories/customer-success-story-rudolf-gmbh",
+    "https://rudolf.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rudolf white label OR reseller OR partner program",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Rudolf founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/rudolf-revenue",
+    "https://prospeo.io/c/rudolf-helsinki-revenue",
+    "https://rocketreach.co/rudolf-group-profile_b5d58f05f42e3ab1",
+    "https://www.crunchbase.com/organization/rudolf-e668",
+    "https://www.owler.com/company/rudolfgmbh",
+    "https://compworth.com/company/rudolf-riester",
+    "https://pitchbook.com/profiles/company/227040-76"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Rudolf",
+   "results": [
+    "https://note.com/dandy_oriole9805/n/nc8875d99ccab?hl=en",
+    "https://note.com/m_sayuki_ai/n/n8c6303f793c5?hl=en",
+    "https://note.com/lari1012/n/n2acbcd0aff83",
+    "https://note.com/sake_bibo/n/nc749b96825cd?hl=en",
+    "https://note.com/ponshutagram/n/n27ab7bfc527a?hl=en",
+    "https://note.com/kasou_ism/n/nca98c0e54cb8?hl=en",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Rudolf",
+   "results": [
+    "https://x.com/GermarRudolf",
+    "https://x.com/RUDOLF_GLOBAL",
+    "https://x.com/rudolfwtf",
+    "https://x.com/PunnyRudolf",
+    "https://x.com/66Rudolf99",
+    "https://x.com/HimaRudolf",
+    "https://x.com/AlenaRudolf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Rudolf",
+   "results": [
+    "https://www.linkedin.com/company/rudolf",
+    "https://vc.linkedin.com/company/rudolf",
+    "https://in.linkedin.com/company/rudolf",
+    "https://br.linkedin.com/company/rudolf",
+    "https://pk.linkedin.com/company/rudolf",
+    "https://cn.linkedin.com/in/rudolf-zachoval-a6a55721",
+    "https://www.linkedin.com/in/rudolf-strom-a308586"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Rudolf",
+   "results": [
+    "https://www.facebook.com/public/Rudolf/",
+    "https://www.facebook.com/Rudolf.Huliak.mincrs/",
+    "https://business.facebook.com/groups/257219147720175/",
+    "https://www.facebook.com/GhettoSleigh/",
+    "https://www.facebook.com/Rudolf.Desensky/",
+    "https://www.facebook.com/kevinrudolf/",
+    "https://business.facebook.com/groups/1685425734881791/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Rudolf note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Rudolf X 投稿",
+   "results": [
+    "https://x.com/Rudolf2199/status/2098560348756509165",
+    "https://x.com/_Rudolf_Papa",
+    "https://x.com/rudolf1173/status/2127055594683265462",
+    "https://x.com/Rudolf_Wagner21/status/2086075059521900853",
+    "https://x.com/66Rudolf99/reposts",
+    "https://x.com/Rudolph_1109",
+    "https://x.com/RudolphSergey"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部40頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部40頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像0件／外部40頁・検索12回）"
+ }
+}

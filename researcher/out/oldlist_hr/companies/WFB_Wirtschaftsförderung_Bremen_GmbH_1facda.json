@@ -1,0 +1,923 @@
+{
+ "name": "WFB Wirtschaftsförderung Bremen GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-04T17:36:00.923879+00:00",
+ "official_url": "https://www.wfb-bremen.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Zur Senatspressestelle",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing-Kampagne \"Dat wird ...\" begleitet den Innenstadt-Wandel",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Die City steht in den kommenden Jahren vor den größten Veränderungen der Nachkriegszeit und gleich mehreren richtungsweisenden Um- und Neubauten zwischen dem Brill und der Domsheide sowie zwischen Weser und Wallanlagen. Vorgestellt wurde beim \"4. Bremer Innenstadtgipfel\" die begleitende Marketing-Kampagne \"Dat wird ...\" der WFB Wirtschaftsförderung Bremen.",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "zur Senatspressestelle",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Was verbindet deutschen Maschinenbau, Steiff-Teddybären, chinesische E-Commerce-Plattformen und ein Bremer Start-up für Fördertechnik? Das Unternehmen Melchers. In dieser Folge des Go Global! Bremen Business Talks Podcasts sprechen wir mit Anton Melchers, geschäftsführender Gesellschafter von C. Melchers.",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Offen mit einem Tabuthema umgehen – das ist das Anliegen von Lea Reinhard. Für ihren Podcast „Sterben & Trauern“ führt die Bremer Journalistin gemeinsam mit ihrem Vater Michael Reinhard Interviews, die berühren. „Wir sprechen so viel über das Sterben, den Tod und die Trauer – und lernen dabei unglaublich viel über das Leben“, sagt sie.",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Alle Leistungen aus einer Hand – das ist unser Versprechen.",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Rund um Marketing & Tourismus",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Wirtschaft, Tourismus, Innenstadt, Innovation und Zukunftsprojekte: Der Jahresbericht 2025 zeigt, wie die WFB Bremen voranbringt.",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Wissenschaft persönlich: Prof. Dr. Kerstin Schill",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Wie speichern Menschen räumliche Umgebungen in ihrem Gedächtnis – und wie lässt sich dieses Wissen auf intelligente technische Systeme übertragen? Daran forscht Prof. Dr. Kerstin Schill an der Universität Bremen. Warum eine riesige Kugel mit VR-Brille ihr perfekter Freimarktstand wäre und wieso ihre Lesebrille eine entscheidende Rolle spielt, verrät sie bei „Wissenschaft persönlich“.",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Seit 50 Jahren beliefert die Loftex GmbH Kunden in Deutschland, Europa, Asien und Südamerika mit hochwertigen Reinigungs-, Pflege- und Hygieneprodukten. Der Erfolg spiegelt sich im stetigen Wachstum des Standortes im Bremer Industriepark.",
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "pass": 1
+   },
+   {
+    "quote": "Reisen Sie mit uns durch Bremen und Bremerhaven – und entdecken Sie Geschichten über die Menschen, die diese Region prägen. Über Unternehmen, deren Ideen Branchen definieren. Und über Orte, die ihresgleichen suchen.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Pressedienst (344)",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Social Entrepreneurship (52)",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Standortmarketing (137)",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Zur Senatspressestelle",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing-Kampagne \"Dat wird ...\" begleitet den Innenstadt-Wandel",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Die City steht in den kommenden Jahren vor den größten Veränderungen der Nachkriegszeit und gleich mehreren richtungsweisenden Um- und Neubauten zwischen dem Brill und der Domsheide sowie zwischen Weser und Wallanlagen. Vorgestellt wurde beim \"4. Bremer Innenstadtgipfel\" die begleitende Marketing-Kampagne \"Dat wird ...\" der WFB Wirtschaftsförderung Bremen.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "zur Senatspressestelle",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Was verbindet deutschen Maschinenbau, Steiff-Teddybären, chinesische E-Commerce-Plattformen und ein Bremer Start-up für Fördertechnik? Das Unternehmen Melchers. In dieser Folge des Go Global! Bremen Business Talks Podcasts sprechen wir mit Anton Melchers, geschäftsführender Gesellschafter von C. Melchers.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Wir stellen Ihnen interessante Fakten und Zahlen über das Land Bremen vor. Von Exportquoten und Elvis Presley bis zu Hochschulen und Hubschraubern finden Sie Informationen zum Standort auf der Website und in unserer Broschüre \"Bremens beste Seiten\".",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Offen mit einem Tabuthema umgehen – das ist das Anliegen von Lea Reinhard. Für ihren Podcast „Sterben & Trauern“ führt die Bremer Journalistin gemeinsam mit ihrem Vater Michael Reinhard Interviews, die berühren. „Wir sprechen so viel über das Sterben, den Tod und die Trauer – und lernen dabei unglaublich viel über das Leben“, sagt sie.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Wissenschaft persönlich: Prof. Dr. Kerstin Schill",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Wie speichern Menschen räumliche Umgebungen in ihrem Gedächtnis – und wie lässt sich dieses Wissen auf intelligente technische Systeme übertragen? Daran forscht Prof. Dr. Kerstin Schill an der Universität Bremen. Warum eine riesige Kugel mit VR-Brille ihr perfekter Freimarktstand wäre und wieso ihre Lesebrille eine entscheidende Rolle spielt, verrät sie bei „Wissenschaft persönlich“.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Seit 50 Jahren beliefert die Loftex GmbH Kunden in Deutschland, Europa, Asien und Südamerika mit hochwertigen Reinigungs-, Pflege- und Hygieneprodukten. Der Erfolg spiegelt sich im stetigen Wachstum des Standortes im Bremer Industriepark.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Bremerhaven kann zum bedeutenden Standort für Schiffsrecycling werden. Davon ist der Ökonom Raimund Bleischwitz überzeugt. Die Lloyd Werft sieht hierin bereits ein vielversprechendes Geschäftsfeld. Als eine der ersten Werften bundesweit bietet sie die fachgerechte und umweltschonende Demontage ausgedienter Schiffe an.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Diese Bremer Produkte kommen auf jeden deutschen Tisch",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Wetten, dass in jedem deutschen Haushalt ein Produkt aus Bremen steht? Finden Sie es heraus! Neben bekannten Bremer Marken prägen zahlreiche weniger bekannte Unternehmen die Lebensmittelbranche – und ihre Produkte unseren Alltag.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Zu Gast bei Go Global! Bremen Business Talks ist Fenja Bierwirth von FEEMAX. Sie spricht über ihre inspirierende Gründer-Story, über ihren Weg von der Bürokauffrau zur Unternehmerin und über ein Geschäft, das meist dann sichtbar wird, wenn nachts ein Schwertransport über die Autobahn rollt.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Expo Real: Bremen und Bremerhaven präsentieren Zukunftsprojekte für Stadt und Immobilienwirtschaft",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Mit 21 Unternehmen aus Bremen und Bremerhaven präsentiert sich das Land Bremen in diesem Jahr auf der Expo Real in München, Europas größter Fachmesse für Immobilien und Investitionen.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Er läuft und läuft und läuft … Im Bremer Autohaus Schmidt + Koch ist die legendäre Werbung für den „Käfer“ unvergessen. Schließlich begann mit dem Volkswagen in der Wirtschaftswunderzeit der Aufstieg zu einem der größten Autohändler im Norden. Tatsächlich reicht die Firmengeschichte viel weiter zurück. Die schon vor 100 Jahren praktizierte Kundennähe prägt das Unternehmen bis heute.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Es ist wie eine Zeitreise, hinein in die Musikgeschichte des 20. Jahrhunderts: In einem ehemaligen Tanzlokal in Bremen befindet sich eines der ältesten Tonstudios Deutschlands. Das Studio Nord bietet Musikschaffenden Tradition und Inspiration. Das lockt viele Prominente an.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "„Fisch 2000“ im Bremerhavener Fischereihafen ist Kult. Das Erfolgsrezept des Bistros und Fischgeschäfts basiert seit 40 Jahren auf simplen Zutaten: frischer Fisch, einfach und lecker zubereitet – und das zu fairen Preisen. Die Gerichte werden noch mit einem Schuss der Atmosphäre verfeinert, die den einst größten Fischereihafen des Kontinents Jahrzehnte prägte.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Einzelkämpfer haben es selten leicht. Beim Coworking arbeiten Unternehmerinnen und Unternehmer in einer Bürogemeinschaft und profitieren so voneinander. 22 Coworking-Spaces in Bremen – such dir deinen Lieblingsplatz aus!",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Stellenangebote | Ausbildung | Praktikum bei der WFB",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Die Bremer Künstlerin Birthe Çil zeigt ihre Kunst auch auf Social Media.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Kunst und Literatur begleiten sie schon lange. Birthe Çil studierte deutsche und französische Literatur sowie Kunstgeschichte, machte Pressearbeit für Verlage und organisierte Literaturveranstaltungen. Später wechselte sie in den Schuldienst. Heute unterrichtet sie Französisch, Deutsch und Kunst in Weyhe. Ihre Kunst entwickelte sie ganz nebenbei weiter.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Auf Instagram ließ sie sich von anderen Künstlerinnen und Künstlern und deren Videos inspirieren. Dann fing sie an, selbst kurze Videos ihrer Collagen zu veröffentlichen. Eine Ringlampe am Tisch, das Handy darüber, so gibt sie Einblicke in die Entstehung ihrer Bilder.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "In mehreren Gesprächen über Zoom besprach sie ihre Fragen mit dem Team. Die Digitallotsen zeigten ihr die Möglichkeiten auf. Birthe Çil recherchierte weiter und setzte die Lösungen dann selbst um. Wichtig war ihr, dass auch internationale Teilnehmende ihre Plätze unkompliziert buchen und direkt bezahlen können, auch in Dollar.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "„Die machen das richtig professionell“, sagt die Künstlerin über die Digitallotsen. „Und auch so zielgerichtet.“ Nach den Gesprächen fasste das Team die besprochenen Punkte stets zusammen und hielt so fest, wer welche Aufgaben übernimmt. Das gab ihr Orientierung für die nächsten Schritte. Auch zum Umgang mit möglichen Kooperationspartner:innen bekam sie Tipps.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Zur Senatspressestelle",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Marketing-Kampagne \"Dat wird ...\" begleitet den Innenstadt-Wandel",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Die City steht in den kommenden Jahren vor den größten Veränderungen der Nachkriegszeit und gleich mehreren richtungsweisenden Um- und Neubauten zwischen dem Brill und der Domsheide sowie zwischen Weser und Wallanlagen. Vorgestellt wurde beim \"4. Bremer Innenstadtgipfel\" die begleitende Marketing-Kampagne \"Dat wird ...\" der WFB Wirtschaftsförderung Bremen.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "zur Senatspressestelle",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Seit 50 Jahren beliefert die Loftex GmbH Kunden in Deutschland, Europa, Asien und Südamerika mit hochwertigen Reinigungs-, Pflege- und Hygieneprodukten. Der Erfolg spiegelt sich im stetigen Wachstum des Standortes im Bremer Industriepark.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Er läuft und läuft und läuft … Im Bremer Autohaus Schmidt + Koch ist die legendäre Werbung für den „Käfer“ unvergessen. Schließlich begann mit dem Volkswagen in der Wirtschaftswunderzeit der Aufstieg zu einem der größten Autohändler im Norden. Tatsächlich reicht die Firmengeschichte viel weiter zurück. Die schon vor 100 Jahren praktizierte Kundennähe prägt das Unternehmen bis heute.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Es ist wie eine Zeitreise, hinein in die Musikgeschichte des 20. Jahrhunderts: In einem ehemaligen Tanzlokal in Bremen befindet sich eines der ältesten Tonstudios Deutschlands. Das Studio Nord bietet Musikschaffenden Tradition und Inspiration. Das lockt viele Prominente an.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Einzelkämpfer haben es selten leicht. Beim Coworking arbeiten Unternehmerinnen und Unternehmer in einer Bürogemeinschaft und profitieren so voneinander. 22 Coworking-Spaces in Bremen – such dir deinen Lieblingsplatz aus!",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Wenn tonnenschwere Windräder und Fundamente auf hoher See installiert werden, ist das Millimeterarbeit unter schwierigsten Bedingungen. Das Start-up Flucto digitalisiert den Prozess mit Sensor-Boxen sowie einem „digitalen Cockpit“, das alle Installationsdaten in Echtzeit bündelt und interpretiert. Der Bau von Offshore-Windparks wird so sicherer und effizienter.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Bettina Bexte weiß, wie man Leute zum Schmunzeln bringt. Dreimal hat die Bremerin mit ihren Cartoons den Deutschen Karikaturenpreis gewonnen. Nun hat sie das Genre gewechselt: Ihr erster Comic ist erschienen. Darin erzählen Menschen mit Migrationsgeschichte von sich. „Die Lebensgeschichten haben mich tief beeindruckt“, sagt sie.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Ob Opernhäuser in New York oder Konzertsäle in Zürich – Instrumente aus Bremen erklingen auf den großen Bühnen dieser Welt. Hinter ihnen stehen spezialisierte Handwerksbetriebe, die Präzision, Erfahrung und Leidenschaft vereinen.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Der Regisseur kennt seinen Kameramann und der seinen Tontechniker – so sieht es häufig in der Filmbranche aus. Netzwerke seien in der Kreativbranche entscheidend und allzu häufig patriachal geprägt. Dabei gingen einzigartige Perspektiven verloren, so das Bremer Filmkollektiv FeFFi.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Mitten in der Bremer Innenstadt hat Visionskultur seine neue Zwischennutzung eröffnet. Dort, wo früher Ausweise und Pässe beantragt wurden, treffen heute Gründende, Kreative und Projektmacher:innen aufeinander – und schaffen einen Ort, der mehr sein will als ein klassischer Coworking-Space.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Wenn sich viele Menschen gleichzeitig unterhalten, wird die Geräuschkulisse immer lauter und ungeteilte Aufmerksamkeit kann zur Qual werden. Neurodivergent veranlagte Menschen wie Autistinnen und Autisten leben häufig mit diesem Problem – eine App aus Bremen hilft.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Social Entrepreneurship",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Sie bringen benachteiligte Menschen in Arbeit, unterstützen Haftentlassene beim Weg zurück in den Alltag oder ersetzen durch Carsharing private Pkw: Mit ihren Visionen und Ideen wirken Bremer Sozialunternehmen auf vielen gesellschaftlichen Ebenen. Doch welche Beiträge leisten sie konkret? Und wie entlasten sie die öffentlichen Kassen?",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Vom Zwei-Mann-Team zum Unternehmen mit mehr als hundert Mitarbeitenden: Der Bremer Videospiele-Entwickler King Art Games blickt 26 Jahre nach seiner Gründung auf eine Erfolgsgeschichte zurück. Und die ist noch lange nicht zu Ende geschrieben. Mit der Veröffentlichung seines bisher ambitioniertesten Projekts steht der nächste Meilenstein bevor.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Keine VCs, keine Kochbeutel, keine Kompromisse: Wie Reishunger aus Bremen seine eigene Erfolgsgeschichte schreibt",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Automotive (48)",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Ganz Deutschland zu Gast: So plant Bremen als Gastgeber den Tag der Deutschen Einheit 2026",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Volker Kranz gehörte mit zu den ersten, die in den 1990er-Jahren die Idee der Permakultur nach Deutschland brachten. Seitdem ist die Nachfrage nach nachhaltigen Gärten stark gestiegen. Die von ihm in Bremen gegründete Landschaftsbaufirma baumrausch plant und erstellt europaweit ökologisch wertvolle Grünflächen – so wie auch den Waldgarten der Autorin Cornelia Funke.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Volker Kranz gehörte mit zu den ersten, die in den 1990er-Jahren die Idee der Permakultur nach Deutschland brachten. Seitdem ist die Nachfrage nach nachhaltigen Gärten stark gestiegen. Die von ihm in Bremen gegründete Landschaftsbaufirma baumrausch plant und erstellt europaweit ökologisch wertvolle Grünflächen – so wie auch den Waldgarten der Autorin Cornelia Funke.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/nahrung-und-genuss/tee-welt-thomas-henn",
+    "pass": 1
+   },
+   {
+    "quote": "Volker Kranz gehörte mit zu den ersten, die in den 1990er-Jahren die Idee der Permakultur nach Deutschland brachten. Seitdem ist die Nachfrage nach nachhaltigen Gärten stark gestiegen. Die von ihm in Bremen gegründete Landschaftsbaufirma baumrausch plant und erstellt europaweit ökologisch wertvolle Grünflächen – so wie auch den Waldgarten der Autorin Cornelia Funke.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/kreativwirtschaft/podcast-sterben-trauern",
+    "pass": 1
+   },
+   {
+    "quote": "Vom Navi im Auto bis zum Wetterbericht – ohne Satelliten geht kaum etwas. Sie brauchen Treibstoff, doch der ist oft giftig. Am Institute of Aerospace Technology der Hochschule Bremen wird an umweltfreundlichen Alternativen geforscht. Wie die Zukunft der Raumfahrt aussehen könnte.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/kreativwirtschaft/podcast-sterben-trauern",
+    "pass": 1
+   },
+   {
+    "quote": "Volker Kranz gehörte mit zu den ersten, die in den 1990er-Jahren die Idee der Permakultur nach Deutschland brachten. Seitdem ist die Nachfrage nach nachhaltigen Gärten stark gestiegen. Die von ihm in Bremen gegründete Landschaftsbaufirma baumrausch plant und erstellt europaweit ökologisch wertvolle Grünflächen – so wie auch den Waldgarten der Autorin Cornelia Funke.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/stadtentwicklung-gewerbeflaechen-und-immobilien/loftex",
+    "pass": 1
+   },
+   {
+    "quote": "Doch Drohnen in industriellen, universitären und zivilen Bereichen benötigen eine koordinierte Nutzung des entsprechenden Luftraumes. Um dies zu ermöglichen, wird in der Region derzeit ein Reallabor geplant: ein geografisch abgegrenzter Luftraum für Drohnen.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/unbemannte-systeme",
+    "pass": 1
+   },
+   {
+    "quote": "Vom Navi im Auto bis zum Wetterbericht – ohne Satelliten geht kaum etwas. Sie brauchen Treibstoff, doch der ist oft giftig. Am Institute of Aerospace Technology der Hochschule Bremen wird an umweltfreundlichen Alternativen geforscht. Wie die Zukunft der Raumfahrt aussehen könnte.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/unbemannte-systeme",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Es ist ein Paradox: In Bremen kennt das Unternehmen UJAM kaum jemand – dabei ist es aus der Musikszene nicht wegzudenken. Denn in vielen Hits stecken Klänge von UJAM. Die Bremer bieten Programme an, mit denen Musikschaffende Drums, Piano oder ein ganzes Orchester in ihre Komposition erstellen können. Was das mit dem Filmkomponisten Hans Zimmer und dem Sänger Pharrell Williams zu tun hat.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Es ist ein Paradox: In Bremen kennt das Unternehmen UJAM kaum jemand – dabei ist es aus der Musikszene nicht wegzudenken. Denn in vielen Hits stecken Klänge von UJAM. Die Bremer bieten Programme an, mit denen Musikschaffende Drums, Piano oder ein ganzes Orchester in ihre Komposition erstellen können. Was das mit dem Filmkomponisten Hans Zimmer und dem Sänger Pharrell Williams zu tun hat.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Es ist ein Paradox: In Bremen kennt das Unternehmen UJAM kaum jemand – dabei ist es aus der Musikszene nicht wegzudenken. Denn in vielen Hits stecken Klänge von UJAM. Die Bremer bieten Programme an, mit denen Musikschaffende Drums, Piano oder ein ganzes Orchester in ihre Komposition erstellen können. Was das mit dem Filmkomponisten Hans Zimmer und dem Sänger Pharrell Williams zu tun hat.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/nahrung-und-genuss/tee-welt-thomas-henn",
+    "pass": 1
+   },
+   {
+    "quote": "Es ist ein Paradox: In Bremen kennt das Unternehmen UJAM kaum jemand – dabei ist es aus der Musikszene nicht wegzudenken. Denn in vielen Hits stecken Klänge von UJAM. Die Bremer bieten Programme an, mit denen Musikschaffende Drums, Piano oder ein ganzes Orchester in ihre Komposition erstellen können. Was das mit dem Filmkomponisten Hans Zimmer und dem Sänger Pharrell Williams zu tun hat.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/kreativwirtschaft/podcast-sterben-trauern",
+    "pass": 1
+   },
+   {
+    "quote": ". If you communicate with us and provide us with personal information, we will assume that you agree that we can use it to communicate with you. If you disagree with any part of our Privacy Notice, please do not use the website or communicate with us.",
+    "url": "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Wir geben regelmäßig monatlich einen Newsletter per E-Mail heraus. Hier können Sie sich dafür anmelden.",
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Die Beratung half ihr, die vorhandene Nachfrage zu bedienen. Buchungen und Bezahlungen muss sie nicht einzeln per E-Mail abstimmen. Neue Termine kann sie jetzt über ihren Verteiler bekanntgeben. Und Kamera und Mikrofon sind für die Online-Kurse eingerichtet.",
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "pass": 1
+   },
+   {
+    "quote": "Thomas Henn, „Teetiet“-Seminare, Tel.: +49 175 20 50 425, E-Mail:",
+    "url": "https://www.wfb-bremen.de/de/page/stories/nahrung-und-genuss/tee-welt-thomas-henn",
+    "pass": 1
+   },
+   {
+    "quote": "Bei Fragen schreiben Sie einfach eine E-Mail an:",
+    "url": "https://www.wfb-bremen.de/de/page/stories/nahrung-und-genuss/tee-welt-thomas-henn",
+    "pass": 1
+   },
+   {
+    "quote": "Lea und Michael Reinhard, Tel.: +49 151 40054874, E-Mail:",
+    "url": "https://www.wfb-bremen.de/de/page/stories/kreativwirtschaft/podcast-sterben-trauern",
+    "pass": 1
+   },
+   {
+    "quote": "Bei Fragen schreiben Sie einfach eine E-Mail an:",
+    "url": "https://www.wfb-bremen.de/de/page/stories/kreativwirtschaft/podcast-sterben-trauern",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH – Bremeninvest - BRELON — Bremeninvest is the brand name for Bremen's economic development agency (WFB Wirtschaftsförderung Bremen GmbH). It promotes the location of the Hanseatic city state and bi-lateral trade internationally.",
+    "url": "https://www.brelon.net/project-sample-wfb",
+    "pass": 3
+   },
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH — On behalf of the Free Hanseatic City of Bremen, we are responsible for the development, strengthening and marketing of Bremen as a business and adventure location. We look after, advise and support companies with commercial settlements, develop and market commercial space and broker real estate.",
+    "url": "https://www.bremen-city.de/en/cityguide/wfb-wirtschaftsfoerderung-bremen-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Gute Ergebnisse trotz großer Herausforderungen - Bremen — Jun 13, 2022 · Die WFB Wirtschaftsförderung Bremen GmbH ist im Auftrag der Freien Hansestadt Bremen für die Entwicklung, Stärkung und Vermarktung des Wirtschafts- und Erlebnisstandortes Bremen zuständig.",
+    "url": "https://www.senatspressestelle.bremen.de/pressemitteilungen/gute-ergebnisse-trotz-grosser-herausforderungen-396241",
+    "pass": 3
+   },
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH – Bremeninvest - BRELON — Bremeninvest operates branches in China, Vietnam and Turkey. The company specialises in meeting the needs of international customers and offers a one-stop support service for their business requirements.",
+    "url": "https://www.brelon.net/project-sample-wfb",
+    "pass": 3
+   },
+   {
+    "quote": "Wirtschaftsförderung Bremen – Wikipedia — Die WFB Wirtschaftsförderung Bremen GmbH ist ein Unternehmen des Landes Bremen, der Stadt Bremen und der Stadt Bremerhaven. [2] Im Auftrag ihrer Gesellschafter ist sie für die Entwicklung, Stärkung und Vermarktung der Stadt Bremen als Wirtschafts- und Erlebnisstandort zuständig.",
+    "url": "https://de.wikipedia.org/wiki/Wirtschaftsförderung_Bremen",
+    "pass": 3
+   },
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH – Funding, Acquisitions &… — Discover WFB Wirtschaftsförderung Bremen GmbH's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/wfb-wirtschaftsforderung-bremen-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH - FirmenData — Sep 16, 2026 · Die WFB Wirtschaftsfoerderung Bremen GmbH ist als öffentlich-rechtlich beliehene Gesellschaft im Auftrag der Freien Hansestadt Bremen fuer die Foerderung der Wirtschaft und die Verbesserung der Wirtschafts- und Infrastrukturen taetig.",
+    "url": "https://firmendata.com/de/unternehmen/bremen/HRB3354/wfb-wirtschaftsfoerderung-bremen-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH Information - RocketReach — WFB Wirtschaftsförderung Bremen GmbH is an Executive Offices, Business Services General, and Business Services company located in Bremen, Bremen with $12.6 million in revenue and 167 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/wfb-wirtschaftsforderung-bremen-gmbh-profile_b6a8a295c8677252",
+    "pass": 3
+   },
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen Overview, Address & ContactWFB Wirtschaftsförderung Bremen company profile ...WFB Wirtschaftsförderung Bremen GmbH, Bremen, Germany — WFB Wirtschaftsförderung Bremen revenue & valuation. Estimated valuation? This valuation is estimated based on industry average for the Executive Offices industry and current estimated revenues. Total employees: 101-200. WFB Wirtschaf",
+    "url": "https://prospeo.io/c/wfb-wirtschaftsforderung-bremen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Andreas Heyer – WFB Wirtschaftsförderung Bremen GmbH | LinkedInMatthias Hempen 韩 鹏 – WFB Wirtschaftsförderung Bremen GmbH ...WFB Wirtschaftsförderung Bremen GmbH auf LinkedIn: # ...BREM.jetzt | LinkedInAnke Werner – Projektleiterin bei WFB Wirtschaftsförderung ...Juliane Scholz – WFB Wirtschaftsförderung Bremen GmbH | LinkedIn Berufserfahrung: WFB Wirtschaftsförderung Bremen GmbH · Ort: Bremen · 5",
+    "url": "https://de.linkedin.com/in/andreas-heyer-4993691b2",
+    "pass": 3
+   },
+   {
+    "quote": "Matthias Hempen 韩 鹏 – WFB Wirtschaftsförderung Bremen GmbH ...WFB Wirtschaftsförderung Bremen GmbH auf LinkedIn: # ...BREM.jetzt | LinkedInAnke Werner – Projektleiterin bei WFB Wirtschaftsförderung ...Juliane Scholz – WFB Wirtschaftsförderung Bremen GmbH | LinkedIn Matthias Hempen 韩 鹏 WFB Wirtschaftsförderung Bremen GmbH Bremen, Bremen, Deutschland Im Vorfeld der Gründung nahm er Kontakt zur WFB a",
+    "url": "https://de.linkedin.com/in/matthias-hempen-韩-鹏-3a5a9613",
+    "pass": 3
+   },
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH auf LinkedIn: # ... Im Vorfeld der Gründung nahm er Kontakt zur WFB auf und erfuhr so von der Ansiedlungsförderung „City UpTrade – Anschubfinanzierung für dein Business in Bremen“.",
+    "url": "https://www.linkedin.com/posts/wfb-wirtschaftsförderung-bremen-gmbh_gemeinsam-gegen-den-fachkräftemangel-stammtisch-activity-6833036873640763392-ehim",
+    "pass": 3
+   },
+   {
+    "quote": "Malte Breford – WFB Wirtschaftsförderung Bremen GmbH | LinkedIn Berufserfahrung: WFB Wirtschaftsförderung Bremen GmbH · Ort: Bremen · 331 Kontakte auf LinkedIn. Sehen Sie sich das Profil von Malte Breford Malte Breford auf LinkedIn, einer...",
+    "url": "https://de.linkedin.com/in/malte-breford-a2a990304",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "WFB Wirtschaftsförderung Bremen GmbH - FacebookWFB... - WFB Wirtschaftsförderung Bremen GmbH - FacebookDas... - WFB Wirtschaftsförderung Bremen GmbH - FacebookWenn tonnenschwere... - WFB Wirtschaftsförderung Bremen GmbH ...Sie ist eine der... - WFB Wirtschaftsförderung Bremen GmbH ...Überseestadt Bremen | Bremen - FacebookDie Bremer... - WFB Wirtschaftsförderung Bremen GmbH | Facebook Unterstützun",
+    "url": "https://www.facebook.com/WFBBremen/",
+    "pass": 3
+   },
+   {
+    "quote": "WFB... - WFB Wirtschaftsförderung Bremen GmbH - Facebook Jun 22, 2026 · Bremen wird zum Hotspot der internationalen KI-Welt! 🦾 Mit der IJCAI-ECAI kommt eine der weltweit wichtigsten KI-Konferenzen nach 43 Jahren zurück nach Deutschland – und zwar nach Bremen. 🌍 Und ihr könnt dabei sein: Beim Summer of AI wird KI in der ganzen Stadt erlebbar gemacht. Ob Vorträge und Diskussionen, offene Lern- und .",
+    "url": "https://www.facebook.com/WFBBremen/photos/1624020333065199/",
+    "pass": 3
+   },
+   {
+    "quote": "Das... - WFB Wirtschaftsförderung Bremen GmbH - Facebook Aug 28, 2025 · 🎬 Bremen wird zur Filmkulisse – und du führst Regie! Ob das bunte Viertel, die Straßen von Schwachhausen oder der Hafen in Vegesack: Jeder Bremer Stadtteil hat seine eigenen Geschichten.",
+    "url": "https://www.facebook.com/WFBBremen/posts/-das-güterverkehrszentrum-bremen-gvz-ist-auch-2025-spitzenreiter-im-internationa/1348169137316988/",
+    "pass": 3
+   },
+   {
+    "quote": "Wenn tonnenschwere... - WFB Wirtschaftsförderung Bremen GmbH ... Sep 3, 2026 · Aktuell begibt sich die Forscherin über Erzählcafés auf die Spurensuche von DDR-Geschichte in Bremerhaven und Bremen. Der Podcast ist Teil einer Special-Reihe zum Tag der Deutschen Einheit 2026 .",
+    "url": "https://www.facebook.com/WFBBremen/posts/wenn-tonnenschwere-windräder-und-fundamente-auf-hoher-see-installiert-werden-ist/1696403535826878/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.wfb-bremen.de/de/page/startseite",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/de/page/bremen-wirtschaft-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/de/page/stories/bremer-erfolgsgeschichten/digitallotsen-birthe-cil",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/de/page/stories/nahrung-und-genuss/tee-welt-thomas-henn",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/de/page/stories/kreativwirtschaft/podcast-sterben-trauern",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/de/page/stories/stadtentwicklung-gewerbeflaechen-und-immobilien/loftex",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/de/page/stories/unbemannte-systeme",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/7e7cb4f6-8621-45ad-9aab-f8fe79cc9188.jpeg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/2_Henn-Tee-Tasse_Lehmkuehler-9301.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/3_Henn-Tee-Tasting_Lehmkuehler-9299.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/4_Henn-Tee-Sorten_Lehmkuehler-9316.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/5_Henn-Tee-Vortrag_Lehmkuehler-9337.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/Lena-Reinhard-Muetze_Lehmkuehler-9282.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/Lena-Reinhard-WFBPrssedienst-2026-Foto-Carolin-Schnelle.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/Lena-Reinhard-Podcast_Lehmkuehler-9240.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.wfb-bremen.de/sixcms/media.php/63/Lena-Reinhard-Kaffee_Lehmkuehler-9214.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://de.wikipedia.org/wiki/Wirtschaftsf%C3%B6rderung_Bremen",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.bremen.de/impressum-und-kontakt",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.brelon.net/project-sample-wfb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.senatspressestelle.bremen.de/pressemitteilungen/gute-ergebnisse-trotz-grosser-herausforderungen-396241",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://reseller.brivo.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Wirtschaftsf%C3%B6rderung_Bremen",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/wfb-wirtschaftsforderung-bremen-gmbh",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://firmendata.com/de/unternehmen/bremen/HRB3354/wfb-wirtschaftsfoerderung-bremen-gmbh",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/wfb-wirtschaftsforderung-bremen-gmbh-profile_b6a8a295c8677252",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/andreas-heyer-4993691b2",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/matthias-hempen-韩-鹏-3a5a9613",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/wfb-wirtschaftsförderung-bremen-gmbh_gemeinsam-gegen-den-fachkräftemangel-stammtisch-activity-6833036873640763392-ehim",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WFBBremen/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WFBBremen/photos/1624020333065199/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WFBBremen/posts/-das-güterverkehrszentrum-bremen-gvz-ist-auch-2025-spitzenreiter-im-internationa/1348169137316988/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/WFBBremen/posts/wenn-tonnenschwere-windräder-und-fundamente-auf-hoher-see-installiert-werden-ist/1696403535826878/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/malte-breford-a2a990304",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH 日本 導入",
+   "results": [
+    "https://de.wikipedia.org/wiki/Wirtschaftsförderung_Bremen",
+    "https://www.wfb-bremen.de/en/page/about-wfb/this-is-us",
+    "https://www.wfb-bremen.de/en/page/bremeninvest-start",
+    "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "https://www.brelon.net/project-sample-wfb",
+    "https://jp.linkedin.com/company/wfb-wirtschaftsförderung-bremen-gmbh/",
+    "https://china.ahk.de/en/market-entry/invest-in-germany/wfb-wirschaftsfoerderung-bremen-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.wfb-bremen.de/de/page/startseite",
+    "https://www.wfb-bremen.de/de/page/ueber-uns",
+    "https://www.bremen.de/impressum-und-kontakt",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://www.jetro.go.jp/world/reports/2026/03/5e0fc55fa6dcbc00.html",
+    "https://www.wcaworld.com/Directory"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH Japan",
+   "results": [
+    "https://www.wfb-bremen.de/de/page/startseite",
+    "https://www.wfb-bremen.de/en/page/about-wfb/this-is-us",
+    "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "https://www.brelon.net/project-sample-wfb",
+    "https://www.bremen-city.de/en/cityguide/wfb-wirtschaftsfoerderung-bremen-gmbh/",
+    "https://jp.linkedin.com/company/wfb-wirtschaftsförderung-bremen-gmbh/",
+    "https://china.ahk.de/en/market-entry/invest-in-germany/wfb-wirschaftsfoerderung-bremen-gmbh"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH manufacturing customer case study",
+   "results": [
+    "https://www.wfb-bremen.de/de/page/startseite",
+    "https://www.wfb-bremen.de/en/page/about-wfb/this-is-us",
+    "https://www.senatspressestelle.bremen.de/pressemitteilungen/gute-ergebnisse-trotz-grosser-herausforderungen-396241",
+    "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "https://www.brelon.net/project-sample-wfb",
+    "https://www.prognos.com/de/projekt/was-die-wirtschaftsfoerderung-bremen-bewirkt",
+    "https://www.senatspressestelle.bremen.de/pressemitteilungen/gute-ergebnisse-in-schwierigen-zeiten-447661"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://reseller.brivo.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.upcounsel.com/reseller-agreement",
+    "https://partner.vw.com/partner",
+    "https://www.reseller.co.nz/",
+    "https://www.delltechnologies.com/partner/en-in/partner/partner.htm"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH founded funding employees revenue",
+   "results": [
+    "https://de.wikipedia.org/wiki/Wirtschaftsförderung_Bremen",
+    "https://compworth.com/company/wfb-wirtschaftsforderung-bremen-gmbh",
+    "https://firmendata.com/de/unternehmen/bremen/HRB3354/wfb-wirtschaftsfoerderung-bremen-gmbh",
+    "https://rocketreach.co/wfb-wirtschaftsforderung-bremen-gmbh-profile_b6a8a295c8677252",
+    "https://prospeo.io/c/wfb-wirtschaftsforderung-bremen",
+    "https://akta.pro/company-profiles/02lzov7/wfb-wirtschaftsforderung-bremen",
+    "https://www.northdata.com/WFB+Wirtschaftsförderung+Bremen+GmbH,+Bremen/HRB+3354"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com WFB Wirtschaftsförderung Bremen GmbH",
+   "results": [
+    "https://note.com/okouchi340045",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/nobhori/n/na5470d891196",
+    "https://note.com/aki_aoba/n/n9479f4d663fb",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/dsm_niigata/n/n8640134d27c2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com WFB Wirtschaftsförderung Bremen GmbH",
+   "results": [
+    "https://x.com/BergstraWfb",
+    "https://x.com/faureolivier/status/2125867593395216673",
+    "https://x.com/netzwerk_a_3/status/1765272198602715218",
+    "https://x.com/JHWeissmann/status/2127522874420273280",
+    "https://help.x.com/zh-cn/managing-your-account",
+    "https://x.com/SamMcDowell11/status/2121319694351110387",
+    "https://x.com/Feinsand/status/2127817110290395416"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com WFB Wirtschaftsförderung Bremen GmbH",
+   "results": [
+    "https://de.linkedin.com/in/andreas-heyer-4993691b2",
+    "https://de.linkedin.com/in/matthias-hempen-韩-鹏-3a5a9613",
+    "https://www.linkedin.com/posts/wfb-wirtschaftsförderung-bremen-gmbh_gemeinsam-gegen-den-fachkräftemangel-stammtisch-activity-6833036873640763392-ehim",
+    "https://bt.linkedin.com/company/brem-jetzt?trk=organization-update_share-update_actor-image",
+    "https://de.linkedin.com/in/anke-werner-2360abb0",
+    "https://de.linkedin.com/in/juliane-scholz-4452931ab",
+    "https://www.linkedin.com/company/wfb-wirtschaftsförderung-bremen-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com WFB Wirtschaftsförderung Bremen GmbH",
+   "results": [
+    "https://www.facebook.com/WFBBremen/",
+    "https://www.facebook.com/WFBBremen/photos/1624020333065199/",
+    "https://www.facebook.com/WFBBremen/posts/-das-güterverkehrszentrum-bremen-gvz-ist-auch-2025-spitzenreiter-im-internationa/1348169137316988/",
+    "https://www.facebook.com/WFBBremen/posts/wenn-tonnenschwere-windräder-und-fundamente-auf-hoher-see-installiert-werden-ist/1696403535826878/",
+    "https://www.facebook.com/WFBBremen/posts/sie-ist-eine-der-meistfotografierten-sehenswürdigkeiten-in-bremen-und-für-viele-/1292908836176352/",
+    "https://www.facebook.com/ueberseestadtbremen/",
+    "https://www.facebook.com/WFBBremen/posts/-die-bremer-eiswette-2026-am-6-januar-heißt-es-in-bremen-wieder-geiht-oder-steih/1460971099370124/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/Wirtschaftsförderung_Bremen",
+    "https://www.wfb-bremen.de/sixcms/media.php/49/Organigramm_WFB.98377.pdf",
+    "https://www.unternehmensservice-bremen.de/impressum/",
+    "https://de.linkedin.com/in/malte-breford-a2a990304",
+    "https://www.bremen-bremerhaven.de/impressum/",
+    "https://www.bremen.de/visitenkarte/wfb-wirtschaftsfoerderung-bremen-gmbh-1339368",
+    "https://www.wfb-bremen.de/de/page/ueber-uns/ansprechpersonen"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "WFB Wirtschaftsförderung Bremen GmbH X 投稿",
+   "results": [
+    "https://www.wfb-bremen.de/de/page/startseite",
+    "https://www.instagram.com/wfbbremen/",
+    "https://www.iafastro.org/membership/all-members/wfb-wirtschaftsforderung-bremen.html",
+    "https://www.bremen-city.de/en/cityguide/wfb-wirtschaftsfoerderung-bremen-gmbh/",
+    "https://www.bremen.de/wirtschaft/wirtschaftsfoerderung",
+    "https://www.bremen.de/visitenkarte/wfb-wirtschaftsfoerderung-bremen-gmbh-1339368",
+    "https://www.wfb-bremen.de/de/page/beratung-und-foerderung/foerderprogramme-fuer-bremen"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式16頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

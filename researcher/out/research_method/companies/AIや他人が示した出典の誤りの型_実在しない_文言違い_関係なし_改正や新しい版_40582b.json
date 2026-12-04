@@ -8,8 +8,28 @@
  ],
  "context": "検証",
  "kind": "market",
- "researched_at": "2026-12-02T12:56:09.759518+00:00",
+ "researched_at": "2026-12-04T17:14:25.460800+00:00",
  "evidence": {
+  "突き合わせ・推定": [
+   {
+    "quote": "このページは、制度側の整理と、公表されている数値を突き合わせて現在地をまとめたものである",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "Step 4: Cross-Check with Academic Databases",
+    "url": "https://www.editage.com/blog/how-to-verify-ai-generated-citations-references-steps-checklist-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A professional editor cross-checks every citation against the original source, corrects formatting, and edits the surrounding text for flow, coherence, and argument strength.",
+    "url": "https://www.editage.com/blog/how-to-verify-ai-generated-citations-references-steps-checklist-examples/",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "一次情報の探し方": [
    {
     "quote": "東京弁護士会の特集は、生成AIが「ある単語の次にどのような単語が続くかを統計的に予測するモデル」であり、判決文等の定型的な表現を学習することでもっともらしい判決文を生成できてしまう点を、法律分野特有のリスクとして説明している",
@@ -200,6 +220,56 @@
     "first_seen": "2026-11-07"
    }
   ],
+  "失敗・落とし穴": [
+   {
+    "quote": "判例調査に生成AIを使う場合の注意点は何が挙げられていますか",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "日本弁護士連合会のAI戦略ワーキンググループが「弁護士業務における生成AIの利活用等に関する注意事項」を策定（会員向け）",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "前者は、生成AIから得られた生成物の正確性は保証されていないため弁理士が正確性を確認する必要があり、最終的には弁理士が責任をもって提供すべきであるとし、機密情報・非公開情報を扱う立場としての注意を求めている",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "日弁連のAI戦略ワーキンググループが2025年9月に策定した会員向けの注意事項は、守秘義務、誤情報（ハルシネーション）、責任の所在、職務上の倫理を主要な論点として扱っている",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "生成AIはもっともらしい誤りや存在しない出典を出すことがある",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "分母のある統計ではなく、認定された件数の集計である点に注意が必要です",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "日本弁護士連合会のAI戦略ワーキンググループが2025年9月に「弁護士業務における生成AIの利活用等に関する注意事項」を策定し、会員向けに公表しています",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   },
+   {
+    "quote": "記事内容に誤り・古い情報を発見された場合は",
+    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
+    "pass": 3,
+    "first_seen": "2026-11-09"
+   }
+  ],
   "実例": [
    {
     "quote": "その一方で、生成AIが作った存在しない判例が法廷に提出される事例は世界的に積み上がり、収録件数として数えられる段階に入った",
@@ -297,86 +367,11 @@
     "pass": 3,
     "first_seen": "2026-11-07"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "判例調査に生成AIを使う場合の注意点は何が挙げられていますか",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "日本弁護士連合会のAI戦略ワーキンググループが「弁護士業務における生成AIの利活用等に関する注意事項」を策定（会員向け）",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "前者は、生成AIから得られた生成物の正確性は保証されていないため弁理士が正確性を確認する必要があり、最終的には弁理士が責任をもって提供すべきであるとし、機密情報・非公開情報を扱う立場としての注意を求めている",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "日弁連のAI戦略ワーキンググループが2025年9月に策定した会員向けの注意事項は、守秘義務、誤情報（ハルシネーション）、責任の所在、職務上の倫理を主要な論点として扱っている",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "生成AIはもっともらしい誤りや存在しない出典を出すことがある",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "分母のある統計ではなく、認定された件数の集計である点に注意が必要です",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "日本弁護士連合会のAI戦略ワーキンググループが2025年9月に「弁護士業務における生成AIの利活用等に関する注意事項」を策定し、会員向けに公表しています",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "記事内容に誤り・古い情報を発見された場合は",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "このページは、制度側の整理と、公表されている数値を突き合わせて現在地をまとめたものである",
-    "url": "https://aiteller.jp/blog/ai-horitsu-hub",
-    "pass": 3,
-    "first_seen": "2026-11-09"
-   },
-   {
-    "quote": "Step 4: Cross-Check with Academic Databases",
-    "url": "https://www.editage.com/blog/how-to-verify-ai-generated-citations-references-steps-checklist-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A professional editor cross-checks every citation against the original source, corrects formatting, and edits the surrounding text for flow, coherence, and argument strength.",
-    "url": "https://www.editage.com/blog/how-to-verify-ai-generated-citations-references-steps-checklist-examples/",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
-   {
-    "url": "https://lexcellence.jp/column/law-ai-hallucination-check/",
-    "status": "ok",
-    "method": "http"
-   },
    {
     "url": "https://lawsnote.com/jp/legal-ai/ai-hallucination-case-search/",
     "status": "ok",
@@ -398,11 +393,6 @@
     "method": "http"
    },
    {
-    "url": "https://ai-kenshuu.com/blog/ai-legal-citation-hallucination-echr/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://japan.mdpi.com/post/ai-citation",
     "status": "ok",
     "method": "http"
@@ -418,18 +408,68 @@
     "method": "http"
    },
    {
-    "url": "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf",
+    "url": "https://www.nichibenren.or.jp/library/pdf/document/symposium/gyoukaku_sympo/24th_report_7.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://note.com/copymonitor/n/n8c2d19ba1cc3",
+    "url": "https://note.com/infosta/n/nd5bc430d4151",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://yamanaka-bengoshi.jp/category/ai-legaltec/houritsujyouhou-digital/",
+    "url": "https://note.com/atmark_solution/n/n46ae55891da8",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/auverimo/n/n7c48e409762f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://radineer.asia/aisaas/blog/ai-cited-source-url-not-exist-verification-guide-2026/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://shittetoku-lab.hatenablog.com/entry/2026/10/18/194853",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://context.balubo.jp/articles/verifying-ai-generated-sources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://yamanaka-bengoshi.jp/2026/10/30/seisei-ai-gokaitou-meiyokison/",
     "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://citely.ai/ja/posts/how-to-check-if-an-ai-generated-citation-is-real-2026-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/rinsho_ai_lab/n/na25614a8cd65",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://debono.co.jp/media/ai-shutten-kakunin-dekinai/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ai-data-base.com/archives/135775",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://sukyojuku.com/joho1-generative-ai-literacy/",
+    "status": "ok",
     "method": "http"
    },
    {
@@ -438,27 +478,17 @@
     "method": "http"
    },
    {
-    "url": "https://magazine.jpcoar.org/news/15fae9fa-7c26-48c1-9458-95707c81565a",
+    "url": "https://www.nikkei.com/article/DGXZQOGN30E450Q3A530C2000000/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.nichibenren.or.jp/",
+    "url": "https://www.itmedia.co.jp/news/article/2610/13/2000002213/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://manusights.com/blog/what-citation-verification-catches",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://attornaid.com/blog/how-to-catch-a-hallucinated-case-citation/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://wordvice.com/blog/hallucinated-citations/",
+    "url": "https://kanautech.jp/blog/ai-hallucination-taisaku-shigyou-guide",
     "status": "ok",
     "method": "http"
    },
@@ -468,12 +498,27 @@
     "method": "http"
    },
    {
-    "url": "https://www.leanlaw.co/blog/the-hallucination-problem-a-checklist-for-verifying-ai-generated-legal-citations/",
+    "url": "https://arxiv.org/html/2607.00738v2",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stfx.libguides.com/c.php?g=725253&p=5411608",
+    "url": "https://wordvice.com/blog/hallucinated-citations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://scispace.com/guides/ai-hallucinations-in-research-how-to-verify-citations-claims-and-sources",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manusights.com/blog/what-citation-verification-catches",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://guides.library.charlotte.edu/hallucinatedcitations",
     "status": "ok",
     "method": "http"
    }
@@ -483,16 +528,16 @@
   {
    "query": "AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手） site:note.com",
    "results": [
-    "https://lexcellence.jp/column/law-ai-hallucination-check/",
     "https://lawsnote.com/jp/legal-ai/ai-hallucination-case-search/",
     "https://www.toben.or.jp/message/libra/pdf/2026_0708/lbr_2026_0708.pdf",
     "https://coplus-one.jp/ai-gojoho/",
     "https://shigyo-ai.com/column/lawyer-statute-research-ai",
-    "https://ai-kenshuu.com/blog/ai-legal-citation-hallucination-echr/",
     "https://japan.mdpi.com/post/ai-citation",
     "https://www.jlf.or.jp/2025/11/21/itsympo2025/",
     "https://ledge.ai/articles/ai_fake_cases_lawyer_sanctions",
-    "https://note.com/ai_create_sho/n/nc69e649a506a"
+    "https://www.nichibenren.or.jp/library/pdf/document/symposium/gyoukaku_sympo/24th_report_7.pdf",
+    "https://note.com/infosta/n/nd5bc430d4151",
+    "https://note.com/atmark_solution/n/n46ae55891da8"
    ],
    "engines": [
     "ddgs:bing",
@@ -503,70 +548,56 @@
   {
    "query": "AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手） note",
    "results": [
-    "https://lexcellence.jp/column/law-ai-hallucination-check/",
     "https://lawsnote.com/jp/legal-ai/ai-hallucination-case-search/",
     "https://www.toben.or.jp/message/libra/pdf/2026_0708/lbr_2026_0708.pdf",
     "https://coplus-one.jp/ai-gojoho/",
     "https://shigyo-ai.com/column/lawyer-statute-research-ai",
-    "https://ai-kenshuu.com/blog/ai-legal-citation-hallucination-echr/",
     "https://japan.mdpi.com/post/ai-citation",
     "https://www.jlf.or.jp/2025/11/21/itsympo2025/",
-    "https://ledge.ai/articles/ai_fake_cases_lawyer_sanctions"
+    "https://ledge.ai/articles/ai_fake_cases_lawyer_sanctions",
+    "https://www.nichibenren.or.jp/library/pdf/document/symposium/gyoukaku_sympo/24th_report_7.pdf",
+    "https://note.com/infosta/n/nd5bc430d4151",
+    "https://note.com/atmark_solution/n/n46ae55891da8"
    ],
    "engines": [
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手） やり方",
    "results": [
-    "https://lexcellence.jp/column/law-ai-hallucination-check/",
     "https://lawsnote.com/jp/legal-ai/ai-hallucination-case-search/",
     "https://www.toben.or.jp/message/libra/pdf/2026_0708/lbr_2026_0708.pdf",
     "https://coplus-one.jp/ai-gojoho/",
     "https://shigyo-ai.com/column/lawyer-statute-research-ai",
-    "https://ai-kenshuu.com/blog/ai-legal-citation-hallucination-echr/",
     "https://japan.mdpi.com/post/ai-citation",
     "https://www.jlf.or.jp/2025/11/21/itsympo2025/",
-    "https://ledge.ai/articles/ai_fake_cases_lawyer_sanctions"
+    "https://ledge.ai/articles/ai_fake_cases_lawyer_sanctions",
+    "https://www.nichibenren.or.jp/library/pdf/document/symposium/gyoukaku_sympo/24th_report_7.pdf",
+    "https://note.com/infosta/n/nd5bc430d4151",
+    "https://radineer.asia/aisaas/blog/ai-cited-source-url-not-exist-verification-guide-2026/"
    ],
    "engines": [
+    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 9
+   "n_hits": 16
   },
   {
    "query": "AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手） 事例",
    "results": [
-    "https://www.toben.or.jp/message/libra/pdf/2026_0708/lbr_2026_0708.pdf",
-    "https://japan.mdpi.com/post/ai-citation",
-    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf",
-    "https://note.com/copymonitor/n/n8c2d19ba1cc3",
-    "https://yamanaka-bengoshi.jp/category/ai-legaltec/houritsujyouhou-digital/",
+    "https://ai-data-base.com/archives/135775",
+    "https://coplus-one.jp/ai-gojoho/",
+    "https://sukyojuku.com/joho1-generative-ai-literacy/",
     "https://ailex.co.jp/treees-guide/article/ai-quotation-verification/",
-    "https://magazine.jpcoar.org/news/15fae9fa-7c26-48c1-9458-95707c81565a",
-    "https://www.nichibenren.or.jp/",
-    "https://www.tfu.ac.jp/aboutus/jecl83000003dlok-att/a1756104349570.pdf"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
-  },
-  {
-   "query": "citation error types hallucination outdated superseded source verification checklist",
-   "results": [
-    "https://manusights.com/blog/what-citation-verification-catches",
-    "https://attornaid.com/blog/how-to-catch-a-hallucinated-case-citation/",
-    "https://wordvice.com/blog/hallucinated-citations/",
-    "https://www.editage.com/blog/how-to-verify-ai-generated-citations-references-steps-checklist-examples/",
-    "https://www.leanlaw.co/blog/the-hallucination-problem-a-checklist-for-verifying-ai-generated-legal-citations/",
-    "https://stfx.libguides.com/c.php?g=725253&p=5411608",
-    "https://www.bensobel.org/hallucinated-citations",
-    "https://ijcrt.org/blog_research/how-to-avoid-citation-errors.html",
-    "https://www.thesisroom.com/blog/hallucinated-citations",
-    "https://litsource.net/citation-hallucination-patterns"
+    "https://japan.mdpi.com/post/ai-citation",
+    "https://www.nikkei.com/article/DGXZQOGN30E450Q3A530C2000000/",
+    "https://lawsnote.com/jp/legal-ai/ai-hallucination-case-search/",
+    "https://www.itmedia.co.jp/news/article/2610/13/2000002213/",
+    "https://kanautech.jp/blog/ai-hallucination-taisaku-shigyou-guide",
+    "https://radineer.asia/aisaas/blog/ai-cited-source-url-not-exist-verification-guide-2026/"
    ],
    "engines": [
     "ddgs:google",
@@ -575,18 +606,38 @@
    "n_hits": 16
   },
   {
+   "query": "citation error types hallucination outdated superseded source verification checklist",
+   "results": [
+    "https://www.editage.com/blog/how-to-verify-ai-generated-citations-references-steps-checklist-examples/",
+    "https://arxiv.org/html/2607.00738v2",
+    "https://wordvice.com/blog/hallucinated-citations/",
+    "https://scispace.com/guides/ai-hallucinations-in-research-how-to-verify-citations-claims-and-sources",
+    "https://manusights.com/blog/what-citation-verification-catches",
+    "https://guides.library.charlotte.edu/hallucinatedcitations",
+    "https://scholarworks.calstate.edu/downloads/p5548244z",
+    "https://library.edgewood.edu/artificial-intelligence/hallucinated-citations",
+    "https://manuelgarcia.info/guides/research/guide/ai-hallucinated-citations-references",
+    "https://litsource.net/citation-hallucination-patterns"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
    "query": "site:note.com AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手）",
    "results": [
     "https://note.com/166mochizuki/n/ne3ef360e0f45",
-    "https://note.com/gifted_viola8806/n/ncba45f3e2199",
     "https://note.com/matsuo1984/n/n006e3e569eb0",
+    "https://note.com/gifted_viola8806/n/ncba45f3e2199",
     "https://note.com/gtminami/n/n8b6166184dfe",
+    "https://note.com/matsuo1984/n/n4a195a13e563",
     "https://note.com/good_clover2228/n/n2cf3e4015c61",
-    "https://note.com/gifted_viola8806/n/n320003225f39",
+    "https://note.com/matsuo1984/n/n636357fd7b6b",
     "https://note.com/matsuo1984/n/nc4f75fca4a1b",
-    "https://note.com/miuraandpartners/n/n6e2ed30722cc",
-    "https://note.com/gifted_viola8806/n/n714319efa1a4",
-    "https://note.com/vast_cosmos500/n/n18123aba930e"
+    "https://note.com/matsuo1984/n/n8dac7bce0db9",
+    "https://note.com/gifted_viola8806/n/n320003225f39"
    ],
    "engines": [
     "ddgs:google",
@@ -597,39 +648,38 @@
   {
    "query": "site:x.com AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手）",
    "results": [
-    "https://x.com/gotodai",
     "https://x.com/nobunobuno/with_replies",
-    "https://x.com/kotaro_tnb",
+    "https://x.com/gotodai",
     "https://x.com/satotakubenrisi",
-    "https://x.com/legalontech_jp/with_replies",
+    "https://x.com/kotaro_tnb",
     "https://x.com/mattn_jp/with_replies",
     "https://x.com/itotakeru",
-    "https://x.com/KOKAJIMA640101",
+    "https://x.com/sozeiholove/all",
+    "https://x.com/lawvis",
     "https://x.com/kouichikun_z",
-    "https://x.com/eikichi_keppy"
+    "https://x.com/KOKAJIMA640101"
    ],
    "engines": [
-    "ddgs:yahoo",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   },
   {
    "query": "site:linkedin.com AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手）",
    "results": [
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-in-legal-practice/common-ai-citation-errors-in-law/",
     "https://vn.linkedin.com/in/daisuke-yamamoto-557137198",
-    "https://jp.linkedin.com/in/ai141",
+    "https://jp.linkedin.com/in/ryu-nakasaki-ab6747b8",
     "https://jp.linkedin.com/in/%E7%A5%A5%E5%B4%87-yoshitaka-%E4%BD%90%E8%97%A4-sato-955051233",
-    "https://jp.linkedin.com/in/hiranumaconsulting",
     "https://jp.linkedin.com/in/seiko-araki-39848421a",
     "https://jp.linkedin.com/in/yasutomo-haruki-601915187",
     "https://jp.linkedin.com/in/taikennyusha",
-    "https://jp.linkedin.com/in/ryu-nakasaki-ab6747b8",
+    "https://jp.linkedin.com/in/satoshi-matsuura-065a4579",
     "https://jp.linkedin.com/in/tamaki-horikawa-4732bb406",
-    "https://jp.linkedin.com/in/%E8%8B%B1%E6%B2%BB-%E5%8A%A0%E8%B3%80-382966254"
+    "https://jp.linkedin.com/in/%E6%9C%8B%E6%A8%B9-%E5%B9%B3%E6%BE%A4-63676068"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 17
@@ -638,13 +688,13 @@
    "query": "site:facebook.com AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手）",
    "results": [
     "https://www.facebook.com/matsushimamidori/",
+    "https://www.facebook.com/groups/adachiku.iine/",
     "https://www.facebook.com/benrishi.mumeikai/",
     "https://www.facebook.com/groups/516701665047709/posts/29556711837286639/",
     "https://www.facebook.com/VUC2021/",
     "https://www.facebook.com/groups/802425467313797/",
-    "https://www.facebook.com/kitamurazeirishi/posts/%E7%9B%B4%E7%94%B0%E5%A7%AB%E5%A5%88%E3%81%95%E3%82%93%E3%81%AEfirst-album%E3%81%8C%E5%B1%8A%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F-%E7%9B%B4%E7%AD%86%E3%82%B5%E3%82%A4%E3%83%B3%E5%85%A5%E3%82%8A%E6%9C%89%E9%9B%A3%E3%81%86%E3%81%94%E3%81%96%E3%81%84%E3%81%BE%E3%81%99-%E9%9F%B3%E6%A5%BD%E3%81%AA%E3%81%AE%E3%81%A7%E5%AE%9B%E5%90%8D%E3%81%AF%E7%A7%81%E3%81%AE%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3%E5%90%8Djohnny%E3%81%A7%E9%A0%82%E3%81%8D%E3%81%BE%E3%81%97%E3%81%9F%E3%81%A9%E3%81%AE%E6%9B%B2%E3%82%82%E8%81%B4%E3%81%8D%E3%82%84%E3%81%99%E3%81%8F/1319390466858851/",
-    "https://www.facebook.com/miwayuhji/posts/7215ee9c/40040778945565385/",
     "https://www.facebook.com/p/%E5%A4%96%E5%9B%BD%E4%BA%BA%E5%90%8C%E6%80%A7%E3%83%91%E3%83%BC%E3%83%88%E3%83%8A%E3%83%BC%E5%9C%A8%E7%95%99%E7%89%B9%E5%88%A5%E8%B3%87%E6%A0%BC%E8%A8%B4%E8%A8%9F%E3%82%92%E6%94%AF%E6%8F%B4%E3%81%99%E3%82%8B%E4%BC%9A-100064878810714/",
+    "https://www.facebook.com/miwayuhji/posts/7215ee9c/40040778945565385/",
     "https://www.facebook.com/paulshizuofukuzaki/posts/%E3%83%9E%E3%83%83%E3%82%AB%E3%83%BC%E3%82%B5%E3%83%BC%E3%81%AE%E6%97%A5%E6%9C%AC%E6%86%B2%E6%B3%95%E8%8D%89%E6%A1%88%E6%97%A5%E6%9C%AC%E5%9B%BD%E6%86%B2%E6%B3%95%E6%96%B0%E6%86%B2%E6%B3%95%E3%81%AF%E7%AC%AC%E4%BA%8C%E6%AC%A1%E4%B8%96%E7%95%8C%E5%A4%A7%E6%88%A6%E5%BE%8C%E3%81%AE%E9%80%A3%E5%90%88%E5%9B%BD%E8%BB%8D%E6%9C%80%E9%AB%98%E5%8F%B8%E4%BB%A4%E5%AE%98%E7%B7%8F%E5%8F%B8%E4%BB%A4%E9%83%A8ghq%E3%81%AE%E4%B8%BB%E5%B0%8E%E3%81%AE%E3%82%82%E3%81%A8%E6%97%A5%E6%9C%AC%E6%94%BF%E5%BA%9C%E3%81%A8%E3%81%AE%E4%BA%A4%E6%B8%89%E3%82%84%E5%B8%9D%E5%9B%BD%E8%AD%B0%E4%BC%9A%E3%81%A7%E3%81%AE%E5%AF%A9%E8%AD%B0%E3%82%92%E7%B5%8C%E3%81%A6%E4%BD%9C%E3%82%89%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F1/28075665388703006/",
     "https://www.facebook.com/groups/198824057323874/posts/2365242250682033/"
    ],
@@ -657,19 +707,19 @@
   {
    "query": "AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手） note 社長",
    "results": [
-    "https://lexcellence.jp/column/law-ai-hallucination-check/",
-    "https://lawsnote.com/jp/legal-ai/ai-hallucination-case-search/",
     "https://www.toben.or.jp/message/libra/pdf/2026_0708/lbr_2026_0708.pdf",
-    "https://coplus-one.jp/ai-gojoho/",
-    "https://shigyo-ai.com/column/lawyer-statute-research-ai",
-    "https://ai-kenshuu.com/blog/ai-legal-citation-hallucination-echr/",
     "https://japan.mdpi.com/post/ai-citation",
-    "https://www.jlf.or.jp/2025/11/21/itsympo2025/",
-    "https://ledge.ai/articles/ai_fake_cases_lawyer_sanctions",
-    "https://radineer.asia/aisaas/blog/ai-cited-source-url-not-exist-verification-guide-2026/"
+    "https://note.com/infosta/n/nd5bc430d4151",
+    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf",
+    "https://hot-consulting.com/benrishi-ai/",
+    "https://magazine.jpcoar.org/news/15fae9fa-7c26-48c1-9458-95707c81565a",
+    "https://ailex.co.jp/treees-guide/article/ai-quotation-verification/",
+    "https://www.library.metro.tokyo.lg.jp/guide/uploads/3104_shiryo1.pdf",
+    "https://innovationlaw.jp/tag/ai/",
+    "https://note.com/auverimo/n/n7c48e409762f"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -677,15 +727,15 @@
   {
    "query": "AIや他人が示した出典の誤りの型（実在しない・文言違い・関係なし・改正や新しい版で古くなった）と照合の手順（弁護士会・図書館・研究者の書き手） X 投稿",
    "results": [
-    "https://lexcellence.jp/column/law-ai-hallucination-check/",
-    "https://lawsnote.com/jp/legal-ai/ai-hallucination-case-search/",
     "https://www.toben.or.jp/message/libra/pdf/2026_0708/lbr_2026_0708.pdf",
-    "https://coplus-one.jp/ai-gojoho/",
-    "https://shigyo-ai.com/column/lawyer-statute-research-ai",
-    "https://ai-kenshuu.com/blog/ai-legal-citation-hallucination-echr/",
     "https://japan.mdpi.com/post/ai-citation",
-    "https://www.jlf.or.jp/2025/11/21/itsympo2025/",
-    "https://ledge.ai/articles/ai_fake_cases_lawyer_sanctions",
+    "https://note.com/infosta/n/nd5bc430d4151",
+    "https://www.bunka.go.jp/seisaku/bunkashingikai/chosakuken/pdf/94037901_01.pdf",
+    "https://magazine.jpcoar.org/news/15fae9fa-7c26-48c1-9458-95707c81565a",
+    "https://ailex.co.jp/treees-guide/article/ai-quotation-verification/",
+    "https://www.web-planners.net/blog/archives/content-freshness-impact-on-ai-overviews.html",
+    "https://innovationlaw.jp/tag/ai/",
+    "https://www.library.metro.tokyo.lg.jp/guide/uploads/3104_shiryo1.pdf",
     "https://radineer.asia/aisaas/blog/ai-cited-source-url-not-exist-verification-guide-2026/"
    ],
    "engines": [
@@ -697,26 +747,26 @@
   {
    "query": "citation error types hallucination outdated superseded source verification checklist site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/pulse/why-we-cant-yet-blindly-trust-ai-answers-what-do-patrick-e-lawrence-86iwe",
-    "https://www.linkedin.com/top-content/artificial-intelligence/understanding-ai-systems/understanding-genai-hallucination-rates-in-business/",
-    "https://www.linkedin.com/posts/leoslo_when-ai-has-the-answer-but-not-the-source-activity-7527003652847452161-VPzj",
-    "https://www.linkedin.com/pulse/i-audited-my-own-citations-49-sentences-said-too-much-primal--m23fc",
-    "https://www.linkedin.com/top-content/artificial-intelligence/understanding-ai-systems/understanding-why-ai-models-generate-false-information/",
-    "https://www.linkedin.com/posts/carolynelefant_i-finally-got-chatgpt-to-hallucinate-a-case-activity-7392163109995433985-S-Lv",
-    "https://www.linkedin.com/posts/ottivogt_ai-leadership-criticalthinking-activity-7443606596024205313-R7Gk",
-    "https://www.linkedin.com/pulse/ai-legal-problem-nobody-talking-more-dangerous-than-kalim-ullah-101if",
-    "https://www.linkedin.com/pulse/from-human-bias-ai-hallucinations-truth-false-dube-ph-d-cv1vc",
-    "https://www.linkedin.com/posts/jdiazdecaro_rwe-causalinference-ai-activity-7485608630164025345-bHAF"
+    "https://www.linkedin.com/pulse/hallucination-excuse-why-teams-blame-model-bad-data-brian-reiff-zfyzc",
+    "https://www.linkedin.com/pulse/ai-hallucination-why-your-cites-real-sources-never-qlkmc",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-evaluation-methods/how-to-validate-ai-responses/",
+    "https://www.linkedin.com/top-content/artificial-intelligence/challenges-of-ai-adoption/why-human-checks-fail-in-ai-driven-workflows/",
+    "https://www.linkedin.com/posts/charlie-hills_most-people-write-prompts-few-people-structure-activity-7415709179853934593-spn1",
+    "https://www.linkedin.com/top-content/artificial-intelligence/ai-in-legal-practice/using-personal-language-models-for-legal-work/",
+    "https://uk.linkedin.com/in/ernestlimjw",
+    "https://hr.linkedin.com/in/giovannigastelum",
+    "https://ae.linkedin.com/in/shivamgupta-ai",
+    "https://in.linkedin.com/in/amol-kamble-8152311a4"
    ],
    "engines": [
-    "ddgs:google",
+    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 16
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 8,
+ "runs": 9,
  "first_researched_at": "2026-11-07T19:49:28.238004+00:00"
 }

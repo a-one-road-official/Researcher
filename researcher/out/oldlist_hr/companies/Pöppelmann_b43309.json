@@ -1,0 +1,873 @@
+{
+ "name": "Pöppelmann",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T17:53:10.165604+00:00",
+ "official_url": "https://www.poeppelmann.com/en/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$288,000",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Bakumer Straße 73, Werk 1, Lohne (Oldenburg), Niedersachsen 49393, DE",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1949",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Hochpräzise Kunststoff-Spritzgussteile.",
+    "url": "https://www.poeppelmann.com/de/unternehmen",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte für den Erwerbsgartenbau.",
+    "url": "https://www.poeppelmann.com/de/unternehmen",
+    "pass": 1
+   },
+   {
+    "quote": "Der enge Kontakt zu unseren Kunden ist ein zentraler Bestandteil unserer Arbeit bei TEKU – das ist in unseren Prinzipien fest verankert.",
+    "url": "https://www.poeppelmann.com/de/unternehmen",
+    "pass": 1
+   },
+   {
+    "quote": "Pilotprojekt für die Kreislaufwirtschaft prämiert",
+    "url": "https://www.poeppelmann.com/de/unternehmen",
+    "pass": 1
+   },
+   {
+    "quote": "Auf der internationalen Fachmesse FAKUMA in Friedrichshafen belegte das gemeinsame Pilotprojekt von BASF, Mercedes-Benz und Pöppelmann zum lösungsmittelbasierten Recycling bei der Vergabe des FAKUMA Innovationspreis in der Kategorie Recycling den zweiten Platz.",
+    "url": "https://www.poeppelmann.com/de/unternehmen",
+    "pass": 1
+   },
+   {
+    "quote": "Die neue Videoserie von Pöppelmann KAPSTO bietet exklusive Einblicke in die Halle 43, moderne Automatisierung und effiziente Prozesse.",
+    "url": "https://www.poeppelmann.com/de/unternehmen",
+    "pass": 1
+   },
+   {
+    "quote": "Standardprogramm. Ein Meilenstein. Damit ist die komplette Produktpalette nun vollständig kreislauffähig: Trays und Töpfe, Anzuchtpaletten und Blumenampeln. Wertvolles Material bleibt für viele Produktleben erhalten. Das ist echte Kreislaufwirtschaft – und vermindert Treibhausgasemissionen. Kunden profitieren nun von einem vollständig kreislauffähigen Produktprogramm.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Manchmal liegt ein Thema in der Luft und ein eher beiläufig geäußerter Gedanke wird plötzlich zum Gamechanger. TEKU® Divisionsleiter Sven Hoping erinnert sich: „Es war 2017, in einer Besprechung in kleiner Runde. Damals stand plötzlich die Frage im Raum: Wäre es nicht cool, wenn das Material für unsere Pflanztöpfe aus dem Gelben Sack kommt?“",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Doch genau das liegt in der DNA der Material- und Prozessexperten im Unternehmen. Kaum ein Jahr später sorgt TEKU® im Januar 2018 auf der internationalen Leitmesse des Gartenbaus IPM für Aufsehen. Am Messestand werden blaue Pflanztöpfe präsentiert, hergestellt aus PCR und recyclingfähig. Das Interesse ist riesig.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Doch warum sind die Töpfe blau, warum heißt die Unternehmensinitiative PÖPPELMANN blue®? Das lag nahe: Denn so, wie die Farbe Grün den biologischen Kreislauf organischer Rohstoffe kennzeichnet, wird der technische Kreislauf von Materialien wie Metall oder Kunststoff von der Produktion bis zur Wiederverwertung oft blau dargestellt.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Der Mehrwert dieses Einsatzes für Klimaschutz und Ressourcenschonung lässt sich in Zahlen bemessen: Der CO2-Fußabdruck eines recyclingfähigen Pflanztopfs PCR vermindert sich gegenüber einem Topf aus Neuware um 25 Prozent.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Das heißt: Hier lässt sich nicht einfach einmal schnell ein Fertigungsprozess verändern oder ein Werkstoff austauschen. Auch die Verwendung von Recyclingmaterialien ist in vielen Fällen nicht möglich. Dennoch stellt sich auch FAMAC® Pharma-Medical der Herausforderung, den nachhaltigen Einsatz von Ressourcen voranzutreiben.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "So wie in diesem Fall: Die Vorgaben des Kunden konnten mit weiteren Vorteilen verknüpft werden – die allesamt zur Verminderung der Treibhausgas-Emissionen beitragen. Dazu gehört auch die Verwendung von Materialresten, die während des Produktionsprozesses in der Kunststoffverarbeitung anfallen („Angüsse“). Was früher im Kunststoffabfall landete, wird jetzt wieder eingeschmolzen und neu genutzt.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Die Neugestaltung der Atemwegsfilter überzeugt nicht nur in Sachen Ressourcenschonung: Für das bereits im Markt eingeführte Produkt wurde Dräger mit einem Red Dot Design Award ausgezeichnet. In der Begründung der Jury heißt es: „Bei der ausgeklügelten Gestaltung dieser Atemschutzfilter wurde in hohem Maße Wert auf den Schutz der Patienten und des medizinischen Personals gelegt.“",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Höchste Sicherheits- und Qualitätsansprüche sind zu erfüllen",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Bei Schutzelementen aus dem KAPSTO® Portfolio scheint es sich auf den ersten Blick um relativ einfache Produkte zu handeln. Doch das täuscht. Schließlich müssen sie heute in vielen Industriebereichen zuverlässig hochempfindliche Technik während komplexer Produktionsprozesse schützen. Die Anforderung an Qualität und Materialeigenschaften sind hoch.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Thorsten Koldehoff betont, dass es viele gute Gründe für die Verwendung von kreislauffähigen Schutzelementen gibt: „Schon heute fordern OEMs den Einsatz von PCR. Zudem erwarten wir in naher Zukunft EU- und nationale Gesetzgebungen hinsichtlich der Vorgaben an Recycling-Quoten. Diese Vorgaben wären dann bereits für betreffenden Produkte erfüllt.“",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Zentraler Ansprechpartner der Initiative PÖPPELMANN blue®: Benjamin Kampmann",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Pöppelmann gehört im Bereich der Kunststoffverarbeitung zu den Vorreitern für die Kreislaufwirtschaft. Unternehmensinterner Motor für diese Entwicklung war die Gründung der strategischen Unternehmensinitiative PÖPPELMANN blue® im Jahr 2018. Damals hatten Gesellschafter, Beirat und Geschäftsführung entschieden, ein erstes Projekt für ein kreislauffähiges Serienprodukt zu starten.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Zentraler Ansprechpartner der Initiative und Koordinator der Aktivitäten im Unternehmen ist Benjamin Kampmann. Er gehört als „Möglichmacher“ mit dem Fokus Ressourcenschonung und Klimaschutz zum Team MORGEN. Im Interview hat Benjamin einige Rragen rund um PÖPPELMANN blue® beantwortet.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Zunächst einmal die Frage, wie man Kunststoff überhaupt mit Nachhaltigkeit in Verbindung bringen kann. Denn der Begriff Plastik weckt ja vielfach sehr negative Gefühle. Vielen denken bei unserem Werkstoff zuerst an die Vermüllung der Weltmeere und vieler anderer Probleme wie Mikroplastik. Wäre es nicht am besten, es gäbe keinen Kunststoff mehr?",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wenn wir den völligen Verzicht in all diesen Bereichen als unrealistisch betrachten, wird deutlich: Eine Welt ohne diese Produkte ist kaum denkbar. Die eigentliche Frage, die wir uns stellen sollten, ist daher die nach der Ökoeffizienz.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wie kann man denn als Hersteller auf das gesamte Produktleben Einfluss nehmen?",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Indem das Denken nicht am Werkstor aufhört, sondern Logistik, Nutzung und Entsorgung mit einbezieht. Dies gilt nicht nur bei kurzlebigen Produkten wie Verpackungen, sondern auch bei langlebigen Bauteilen zum Beispiel im Automobilbereich.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Mittlerweile gibt es in jeder Division nicht nur Leuchtturm-Projekte im Rahmen von PÖPPELMANN blue, sondern auch Serienanwendungen, die das Thema auf die Straße gebracht und so branchenweit Maßstäbe gesetzt haben. Was waren und was sind die Voraussetzungen für diesen Erfolg?",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Die Freigabe der ersten technischen Artikelzeichnung eines Pflanztopfs aus Kunststoff setzte 1971 einen Meilenstein in der Unternehmensgeschichte. Seit mehr als 50 Jahren produziert der Pöppelmann-Geschäftsbereich TEKU erfolgreich Pflanztöpfe für den professionellen Gartenbau – für den Anbau von Blumen, Bäumen, Pflanzen und Kräutern.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Josef Pöppelmann und Karl-Heinz Diekmann hatten einfach nach einer Möglichkeit gesucht, die Materialreste aus der Produktion zu verwerten.“ Nach ihren Überlegungen sollte für die Pflanztopf-Produktion bei TEKU damals diese 3G-Regel gelten: Günstiges Material, günstige alte Spritzguss-Maschinen und günstige Werkzeuge.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Auch im Gespräch mit Heinz Ruholl ist diese Begeisterung für die Ziele der Unternehmensinitiative, in der Produktkonzepte für einen geschlossenen Materialkreislauf entwickelt werden, deutlich spürbar. Der Lohner kam 1978 zu Pöppelmann. Bis zum Ruhestand im Jahr 2025 war er in Halle 14 der erste Mann für alle Fragen rund um die Technik der Maschinen und Werkzeuge.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Wichtige Schritte waren die Umstellung von Polystyrol auf Polypropylen, der Einstieg ins Thermoform-Verfahren mit speziellen Maschinen, die Gewichtsreduktion der Töpfe um bis zu 70 %, die Etablierung einer eigenen Druckerei sowie der gezielte Einsatz von Post-Consumer-Rezyklaten aus dem Gelben Sack.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Welchen Stellenwert haben die Ziele der Kreislaufwirtschaft in der TEKU-Produktion?",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der Initiative PÖPPELMANN blue setzt TEKU auf geschlossene Materialkreisläufe und die Verarbeitung hochwertiger Rezyklate, die aus gebrauchten Kunststoffprodukten hergestellt werden (Post-Consumer-Rezyklate; PCR). Die jahrzehntelangen Erfahrungen aus der Verarbeitung von industriellen Produktionsresten (Post-Industrial-Rezyklate; PIR) wurden so auf ein neues Niveau gehoben",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Rapid Prototyping, Automotive, Recycling, Lebensmittel, Verpackungen, Kappen, Spritzguss, Elektromobilität, 3D-Druck, Ecodesign, Leichtbau, 2K, In-Mould-Labeling, Tiefziehen, Gewichtsreduktion, Gartenbau, Thermoformen, Kunststoff, Kunststoffteile, Bedruckung, Kreislaufwirtschaft, Circulareconomy, Funktionsteile, Pflanztöpfe, Schutzelemente, Stopfen",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1949, Pöppelmann has grown into a leading manufacturer in the plastics processing industry with five production sites and 700 injection moulding machines, thermoforming lines and extruders. \"Made by Pöppelmann\" quality is highly sought after in over 90 countries, which is down to 2,500 highly qualified employees around the globe – our \"Pöppelmen and Pöppelwomen\".",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "+ 5 production sites.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "+ 700 plastics processing machines.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Plastics. Our Profession.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Microsoft Advertising",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann has approximately",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Mit der Initiative PÖPPELMANN blue setzt TEKU auf geschlossene Materialkreisläufe und die Verarbeitung hochwertiger Rezyklate, die aus gebrauchten Kunststoffprodukten hergestellt werden (Post-Consumer-Rezyklate; PCR). Die jahrzehntelangen Erfahrungen aus der Verarbeitung von industriellen Produktionsresten (Post-Industrial-Rezyklate; PIR) wurden so auf ein neues Niveau gehoben",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "GMP: Diese drei Buchstaben sind die Abkürzung für Good Manufacturing Practice, bedeuten übersetzt „gute Herstellungspraxis“ und bezeichnen die Richtlinien zur Qualitätssicherung im Pharma-Medical-Bereich. Danach wird der Fertigungsprozess bis ins Detail über alle Phasen der Industrialisierung geprüft und dokumentiert.",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   },
+   {
+    "quote": "Plastics Manufacturing",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Rapid Prototyping, Automotive, Recycling, Lebensmittel, Verpackungen, Kappen, Spritzguss, Elektromobilität, 3D-Druck, Ecodesign, Leichtbau, 2K, In-Mould-Labeling, Tiefziehen, Gewichtsreduktion, Gartenbau, Thermoformen, Kunststoff, Kunststoffteile, Bedruckung, Kreislaufwirtschaft, Circulareconomy, Funktionsteile, Pflanztöpfe, Schutzelemente, Stopfen",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1949, Pöppelmann has grown into a leading manufacturer in the plastics processing industry with five production sites and 700 injection moulding machines, thermoforming lines and extruders. \"Made by Pöppelmann\" quality is highly sought after in over 90 countries, which is down to 2,500 highly qualified employees around the globe – our \"Pöppelmen and Pöppelwomen\".",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Glad Manufacturing Co",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Thorsten Koldehoff betont, dass es viele gute Gründe für die Verwendung von kreislauffähigen Schutzelementen gibt: „Schon heute fordern OEMs den Einsatz von PCR. Zudem erwarten wir in naher Zukunft EU- und nationale Gesetzgebungen hinsichtlich der Vorgaben an Recycling-Quoten. Diese Vorgaben wären dann bereits für betreffenden Produkte erfüllt.“",
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Pöppelmannのすべてのカタログと技術パンフレット — Pöppelmannのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/poppelmann-4894.html",
+    "pass": 3
+   },
+   {
+    "quote": "K-TECH®: Plastic Solutions for automotive and industry — Pöppelmann K-TECH® develops custom plastic solutions for the automotive and industrial sectors – lightweight, CO₂-optimized, and ready for the future of mobility.",
+    "url": "https://www.poeppelmann.com/en/k-tech/",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann KAPSTO® – Locations & Branches — Get to know the worldwide locations and branches of Pöppelmann KAPSTO® – internationally present, regionally connected.",
+    "url": "https://www.poeppelmann.com/en/_kapsto_de/ueber-uns/Standorte-und-Niederlassungen.html",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann GmbH & Co. KG — We develop and produce high-quality standard products and customized special designs for a wide range of industries: automotive, medical technology, food, cosmetics, pharmaceuticals and horticulture.",
+    "url": "https://www.poeppelmann.com/en/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann GmbH & Co. KG — We develop and produce high-quality standard products and customized special designs for a wide range of industries: automotive, medical technology, food, cosmetics, pharmaceuticals and horticulture.",
+    "url": "https://www.poeppelmann.com/us/company/",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann GmbH & Co. KG — We develop and produce high-quality standard products and customised special designs for a wide range of industries: automotive, medical technology, food, cosmetics, pharmaceuticals and horticulture.",
+    "url": "https://www.poeppelmann.com/us/_company_en_gb.html",
+    "pass": 3
+   },
+   {
+    "quote": "PP | WE - poeppelmann.com — At Pöppelmann's training center, our trainees receive sound, practical basic training - across departments, comprehensible and with a clear plan. The focus is on four central areas: What is often neglected in everyday life, we specifically train here: from practical exercises to exam preparation.",
+    "url": "https://www.poeppelmann.com/en/company/We/",
+    "pass": 3
+   },
+   {
+    "quote": "PP | Customer projects case studies - poeppelmann.com — Stories at Pöppelmann: Sustainability, innovation, and circular economy—from PCR plant pots to automotive recyclates. Learn more now!",
+    "url": "https://www.poeppelmann.com/us/company/create/Stories.html",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies Pöppelmann FAMAC — Discover our case studies on resource-conserving packaging solutions – practical examples & success stories for food, non-food & pharma.",
+    "url": "https://www.poeppelmann.com/en/famac/sustainability/case-studies.html",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann - Customer Case Study — Pöppelmann (Plastics) partnered with Opticon (Information Technology and Services) to solve key challenges. \"Pöppelmann - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/opticon/case-study/poppelmann-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Pöppelmann achieves secure, future-proof ... — Pöppelmann, a leading German plastics processor supplying customers in more than 90 countries, needed to modernize its B2B exchange to meet strict automotive requirements.",
+    "url": "https://www.casestudies.com/company/axway/case-study/managed-private-cloud-powered-by-axway",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study Shopware 6 B2B customer portal for Pöppelmann TEKU ... — We have been part of this project from its inception, collaborating closely with Pöppelmann TEKU® to drive the ongoing development of their customer portal, built on Shopware 6 (Enterprise Edition).",
+    "url": "https://basecom.de/en/cases/poeppelmann-teku",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann Revenue, Funding & Valuation - prospeo.ioPoeppelmann — Company Profile | The Company CheckPöppelmann GmbH & Co. KG Information - RocketReachCompany profile - poeppelmann.comPöppelmann - Crunchbase Company Profile & FundingPöppelmann - Overview, News & Similar companies | ZoomInfo.comPöppelmann… Org Chart: 15 Decision Makers & Contacts | Zeliq — \"Made by Pöppelmann\" quality is highly sou",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann GmbH & Co. KG Information - RocketReachCompany profile - poeppelmann.comPöppelmann - Crunchbase Company Profile & FundingPöppelmann - Overview, News & Similar companies | ZoomInfo.comPöppelmann… Org Chart: 15 Decision Makers & Contacts | Zeliq — Pöppelmann GmbH & Co. KG is a Plastics Manufacturing, Plastic, Packaging & Containers, and Manufacturing company located in Lohne, Niedersachse",
+    "url": "https://rocketreach.co/poppelmann-gmbh-co-kg-profile_b5fa3a9ef98b16e3",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann - Crunchbase Company Profile & FundingPöppelmann - Overview, News & Similar companies | ZoomInfo.comPöppelmann… Org Chart: 15 Decision Makers & Contacts | Zeliq — Pöppelmann manufactures and supplies stoppers, in-mold labeling, plant pots, caps, plastic parts, and injection molding. Pöppelmann GmbH & Co. KG is a leading family-owned company in plastic processing, established in 1949 in ",
+    "url": "https://www.crunchbase.com/organization/pöppelmann-gmbh-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann - Overview, News & Similar companies | ZoomInfo.com — Pöppelmann GmbH & Co. KG is a leading family-owned company in plastic processing, established in 1949 in Lohne, Germany. They develop and produce high-quality standard products and customized solutions for various industries, including automotive, medical technology, food, cosmetics, pharmaceuticals, and horticulture.",
+    "url": "https://www.zoominfo.com/c/pöppelmann-gmbh--co-kg/358498906",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann… Org Chart: 15 Decision Makers & Contacts | Zeliq — Nov 8, 2026 · Pöppelmann Gmbh & Co. Kg is a company active in the Plastics Manufacturing space, operating from Germany. The company was founded in 1949 and has a workforce of roughly 5,000 people.",
+    "url": "https://www.zeliq.com/company/germany/manufacturing/plastics-manufacturing/poppelmann-gmbh-co-kg",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Pöppelmann Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Pöppelmann",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Since 1949, Pöppelmann has grown into a leading manufacturer in the plastics processing industry with five production sites and 700 injection moulding machines, thermoforming lines and extruders. \"Made by Pöppelmann\" quality is highly sought after in over 90 countries, which is down to 2,500 highly qualified employees around the globe – our \"Pöppelmen and Pöppelwomen\".",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "+ 2,500 employees worldwide.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Pöppelmann?",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Pöppelmann have?",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Jens Pöppelmann (@jpoeppelmann) / Posts / X 🤍 4 📊 231 📎 Jens Pöppelmann jpoeppelmann Oct 31 Happy #Halloween 🎃 @LEGO_Group #batman #arkhamhorror",
+    "url": "https://x.com/jpoeppelmann",
+    "pass": 3
+   },
+   {
+    "quote": "Jens Pöppelmann (@jpoeppelmann) / Posts / X Dec 21, 2011 · 🤍 708 📊 23255 📎 🔁 Reposted by Jens Pöppelmann Carlo \"Realism, Gedankenfetzen and Rants\" Masala CarloMasala1 Dec 24",
+    "url": "https://x.com/jpoeppelmann",
+    "pass": 3
+   },
+   {
+    "quote": "Johannes Pöppelmann (@xjohnnyp) / Posts / X Dec 15, 2010 · Johannes Pöppelmann (@xjohnnyp) - Posts - | X (formerly Twitter)",
+    "url": "https://x.com/xjohnnyp",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Pöppelmann GmbH & Co. KG | LinkedIn Since 1949, Pöppelmann has grown into a leading manufacturer in the plastics processing industry with five production sites and 700 injection moulding machines, thermoforming lines and extruders.",
+    "url": "https://www.linkedin.com/company/poeppelmann",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann TEKU® - LinkedIn About us When it comes to plants, Pöppelmann TEKU® is your strong and reliable partner.",
+    "url": "https://www.linkedin.com/showcase/poeppelmann-teku",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann Plastics USA - LinkedIn Since 1949 the family-owned company of Pöppelmann, with its five production sites and 700 injection molding machines, thermoforming lines and extruders, has grown into a leading manufacturer in...",
+    "url": "https://lv.linkedin.com/company/poppelmann-plastics-usa-llc",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann Plastics USA | LinkedIn Since 1949 the family-owned company of Pöppelmann, with its five production sites and 700 injection molding machines, thermoforming lines and extruders, has grown into a leading manufacturer in...",
+    "url": "https://de.linkedin.com/company/poppelmann-plastics-usa-llc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pöppelmann GmbH & Co. KG | Lohne - FacebookPöppelmann Plastics USA | Claremont NC - FacebookNiklas Pöppelmann Profiles - FacebookPartyservice Andre Pöppelmann | Warendorf - FacebookLara Pöppelmann (@lara.poppelmann.50) - FacebookIris Pöppelmann (@iris.poeppelmann) • Facebook, Connect with ...Maria Pöppelmann Profiles - Facebook Mar 11, 2026 · In unserem neuen Format „Ausbildung bei Pöppelmann“ ste",
+    "url": "https://www.facebook.com/Poeppelmann/",
+    "pass": 3
+   },
+   {
+    "quote": "Pöppelmann Plastics USA | Claremont NC - FacebookNiklas Pöppelmann Profiles - FacebookPartyservice Andre Pöppelmann | Warendorf - FacebookLara Pöppelmann (@lara.poppelmann.50) - FacebookIris Pöppelmann (@iris.poeppelmann) • Facebook, Connect with ...Maria Pöppelmann Profiles - Facebook Pöppelmann Plastics USA, Claremont. 160 likes · 329 were here. Industrial Company View the profiles of people nam",
+    "url": "https://www.facebook.com/PoppelmannPlasticsUsa/",
+    "pass": 3
+   },
+   {
+    "quote": "Niklas Pöppelmann Profiles - Facebook View the profiles of people named Niklas Pöppelmann. Join Facebook to connect with Niklas Pöppelmann and others you may know. Facebook gives people the...",
+    "url": "https://www.facebook.com/public/Niklas-Pöppelmann/",
+    "pass": 3
+   },
+   {
+    "quote": "Partyservice Andre Pöppelmann | Warendorf - FacebookLara Pöppelmann (@lara.poppelmann.50) - FacebookIris Pöppelmann (@iris.poeppelmann) • Facebook, Connect with ...Maria Pöppelmann Profiles - Facebook Partyservice Andre Pöppelmann is in Warendorf, Germany. Nächste Party schon geplant ??? Ruft an unter 02581-5000 oder Email info@partyservice-warendorf. de #catering #partyservice #warendorf Lara Pöp",
+    "url": "https://www.facebook.com/PartyserviceAndrePoppelmann/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.poeppelmann.com/de/unternehmen",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.poeppelmann.com/de/unternehmen/Machen/Stories.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/poppelmann-4894.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/poppelmann",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enapart.co.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%83%BC/poppelmann/10246",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%BB%E3%83%90%E3%83%BC%E3%83%9E%E3%83%B3",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/opticon/case-study/poppelmann-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/axway/case-study/managed-private-cloud-powered-by-axway",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/796523762150777/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://prospeo.io/c/poppelmann-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/poppelmann-gmbh-co-kg-profile_b5fa3a9ef98b16e3",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/p%C3%B6ppelmann-gmbh-co-kg",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/po%CC%88ppelmann-gmbh--co-kg/358498906",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/jpoeppelmann",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/poeppelmann",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/poeppelmann-teku",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://lv.linkedin.com/company/poppelmann-plastics-usa-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/poppelmann-plastics-usa-llc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Poeppelmann/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PoppelmannPlasticsUsa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/public/Niklas-Pöppelmann/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/PartyserviceAndrePoppelmann/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/jpoeppelmann",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/xjohnnyp",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Pöppelmann 日本 導入",
+   "results": [
+    "https://pdf.directindustry.com/ja/pdf/poppelmann-4894.html",
+    "https://www.poeppelmann.com/en/k-tech/",
+    "https://www.yusaki-japan.com/poppelmann",
+    "https://www.enapart.co.jp/ブランデー/poppelmann/10246",
+    "https://www.enapart.co.jp/ブランデー/poppelmann/10246/製品",
+    "https://www.biccamera.com/bc/category/001/280/010/065/035/?entr_nm=POEPPELMANN�b�|�b�y���}��",
+    "https://axel.as-1.co.jp/asone/maker/MH11635/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pöppelmann 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ニューバーガー・バーマン",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.jll.com/ja-jp/about-jll/japan-information"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pöppelmann Japan",
+   "results": [
+    "https://www.poeppelmann.com/en/_kapsto_de/ueber-uns/Standorte-und-Niederlassungen.html",
+    "https://www.poeppelmann.com/en/company/",
+    "https://www.poeppelmann.com/us/company/",
+    "https://www.poeppelmann.com/us/_company_en_gb.html",
+    "https://www.poeppelmann.com/en/company/We/",
+    "https://www.yusaki-japan.com/poppelmann",
+    "https://www.enapart.co.jp/ブランデー/poppelmann/10246"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pöppelmann manufacturing customer case study",
+   "results": [
+    "https://www.poeppelmann.com/us/company/create/Stories.html",
+    "https://www.poeppelmann.com/en/famac/sustainability/case-studies.html",
+    "https://www.casestudies.com/company/opticon/case-study/poppelmann-customer-case-study",
+    "https://www.casestudies.com/company/axway/case-study/managed-private-cloud-powered-by-axway",
+    "https://basecom.de/en/cases/poeppelmann-teku",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/axway-ss-poppelmann-en_hZMKWiY.pdf",
+    "https://basecom.de/en/cases/poeppelmann-kapsto"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pöppelmann white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.facebook.com/groups/796523762150777/",
+    "https://www.facebook.com/groups/2356868454775088/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.dell.com/en-us/learn/partners/lp/retail-store-locator"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pöppelmann founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/poppelmann-revenue",
+    "https://rocketreach.co/poppelmann-gmbh-co-kg-profile_b5fa3a9ef98b16e3",
+    "https://www.crunchbase.com/organization/pöppelmann-gmbh-co-kg",
+    "https://www.zoominfo.com/c/pöppelmann-gmbh--co-kg/358498906",
+    "https://www.zeliq.com/company/germany/manufacturing/plastics-manufacturing/poppelmann-gmbh-co-kg",
+    "https://www.poeppelmann.com/COMPANY_EN_US/us/company/we/Company-profile.html",
+    "https://www.thecompanycheck.com/company/b/poeppelmann/voxarp9wbg0v22xdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Pöppelmann",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/g3geregere/n/ne6c7be82f721"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Pöppelmann",
+   "results": [
+    "https://x.com/jpoeppelmann",
+    "https://x.com/",
+    "https://help.x.com/en",
+    "https://x.com/kaitsepolitsei/status/2121952177161711925",
+    "https://x.com/de_magazin",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/JHWeissmann/status/2127522874420273280"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Pöppelmann",
+   "results": [
+    "https://www.linkedin.com/company/poeppelmann",
+    "https://www.linkedin.com/showcase/poeppelmann-teku",
+    "https://lv.linkedin.com/company/poppelmann-plastics-usa-llc",
+    "https://de.linkedin.com/company/poppelmann-plastics-usa-llc",
+    "https://de.linkedin.com/in/felicitaspoeppelmann",
+    "https://fr.linkedin.com/company/poeppelmann",
+    "https://es.linkedin.com/in/marcopoppelmann/es"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Pöppelmann",
+   "results": [
+    "https://www.facebook.com/Poeppelmann/",
+    "https://www.facebook.com/PoppelmannPlasticsUsa/",
+    "https://www.facebook.com/public/Niklas-Pöppelmann/",
+    "https://www.facebook.com/PartyserviceAndrePoppelmann/",
+    "https://www.facebook.com/lara.poppelmann.50/",
+    "https://www.facebook.com/iris.poeppelmann/",
+    "https://www.facebook.com/public/Maria-Pöppelmann/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pöppelmann note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.poeppelmann.com/en_US/company/blog/detail/gf-juli-poeppelmann",
+    "https://note.com/sadaaki",
+    "https://www.poeppelmann.com/en/company/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Pöppelmann X 投稿",
+   "results": [
+    "https://x.com/jpoeppelmann",
+    "https://x.com/xjohnnyp",
+    "https://www.poeppelmann.com/en/company/",
+    "https://www.poeppelmann.com/",
+    "https://www.poeppelmann.com/en/teku/",
+    "https://www.poppelmann.cn/",
+    "https://x.com/cocommmm00/status/2128822635744342504"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部28頁・検索12回）"
+ }
+}

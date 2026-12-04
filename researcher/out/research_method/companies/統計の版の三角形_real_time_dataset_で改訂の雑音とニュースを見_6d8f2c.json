@@ -8,313 +8,99 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-02T12:52:45.796666+00:00",
+ "researched_at": "2026-12-04T17:36:23.176277+00:00",
  "evidence": {
-  "手順・やり方": [
-   {
-    "quote": "iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Feature Stores for the 'diseasy' Framework",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Functional Machine Learning Framework",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "'tidyverse' Methods and 'ggplot2' Helpers for 'terra' Objects",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Branch-Level Inference Framework for Recognizing Optimal Shifts",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Specification Curve Analysis for Synthetic Control Methods",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Estimation and Inference Methods for Sorted Causal Effects and",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Various Methods for the Goodness-of-Fit Problem in D>1",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Statistical Methods for Auditing",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A Robust Deterministic Data Splitting Method",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Various Methods for the Two Sample Problem in D>1 Dimensions",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Minimalist Async Evaluation Framework for R",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Graph Community Detection Methods into Systematic Conservation",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Steve's Toy Data for Teaching About a Variety of Methodological,",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Comprehensive ARDL: Panel, Bootstrap and Fourier Methods",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Bayesian Quantitative Decision-Making Framework for Binary,",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Topic 4 Revisions Analysis | Time Series Methods for Official Statistics",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Time Series Methods for Official Statistics",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Still others come from methodological changes or benchmark updates.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The first step is to reshape the data into a tidy vintage format, where each row corresponds to an observed value, the date it refers to, and the publication date of that estimate.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In this euro area example, the efficient-release step selects",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The fitted object contains estimated parameters, filtered and smoothed latent states, and plotting methods for the implied efficient-release path.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Still others come from methodological changes or benchmark updates.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The first step is to reshape the data into a tidy vintage format, where each row corresponds to an observed value, the date it refers to, and the publication date of that estimate.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In this euro area example, the efficient-release step selects",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The fitted object contains estimated parameters, filtered and smoothed latent states, and plotting methods for the implied efficient-release path.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The 'pic' Graphics Language Rendered to SVG, PNG and PDF",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Simply Beautiful PDF Letters from Markdown",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Document Conversion to 'PDF', Thumbnails and Visual Testing",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Convert an 'XLSForm' to a 'Word' or PDF Document",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Genome-Wide Nucleic Acid Melting Temperature Profiling and",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Graphical User Interface for Manipulating PDF and Image Files",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "White Noise Normalization for Mass Spectrometry Profiling Data",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Digitally Sign and Verify PDF Documents",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "'Word', 'PNG', 'PDF', and 'Typst' Formats",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Fast Multi-Page PDF Report Layout on the Graphics Device",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Text Extraction, Rendering and Converting of PDF Documents",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Edit 'XMP' Metadata and 'PDF' Bookmarks and Documentation Info",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Tools for Easy Use of the 'e-Stat' API",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Transcription Elongation Profiling",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Automated Exploratory Data Analysis and Dataset Profiling",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   }
-  ],
   "突き合わせ・推定": [
+   {
+    "quote": "Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "the reasons for Statistical Agencies (SAs) to revise their estimates. In order to be timely and reliable,",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "SAs have an explicit interest in not revising their initial GDP estimates too much, while they are",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. However,",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "those estimates are regularly revised and forecasts for GDP growth are done on the basis of ever-changing",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "According to our hypothesis, statisticians consider that the initial GDP growth estimates are accurate",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. They are",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "as it comes from structural annual sources. Therefore, the quarterly data need to be partially estimated.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "collection fosters SAs to revise the contribution of GDP expenditure components, while GDP estimates",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "be noted that we explicitly omit the GDP ﬂash releases, i.e. the very ﬁrst GDP estimates as they are not",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "As a result, our series of “ﬁrst releases (y tt+3)” coincides with the Eurostat’s estimate for GDP, which is",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "why SAs are frequently updating their GDP estimates and making some assumptions for the missing",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Nowadays the preliminary GDP ﬂash estimate for many countries is published about 30 days after the end",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "GDP estimates released about 45 days and 65 days after the end of the reference quarter t. The t + 65",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period",
     "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
@@ -742,7 +528,733 @@
     "first_seen": "2026-11-06"
    }
   ],
+  "手順・やり方": [
+   {
+    "quote": "and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "policy making purposes. In particular, we qualify methodological changes as revisions. For instance",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ESA2010 methodology in September 2014 are both considered as data revisions.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "period where the restrictions imposed on the movement of people aﬀected the traditional methods of data",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "and methodological notes that are available on their website. See for instance Eurostat: https://",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Following Aruoba (2008) methodology, we start by assessing the statistical behaviour of revisions based",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Feature Stores for the 'diseasy' Framework",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Functional Machine Learning Framework",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "'tidyverse' Methods and 'ggplot2' Helpers for 'terra' Objects",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Branch-Level Inference Framework for Recognizing Optimal Shifts",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Specification Curve Analysis for Synthetic Control Methods",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Estimation and Inference Methods for Sorted Causal Effects and",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Various Methods for the Goodness-of-Fit Problem in D>1",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Statistical Methods for Auditing",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A Robust Deterministic Data Splitting Method",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Various Methods for the Two Sample Problem in D>1 Dimensions",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Minimalist Async Evaluation Framework for R",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Graph Community Detection Methods into Systematic Conservation",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Steve's Toy Data for Teaching About a Variety of Methodological,",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Comprehensive ARDL: Panel, Bootstrap and Fourier Methods",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Bayesian Quantitative Decision-Making Framework for Binary,",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Topic 4 Revisions Analysis | Time Series Methods for Official Statistics",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Time Series Methods for Official Statistics",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Still others come from methodological changes or benchmark updates.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The first step is to reshape the data into a tidy vintage format, where each row corresponds to an observed value, the date it refers to, and the publication date of that estimate.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In this euro area example, the efficient-release step selects",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The fitted object contains estimated parameters, filtered and smoothed latent states, and plotting methods for the implied efficient-release path.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Still others come from methodological changes or benchmark updates.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The first step is to reshape the data into a tidy vintage format, where each row corresponds to an observed value, the date it refers to, and the publication date of that estimate.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In this euro area example, the efficient-release step selects",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The fitted object contains estimated parameters, filtered and smoothed latent states, and plotting methods for the implied efficient-release path.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "possible.” In our case, then the hypothesis is that SAs dislike revisions to their ﬁrst GDP release, which",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "We ﬁnd that indeed this is the case for Germany, France, Italy and Spain. The new incoming data",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The deﬁnition of “ﬁnal” data is not a trivial one and varies across the literature. For example Aruoba",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "France and net trade in Italy are also above 1. Property (P3) would be compromised in these cases.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "in the next section that this is not the case anymore when one considers GDP expenditure components",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "example, Kishor and Koenig (2012) is proposing a Kalman Filter approach to a state space model with",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "GDP and its revisions. For example, at any given quarter t we have one new release for t − 3 quarter (the",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "of the cases compared to the standard V-VAR model that does not utilise the expenditures components. In",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "instances these improvements are also statistically signiﬁcant and there is no case at all where the V-VAR",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "outperform our CV-VAR model in any case. We even ﬁnd that for Spain during the pre-Covid period our",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The Self-Controlled Case Series Method",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example Datasets for a Learning Guide to R",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Inference with Available Complete-Case Missing Values",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Example Datasets for 'SyncER'",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Positive and Unlabeled Learning from Unbalanced Cases and Sparse",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "inference algorithm for the R x C case”",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Case-Based Least Squares Estimation of Nonlinear Structural",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Robust DPD Methods for Casewise and Cellwise Contamination",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Highly Performant String Case Converter",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples using 'Rcpp' to Interface R and C++",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Examples using 'RcppClassic' to Interface R and C++",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Wrapper for 'run_example()'",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Data Sets Useful for Modeling Examples",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Design, Monitor, and Analyze Single-Case (N-of-1) Intensive",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Generate Tests from Examples Using 'roxygen' and 'testthat'",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "(for example, a given month or quarter) a revision can be defined as",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "A compact example with GDP vintages",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The package ships with a GDP example dataset in long vintage format.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In the bundled example, the early U.S. GDP releases over this sample show little evidence of systematic bias relative to the later benchmark.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "For many users, revision summaries will be the main use case.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "example following the Kishor-Koenig workflow from the",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In this euro area example, the efficient-release step selects",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Diagnostic plot from the Kishor-Koenig nowcast example.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "If you find gaps in the workflow or have a use case to share, open an issue or contribute an example.",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A digest of R package and software review news, use cases, blog posts, and events, curated monthly. Subscribe to get it in your inbox, or check the",
+    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "shown the usefulness of using vintages for forecasting, see for example Garrat et al. (2008), Kishor and Koenig",
+    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "the CV-VAR approach can improve the forecast of the initial announcements for most of the cases compared to",
+    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "significant and there is no case where the V -VAR model generates a statistically significant better forecast than",
+    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "A compact example with GDP vintages",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The package ships with a GDP example dataset in long vintage format.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In the bundled example, the early U.S. GDP releases over this sample show little evidence of systematic bias relative to the later benchmark.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "For many users, revision summaries will be the main use case.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "example following the Kishor-Koenig workflow from the",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "In this euro area example, the efficient-release step selects",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Diagnostic plot from the Kishor-Koenig nowcast example.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "If you find gaps in the workflow or have a use case to share, open an issue or contribute an example.",
+    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
+    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The 'pic' Graphics Language Rendered to SVG, PNG and PDF",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Simply Beautiful PDF Letters from Markdown",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Document Conversion to 'PDF', Thumbnails and Visual Testing",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Convert an 'XLSForm' to a 'Word' or PDF Document",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Genome-Wide Nucleic Acid Melting Temperature Profiling and",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Graphical User Interface for Manipulating PDF and Image Files",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "White Noise Normalization for Mass Spectrometry Profiling Data",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Digitally Sign and Verify PDF Documents",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "'Word', 'PNG', 'PDF', and 'Typst' Formats",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Fast Multi-Page PDF Report Layout on the Graphics Device",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Text Extraction, Rendering and Converting of PDF Documents",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Edit 'XMP' Metadata and 'PDF' Bookmarks and Documentation Info",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Tools for Easy Use of the 'e-Stat' API",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Transcription Elongation Profiling",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Automated Exploratory Data Analysis and Dataset Profiling",
+    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
+    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   }
+  ],
   "失敗・落とし穴": [
+   {
+    "quote": "properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "initial announcement is biased in terms of size and then subsequently reduced in following releases for",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
     "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
@@ -1061,271 +1573,28 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "実例": [
-   {
-    "quote": "(for example, a given month or quarter) a revision can be defined as",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The Self-Controlled Case Series Method",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example Datasets for a Learning Guide to R",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Inference with Available Complete-Case Missing Values",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Example Datasets for 'SyncER'",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Positive and Unlabeled Learning from Unbalanced Cases and Sparse",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "inference algorithm for the R x C case”",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Case-Based Least Squares Estimation of Nonlinear Structural",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Robust DPD Methods for Casewise and Cellwise Contamination",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Highly Performant String Case Converter",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples using 'Rcpp' to Interface R and C++",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Examples using 'RcppClassic' to Interface R and C++",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Wrapper for 'run_example()'",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Data Sets Useful for Modeling Examples",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Design, Monitor, and Analyze Single-Case (N-of-1) Intensive",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Generate Tests from Examples Using 'roxygen' and 'testthat'",
-    "url": "https://cran.r-project.org/web/packages/available_packages_by_date.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "(for example, a given month or quarter) a revision can be defined as",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
-    "url": "https://aciancetta.github.io/Euorostat-EMOS-TimeSeries/revisions-analysis.html",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "A compact example with GDP vintages",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The package ships with a GDP example dataset in long vintage format.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In the bundled example, the early U.S. GDP releases over this sample show little evidence of systematic bias relative to the later benchmark.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "For many users, revision summaries will be the main use case.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "example following the Kishor-Koenig workflow from the",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In this euro area example, the efficient-release step selects",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Diagnostic plot from the Kishor-Koenig nowcast example.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "If you find gaps in the workflow or have a use case to share, open an issue or contribute an example.",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A digest of R package and software review news, use cases, blog posts, and events, curated monthly. Subscribe to get it in your inbox, or check the",
-    "url": "https://ropensci.org/blog/2026/04/13/reviser/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "shown the usefulness of using vintages for forecasting, see for example Garrat et al. (2008), Kishor and Koenig",
-    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "the CV-VAR approach can improve the forecast of the initial announcements for most of the cases compared to",
-    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "significant and there is no case where the V -VAR model generates a statistically significant better forecast than",
-    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "A compact example with GDP vintages",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The package ships with a GDP example dataset in long vintage format.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In the bundled example, the early U.S. GDP releases over this sample show little evidence of systematic bias relative to the later benchmark.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "For many users, revision summaries will be the main use case.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "example following the Kishor-Koenig workflow from the",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "In this euro area example, the efficient-release step selects",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Diagnostic plot from the Kishor-Koenig nowcast example.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "If you find gaps in the workflow or have a use case to share, open an issue or contribute an example.",
-    "url": "https://www.r-bloggers.com/2026/04/reviser-analyzing-real-time-data-revisions-in-r/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
+    "url": "https://note.com/rich_snail7794/n/n74943c8146e0",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jones_shina/n/n5ec6866e052d",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/jh0910/n/n1e89dc62139b",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/doiwa/n/n0397da719f07",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tnishimaki/n/nff97c41334d6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/statistics_ai/n/n5c3557fcb50a",
     "status": "ok",
     "method": "http"
    },
@@ -1340,17 +1609,17 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/marthay/n/n6a5a3633cd40",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://note.com/happy_impala205/n/n2326d3d2979c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/rich_snail7794/n/n74943c8146e0",
+    "url": "https://dataverse.tdl.org/dataset.xhtml?persistentId=doi:10.18738/T8/ZQZNQG",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/paguinu/n/n8f522394d90d",
     "status": "ok",
     "method": "http"
    },
@@ -1360,7 +1629,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/jones_shina/n/n5ec6866e052d",
+    "url": "https://note.com/akiyama924/n/na7c448367d49",
     "status": "ok",
     "method": "http"
    },
@@ -1370,22 +1639,7 @@
     "method": "http"
    },
    {
-    "url": "https://note.com/tag/%E7%B5%B1%E8%A8%88",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://stat-expert.ism.ac.jp/wp/wp-content/uploads/2023/05/SSE-DP-2023-3.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
     "url": "https://www.hituzi.co.jp/hituzigusa/2018/06/01/toukei-4/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://guides.lib.kyushu-u.ac.jp/statistics/t_test_practice",
     "status": "ok",
     "method": "http"
    },
@@ -1400,7 +1654,7 @@
     "method": "http"
    },
    {
-    "url": "https://researchmap.jp/mrs1226/presentations/55036300",
+    "url": "https://researchmap.jp/nakashimay/presentations/55368062",
     "status": "ok",
     "method": "browser"
    },
@@ -1410,17 +1664,17 @@
     "method": "pdf"
    },
    {
-    "url": "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://www.stat.go.jp/rikatsuyou/pdf/seminar1-1.pdf",
-    "status": "ok",
+    "url": "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2025/data/html/program/pdf/E-002.pdf",
+    "status": "http_405",
     "method": "pdf"
    },
    {
-    "url": "https://collabodesign.org/docmas/wp-content/uploads/2020/11/docmas_202011_02.pdf",
+    "url": "https://dataverse.tdl.org/citation?persistentId=doi:10.18738/T8/J377KE",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stat.go.jp/rikatsuyou/pdf/seminar1-1.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1430,7 +1684,17 @@
     "method": "browser"
    },
    {
-    "url": "https://dspace.jaist.ac.jp/dspace/bitstream/10119/19701/1/K-NISHIMOTO-K-0318-12.pdf",
+    "url": "https://crossmark.crossref.org/dialog/?doi=10.1038/s41467-022-35140-5&domain=pdf",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://lab.ndl.go.jp/dl/book/1217816?page=3",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://collabodesign.org/docmas/wp-content/uploads/2020/11/docmas_202011_02.pdf",
     "status": "ok",
     "method": "pdf"
    },
@@ -1440,29 +1704,29 @@
     "method": "http"
    },
    {
-    "url": "https://docs.ropensci.org/reviser/articles/revision-analysis.html",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/8c/8c4af1d35804845949eb309f8b76d4ca4b04174c8209022a18faf9f1cc721f47.pdf",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://unstats.un.org/unsd/nationalaccount/workshops/2016/Denmark/Data_Revisions_and_macroeconomics.pdf",
+    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
     "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ine.es/art/ree/178_2.pdf",
+    "status": "network_error:SSLError",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.nber.org/system/files/chapters/c14268/c14268.pdf",
+    "status": "network_error:ReadTimeout",
     "method": "pdf"
    },
    {
     "url": "https://ec.europa.eu/eurostat/data/data-revision-policy",
     "status": "ok",
     "method": "http"
-   },
-   {
-    "url": "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
-    "status": "ok",
-    "method": "pdf"
    }
   ]
  },
@@ -1470,30 +1734,35 @@
   {
    "query": "統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定） site:note.com",
    "results": [
+    "https://note.com/rich_snail7794/n/n74943c8146e0",
+    "https://note.com/jones_shina/n/n5ec6866e052d",
+    "https://note.com/jh0910/n/n1e89dc62139b",
     "https://note.com/doiwa/n/n0397da719f07",
-    "https://note.com/tnishimaki/n/nff97c41334d6",
-    "https://note.com/statistics_ai/n/n5c3557fcb50a",
     "https://note.com/yamaaki_07/n/n974447a24c5e",
     "https://note.com/data_pn/n/n3a33a9120a47",
+    "https://note.com/futaro_/n/ne92955415538",
+    "https://note.com/miiichii/n/n06c4a18e93fc",
+    "https://note.com/rehaistics_lab/n/n01f9da7947b1",
     "https://note.com/marthay/n/n6a5a3633cd40"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 6
+   "n_hits": 10
   },
   {
    "query": "統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定） note",
    "results": [
     "https://note.com/happy_impala205/n/n2326d3d2979c",
     "https://note.com/rich_snail7794/n/n74943c8146e0",
+    "https://dataverse.tdl.org/dataset.xhtml?persistentId=doi:10.18738/T8/ZQZNQG",
+    "https://note.com/paguinu/n/n8f522394d90d",
     "https://zenn.dev/tmizuho/articles/521c96401c457a",
-    "https://note.com/jones_shina/n/n5ec6866e052d",
+    "https://note.com/akiyama924/n/na7c448367d49",
     "https://www.transparently.jp/peach-room/t-test-history/",
-    "https://note.com/tag/%E7%B5%B1%E8%A8%88",
-    "https://researchmap.jp/nakashimay/presentations/55368050",
+    "https://researchmap.jp/Antenna/misc/44106552/attachment_file.pdf",
     "https://t-asa.github.io/homepage/RAnalysis.pdf",
-    "https://www.youtube.com/watch?v=fvDI9hLkjS0",
     "https://ec.europa.eu/eurostat/data/database"
    ],
    "engines": [
@@ -1505,19 +1774,19 @@
   {
    "query": "統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定） やり方",
    "results": [
-    "https://stat-expert.ism.ac.jp/wp/wp-content/uploads/2023/05/SSE-DP-2023-3.pdf",
     "https://www.hituzi.co.jp/hituzigusa/2018/06/01/toukei-4/",
-    "https://guides.lib.kyushu-u.ac.jp/statistics/t_test_practice",
     "https://www.orthomedico.jp/wp/wp-content/uploads/7b98785a81f0fa14d90216732bc025e2.pdf",
     "https://trexlabel.com/ja/glossary/516/",
-    "https://researchmap.jp/mrs1226/presentations/55036300",
-    "https://buildersbox.corp-sansan.com/entry/2021/03/31/111000",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
     "https://www.soumu.go.jp/main_content/000945550.pdf",
     "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2025/data/html/program/pdf/E-002.pdf",
+    "https://note.com/dd_techblog/n/n8907f500b7e1",
+    "https://teikyo-tarc.jp/wp/wp-content/uploads/2023/12/TSPH23_%E5%8C%BB%E5%AD%A6%E7%B5%B1%E8%A8%88%E5%8B%89%E5%BC%B7%E4%BC%9A_%E7%AC%AC8%E5%9B%9E%E7%B6%99%E6%99%82%E7%9A%84%E7%B9%B0%E3%82%8A%E8%BF%94%E3%81%97%E6%B8%AC%E5%AE%9A%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E8%A7%A3%E6%9E%90_231220.pdf",
+    "https://www.etsankyu.com/ja/wp-content/uploads/2021/01/news-test.pdf",
     "https://ec.europa.eu/eurostat/data/database"
    ],
    "engines": [
-    "ddgs:yahoo",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1525,15 +1794,15 @@
   {
    "query": "統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定） 事例",
    "results": [
-    "https://www.soumu.go.jp/main_content/000945550.pdf",
-    "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
+    "https://www.hituzi.co.jp/hituzigusa/2018/06/01/toukei-4/",
+    "https://dataverse.tdl.org/citation?persistentId=doi:10.18738/T8/J377KE",
     "https://www.stat.go.jp/rikatsuyou/pdf/seminar1-1.pdf",
-    "https://collabodesign.org/docmas/wp-content/uploads/2020/11/docmas_202011_02.pdf",
+    "https://www.soumu.go.jp/main_content/000945550.pdf",
+    "https://researchmap.jp/nakashimay/presentations/55368062",
     "https://oist.repo.nii.ac.jp/records/852",
-    "https://dspace.jaist.ac.jp/dspace/bitstream/10119/19701/1/K-NISHIMOTO-K-0318-12.pdf",
-    "https://crossmark.crossref.org/dialog/?doi=10.1038/s41467-023-43073-w&domain=pdf",
+    "https://crossmark.crossref.org/dialog/?doi=10.1038/s41467-022-35140-5&domain=pdf",
     "https://lab.ndl.go.jp/dl/book/1217816?page=3",
-    "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7401388/1377916.url",
+    "https://collabodesign.org/docmas/wp-content/uploads/2020/11/docmas_202011_02.pdf",
     "https://ec.europa.eu/eurostat/data/database"
    ],
    "engines": [
@@ -1546,47 +1815,48 @@
    "query": "revision triangle real-time dataset noise versus news test mean revision t-test Eurostat",
    "results": [
     "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "https://docs.ropensci.org/reviser/articles/revision-analysis.html",
-    "https://web-archive-storage.oecd.org/aemint-web-archive-prod/web-archive/8c/8c4af1d35804845949eb309f8b76d4ca4b04174c8209022a18faf9f1cc721f47.pdf",
-    "https://unstats.un.org/unsd/nationalaccount/workshops/2016/Denmark/Data_Revisions_and_macroeconomics.pdf",
-    "https://ec.europa.eu/eurostat/data/data-revision-policy",
+    "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "https://www.suerf.org/wp-content/uploads/2024/02/SUERF-Policy-Brief-807_Asimakopoulos-et-al.pdf",
-    "https://eprint.iacr.org/2015/1215.pdf",
-    "https://scienceinschool.org/article/2023/eurostats-education-corner/",
-    "https://www.mdpi.com/1424-8220/22/16/6103",
-    "https://ec.europa.eu/eurostat/web/national-accounts/database/data-revisions"
+    "https://www.ine.es/art/ree/178_2.pdf",
+    "https://www.nber.org/system/files/chapters/c14268/c14268.pdf",
+    "https://ec.europa.eu/eurostat/data/data-revision-policy",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9872567/",
+    "https://cran.r-project.org/web/packages/available_packages_by_date.html",
+    "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3466196",
+    "https://ropensci.org/blog/2026/04/13/reviser/"
    ],
    "engines": [
     "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 14
+   "n_hits": 15
   },
   {
    "query": "site:note.com 統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定）",
    "results": [
     "https://note.com/doiwa/n/n0397da719f07",
+    "https://note.com/tototo210/n/nd3e7a99dd572",
     "https://note.com/statistics_ai/n/n5c3557fcb50a",
-    "https://note.com/tnishimaki/n/nff97c41334d6",
-    "https://note.com/super_guppy179/n/n275140ebfdfd",
+    "https://note.com/miiichii/n/n06c4a18e93fc",
     "https://note.com/data_pn/n/n3a33a9120a47",
-    "https://note.com/novel_yeflo/n/n650b3a7c5f2b"
+    "https://note.com/novel_yeflo/n/n650b3a7c5f2b",
+    "https://note.com/tnishimaki/n/nff97c41334d6"
    ],
    "engines": [
     "ddgs:google"
    ],
-   "n_hits": 6
+   "n_hits": 7
   },
   {
    "query": "site:x.com 統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定）",
    "results": [
-    "https://jf.x.com/images/media-preview/2099005061431255420",
-    "https://jf.x.com/images/media-preview/2094056854024540522",
+    "https://jf.x.com/images/media-preview/2115891266131300517",
     "https://jf.x.com/images/media-preview/2123977952945930714",
-    "https://jf.x.com/images/media-preview/2104773627065557232",
-    "https://jf.x.com/images/media-preview/2124623959693934899",
-    "https://x.com/ZZZ_JP/status/2122902618582221236",
-    "https://x.com/smo_yutohisano/status/2075165578747342927"
+    "https://x.com/smo_yutohisano/status/2075165578747342927",
+    "https://x.com/unbosoms/status/2089337315672154181",
+    "https://x.com/nananairu7/status/2074096861515063569",
+    "https://x.com/chugaiigaku/status/2075382528953970769",
+    "https://x.com/tweet_taiki/status/2107065764557824203"
    ],
    "engines": [
     "ddgs:google"
@@ -1596,32 +1866,34 @@
   {
    "query": "site:linkedin.com 統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定）",
    "results": [
+    "https://jp.linkedin.com/learning/statistics-foundations-3-using-data-sets-19861761/3366115",
     "https://ca.linkedin.com/company/axiom-real-time-metrics",
-    "https://www.linkedin.com/pulse/technology-behind-linkedins-fight-against-ai-slop-tim-jurka-7ojbc",
+    "https://www.linkedin.com/feed/update/urn:li:activity:7510327146356097024/",
     "https://jp.linkedin.com/jobs/view/principal-statistician（統計スペシャリスト）-at-real-4425423375",
-    "https://www.linkedin.com/feed/update/urn:li:share:7512967518420918272",
+    "https://www.linkedin.com/posts/ritsukitagawa_おかげさまで8-9-11章の翻訳を担当した社会科学のための統計分析入門原著-activity-7451135319938256897-5KLN",
     "https://jp.linkedin.com/posts/4din_参加登録受付中4din-webinar-臨床開発臨床研究はデータで考える-activity-7482643168539316226-eLQU",
-    "https://jp.linkedin.com/pulse/issue-209-steve-jobs-signal-to-noise-ratio-forgotten-half-scott-mautz-rwwlc?tl=ja",
+    "https://jp.linkedin.com/pulse/やっぱり重要はんだペースト印刷-naoya-okumura-jkofc",
     "https://jp.linkedin.com/pulse/demystifying-project-management-iron-triangle-scope-dvhpf?tl=ja"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:facebook.com 統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定）",
    "results": [
     "https://www.facebook.com/weathertimejnet/",
     "https://www.facebook.com/timelinebkk/posts/銃保有率が67人に1丁の統計-東南アジア最高水準のタイで首相が銃規制の大幅強化を検討-先日の14歳少年による銃撃事件を受けアヌティン首相が銃規制の大幅強化を表明/1518436366995797/",
-    "https://www.facebook.com/buzzbuzzne/posts/頭の体操三角形は何個ある解答はコメント欄に答え合わせはコチラ/3232076147114905/",
     "https://www.facebook.com/privatejapaneselessons/videos/jlpt-n3-grammar-in-real-life-ます形けいきるtry-shadowing田中たなかさん-tanaka-san今日きょうも唐揚からあげの/28601797236165750/",
     "https://www.facebook.com/Isuzugtime/videos/astronネクスターnexter品番hab003j価格297000-税込新開発のデュアルタイムクロノグラフがレギュラーモデルとして登場三角形で構築された幾何学/1016528547728478/",
     "https://www.facebook.com/kinpodo.pub/posts/改訂版情報超入門-すべての医療従事者のためのrstudioではじめる医療統計第2版著笹渕裕介東京大学リアルワールドエビデンス講座特任准教授大野幸子東京大学大学院/1026972052761609/",
-    "https://www.facebook.com/61587759043686/posts/觀察性研究的華麗變身target聲明教你把真實世界資料寫成一場漂亮的模擬試驗去年一份重量級的方法學指引同步登上了2本頂尖醫學期刊jama與bmj沒錯你沒看錯是同/122117558325258634/"
+    "https://www.facebook.com/CSISut/posts/共同研究利用システムjorasに企業サーチデータ-座標あり住所5桁版2025年6月版が追加されました企業情報に位置情報を組み合わせたデータベースですぜひご利用く/1369630141627049/",
+    "https://www.facebook.com/weathertimejnet/posts/気温と雨量の統計のページが個人開発気象統計として復活しましたアメダスの今日の気温10分ごとの実況暑さ寒さのランキング各地の雨温図などを作り直して載せています以前/1615547660264647/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo"
    ],
    "n_hits": 7
   },
@@ -1631,16 +1903,16 @@
     "https://note.com/rich_snail7794/n/n74943c8146e0",
     "https://cir.nii.ac.jp/crid/1390848647560131584",
     "https://note.com/jones_shina/n/n5ec6866e052d",
-    "https://www.transparently.jp/peach-room/t-test-history/",
+    "https://note.com/tsubo828/n/n770791c9f57d",
     "https://www.youtube.com/watch?v=i4_Fj6MX_hg",
+    "https://researchmap.jp/m-tatsuki/media_coverage/55594681",
     "https://note.com/jh0910/n/n1e89dc62139b",
     "https://dx.doi.org/10.15083/00075839",
-    "https://note.com/davide_tech/n/n7bc039582689",
-    "https://researchmap.jp/read0085379/presentations/1868315",
+    "https://note.com/reading_monkey/m/m081c08fc12be",
     "https://ec.europa.eu/eurostat/data/database"
    ],
    "engines": [
-    "ddgs:bing",
+    "ddgs:google",
     "yahoo_jp"
    ],
    "n_hits": 16
@@ -1649,14 +1921,14 @@
    "query": "統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定） X 投稿",
    "results": [
     "https://www.hituzi.co.jp/hituzigusa/2018/06/01/toukei-4/",
-    "https://mdsc.kyushu-u.ac.jp/wp/wp-content/uploads/2024/01/d551ab8af86533797a2a2f1d9f5d144c.pdf",
-    "https://www.orthomedico.jp/wp/wp-content/uploads/7b98785a81f0fa14d90216732bc025e2.pdf",
     "https://researchmap.jp/blogs/blog_entries/view/88140/6e907f79687d0818b4f8d233544769c6?frame_id=754755&lang=en",
     "https://www.soumu.go.jp/main_content/000945550.pdf",
     "https://www.shugiin.go.jp/internet/itdb_kenpou.nsf/html/kenpou/2170410_2kokkaitosyokan-siryou.pdf/$File/2170410_2kokkaitosyokan-siryou.pdf",
     "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/P9-7.pdf",
     "https://www.ieice.org/publications/conference-FIT-DVDs/FIT2024/data/html/program/pdf/E-024.pdf",
     "https://collabodesign.org/docmas/wp-content/uploads/2020/11/docmas_202011_02.pdf",
+    "https://crossmark.crossref.org/dialog/?doi=10.1038/s41467-023-43073-w&domain=pdf",
+    "https://lab.ndl.go.jp/dl/book/1217816?page=3",
     "https://ec.europa.eu/eurostat/data/database"
    ],
    "engines": [
@@ -1668,205 +1940,300 @@
   {
    "query": "revision triangle real-time dataset noise versus news test mean revision t-test Eurostat site:linkedin.com",
    "results": [
+    "https://www.linkedin.com/posts/eurostat_eurostat-your-key-to-european-statistics-activity-6942115191597764609-wqg9",
+    "https://www.linkedin.com/posts/eurostat_dive-into-eu-statistics-how-does-your-activity-7531703521751003136-22uj",
+    "https://www.linkedin.com/pulse/statistical-literacy-newsletter-november-edition-eurostat-swqpc",
     "https://www.linkedin.com/pulse/statistical-literacy-newsletter-july-edition-eurostat-hfibc",
-    "https://www.linkedin.com/in/kiankatan",
+    "https://www.linkedin.com/posts/carlos-torrecilla-salinas-39418644_today-eurostat-and-eu-science-research-activity-7270187549036367876-jq-L",
     "https://www.linkedin.com/posts/nordregio_adding-new-data-into-our-database-activity-7513855332553580545-lBYF",
-    "https://uk.linkedin.com/in/teraallas",
-    "https://www.linkedin.com/posts/ronanlyons_the-idea-that-the-market-and-the-state-are-activity-7503090105583251456-uFun",
-    "https://www.linkedin.com/pulse/how-prepare-policy-0070-challenges-opportunities-data-mcintyre-phd",
-    "https://www.linkedin.com/in/gliozzo",
+    "https://www.linkedin.com/posts/oxforduni_new-an-oxford-study-has-analysed-10-million-activity-7391776486443134977-_FH4",
     "https://uk.linkedin.com/in/stevenvale",
-    "https://www.linkedin.com/posts/tom-brown-226b191a0_today-were-launching-pypsa-labs-a-new-non-profit-activity-7484895777123680256-5QtA",
-    "https://www.linkedin.com/posts/antonymartini_luxembourg-ranks-fifth-lowest-at-43-fossil-activity-7503707100271820802-UGI1"
+    "https://www.linkedin.com/posts/giacomo-romanini-1ba60a63_productionnetworks-monetarypolicy-champ-activity-7518330205011243008-HR5z",
+    "https://uk.linkedin.com/in/teraallas"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 17
+   "n_hits": 10
   }
  ],
  "missing": {},
  "new_this_run": {
-  "手順・やり方": [
-   {
-    "quote": "iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
   "突き合わせ・推定": [
    {
-    "quote": "Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "is a a preliminary (or earlier) estimate and",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "the reasons for Statistical Agencies (SAs) to revise their estimates. In order to be timely and reliable,",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "SAs have an explicit interest in not revising their initial GDP estimates too much, while they are",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. However,",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "was estimated. The real-time dataset is constructed as follows.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "those estimates are regularly revised and forecasts for GDP growth are done on the basis of ever-changing",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": ", from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "According to our hypothesis, statisticians consider that the initial GDP growth estimates are accurate",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "is the preliminary estimate of the indicator relative to time",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. They are",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "as it comes from structural annual sources. Therefore, the quarterly data need to be partially estimated.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "collection fosters SAs to revise the contribution of GDP expenditure components, while GDP estimates",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "be noted that we explicitly omit the GDP ﬂash releases, i.e. the very ﬁrst GDP estimates as they are not",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Correlation between revision and earlier estimate (test if revisions are \"noise\").",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "As a result, our series of “ﬁrst releases (y tt+3)” coincides with the Eurostat’s estimate for GDP, which is",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as \"noise\".",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Correlation between revision and earlier estimate (test if revisions are \"news\").",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "why SAs are frequently updating their GDP estimates and making some assumptions for the missing",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "are the standard deviations of the latest and preliminary estimates, respectively, and",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "Nowadays the preliminary GDP ﬂash estimate for many countries is published about 30 days after the end",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "GDP estimates released about 45 days and 65 days after the end of the reference quarter t. The t + 65",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
-  "失敗・落とし穴": [
+  "手順・やり方": [
    {
-    "quote": "The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Finally, this correlation measure is used to assess wether there is bias in the revision process (that is, if the revision process is in some way predictable).",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "policy making purposes. In particular, we qualify methodological changes as revisions. For instance",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Is the average level of revision close to zero, or is there an indication that a possible bias exists in the earlier estimate?",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "ESA2010 methodology in September 2014 are both considered as data revisions.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "period where the restrictions imposed on the movement of people aﬀected the traditional methods of data",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "and methodological notes that are available on their website. See for instance Eurostat: https://",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Following Aruoba (2008) methodology, we start by assessing the statistical behaviour of revisions based",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ],
   "実例": [
    {
-    "quote": "(for example, a given month or quarter) a revision can be defined as",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": ". However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.",
-    "url": "https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm",
+    "quote": "for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "possible.” In our case, then the hypothesis is that SAs dislike revisions to their ﬁrst GDP release, which",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "We ﬁnd that indeed this is the case for Germany, France, Italy and Spain. The new incoming data",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The deﬁnition of “ﬁnal” data is not a trivial one and varies across the literature. For example Aruoba",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "France and net trade in Italy are also above 1. Property (P3) would be compromised in these cases.",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "in the next section that this is not the case anymore when one considers GDP expenditure components",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "example, Kishor and Koenig (2012) is proposing a Kalman Filter approach to a state space model with",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "GDP and its revisions. For example, at any given quarter t we have one new release for t − 3 quarter (the",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "of the cases compared to the standard V-VAR model that does not utilise the expenditures components. In",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "instances these improvements are also statistically signiﬁcant and there is no case at all where the V-VAR",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "outperform our CV-VAR model in any case. We even ﬁnd that for Spain during the pre-Covid period our",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "initial announcement is biased in terms of size and then subsequently reduced in following releases for",
+    "url": "https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 16,
+ "runs": 17,
  "first_researched_at": "2026-11-06T07:05:14.243850+00:00"
 }

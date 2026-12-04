@@ -8,8 +8,184 @@
  ],
  "context": "点検",
  "kind": "market",
- "researched_at": "2026-12-02T12:57:53.592761+00:00",
+ "researched_at": "2026-12-04T17:37:54.717552+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "We host events around the world and online to share results and policy lessons from randomized evaluations, to build new partnerships between researchers and practitioners, and to train organizations on how to design and conduct randomized evaluations, and use evidence from impact evaluations.",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Administrative steps for launching a randomized evaluation in the United States",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Integrating qualitative methods into randomized evaluations",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Implementing qualitative methods in the field",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Code should be organized to help the reader understand what was done, which is useful both in continuing analysis and in writing up methods for a paper. Code files can get long, and well-documented code saves the user time by limiting repetitive work, errors, missed steps, and unnecessary re-testing. There are several practices you can incorporate to make your code easy to understand.",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "for information on how to choose the seed",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "methods You can use relative path names for everything in",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "*** Filling the pseudo code step by step with real code:",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "By documenting all data cleaning tasks and preserving the original data file, any mistakes can be undone, and the steps taken to clean the data can be recreated. This is especially important for",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Follow the steps above: set up a header that clears the environment, sets the working directory, seed, and version, and includes information on project name, co-authors, purpose of the do-file, date of creation, etc.",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "If you do impute values, clearly document in the code the method of imputation. Some methods for imputing missing values include, but are not limited to:",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "will add great grandparent to the set of relationship labels you defined in an earlier step",
+    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "後半には、そのまま使えるPython検査キットと実行手順を付けています",
+    "url": "https://note.com/stats47/n/nfb3e5e44f7ed",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "), before you begin cleaning your raw data. Writing this plan early on allows you to get feedback on your planned alterations, and also provides structure to your cleaning process, preventing you from meandering and potentially forgetting important steps. This plan does not need to be overly detailed, but it should include actionable steps to walk through when cleaning your data.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "In many ways, writing this data cleaning plan will be a very personalized process. The steps needed to wrangle your raw data into a quality dataset will vary depending on what is happening in your specific raw data file. However, to produce datasets that consistently meet the data quality standards discussed in Section",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", it can be helpful to follow a standardized checklist of data cleaning steps (see Figure",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "). These steps, although very general here, once elaborated on in your data cleaning plan, for your specific data source, can help you produce a dataset that meets our data quality standards. Following this checklist helps to ensure that data is cleaned in a consistent and standardized manner within and across projects.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "As you write your data cleaning plan, you can add the checklist steps that are relevant to your data and remove the steps that are not relevant. The order of the steps is fluid and can be moved around as needed. There are two exceptions to this. First, accessing your raw data will always be number one of course, and the most important rule here is to never work directly in the raw data file",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Let’s review what each step specifically involves so that as you write your data cleaning plan, you are able to determine which steps are relevant to cleaning your specific data source.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Otherwise, search for missing forms, add them to your raw data, and start again at step number 1 of your data cleaning process.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "Fix the error in the appropriate location and then start again at step number 1.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": ", this kind of standardization needs to happen before you can perform steps such as joining on names for de-identification purposes. Keys need to be standardized across files before linking can occur.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "may exist in your participant tracking database). If so, these variables won’t need to be created or calculated, they can simply be merged into your clean dataset using a technique similar to the one described in data de-identification step. You can export a file from your participant tracking database that contains a unique identifier (e.g.,",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "If an error occurred in your cleaning process (e.g., a variable was recoded incorrectly, a transformation was missed in the cleaning process), fix the error in your process and begin cleaning again at step 1.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "If the error occurred in your data entry or data export process (e.g., a variable value was incorrectly entered by a team member, a file was exported using the incorrect export options), fix the error at the source and export a new file. Begin your cleaning process again at step 1.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "If the error is found in an externally captured source (e.g., student education records), consider reaching out to that provider to determine if there was an error in their process that can potentially be corrected on their end. If a new file is extracted, begin the cleaning process again at step 1.",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "If you find true values that are inaccurate, uninterpretable, or outside of a valid range (i.e., they represent what the participant actually reported), you will need to make a personal decision on how to deal with those. No matter what choices your team makes in this process,",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   },
+   {
+    "quote": "The final step of your cleaning process will be to export or save your clean data. You can save your files in one or more file types depending on your needs. It can be helpful to save your data in more than one format to meet various analysis, long-term storage, or data sharing needs (e.g., an interoperable format like CSV, and a format that contains embedded metadata such as SPSS).",
+    "url": "https://datamgmtinedresearch.com/clean",
+    "pass": 3,
+    "first_seen": "2026-11-05"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "(the command clear will only drop variables and clears labels. It won’t clear macros, stored estimates, programs, scalars etc. clear all clears",
@@ -60,38 +236,6 @@
     "url": "https://note.com/stats47/n/nfb3e5e44f7ed",
     "pass": 3,
     "first_seen": "2026-11-07"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "By documenting all data cleaning tasks and preserving the original data file, any mistakes can be undone, and the steps taken to clean the data can be recreated. This is especially important for",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "たとえば北海道のコード `01000` を表計算ソフトが数値の `1000` として保存すると、見た目は小さな違いでも文字列としての結合は失敗します",
-    "url": "https://note.com/stats47/n/nfb3e5e44f7ed",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "I want to emphasize the importance of using a join in your program of choice, as opposed to replacing names with IDs by hand entering identifiers. If at all possible, you want to completely avoid hand entry of study IDs because it is error-prone and can lead to many mistakes.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", before exporting data you will want to run through your final list of sanity checks, based on our data quality criteria, to make sure no mistakes are missed.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
    }
   ],
   "実例": [
@@ -282,63 +426,9 @@
     "first_seen": "2026-11-05"
    }
   ],
-  "手順・やり方": [
-   {
-    "quote": "We host events around the world and online to share results and policy lessons from randomized evaluations, to build new partnerships between researchers and practitioners, and to train organizations on how to design and conduct randomized evaluations, and use evidence from impact evaluations.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Administrative steps for launching a randomized evaluation in the United States",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Integrating qualitative methods into randomized evaluations",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Implementing qualitative methods in the field",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Code should be organized to help the reader understand what was done, which is useful both in continuing analysis and in writing up methods for a paper. Code files can get long, and well-documented code saves the user time by limiting repetitive work, errors, missed steps, and unnecessary re-testing. There are several practices you can incorporate to make your code easy to understand.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "for information on how to choose the seed",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "methods You can use relative path names for everything in",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "*** Filling the pseudo code step by step with real code:",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
+  "失敗・落とし穴": [
    {
     "quote": "By documenting all data cleaning tasks and preserving the original data file, any mistakes can be undone, and the steps taken to clean the data can be recreated. This is especially important for",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Follow the steps above: set up a header that clears the environment, sets the working directory, seed, and version, and includes information on project name, co-authors, purpose of the do-file, date of creation, etc.",
     "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
     "pass": 3,
     "first_seen": "2026-12-02"
@@ -350,109 +440,19 @@
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "If you do impute values, clearly document in the code the method of imputation. Some methods for imputing missing values include, but are not limited to:",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "will add great grandparent to the set of relationship labels you defined in an earlier step",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "後半には、そのまま使えるPython検査キットと実行手順を付けています",
+    "quote": "たとえば北海道のコード `01000` を表計算ソフトが数値の `1000` として保存すると、見た目は小さな違いでも文字列としての結合は失敗します",
     "url": "https://note.com/stats47/n/nfb3e5e44f7ed",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "), before you begin cleaning your raw data. Writing this plan early on allows you to get feedback on your planned alterations, and also provides structure to your cleaning process, preventing you from meandering and potentially forgetting important steps. This plan does not need to be overly detailed, but it should include actionable steps to walk through when cleaning your data.",
+    "quote": "I want to emphasize the importance of using a join in your program of choice, as opposed to replacing names with IDs by hand entering identifiers. If at all possible, you want to completely avoid hand entry of study IDs because it is error-prone and can lead to many mistakes.",
     "url": "https://datamgmtinedresearch.com/clean",
     "pass": 3,
     "first_seen": "2026-11-05"
    },
    {
-    "quote": "In many ways, writing this data cleaning plan will be a very personalized process. The steps needed to wrangle your raw data into a quality dataset will vary depending on what is happening in your specific raw data file. However, to produce datasets that consistently meet the data quality standards discussed in Section",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", it can be helpful to follow a standardized checklist of data cleaning steps (see Figure",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "). These steps, although very general here, once elaborated on in your data cleaning plan, for your specific data source, can help you produce a dataset that meets our data quality standards. Following this checklist helps to ensure that data is cleaned in a consistent and standardized manner within and across projects.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "As you write your data cleaning plan, you can add the checklist steps that are relevant to your data and remove the steps that are not relevant. The order of the steps is fluid and can be moved around as needed. There are two exceptions to this. First, accessing your raw data will always be number one of course, and the most important rule here is to never work directly in the raw data file",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Let’s review what each step specifically involves so that as you write your data cleaning plan, you are able to determine which steps are relevant to cleaning your specific data source.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Otherwise, search for missing forms, add them to your raw data, and start again at step number 1 of your data cleaning process.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "Fix the error in the appropriate location and then start again at step number 1.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": ", this kind of standardization needs to happen before you can perform steps such as joining on names for de-identification purposes. Keys need to be standardized across files before linking can occur.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "may exist in your participant tracking database). If so, these variables won’t need to be created or calculated, they can simply be merged into your clean dataset using a technique similar to the one described in data de-identification step. You can export a file from your participant tracking database that contains a unique identifier (e.g.,",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "If an error occurred in your cleaning process (e.g., a variable was recoded incorrectly, a transformation was missed in the cleaning process), fix the error in your process and begin cleaning again at step 1.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "If the error occurred in your data entry or data export process (e.g., a variable value was incorrectly entered by a team member, a file was exported using the incorrect export options), fix the error at the source and export a new file. Begin your cleaning process again at step 1.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "If the error is found in an externally captured source (e.g., student education records), consider reaching out to that provider to determine if there was an error in their process that can potentially be corrected on their end. If a new file is extracted, begin the cleaning process again at step 1.",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "If you find true values that are inaccurate, uninterpretable, or outside of a valid range (i.e., they represent what the participant actually reported), you will need to make a personal decision on how to deal with those. No matter what choices your team makes in this process,",
-    "url": "https://datamgmtinedresearch.com/clean",
-    "pass": 3,
-    "first_seen": "2026-11-05"
-   },
-   {
-    "quote": "The final step of your cleaning process will be to export or save your clean data. You can save your files in one or more file types depending on your needs. It can be helpful to save your data in more than one format to meet various analysis, long-term storage, or data sharing needs (e.g., an interoperable format like CSV, and a format that contains embedded metadata such as SPSS).",
+    "quote": ", before exporting data you will want to run through your final list of sanity checks, based on our data quality criteria, to make sure no mistakes are missed.",
     "url": "https://datamgmtinedresearch.com/clean",
     "pass": 3,
     "first_seen": "2026-11-05"
@@ -463,77 +463,32 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/stats47/n/nfb3e5e44f7ed",
+    "url": "https://note.com/saborikeiri/n/na3e9d9f66f15",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/fuji_kururi/n/nf96bec6e575a",
+    "url": "https://note.com/sakataengineer/n/n5b23689b6fb6",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tasuto11/n/n5ecf7cefd0a2",
+    "url": "https://note.com/growth_lab_ai/n/nf0e737ea5f90",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/sensei_playflow/n/nfedb9f601f8a",
+    "url": "https://note.com/saborikeiri/n/n53fcd25687b8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/mbbs/n/n04eab75110e4",
+    "url": "https://note.com/ryooooootaa/n/nd967c8df0cac",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kanbe67/n/n91c422bb4911",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "status": "http_403",
-    "method": "pdf"
-   },
-   {
-    "url": "https://note.com/kazukio/n/n6d006d6486c3",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "http://www.chokkan.org/publication/okazaki_ieice2016_datajournalism.pdf",
-    "status": "ok",
-    "method": "pdf"
-   },
-   {
-    "url": "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/kazukio/n/nd4f0e127fd31",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://www.tableau.com/ja-jp/learn/articles/data-cleansing",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://alc.chiba-u.jp/eyr/2025/09/24/data-cleaning.html",
+    "url": "https://note.com/cool_duck5007/n/n9cfdccad0f37",
     "status": "ok",
     "method": "http"
    },
@@ -543,33 +498,28 @@
     "method": "http"
    },
    {
-    "url": "https://data.wingarc.com/data-journalism-new-york-times-11402",
+    "url": "https://www.sento.group/concepts/data-cleansing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "status": "http_429",
-    "method": "http"
-   },
-   {
-    "url": "https://slownews.com/n/ne04e905d070c?gs=1f01554251ec036ab5a03e2fb43d0ff8",
+    "url": "https://data-viz-lab.com/specific-examples-of-data-cleansing",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://data-viz-lab.com/survey-data-cleaning",
+    "url": "https://weel.co.jp/media/data-cleansing/",
     "status": "ok",
     "method": "http"
    },
    {
     "url": "https://data.bfts.co.jp/blog/data-cleansing-five-steps",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tableau.com/ja-jp/learn/articles/data-cleansing",
+    "status": "http_403",
     "method": "http"
    },
    {
@@ -583,34 +533,49 @@
     "method": "http"
    },
    {
-    "url": "https://www.tableau.com/learn/articles/what-is-data-cleaning",
+    "url": "https://crexgroup.com/ja/data/column/data-ops/data-cleansing-how-to-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://crexgroup.com/ja/data/column/data-ops/data-cleansing-guide-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.asteria.com/jp/warp/blog/165973.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.datacamp.com/blog/infographic-data-cleaning-checklist",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://data.journalism.columbia.edu/content/cleaning-data",
     "status": "http_403",
     "method": "http"
    },
    {
-    "url": "https://onlinejournalismblog.com/2023/04/18/what-is-dirty-data-and-how-do-i-clean-it-a-great-big-guide-for-data-journalists/",
+    "url": "https://www.displayr.com/resources/the-ultimate-data-cleaning-tidying-checklist/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
+    "url": "https://datatistics.app/tools/data-cleaning-checklist",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://datamgmtinedresearch.com/clean",
+    "url": "https://datatistics.app/learn/data-cleaning-workflow",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://stats.libretexts.org/Bookshelves/Computing_and_Modeling/Book%3A_Linear_Regression_Using_R_-_An_Introduction_to_Data_Modeling_(Lilja)/02%3A_Understand_Your_Data/2.02%3A_Sanity_Checking_and_Data_Cleaning",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://paldhous.github.io/ucsc/2019/visual-journalism/cleaning-data.html",
-    "status": "ok",
-    "method": "http"
+    "url": "https://www.linkedin.com/pulse/data-cleaning-verification-checklist-michael-wilson-2ksbe",
+    "status": "robots_disallowed",
+    "method": ""
    }
   ]
  },
@@ -618,111 +583,83 @@
   {
    "query": "データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し） site:note.com",
    "results": [
-    "https://note.com/stats47/n/nfb3e5e44f7ed",
-    "https://note.com/fuji_kururi/n/nf96bec6e575a",
-    "https://note.com/tasuto11/n/n5ecf7cefd0a2",
-    "https://note.com/sensei_playflow/n/nfedb9f601f8a",
-    "https://note.com/mbbs/n/n04eab75110e4",
-    "https://note.com/kanbe67/n/n91c422bb4911",
-    "https://note.com/trans_n_ai/n/n7fc979a7b01a",
-    "https://note.com/kadobun_note/n/n1457acf071b5",
-    "https://note.com/tukishiro555/n/nafa73f8f7c4b",
-    "https://note.com/data_galaxy/n/n1dbabacb27ed"
+    "https://note.com/saborikeiri/n/na3e9d9f66f15",
+    "https://note.com/sakataengineer/n/n5b23689b6fb6",
+    "https://note.com/growth_lab_ai/n/nf0e737ea5f90",
+    "https://note.com/saborikeiri/n/n53fcd25687b8",
+    "https://note.com/ryooooootaa/n/nd967c8df0cac",
+    "https://note.com/cool_duck5007/n/n9cfdccad0f37",
+    "https://note.com/ai_shigoto_kata/n/na8dddf3fdf1d"
    ],
    "engines": [
-    "ddgs:bing",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 17
+   "n_hits": 7
   },
   {
    "query": "データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し） note",
-   "results": [
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://note.com/kazukio/n/n6d006d6486c3",
-    "http://www.chokkan.org/publication/okazaki_ieice2016_datajournalism.pdf",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://note.com/kazukio/n/nd4f0e127fd31",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://alc.chiba-u.jp/eyr/2025/09/24/data-cleaning.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し） やり方",
    "results": [
-    "https://www.tableau.com/ja-jp/learn/articles/data-cleansing",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "http://www.chokkan.org/publication/okazaki_ieice2016_datajournalism.pdf",
-    "https://alc.chiba-u.jp/eyr/2025/09/24/data-cleaning.html",
     "https://data-viz-lab.com/how-to-data-cleaning",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://jp.mathworks.com/discovery/data-preprocessing.html",
-    "https://bizzrepo.com/blog/data-cleansing-excel/"
+    "https://www.sento.group/concepts/data-cleansing",
+    "https://data-viz-lab.com/specific-examples-of-data-cleansing",
+    "https://weel.co.jp/media/data-cleansing/",
+    "https://data.bfts.co.jp/blog/data-cleansing-five-steps",
+    "https://www.tableau.com/ja-jp/learn/articles/data-cleansing",
+    "https://www.asteria.com/jp/warp/blog/165973.html"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 14
+   "n_hits": 7
   },
   {
    "query": "データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し） 事例",
    "results": [
-    "https://www.asahishimbun-saiyou.com/company/datajournalism",
-    "http://www.chokkan.org/publication/okazaki_ieice2016_datajournalism.pdf",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://slownews.com/n/ne04e905d070c",
-    "https://asahi.gakujo.ne.jp/common_sense/morning_paper/detail/id=702",
-    "https://data-viz-lab.com/survey-data-cleaning",
-    "https://data.bfts.co.jp/blog/data-cleansing-five-steps"
+    "https://data.bfts.co.jp/blog/data-cleansing-five-steps",
+    "https://data-viz-lab.com/data-cleansing-methods",
+    "https://data-viz-lab.com/statistical-data-cleansing",
+    "https://crexgroup.com/ja/data/column/data-ops/data-cleansing-how-to-2/",
+    "https://crexgroup.com/ja/data/column/data-ops/data-cleansing-guide-2/",
+    "https://www.asteria.com/jp/warp/blog/165973.html",
+    "https://www.tableau.com/ja-jp/learn/articles/data-cleansing"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "data journalism data cleaning checklist data diary filter check sanity checks",
    "results": [
-    "https://www.tableau.com/learn/articles/what-is-data-cleaning",
-    "https://onlinejournalismblog.com/2023/04/18/what-is-dirty-data-and-how-do-i-clean-it-a-great-big-guide-for-data-journalists/",
-    "https://www.youtube.com/watch?v=y9wFFD2bXQM&vl=ja",
-    "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "https://datamgmtinedresearch.com/clean",
-    "https://stats.libretexts.org/Bookshelves/Computing_and_Modeling/Book%3A_Linear_Regression_Using_R_-_An_Introduction_to_Data_Modeling_(Lilja)/02%3A_Understand_Your_Data/2.02%3A_Sanity_Checking_and_Data_Cleaning",
-    "https://paldhous.github.io/ucsc/2019/visual-journalism/cleaning-data.html",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC1198040/",
-    "https://www.reddit.com/r/datascience/comments/1bdc8iy/what_are_the_general_checklist_of_data_cleaning/",
-    "https://datatistics.app/learn/data-cleaning-workflow"
+    "https://www.datacamp.com/blog/infographic-data-cleaning-checklist",
+    "https://data.journalism.columbia.edu/content/cleaning-data",
+    "https://www.displayr.com/resources/the-ultimate-data-cleaning-tidying-checklist/",
+    "https://datatistics.app/tools/data-cleaning-checklist",
+    "https://datatistics.app/learn/data-cleaning-workflow",
+    "https://www.linkedin.com/pulse/data-cleaning-verification-checklist-michael-wilson-2ksbe",
+    "https://sohovi.com/blog/data-cleaning-complete-process"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:yahoo"
    ],
-   "n_hits": 16
+   "n_hits": 7
   },
   {
    "query": "site:note.com データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し）",
    "results": [
     "https://note.com/saborikeiri/n/na3e9d9f66f15",
     "https://note.com/growth_lab_ai/n/nf0e737ea5f90",
-    "https://note.com/jitsumu_seiri/n/n111228b1450e",
-    "https://note.com/nagoyac/n/n62b54b305ff1",
+    "https://note.com/saborikeiri/n/n53fcd25687b8",
+    "https://note.com/ai_biz_agent/n/nb203e2b7967a",
     "https://note.com/ryooooootaa/n/nd967c8df0cac",
-    "https://note.com/lion_papa/n/n0ea84db87448",
-    "https://note.com/gentle_squid4572/n/n8e5f4e1394ea"
+    "https://note.com/aijitanlab365/n/n5ebce36f4dd2",
+    "https://note.com/asakura_shumi/n/n8664423d33da"
    ],
    "engines": [
     "ddgs:bing"
@@ -731,33 +668,23 @@
   },
   {
    "query": "site:x.com データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し）",
-   "results": [
-    "https://x.com/otemachiprep/status/2119027084420956381",
-    "https://x.com/nexray_net/status/2123529297067458635",
-    "https://x.com/aidatapartner/status/2125877032781254957",
-    "https://x.com/EstalunaJapan/status/2122895480594272351",
-    "https://x.com/ai_jissen_labla/status/2124495105583452188",
-    "https://x.com/doroase_EXCEL/status/2118677345653629392",
-    "https://x.com/sugaku_biz/status/2102956201281523749"
-   ],
-   "engines": [
-    "ddgs:yahoo"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:linkedin.com データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し）",
    "results": [
-    "https://business.linkedin.com/sales-solutions/social-selling/the-social-selling-index-ssi",
-    "https://business.linkedin.com/de/de/hire/recruiter",
-    "https://www.linkedin.com/in/jon-amrozowicz-68b576a",
-    "https://www.linkedin.com/home?originalSubdomain=mx",
-    "https://mt.linkedin.com/jobs/search",
-    "https://jp.linkedin.com/pulse/expensive-janitor-why-data-cleaning-highest-yield-ai-jorge-iii-pu3he?tl=ja",
-    "https://jp.linkedin.com/pulse/data-janitor-trap-why-80-industrial-ai-projects-fail-tamer-ramzy-qxrpc?tl=ja"
+    "https://in.linkedin.com/company/indiumsoftware",
+    "https://kr.linkedin.com/in/hyun-woo-lee",
+    "https://sg.linkedin.com/jobs/view/senior-marketing-manager-apac-at-fireblocks-4492291499",
+    "https://jp.linkedin.com/pulse/data-driven-journalism-unleashing-power-information-probyto?tl=ja",
+    "https://jp.linkedin.com/pulse/保存版geminiで始めるデータ分析入門事例プロンプト実装手順まとめ-hide-fukano-991ec",
+    "https://www.linkedin.com/posts/nikkei_ジャーナリズムを考えよう生成aiとメディアの未来-日本経済新聞-activity-7064389273071878144-Wwc4",
+    "https://www.linkedin.com/posts/kenji-araki-2a679316a_検算ありがとうございました-こりゃやべぇって思いましたがそういえば小職もトラック-activity-7223480329230020609-FzHP"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -768,9 +695,9 @@
     "https://www.facebook.com/groups/datajournalism.jp/about/",
     "https://www.facebook.com/groups/datajournalism.jp/posts/1241617739215523/",
     "https://www.facebook.com/groups/datajournalism.jp/posts/1309199775790652/",
-    "https://www.facebook.com/groups/datajournalism.jp/posts/1235178986526065/",
     "https://www.facebook.com/groups/datajournalism.jp/posts/1217623694948261/",
-    "https://www.facebook.com/groups/datajournalism.jp/posts/1499817346728893/"
+    "https://www.facebook.com/groups/datajournalism.jp/posts/1499817346728893/",
+    "https://www.facebook.com/groups/datajournalism.jp/posts/1235178986526065/"
    ],
    "engines": [
     "ddgs:bing"
@@ -779,278 +706,45 @@
   },
   {
    "query": "データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し） note 社長",
-   "results": [
-    "https://note.com/asahi_ictrad/n/n47f391a81015",
-    "https://note.com/tag/%E3%83%87%E3%83%BC%E3%82%BF%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%8A%E3%83%AA%E3%82%BA%E3%83%A0",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://note.com/kazukio/n/n6d006d6486c3",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://note.com/kazukio/n/nd4f0e127fd31",
-    "https://techlife.asahi.com/n/n723a75435b1d",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html"
-   ],
-   "engines": [
-    "yahoo_jp"
-   ],
-   "n_hits": 9
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "データジャーナリズムの表の清掃・検算の手順（School of Data・記者の data diary・除外後の取り直し） X 投稿",
    "results": [
-    "http://www.chokkan.org/publication/okazaki_ieice2016_datajournalism.pdf",
-    "https://kclpure.kcl.ac.uk/portal/files/193447355/The_Data_Journalism_Handbook_2_JP.pdf",
-    "https://x.com/datachain_jp/media",
-    "https://data.wingarc.com/data-journalism-new-york-times-11402",
-    "https://www.stat.go.jp/info/mdm/pdf/part3.pdf",
-    "https://www.nikkei.com/article/DGXNASFK0400F_U3A101C1000000/",
-    "https://j-forum.org/resource7-data-cleansing/",
-    "https://visualizing.jp/series/dataviz-journalism/",
-    "https://data-viz-lab.com/questionnaire-survey"
+    "https://data.bfts.co.jp/blog/data-cleansing-five-steps",
+    "https://data-viz-lab.com/data-cleansing-methods",
+    "https://data-viz-lab.com/how-to-data-cleaning",
+    "https://www.tableau.com/ja-jp/learn/articles/data-cleansing",
+    "https://github.com/sgbms1/ja-news-skills/blob/main/skills/data-hodo/SKILL.md",
+    "https://note.com/nomus24/n/n28b7508e1b7d",
+    "https://note.com/goodestboy_coco/n/nfce5599647e5"
    ],
    "engines": [
-    "yahoo_jp"
+    "ddgs:google"
    ],
-   "n_hits": 9
+   "n_hits": 7
   },
   {
    "query": "data journalism data cleaning checklist data diary filter check sanity checks site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/top-content/science/best-practices-for-data-management/how-to-validate-data-before-acting/",
-    "https://www.linkedin.com/top-content/design/dashboard-design-principles/power-bi-dashboard-checklist-before-publishing/",
-    "https://www.linkedin.com/in/liendao6",
-    "https://id.linkedin.com/in/sarifmj",
-    "https://www.linkedin.com/in/deo-lynne-miranda-973a7a1a",
-    "https://es.linkedin.com/in/nadiayoussef365",
-    "https://www.linkedin.com/in/aman2139",
-    "https://www.linkedin.com/in/sanjanaputchala",
-    "https://ng.linkedin.com/in/kofoworola-ibitokun",
-    "https://www.linkedin.com/in/dalianaliu"
+    "https://www.linkedin.com/pulse/data-cleaning-verification-checklist-michael-wilson-2ksbe",
+    "https://www.linkedin.com/posts/raj-dahiwal_pythondatacleaningsanitychecks-activity-7450990080585949185-YqMd",
+    "https://www.linkedin.com/posts/thedigitor_so-i-built-myself-a-data-cleaning-checklist-activity-7399461956006600704-s_3m",
+    "https://www.linkedin.com/posts/justice-analyst_dataanalysis-datacleaning-dataquality-activity-7383129869746008064-eChr",
+    "https://www.linkedin.com/posts/hkamitmishra_dataquality-analytics-datacleaning-activity-7384931930074456064-0CIG",
+    "https://www.linkedin.com/pulse/data-cleaning-checklist-junior-analysts-from-raw-t-h-trang-nguyen-aaw8e",
+    "https://www.linkedin.com/posts/iessien_datadiary-activity-7425447177856008193--lhx"
    ],
    "engines": [
-    "ddgs:google",
-    "yahoo_jp"
+    "ddgs:bing"
    ],
-   "n_hits": 17
+   "n_hits": 7
   }
  ],
  "missing": {},
- "new_this_run": {
-  "突き合わせ・推定": [
-   {
-    "quote": "(the command clear will only drop variables and clears labels. It won’t clear macros, stored estimates, programs, scalars etc. clear all clears",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Cross-check and use as much information as you have to fix the errors.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "to cross-check data (e.g., match individual IDs from other survey waves to determine the person’s gender).",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "http://faculty.chicagobooth.edu/matthew.gentzkow/research/CodeAndData.pdf",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "By documenting all data cleaning tasks and preserving the original data file, any mistakes can be undone, and the steps taken to clean the data can be recreated. This is especially important for",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Pathways and Case Studies",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Keep data, coding files, and results separate, and include sufficient documentation to make the order and degree of data manipulation clear. Examples of data manipulation include dropping, adding, or editing data.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "An example of good file structure is as follows:",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "In some cases, you may inherit a disorganized or unclear folder structure. If you do not choose to reorganize it, which is time-consuming, you can create a folder map, which is an Excel or Word (or similar) document that lists key folders and their contents. Consider creating a template folder structure to use across projects, or across rounds of surveys within a project. IPA also has created",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "cd \"/Users/Anon/Google Drive/Research/FileStructureExample\"",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": ": Option 1 (using globals to set file paths) from the above example may be more robust to differences in coding styles between authors.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "sum var1, detail // in-line comment example",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "/* Example: a graph with 3 lines for",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "This is an example of a longer comment. */",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Pseudocode is also useful for documentation; rather than adding comments to code after it is written, which can lead to conflicts if the code is updated and is no longer consistent with the comment, the thought process is already documented in the pseudocode. Note that when using loops (as in below example) you can use the command",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "global datapath \"/Users/Anon/Google Drive/Research/FileStructureExample/13Output/0DataAnon\"",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "global dopath \"/Users/Anon/Google Drive/Research/FileStructureExample/2DoArchive/1DoFiles20180114\"",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "and robustness checks. For example, researchers can test the stability of results based on different cleaning/trimming criteria (e.g., winsorizing or dropping observations above the 95th vs. 99th percentile of the distribution). Data cleaning should be done on",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, for a pregnant male, you can check the individual’s relationship to the household head, as well as the composition of the rest of the household, to determine whether the pregnant male is actually a pregnant female, or a not-pregnant male.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "We host events around the world and online to share results and policy lessons from randomized evaluations, to build new partnerships between researchers and practitioners, and to train organizations on how to design and conduct randomized evaluations, and use evidence from impact evaluations.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Administrative steps for launching a randomized evaluation in the United States",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Integrating qualitative methods into randomized evaluations",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Implementing qualitative methods in the field",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Code should be organized to help the reader understand what was done, which is useful both in continuing analysis and in writing up methods for a paper. Code files can get long, and well-documented code saves the user time by limiting repetitive work, errors, missed steps, and unnecessary re-testing. There are several practices you can incorporate to make your code easy to understand.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "for information on how to choose the seed",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "methods You can use relative path names for everything in",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "*** Filling the pseudo code step by step with real code:",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "By documenting all data cleaning tasks and preserving the original data file, any mistakes can be undone, and the steps taken to clean the data can be recreated. This is especially important for",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Follow the steps above: set up a header that clears the environment, sets the working directory, seed, and version, and includes information on project name, co-authors, purpose of the do-file, date of creation, etc.",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Doing nothing else beyond recoding your missing data may be a reasonable choice if the missing values occur at random, but as this is often not the case, this could bias your results. Discuss how to approach missing data with all others who will conduct data analysis. A list of things to consider when deciding how to respond to missing data can be found in",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "If you do impute values, clearly document in the code the method of imputation. Some methods for imputing missing values include, but are not limited to:",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "will add great grandparent to the set of relationship labels you defined in an earlier step",
-    "url": "https://www.povertyactionlab.org/resource/data-cleaning-and-management",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ]
- },
- "runs": 21,
+ "new_this_run": {},
+ "runs": 22,
  "first_researched_at": "2026-11-05T15:23:56.343731+00:00"
 }

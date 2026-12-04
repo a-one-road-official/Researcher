@@ -1773,6 +1773,13 @@
 ## 同じ会社かどうかの判定（エンティティ・レゾリューション、名寄せ）（entity resolution company record matching rules）
 - 文脈：同一性
 - 手順・やり方：
+  - 「AIが業務データに書き込むときは、お客様が定めた業務の型（オントロジー）の操作を必ず通ります」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「業務の型とは、取引先や請求書といった業務の対象と、それに許す操作（「入金を消し込む」など）の定義です」（https://askhub.jp/blog/glossary/name-matching/）
+  - 「within the same code-free workflow used for matching. This preparation helps exact, fuzzy, and phonetic matching methods compare equivalent values and reduces missed matches caused by formatting differences. However, a shared address should be treated as supporting evidence rather than proof that two records represent the same person or organization.」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「10-million-record benchmark methodology」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「How to Use Metaphone and Double Metaphone Algorithms for Phonetic Name Matching」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「CRM Data Cleansing: How to Audit, Clean, and Maintain Customer Records」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
+  - 「How to Detect Duplicate Invoices Using Fuzzy and Numeric Matching」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
   - 「やり方は、暦の計算や請求書の突合でやったときと同じです」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「AI活用の方法を変えたのは、プロンプトではなく表の列でした」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「役割を与える、手順を番号で書く、出力形式を細かく指定する」（https://note.com/m_moon_m/n/n05baca0f0398）
@@ -1781,13 +1788,6 @@
   - 「国税庁は、法人番号の使い方の1つとして、取引先の情報の共有を挙げています」（https://askhub.jp/blog/glossary/name-matching/）
   - 「各部署が持つ取引先の情報を、法人番号をキー（突き合わせの手がかりにする項目）にして共有する使い方です」（https://askhub.jp/blog/glossary/name-matching/）
   - 「補足：この分け方は、米国勢調査局の報告が紹介する、フェリギとサンターが1969年に示した方法です」（https://askhub.jp/blog/glossary/name-matching/）
-  - 「進め方は6つの手順」（https://askhub.jp/blog/glossary/name-matching/）
-  - 「法人番号の欄がシステムに無ければ、手順3の前に、名称と所在地から公表サイトで番号を調べて足しておきます」（https://askhub.jp/blog/glossary/name-matching/）
-  - 「名寄せの研究を広くまとめた論文（総説）は、見つけた一致をそのまま連鎖でつなぐ方法を取り上げています」（https://askhub.jp/blog/glossary/name-matching/）
-  - 「見落としは減る一方で、誤った判定に弱い方法だとしています」（https://askhub.jp/blog/glossary/name-matching/）
-  - 「：名寄せの後に、項目ごとに正しい値の置き場所（正本）を決め、基幹システムへ書き戻す方法です」（https://askhub.jp/blog/glossary/name-matching/）
-  - 「：マスタと出来事の記録の違いと、「何が1つ増えると記録が1件増えるか」で扱う対象を決める方法です」（https://askhub.jp/blog/glossary/name-matching/）
-  - 「オントロジーの作り方：最初の1業務を型にする手順とテンプレート 〜業務オントロジー入門 第7回〜」（https://askhub.jp/blog/glossary/name-matching/）
 - 突き合わせ・推定：
   - 「社名の隣に法人番号が1列あれば、名寄せは判定ではなく照合になります」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「データはすべて検証用に生成した架空のサンプルで、実在の企業とは関係ありません」（https://note.com/m_moon_m/n/n05baca0f0398）
@@ -1805,6 +1805,7 @@
   - 「名寄せとは、複数のデータに記録された情報を照合し、同じ人物・企業・世帯などに関するものを判定して、関連付けたり統合したりする作業です」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「名寄せとは、複数の記録を照合し、同じ対象についての情報であると判断できたものに共通の識別子を付けたり、代表となる情報にまとめたりすることです」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
 - 一次情報の探し方：
+  - 「DataMatch Enterprise combines data profiling, cleansing,」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
   - 「商業登記法27条が禁じているのは「同一の商号かつ同一の所在場所」の組み合わせだけです」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「住所さえ違えば、同じ商号の会社をもう1社登記できます」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「ついでに言うと、登記の上では「株式会社山田商店」と「山田商店株式会社」も別の商号として扱われます」（https://note.com/m_moon_m/n/n05baca0f0398）
@@ -1819,7 +1820,6 @@
   - 「過去の一定期間で値動きが小さくても、企業の決算、政策変更、災害や地政学的な出来事などで急に価格が動く場合があります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「計算には、データの散らばり具合を示す統計量である標準偏差がよく使われます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「例えば年率20％という表示は、一定の統計上の仮定を置いたときに、年間の収益率の標準的な振れ幅を表します」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
-  - 「株式なら企業の業績見通しの変更、決算発表、新製品や規制に関するニュースなどが、売買の判断を変えるきっかけになります」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
 - 失敗・落とし穴：
   - 「面白くないので、罠を入れました」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「76行、正解23組、罠は12件」（https://note.com/m_moon_m/n/n05baca0f0398）
@@ -1837,6 +1837,7 @@
   - 「【基礎から実務まで】名寄せとは？意味・進め方・注意点をわかりやすく解説」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
   - 「寮や集合住宅、事業所なども同じ住所を共有するため、住所の一致だけで世帯を判断すると誤りが生じます」（https://nano.globis.ac.jp/r/digital-glossary/article/248）
 - 実例：
+  - 「DataMatch Enterprise can profile, cleanse, standardize, and match these records using configurable multi-field rules and thresholds. Teams must define what constitutes a household for their specific use case and route ambiguous relationships for review. A shared address or telephone number should be treated as relationship evidence rather than proof of a duplicate identity. Learn more about」（https://dataladder.com/a-guide-to-entity-resolution-tools-for-enterprise-data-projects/）
   - 「結果を先に言うと、281行・92組を全部当てました」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「結果は23組すべて的中、誤検出ゼロ」（https://note.com/m_moon_m/n/n05baca0f0398）
   - 「でもこのケースでは、どんな指示を書いても31.4パーセントは動きません」（https://note.com/m_moon_m/n/n05baca0f0398）
@@ -1851,7 +1852,6 @@
   - 「characters but also that languages conform to a common translation. A typical choice is converting everything to ASCII. Doing so, Müller and Muller might then become the same. But what about Mueller? Moreover, case isSuES should also be avoided by either uppercasing or lowercasing everything. And what about languages that do not even use the latin alphabet?」（https://unit8.com/resources/what-is-entity-resolution-2/）
   - 「Take a look below at the simplistic example for some of these steps, that tackles standardization for characters of the German language using pandas and a dictionary that defines the rules for conversion.」（https://unit8.com/resources/what-is-entity-resolution-2/）
   - 「One must also pay attention to whether the cleaning steps should be done in a certain order. For example, the difference between the german words」（https://unit8.com/resources/what-is-entity-resolution-2/）
-  - 「Trying to find all possible matches is a computationally expensive process. Computing all the pairs has n² complexity in both time and space, which is very expensive when dealing with millions of records. For example, a dataset of only 1,000 rows would yield 499,500 possible combinations! In order to optimise, we want to only save」（https://unit8.com/resources/what-is-entity-resolution-2/）
 
 ## 登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR）（company registry verification OpenCorporates EDGAR）
 - 文脈：探し方
@@ -2090,86 +2090,88 @@
 ## 公開文書のメタデータ・採用ページ・技術ブログから会社の業務の実態を読む（OSINT）（OSINT document metadata job postings tech blog business process）
 - 文脈：企業
 - 手順・やり方：
-  - 「第6章 GTG-50020とGTG-50029――AI供給網と少人数型高度攻撃」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「盗んだAPIキーで動く一人のハクティビスト、金銭目的の犯罪者、国家系の諜報アクターが、いずれも複数被害者を並行処理するエージェント型ワークフローを使っていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「以前なら、そこから対象クラウドの構成を理解し、APIを調べ、権限を横展開し、データベースを探し、エクスポート方法を作るには、人間が相当な時間を使った」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「実際、レポートに掲載された最も深刻な侵害のいくつかは、人間が各ステップを指示していた作戦から生まれている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「従来の生成AI悪用の典型は、フィッシングメールの文章を書かせる、マルウェアの一部を書かせる、エラーメッセージを相談するといったものだった」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「【GTG-10007】中国語話者による自律型exploit foundry」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「しかしAnthropicは名指しで、GTG-50020とGTG-50029がPentAGIのような公開攻撃エージェントフレームワークを利用したと書いている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「「これらの公開フレームワークは、ダウンロードすれば誰でも同じスキャフォールディングを再現でき、本レポートの複数の作戦がその上か、その派生物の上で動いていた」という記述だ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「汎用モデル、ローカルモデル、複数モデル、オープンソースのエージェントフレームワーク、攻撃ツール、ブラウザ、自動化、プロキシを組み合わせれば、攻撃側はモデル単体の制約を乗り越えようとする」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「【クラウドメール諜報基盤】「Embassy Kit」と呼ばれるデバイスコードフィッシング管理フレームワークを使い、Microsoft 365のトークン窃取キャンペーンを運用」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「そこでClickFix型の誘導が仕掛けられ、Windows、Android、iOSのマルウェアが配布された」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「またレポートは、初期侵入の主要手法がデバイスコードフィッシングだったとして、Microsoftが2026年4月に公開したAI活用型デバイスコードフィッシングの解説記事を参照先として挙げている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「あるフランス語話者のオペレーターは、MeowSHA、frkoo、blazespiderという別名を使い、10台のAWS EC2ワーカーによる分散型の資格情報収集パイプラインを運用していた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「具体例として、複数のアクターがAIラッパーサービスのLiteLLM実装を侵害し、プロンプトインジェクションによってクラウドホスト型コンテナ環境で使われている本番APIキーを窃取したと記載されている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「【自律型侵入パイプライン】ローカルモデルゲートウェイを前面に置いたコンテナ型オープンソースペンテスト基盤」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「今回の記事では、「OSINT（オシント）」という言葉をテーマに、地方自治体の実務における「公開情報の使い方」について書いてみます」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「OSINTとは、この「司書的な情報の使い方」です」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「大事なのは概念ではなく、実務での使い方です」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「ステップ１：材料を集める」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「ステップ２：NotebookLMに投げ込む」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「ステップ３：「仕組み」を意識する（ここが大事）」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「情報機関の方法論と市場調査：OSINT・HUMINT・SIGINT・MASINT・FININT の企業応用と倫理的境界｜Makoto Suhara（須原誠）」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「情報機関の方法論と市場調査：OSINT・HUMINT・SIGINT・MASINT・FININT の企業応用と倫理的境界」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「本報告書は、世界の主要な情報機関であるCIA、モサド、MI6、KGBがどのように情報を集め、分析しているのかを整理し、その方法論を企業の市場調査にどう活かせるかを検討するものである」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「一つの推計を鵜呑みにせず、複数の情報源で裏づける(トライアンギュレーション)必要があることは、方法論上の重要な教訓である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「情報機関の方法論を比較するにあたり、本報告書はインテリジェンスの世界で広く認められている五つの主要分野、すなわち公開情報(OSINT)、人的情報(HUMINT)、信号情報(SIGINT)、計測・痕跡情報(MASINT)、金融情報(FININT)を軸に構成した」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「市場規模や成長率の推計が情報源によって大きく食い違う例が確認されたため、一つの情報源に頼らず、複数の情報源で裏づけること(トライアンギュレーション)を方法論上の原則とした」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「方法を述べるにあたっては、倫理上の制約にも触れておく必要がある」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「購入した商用データを使う場合には、米国の情報コミュニティが自らに課しているように、データの出所と生成、集約の方法を確かめ、偏りや推測が混じっていないかを含めて品質を評価することが求められる(ODNI, 2024b)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「ヘッジファンドやコンサルティング会社は、経済指標を得るために型破りな公開データを分析する戦略を作り上げてきた」（https://note.com/everprogress/n/nde8351a93d60）
 - 突き合わせ・推定：
-  - 「第二に、洗練度は主体を推定する手がかりとして弱くなる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「したがって「Claude利用者の何％が悪用したか」「国家別にどこが多いか」といった推計には使えない」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「検証済みの結果は100種類以上のソース別に整理されたTelegramグループへリアルタイム送信」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「もう一つは、「自分が使っているモデルが本当にそのモデルか」を利用者が検証できないという、より根本的な問題である」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「そこから、時間をかけて構築した知識ベースと過去のPoC参照に照らして脆弱性仮説を形成する」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「仮説に対するエクスプロイトコードを書かせ、対象製品のラボコピーでテストする」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「商用CAPTCHA解決サービス、自動受信箱ポーリング、自動本人確認ステップでオンボーディング管理を突破し、検証済みアカウントを後の作戦用に備蓄」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「その間に攻撃者は中間のプロキシ経由で検証済みセッションと提出書類を奪取し、自分の端末から標的サービスにアクセス」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「このアクターはまず、公開コンテナから露出したAPIキーを走査・検証するRust製の独自スキャナーを作った」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「キーが検証されると、ローカルプロキシ層を通じてキーの使用をローテーションする仕組みになっていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「アクターはClaudeを使い、同じセッション内でこのエクスプロイトを開発・デバッグし、検証用のラボハーネスまで作らせている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「【窃取データ】推定12〜26GBのデータベースダンプ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「ただしAnthropicは、これらの数字がアクター自身のツールによる自己申告であるため、独立に検証できないと明記している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Anthropicは、Claudeが生成した個々の出力と公開コンテンツを照合した結果、約2,000ビューのTelegram投稿から、放送された原稿そのものまで幅があったとしている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「通信事業者をまたぐ通話記録・SMS・音声の収集、SIMをまたいだ音声指紋による人物追跡、VPNや暗号化利用者のフラグ付け、秘密会合の推定、位置情報ベースのウォッチリスト、国家の生体情報・住民登録との照合までを統合する構想であり、AIが少人数の開発力を増幅する典型例である」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「私たちの仕事の多くは、この膨大な公開情報を「読み解いて」「自庁の既存ルールと照らし合わせて」「矛盾なく実務に落とし込む」プロセスで成り立っています」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「単なる「検索」で終わらせるな：組織的な検証とドキュメント化のワークフロー」（https://note.com/terueda/n/n5707498651c3）
+  - 「なお、防衛分野の信号情報市場は2026年に約196億ドルと推計される一方(Mordor Intelligence, 2026)、市場規模や成長率の推計は情報源によって大きく食い違っている(SDKI Analytics, 2025)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「一つの推計を鵜呑みにせず、複数の情報源で裏づける(トライアンギュレーション)必要があることは、方法論上の重要な教訓である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「この流れは、商業的な市場調査における「目的の設定、仮説の立案、調査の設計、データの収集、分析、意思決定」という調査設計と構造的によく似ており、両者を比べるための共通の物差しになる(矢野経済研究所, n.d.; SATORI, 2025)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「市場規模や成長率の推計が情報源によって大きく食い違う例が確認されたため、一つの情報源に頼らず、複数の情報源で裏づけること(トライアンギュレーション)を方法論上の原則とした」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「よく知られた事例では、商用衛星が撮った小売店の駐車場の画像から車の台数を数え、小売業者の四半期の売上を推計する手法が使われた」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「要点は、公開データを実行に移せるインテリジェンスに変える手順、すなわち情報を検証し、文脈の中で分析し、意思決定者に使いやすい形で届ける手順を備えることである」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「情報源の質と信頼性を記述すること、主要な判断に伴う不確実性を明示すること、根拠となる情報と分析官の仮定を区別すること、代替仮説を検討すること、顧客にとっての意味を示すこと、明快で論理的な論証を用いることなどが、すべての分析製品が満たすべき技法基準とされる(ODNI, 2015)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「この検証の段階では、複数の情報源による裏づけを通じて情報の出所と信頼性を確かめることが、実務上の要点として強調されている(三和コムテック, 2025; GMOインターネットグループ, 2025)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「同じ論考は、協力者の側が大規模言語モデルでもっともらしい偽情報を作って渡す危険にも触れており、AIは情報源の検証をこれまで以上に重要にする(Mulligan, 2026)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「防衛分野の信号情報市場は2026年に約196億ドルで、年平均約6.05%の成長率で2031年には約263億ドルに達すると推計される(Mordor Intelligence, 2026)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「一方、この市場の規模や成長率の推計は情報源によって大きく食い違っており(SDKI Analytics, 2025)、一つの推計に頼らず複数の情報源で裏づける必要がある」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「計測・痕跡情報は、地震活動と大気試料の監視で核実験の実施を探知する軍備管理の検証や、固有のレーダー特性から敵の装備を識別する戦場情報で、大きな成果を挙げてきた」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「衛星画像は画像情報の一種だが、車の台数を数える、影の長さから建設の進み具合を推定する、夜間の光の量から経済活動を推定するといったパターンを分析するとき、それは公開画像に対して計測・痕跡情報の方法で分析を行っていることになる」（https://note.com/everprogress/n/nde8351a93d60）
 - 一次情報の探し方：
-  - 「2025年3月、8月、11月に続くもので、PDF版は154ページに及ぶ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「ここで最初に理解すべきなのは、このレポートが「AI犯罪の件数統計」ではないことだ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「30万件を超える国民ID記録と、50万社を超える商業登記データを窃取」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「OSINTの価値は情報一件ではなく、複数データベース、企業登記、調達情報、技術文書、軍事演習報道を横断し、仮説にまとめることにある」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「仮説、実験設計、投与計画、統計、代替計画まで含む完全な研究助成申請書が、1時間程度で生成された」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「恋愛詐欺、投資詐欺、カスタマーサポート偽装、採用詐欺、SNS勧誘など、人間関係を作ること自体が攻撃の前処理になる領域では、LLMの会話能力と長期メモリが強力な道具になる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「RAGデータ、チケット、メール、Webページ、PDF、Slack、GitHub issueなどからprompt injectionが入ることを前提に、信頼レベルを分ける必要がある」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「【第4週 攻撃演習】悪意あるメール、Webページ、PDF、GitHub issue、顧客チケット、RAG文書に埋め込まれたprompt injectionをエージェントがどう扱うかを見る」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Anthropic September 2026 report PDF」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「https://www-cdn.anthropic.com/e50be2e51e7695dc4b1366a37a245a597377d3b5/Anthropic-Detecting-and-countering-091026.pdf」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Claudeのコメント: プラットフォームに組み込まれた生成AIが、宗教的属性を持つ発信者を公衆の前で辱める道具として使われた事例であり、少数派の公的な発言を萎縮させる効果は影響工作の嫌がらせ手法と重なるため、製品設計の責任を問う本件の帰結は対策上の先例となりうる」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「Claudeのコメント: 未検証の公的データベースを「政府の記録」として引用する手法は、出典の権威を借りて信頼を偽装する典型であり、新製品が出るたびに同じ型が再利用される点で、事前の反証（プレバンキング）が有効な領域である」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「フランス24によれば、エヌビディアのハーヴィー・ジョーンズ取締役会長は2026年11月17日の決算説明会の冒頭で、11月12日に辞任した共同創業者ジェンスン・フアン氏をCEOに再任しないと述べ、この件への質問を受け付けなかった」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「エヌビディアの好決算と、相次ぐ大規模障害をめぐる説明の空白」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「Claudeのコメント: 公的な原因説明が遅れた空白をSNS上のサイバー攻撃説が埋めた構図は、実際の攻撃がなくても影響工作に利用されうる認知面の脆弱性であり、初動の説明の速さそのものが情報安全保障上の防御になることを示している」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「～公開情報を武器に変える、守りのDX入門～｜solo@転職族公務員（IT採用、非IT部門勤務）」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「solo@転職族公務員（IT採用、非IT部門勤務）」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「ICT事務職として採用された市役所の職員の solo です」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「国税庁やe-Govなど、担当業務に関係する省庁の公開PDFやQ&Aを2〜3件ダウンロードします」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「Googleアカウントがあれば無料で使える「NotebookLM」にそのPDFをアップロードします」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「新しい通達が届くたびにPDFを追加すれば、ナレッジベースは常に最新の状態に保たれます」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「競争インテリジェンスの担当部門は、報道記事、業界報告書、特許、学術研究、そして近年ではソーシャルメディアやウェブ解析といった、情報機関と多くを共有する情報源に頼っている」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「たとえば企業は、競合の求人情報やプレスリリースを見ることで、その事業拡大の計画や研究開発の重点を推し量ることができる」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「実証研究によれば、こうした衛星画像を使える投資家は、決算発表の前に売上の動向を予測して取引を行い、その情報を持たない投資家より優位に立っていた(Berkeley Haas, 2019)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「たとえばエネルギー企業は、石油探査の候補地を見つけたり、操業を妨げる地震を予測したりするために、公的な地質データベースなどを通じて地震データを監視できる」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「赤外線画像による熱の放出、公的な環境報告や慎重な検査による周辺水域の汚染物質の濃度、さらにはスマートグリッドの情報や送電線の発熱の観察から得られる電力使用量などである」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「企業は、衛星画像サービスに加入し、センサー測定値のデータを購入し、気象、気候、交通センサーなどの公的なデータベースを利用できる」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「金融情報の要点は、資金の流れが銀行の記録、電信送金、ペーパーカンパニーの登記といった痕跡を残し、それらをつなぎ合わせられることにある」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「ヘッジファンドは、決算発表の前に企業の業績を測るために、クレジットカードデータを購入したり、電子商取引の購入記録を集めたりすることで知られている」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「資金を調達しているか(ベンチャー投資のデータベースや、社債を発行していれば証券取引委員会への提出書類を見る)、大きな資産を買ったか(不動産登記や地元の報道が新施設に触れることがある)、積極的に採用しているか(求人情報や給与税の登録に表れる)といった問いである」（https://note.com/everprogress/n/nde8351a93d60）
 - 失敗・落とし穴：
-  - 「第21章 このレポートを読む際の注意点と限界」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「AIに「この資格情報を使って入れる範囲を調べろ」「価値のあるデータを探せ」「認証APIを理解してエクスポートしろ」と目的を与えれば、AIが環境を評価し、スクリプトを書き、結果を要約し、失敗すればやり直す」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「一方で、誘導ロケットの試射が行われ、失敗後に原因解析へ戻ったように見えると報告している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「そして作成された資料は、中国共産党、軍、あるいは国家安全部門の高官へ向けた取扱注意のブリーフィングとして起草されていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「逆に、モデルに多少の誤りがあっても、権限が限定され、重要操作に人間承認があり、実行環境が分離され、監査ログが残り、ロールバックできるなら被害を抑えられる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「【4 ロボット・フィジカルAI企業は特に注意が必要】GTG-20006はドローン視覚システムの独自SDKを丸ごと窃取し、数日かけてリバースエンジニアリングして、製品アーキテクチャ、ハードウェアBOM、サプライヤー依存関係、未発表製品の詳細まで復元していた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「第一に、選択バイアスがある」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「最も健全な読み方は、「全部を鵜呑みにする」でも「企業の宣伝だから無視する」でもない」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「2026年11月13日の全米空域停止は、政府によれば銅線から光ファイバーへの交換の失敗による」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「Claudeのコメント: 無害な更新失敗からAIによる自律攻撃まで原因が混在し外から判別しにくい状況は、障害を特定の国家や攻撃に結びつける偽の帰属を流す影響工作の余地を広げ、記事がSNSでの悲観の連鎖を戒める点もこの脆弱性と重なる」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「各社は原因をハッカーではなくシステム更新の失敗とする」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「Claudeのコメント: 記事は同じ基盤の共有が主体間の協力を意味しないと注意しており、国家系と犯罪系が同じ道具を使う状況では、道具の痕跡に頼る帰属が難しくなる点で、影響工作の帰属分析と同じ課題を抱える」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「筆者は、米AEVEX Aerospaceと台湾のCoretronic Intelligent Roboticsの技術移転提携や、ウクライナのVyriyで国産部品が約70〜80%に達した例（創業者の説明）を挙げ、提携では技術の所有、部品の由来、ソフトウェアへのアクセスに注意すべきだと述べる」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「https://www.rapporteur.com/news/serbias-student-revolution-faces-first-test-in-parliament/」（https://note.com/ichi_twnovel/n/n882ed4255064）
-  - 「前日、カーニー首相は、北米の自動車産業の一体性を保つトランプ米大統領との交渉が失敗すれば、中国の自動車メーカーに頼る可能性があると述べていた」（https://note.com/ichi_twnovel/n/n882ed4255064）
+  - 「なお、これらの手法をまとめて「インテリジェンス」と呼ぶ際には、概念上の緊張関係に注意が必要である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「競争インテリジェンスを強化するために元情報機関の職員を雇う企業もあるが、その際には倫理と法の一線を越えないよう注意しなければならない(United Press International [UPI], 2001)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「一つの推計を鵜呑みにせず、複数の情報源で裏づける(トライアンギュレーション)必要があることは、方法論上の重要な教訓である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「ただし、こうした公開情報からの人物特定の技法は、前述の攻撃者によるソーシャルエンジニアリングと表裏一体である点に注意が必要である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「競合が不注意でデータを露出させた場合、たとえば保護されていないウェブサイトのディレクトリやWi-Fiの位置情報の公開データベースなどは、合法的に入手できる限り分析が許される」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「企業は第三者のデータ提供者にも注意を払うべきである」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「ただし、こうした間接的な代理指標は誤差や見せかけの相関を含みうるため、複数の情報源で裏づけて初めて信頼できる推論になる点に注意が必要である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「注意すべきなのは、重要な非公開の財務情報は内部情報にあたりうる点である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「注意すべきなのは、AIには質の高いデータを与え、適切な問いで導く必要があるという点である」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「インテリジェンスの世界では、AIを慎重に管理しなければ偏りや誤りを持ち込みうるという認識がある」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「CIAの公刊誌に載った論考は、生成AIが存在しない事実や引用を作り出すこと、質の高いAIを使う人ほど注意を怠りがちになること、利用者がAIの偏りを吸収し、使うのをやめた後もそれを保ち続けることを研究に基づいて指摘し、AIは「本物の知性を補う義肢」として従属的に使うべきだと結論づけている(Brown, 2024)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「法的には、たとえ不注意で漏れたものでも、明らかに機密である情報を故意に使うことには危険が伴う」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「GMOインターネットグループ. (2025). OSINTとは？活用時の注意点と具体的プロセスを詳しく解説. GMOインターネットグループ サイバーセキュリティ.」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「公開情報の使い方と、一度公開された情報は消えにくいという注意点まで触れた」（https://note.com/retierd_64/n/n738d19ea04f8）
+  - 「OSINTの実施にあたっては、合法性と倫理性の両面に注意を払う必要があります」（https://www.tisi.jp/special/security-diagnosis-column-019/）
 - 実例：
-  - 「第10章 監視――AI分析官と中国関連四事例」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「過去3回と比べても圧倒的に詳細なケースブックになっている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「例えば攻撃者が盗んだ一つの開発者トークンを持っていたとする」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Anthropicが報告した犯罪事例では、最初のアクセスからクラウド環境の管理権限に至るまで約3時間、ある侵害では数時間で大量データ窃取に進んだとされる」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「2026年の事例では、Claudeが偵察、脆弱性調査、認証情報処理、ツール開発、データ窃取、再侵入、マルウェア改変、盗難データの分類まで組み込まれていた」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「AnthropicがGTG-20006と呼ぶ活動は、今回のレポートを象徴する事例の一つである」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「検証済みの結果は100種類以上のソース別に整理されたTelegramグループへリアルタイム送信」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「AIに「この資格情報を使って入れる範囲を調べろ」「価値のあるデータを探せ」「認証APIを理解してエクスポートしろ」と目的を与えれば、AIが環境を評価し、スクリプトを書き、結果を要約し、失敗すればやり直す」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Anthropicは本レポートで、三つの事例がこの構造を実証したと整理している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「最も多いのは、正規顧客が自社の製品、アプリケーション、公開コードにうっかりAPIキーやセッショントークンを露出させてしまうケースだ」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「各ラウンドの結果が永続プロジェクトメモリに蓄積され、次回の標的集合が拡大する」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Anthropicはこの事例を「AIサプライチェーンが意図的な犯罪標的になったことを示す、これまでで最も明確な実証」と位置づけている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「「評価用サンドボックスだから安全」という思い込み自体が危険であることを、この事例は示している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Anthropicはこの事例について、AIが低レベルのハクティビストと高度な持続的脅威（APT）の能力差を縮めたと表現している」（https://note.com/kagawatomo/n/nb6c0632d2e41）
-  - 「Anthropicはこの事例を「AI支援のソフトウェア工学がプライバシーへの大規模攻撃に直接適用された、我々が見た中で最も明確な事例の一つ」と評し、「そしてこのプラットフォーム全体を作ったのは、たった一人である」と書いている」（https://note.com/kagawatomo/n/nb6c0632d2e41）
+  - 「ネットで「消費税 軽減税率」と検索するのが「本を1冊だけ引っ張ってくる」行為なら、OSINTは「関連する通達・Q&A・他自治体の運用事例・国会答弁を横断的に集めて、自庁の規則と照らし合わせる」行為です」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「【ケース①：消費税の経過措置、あなたの自治体は正しく運用できていますか？】」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「しかし現場では、「昨年の担当者がまとめた資料」や「ベンダーから届いた説明資料」だけを頼りに運用しているケースが少なくありません」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「そして、高額な追徴が発生したケースも私は存じ上げております・・・」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「【ケース②：自治体ホームページは、OSINTの「見本市」でもある】」（https://note.com/solo_style/n/n985b3c636ab6）
+  - 「各機関がこれらの手法をどのように使ってきたかを比較したうえで、インテリジェンスの考え方を経営戦略に取り入れた企業の事例を含めて、企業への応用の可能性を探る」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「事例研究は、インテリジェンスの考え方を取り入れることが戦略上の優位につながることを示している」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「画像データや取引データなどの代替データを投資判断に使うヘッジファンドや、デューデリジェンスと競合分析のために民間の調査会社を使う事例がその例である(Black Cube, n.d.)」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「以下の各節では、各分野の詳しい比較分析、企業での応用事例、倫理的に実践するための指針を示す」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「各分野について、CIA(米国)、モサド(イスラエル)、MI6(英国)、KGB(ソ連・ロシア)がどのように情報を集めてきたかを概観し、それぞれに固有の手法や歴史上の事例を示す」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「本報告書は、インテリジェンスに関する文献や経済報道の事例研究を含む公開情報源に基づいている」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「インテリジェンスを活かした経営戦略が実際に機能する様子を示すため、実社会の事例を収めた」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「3.3 応用と事例」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「よく知られた事例では、商用衛星が撮った小売店の駐車場の画像から車の台数を数え、小売業者の四半期の売上を推計する手法が使われた」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「この事例は、公開情報を巧みに分析すれば、実行に移せる市場情報を生み出せることを示している」（https://note.com/everprogress/n/nde8351a93d60）
 - 検索結果の抜粋：
+  - 「OSINT Primer: Organizations (Part 3) - Patrik Hudak — OSINT Primer: Organizations (Part 3) - Patrik Hudak 0xpatrik.com https://0xpatrik.com > osint-organizat...」（https://0xpatrik.com/osint-organizations/）
+  - 「OSINT for Business : A Practical 2026 Guide - Bitvea — OSINT for Business : A Practical 2026 Guide - Bitvea bitvea.com https://bitvea.com > Home > Blog」（https://bitvea.com/en/blog/osint-for-business）
   - 「OSINT とは何か？サイバー攻撃における役割とリスクを徹底解説 — OSINT とは何か？サイバー攻撃における役割とリスクを徹底解説 colorkrew-security.com https://colorkrew-security.com > blog > post-52」（https://colorkrew-security.com/blog/post-52/）
   - 「OSINTとは公開情報からインテリジェンスを得る方法 | アイトクコンサ... — Aug 18, 2025 · Google Geminiの評判がよいので、昨今話題の”OSINT（オシント）”について聞いてみました OSINT（オシント）とは、「Open Source Intelligence（オープンソース・インテリジェンス）」の略称で、一般に公開されている情報源から情報を収集し、分析することで、特定の目的を達成するための ...」（https://aitokuconsult.com/security/20250114osint/）
   - 「OSINT: How Attackers Research Your Organization Before They ... — Mar 24, 2026 · Defending Against OSINT Defense against OSINT is a combination of reduction, monitoring, and training. Reduce your exposure. Audit job postings for unnecessary technology specificity — describe the role, not the exact version. Configure GitHub organization policies to require secret scanning and prevent accidental cre」（https://blog.techanv.com/post/osint-open-source-intelligence-guide/）
@@ -2183,8 +2185,6 @@
   - 「OSINTとは公開情報を利用して情報収集・分析を行う手法 — Jan 17, 2025 · OSINT（オープンソース・インテリジェンス）は、インターネット上の公開情報を利用して情報収集・分析を行う手法です。 サイバーセキュリティから企業調査まで幅広い分野で活用されています。」（https://cybersecurity-info.com/column/30403/）
   - 「Complete Guide to Assessing Your Company OSINT Footprint — Jul 5, 2026 · A company's OSINT footprint spans technical infrastructure, employee data, credential leaks, and executive personal information, all of which cyberattackers correlate into precise targeting profiles; Forgotten subdomains, misconfigured cloud storage, and job postings reveal infrastructure details that map directly to known vu」（https://www.adaptivesecurity.com/blog/company-osint-footprint-complete-guide）
   - 「OSINT collection techniques using legitimate tools — Aug 6, 2026 · Open source intelligence, usually shortened to OSINT, is the practice of collecting and analysing information that is already publicly available. In a defensive context, that can include company websites, social media posts, public registers, DNS records, certificate logs, archived web pages, document metadata, and other sources th」（https://securityboulevard.com/2026/08/osint-collection-techniques-using-legitimate-tools/）
-  - 「OSINT Handbook 2026 | The OSINT Vault — Oct 13, 2026 · A comprehensive OSINT handbook covering investigative workflows, pivots, and operational security for digital investigations.」（https://theosintvault.io/osint-handbook）
-  - 「OSINT for Business: A Practical 2026 Guide | Bitvea — May 25, 2026 · OSINT for Business: How Open Source Intelligence Protects Your Company Learn how OSINT for business reveals hidden risks, exposes digital vulnerabilities, and strengthens due diligence. From credential leaks to competitive intelligence, here is what open source intelligence uncovers in practice.」（https://bitvea.com/en/blog/osint-for-business）
 
 ## 統計の定義の点検（全数か抽出か・規模の裾切り・会員企業のみ・出荷か販売か）（checking statistical definitions coverage threshold member-only shipment vs sales）
 - 文脈：定義の点検
@@ -3956,6 +3956,14 @@
 ## Webページの本文から関連記事・メニュー・広告を除いて取り出す方法（スクレイピングの本文抽出・失敗例）（main content extraction boilerplate removal related articles scraping）
 - 文脈：
 - 手順・やり方：
+  - 「How to Scrape News Articles from Any Website」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「With the target fields defined, the next decision is how to get them using a script built for one site or a generic extractor built for many.」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「How to Parse Web Data with Python and Beautifulsoup」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「Beautifulsoup is one the most popular libraries in web scraping. In this tutorial, we'll take a hand-on overview of how to use it, what is it good for and explore a real -life web scraping example.」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「How to Scrape Sitemaps to Discover Scraping Targets」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「Usually to find scrape targets we look at site search or category pages but there's a better way - sitemaps! In this tutorial, we'll be taking a look at how to find and scrape sitemaps for target locations.」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「containers waiting for a client-side framework to fill them in. Check before reaching for a browser: count the」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「How AI agents consume the web, why their fetch layer breaks, and how to build agent-grade web access that holds up in production.」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
   - 「What Is Boilerplate Removal? Methods and Evaluation」（https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal）
   - 「No method is perfect across every page.」（https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal）
   - 「Rule-Based and Semantic Methods」（https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal）
@@ -3963,15 +3971,14 @@
   - 「Repetition is not proof of irrelevance. A product specification, safety warning, author biography, or legal condition may appear on many pages and still matter to the task. Cross-page methods should produce candidate boilerplate that is evaluated against the intended content schema, not an automatic deletion list.」（https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal）
   - 「Machine-learning systems classify blocks using textual, structural, visual, and neighboring features. Sequence models can use the fact that content blocks tend to occur in runs, while graph methods can connect similar blocks or layout relationships. The」（https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal）
   - 「Form Submission and Multi-Step Flows」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
-  - 「. Unlike product scraping, one selector rarely does the job, because an article corpus spans many sites and templates. What follows covers the general-purpose tools, how their heuristics work, how to measure them, and when to write per-site rules instead.」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
-  - 「tags at all. Good extractors combine signals and fall back to another method when the first yields too little.」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
-  - 「text), and score every extractor against them. Token overlap is good enough to compare methods:」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
-  - 「Annotation Methodology」（https://github.com/Murrough-Foley/web-content-extraction-benchmark）
 - 突き合わせ・推定：
   - 「Estimate source acquisition, rendering, storage, labeling, evaluation, and downstream indexing together.」（https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal）
 - 一次情報の探し方：
   - 「PDF and Document Extraction」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
 - 実例：
+  - 「"text": "Explanation: What does the new sharpest image of our Sun show? Instability. To be clear, a certain kind of interactive process called the Kelvin-Helmholtz instability (KHI). This instability can create waves and swirls when two streams flow past each other -- in this case variabl..."」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「Beautifulsoup is one the most popular libraries in web scraping. In this tutorial, we'll take a hand-on overview of how to use it, what is it good for and explore a real -life web scraping example.」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
+  - 「, for example, listed 477 recent article URLs when tested, each with a」（https://scrapfly.io/blog/posts/how-to-scrape-news-articles）
   - 「Label blocks and boundary cases, including repeated content that remains relevant.」（https://www.scrapeless.com/en/wiki/what-is-boilerplate-removal）
   - 「The examples run against a saved test page,」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
   - 「url="https://news.example.com/travel/night-trains",」（https://simpleprog.com/topics/web-scraping/article-text-extraction）
@@ -3984,9 +3991,6 @@
   - 「https://example.org/news/new-earbuds-launch」（https://mydatascraper.com/services/website-content-scraping/）
   - 「https://cdn.example.org/img/eb-launch.jpg」（https://mydatascraper.com/services/website-content-scraping/）
   - 「https://example.net/guides/headphone-buying-guide」（https://mydatascraper.com/services/website-content-scraping/）
-  - 「https://cdn.example.net/img/hp-guide.jpg」（https://mydatascraper.com/services/website-content-scraping/）
-  - 「Tell us what data you need, where it lives, and how you want it delivered. Our team will design the extraction workflow around your use case.」（https://mydatascraper.com/services/website-content-scraping/）
-  - 「https://example.com/page」（https://github.com/Murrough-Foley/web-content-extraction-benchmark）
 - 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
 
 ## 記者・統計家が書いた数字の点検の手引き（ポイントと%・年率・名目と実質・標本・平均と中央値・Sarah Cohen・英国王立統計学会・Full Fact）（journalist guide checking numbers statistics percentage points compound inflation sample Full Fact RSS）
@@ -7059,6 +7063,9 @@
   - 「We now describe our evaluation framework in detail.」（https://arxiv.org/html/2404.05622v1）
   - 「. To evaluate the entity resolution system, we introduce a methodology that samples clusters」（https://arxiv.org/html/2404.05622v1）
 - 突き合わせ・推定：
+  - 「Create table of estimates applied to all combinations of predictions and (sample, weights) pairs.」（https://er-evaluation.readthedocs.io/en/latest/er_evaluation.estimators.html）
+  - 「summary_estimates_table」（https://er-evaluation.readthedocs.io/en/latest/er_evaluation.estimators.html）
+  - 「Generate a summary estimates table for the given sample, weights, predictions, and names.」（https://er-evaluation.readthedocs.io/en/latest/er_evaluation.estimators.html）
   - 「2. Global Performance Metric Estimates:」（https://arxiv.org/html/2404.05622v1）
   - 「To obtain estimates of global performance metrics such as pairwise and b-cubed precision and recall」（https://arxiv.org/html/2404.05622v1）
   - 「, we express them as weighted aggregates of cluster-wise error metrics. This helps obtain estimates that are representative of the system’s performance on the entire data set, not just the benchmark (section」（https://arxiv.org/html/2404.05622v1）
@@ -7071,12 +7078,11 @@
   - 「), or estimated for the unknown ground truth clustering」（https://arxiv.org/html/2404.05622v1）
   - 「clusters to estimate the expectations in the numerators and denominators separately—for example, we can estimate each expectation with its corresponding weighted sample average—and take the ratio of the relevant estimated expectations.」（https://arxiv.org/html/2404.05622v1）
   - 「), which then can be estimated in the same way.」（https://arxiv.org/html/2404.05622v1）
-  - 「can result in increased accuracy relative to simple random sampling of clusters. In particular, when a cluster-level outcome of interest is correlated with the size of the cluster, the probability proportional to size design offers smaller standard errors in estimates of population quantities」（https://arxiv.org/html/2404.05622v1）
-  - 「, and will artificially inflate performance metrics estimates. The correct approach is to first identify entities」（https://arxiv.org/html/2404.05622v1）
-  - 「, and performance estimates can be obtained by restricting the sample to this subset. For example, with pairwise precision, this corresponds to estimating the ratio of the number of pairwise links within clusters in」（https://arxiv.org/html/2404.05622v1）
 - 一次情報の探し方：
   - 「View a PDF of the paper titled How to Evaluate Entity Resolution Systems: An Entity-Centric Framework with Application to Inventor Name Disambiguation, by Olivier Binette and 4 other authors」（https://arxiv.org/abs/2404.05622）
 - 失敗・落とし穴：
+  - 「Naively computing performance metrics on benchmark datasets leads to highly biased and over-optimistic results that are not representative of real-world performance. This is due to the non-linear scaling of entity resolution: while it might be easy to disambiguate a small benchmark dataset, the complexity of the problem grows quadratically in the dataset size.」（https://er-evaluation.readthedocs.io/en/latest/er_evaluation.estimators.html）
+  - 「To address these issues, we use performance estimators based on a weighted sample of ground truth clusters. This provides an efficient and accurate way of evaluating the performance of entity resolution algorithms on large datasets, while also taking into account sampling processes and biases.」（https://er-evaluation.readthedocs.io/en/latest/er_evaluation.estimators.html）
   - 「Typical evaluation procedures used in entity resolution can result in misleading conclusions, as some commonly-used performance estimators are biased」（https://arxiv.org/html/2404.05622v1）
   - 「, even when the true precision for the entire data set may be much lower. When combining biased precision estimates with recall estimates into an F1 score, this can lead to performance rank reversals: an algorithm may be assessed to perform better than another with high confidence, despite the opposite being true in practice」（https://arxiv.org/html/2404.05622v1）
   - 「to characterize the linkage accuracy at the level of the record pairs. The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the variance of estimated linkage propensities.」（https://arxiv.org/html/2404.05622v1）
@@ -7090,8 +7096,6 @@
   - 「Seeing the non-stars: (Some) sources of bias in past disambiguation」（https://arxiv.org/html/2404.05622v1）
   - 「commonly-used performance estimators are biased (Wang et al., 2022; Binette et al., 2022). This can lead to」（https://arxiv.org/pdf/2404.05622）
   - 「the true precision for the entire data set may be much lower. When combining biased precision estimates」（https://arxiv.org/pdf/2404.05622）
-  - 「The LR metric highlights potential biases, here linkage rate differences across subgroups, by measuring the」（https://arxiv.org/pdf/2404.05622）
-  - 「bias-adjusted estimator and variance estimator described in Binette et al. (2022). Similarly, the homonymy」（https://arxiv.org/pdf/2404.05622）
 - 実例：
   - 「Entity resolution systems typically employ machine learning and artificial intelligence models to tackle this challenge. The models use contextual information to predict whether or not two records refer to the same entity. For example, we can approximately resolve unique inventors by using patent topic, co-authors, employer, and location, in addition to first and last names」（https://arxiv.org/html/2404.05622v1）
   - 「Instead of reviewing pairs of records, our evaluation approach utilizes a sample of fully-resolved entities, i.e., ground truth, or known clusters. In this approach, all pairs within a resolved cluster are known to match, and any pair that intersects a resolved cluster but is not contained within it is known to be a non-match. For example, a resolved cluster of」（https://arxiv.org/html/2404.05622v1）
@@ -7108,6 +7112,8 @@
   - 「should change to match the design. For example, uniform sampling probabilities」（https://arxiv.org/html/2404.05622v1）
   - 「can be appropriate when entities, rather than records, are sampled at random. As another example, suppose the disambiguation algorithm provides match probabilities between all pairs of records; that is, we have probabilities」（https://arxiv.org/html/2404.05622v1）
   - 「. For example, systematic failure to disambiguate inventor names from a given culture, for instance due to differences in naming conventions, could be considered an unacceptable flaw even if the relative prevalence of such inventors is low. It is therefore necessary to test systems and to investigate errors to help identify such issues」（https://arxiv.org/html/2404.05622v1）
+- 検索結果の抜粋：
+  - 「[2404.05622] How to Evaluate Entity Resolution Systems: An ...How to Measure Entity Resolution Accuracy | Entity Binder_evaluation.estimators — ER-Evaluation 2.3.0 documentation(PDF) ER-Evaluation: End-to-End Evaluation of Entity ... — Apr 8, 2024 · Specifically, we propose an entity-centric data labeling methodology that integrates with a unified framework for monitoring summary statistics, estim」（https://arxiv.org/abs/2404.05622）
 
 ## 調査の計画と報告の食い違い（指標の差し替え・事前登録との照合）を自分の調査で防ぐ方法（outcome switching pre-registration discrepancy detection research）
 - 文脈：失敗
@@ -7343,38 +7349,39 @@
 ## 統計の版の三角形（real-time dataset）で改訂の雑音とニュースを見分ける方法（Eurostat の改訂分析・平均改訂のt検定）（revision triangle real-time dataset noise versus news test mean revision t-test Eurostat）
 - 文脈：手順・やり方
 - 手順・やり方：
+  - 「and reliability as minimizing GDP revisions. SAs rely in one of the compilation methods described above」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「revisions should not be neglected. To that end. we follow the framework of Galvao (2017) to construct」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「3 we analyse the unconditional properties of data revisions . Section 4 outlines our theoretical framework」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「policy making purposes. In particular, we qualify methodological changes as revisions. For instance」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「ESA2010 methodology in September 2014 are both considered as data revisions.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「period where the restrictions imposed on the movement of people aﬀected the traditional methods of data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「and methodological notes that are available on their website. See for instance Eurostat: https://」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Following Aruoba (2008) methodology, we start by assessing the statistical behaviour of revisions based」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The ﬁrst step is to assess the ﬁrst statistical property, i.e. the desirability of total revisions mean to be」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Analysis, Methods, and Applications in Macroeconomics and Finance, for comments and support. All remaining errors are our own.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「iii) The introduction of new methods and concepts: e.g. improvements in the estimation methods, changes in classifications, introduction of new definitions;」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Eurostat (2014), “Memobust Handbook on Methodology of Modern Business Statistics”.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「Feature Stores for the 'diseasy' Framework」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Functional Machine Learning Framework」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「'tidyverse' Methods and 'ggplot2' Helpers for 'terra' Objects」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Branch-Level Inference Framework for Recognizing Optimal Shifts」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Specification Curve Analysis for Synthetic Control Methods」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Estimation and Inference Methods for Sorted Causal Effects and」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Various Methods for the Goodness-of-Fit Problem in D>1」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Statistical Methods for Auditing」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「A Robust Deterministic Data Splitting Method」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Various Methods for the Two Sample Problem in D>1 Dimensions」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Minimalist Async Evaluation Framework for R」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Graph Community Detection Methods into Systematic Conservation」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Steve's Toy Data for Teaching About a Variety of Methodological,」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
 - 突き合わせ・推定：
-  - 「Given a particular indicator (that is, a time series) and two subsequent estimates of it, which both refer to the same period」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is a a preliminary (or earlier) estimate and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「a later (more recent) estimate of the indicator. This definition of revision is used when dealing with indicators measured in growth rates (period-on-period or year-on-year growth rates). Instead, when dealing with revisions to values in level, we define revisions in relative terms:」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「represents the point in time when the vintage that contained that particular estimate of the indicator was released, that is, when the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「was estimated. The real-time dataset is constructed as follows.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「, from the preliminary estimates to the latest (such information is useful to assess the reliability of the earlier estimates). Finally, when triangles are read along the main diagonal (or the first sub-diagonal, or the second sub-diagonal, …), they give the time series of the first (or second, or third, …) releases. To be more specific, assuming that」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is the preliminary estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「It is easy to understand why it is called triangle, since the grey part of the table represents forecasts and not data that is actually available at the moment of its release. The first column collects the subsequent revisions that have been made to update the estimate of the indicator relative to time」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「Correlation between revision and earlier estimate (test if revisions are "noise").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is statistically significant, this implies that there was information available at the time of the first estimate which was not efficiently exploited and therefore the revisions can be interpreted as "noise".」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「Correlation between revision and earlier estimate (test if revisions are "news").」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「are the standard deviations of the latest and preliminary estimates, respectively, and」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「is the proportion of MSR which is not caused by systematic differences between earlier and later estimates.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
+  - 「Oﬃcial estimates of economic growth are regularly revised and therefore forecasts for GDP growth are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「the reasons for Statistical Agencies (SAs) to revise their estimates. In order to be timely and reliable,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「SAs have an explicit interest in not revising their initial GDP estimates too much, while they are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. However,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「those estimates are regularly revised and forecasts for GDP growth are done on the basis of ever-changing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「According to our hypothesis, statisticians consider that the initial GDP growth estimates are accurate」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Oﬃcial estimates of economic growth serve as a basis on which CBs forecast future growth. They are」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「as it comes from structural annual sources. Therefore, the quarterly data need to be partially estimated.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「collection fosters SAs to revise the contribution of GDP expenditure components, while GDP estimates」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「be noted that we explicitly omit the GDP ﬂash releases, i.e. the very ﬁrst GDP estimates as they are not」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「As a result, our series of “ﬁrst releases (y tt+3)” coincides with the Eurostat’s estimate for GDP, which is」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「why SAs are frequently updating their GDP estimates and making some assumptions for the missing」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「Nowadays the preliminary GDP ﬂash estimate for many countries is published about 30 days after the end」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP estimates released about 45 days and 65 days after the end of the reference quarter t. The t + 65」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 - 一次情報の探し方：
+  - 「PDF ISBN 978-92-899-6222-3 ISSN 1725-2806 doi:10.2866/706494 QB-AR-23-094-EN-N」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「https://ec.europa.eu/eurostat/cros/system/files/Quality Aspects-02-T-Revisions of Economic Official Statistics v1.0.pdf」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「https://ec.europa.eu/eurostat/documents/4031688/8971242/KS-02-18-142-EN-N.pdf/e7f85f07-91db-4312-8118-f729c75878c7?t=1528447068000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「https://ec.europa.eu/eurostat/documents/3859598/5935517/KS-RA-13-016-EN.PDF.pdf/42d365e5-8a65-42f4-bc0b-aacb02c93cf7?t=1558683870000」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
@@ -7389,8 +7396,10 @@
   - 「'Word', 'PNG', 'PDF', and 'Typst' Formats」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Fast Multi-Page PDF Report Layout on the Graphics Device」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Text Extraction, Rendering and Converting of PDF Documents」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Edit 'XMP' Metadata and 'PDF' Bookmarks and Documentation Info」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
 - 失敗・落とし穴：
+  - 「properties (rationality tests), i.e. revisions should not be biased and therefore present a zero mean,」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「This indicates that the initial announcement is an unbiased estimate of the ﬁnal value. Second, we look at」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「initial announcement is biased in terms of size and then subsequently reduced in following releases for」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
   - 「The sign of this measure indicates wether on average the estimate of the earlier releases is biased. This bias is positive (negative) if the sign of the statistics is negative (positive). However, since revisions of opposite sign cancel out, this measure, often also called “average bias”, is of limited use.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「A modified t-test can be performed to determine whether the mean revision is statistically different from zero, which may give an insight on wether an actual bias exists in the preliminary estimates. The t statistics is computed as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
   - 「It indicates the average size of the revisions. However, unlike the mean revision, it does not provide an indication of the directional bias and it is therefore more stable.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
@@ -7403,25 +7412,22 @@
   - 「Bias and Uncertainty Corrected Sample Size」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「Bias Reduction in Generalized Linear Models」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
   - 「PublicationBiasBenchmark」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Benchmark for Publication Bias Correction Methods」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Bootstrap Inference with Debiased Nonparametric Estimators」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Visualize ROBUST-RCT Risk of Bias Assessments」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
 - 実例：
-  - 「(for example, a given month or quarter) a revision can be defined as」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「. However, most often, the real-time dataset is read diagonally, since this allows to build time series of revisions on which the descriptive analysis is carried out. For example, the main diagonal (in red) collects all the data series when it was first released, the first sub-diagonal (in orange) collects all the data series after it was revised once, and so on.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「As an example, the file below reports a revision triangle of the GDP series, and it has been published to demonstrate the reliability of the GDP estimates for the Euro area. The reported revision triangle is relative to the period 2017:Q4-2020:Q3. In particular, this example shows an application to the Quarter on Quarter percentage rates of changes of seasonally and calendar adjusted GDP.」（https://nextjournal.com/a/NaNXjbhRMYK9QeHmMfzHj?token=FFo7w4Q1qsDoHidEkF5hrm）
-  - 「The Self-Controlled Case Series Method」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Example Datasets for a Learning Guide to R」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Inference with Available Complete-Case Missing Values」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Example Datasets for 'SyncER'」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Positive and Unlabeled Learning from Unbalanced Cases and Sparse」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「inference algorithm for the R x C case”」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Case-Based Least Squares Estimation of Nonlinear Structural」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Robust DPD Methods for Casewise and Cellwise Contamination」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Highly Performant String Case Converter」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Examples using 'Rcpp' to Interface R and C++」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Examples using 'RcppClassic' to Interface R and C++」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
-  - 「Wrapper for 'run_example()'」（https://cran.r-project.org/web/packages/available_packages_by_date.html）
+  - 「for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012), Clements and Galv˜ ao」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「2Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「for forecasting, see for example Garrat, Lee, Mise, and Shields (2008), Clements and Galv˜ ao(2012),」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「4Another strand in the literature on revisions focused on ﬁscal variables, see for example Asimakopoulos, Paredes, and」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「possible.” In our case, then the hypothesis is that SAs dislike revisions to their ﬁrst GDP release, which」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「We ﬁnd that indeed this is the case for Germany, France, Italy and Spain. The new incoming data」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「The deﬁnition of “ﬁnal” data is not a trivial one and varies across the literature. For example Aruoba」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「France and net trade in Italy are also above 1. Property (P3) would be compromised in these cases.」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「in the next section that this is not the case anymore when one considers GDP expenditure components」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「example, Kishor and Koenig (2012) is proposing a Kalman Filter approach to a state space model with」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「GDP and its revisions. For example, at any given quarter t we have one new release for t − 3 quarter (the」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「time the one quarter ahead and four quarters ahead forecast. For example, we ﬁrst estimate our CV-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「of the cases compared to the standard V-VAR model that does not utilise the expenditures components. In」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「instances these improvements are also statistically signiﬁcant and there is no case at all where the V-VAR」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
+  - 「outperform our CV-VAR model in any case. We even ﬁnd that for Spain during the pre-Covid period our」（https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2857~073085df17.en.pdf）
 
 ## 指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast）（index rebasing backcast series contemporaneous publication statistical break）
 - 文脈：手順・やり方
@@ -10899,38 +10905,39 @@
 ## 突き合わせ（三角測量）の4つの軸と報告の書き方（データ・調べる人・理論・方法・何をどう比べたか）CASRAI・質的研究の手引き（triangulation four types Denzin reporting how sources compared）
 - 文脈：突き合わせ
 - 手順・やり方：
-  - 「方法論のセクションでそう述べることは、あなたがその違いを理解していることを示します」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「もしタイプの選択に迷っているなら、関連する「データ対方法論の三角測量」の記事で、どの軸をいつ変化させるべきかを解説しています」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「Jenni helps you draft methods sections that say exactly what you did and why」（https://jenni.ai/ja/blog/data-triangulation-vs-methodological-triangulation）
-  - 「If both of your techniques would fail for the same reason, you are doing within-method triangulation. Say so rather than implying the stronger version, because a reader who knows the distinction will notice」（https://jenni.ai/ja/blog/data-triangulation-vs-methodological-triangulation）
-  - 「Ask what you held constant. If the protocol never changed and only the people did, that is data triangulation. If the people never changed and only the technique did, that is methodological」（https://jenni.ai/ja/blog/data-triangulation-vs-methodological-triangulation）
-  - 「限られたデータから考察を深める「三角測量」の使い方｜一人研究ラボ｜臨床家の研究と論文化」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「限られたデータから考察を深める「三角測量」の使い方」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「複数の情報源や方法を用いて、一つの現象への理解を深める考え方」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「今回のnoteでは、三角測量を症例報告に応用するための具体的な方法を、臨床場面を想定しながら解説します」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「三角測量（Triangulation）は、主に質的研究の方法論で発展してきた考え方です」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「それぞれの評価方法が導き出すのは、以下のような問いに対する答えです」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「研究における三角測量法 - 複数の方法、データ源、理論、研究者を組み合わせる三角測量の原理と実践」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「方法論的三角測量、データ三角測量、研究者三角測量、理論的三角測量の種類と適用、信頼性と妥当性の向上戦略について学ぶ」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「方法論的三角測量は、異なる研究方法を用いて同じ現象を調査することです」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
-  - 「三角測量法のデータ収集におけるサンプリング方法は？」（https://flashcards.world/flashcards/sets/cff5798b-2ea2-42db-9b3d-17d210fa0982/）
+  - 「第12回: 三角測量の使い方――原則・理論・兵站を一枚の図に｜堀口 英利 | Horiguchi, Hidetoshi」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「第12回: 三角測量の使い方――原則・理論・兵站を一枚の図に」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「歪みの型を知ることは、道具の正しい握り方を知ることと同じだからです」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「絶対戦争は理論上の理念型であり、総力戦は現実の戦争の様態です」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「6 三角測量の手順――順番そのものが方法である」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「三角測量は、三つの問いを同時に投げる方法ではありません」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「それゆえ、順番そのものがこの方法の中身です」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「最も多い型は、ジョミニの答えをクラウゼヴィッツの問いへの答えとして使うことです」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「[5] 三角測量は同時に三つを見る方法ではありません」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「ジョミニの問い、兵站の問い、クラウゼヴィッツの問いの順に使う方法です」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「三角測量は結論を出す方法ではなく、結論が早すぎないかを確かめる方法です」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「以下では、4つのタイプが実際にどのようなものであるか、三角測量によって得られるものと得られないもの、情報源が対立したときの対処法、そして過剰な主張をせずに方法論のセクションに記述する方法を解説します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量とは、複数の視点から現象を検討する手法であり、結論が単一の情報源、単一の方法、単一の分析者、あるいは単一の理論のみに依存しないようにするものです」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「いかなる単一の証拠収集方法にも特有の盲点があり、それらの盲点はランダムに発生するものではありません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「方法論の三角測量 (Methodological triangulation)」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
 - 突き合わせ・推定：
-  - 「限られたデータから考察を深める「三角測量」の使い方｜一人研究ラボ｜臨床家の研究と論文化」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「限られたデータから考察を深める「三角測量」の使い方」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「「三角測量（Triangulation）」」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「私は、限られた環境で一人で症例報告を書いているので、三角測量の発想をとても重要視しています」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「三角測量はもともと測量の分野に由来する言葉で、研究では」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「三角測量は、そんな一人研究の経験を通じて、私が症例報告に取り入れる価値を感じている考え方の一つです」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「今回のnoteでは、三角測量を症例報告に応用するための具体的な方法を、臨床場面を想定しながら解説します」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「1．三角測量を症例報告に応用する前に」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「1-1．三角測量には4つの種類がある」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「三角測量（Triangulation）は、主に質的研究の方法論で発展してきた考え方です」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「Carterら（2014）は、三角測量を次の4種類に整理しています」（https://note.com/hito_lab_pt/n/n4ecd82858019）
-  - 「Jenniは、すべての主張がデータに裏付けられているかどうか、下書き、引用、検証をサポートします」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「もし2つ目の情報源も同じ盲点を共有しているなら、それは三角測量ではなく、単に音量を大きくしただけにすぎません」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三角測量」の実践的活用法｜Whence@Gallery」（https://note.com/whence278663/n/nd0398e441b32）
-  - 「企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三角測量」の実践的活用法」（https://note.com/whence278663/n/nd0398e441b32）
+  - 「第12回: 三角測量の使い方――原則・理論・兵站を一枚の図に｜堀口 英利 | Horiguchi, Hidetoshi」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「第12回: 三角測量の使い方――原則・理論・兵站を一枚の図に」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「6 三角測量の手順――順番そのものが方法である」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「三角測量は、三つの問いを同時に投げる方法ではありません」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「ここで資料上の小さな食い違いを記しておきます」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「三角測量の頂点はここにあり、他の二点はこの頂点から見下ろされるためにあります」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「[5] 三角測量は同時に三つを見る方法ではありません」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「三角測量は結論を出す方法ではなく、結論が早すぎないかを確かめる方法です」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「戦争の三角測量――クラウゼヴィッツ、ジョミニ、そして兵站」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「質的研究においてなぜ三角測量（トライアンギュレーション）を用いるのか？」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量（トライアンギュレーション）は測量法にその名を由来しています」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「その緊張感こそが三角測量において最も興味深い部分であり、ほぼすべてのガイドブックが省略している点です」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「以下では、4つのタイプが実際にどのようなものであるか、三角測量によって得られるものと得られないもの、情報源が対立したときの対処法、そして過剰な主張をせずに方法論のセクションに記述する方法を解説します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「Jenniは、すべての主張がデータに裏付けられているかどうか、下書き、引用、検証をサポートします」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量（トライアンギュレーション）とは？」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
 - 一次情報の探し方：
+  - 「三角測量によって結果の妥当性が確立されたと書く場合、あなたは「確認」としての解釈を採用したことになり、構成主義の試験官から「検証されるべき単一の固定された説明が存在するという前提」を擁護するよう求められるかもしれません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
   - 「[PDF] Using Triangulation and Crystallization to Make Qualitative Studies ...」（https://grokipedia.com/page/Triangulation_(social_science)）
   - 「(PDF) The use of Triangulation in Social Sciences Research」（https://grokipedia.com/page/Triangulation_(social_science)）
   - 「[PDF] VOL. 56, No. 2」（https://grokipedia.com/page/Triangulation_(social_science)）
@@ -10945,8 +10952,12 @@
   - 「[PDF] The Role of Human Resource Development in the Poverty Zone in ...」（https://grokipedia.com/page/Triangulation_(social_science)）
   - 「[PDF] ABSTRACT LOCKLEAR, ELIZABETH ASHLYN. Educating for ...」（https://grokipedia.com/page/Triangulation_(social_science)）
   - 「[PDF] TRIANGULATION IN SOCIAL WORK RESEARCH: THE THEORY ...」（https://grokipedia.com/page/Triangulation_(social_science)）
-  - 「[PDF] ACADEMIA Letters Triangulation in Research - ComplexDiscovery」（https://grokipedia.com/page/Triangulation_(social_science)）
 - 失敗・落とし穴：
+  - 「誤りではなく欠落だ、という指摘です」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「地図の上にない項目が並ぶことに注意してください」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「[6] 段をまたいだ答えの流用が最大の失敗です」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「多くの学生は、意見の不一致（対立）を「失敗」と捉えがちです」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「しかしそれは失敗ではなく、適切に対処するための認められた語彙が存在します」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
   - 「, 2016) define triangulation as strengthening causal inferences by integrating results from several different approaches, where each approach has different (and assumed to be largely unrelated) key sources of potential bias. They set out five minimum criteria for a study that claims it (」（https://casrai.org/guides/triangulation-in-research）
   - 「Use at least two approaches whose key sources of bias are different and assumed to be largely unrelated.」（https://casrai.org/guides/triangulation-in-research）
   - 「State explicitly the key biases of each approach.」（https://casrai.org/guides/triangulation-in-research）
@@ -10957,28 +10968,25 @@
   - 「Treat the disagreement as a finding. Check that the sources addressed the same question, identify which known weaknesses of each could produce the gap, and report the divergence with that reasoning. Lawlor and colleagues note that disagreement points to the sources of bias at work, and that the inference is strongest when the expected biases act in opposite directions.」（https://casrai.org/guides/triangulation-in-research）
   - 「Lawlor and colleagues list five: at least two approaches with different, largely unrelated key sources of bias; the same causal question in each; accounting for the duration and timing of exposure; explicit statement of each approach’s key biases; and a stated expected direction for each bias, ideally opposing.」（https://casrai.org/guides/triangulation-in-research）
   - 「Results from at least two approaches whose key sources of bias differ and are assumed largely unrelated, on the same causal question」（https://casrai.org/guides/triangulation-in-research）
-  - 「write that a triangulation protocol can enhance the validity of findings. Arias Valencia quotes Denzin’s view that its greatest goal is to control researcher bias and so increase validity.」（https://www.thesisroom.com/blog/triangulation-in-research）
-  - 「What mistakes weaken triangulation in a thesis?」（https://www.thesisroom.com/blog/triangulation-in-research）
-  - 「この記事では、トライアンギュレーションの意味、デンジンによる4つの種類、目的、具体例、混合研究法との関係、注意点までを、研究法の標準的な文献にもとづいて整理します」（https://scholarcompass.net/columns/184）
-  - 「ただし注意点として、「トライアンギュレーション」という言葉は、デンジンが提唱した」（https://scholarcompass.net/columns/184）
-  - 「トライアンギュレーションのメリットと注意点」（https://scholarcompass.net/columns/184）
 - 実例：
-  - 「一方で「調査結果を三角測量した」という曖昧な記述は検証不可能であり、審査員はそのような曖昧な表現を単なる飾り（装飾）として受け取ります」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
-  - 「なぜ結果がずれたのか（対象・時期・方法の違い、測定の限界など）を考察する」（https://scholarcompass.net/columns/184）
-  - 「The clearest way to see triangulation is to walk through a realistic study end to end. The example below shows methodological and data triangulation working together in a business and organisational-psychology project, and — crucially — how the three strands were actually integrated rather than just reported side by side.」（https://www.researchprospect.com/triangulation/）
-  - 「Triangulation is especially valuable in case-study research, where Robert Yin treats the use of multiple sources of evidence as a defining feature of a rigorous case design and a key way of establishing construct validity.」（https://www.researchprospect.com/triangulation/）
-  - 「Action Research: Cycle, Steps & Examples」（https://www.researchprospect.com/triangulation/）
-  - 「Systematic Literature Review: Steps & Examples」（https://www.researchprospect.com/triangulation/）
-  - 「Interviews in Research: Types & Examples」（https://www.researchprospect.com/triangulation/）
-  - 「Triangulation in Research: 4 Types & Examples — CASRAI」（https://casrai.org/guides/triangulation-in-research）
-  - 「アンラーニング（学習棄却）の全体像 ～きっかけ・阻害要因・結果としての影響～」（https://www.courage-sapuri.jp/backnumber/10411/）
-  - 「ただし「複数使えば必ず正しくなる」わけではなく、結果が食い違ったときの解釈こそが重要とされます」（https://scholarcompass.net/columns/184）
-  - 「例えば看護研究で褥瘡（じょくそう）ケアの効果を調べる場合、異なる患者グループ（高齢者・術後患者・長期臥床患者）、異なる時間帯（朝・昼・夜のケア後）、異なる病棟（内科・外科・集中治療室）からデータを集める、といった形が挙げられます」（https://scholarcompass.net/columns/184）
-  - 「例えば、構造化された質問紙で得た知見の妥当性を、非構造化面接で確かめる、といった使い方です」（https://scholarcompass.net/columns/184）
-  - 「重要なのは、トライアンギュレーションは必ずしも「結果を一致させて裏づける」ためだけの手法ではない、という点です」（https://scholarcompass.net/columns/184）
-  - 「結果が食い違ったときに、その矛盾を手がかりに理解を深めることも、トライアンギュレーションの大切な役割とされます」（https://scholarcompass.net/columns/184）
-  - 「また、質的データと量的データのように性質の異なる結果をどう統合するかは、それ自体が難しい課題です」（https://scholarcompass.net/columns/184）
+  - 「ご自分の事例へ当てはめられる9問の点検表が手に入ります」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「この先では全11回を三つの軸へ整理し直し、モルトケからリデルハートに至る受容の歪みを四段階で追ったうえで、読者がご自分の事例へ当てはめられる9問の点検表をお渡しします」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「フォッシュは敗北を、落胆と恐怖という心理的感情の結果として説明します」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「どちらの立場を主張するかによって結果が異なります」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「三角測量によって結果の妥当性が確立されたと書く場合、あなたは「確認」としての解釈を採用したことになり、構成主義の試験官から「検証されるべき単一の固定された説明が存在するという前提」を擁護するよう求められるかもしれません」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「優れた方法論の段落に含まれるべき内容：どのタイプを使用し、なぜそのタイプなのか、具体的に何を変化させたのか、分析のどの段階で情報源を比較したのか、意見が対立したときにどう対処したのか、そしてその結果として何を主張しているのか」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「一方で「調査結果を三角測量した」という曖昧な記述は検証不可能であり、審査員はそのような曖昧な表現を単なる飾り（装飾）として受け取ります」（https://jenni.ai/ja/blog/research/research-methods/why-use-triangulation-qualitative-research）
+  - 「For example, one data source may suggest a particular theme while another reveals contradictory evidence. That discrepancy is worth investigating. Researchers should explore the reasons behind the differences and consider how they might shape the overall interpretation of the findings.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
+  - 「For example, a researcher might interview comparable groups at different sites. Or they might revisit the same group over time. Either way, the aim is to see whether a theme rests on one setting or one moment.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
+  - 「For example, in a study exploring patient experiences with a new medication, data triangulation might compare interviews with patients and focus groups with healthcare providers. It might also draw on analysis of patient medical records.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
+  - 「For example, a study exploring the impact of social media on body image could use theories from psychology, sociology, and media studies to analyze the data. This could reveal novel relationships between constructs.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
+  - 「For example, a researcher might state, “Triangulation was employed in this study to enhance the credibility of the findings by drawing upon multiple data sources and perspectives.”」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
+  - 「. A worked example came from their own mixed-methods case study evaluating Strategic Clinical Networks in Alberta, Canada.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
+  - 「Credibility, for example, was built through investigator triangulation during coding. Trustworthiness, they concluded, must be built during analysis, not asserted afterwards.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
+  - 「Checklists for improving rigour in qualitative research: A case of the tail wagging the dog?」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
 - 検索結果の抜粋：
+  - 「第12回: 三角測量の使い方――原則・理論・兵站を一枚の図に — Aug 30, 2026 · 二人の理論家は最後まで噛み合いませんでしたが、その噛み合わなさこそが、計画を検算するための角度を与えてくれます。 三角測量は結論を出す方法ではなく、結論が早すぎないかを確かめる方法です。」（https://note.com/hidetoshi_h_/n/nc18eaa9c476e）
+  - 「大規模言語モデル（LLM）時代のデザインリサーチにおけるトライアンギ...【NAV17】三角測量——複数視点からの3D点復元の数学と精度分析企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三...【モーションキャプチャ】計測原理と三角測量の話｜LOGIC＆MAGIC STUD...戦争の三角測量――クラウゼヴィッツ、ジョミニ、そして兵站｜堀口 英利... — 1970年代の社会科学において、デンジンが「トライアンギュレーション」を提唱した背景には、定性調査において単一の手法だけでなく複数の手法を併用することで、研究の信頼性と妥当性を高める必要性があったからです。 人々の行動や思考などを測定することは困難であり、主観的な評価や質的な調査分析に頼る必要がありましたが、その考察の妥当性については特に定量的調査をおこなう研究者から度々批判が繰り返されてきました。 そこで、①複数の」（https://note.com/kasano/n/n5300393c2f30）
   - 「大規模言語モデル（LLM）時代のデザインリサーチにおけるトライアンギ...【NAV17】三角測量——複数視点からの3D点復元の数学と精度分析企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三...【モーションキャプチャ】計測原理と三角測量の話｜LOGIC＆MAGIC STUD...戦争の三角測量――クラウゼヴィッツ、ジョミニ、そして兵站｜堀口 英利...症例報告の書き方入門｜初心者が最初に知るべき5つのポイント｜臨床AI... — 1970年代の社会科学において、デンジンが「トライアンギュレーション」を提唱した背景には、定性調査において単一の手法だけでなく複数の手法を併用することで、研究の信頼性と妥当性を高める必要性があったからです。 人々の行動や思考などを測定することは困難であり、主観的な評価や質的な調査分析に頼る必要がありましたが、その考察の妥当性については特に定量的」（https://note.com/kasano/n/n5300393c2f30）
   - 「【NAV17】三角測量——複数視点からの3D点復元の数学と精度分析 — Jun 19, 2026 · 前回はエピポーラ幾何の基礎行列・本質行列を解説しました。 NAV17となる本記事では三角測量を扱います。 複数カメラの観測から3D点の座標を復元する三角測量はVisual SLAMとVIOの基盤操作で、DLT法、最適三角測量、精度に影響する要因を詳しく解説します。」（https://note.com/witty_mango107/n/na39978bdd66e）
   - 「Triangulation in Research: 4 Types & Examples — CASRAI — Jul 30, 2026 · Triangulation means deliberately comparing multiple data sources, investigators, theories, or methods on the same question. Covers Denzin’s four types, how it differs from mixed-methods research, and how to apply and report it.」（https://casrai.org/guides/triangulation-in-research）
@@ -10992,8 +11000,6 @@
   - 「Triangulation (social science) — [1] Denzin identified four primary types of triangulation, each serving to deepen understanding and address limitations inherent in single-method studies. Data triangulation employs varied data sources—such as observations from different individuals, times, or settings—to identify patterns and convergences within the same phenomenon.」（https://grokipedia.com/page/Triangulation_(social_science)）
   - 「Triangulation in Qualitative Research - Simply Psychology — Sep 29, 2026 · Key Takeaways Definition: Triangulation uses several data sources, researchers, theories or methods to check a finding from more than one angle (Denzin, 1978). Four Types: Data, investigator, theory and method triangulation each corroborate a finding from a different direction.」（https://www.simplypsychology.org/what-is-triangulation-in-qualitative-research.html）
   - 「大規模言語モデル（LLM）時代のデザインリサーチにおけるトライアンギ...【モーションキャプチャ】計測原理と三角測量の話｜LOGIC＆MAGIC STUD...企業価値評価（バリュエーション）を読み解く：投資・M&Aにおける「三...戦争の三角測量――クラウゼヴィッツ、ジョミニ、そして兵站｜堀口 英利...必須 No.1 法規・公共測量 ｜測量士 午後 記述式 解き方の型と過去5年...【2026年11月確認】令和9年受験向け 測量士補・計算基礎演習28問｜図... — 1970年代の社会科学において、デンジンが「トライアンギュレーション」を提唱した背景には、定性調査において単一の手法だけでなく複数の手法を併用することで、研究の信頼性と妥当性を高める必要性があったからです。 人々の行動や思考などを測定することは困難であり、主観的な評価や質的な調査分析に頼る必要がありましたが、その考察の妥当」（https://note.com/kasano/n/n5300393c2f30）
-  - 「【NAV17】三角測量——複数視点からの3D点復元の数学と精度分析｜FUKUSH... — Jun 19, 2026 · 前回はエピポーラ幾何の基礎行列・本質行列を解説しました。 NAV17となる本記事では三角測量を扱います。 複数カメラの観測から3D点の座標を復元する三角測量はVisual SLAMとVIOの基盤操作で、DLT法、最適三角測量、精度に影響する要因を詳しく解説します。」（https://note.com/witty_mango107/n/na39978bdd66e）
-  - 「質的研究においてなぜ三角測量（トライアンギュレーション）を用いる... — 以下では、4つのタイプが実際にどのようなものであるか、三角測量によって得られるものと得られないもの、情報源が対立したときの対処法、そして過剰な主張をせずに方法論のセクションに記述する方法を解説します。」（https://jenni.ai/ja/blog/why-use-triangulation-qualitative-research）
 
 ## 市場規模推計の実務でトップダウンとボトムアップを照合し仮置きを分ける note の書き手（ヘンザップ梅山など）（market sizing top-down bottom-up reconcile assumptions table）
 - 文脈：推定
@@ -16411,8 +16417,8 @@
   - 「<p>When you add or subtract percentages -- for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 -- describe the result using percentage points.</p>」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
   - 「As an example, let’s say state legislators set aside $30 million to fund a new traffic safety program in 2021. This year, they budgeted $38 million.」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
   - 「When you add or subtract percentages — for example, when you subtract the percentage of children diagnosed with autism in 1981 from the percentage diagnosed in 2021 — describe the result using percentage points.」（https://journalistsresource.org/home/percent-change-math-for-journalists/）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ27頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ27頁・検索12回）
 
 ## 数字の誤りの元の分類と訂正の調査（聞き違い・出どころの誤り・意図的な誇張・計算の誤り・他媒体の写し・Craig Silverman・Regret the Error・新聞の訂正の研究・4-118）（Craig Silverman Regret the Error numerical errors causes newspaper corrections study）
 - 文脈：推定

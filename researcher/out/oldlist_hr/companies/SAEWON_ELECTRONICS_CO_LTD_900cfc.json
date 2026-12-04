@@ -1,0 +1,430 @@
+{
+ "name": "SAEWON ELECTRONICS.CO.,LTD",
+ "aliases": [],
+ "context": "旧営業リスト｜Electronics / Semiconductor Manufacturing｜未接触",
+ "researched_at": "2026-12-04T18:14:44.540031+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Company Overview - SAEWON ELECTRONICS.CO.,LTD — Saewon Electronics Co., Ltd., founded in 1986 and based in Busan, Korea, is a specialized manufacturer of magnetic sensors (auto switches) with over 37 years of experience.We ensure stable quality through 100% full inspection and a self-developed sensitivity tester.Saewon holds multiple international certifications including ISO 9001, ISO 14001 ...",
+    "url": "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://en.sewonelc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sewonelc.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://autoswitches.co.kr/eng/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nihon-nihon-no.usaron.com/Saewon_Electronics-%E3%82%BB%E3%83%BC%E3%83%AB%E3%82%B9-70052",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sewonelc.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.sewonelc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://senselon.com/en/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "http://autoswitches.co.kr/eng/06/01.php?mode=view&uid=4",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sewonelc.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.sewonelc.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://autoswitches.co.kr/eng/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seawayplastics.com/case-study/precision-industrial-electronics-company/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.seoreseller.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.erai.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cookiedeal.io/en/company-search/2118168123/SAEWON-CO.%2CLTD.",
+    "status": "http_504",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/sewon-electronics",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.saewon_electric_coltd.9faf4880754f00f74578c10973a14bed.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.sewon_electronics_coltd.f44948776abdc5ba6ca00fd6be8b7b89.html",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD",
+   "results": [
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://en.sewonelc.com/",
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "https://senselon.com/en/",
+    "https://www.sewonelc.com/en",
+    "https://www.komachine.com/en/companies/saewon-electronics",
+    "https://www.maktekfuari.com/en/brand/saewon-electronicscoltd"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社SAEWON ELECTRONICS.CO.,LTD",
+   "results": [
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "https://en.sewonelc.com/",
+    "https://www.sewonelc.com/en",
+    "https://www.komachine.com/en/companies/saewon-electronics",
+    "https://senselon.com/en/",
+    "http://www.autoswitches.co.kr/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD 株式会社",
+   "results": [
+    "http://autoswitches.co.kr/eng/index.php",
+    "http://www.autoswitches.co.kr/jp/",
+    "https://en.sewonelc.com/",
+    "https://www.sewonelc.com/en",
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "https://senselon.com/en/",
+    "https://www.komachine.com/en/companies/saewon-electronics"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＳＡＥＷＯＮ　ＥＬＥＣＴＲＯＮＩＣＳ．ＣＯ．，ＬＴＤ",
+   "results": [
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://www.sewonelc.com/en",
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "https://en.sewonelc.com/",
+    "https://www.komachine.com/en/companies/saewon-electronics",
+    "https://senselon.com/en/",
+    "https://en.sewonelc.com/sub01/sub02.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWONELECTRONICS.CO.,LTD",
+   "results": [
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "https://www.accio.com/business/saewon-electronicscoltd",
+    "https://www.maktekfuari.com/en/brand/saewon-electronicscoltd",
+    "https://www.komachine.com/en/companies/saewon-electronics",
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://www.sewonelc.com/en",
+    "https://en.sewonelc.com/sub01/sub02.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD 日本",
+   "results": [
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://en.sewonelc.com/",
+    "https://www.sewonelc.com/en",
+    "https://senselon.com/en/",
+    "http://www.autoswitches.co.kr/chn/",
+    "https://www.maktekfuari.com/en/brand/saewon-electronicscoltd",
+    "http://www.autoswitches.co.kr/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD K.K.",
+   "results": [
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://en.sewonelc.com/",
+    "https://www.sewonelc.com/en",
+    "https://www.komachine.com/en/companies/saewon-electronics",
+    "https://senselon.com/en/",
+    "https://en.sewonelc.com/sub01/sub02.php",
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD 日本 導入",
+   "results": [
+    "https://en.sewonelc.com/",
+    "https://www.sewonelc.com/en",
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://nihon-nihon-no.usaron.com/Saewon_Electronics-セールス-70052",
+    "https://www.komachine.com/en/companies/saewon-electronics",
+    "http://www.autoswitches.co.kr/jp/",
+    "https://www.jfex.jp/sum/ja-jp/search/2026m125/directory/directory-details.org-598cc4b9-e3b0-47c0-87d1-9eaa8a207132.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD Japan",
+   "results": [
+    "https://www.sewonelc.com/en",
+    "https://en.sewonelc.com/",
+    "https://senselon.com/en/",
+    "http://autoswitches.co.kr/eng/06/01.php?mode=view&uid=4",
+    "https://en.sewonelc.com/sub01/sub02.php",
+    "https://www.maktekfuari.com/en/brand/saewon-electronicscoltd",
+    "http://www.autoswitches.co.kr/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD manufacturing customer case study",
+   "results": [
+    "https://www.sewonelc.com/en",
+    "https://en.sewonelc.com/",
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://www.seawayplastics.com/case-study/precision-industrial-electronics-company/",
+    "https://en.sewonelc.com/sub01/sub02.php",
+    "https://www.komachine.com/en/companies/saewon-electronics",
+    "https://www.accio.com/business/saewon-electronicscoltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD white label OR reseller OR partner program",
+   "results": [
+    "https://www.seoreseller.com/",
+    "https://locatr.cloudapps.cisco.com/WWChannels/LOCATR/pf/index.jsp",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.erai.com/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://whitelabelseo.com/",
+    "https://www.semreseller.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD founded funding employees revenue",
+   "results": [
+    "https://cookiedeal.io/en/company-search/2118168123/SAEWON-CO.,LTD.",
+    "https://www.crunchbase.com/organization/sewon-electronics",
+    "https://www.dnb.com/business-directory/company-profiles.saewon_electric_coltd.9faf4880754f00f74578c10973a14bed.html",
+    "https://www.dnb.com/business-directory/company-profiles.sewon_electronics_coltd.f44948776abdc5ba6ca00fd6be8b7b89.html",
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "https://stockanalysis.com/quote/kosdaq/024830/revenue/",
+    "https://compworth.com/company/sae"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SAEWON ELECTRONICS.CO.,LTD",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/sakakishinichiro",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/dashboard",
+    "https://note.com/taida_reizi/n/ncf7255a9db72",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SAEWON ELECTRONICS.CO.,LTD",
+   "results": [
+    "https://x.com/saewonpriv",
+    "https://x.com/saewon_071/status/2072411545242345539",
+    "https://x.com/SaewonP",
+    "https://x.com/saewon_071/status/2032940072534729023",
+    "https://x.com/oh53won",
+    "https://x.com/saewon_071/status/2123582752482099402",
+    "https://x.com/saewon_071/status/2044605712156787146"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SAEWON ELECTRONICS.CO.,LTD",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com SAEWON ELECTRONICS.CO.,LTD",
+   "results": [
+    "https://www.facebook.com/pages/Saewon-Electronics-and-Engineering/717658724925981/",
+    "https://www.facebook.com/TheSaewon/",
+    "https://www.facebook.com/Saewon-coLtd-125381837548753/",
+    "https://www.facebook.com/saewon.oh/",
+    "https://www.facebook.com/saewon.shim/",
+    "https://www.facebook.com/Saewon-medical-CoLtd-209918165843512/",
+    "https://www.facebook.com/saewon.park/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD note 社長",
+   "results": [
+    "https://en.sewonelc.com/",
+    "https://kr19067009851jocz.trustpass.alibaba.com/company_profile.html",
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://www.dnb.com/business-directory/company-profiles.sewon_electronics_coltd.f44948776abdc5ba6ca00fd6be8b7b89.html",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=272930",
+    "https://en.nicebizinfo.com/p01/A0101M002.nice?kiscode=JB6905",
+    "https://en.sewonelc.com/sub01/sub02.php"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SAEWON ELECTRONICS.CO.,LTD X 投稿",
+   "results": [
+    "https://x.com/saewonpriv",
+    "https://en.sewonelc.com/",
+    "http://autoswitches.co.kr/eng/index.php",
+    "https://www.sewonelc.com/en",
+    "https://en.sewonelc.com/sub01/sub02.php",
+    "https://x.com/saewon_071/status/2072411545242345539",
+    "http://www.autoswitches.co.kr/jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部20頁・検索20回）"
+ }
+}

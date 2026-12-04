@@ -1,0 +1,376 @@
+{
+ "name": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T17:51:00.744128+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Vibromak Surface Finishing Technologies has been providing services in the surface finishing sector from its headquarters in Ankara since 1994, backed by extensive industry expertise.",
+    "url": "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "Our company operates with a team of skilled and well-trained professionals who are equipped with modern technologies and efficient working methods. Committed to continuous improvement and quality management, we operate in accordance with the TS EN ISO 9001:2008 standard and related regulations.",
+    "url": "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "By prioritizing 24/7 after-sales support, we adopt continuous customer satisfaction as our core principle.",
+    "url": "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. | Machineer — VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. - Machining Machinery - Kahramankazan, Ankara. A B2B supplier platform for Türkiye's metalworking and supporting...",
+    "url": "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "pass": 3
+   },
+   {
+    "quote": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. — Vibromak Surface Finishing Technologies has been providing services in the surface finishing sector from its headquarters in Ankara since 1994, backed by extensive industry expertise.",
+    "url": "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.vibromak.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vibromak.com/iletisim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://images.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://open.spotify.com/intl-ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://maps.google.com/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://music.youtube.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.vibromak.com/iletisim",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://konmakfuari.com/katilimci-listesi/vibromak-yuzey-islem-teksanve-ticltdsti-148371-3159",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/yuzey-islem-kimyasallari",
+    "https://www.maktekfuari.com/brand/vibromak-yuzey-islem-teksanve-ticltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/yuzey-islem-kimyasallari",
+    "https://www.ostim.org.tr/companies/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti-1",
+    "https://www.facebook.com/vibromaktr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/elekli-vibrasyon-makinalari",
+    "https://sahaexpo.com/katilimci/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti",
+    "https://sahaexpo.com/en/exhibitor/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＶİＢＲＯＭＡＫ　ＹÜＺＥＹ　İŞＬＥＭ　ＴＥＫ．ＳＡＮ．ＶＥ　ＴİＣ．ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/urunler",
+    "https://www.maktekfuari.com/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/yuzey-islem-kimyasallari",
+    "https://www.ostim.org.tr/companies/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti-1"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAKYÜZEYİŞLEMTEK.SAN.VETİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/vibromaktr/",
+    "https://www.tendata.com/en/buyer/vibromak-yuzey-islemteknolojileri-san-vetic-ltd-sti-TURI28cebc0286ce1278912f2cb2a475f454.html",
+    "https://www.ostimsavunma.org/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti",
+    "https://sahaexpo.com/katilimci/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti",
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://tr.linkedin.com/company/vibromaktr"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/yuzey-islem-kimyasallari",
+    "https://www.ostim.org.tr/companies/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti-1",
+    "https://www.facebook.com/vibromaktr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. 日本",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://www.ostim.org.tr/companies/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti-1",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/elekli-vibrasyon-makinalari",
+    "https://www.facebook.com/vibromaktr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. K.K.",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.ostim.org.tr/companies/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti-1",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/yuzey-islem-kimyasallari",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://sahaexpo.com/katilimci/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.maktekfuari.com/en/brand/vibromak-yuzey-islem-teksanve-ticltdsti",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/yuzey-islem-kimyasallari",
+    "https://www.ostim.org.tr/companies/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti-1",
+    "https://www.facebook.com/vibromaktr/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://images.google.com/",
+    "https://open.spotify.com/",
+    "https://maps.google.com/",
+    "https://music.youtube.com/",
+    "https://wa.me/",
+    "https://translate.google.com/",
+    "https://www.kickstarter.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/ai_garage/n/nf18424fd8443",
+    "https://note.com/hatto_nico/n/neacfe4218191",
+    "https://note.com/ushigyu/n/n3ff0884b64f5",
+    "https://note.com/humble_impala934/n/n3421b3e69c59",
+    "https://note.com/zephel01/n/n4637423e080b",
+    "https://note.com/serita_const/n/n6878433114e1",
+    "https://note.com/akiduki/n/ncc11fd222f16"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://x.com/tekyapigyo",
+    "https://jf.x.com/images/media-preview/2120805486304104565",
+    "https://x.com/vebbilgiislem",
+    "https://x.com/tuyider",
+    "https://x.com/borsaistanbul/status/327299627843993601",
+    "https://x.com/insaatuzmani/status/2116088898073833842",
+    "https://x.com/OfficialPDC/status/2127429973015449962"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/company/vibromaktr",
+    "https://tr.linkedin.com/company/vi̇bromak-yüzey-i̇şlem-teknoloji̇leri̇",
+    "https://www.linkedin.com/jobs/vibromak-yüzey-işlem-tek.san.ve-tic.ltd.şti-jobs",
+    "https://www.linkedin.com/company/reel-maki̇na-ve-isil-i̇şlem-san-ve-ti̇c-ltd-şti̇",
+    "https://tr.linkedin.com/in/aygün-cabar-a0633a169",
+    "https://tr.linkedin.com/in/zeynep-cabar-84a654101",
+    "https://tr.linkedin.com/in/hakan-akca-0621442b7"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/vibromaktr/",
+    "https://www.facebook.com/vibromaktr/posts/vibromak-vkue-serisi-elekli-vibrasyon-makinesi-ile-yüzey-işlemede-yüksek-verimli/1736605215134530/",
+    "https://www.facebook.com/vibromaktr/photos/vibromak-olarak-seramik-ve-porselen-aşındırıcı-ve-parlatıcı-taşların-türkiyedeki/1105059638289094/",
+    "https://www.facebook.com/vibromaktr/posts/seramik-ve-plastik-aşındırıcı-taşlarceramic-and-plastic-abrasive-stoneswwwvibrom/970155208446205/",
+    "https://www.facebook.com/vibromaktr/posts/-detaylarda-gizli-ustalık-üretimde-gizli-bir-karakter-varvibromakta-her-parça-mü/1348768440584878/",
+    "https://www.facebook.com/vibromaktr/posts/-işıltı-katıyoruzher-yüzeye-değer-katan-teknolojimizle-üretiminize-kalite-ve-est/1347000484095007/",
+    "https://www.facebook.com/vibromaktr/posts/-kaliteden-ödün-vermeyen-üretim-anlayışı-işimizde-uzman-ekibimiz-ve-titiz-üretim/1215399303921793/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "VİBROMAK YÜZEY İŞLEM TEK.SAN.VE TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.vibromak.com/",
+    "https://www.vibromak.com/iletisim",
+    "https://www.ostim.org.tr/companies/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti-1",
+    "https://www.machineer.com.tr/en/firmalar/vibromak-yuzey-islem-tek",
+    "https://www.ostim.org.tr/firmalar/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti/urunler/santrifuj-yag-alma-ve-kurutma-makinalari",
+    "https://www.facebook.com/vibromaktr/",
+    "https://sahaexpo.com/katilimci/vibromak-yuzey-islem-teknolojileri-san-ve-tic-ltd-sti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部8頁・検索20回）"
+ }
+}

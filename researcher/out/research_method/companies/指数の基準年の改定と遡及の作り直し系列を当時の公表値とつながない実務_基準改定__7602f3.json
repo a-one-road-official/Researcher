@@ -8,8 +8,100 @@
  ],
  "context": "手順・やり方",
  "kind": "market",
- "researched_at": "2026-12-02T11:28:36.454737+00:00",
+ "researched_at": "2026-12-04T17:30:18.499357+00:00",
  "evidence": {
+  "手順・やり方": [
+   {
+    "quote": "Chapter 2: Backcasting methods .......................................................................................... 21",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "B. Backcasting methods consistency issues. .............................................................. ........................................ 21",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "C. Integration Methods for the backcasted sequence of accounts ...................................................................... 26",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "5. Changes to accounting methods (valuation and timing of recording of transactions); ........................... 31",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "6. Improvements in compilation methodologies and quali ty of source data. ............................................. 31",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "E. Assess methodological options for each consistency issue. .......................................................................... 32",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Individual revision topics and methods ............................................................... ................................................. 48",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Technical Backcasting methodologies .................................................................. ............................................... 48",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Research papers and methods for long time series ..................................................... .......................................... 48",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "implementing new interpolation/projection technique s and other methodological changes.",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "methodological guidance in applying backcasting tec hniques to maintain coherent timeseries. In",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "required for the process, and articulate key steps such as analysing existing database, compiling",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "be produced. The Data Quality Assessment Framework for National Accounts published by the",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "1.3 The premise of this Handbook is to provide guidance on how to produce a consistent set",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of the DQAF to set a framework for developing backcasted series, integrating them into a National",
+    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "突き合わせ・推定": [
    {
     "quote": "to estimate and project the dynamics of the economy . It is important that the database cover",
@@ -97,98 +189,6 @@
    },
    {
     "quote": "old estimates. Set some",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "I. Example of a review exercise for a historical backcasting project ................................................................ 35",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "D. Examples of Communication Output of a Major update and backcasting exercise: ..................................... 46",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "case there is no sure way to know how earlier estimates would have changed if, for instance, new",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "economic history unless the change is justified by a documentable phenomenon. For example,",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "alternative backcasting techniques and integration procedures. It describes various examples of",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "project. It discusses that assumptions underlying these methods and presents some examples of",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2.10 Examples for use of bottom up could be a re-sectori zation exercise to identify quasi-",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2.11 Another example would be the compilation of Researc h and Development Expenditures",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "can be recompiled using detailed sources. An example could be newly acquired access to payroll",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2.13 In some cases, a new methodology which caused a dis crepancy between the old and new",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "assumption. It should be used with caution. For example, if a new data source in the recent period",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "new estimates. In the example above, if the casual worker phenomenon was known to have been",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2.22 In the example above, if the phenomenon of missing wages of causal employment could",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "aggregates. For example, a new survey could reveal that a five-digit level (COICOP) expenditure",
-    "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "this case. In the case of a source data change or redesign, it would be preferable to parse the",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -294,93 +294,93 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "手順・やり方": [
+  "実例": [
    {
-    "quote": "Chapter 2: Backcasting methods .......................................................................................... 21",
+    "quote": "I. Example of a review exercise for a historical backcasting project ................................................................ 35",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "B. Backcasting methods consistency issues. .............................................................. ........................................ 21",
+    "quote": "D. Examples of Communication Output of a Major update and backcasting exercise: ..................................... 46",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "C. Integration Methods for the backcasted sequence of accounts ...................................................................... 26",
+    "quote": "case there is no sure way to know how earlier estimates would have changed if, for instance, new",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "5. Changes to accounting methods (valuation and timing of recording of transactions); ........................... 31",
+    "quote": "economic history unless the change is justified by a documentable phenomenon. For example,",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "6. Improvements in compilation methodologies and quali ty of source data. ............................................. 31",
+    "quote": "alternative backcasting techniques and integration procedures. It describes various examples of",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "E. Assess methodological options for each consistency issue. .......................................................................... 32",
+    "quote": "project. It discusses that assumptions underlying these methods and presents some examples of",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Individual revision topics and methods ............................................................... ................................................. 48",
+    "quote": "2.10 Examples for use of bottom up could be a re-sectori zation exercise to identify quasi-",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Technical Backcasting methodologies .................................................................. ............................................... 48",
+    "quote": "2.11 Another example would be the compilation of Researc h and Development Expenditures",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Research papers and methods for long time series ..................................................... .......................................... 48",
+    "quote": "can be recompiled using detailed sources. An example could be newly acquired access to payroll",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "implementing new interpolation/projection technique s and other methodological changes.",
+    "quote": "2.13 In some cases, a new methodology which caused a dis crepancy between the old and new",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "methodological guidance in applying backcasting tec hniques to maintain coherent timeseries. In",
+    "quote": "assumption. It should be used with caution. For example, if a new data source in the recent period",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "required for the process, and articulate key steps such as analysing existing database, compiling",
+    "quote": "new estimates. In the example above, if the casual worker phenomenon was known to have been",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "be produced. The Data Quality Assessment Framework for National Accounts published by the",
+    "quote": "2.22 In the example above, if the phenomenon of missing wages of causal employment could",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "1.3 The premise of this Handbook is to provide guidance on how to produce a consistent set",
+    "quote": "aggregates. For example, a new survey could reveal that a five-digit level (COICOP) expenditure",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "of the DQAF to set a framework for developing backcasted series, integrating them into a National",
+    "quote": "this case. In the case of a source data change or redesign, it would be preferable to parse the",
     "url": "https://unstats.un.org/unsd/nationalaccount/aeg/2018/M12_8iiib_Backcasting.pdf",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -391,34 +391,124 @@
  "checked": {
   "pass3": [
    {
-    "url": "https://www.bls.gov/cpi/factsheets/rebasing.htm",
-    "status": "http_403",
-    "method": "http"
+    "url": "https://catalog.lib.kyushu-u.ac.jp/opac_detail_md/?lang=0&amode=MD100000&bibid=7183617",
+    "status": "ok",
+    "method": "browser"
    },
    {
-    "url": "https://www.bls.gov/cpi/notices/2026/rebasing.htm",
-    "status": "http_403",
-    "method": "http"
-   },
-   {
-    "url": "https://ec.europa.eu/eurostat/documents/3859598/21944188/KS-01-25-030-EN-N.pdf/f20501c4-5907-33dc-6ed1-d3f6751632ae?version=1.0&t=1753177029922",
+    "url": "https://www.actuaries.jp/lib/report/pdf/hoken-fusai-guidance/s7.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://github.com/FerrumSL/series-break-backcast",
+    "url": "https://note.com/cien_insight/m/m8b4d10e102d3",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www1.eere.energy.gov/analysis/pdfs/changing_base_year.pdf",
+    "url": "https://www2.ebase-jp.com/ebase_website_contents/fileDownload?itemID=t000100002356&volumeName=00302",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://www.clinicalbiostats.com/tutorials/actuarial-vee-economics/rebasing-and-linking-price-index-series/",
+    "url": "https://www.icsics.co.jp/post-download/80041",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.carf.e.u-tokyo.ac.jp/old/pdf//workingpaper/jseries/37.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://gapinc.service-now.com/kb_view.do?sysparm_article=KB0115852",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.actuaries.jp/lib/report/pdf/hoken-fusai-guidance/s3.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://contents.xj-storage.jp/xcontents/AS03088/47c26105/8d3d/4a6b/befa/4a5068b194f4/140120200214465213.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0531647_02.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://site2.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_fx&cat1=fx&cat2=guide&dir=guide&file=fx_guide_02_01.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.actuaries.jp/examin/textbook/pdf/hoken2-seiho_06.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://project.nikkeibp.co.jp/err/l1/red_npc/?P5zcJ4A3I1jxQ%2BlzMpujSFqIeGOG9jn0Hzzn%2FCsZ%2FgcoBZvf9BWmnlNEn3nwAOxQT9jqXYcNN8rI%0D%0AbtsBNPzFc0AU%2BDdj9zrm",
     "status": "ok",
     "method": "http"
+   },
+   {
+    "url": "https://release.nikkei.co.jp/attach_file/0512326_01.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://contents.xj-storage.jp/xcontents/AS03088/6705dc8d/141d/4bdd/925d/8a5dbe3db353/140120220310503596.pdf",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.cdata.com/company/press/apiprofile2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jicpa.or.jp/specialized_field/files/2-9-6-2-20120618.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.20/2018/mtg1/3a_Item_7_Backcasting_UNSD_23_May_2018.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ideas.repec.org/p/cbr/cbrwps/wp543.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.imf.org/-/media/files/data/cpi/chapter-9-updating-the-weights-and-linking-series.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.hbs.edu/ris/Publication%20Files/23-025_563e45c6-df92-4d9c-ae05-608d4d0acab1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.databrary.org/volume/1622/session/66295",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://economics.stackexchange.com/questions/15953/how-to-handle-change-in-base-year-of-index",
+    "status": "ok",
+    "method": "browser"
    }
   ]
  },
@@ -431,37 +521,75 @@
   },
   {
    "query": "指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://doi.org/10.15017/7183617",
+    "https://www.actuaries.jp/lib/report/pdf/hoken-fusai-guidance/s7.pdf",
+    "https://note.com/cien_insight/m/m8b4d10e102d3",
+    "https://www2.ebase-jp.com/ebase_website_contents/fileDownload?volumeName=00302&itemID=t000100002356",
+    "https://www.icsics.co.jp/post-download/80041",
+    "https://www.carf.e.u-tokyo.ac.jp/pdf/workingpaper/jseries/37.pdf",
+    "https://release.nikkei.co.jp/attach_file/0512326_01.pdf",
+    "https://note.com/genial_moraea172/n/n9c0d6e659ecb",
+    "https://contents.xj-storage.jp/xcontents/AS03088/47c26105/8d3d/4a6b/befa/4a5068b194f4/140120200214465213.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast） やり方",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://gapinc.service-now.com/kb_view.do?sysparm_article=KB0115852",
+    "https://www.actuaries.jp/lib/report/pdf/hoken-fusai-guidance/s3.pdf",
+    "https://www.icsics.co.jp/post-download/80041",
+    "https://contents.xj-storage.jp/xcontents/AS03088/47c26105/8d3d/4a6b/befa/4a5068b194f4/140120200214465213.pdf",
+    "https://www.sgbsy.com/news_release_cfp/2020/10/news_release_cfp_20201002_2009240401_jpn.pdf",
+    "https://release.nikkei.co.jp/attach_file/0531647_02.pdf",
+    "https://site2.sbisec.co.jp/ETGate/WPLETmgR001Control?OutSide=on&getFlg=on&burl=search_fx&cat1=fx&cat2=guide&dir=guide&file=fx_guide_02_01.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 7
   },
   {
    "query": "指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast） 事例",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.actuaries.jp/examin/textbook/pdf/hoken2-seiho_06.pdf",
+    "https://project.nikkeibp.co.jp/npcdigital/atcl/090100166/",
+    "https://release.nikkei.co.jp/attach_file/0512326_01.pdf",
+    "https://contents.xj-storage.jp/xcontents/AS03088/6705dc8d/141d/4bdd/925d/8a5dbe3db353/140120220310503596.pdf",
+    "https://www.cdata.com/jp/news/20200929-apiprofile2.rst",
+    "https://jicpa.or.jp/specialized_field/files/2-9-6-2-20120618.pdf",
+    "https://www.actuaries.jp/lib/report/pdf/hoken-fusai-guidance/s7.pdf",
+    "http://iwk.cocolog-nifty.com/blog/cat21931663/index.html",
+    "https://www2.ebase-jp.com/ebase_website_contents/fileDownload?itemID=t000100002299&volumeName=00302"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "index rebasing backcast series contemporaneous publication statistical break",
    "results": [
-    "https://www.bls.gov/cpi/factsheets/rebasing.htm",
-    "https://www.bls.gov/cpi/notices/2026/rebasing.htm",
-    "https://ec.europa.eu/eurostat/documents/3859598/21944188/KS-01-25-030-EN-N.pdf/f20501c4-5907-33dc-6ed1-d3f6751632ae?version=1.0&t=1753177029922",
-    "https://github.com/FerrumSL/series-break-backcast",
-    "https://www1.eere.energy.gov/analysis/pdfs/changing_base_year.pdf",
-    "https://www.clinicalbiostats.com/tutorials/actuarial-vee-economics/rebasing-and-linking-price-index-series/",
-    "https://datahelpdesk.worldbank.org/knowledgebase/articles/114946-how-can-i-rescale-a-series-to-a-different-base-yea"
+    "https://www.unece.org/fileadmin/DAM/stats/documents/ece/ces/ge.20/2018/mtg1/3a_Item_7_Backcasting_UNSD_23_May_2018.pdf",
+    "https://ideas.repec.org/p/cbr/cbrwps/wp543.html",
+    "https://www.imf.org/-/media/files/data/cpi/chapter-9-updating-the-weights-and-linking-series.pdf",
+    "https://www.hbs.edu/ris/Publication%20Files/23-025_563e45c6-df92-4d9c-ae05-608d4d0acab1.pdf",
+    "https://www.databrary.org/volume/1622/session/66295",
+    "https://economics.stackexchange.com/questions/15953/how-to-handle-change-in-base-year-of-index",
+    "https://www.dallasfed.org/~/media/documents/research/international/houseprice/methodology.pdf",
+    "https://www.nber.org/system/files/chapters/c4322/c4322.pdf",
+    "https://ec.europa.eu/eurostat/documents/3888793/5838209/KS-DT-05-029-EN.PDF/9cb16268-6479-4014-8a0c-68606e772a2f",
+    "https://www.bls.gov/cpi/factsheets/rebasing.htm"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast）",
@@ -472,7 +600,7 @@
     "https://note.com/trex_ai/n/nb7e15c603fbf",
     "https://note.com/trex_ai/n/n401a5d027c5d",
     "https://note.com/kamokita/n/n9c6a763ce31e",
-    "https://note.com/policy_source_jp/n/n71a61295603a"
+    "https://note.com/rehadx_lab/n/nc0be76ad1cf3"
    ],
    "engines": [
     "ddgs:google"
@@ -485,26 +613,10 @@
     "https://x.com/Bank_of_Japan_j/status/2062142579584438631",
     "https://x.com/takaichi_sanae/status/2090700182279065679",
     "https://x.com/YAMAAKI48487029/status/2092433505435390087",
-    "https://x.com/LiveSquawk/status/2090707152604160199",
     "https://x.com/MoeFukada/status/2090731325640814847",
+    "https://x.com/LiveSquawk/status/2090707152604160199",
     "https://x.com/8pq3aioo/status/2086178183133728969",
     "https://x.com/platinum_1768_3/status/2079535377099178267"
-   ],
-   "engines": [
-    "ddgs:bing"
-   ],
-   "n_hits": 7
-  },
-  {
-   "query": "site:linkedin.com 指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast）",
-   "results": [
-    "https://www.linkedin.com/pulse/infinite-saas-factory-satya-nadella-1vwte/",
-    "https://ph.linkedin.com/company/jobstreetbyseekph",
-    "https://www.linkedin.com/feed/update/urn:li:share:7524157809698185216",
-    "https://es.linkedin.com/posts/fernando-modesto-fernandez-sequera-93163647_circular-oncdoft-dgcj-002-2026-del-01-de-activity-7501670725582434304-bSWu",
-    "https://my.linkedin.com/jobs/view/head-market-liquidity-risk-at-gxbank-4447134948",
-    "https://jp.linkedin.com/posts/kouichimatsuda_この規程いつ誰が変えたんだっけ-まずは当該規定の改定年月日一覧から該当条文-activity-7516616125946716160-mpkk",
-    "https://jp.linkedin.com/pulse/understanding-stationarity-differencing-transforming-ravichandran-ktwvc?tl=ja"
    ],
    "engines": [
     "ddgs:google"
@@ -512,52 +624,102 @@
    "n_hits": 7
   },
   {
+   "query": "site:linkedin.com 指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast）",
+   "results": [
+    "https://www.linkedin.com/posts/re-protocol_what-capital-means-in-reinsurance-activity-7495489575729999872-GNy2",
+    "https://jp.linkedin.com/posts/tomoki-yamada-490702281_%E6%9C%80%E6%96%B0%E5%8F%B7-activity-7498058507405905921-qSL3",
+    "https://ca.linkedin.com/in/lijun-sun-8101a716",
+    "https://www.linkedin.com/company/shlglobal",
+    "https://jp.linkedin.com/posts/masafumi-ota-66b81a35_日経ビジネス121号富士通特集を読みました-saasai内製化ローコードノーコード-activity-7401194937897279488-rmx6",
+    "https://www.linkedin.com/feed/update/urn:li:share:7524157809698185216",
+    "https://jp.linkedin.com/posts/kouichimatsuda_この規程いつ誰が変えたんだっけ-まずは当該規定の改定年月日一覧から該当条文-activity-7516616125946716160-mpkk",
+    "https://pe.linkedin.com/feed/update/urn:li:activity:7339462229903253504/",
+    "https://jp.linkedin.com/pulse/understanding-stationarity-differencing-transforming-ravichandran-ktwvc?tl=ja"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
    "query": "site:facebook.com 指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast）",
    "results": [
+    "https://www.facebook.com/permalink.php?id=100000417351387&story_fbid=749761858381052",
+    "https://www.facebook.com/media/set/?vanity&set=a.122106405332595390",
     "https://www.facebook.com/BankofJapan/posts/企業向けサービス価格指数2020年基準改定の基本方針日本銀行では現在企業向けサービス価格指数の基準改定に向けた作業を進めています今般改定の基本方針が固まりました/696081928988305/",
     "https://www.facebook.com/nliresearch/posts/消費者物価指数-2025年-基準改定-にみる-暮らしの変化ネクタイが外れシャインマスカットが加わった５年消費者物価指数の2025年基準改定が2026年７月分から/1600657061855698/",
     "https://www.facebook.com/Japan.RIETI/posts/ノンテクニカルサマリー卸売小売サービス価格指数の長期遡及推計価格数量の分離問題と生産性野村-浩二-ファカルティフェローを掲載いたしましたhttpswwwriet/2843003312458175/",
     "https://www.facebook.com/EYJapanOfficial/photos/動画公開いまさら聞けない過年度遡及会計方針開示の基礎-過年度遡及-と-会計方針-開示について解説動画を公開しました会計方針表示方法会計上の見積りの定義や会計方針/1105713301566656/",
     "https://www.facebook.com/jarwa.or/posts/解説2025年度-損害保険大手4社による指数対応単価改定方針速報版はじめに指数対応単価とは指数対応単価とは自動車保険修理の際に損害保険会社が整備工場に支払う1時/1237854515012369/",
     "https://www.facebook.com/jarwa.or/photos/解説2025年度-損害保険大手4社による指数対応単価改定方針速報版はじめに指数対応単価とは指数対応単価とは自動車保険修理の際に損害保険会社が整備工場に支払う1時/1237854485012372/",
-    "https://www.facebook.com/TommysLegalService/videos/動画で解説申請中でも新基準全部が遡及するわけではありません永住許可ガイドラインの最終版が2026年10月1日に公開改定されました原則は2027年4月1日以降の申/3334548823601293/"
+    "https://www.facebook.com/taxpolicy/photos/前期損益修正の処理過年度遡及会計基準の導入によって過年度の経理処理のミスを訂正する際に前期損益修正を行わず修正再表示の処理を行うこととなっている-前期損益修正は/591797317513001/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 9
   },
   {
    "query": "指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast） note 社長",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.stat.go.jp/data/cpi/2025/sokyu.html",
+    "https://www.actuaries.jp/info/20251226-1.html",
+    "https://www.reuters.com/jp/markets/japan/WVNXT2CYG5MP7HKAWCFB4B5JWA-2026-08-07/",
+    "https://www.vrp-p.jp/acpedia/5900/",
+    "https://www.boj.or.jp/statistics/outline/notice_2025/not250925a.htm",
+    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/20080418_08.pdf",
+    "https://www.youtube.com/watch?v=oAqm6AzSMKk",
+    "https://www.fasf-j.jp/jp/wp-content/uploads/sites/2/asbj_20250307_05.pdf",
+    "https://jicpa.or.jp/specialized_field/81_2.html"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "指数の基準年の改定と遡及の作り直し系列を当時の公表値とつながない実務（基準改定・rebasing・backcast） X 投稿",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://www.actuaries.jp/info/20251226-2.html",
+    "https://www.facebook.com/takaichisanae/posts/%E6%B6%88%E8%B2%BB%E8%80%85%E7%89%A9%E4%BE%A1%E6%8C%87%E6%95%B0%E3%81%A7%E3%81%AF%E6%B6%88%E8%B2%BB%E8%80%85%E7%89%A9%E4%BE%A1%E3%81%AE%E6%B8%AC%E5%AE%9A%E7%B2%BE%E5%BA%A6%E3%81%AE%E7%B6%AD%E6%8C%81%E5%90%91%E4%B8%8A%E3%81%A8%E7%89%A9%E4%BE%A1%E6%8C%87%E6%95%B0%E3%81%AE%E6%9C%89%E7%94%A8%E6%80%A7%E3%81%AE%E7%A2%BA%E4%BF%9D%E3%81%AE%E8%A6%B3%E7%82%B9%E3%81%8B%E3%82%895%E5%B9%B4%E3%81%94%E3%81%A8%E3%81%AB%E5%9F%BA%E6%BA%96%E6%94%B9%E5%AE%9A%E3%82%92%E8%A1%8C%E3%81%84%E6%8E%A1%E7%94%A8%E3%81%99%E3%82%8B%E5%93%81%E7%9B%AE%E3%82%84%E3%82%A6%E3%82%A8%E3%82%A4%E3%83%88%E3%81%AA%E3%81%A9%E3%82%92%E8%A6%8B%E7%9B%B4%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99-%E5%85%88%E6%97%A58%E6%9C%887/1421394043419578/",
+    "https://www.vrp-p.jp/acpedia/5900/",
+    "https://www.fsa.go.jp/news/r8/hoken/20261109/20261109.html",
+    "https://www.amt-law.com/asset/pdf/bulletins2_pdf/260507.pdf",
+    "https://x.com/iaj_kouhou",
+    "https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000310105",
+    "https://www.asb-j.jp/jp/wp-content/uploads/sites/4/20251029_CL26.pdf",
+    "https://jicpa.or.jp/news/public_relations/files/yakuinkai-19-08-01_08-02.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
   },
   {
    "query": "index rebasing backcast series contemporaneous publication statistical break site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/feed/update/urn:li:activity:7529204424850927616/",
-    "https://www.linkedin.com/posts/barbara-birungi-96542a11_constructionmanagement-priceescalation-activity-7529211161620193280-aKBr",
-    "https://ca.linkedin.com/posts/international-association-of-survey-statisticians-iass_dataintegration-timeseries-activity-7039142358830985216-P2bm",
-    "https://cn.linkedin.com/in/潇雨-梁-742b78216",
-    "https://ca.linkedin.com/in/bill-thomas",
-    "https://es.linkedin.com/in/carmen-chicharro-b3a323b",
-    "https://ph.linkedin.com/in/beverlylorraineho"
+    "https://www.linkedin.com/posts/michael-the-data-guy-kaminsky_new-in-recast-counterfactual-or-what-if-activity-7388581552567349248-YFnk",
+    "https://www.linkedin.com/posts/michael-the-data-guy-kaminsky_not-recast-not-anyone-no-one-who-manages-activity-7259203019727081472-5B1a",
+    "https://www.linkedin.com/posts/digital-science_new-blog-post-when-a-researcher-makes-activity-7369723656194678793-Jalf",
+    "https://www.linkedin.com/posts/sira-srinives-06a50649_country-wise-retraction-analysis-from-2022-activity-7289038295785713664-ZjZr",
+    "https://www.linkedin.com/posts/quantdev_a-backtest-that-uses-the-earnings-figure-activity-7474948604953284608-nloK",
+    "https://www.linkedin.com/posts/clacinak_are-we-on-the-brink-of-the-most-significant-activity-7191066267871506432-yov1",
+    "https://www.linkedin.com/company/retractionwatch",
+    "https://www.linkedin.com/posts/5gh_the-decrease-in-retraction-numbers-in-recent-activity-7489516759041880064-ghBM",
+    "https://www.linkedin.com/posts/gavin-buckingham-45b0b527_sage-retracts-eight-papers-by-former-radboud-activity-7483177567324348417-Rb_o",
+    "https://www.linkedin.com/posts/retractionwatch_weekend-reads-springer-nature-retracts-papers-activity-7405594278703542272-ceLQ"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 17
   }
  ],
  "missing": {},
  "new_this_run": {},
- "runs": 16,
+ "runs": 17,
  "first_researched_at": "2026-11-06T07:05:17.932722+00:00"
 }

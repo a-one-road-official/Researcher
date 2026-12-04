@@ -1,0 +1,397 @@
+{
+ "name": "Uni-tech Precision Co., Ltd.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T17:34:01.190484+00:00",
+ "official_url": "http://www.utechtw.com/",
+ "identified_by": "search:ddgs:google:Uni-tech Precision",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Uni-Tech Precision Co., Ltd.",
+    "url": "http://www.utechtw.com/",
+    "pass": 1
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Uni-Tek Precision Revenue, Growth & Competitor ProfileUni-Tech Revenue, Funding & ValuationUnitech (NSE:UNITECH) Financials Overview - Stock AnalysisUnitech Financials - Craft.coUNI-TECH PRECISION PRIVATE LIMITED - Company ProfileUnitech Precision - Crunchbase Company Profile & Funding — Nov 23, 2026 · A competitive analysis shows these companies are in the same general field as Uni-Tek Precision,",
+    "url": "https://incfact.com/company/unitekprecision-phoenix-az/",
+    "pass": 3
+   },
+   {
+    "quote": "UNI-TECH PRECISION PRIVATE LIMITED - Company Profile — Mar 31, 2019 · Explore the complete profile of UNI-TECH PRECISION PRIVATE LIMITED, including financials and company filings, contact details, and much more on Tracxn.",
+    "url": "https://tracxn.com/d/legal-entities/india/uni-tech-precision-private-limited/__iWGORTKDasqDYhCkH1_zbCOJcyTtr2iljB2mrBponJw",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Dominic Shafer - Vice President of Operations @ Unitech ...Uni-Tech Machines | LinkedInUnicut Precision - LinkedInUnitech Co., Ltd. | LinkedInUsitech Précision inc. | LinkedIn My experience spans rigid plastics manufacturing, blow molding technology, precision machining, and engineering solutions. For over 40 years, UNI-TECH MACHINES has been manufacturing reliable machine tools for engineering an",
+    "url": "https://www.linkedin.com/in/dominic-shafer-ba093766",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.utechtw.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://unitech-net.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitech-net.jp/en/pages/47/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upt-co.com/case-study/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ute.com/jp/about",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unigroupjp.com/%E4%BC%9A%E7%A4%BE%E6%A1%88%E5%86%85/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.umc.com/ja/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitech-net.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitech-net.jp/en/pages/34/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitech-th.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ute.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uniprecision.com/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitech.uk.com/case-studies-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prezi.com/p/mnfw2htxb4i8/unitech-case-study-presentation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.uniprecision.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fitsmallbusiness.com/best-white-label-crm/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.text.com/blog/saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/unitech-precision/1rw829cxtp23itqjn",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/unitekprecision-phoenix-az/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/uni-tech-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/nse/UNITECH/financials/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/in/dominic-shafer-ba093766",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Uni-tech Precision",
+   "results": [
+    "http://www.utechtw.com/",
+    "https://uintahprecision.com/",
+    "https://www.uniprecision.com/",
+    "https://www.uni-techengineers.com/",
+    "http://unitechworld.com/Home",
+    "https://unitechprecision.linker.store/about-us",
+    "http://www.uni-tech.net.cn/en/index.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision 日本 導入",
+   "results": [
+    "https://unitech-net.jp/en/",
+    "https://unitech-net.jp/en/pages/47/",
+    "https://upt-co.com/case-study/",
+    "https://www.ute.com/jp/about",
+    "https://www.ute.com/jp",
+    "https://www.uni-tech.co.jp/",
+    "https://www.uni-technology.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.unigroupjp.com/会社案内/",
+    "https://www.jabra.com/ja-jp/where-to-buy/authorized-distributors",
+    "https://www.umc.com/ja/",
+    "https://www.intuitive.com/ja-jp/about-us/company/legal/corporate-profile",
+    "https://fs-jp.uct.com/",
+    "https://www.uctec.com/company/",
+    "https://www.smith-nephew.com/ja-JP/contact-us/CompanyInfo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision Japan",
+   "results": [
+    "https://unitech-net.jp/en/",
+    "https://unitech-net.jp/en/pages/34/",
+    "https://www.unitech-th.com/en/",
+    "https://www.ute.com/jp",
+    "https://www.unitechjp.com/",
+    "https://www.unitekjapan.co.jp/",
+    "https://uni-japan.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision manufacturing customer case study",
+   "results": [
+    "https://www.uniprecision.com/case-studies",
+    "https://www.unitech.uk.com/case-studies-overview/",
+    "https://prezi.com/p/mnfw2htxb4i8/unitech-case-study-presentation/",
+    "https://www.uniprecision.com/",
+    "https://casestudies.ui.com/",
+    "http://unitechworld.com/Home",
+    "https://www.infotech.com/customer-case-studies/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/reseller-program/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://fitsmallbusiness.com/best-white-label-crm/",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://insighto.ai/blog/white-label-reseller-programs/",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://unity.com/partners/resellers"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/unitech-precision/1rw829cxtp23itqjn",
+    "https://incfact.com/company/unitekprecision-phoenix-az/",
+    "https://prospeo.io/c/uni-tech-revenue",
+    "https://stockanalysis.com/quote/nse/UNITECH/financials/",
+    "https://tracxn.com/d/legal-entities/india/uni-tech-precision-private-limited/__iWGORTKDasqDYhCkH1_zbCOJcyTtr2iljB2mrBponJw",
+    "https://www.crunchbase.com/organization/unitech-precision",
+    "https://craft.co/unitech-677/financials"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Uni-tech Precision",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/ready_guppy3801",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/amatsuka65homare",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Uni-tech Precision",
+   "results": [
+    "https://x.com/unitechcasting",
+    "https://x.com/enterprise_uni",
+    "https://x.com/unitechscaff",
+    "https://x.com/unitech_auto",
+    "https://x.com/TextileValue/status/2122985667554853005",
+    "https://x.com/unitechltd",
+    "https://x.com/UnitechCorp"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Uni-tech Precision",
+   "results": [
+    "https://in.linkedin.com/company/unitech-precision-pvt-ltd",
+    "https://www.linkedin.com/company/uniprecision-usa",
+    "https://www.linkedin.com/in/dominic-shafer-ba093766",
+    "https://in.linkedin.com/company/uni-tech-machines",
+    "https://uk.linkedin.com/company/unicut-precision",
+    "https://jp.linkedin.com/company/unitech-isehara",
+    "https://ca.linkedin.com/company/usitech-precision"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Uni-tech Precision",
+   "results": [
+    "https://www.facebook.com/unitech-precision-155897477782754/",
+    "https://www.facebook.com/UNITECH-PRECISION-TOOLS-1666175690282356/",
+    "https://www.facebook.com/Uniprecision/",
+    "https://www.facebook.com/groups/330354600499964/",
+    "https://www.facebook.com/Unitech-precision-sdnbhd-343622968985134/",
+    "https://www.facebook.com/unitechcasting/",
+    "https://www.facebook.com/Unitech-Precision-Engineering-104879512178498/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "http://www.utechtw.com/",
+    "https://unitech-net.jp/en/pages/37/",
+    "https://www.twincn.com/item.aspx?no=62632202",
+    "https://unitech-net.jp/en/pages/33/",
+    "https://www.findcompany.com.tw/en/Uni-tech+Precision+Co.,+Ltd.",
+    "https://www.findcompany.com.tw/宇德精密股份有限公司"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Uni-tech Precision X 投稿",
+   "results": [
+    "http://www.utechtw.com/",
+    "https://www.timtos.com.tw/en/exhibitor/1AC4CEBB3F48C0AA187FC2FB079D6D467E2C60E7F2CA960E/info.html?vt=company-name&cr=3&cate=U",
+    "http://www.uni-tech.net.cn/en/index.html",
+    "https://unitech-net.jp/en/",
+    "https://new.precisionconference.com/chinavis",
+    "https://new.precisionconference.com/user/register",
+    "https://x.com/herbertong/status/2127073852908089562"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索13回）"
+ }
+}

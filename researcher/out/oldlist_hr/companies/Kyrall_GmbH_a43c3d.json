@@ -1,0 +1,625 @@
+{
+ "name": "Kyrall GmbH",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜未接触",
+ "researched_at": "2026-12-04T17:05:37.233111+00:00",
+ "official_url": "https://www.kyrall.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "Kyrall GmbH | Exhibitor Formnext 2026 — Kyrall GmbH | Exhibitor Formnext 2026 Formnext https://formnext.mesago.com > kyrall...",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kyrall-gmbh.html",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Any terms and conditions of the Customer shall not apply, regardless of whether they conflict with, supplement or deviate from these Terms, even if the Provider does not expressly object to them or the Customer refers to them in any form.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Services are expressly not provided to consumers within the meaning of Section 13 of the German Civil Code (\"BGB\"). By accepting these Terms, the Customer confirms that it does not qualify as a consumer.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Contracts for the provision of Services are formed based on an offer made by the Provider (\"Offer\") and the unconditional acceptance of this offer by the Customer (\"Contracts\").",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Offer may be presented to the Customer via the Provider's website or transmitted electronically, including by email, for example together with a link to a payment page, order confirmation page, or acceptance page. Offers made by the Provider are non-binding and may be withdrawn by the Provider at any time prior to acceptance by the Customer, unless the Offer is expressly designated as binding.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "clicking an acceptance button (e.g., \"Accept\", \"Agree\", \"Register\", \"Order with obligation to pay\", or similar wording) on the Provider's website or acceptance page;",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "completing a registration or order process;",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "completing a payment process via a payment link provided by the Provider; or",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Provider and the Customer agree that all communications shall be conducted electronically.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Unless expressly agreed otherwise, the Services shall only have those characteristics that have been expressly agreed upon. Such characteristics shall only constitute guarantees if the Provider has expressly assumed liability irrespective of fault or has expressly designated them as guarantees. Any guarantee must be made in writing to be valid.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Quality requirements or other performance criteria (such as IT security, compliance, programming, or documentation requirements) shall only form part of the Contract if they are expressly included at the time the Contract is concluded and have been expressly and unconditionally confirmed by the Provider.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Brochures, advertising materials or information provided on websites by the Provider shall only become part of the Contract if this is expressly agreed.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Provider reserves the right to engage subcontractors in the performance of its Services.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Provider may render services for the creation, adaptation and/or parametrisation of 3D models or other design outputs using the Software (\"Model Services\"). Model Services, their scope, timelines and commercial terms are set out exclusively in the respective Offer.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "All provisions of these Terms that by their nature can reasonably apply to the Model Services and the Customer Output shall apply mutatis mutandis to the Model Services and the Customer Output, unless expressly agreed otherwise in the Offer or in this Model Services section.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the Services, the Software includes the provision of templates and configuration options, as well as the ability to combine such templates according to Customer needs. In addition, the Software offers features that enable users to upload or incorporate models, images, and drawings into the Software.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Software is intended solely as an auxiliary technical resource and do not substitute the independent judgement or advice of qualified professionals.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "This right of use may not be sublicensed or otherwise made available to third parties unless the Offer expressly provides for sublicensing, for example to affiliates of the Customer.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Provider will provide the Customer with the access credentials required for identification and authentication to use the Software. The Customer is not permitted to disclose these credentials to third parties.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Notwithstanding the rights of use granted under Terms, the Provider retains all rights to the Software.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Provider may update and enhance the content and functionality of the Software at any time to ensure continued quality (\"Update\"). During the term of the Contract, the Provider will supply all Updates necessary to maintain Software.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "If an Update is required to be installed or activated by the Customer, and the Customer fails to do so despite being prompted by the Provider, the Provider shall not be liable for any defect in the Software that results from the absence of such Update.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Provider reserves the right to modify the Software, including its features and functionalities, within the scope of Updates and ongoing development. This may also involve restricting or discontinuing individual features, provided such changes are necessary for technical, security, regulatory, or market adaptation reasons.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "If the Customer objects and the Provider is thereby materially and unreasonably hindered in continuing to provide the Services (wholly or in material part), the Provider shall be entitled to terminate the Contract for cause with immediate effect. In such a case, any fees paid in advance for periods after the effective date of termination will be refunded on a pro rata basis.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Improvements, innovations, or substantially new features of the Software (\"Upgrades\") are not included within the scope of the maintenance services owed under the Contract. Upgrades may be provided subject to separate remuneration and a separate agreement. However, the Provider reserves the right to make such Upgrades available free of charge at its own discretion.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Software is not designed as a high-availability solution. The Provider shall provide the Software with commercially reasonable availability and shall take appropriate measures to ensure this; the maximum average availability owed over a calendar year is 98%. Outages due to Maintenance Services are not considered a limitation of availability.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Quality requirements or other performance criteria (such as IT security, compliance, programming, or documentation requirements) shall only form part of the Contract if they are expressly included at the time the Contract is concluded and have been expressly and unconditionally confirmed by the Provider.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Brochures, advertising materials or information provided on websites by the Provider shall only become part of the Contract if this is expressly agreed.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "As part of the Services, the Software includes the provision of templates and configuration options, as well as the ability to combine such templates according to Customer needs. In addition, the Software offers features that enable users to upload or incorporate models, images, and drawings into the Software.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "a) the development, design, manufacture, acquisition, storage, testing, or deployment of prohibited weapons under applicable law, including but not limited to chemical, biological, radiological, or nuclear weapons;",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "15. Warranty",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Warranty is excluded for defects resulting from use of the Software that is not in accordance with these Terms or the intended purpose.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Warranty claims become time-barred after twelve (12) months.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Regardless of any fault on the part of the Provider, liability for fraudulent concealment of defects, for the assumption of a guarantee or procurement risk, and liability under the German Product Liability Act (Produkthaftungsgesetz) remains unaffected.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Any exclusion or limitation of the Provider's liability for damages under the foregoing provisions shall also apply to the personal liability of the Provider's corporate bodies, employees, representatives, agents and shall extend as well to statutory liability in tort.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "This Data Processing Agreement (\"DPA\") forms an integral part of the Terms and is concluded upon execution of the Contract between the Provider and the Customer (\"Parties\"). The Provider is hereinafter referred to as the \"Processor\" and the Customer as the \"Controller\".",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "a) Employees of the Controller,",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Controller consents to the Processor using sub-processors. The sub-processors currently engaged are listed in Annex 1. The Processor shall inform the Controller before engaging or replacing sub-processors after the conclusion of this DPA.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "At the request of the Controller, the Processor shall authorise and contribute to the monitoring of compliance with the data protection obligations of this DPA. When deciding whether to carry out an inspection, the Controller shall take into account relevant certifications or other evidence of the Processor.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "Insofar as legally or contractually obligatory acts of cooperation on the part of the Processor result in a disproportionate effort in relation to the contractually agreed remuneration, the Processor may demand reasonable compensation for this from the Controller.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "The Offer may be presented to the Customer via the Provider's website or transmitted electronically, including by email, for example together with a link to a payment page, order confirmation page, or acceptance page. Offers made by the Provider are non-binding and may be withdrawn by the Provider at any time prior to acceptance by the Customer, unless the Offer is expressly designated as binding.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "b) Contact data (e.g. email address, phone number, address),",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   },
+   {
+    "quote": "The Controller has the right to issue instructions to the Processor at any time regarding the type, scope and procedure of data processing. The instructions must be issued in text form (e.g. e-mail). The Controller is responsible for the legality and documentation of the instructions.",
+    "url": "https://kyrall.com/terms-and-conditions",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Osama Atwi – Co-Founder @Kyrall | Building Software for the ...加藤貞顕 - WikipediaKyrallKyrall 2026 Company Profile: Valuation, Funding & Investors ...Kyrall GmbH, München | Firmenauskunft - Creditreformコアラ社長｜note Co-Founder @Kyrall | Building Software for the Hardware Industry · Building software for the hardware industries · Berufserfahrung: Kyrall · Ausbildung: Technical University of Munich ·... ",
+    "url": "https://de.linkedin.com/in/osama-atwi-abb367197",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.kyrall.com",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/watch?v=3BDyw9EEdIg",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.carlyle.com/ja/carlyle-japan",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kiekert.com/en/kiekert-japan/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.catalent.com/clinical-supply-services/services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://k-and-r.co.jp/about-us/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cherry.de/ja-jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://metoree.com/companies/13740/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kawaguchi-support.jp/news/detail0001.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyrall.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kyowakirin.com/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/kyrall",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kyrall-gmbh.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kyrall.com/terms-and-conditions",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://c3.ai/customers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.totalum.app/blog/white-label-ai-app-builder-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sales-mind.ai/en/white-label/saas",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://app.dealroom.co/companies/kyrall",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/897156-91",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/aikyro.com",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://multiples.vc/private-comps/kling-ai",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/in/osama-atwi-abb367197",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Kyrall GmbH 日本 導入",
+   "results": [
+    "https://www.youtube.com/watch?v=3BDyw9EEdIg",
+    "https://www.carlyle.com/ja/carlyle-japan",
+    "https://www.kiekert.com/en/kiekert-japan/",
+    "https://japan.catalent.com/clinical-supply-services/services/",
+    "https://www.kla.com/ja",
+    "https://answers.and-pro.jp/pharmanews/14154/",
+    "https://www.qlar.com/jp/about-us",
+    "https://www.carel-japan.com/company-japan/",
+    "https://www.genome.jp/kegg/drug/jp08328.html",
+    "https://kyrall.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kyrall GmbH 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://k-and-r.co.jp/about-us/partner",
+    "https://www.cherry.de/ja-jp/%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "https://metoree.com/companies/13740/distributors/",
+    "https://www.kawaguchi-support.jp/news/detail0001.html",
+    "https://www.rix.co.jp/company/info/detail/000089.html",
+    "https://www.thk.com/jp/ja/company/overseas_base/",
+    "https://tark-solutions.com/ja/contact/authorized-distributor",
+    "https://www.saibou.jp/agency/",
+    "https://prtimes.jp/main/html/rd/p/000000005.000102588.html",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kyrall GmbH Japan",
+   "results": [
+    "https://kyrall.com/",
+    "https://www.kyowakirin.com/index.html",
+    "https://www.linkedin.com/company/kyrall",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/kyrall-gmbh.html",
+    "https://www.knoell.com/en/locations/japan",
+    "https://kyrall.ghost.io/today-were-officially-launching-kyrall/",
+    "https://www.mcra.com/japan",
+    "https://kyowakirininternational.com/",
+    "https://www.kuraray.com/global-en/",
+    "https://kyrall.ghost.io/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Kyrall GmbH manufacturing customer case study",
+   "results": [
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://kyrall.com/terms-and-conditions",
+    "https://c3.ai/customers",
+    "https://www.globalshopsolutions.com/manufacturing-case-studies",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://ketiv.com/customer-stories/",
+    "https://www.factory-twin.com/casestudies",
+    "https://www.rockwellautomation.com/en-us/company/news/case-studies.html",
+    "https://www.synera.ai/case-studies",
+    "https://kyrall.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kyrall GmbH white label OR reseller OR partner program",
+   "results": [
+    "https://www.agentz.ai/partners",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.totalum.app/blog/white-label-ai-app-builder-2026",
+    "https://sales-mind.ai/en/white-label/saas",
+    "https://wayfront.com/features/resellers",
+    "https://elfsight.com/affiliate-program/articles-saas-white-label/",
+    "https://wolfbot.ai/partners",
+    "https://webinone.com/reseller-program",
+    "https://www.trillesai.com/partners",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Kyrall GmbH founded funding employees revenue",
+   "results": [
+    "https://app.dealroom.co/companies/kyrall",
+    "https://pitchbook.com/profiles/company/897156-91",
+    "https://getlatka.com/companies/aikyro.com",
+    "https://multiples.vc/private-comps/kling-ai",
+    "https://www.linkedin.com/posts/osama-atwi-abb367197_today-were-officially-launching-kyrall-activity-7479792154916188160-AkJl",
+    "https://xometry.pro/en/articles/ai-interviews-kyrall/",
+    "https://growjo.com/company/KYKLO",
+    "https://tracxn.com/d/companies/kyp/__YI-wkEBs1NozOoGIPkjJMIXxJVv0dSGWCB53uk2-RyQ",
+    "https://leadiq.com/c/kyra/5a1d9d8723000059008d6190",
+    "https://www.crunchbase.com/organization/kyrall"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Kyrall GmbH",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/topic/language_learning",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/cgbeginner/n/n5856d402f125"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Kyrall GmbH",
+   "results": [
+    "https://x.com/osaAtwi/status/2074154043375595984",
+    "https://x.com/kyrall_",
+    "https://x.com/Kyndryl",
+    "https://x.com/kyr4nb",
+    "https://x.com/Kyrzel1",
+    "https://x.com/kyr0de",
+    "https://x.com/Kyral3D",
+    "https://x.com/marcusyul/status/2074170897821245905",
+    "https://x.com/eptastudios/status/2108210826045751772",
+    "https://x.com/clayul/status/2074158596179345768"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "site:linkedin.com Kyrall GmbH",
+   "results": [
+    "https://www.linkedin.com/company/kyrall",
+    "https://de.linkedin.com/in/osama-atwi-abb367197",
+    "https://www.linkedin.com/posts/osama-atwi-abb367197_today-were-officially-launching-kyrall-activity-7479792154916188160-AkJl",
+    "https://www.linkedin.com/posts/kyrall_bavariamakes-kyrall-advancedmanufacturing-activity-7437129223103905792-30iA",
+    "https://de.linkedin.com/in/ben-stickelbrucks",
+    "https://www.linkedin.com/posts/stephenholmesd3d_kyrall-launches-its-ai-automated-cad-modeller-activity-7479849364543188992-txwT",
+    "https://www.linkedin.com/posts/wernerph_kyrall-just-launched-the-ai-design-agent-activity-7479802231618256896-YlwT",
+    "https://de.linkedin.com/jobs/view/working-student-cad-design-at-kyrall-4479037135",
+    "https://de.linkedin.com/in/syed-mohammed-yasin",
+    "https://de.linkedin.com/company/kyrall"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Kyrall GmbH",
+   "results": [
+    "https://www.facebook.com/Kyndryl/photos/",
+    "https://www.facebook.com/Kyndryl/",
+    "https://www.facebook.com/groups/1109837229497220/",
+    "https://www.facebook.com/xometryeurope/",
+    "https://www.facebook.com/NCGraphics/",
+    "https://www.facebook.com/people/Kral-GmbH/61552647382169/",
+    "https://www.facebook.com/kuechenkrall/",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/kralpumpen/about/",
+    "https://www.facebook.com/kyrall.2025/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "Kyrall GmbH note 社長",
+   "results": [
+    "https://lp.startup-db.com/media/articles/piece-of-cake",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://kyrall.com/",
+    "https://de.linkedin.com/in/osama-atwi-abb367197",
+    "https://kyrall.ghost.io/",
+    "https://pitchbook.com/profiles/company/897156-91",
+    "https://firmeneintrag.creditreform.de/80339/8171403190/KYRALL_GMBH",
+    "https://note.com/koala_president"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Kyrall GmbH X 投稿",
+   "results": [
+    "https://kyrall.com/contact",
+    "https://epta.co/work/kyrall",
+    "https://x.com/karylhere/status/1894451615349751854",
+    "https://x.com/vodka_gimlet03/status/2125902679000129891",
+    "https://x.com/karylsclass/status/1909434092707266693",
+    "https://x.com/karylsclass/status/1856532752180433249",
+    "https://x.com/karylsinsights/status/1901012728539496864",
+    "https://x.com/karylsclass/status/1889152530224988176",
+    "https://x.com/kyrall_",
+    "https://kyrall.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

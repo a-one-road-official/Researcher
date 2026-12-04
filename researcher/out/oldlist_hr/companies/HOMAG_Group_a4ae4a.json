@@ -1,0 +1,876 @@
+{
+ "name": "HOMAG Group",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T17:24:39.470519+00:00",
+ "official_url": "https://www.homag.com/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "HOMAG Group Batch Size One Production - Furniture Manufacturing Case Study - YouTube",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group Batch Size One Production - Furniture Manufacturing Case Study",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "Automatech ORRA™ Multi-Pick Solution: One Hour of Seamless Production in 5 Minutes",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalized processes in furniture production: with app and software solutions from HOMAG",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "Wall Panel Processing with the HOMAG SAWTEQ S-400 Series Panel Saw | Stiles Machinery",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "Your Solutions for Batch Size 1 Furniture Production | #HOMAG",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "Storage and cutting process",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "High-end European office furniture manufacturer, Sedus explains the company's success with their modern Batch Size One plant of HOMAG Group technology. The plant is operated by the HOMAG Group production control system and exclusively produces customised parts.",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "Every 11 seconds a finished part leaves the networked production. By entering into networked production, Sedus is reacting to increasingly individual customer requirements.",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "This is the story of how a strategic partnership becomes a partnership of several live products.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Faster Go-To-Market, stable and improved applications",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "In mid-2022, HOMAG Group and Cadran formed a strategic partnership, a genuine co-development relationship where Cadran engineers work as an embedded extension of HOMAG’s product team.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG brings 60+ years of woodworking machinery expertise, a global customer base and deep domain knowledge of how production workshops operate. Cadran brings full-stack engineering, cloud-native architecture, automated quality assurance and the agility of a focused team that ships production code every sprint.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Over four-plus years, that partnership has produced several purpose-built products: materialManager (material management at the machine level) and HOMAG INTELLIGENCE (the unifying platform connecting sales, design and production). Each product solves a different problem. Together, they form the digital backbone of modern furniture manufacturing.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalizing furniture manufacturing isn’t one problem. It’s three.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Ensuring correct machine parameters and sequences to prevent rework and waste.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Connecting sales and design to production and delivery across a vast ecosystem.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Building on an established partnership, HOMAG brought Cadran on board to co-engineer the intelligent design library system that powers HOMAG Intelligence. Together, we turned proven furniture construction rules into a flexible, cloud-based capability that brings design expertise into every project and makes sure what’s configured can actually be built.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Streamlines end-to-end data flow from sales to production without manual handoffs.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Manages complex production across internal and external networks.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Real-time analytics provide a foundation for AI-driven optimization.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Plug-and-play operation ensures quick team onboarding.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "materialManager is HOMAG’s web-based application for centralizing material data, inventory, and allocations. It replaces the spreadsheets, local databases, and mental inventories that most workshops rely on with a single, cloud-connected platform.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "The evolution. materialManager Advanced takes the data foundation and adds machine-level intelligence. Where materialManager tells you what material to use, Advanced tells the machine how to process it.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Prevents defects by alerting operators if tools are incompatible with the loaded material.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Provides real-time tracking of tool usage, history, and maintenance needs.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "New features, integrations and performance improvements delivered continuously across all digital solutions. Cadran engineers participate in sprint planning, reviews and retrospectives. Dual Track Agile (discovery + delivery) used for HOMAG Intelligence to align validation and shipping work.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Production Code every sprint",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Playwright-driven end-to-end testing, comprehensive unit test coverage, nightly test runs and automatic regression on merges keep all three platforms stable. Performance monitoring and optimization ensure responsiveness as customer adoption grows. Bug resolution with guaranteed response times.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Live products in production across HOMAG’s global customer base.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Intelligence shipped on schedule. New features delivered faster across all products. Time-to-market for customer-requested capabilities shortened significantly.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Each product can evolve independently while integrating with the others. New modules added without rearchitecting the platform. Cloud-native design scales with customer growth.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Intelligence’s intelligent design libraries minimize configuration errors and rework by embedding tested rules into the platform’s core. Quality defects prevented at source.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "High-quality output at controlled costs. Efficient project management. No compromise on engineering standards.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": ", according to Revelio Labs workforce intelligence data.",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Coverage: Global workforce,",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "active job postings in",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "see job openings & hiring trends",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group's workforce has declined",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Q4 before recovering. Its workforce is concentrated most in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "), and Sales and Marketing (",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "), with Sales and Marketing growing fastest (up",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group's active job postings rose",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Sourced from Revelio Labs workforce data.",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Unlock hiring rate, attrition rate, and 12 additional workforce metrics for",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group's total workforce has grown from",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Western Europe accounts for the largest share of Homag Group's global workforce with approximately",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Drill into city-level data, hiring trends by region, and historic geographic shifts.",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group Job Openings and Hiring Trends (2023-2026)",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "annual active job postings from",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group's hiring is accelerating: active job postings rose",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Track new postings per month, role-level demand, and hiring velocity vs. peers.",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Revelio Labs tracks employee sentiment across Homag Group's workforce based on public professional data. Overall sentiment is negative and has declined year over year in",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Explore where the workforce is based",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "The average employee salary at Homag Group is approximately",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many new job postings does Homag Group open per year?",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "new job postings — about",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Track hiring trends by role",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Speak with a workforce expert about",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Subject to the approval of the Chinese antitrust authorities, the purchase contract is expected to become effective in the fall of 2020. The fixed purchase price to be paid by HOMAG is in the low double-digit million euro range. In addition, further performance-related payments are possible.",
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "HOMAG Group Batch Size One Production - Furniture Manufacturing Case Study - YouTube",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group Batch Size One Production - Furniture Manufacturing Case Study",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "ISG US - IMA Batch Size 1 manufacturing systems",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "High-end European office furniture manufacturer, Sedus explains the company's success with their modern Batch Size One plan",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "High-end European office furniture manufacturer, Sedus explains the company's success with their modern Batch Size One plant of HOMAG Group technology. The plant is operated by the HOMAG Group production control system and exclusively produces customised parts.",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group Case Study | Digitalizing the World’s Leading Woodworking Technology | Cadran",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Over four-plus years, that partnership has produced several purpose-built products: materialManager (material management at the machine level) and HOMAG INTELLIGENCE (the unifying platform connecting sales, design and production). Each product solves a different problem. Together, they form the digital backbone of modern furniture manufacturing.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalizing furniture manufacturing isn’t one problem. It’s three.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Digitalizing furniture manufacturing requires solving challenges at three distinct levels:",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Prevents defects by alerting operators if tools are incompatible with the loaded material.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Dynamic scaling across multiple roles ensures the right technical capabilities at each project stage. Specialized expertise in industrial software, systems integration and modern engineering practices.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group includes more than the HOMAG brand. The group encompasses multiple leading manufacturers of woodworking and timber construction machinery.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Read the WEINMANN Case Study",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Two companies within the same group chose Cadran independently. That’s not a coincidence, it’s the result of engineering quality that travels by reputation within an organization. The disciplines are the same: Engineering and Integration applied to manufacturing software. The domain knowledge deepens with every engagement.",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group AG (HG1) is an Industrial Manufacturing company that employs",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Manufacturing",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Benteler Automotive Skultuna AB",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "paint shops as well as final assembly, testing and filling technology for the automotive industry",
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Case Study | HOMAG Group - Visual Planning Software — Case Study | HOMAG Group - Visual Planning Software Visual Planning https://www.visual-planning.com > ca...",
+    "url": "https://www.visual-planning.com/en/testimonial/case-study-homag-group",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group Batch Size One Production - YouTube — HOMAG Group Batch Size One Production - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group Case Study - Cadran Technologies — HOMAG Group Case Study - Cadran Technologies Cadran Technologies https://www.cadran.eu > homag",
+    "url": "https://www.cadran.eu/case-study/homag",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group Batch Size One Production - Facebook — HOMAG Group Batch Size One Production - Facebook Facebook https://www.facebook.com > ... > Videos",
+    "url": "https://www.facebook.com/HOMAG.IND/videos/homag-group-batch-size-one-production-furniture-manufacturing-case-study/2150439391842153/",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group with significant increase in sales revenue and ... — HOMAG Group with significant increase in sales revenue and ... HOMAG https://www.homag.com > article > h...",
+    "url": "https://www.homag.com/en/company/news/news/article/homag-group-with-significant-increase-in-sales-revenue-and-earnings",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group Number of Employees 2026 - Revelio Labs — Homag Group Number of Employees 2026 - Revelio Labs Revelio Labs https://www.reveliolabs.com > emplo...",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group 2026 Company Profile - PitchBook — Homag Group 2026 Company Profile - PitchBook PitchBook https://pitchbook.com > company",
+    "url": "https://pitchbook.com/profiles/company/53009-20",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group strengthens its position in China — HOMAG Group strengthens its position in China Dürr Group https://www.durr-group.com > view",
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "pass": 3
+   },
+   {
+    "quote": "HOMAG Group AG (HG1.F) - Yahoo Finance Singapore — HOMAG Group AG (HG1.F) - Yahoo Finance Singapore Yahoo Finance Singapore https://sg.finance.yahoo.com > profile",
+    "url": "https://sg.finance.yahoo.com/quote/HG1.F/profile/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Homag Group Number of Employees 2026 | Employee Count & Headcount Data | Revelio Labs",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "total employees worldwide as of",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "from 5,356 employees in 2023 to 4,903 in 2026",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "of total employees, followed by North America and Eastern Europe.",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group employees by region",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Homag Group employees by department",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "globally. Employees in North America receive the highest compensation. Pay is lowest in Eastern Europe, at a median of",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "employees, down from",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Where are Homag Group employees located?",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "Most Homag Group employees are based in Western Europe (",
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "pass": 3
+   },
+   {
+    "quote": "“By this acquisition, our impact on the strategically important Chinese market will increase. With an integrated organization and highly competent employees, we are well positioned for future market growth and the trends towards increasing automation and digitalization,” says Pekka Paasivaara, CEO of the HOMAG Group.",
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "pass": 3
+   },
+   {
+    "quote": "Ralf W. Dieter, CEO of Dürr AG, says: “With this acquisition, HOMAG is opening up growth potential in the largest market of the furniture industry. The transaction is a further element of our acquisition strategy and shows that we are thinking beyond the corona crisis and positioning our business for the future.”",
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "pass": 3
+   },
+   {
+    "quote": "The HOMAG Group is the world’s leading supplier of woodworking machinery and systems. In 2019, the company generated sales of € 1.28 billion with around 6,600 employees.",
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "pass": 3
+   },
+   {
+    "quote": "The HOMAG Group is part of the Dürr Group and is the world’s leading supplier of woodworking machinery and systems, for example for the furniture production.",
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.homag.com/ja",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.homag.com/fileadmin/customers/walter-bosch-panel-s-400-flextec-header.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.homag.com/fileadmin/customers/De-Maat-Fabriek-HI-header.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.homag.com/fileadmin/customers/juergens-holzmanufaktur-centateq-P-110-Slim-cnc-bearbeitungszentrum-1.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.youtube.com/channel/UCZm4OCPF9Zncd1NOD6b3-sQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/homag.japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.instagram.com/homag.japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCZm4OCPF9Zncd1NOD6b3-sQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.instagram.com/homag.japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/channel/UCZm4OCPF9Zncd1NOD6b3-sQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.visual-planning.com/en/testimonial/case-study-homag-group",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.cadran.eu/case-study/homag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=0j22JYl44z4",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.agentz.ai/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reveliolabs.com/companies/homag-group/employees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/53009-20",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "status": "ok",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "HOMAG Group 日本 導入",
+   "results": [
+    "https://www.homag.com/en/company/locations/homag-japan",
+    "https://www.homag.com/ja",
+    "https://www.youtube.com/channel/UCZm4OCPF9Zncd1NOD6b3-sQ",
+    "https://www.instagram.com/homag.japan/",
+    "https://www.mokki-navi.com/maker-list/homag-japan.html",
+    "https://www.sinkai-wood.co.jp/news-detail.php?id=28&f=18&l=31",
+    "https://shachomeikan.jp/industry_article/4040",
+    "https://www.homag.com/ja/グループ情報/製造拠点情報/ホマッグジャパン株式会社",
+    "https://ja.woodandpanel.com/ウッドニュース/記事/ホマグが新しい木工プラットフォーム「ホマグ・インテリジェンス」を発表/",
+    "https://homagjp.wordpress.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "HOMAG Group 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.homag.com/en/company/locations/homag-japan",
+    "https://www.homag.com/en",
+    "https://www.instagram.com/homag.japan/",
+    "https://www.youtube.com/channel/UCZm4OCPF9Zncd1NOD6b3-sQ",
+    "https://shachomeikan.jp/industry_article/4040",
+    "http://www.marusan-s.com/machine/maker/a-z/homag/",
+    "https://www.homag.com/ja",
+    "https://metoree.com/companies/18831/",
+    "https://www.mokki-navi.com/maker-list/homag-japan.html",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HOMAG Group Japan",
+   "results": [
+    "https://www.homag.com/en/company/locations/homag-japan",
+    "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/%E3%83%9B%E3%83%9E%E3%83%83%E3%82%B0%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://www.instagram.com/homag.japan/",
+    "https://www.youtube.com/channel/UCZm4OCPF9Zncd1NOD6b3-sQ",
+    "https://www.homag.com/en",
+    "https://metoree.com/companies/18831/",
+    "https://shachomeikan.jp/industry_article/4040",
+    "https://www.homag.com/ja",
+    "https://tenshoku.mynavi.jp/company/385102/",
+    "https://digital.homag.com/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "HOMAG Group manufacturing customer case study",
+   "results": [
+    "https://www.homag.com/en/company/news/case-studies",
+    "https://www.visual-planning.com/en/testimonial/case-study-homag-group",
+    "https://www.youtube.com/watch?v=uMcLMKp8ZuI",
+    "https://www.cadran.eu/case-study/homag",
+    "https://www.facebook.com/HOMAG.IND/videos/homag-group-batch-size-one-production-furniture-manufacturing-case-study/2150439391842153/",
+    "https://www.okuma.com/knowledge-center/case-studies",
+    "https://www.durr-group.com/en/duerrmore/2019/homag-opens-door-to-digital-furniture-production",
+    "https://resources.sw.siemens.com/en-US/case-study-homag/",
+    "https://www.homag.com/en/career/homag-employee-stories"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HOMAG Group white label OR reseller OR partner program",
+   "results": [
+    "https://www.homag.com/en",
+    "https://boomerangme.com/blog/white-label-saas-software-for-resellers-and-agencies-the-ultimate-guide",
+    "https://www.youtube.com/watch?v=0j22JYl44z4",
+    "https://www.agentz.ai/partners",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://customgpt.ai/white-label-software-to-resell/",
+    "https://whitelabelapps.ca/blog/top-white-label-reseller-programs/",
+    "https://getquantic.com/become-white-label-software-reseller/",
+    "https://revops.ai/learn/white-label-saas-platform-for-agencies"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "HOMAG Group founded funding employees revenue",
+   "results": [
+    "https://www.homag.com/en/company/news/news/article/homag-group-with-significant-increase-in-sales-revenue-and-earnings",
+    "https://www.reveliolabs.com/companies/homag-group/employees",
+    "https://pitchbook.com/profiles/company/53009-20",
+    "https://www.durr-group.com/en/media/news/news-detail/view/homag-group-strengthens-its-position-in-china-78878",
+    "https://sg.finance.yahoo.com/quote/HG1.F/profile/",
+    "https://www.homag.com/en/company/news/news/article/homag-group-with-significant-improvement-in-earnings-in-fiscal-year-2025",
+    "https://www.zoominfo.com/c/homag-group/351978066",
+    "https://www.google.com/finance/quote/HG1:FRA",
+    "https://companiesmarketcap.com/inr/homag-group/revenue/",
+    "https://prospeo.io/c/homag-revenue"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com HOMAG Group",
+   "results": [
+    "https://note.com/thomasfa/n/n9d9993155a83",
+    "https://note.com/comaedade/n/n342e123bf943",
+    "https://note.com/kubobill/n/n27d969d18a9e",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/watarutida/n/n75017e960add",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:x.com HOMAG Group",
+   "results": [
+    "https://x.com/Machineseeker",
+    "https://x.com/_IDSL",
+    "https://x.com/tough_furniture",
+    "https://x.com/TheRealSangy35",
+    "https://x.com/OPUS_GROUP_",
+    "https://x.com/Maschinensuche",
+    "https://x.com/BearEraPod",
+    "https://x.com/DOMMUNE/status/1974001871414251574",
+    "https://x.com/GblBioethics"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:linkedin.com HOMAG Group",
+   "results": [
+    "https://www.linkedin.com/company/homag",
+    "https://de.linkedin.com/company/homag",
+    "https://ca.linkedin.com/company/homag-canada",
+    "https://be.linkedin.com/company/homag",
+    "https://ng.linkedin.com/company/homag/jobs",
+    "https://in.linkedin.com/company/homag-india",
+    "https://sg.linkedin.com/company/homag/jobs",
+    "https://de.linkedin.com/in/daniel-schmitt-homag",
+    "https://www.linkedin.com/jobs/homag-jobs-worldwide",
+    "https://zm.linkedin.com/company/homag?trk=products_details_guest_organization_image"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com HOMAG Group",
+   "results": [
+    "https://www.facebook.com/HOMAG/",
+    "https://www.facebook.com/p/HOMAG-Canada-100058955813599/",
+    "https://www.facebook.com/HOMAG/videos/",
+    "https://www.facebook.com/HomagAsia/",
+    "https://www.facebook.com/HOMAG.IND/",
+    "https://www.facebook.com/HOMAG/photos/",
+    "https://www.facebook.com/kronospan/posts/its-homag-treff-time-again-our-partners-homaggroup-are-opening-the-doors-of-thei/1096749682458224/",
+    "https://www.facebook.com/HOMAG.IND/videos/homag-indias-corporate-movie/615769656507552/",
+    "https://www.facebook.com/Homag-Group-104054859631095/",
+    "https://www.facebook.com/homagindustria/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "HOMAG Group note 社長",
+   "results": [
+    "https://www.homag.com/ja/%E9%81%8B%E5%96%B6%E8%80%85%E6%83%85%E5%A0%B1",
+    "https://www.homag.com/en/company/about-us/executive-supervisory-board",
+    "https://shachomeikan.jp/industry_article/4040",
+    "https://sogyotecho.jp/hommagroup-homma-interview/",
+    "https://www.homag.com/en/company/investor-relations/corporate-governance",
+    "https://note.com/atsushi0621",
+    "https://www.theofficialboard.jp/%E7%B5%84%E7%B9%94%E5%9B%B3/homag-group",
+    "https://dot.asahi.com/articles/-/292205?page=1",
+    "https://www.homag.com/ja/%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E6%83%85%E5%A0%B1/%E8%A3%BD%E9%80%A0%E6%8B%A0%E7%82%B9%E6%83%85%E5%A0%B1/%E3%83%9B%E3%83%9E%E3%83%83%E3%82%B0%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE",
+    "https://www.homag.com/en/company/about-us/homag-group"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "HOMAG Group X 投稿",
+   "results": [
+    "https://www.homag.com/en",
+    "https://finance.yahoo.com/quote/HG1.F/",
+    "https://www.linkedin.com/company/homag",
+    "https://www.facebook.com/HOMAG/",
+    "https://github.com/HomagGroup",
+    "https://www.instagram.com/homag.group/",
+    "https://www.youtube.com/watch?v=-QtZdhuI87A",
+    "https://www.homag.com/en/company/investor-relations/news-ad-hoc"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像3件／外部15頁・検索12回）"
+ }
+}

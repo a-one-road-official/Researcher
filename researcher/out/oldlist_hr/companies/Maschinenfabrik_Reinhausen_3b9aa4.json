@@ -1,0 +1,1391 @@
+{
+ "name": "Maschinenfabrik Reinhausen",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T17:42:02.396893+00:00",
+ "official_url": "https://www.reinhausen.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1868",
+    "url": "https://craft.co/maschinenfabrik-reinhausen",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "HQ",
+    "value": "Regensburg, DE | view all locations",
+    "url": "https://craft.co/maschinenfabrik-reinhausen",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue ( Y, 2024 )",
+    "value": "€1.2B",
+    "url": "https://craft.co/maschinenfabrik-reinhausen",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "As “THE POWER BEHIND POWER,” we are aware of the changes in our industry and our mission, and we were, are, and will remain your stabilizing force in volatile times. With the MR brand and solutions from more than 60 locations across five continents, we stand for innovation and quality Made by Reinhausen—regardless of where products are developed, manufactured, or assembled.",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Renewable energies, an increasing number of decentralized producers and thus more complicated grid management, aging equipment, and a shortage of skilled workers – the complexity of energy grids is constantly increasing. It is true that AI poses major challenges for the grids themselves due to its...",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Brazil is currently experiencing an expansion of photovoltaics on a historic scale. In just four years, installed capacity has multiplied – a success for the energy transition, but also a challenge for distribution networks, especially where many PV feeders are straining the voltage band. To...",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "How retrofits make transformers future-proof",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Indicators, protective devices, and bushings make a significant contribution to the safe and reliable operation of transformers. However, these accessories also age and need to be replaced. This is a good opportunity to retrofit, install additional useful aids, and upgrade the transformer. ...",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The Internet, streaming services, user accounts, communications software, operating systems, cloud storage -- our digitized world uses vast amounts of data every day, which are stored and processed in large data centers. They are part of the critical infrastructure, because even a small disruption...",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Steady winds, shallow water depths and a geographically favorable location - the North Sea is predestined for the construction of offshore wind farms. Currently, wind farms with a total output of 30 gigawatts are installed, most of them close to the coast. However, in order to realize the expansion...",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover all the products and services from MR",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "The new generation TAPCON® 230 with a new design and significantly improved hardware and software functions is the easy answer to digitalization and the energy revolution.",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Intuitive use, no training needed",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to ReinhausenShop, your independent access to a curated selection of field-proven, ready-to-order MR products for power transformers. Order simple, fast, and online, get instant quotes and enjoy transparent pricing.",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Please also read the interview with SBG",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "„From the manufacturer's point of view, I can say that we now have a very good and mature product.“",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "„The on-load tap-changer is supplied ready for installation and connection. This speeds up the production process.“",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "MR is a pioneer in the field of voltage regulating distribution transformers (VRDTs). The first pilot tests took place back in 2009 and the first series solution was presented in 2012. In 2016, Reinhausen introduced the ECOTAP® VPD®, the world's first high-speed resistor-type tap-changer for distribution transformers, and the third generation is now on the market.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "In this interview, he talks about the development of the ECOTAP® VPD®.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to ReinhausenShop, your independent access to a curated selection of field-proven, ready-to-order MR products for power transformers. Order simple, fast, and online, get instant quotes and enjoy transparent pricing.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Solutions: Professional help from a distance",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"Digitalization of the power grids will only work with comprehensive security measures\"",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The VRDT is the ideal solution to solve voltage problems in our distribution grids",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sunny prospects: Municipal solar storage devices",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Weatherproof cable testing for offshore wind parks",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "How retrofits make transformers future-proof",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Maximum protection against electric arcs",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Precise condition assessment of transformers with TESSA® APM",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Digital transformer check - MR provides training at thyssenkrupp's steelworks",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Get the most out of Green H2 - with proven MR Solutions",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"Transitioning to a solution provider presents a major opportunity for transformer manufacturers – and digitalization can help!\"",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "MESSKO® Thermo well and kick protection",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Pressure relief devices",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "MESSKO® MPREC® test bench",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Protective Relay RS2001",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "CEDASPE® CPR3",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Reinhausen ProductCERT",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Premium Service Provider",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Giovanni | Order Processing Lead Trissino Plant",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Ana-Maria | IT System Support Architect Professional",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Christiane | Project manager",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Sao Tome and Principe",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to ReinhausenShop, your independent access to a curated selection of field-proven, ready-to-order MR products for power transformers. Order simple, fast, and online, get instant quotes and enjoy transparent pricing.",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "in transformer production",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "We are providing IMPULSES for a sustainable energy future. Each time you visit the portal, you will find new and fascinating examples of how we are doing this.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "What we offer in terms of distribution and power transformers: an unparalleled, comprehensive product portfolio ranging from small disk de-energized tap-changers to premium on-load tap-changers as well as a global network of application and service specialists. Everything from a single source, with the performance promise of the market leader.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The energy transition is also making progress in South America. Brazil, Chile and Colombia in particular are investing heavily in the expansion of wind and solar power plants. In order for these to be connected to the grid, the grid infrastructure must be converted and smart transformers must be installed.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2012, Saxon-Bavarian Starkstrom-Gerätebau GmbH (SBG) has been delivering series-production VRDTs (regulated local grid transformers). Since then, they have become established as standard operating equipment for energy providers.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Siemens supplied 28 transformers for the converter station of a high-voltage direct current transmission (HVDC) project in China. And they included tap changers and composite hollow insulators from Reinhausen.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "\"Digitalization of the power grids will only work with comprehensive security measures\"",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "In this interview, Dr. Stephan Beirer of the information security consulting firm GAI NetConsult explains why cybersecurity must be considered in all aspects of the power grid.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Remote Solutions: Professional help from a distance",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent transformers and learning sensors relieve asset managers and improve performance and asset life.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "With ETOS®, our open operating system for power transformers, we are supporting grid operators in their efforts to digitalize critical equipment. In combination with VACUTAP® tap changers and intelligent MSENSE® sensors, we are creating the prerequisite for dynamically optimized operational management.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Rapidly growing PV feed-in is becoming a problem in many Brazilian distribution grids. The solution at particularly affected grid points: voltage regulating distribution transformers (VRDTs) with ECOTAP® VPD® III.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The next few years are crucial for the success of the energy transition. A drastic change is already taking place in how societies generate energy, says Professor Stephan Rupp.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The VRDT is the ideal solution to solve voltage problems in our distribution grids",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "For a more stable voltage supply in an increasingly strained distribution grid across the USA, Reinhausen provides the ECOTAP® VPD® I for single-phase transformers. A utility from Delaware shares its success story, highlighting the remarkable improvements achieved.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Durability, resource conservation and efficiency are central pillars of a sustainable economy. With our products and services, we are making a significant contribution to the energy transition and therefore to a climate-friendly future.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Sunny prospects: Municipal solar storage devices",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Clean solar power - one of the most important pillars of the energy transition. More and more private households are now producing their own green electricity. But how worthwhile are supplementary individual battery storage systems compared to municipal solutions?",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The North Sea as Europe's green power plant",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "What transformer manufacturers say about the VRDT: Reinhausen",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "What transformer manufacturers say about the VRDT",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "„From the manufacturer's point of view, I can say that we now have a very good and mature product.“",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "3. BEST - the largest transformer manufacturer in Turkey",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Find out here how network operators view the equipment",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Transformer manufacturers",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "What transformer manufacturers say about the VRDT",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The North Sea as Europe's green power plant",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Are wind farms the new power plants?",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "The MSCDN plant – the new \"power plant generator\" for stable grids",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Lean solutions for transformer manufacturers",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "\"Transitioning to a solution provider presents a major opportunity for transformer manufacturers – and digitalization can help!\"",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Cooperations for transformer manufacturer",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "Giovanni | Order Processing Lead Trissino Plant",
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "pass": 1
+   },
+   {
+    "quote": "transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "What transformer manufacturers say about the VRDT",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The energy transition is also making progress in South America. Brazil, Chile and Colombia in particular are investing heavily in the expansion of wind and solar power plants. In order for these to be connected to the grid, the grid infrastructure must be converted and smart transformers must be installed.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "If a de-energized tap-changer has to maintain a huge test voltage of 1,000 kV and switch 112 kV in a single step, you need real experts. That is why Canadian transformer manufacturer PTI came to Reinhausen.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Artificial intelligence is conquering more and more areas of life and also opening up enormous potential for the energy sector. But how can AI specifically help network operators, and what conditions must be met for this to happen?",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "With ETOS®, our open operating system for power transformers, we are supporting grid operators in their efforts to digitalize critical equipment. In combination with VACUTAP® tap changers and intelligent MSENSE® sensors, we are creating the prerequisite for dynamically optimized operational management.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The MSCDN plant – the new \"power plant generator\" for stable grids",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The conversion of energy systems to a sustainable power supply requires the use of a wide range of technologies to ensure the stable and secure operation of grids in the future as well. MSCDN plants are a practical solution.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Are wind farms the new power plants?",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Wind farms could play a key role in a successful and secure energy transition by supplying renewable energy and, as alternative power plants, simultaneously keeping grids stable.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The North Sea as Europe's green power plant",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Worldwide, transformers are getting older and older and have to perform better than ever before. How long can this continue? With a digital upgrade from MR, operators can better control and monitor their equipment and even extend its service life.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "If an arc forms in a transformer, this can have devastating consequences for the transformer surroundings. With the BPS - Burst Prevention System® - from Maschinenfabrik Reinhausen, grid operators can minimize the damage caused by such an incident.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Around 300 MR service technicians are on call worldwide. An order from the transmission grid operator ČEPS in the Czech Republic shows how regular tap-changer maintenance can support the secure energy supply of an entire country.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Harmonics can bring entire industrial operations to a halt. With the modular system \"Total Harmonic Solution\", Reinhausen Power Quality provides a useful tool to combat these unwanted grid disturbances.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage fluctuations are problems for industrial companies in all of Southeast Asia. Regulated distribution transformers protect production. The ECOTAP® VPD® takes on the task of regulation.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Recycling something which has already been used is one of the most important principles of sustainability. Hamburg is implementing this on a grand scale, with its wastewater treatment plant also generating electricity for the plant as well as for Hamburg’s residents.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "To ensure that power-intensive industrial processes continue to run reliably and cost-effectively even in the energy system of the future, we are introducing our power quality expertise and the system solutions we have derived from this wherever a reliable and feedback-free power supply is critical.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The complexity involved in producing transformers has increased considerably in recent years. A wide variety of systems, manufacturers, technologies, and extension options requires new expertise to be acquired and is gradually changing the process landscape. We are on hand to advise you.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Lean solutions for transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Increasing electricity demand, digitalization, energy transition - the demands on transformers in the global grid expansion are manifold. MR offers manufacturers such as Nantong Hyosung Co. Ltd in China lean system solutions to master this complexity.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "To also ensure grid stability in the future, grid operators can rely on support from their transformer manufacturers.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "\"Transitioning to a solution provider presents a major opportunity for transformer manufacturers – and digitalization can help!\"",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Components and solutions for transformer manufacturers: Reinhausen",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "Transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "What transformer manufacturers say about the VRDT",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "The North Sea as Europe's green power plant",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "Are wind farms the new power plants?",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "The MSCDN plant – the new \"power plant generator\" for stable grids",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "Lean solutions for transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "\"Transitioning to a solution provider presents a major opportunity for transformer manufacturers – and digitalization can help!\"",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "Cooperations for transformer manufacturer",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "Components and solutions for transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "The energy transition is also making progress in South America. Brazil, Chile and Colombia in particular are investing heavily in the expansion of wind and solar power plants. In order for these to be connected to the grid, the grid infrastructure must be converted and smart transformers must be installed.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "If a de-energized tap-changer has to maintain a huge test voltage of 1,000 kV and switch 112 kV in a single step, you need real experts. That is why Canadian transformer manufacturer PTI came to Reinhausen.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "The energy transition is also making progress in South America. Brazil, Chile and Colombia in particular are investing heavily in the expansion of wind and solar power plants. In order for these to be connected to the grid, the grid infrastructure must be converted and smart transformers must be installed.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/south-americas-champions-of-the-energy-transition",
+    "pass": 1
+   },
+   {
+    "quote": "New opportunities for transformer manufacturers",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/south-americas-champions-of-the-energy-transition",
+    "pass": 1
+   },
+   {
+    "quote": "The VACUTAP® VRL® is an innovative solution for controlling extreme currents and magnetic fields. The developers at Reinhausen were able to draw on over 30 years of experience in vacuum technology for its realization. The VACUTAP® VRL® offers numerous advantages for both transformer manufacturers and network operators.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/time-of-the-giants-xxl-transformers-for-more-power",
+    "pass": 1
+   },
+   {
+    "quote": "If a de-energized tap-changer has to maintain a huge test voltage of 1,000 kV and switch 112 kV in a single step, you need real experts. That is why Canadian transformer manufacturer PTI came to Reinhausen.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/oversized-de-energized-tap-changers",
+    "pass": 1
+   },
+   {
+    "quote": "SBG was one of the pioneers in the field of regulated distribution grid transformers. Since as early as 2012, the transformer manufacturer has produced VRDTs with the ECOTAP® VPD® on-load tap-changer from Reinhausen. Managing Director Erwin Birbacher and Head of Sales Michael Bühnert report on their experiences.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/we-are-in-a-growth-market-with-the-vrdt",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The Internet, streaming services, user accounts, communications software, operating systems, cloud storage -- our digitized world uses vast amounts of data every day, which are stored and processed in large data centers. They are part of the critical infrastructure, because even a small disruption...",
+    "url": "https://www.reinhausen.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "No steel without electricity - but the purchase of new transformers costs a lot of time and money. The employees at thyssenkrupp in Duisburg therefore rely on the TESSA® FLEETSCAN 2D evaluation system from MR.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "The complexity involved in producing transformers has increased considerably in recent years. A wide variety of systems, manufacturers, technologies, and extension options requires new expertise to be acquired and is gradually changing the process landscape. We are on hand to advise you.",
+    "url": "https://www.reinhausen.com/impulses",
+    "pass": 1
+   },
+   {
+    "quote": "Voltage regulating distribution transformers (VRDTs) have become an integral part of distribution grids. The ECOTAP® VPD® from MR was a key prerequisite for enabling transformer manufacturers to build affordable equipment suitable for mass production.",
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "pass": 1
+   },
+   {
+    "quote": "US dollar revenue by 2050 – that's what the hydrogen economy is counting on.",
+    "url": "https://www.reinhausen.com/impulses/stable-and-cost-effective-power-supply-in-industry/get-the-most-out-of-green-h2-with-proven-mr-solutions",
+    "pass": 1
+   },
+   {
+    "quote": "34 Hidipo Hamutenya Street, P.O.Box 822, Swakopmund",
+    "url": "https://www.reinhausen.com/portfolio/oltc-services/certified-service-partner",
+    "pass": 1
+   },
+   {
+    "quote": "of our production, 70% of our employees",
+    "url": "https://www.reinhausen.com/company",
+    "pass": 1
+   },
+   {
+    "quote": "Sustainability is part of our core values. As a family-owned company, we take a long-term perspective and combine business success",
+    "url": "https://www.reinhausen.com/company/sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "and highlights how sustainability is an increasingly integral part of how we create value for our customers, our employees and society.",
+    "url": "https://www.reinhausen.com/company/sustainability",
+    "pass": 1
+   },
+   {
+    "quote": "Our employees are the foundation of our success. We are committed to providing a safe and healthy working environment, promoting professional development, and fostering a culture built on respect, collaboration, and diversity.",
+    "url": "https://www.reinhausen.com/company/sustainability/sustainability-at-reinhausen",
+    "pass": 1
+   },
+   {
+    "quote": "Social responsibility towards employees and third parties is of central importance to the REINHAUSEN Group.",
+    "url": "https://www.reinhausen.com/fileadmin/downloadcenter/suppliers/supplier_code_of_conduct/reinhausen_supplier_code_of_conduct_en.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "exception, taking into account the applicable laws and regulations. All hazards and health risks for employees or",
+    "url": "https://www.reinhausen.com/fileadmin/downloadcenter/suppliers/supplier_code_of_conduct/reinhausen_supplier_code_of_conduct_en.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "In addition, suppliers shall continuously train and instruct their employees on occupational health and safety.",
+    "url": "https://www.reinhausen.com/fileadmin/downloadcenter/suppliers/supplier_code_of_conduct/reinhausen_supplier_code_of_conduct_en.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "towards their employees in the working environment is refrained from. We do not tolerate unequal treatment",
+    "url": "https://www.reinhausen.com/fileadmin/downloadcenter/suppliers/supplier_code_of_conduct/reinhausen_supplier_code_of_conduct_en.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Suppliers shall respect the right of their employees to form and join trade unions and employee representative",
+    "url": "https://www.reinhausen.com/fileadmin/downloadcenter/suppliers/supplier_code_of_conduct/reinhausen_supplier_code_of_conduct_en.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "retaliation, both by their own employees and by other potentially affected individuals. Suppliers shall not take any",
+    "url": "https://www.reinhausen.com/fileadmin/downloadcenter/suppliers/supplier_code_of_conduct/reinhausen_supplier_code_of_conduct_en.pdf",
+    "pass": 2
+   },
+   {
+    "quote": "Reinhausen 2026 Company Profile: Valuation, Investors, Acquisition | PitchBook",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Backed or Acquired",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "Gate driver arrangement",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "Investments & Acquisitions (9)",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "You’re viewing 5 of 9 investments and acquisitions. Get the full list »",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "Reinhausen has 5,900 total employees.",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "What is Reinhausen’s current revenue?",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "The current revenue for Reinhausen is",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "When was Reinhausen acquired?",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "Reinhausen was acquired on 01-Jan-1901.",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen Company Profile - Office Locations, Competitors, Financials, Employees, News | Craft.co",
+    "url": "https://craft.co/maschinenfabrik-reinhausen",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Maschinenfabrik Reinhausen - Siemens — Maschinenfabrik Reinhausen GmbH（MR）は、発電機、グリッドオペレーター、変圧器メーカーにソリューションを提供する、電力業界の大手サプライヤーです。",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/maschinenfabrik-reinhausen/",
+    "pass": 3
+   },
+   {
+    "quote": "MR Japan Corporation — Maschinenfabrik Reinhausen GmbH (MR) is the world market leader in voltage regulating machinery for power transformers. Product sales, maintenance and control services for Onload & Off-circuit Tap Changers for power transformers.",
+    "url": "https://japan.ahk.de/en/membership/member-directory/mr-japan-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "MR Japan Corporation / エムアールジャパン株式会社 — 概要 ドイツのMaschinenfabrik Reinhausen GmbH （MR社）は電力変圧器用の電圧調整用機械の世界的なマーケットリーダーです。 電力用変圧器の負荷時及び無電圧タップ切換器、制御機器、計測機器の販売、保守及び管理業務の提供。 ***",
+    "url": "https://japan.ahk.de/ja/membership/member-directory/mr-japan-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Maschinenfabrik Reinhausen GmbH simplifies ... — Maschinenfabrik Reinhausen GmbH, a global industrial manufacturer of transformer products, needed to simplify the process of handling highly complex customer requests, configurations, and quotations.",
+    "url": "https://www.casestudies.com/company/sap/case-study/maschinenfabrik-reinhausen-simplifying-complex-customer-orders-configurations-and-quotations",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Maschinenfabrik Reinhausen - munichre.com — The case Maschinenfabrik Reinhausen is a leading company in the area of control systems for industrial transformers. Together with Munich Re, it has created a new offering – an individual maintenance service based on real-time maintenance data via Internet of Things (IoT).",
+    "url": "https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/Maschinenfabrik_case_study_Factsheet.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Maschinenfabrik_case_study_Factsheet.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Maschinenfabrik Reinhausen achieves 72% reduction ... — Maschinenfabrik Reinhausen GmbH, a Regensburg‑based world leader in regulating power transformers, faced fragmented, manual purchasing and supplier processes that relied on disparate files (Excel, PowerPoint) and manual communication.",
+    "url": "https://www.casestudies.com/company/jaggaer/case-study/maschinenfabrik-reinhausen-high-standards-in-quality",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen: Simplifying complex customer ... — Dec 6, 2023 · Find out how Maschinenfabrik Reinhausen (MR) enabled recommendations of the best-fitting solution for specific customer needs without the need for deep technical product and market knowledge.",
+    "url": "https://www.sap.com/documents/2023/12/06b992c8-9d7e-0010-bca6-c68f7e60039b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen: High Standards in Quality — Maschinenfabrik Reinhausen: High Standards in Quality world’s electricity is conducted using MR products. MR has the highest standards for the quality of its produ",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/jaggaer_maschinenfabrik-reinhausen-gmbh_132079_5YG4pOl.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Reinhausen 2026 Company Profile: Valuation, Investors ...Maschinenfabrik Reinhausen Company Profile - Office Locations ...Maschinenfabrik Reinhausen Information - RocketReachMaschinenfabrik Reinhausen - Overview, News & Similar ...Energy technology company | Figures, data, facts: ReinhausenAnnual Revenue, Growth & Competitor Analysis Report for ...Maschinenfabrik Reinhausen - Crunchbase Company Pr",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen Company Profile - Office Locations ... — See insights on Maschinenfabrik Reinhausen including office locations, competitors, revenue, financials, subsidiaries and more at Craft.",
+    "url": "https://craft.co/maschinenfabrik-reinhausen",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen Information - RocketReachMaschinenfabrik Reinhausen - Overview, News & Similar ...Energy technology company | Figures, data, facts: ReinhausenAnnual Revenue, Growth & Competitor Analysis Report for ...Maschinenfabrik Reinhausen - Crunchbase Company Profile & Funding — Founded in Regensburg, Germany, in 1868, we are a majority family-owned business, already in our sixth g",
+    "url": "https://rocketreach.co/maschinenfabrik-reinhausen-profile_b5cc3776f42e0a5a",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen - Overview, News & Similar ... — View Maschinenfabrik Reinhausen (www.reinhausen.com) location in Bavaria, Germany , revenue, industry and description. Find related and similar companies as well as employees by title and much more.",
+    "url": "https://www.zoominfo.com/c/maschinenfabrik-reinhausen-gmbh/101139257",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Supports A/B testing and experimentation on pitchbook.com. Used to assign a visitor to a test variation and keep that experience consistent across pages. Does not collect name, email, or account identifiers and is not used for advertising.",
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "MR (@reinhausen_en) / Posts / X Information and News from Maschinenfabrik Reinhausen GmbH, Reinhausen Power Composites GmbH and Messko GmbH.",
+    "url": "https://x.com/reinhausen_en",
+    "pass": 3
+   },
+   {
+    "quote": "MR (@reinhausen_de) / Posts / X Informationen und Neues von der Maschinenfabrik Reinhausen GmbH, der Reinhausen Power Composites GmbH und der Messko GmbH.",
+    "url": "https://x.com/reinhausen_de",
+    "pass": 3
+   },
+   {
+    "quote": "\"#maschinenfabrikreinhausen\" - Results on X | Live Posts ... Im Labor für Faserverbundtechnik (LFT) erfolgte ein dreijähriges Forschungsprojekt in Zusammenarbeit mit #Sappz, #MaschinenfabrikReinhausen sowie der Reinhausen Power Composite GmbH.",
+    "url": "https://x.com/hashtag/maschinenfabrikreinhausen",
+    "pass": 3
+   },
+   {
+    "quote": "MR (@reinhausen_en) / Posts / X Mar 29, 2010 · MR (@reinhausen_en) - Posts - Information and News from Maschinenfabrik Reinhausen GmbH, Reinhausen Power Composites GmbH and Mess... | X (formerly Twitter)",
+    "url": "https://x.com/reinhausen_en",
+    "pass": 3
+   },
+   {
+    "quote": "\"#maschinenfabrikreinhausen\" - Results on X | Live Posts ... Results for \"#maschinenfabrikreinhausen\" on X (Twitter). Find the latest posts, discussions, and updates about #maschinenfabrikreinhausen. 17 results found.",
+    "url": "https://x.com/hashtag/maschinenfabrikreinhausen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Reinhausen Inc. | LinkedIn Our parent company, Maschinenfabrik Reinhausen GmbH (MR), is located in Regensburg, Germany and has been revolutionizing the energy technology sector for more than 150 years.",
+    "url": "https://www.linkedin.com/company/reinhausen-manufacturing-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen | LinkedIn Founded in Regensburg, Germany, in 1868, we are a majority family-owned business, already in our sixth generation. Currently, around 4,800 employees work at the Maschinenfabrik Reinhausen GmbH...",
+    "url": "https://kp.linkedin.com/company/maschinenfabrik-reinhausen",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Maschinenfabrik Reinhausen - Facebook Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/Maschinenfabrik-Reinhausen-108035608919382/",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen - Facebook Maschinenfabrik Reinhausen",
+    "url": "https://www.facebook.com/Maschinenfabrik-Reinhausen-105243026181432/",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Reinhausen GmbH wird ... - Facebook May 4, 2026 · Mit einer neuen Interpretation der MR Marke steht „Made by Reinhausen“ für das, was uns weltweit",
+    "url": "https://www.facebook.com/100064734634487/videos/1179052924262839/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.reinhausen.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/what-transformer-manufacturers-say-about-vrdt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/career/about-reinhausen/employee-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/south-americas-champions-of-the-energy-transition",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/traction-transformers-future-on-the-rail",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/time-of-the-giants-xxl-transformers-for-more-power",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/reinhausen-is-ready-to-deliver",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/oversized-de-energized-tap-changers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/the-most-powerful-transformers-in-the-world-for-a-1100-kv-hvdc-line-in-china",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/components-and-solutions-for-transformer-manufacturers/we-are-in-a-growth-market-with-the-vrdt",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/digitalization-and-the-resilience-of-critical-grid-infrastructure/six-challenges-six-solutions-intelligent-sensors-for-safe-transformers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/stable-and-cost-effective-power-supply-in-industry/get-the-most-out-of-green-h2-with-proven-mr-solutions",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/stable-and-cost-effective-power-supply-in-industry/putting-an-end-to-harmonics-in-industries",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/impulses/customer-variance-and-globalization-in-transformer-production/lean-solutions-for-transformer-manufacturers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/portfolio/oltc-services/certified-service-partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/company/sustainability",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.com/company/sustainability/sustainability-at-reinhausen",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.reinhausen.com/fileadmin/downloadcenter/suppliers/supplier_code_of_conduct/reinhausen_supplier_code_of_conduct_en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.reinhausen.com/fileadmin/images/impulses/digitalization-and-resilience-of-critical-grids/upgrade_for_the_us_power_grids/reinhausen-manufacturing-electricity-grid-.usa2210225156_la_onload_ls.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.reinhausen.com/fileadmin/images/impulses/customer-variance-and-globalization-in-transformer-manufacturing/customer-variance-1/transformer_manufacturer.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.reinhausen.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.jp/about-reinhausen-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/maschinenfabrik-reinhausen/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://portal.reinhausen.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.power-technology.com/contractors/condition/maschinenfabrik-reinhausen-gmbh/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.reinhausen.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.reinhausen.jp/about-reinhausen-group/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japan.ahk.de/en/membership/member-directory/mr-japan-corporation",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/sap/case-study/maschinenfabrik-reinhausen-simplifying-complex-customer-orders-configurations-and-quotations",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/Maschinenfabrik_case_study_Factsheet.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Maschinenfabrik_case_study_Factsheet.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.casestudies.com/company/jaggaer/case-study/maschinenfabrik-reinhausen-high-standards-in-quality",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.sap.com/documents/2023/12/06b992c8-9d7e-0010-bca6-c68f7e60039b.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://learn.g2.com/what-is-a-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/796523762150777/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/107687-53",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://craft.co/maschinenfabrik-reinhausen",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://rocketreach.co/maschinenfabrik-reinhausen-profile_b5cc3776f42e0a5a",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/maschinenfabrik-reinhausen-gmbh/101139257",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/reinhausen_en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/reinhausen_de",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/maschinenfabrikreinhausen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/reinhausen-manufacturing-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://kp.linkedin.com/company/maschinenfabrik-reinhausen",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Maschinenfabrik-Reinhausen-108035608919382/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Maschinenfabrik-Reinhausen-105243026181432/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100064734634487/videos/1179052924262839/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/reinhausen_en",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/maschinenfabrikreinhausen",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Maschinenfabrik Reinhausen 日本 導入",
+   "results": [
+    "https://www.reinhausen.jp/",
+    "https://www.reinhausen.com/",
+    "https://www.reinhausen.jp/about-reinhausen-group/",
+    "https://www.siemens.com/ja-jp/ecosystem/maschinenfabrik-reinhausen/",
+    "https://www.reinhausen.com/newsroom/all-news",
+    "https://japan.ahk.de/ja/membership/member-directory/mr-japan-corporation",
+    "https://www.hitachi.com/New/cnews/month/2014/07/140725.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Reinhausen 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://portal.reinhausen.com/",
+    "https://www.power-technology.com/contractors/condition/maschinenfabrik-reinhausen-gmbh/",
+    "https://www.reinhausen.com/de/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.modell-bahn.com/",
+    "https://www.rehau.com/group-en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Reinhausen Japan",
+   "results": [
+    "https://www.reinhausen.jp/",
+    "https://www.reinhausen.com/",
+    "https://www.reinhausen.jp/about-reinhausen-group/",
+    "https://japan.ahk.de/en/membership/member-directory/mr-japan-corporation",
+    "https://japan.ahk.de/ja/membership/member-directory/mr-japan-corporation",
+    "https://www.siemens.com/ja-jp/ecosystem/maschinenfabrik-reinhausen/",
+    "https://www.reinhausen.com/contact"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Reinhausen manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/sap/case-study/maschinenfabrik-reinhausen-simplifying-complex-customer-orders-configurations-and-quotations",
+    "https://www.munichre.com/content/dam/munichre/contentlounge/website-pieces/documents/Maschinenfabrik_case_study_Factsheet.pdf/_jcr_content/renditions/original.media_file.download_attachment.file/Maschinenfabrik_case_study_Factsheet.pdf",
+    "https://www.casestudies.com/company/jaggaer/case-study/maschinenfabrik-reinhausen-high-standards-in-quality",
+    "https://www.sap.com/documents/2023/12/06b992c8-9d7e-0010-bca6-c68f7e60039b.html",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/jaggaer_maschinenfabrik-reinhausen-gmbh_132079_5YG4pOl.pdf",
+    "https://www.sap.com/documents/maschinenfabrik-reinhausen-simplifying-complex-customer-orders-1231443",
+    "https://www.appliedai.de/en/success-stories/maschinenfabrik-reinhausen-case-study/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Reinhausen white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://learn.g2.com/what-is-a-partner-program",
+    "https://www.facebook.com/groups/796523762150777/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://www.autodesk.com/support/partners",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.facebook.com/groups/1390590848697838/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Reinhausen founded funding employees revenue",
+   "results": [
+    "https://pitchbook.com/profiles/company/107687-53",
+    "https://craft.co/maschinenfabrik-reinhausen",
+    "https://rocketreach.co/maschinenfabrik-reinhausen-profile_b5cc3776f42e0a5a",
+    "https://www.zoominfo.com/c/maschinenfabrik-reinhausen-gmbh/101139257",
+    "https://www.reinhausen.com/company",
+    "https://incfact.com/company/reinhausenmanufacturing-humboldt-tn/",
+    "https://www.crunchbase.com/organization/maschinenfabrik-reinhausen"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Maschinenfabrik Reinhausen",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Maschinenfabrik Reinhausen",
+   "results": [
+    "https://x.com/reinhausen_en",
+    "https://x.com/reinhausen_de",
+    "https://x.com/Reinhausen",
+    "https://x.com/hashtag/maschinenfabrikreinhausen",
+    "https://x.com/SaudiTVEN/status/1892085165423210961",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://help.x.com/zh-cn/managing-your-account"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Maschinenfabrik Reinhausen",
+   "results": [
+    "https://www.linkedin.com/company/reinhausen-gmbh",
+    "https://de.linkedin.com/company/reinhausen-gmbh",
+    "https://www.linkedin.com/company/reinhausen-manufacturing-inc.",
+    "https://kp.linkedin.com/company/maschinenfabrik-reinhausen",
+    "https://ca.linkedin.com/company/reinhausen-gmbh",
+    "https://de.linkedin.com/in/dr-faical-turki-9860a975",
+    "https://cn.linkedin.com/company/reinhausen-gmbh"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Maschinenfabrik Reinhausen",
+   "results": [
+    "https://www.facebook.com/Maschinenfabrik-Reinhausen-108035608919382/",
+    "https://www.facebook.com/p/Maschinenfabrik-Reinhausen-MR-100064734634487/",
+    "https://www.facebook.com/Maschinenfabrik-Reinhausen-105243026181432/",
+    "https://www.facebook.com/100064734634487/videos/1179052924262839/",
+    "https://www.facebook.com/pages/Maschinenfabrik-Reinhausen-GmbH/1910773225873538/",
+    "https://www.facebook.com/Maschinenfabrik-Reinhausen-MR-Messko-GmbH-519875001704619/",
+    "https://www.facebook.com/Reinhausen.com/photos/65-years-of-service-mrs-oldest-tap-changerits-official-the-oldest-tap-changer-st/1277040375644748/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Reinhausen note 社長",
+   "results": [
+    "https://www.reinhausen.com/",
+    "https://www.theofficialboard.com/org-chart/maschinenfabrik-reinhausen",
+    "https://www.theofficialboard.de/organigramm/maschinenfabrik-reinhausen",
+    "https://rocketreach.co/maschinenfabrik-reinhausen-management_b5cc3776f42e0a5a",
+    "https://www.bloomberg.com/profile/person/17725894",
+    "https://www.reinhausen.com/newsroom/all-news",
+    "https://jp.linkedin.com/in/yuichi-goto-a022776"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Maschinenfabrik Reinhausen X 投稿",
+   "results": [
+    "https://x.com/reinhausen_en",
+    "https://x.com/hashtag/maschinenfabrikreinhausen",
+    "https://www.reinhausen.com/",
+    "https://www.instagram.com/reinhausenkarriere/",
+    "https://www.sap.com/documents/2023/12/06b992c8-9d7e-0010-bca6-c68f7e60039b.html",
+    "https://www.instagram.com/p/DCWrcOhJXj6/",
+    "https://www.reinhausen.com/downloads"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部31頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部31頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像3件／外部31頁・検索12回）"
+ }
+}

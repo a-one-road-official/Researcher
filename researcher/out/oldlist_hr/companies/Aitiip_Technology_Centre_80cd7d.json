@@ -1,0 +1,792 @@
+{
+ "name": "Aitiip Technology Centre",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-04T17:42:16.559762+00:00",
+ "official_url": "https://www.aitiip.com",
+ "identified_by": "given",
+ "profile": {
+  "連絡先": [
+   {
+    "label": "Email",
+    "value": "aitiip@aitiip.com",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "P.I. Empresarium C/Romero Nº12, 50720 Cartuja Baja, Zaragoza (España)",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Los mejores profesionales, excelencia, innovación, ciencia, tecnología para la industria y la sociedad.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Te acompañamos en el diseño y desarrollo de tus productos y sus correspondientes procesos productivos de la forma más optima.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Impresión 3D",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Pioneros en la conceptualización y validación de formulaciones de materiales avanzados y compuestos y en la fabricación de productos sostenibles (eco y bio).",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Contribuyendo con soluciones innovadoras a las Fábricas del Futuro de forma disruptiva desde la gestión a los materiales y los procesos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Moldes, utillajes y productos híbridos y politécnicos en todo tipo de materiales y geometrías. Digitalización, calidad total y cero defectos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Conocimiento e infraestructuras al servicio de la industria en todas las tecnologías de procesado para la obtención de productos plásticos y composites.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Tractores del cambio hacia una economía eficiente en el uso de los recursos y aprovechamiento de las materias: valorización responsable de productos y subproductos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ofrecemos a las empresas e investigadores nuestras infraestructuras con la última tecnología disponible y el personal más cualificado para desarrollar sus productos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Nuevas características y propiedades según requistos. Caracterización y validación.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Fabricación en plástico o metal para prototipado o industria. Materiales certificados. Hasta 1m",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Estudios de viabilidad, optimización, búsqueda de financiación y producción de miniseries.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ejecutamos sus proyectos con la máxima calidad y excelencia posible, englobándolo dentro de la filosofía de calidad certificada EN9100.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ayudamos a los grandes fabricantes de automóviles y a sus proveedores a llevar a cabo sus ideas e innovaciones de los automóviles actuales y futuros.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Disponemos de la infraestructura necesaria para abordar proyectos ambiciosos en el sector del envase y embalaje.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollamos proyectos innovadores conectados con necesidades industriales y sociales. Te ofrecemos nuestros recursos para convertir tu idea innovadora en una realidad.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollamos nuevas formulaciones dedicadas a la funcionalidad de los de los productos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollamos y optimizamos procesos avanzados robóticos y mecatrónicos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aplicamos las últimas tecnologías a productos industriales así como envases.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ayudamos a las empresas a encontrar financiación para su IDI y gestionamos proyectos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Consulta nuestros proyectos más destacados en investigación y desarrollo",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Cuando una empresa quiere innovar, normalmente aparece la misma duda: cómo convertir una idea en una solución real.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "La industria europea atraviesa un momento de transformación acelerada. La presión regulatoria, la necesidad de reducir la dependencia de materias primas fósiles y la búsqueda de modelos de...",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Private technology centre – Development of advanced manufacturing technologies, with a special focus on the plastics and composites industry. Its activities include product design and engineering, additive manufacturing or 3D printing, mechanical manufacturing, plastics processing, and the industrialisation of innovative production processes.",
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "P.I. Empresarium C/Romero Nº12, 50720 Cartuja Baja, Zaragoza (España)",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "PROFESSIONALS AT YOUR SERVICE",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "We provide you the most qualified professionals and facilities equipped with the latest technology on the market.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "Our customers and suppliers are spread all over the world.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "We treat with maximum professionalism our products, developments and you.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "Here you can find some of the professionals that we are part of Aitiip Technology Centre.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "3D printing",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "We are a private foundation whose patronage is composed of large companies in the plastic processing sector.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "Polígono Industrial Empresarium · C/Romero Nº 12 · 50720 · Zaragoza (Zaragoza) · Spain",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and providing reactives and diagnostic kits",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "AITIIP Technology Centre was born in late 1995 as an entity focused on Innovation and Technology, becoming a private and nonprofit organisation on June 6, 2003. It is currently registered as a statewide technology centre in the Ministry of Economy and Competitiveness registry.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "This legal form is what allows us to reinvest our revenues to improve and keep our activities, technology services and research lines with the following objectives:",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Promoting activities that contribute to the development of a new business culture and enhancing competitiveness of enterprises.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Developing activities that promote a technological improvement of industry and in particular of Aragon companies.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Encouraging business initiatives designed to develop research, quality and new technologies to improve the environment in which they occur.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Supporting the development, innovation, technology and expertise to contribute to the improvement of training and promote entrepreneurial initiatives.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "MANUFACTURING PROCESSES: Mechatronics and robotics – Automated processes (*Thermoset: RTM, infusion, oven mould… *Thermoplastic: injection, extrusion, compounding, blowing extrusion * Additive manufacturing (metals and plastics))",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "PLASTIC PACKAGING for all sectors and technologies (from the concept to the serie – industrial processes)",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Product – New Products",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Legal Notice / Privacy Policy",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Desarrollamos proyectos innovadores conectados con necesidades industriales y sociales. Te ofrecemos nuestros recursos para convertir tu idea innovadora en una realidad.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Aplicamos las últimas tecnologías a productos industriales así como envases.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Factories 2026: el punto de encuentro de la industria 4.0",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced Factories 2026 reúne en Barcelona a líderes en automatización industrial, robótica y tecnologías 4.0. Descubre por qué asistir y regístrate.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Private technology centre – Development of advanced manufacturing technologies, with a special focus on the plastics and composites industry. Its activities include product design and engineering, additive manufacturing or 3D printing, mechanical manufacturing, plastics processing, and the industrialisation of innovative production processes.",
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and Tool Industry",
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering and Manufacturing Director",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "Polígono Industrial Empresarium · C/Romero Nº 12 · 50720 · Zaragoza (Zaragoza) · Spain",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing and providing reactives and diagnostic kits",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPOSITES & NANOTECHNOLOGY (nanomaterials (CNT – nanotubes and graphene mainly), thermoplastics+themostable materials and composites in general) – for all sectors (transport-aeronautics-automotive, renewable energies, civil infrastructures…)",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "MANUFACTURING PROCESSES: Mechatronics and robotics – Automated processes (*Thermoset: RTM, infusion, oven mould… *Thermoplastic: injection, extrusion, compounding, blowing extrusion * Additive manufacturing (metals and plastics))",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "PLASTIC PACKAGING for all sectors and technologies (from the concept to the serie – industrial processes)",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Additive Manufacturing",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Machining & manufacturing",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Te acompañamos en el diseño y desarrollo de tus productos y sus correspondientes procesos productivos de la forma más optima.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Referencia internacional con más de 17 años de experiencia así como desarrollando materiales y tecnologías de vanguardia.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Moldes, utillajes y productos híbridos y politécnicos en todo tipo de materiales y geometrías. Digitalización, calidad total y cero defectos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Ofrecemos a las empresas e investigadores nuestras infraestructuras con la última tecnología disponible y el personal más cualificado para desarrollar sus productos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollo de materiales",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Investigación, desarrollo e innovación",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollamos proyectos innovadores conectados con necesidades industriales y sociales. Te ofrecemos nuestros recursos para convertir tu idea innovadora en una realidad.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollamos nuevas formulaciones dedicadas a la funcionalidad de los de los productos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Desarrollamos y optimizamos procesos avanzados robóticos y mecatrónicos.",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Consulta nuestros proyectos más destacados en investigación y desarrollo",
+    "url": "https://www.aitiip.com/",
+    "pass": 1
+   },
+   {
+    "quote": "We are an active part of several associations and platforms at regional, national and European level.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "Here you can find some of the professionals that we are part of Aitiip Technology Centre.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "This legal form is what allows us to reinvest our revenues to improve and keep our activities, technology services and research lines with the following objectives:",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Carrying out high quality research in the operation areas of the technology center.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Aitiip Technology Centre - Manufacturing ideas we make your ... — We provide knowledge and technology in sectors such as: Renewable energy, construction, lighting, appliances or household goods among others. We have the necessary infrastructure to tackle ambitious projects in the packaging sector.",
+    "url": "https://www.aitiip.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Aitiip Technology Centre | Exhibitor Formnext 2026 — About us Aitiip Technology Centre is a private technology centre based in Zaragoza (Spain) that helps industry develop new products and processes.",
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/aitiip-foundacion.html",
+    "pass": 3
+   },
+   {
+    "quote": "AITIIP Technology Centre - AERA — AITIIP Technology Centre Private technology centre – Development of advanced manufacturing technologies, with a special focus on the plastics and composites industry.",
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Aitiip Technology Centre - Manufacturing ideas we make your ... — Technology Centre in Zaragoza is present in automotion, aeronautic, products design, packaging, RDI management, plastics processing or mechanical manufacturing",
+    "url": "https://www.aitiip.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "AITIIP Technology Centre - AERA — Private technology centre – Development of advanced manufacturing technologies, with a special focus on the plastics and composites industry. Its activities include product design and engineering, additive manufacturing or 3D printing, mechanical manufacturing, plastics processing, and the industrialisation of innovative production processes.",
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet the people who form Aitiip Technology Centre — Gender Equality Guidelines Aitiip Technology Center declares its commitment to the establishment and development of policies that integrate equal treatment and opportunities between women and men.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   },
+   {
+    "quote": "AITIIP Technology Centre - Arahealth — AITIIP Technology Centre was born in late 1995 as an entity focused on Innovation and Technology, becoming a private and nonprofit organisation on June 6, 2003. It is currently registered as a statewide technology centre in the Ministry of Economy and Competitiveness registry. This legal form is what allows us to reinvest our revenues to improve and keep our ",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Aitiip Technology Centre | European Monitor of Industrial ... — Facilities and equipement related to plastic processing, machining & manufacturing, engineering & design, additive manufacturing, validation test and tuning before industrialisation and ICT applications (See website for details)",
+    "url": "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aitiip-technology-centre",
+    "pass": 3
+   },
+   {
+    "quote": "AITIIP Technology Centre - Arahealth — AITIIP Technology Centre was born in late 1995 as an entity focused on Innovation and Technology, becoming a private and nonprofit organisation on June 6, 2003. It is currently registered as a statewide technology centre in the Ministry of Economy and Competitiveness registry.",
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "pass": 3
+   },
+   {
+    "quote": "Aitiip Technological Center - Crunchbase Company Profile ...Aitiip Technology Center - Overview, News & Similar companies ...Aitiip Technology Centre - Manufacturing ideas we make your ...Aitiip duplica los ingresos y triplica la plantilla por el ...Meet the people who form Aitiip Technology Centreaitiip 3d - Crunchbase Company Profile & FundingFUNDACION AITIIP Company Profile | ZARAGOZA, Zaragoza",
+    "url": "https://www.crunchbase.com/organization/aitiip-technological-center",
+    "pass": 3
+   },
+   {
+    "quote": "Aitiip Technology Centre - Manufacturing ideas we make your ... — Circular, sustainable and efficient economy: from bioplastics, natural resources and waste valorization to LCA and LCC analysis. We help companies find funding for their RDI and also we manage projects. European industry is undergoing a period of accelerated transformation.",
+    "url": "https://www.aitiip.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet the people who form Aitiip Technology Centre — Here you can find some of the professionals that we are part of Aitiip Technology Centre. We are a private foundation whose patronage is composed of large companies in the plastic processing sector. We have all the necessary certifications to assure to our clients the maximum quality and commitment.",
+    "url": "https://aitiip.com/en/about-us.html",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "David Ponce - Head of European Projects at Aitiip Technology ...Aitiip Centro Tecnologico Jobs in Worldwide (8,000+ Open ...Julio Vidal Navarro - Researcher in Aitiip technology centre ...Aitiip #Technology Centre has been #manufacturing the # ...Tecnopackaging | LinkedInJongKap Kim 님 - Global Digital Innovation Network President ... Head of European Projects at Aitiip Technology Centre · For over",
+    "url": "https://es.linkedin.com/in/davidponceperez/es",
+    "pass": 3
+   },
+   {
+    "quote": "Julio Vidal Navarro - Researcher in Aitiip technology centre ...Aitiip #Technology Centre has been #manufacturing the # ...Tecnopackaging | LinkedInJongKap Kim 님 - Global Digital Innovation Network President ... Actualmente estoy trabajando en Aitiip donde generamos nuevos materiales termoplásticos (bioplasticos, aditivos nano y micro, encapsulaciones...) Tambien estoy trabajando con termoestables",
+    "url": "https://es.linkedin.com/in/juliovidalnavarro",
+    "pass": 3
+   },
+   {
+    "quote": "Sergio Nocito - Head of Technology Transfer | R&D | Aitiip ...AITIIP Technology Centre - AERAAitiip Technology Centre | Exhibitor Formnext 2026David Ponce - Head of European Projects at Aitiip Technology ...Aitiip - AM Company Profile | AMPulse Head of Technology Transfer | R&D | Aitiip · Experiencia: Aitiip Centro Tecnologico · Educación: Universidad de Zaragoza · Ubicación: Zaragoza · Más de 500",
+    "url": "https://es.linkedin.com/in/sergionocito",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.aitiip.com/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.aitiip.com/images/logos/serviciostecnologicosavanzados/desarrollo_materiales.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aitiip.com/images/logos/serviciostecnologicosavanzados/diseno_ingenieria.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aitiip.com/images/logos/serviciostecnologicosavanzados/impresoras_3d.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.aitiip.com/images/logos/serviciostecnologicosavanzados/transformacion_plasticos.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/aitiip-foundacion.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://aitiip.com/en/about-us.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://montepino.net/en/portfolio/operational/aitiip-foundation-technology-centre",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://nebius.com/nebius-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/aitiip-technological-center",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/aitiip-technology-center/356335694",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.elperiodicodearagon.com/aragon/2024/05/21/aitiip-duplica-ingresos-triplica-plantilla-102707801.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://es.linkedin.com/in/davidponceperez/es",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/juliovidalnavarro",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://es.linkedin.com/in/sergionocito",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Aitiip Technology Centre 日本 導入",
+   "results": [
+    "https://www.aitiip.com/en/",
+    "https://www.aitiip.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/aitiip-foundacion.html",
+    "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "https://www.itmedia.co.jp/business/articles/2610/28/news039.html",
+    "https://japan.zdnet.com/article/35255865/",
+    "https://aait.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aitiip Technology Centre 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.aitiip.com/en/",
+    "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "https://aitiip.com/en/about-us.html",
+    "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "https://monitor-industrial-ecosystems.ec.europa.eu/technology-centre/aitiip-technology-centre",
+    "https://www.ariat-tech.tw/",
+    "https://www.ariat-tech.com/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aitiip Technology Centre Japan",
+   "results": [
+    "https://www.aitiip.com/en/",
+    "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "https://montepino.net/en/portfolio/operational/aitiip-foundation-technology-centre",
+    "https://arahealth.com/en/members/aitiip-technology-centre/",
+    "https://terrificproject.eu/?consortium=aitiip-technology-center",
+    "https://www.aitiip.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/aitiip-foundacion.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aitiip Technology Centre manufacturing customer case study",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aitiip Technology Centre white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://nebius.com/nebius-partner-program",
+    "https://1min.ai/how-does-an-ai-reseller-program-work",
+    "https://partner.vw.com/",
+    "https://partner.microsoft.com/en-US/partnership/partner-benefits-guide",
+    "https://www.vizrt.com/partner-program/",
+    "https://newsroom.cisco.com/c/r/newsroom/en/us/a/y2026/m01/cisco-launches-new-cisco-360-partner-program-built-with-partners-for-the-ai-era.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aitiip Technology Centre founded funding employees revenue",
+   "results": [
+    "https://www.crunchbase.com/organization/aitiip-technological-center",
+    "https://www.zoominfo.com/c/aitiip-technology-center/356335694",
+    "https://www.aitiip.com/en/",
+    "https://www.elperiodicodearagon.com/aragon/2024/05/21/aitiip-duplica-ingresos-triplica-plantilla-102707801.html",
+    "https://aitiip.com/en/about-us.html",
+    "https://www.crunchbase.com/organization/aitiip-3d",
+    "https://www.dnb.com/business-directory/company-profiles.fundacion_aitiip.0f8f6c2991915a29f39624e3b4fdbe8b.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Aitiip Technology Centre",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:x.com Aitiip Technology Centre",
+   "results": [
+    "https://x.com/aitiip",
+    "https://x.com/aitiip/status/1152200949223571456",
+    "https://x.com/aitiip/status/2107818298972766624",
+    "https://x.com/AitemyLearning",
+    "https://x.com/aitiip/status/2087071579834388516",
+    "https://x.com/aitiip/status/2026628306976579767",
+    "https://x.com/aitiip/status/2028787533279088955"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Aitiip Technology Centre",
+   "results": [
+    "https://www.linkedin.com/company/aitiip-centro-tecnol-gico",
+    "https://es.linkedin.com/in/davidponceperez/es",
+    "https://www.linkedin.com/jobs/aitiip-centro-tecnologico-jobs-worldwide",
+    "https://es.linkedin.com/in/juliovidalnavarro",
+    "https://ae.linkedin.com/posts/easy-engineering-magazine_interview-with-aitiip-technology-centre-activity-7026114710320070656-qvT_",
+    "https://tm.linkedin.com/company/tecnopackaging/",
+    "https://kr.linkedin.com/in/jongkapkim"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Aitiip Technology Centre",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Aitiip Technology Centre note 社長",
+   "results": [
+    "https://www.aitiip.com/en/",
+    "https://aitiip.com/en/about-us.html",
+    "https://es.linkedin.com/in/sergionocito",
+    "https://www.aeracluster.com/en/socio/aitiip-technology-centre/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/aitiip-foundacion.html",
+    "https://es.linkedin.com/in/davidponceperez/es",
+    "https://www.ampulse.online/company/aitiip"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Aitiip Technology Centre X 投稿",
+   "results": [
+    "https://x.com/aitiip",
+    "https://www.aitiip.com/en/",
+    "https://www.aitiip.com/",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/aitiip-foundacion.html",
+    "https://www.youtube.com/watch?v=XLGCxlzAFnI",
+    "https://www.youtube.com/aitiipTV/videos",
+    "https://x.com/aitiip/status/1152200949223571456"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像4件／外部18頁・検索12回）"
+ }
+}
