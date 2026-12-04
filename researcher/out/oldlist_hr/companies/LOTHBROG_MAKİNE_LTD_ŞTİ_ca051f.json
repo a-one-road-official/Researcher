@@ -1,0 +1,444 @@
+{
+ "name": "LOTHBROG MAKİNE LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T15:00:21.875129+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "The post show report is being prepared and will be available very soon.",
+    "url": "https://maktekkonya.com/en/brand/lothbrog-makine-ltdsti",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "İletişim – Lothbrog — LOTHBROG MAKİNE LTD. ŞTİ. GWEIKE LAZER’IN TÜRKİYE’DEKİ TEK YETKİLİ TEMSİLCİSİDİR. Lütfen bunun dışında kendisini Gweike mümessili veya satıcısı olarak tanıtan kişi veya kuruluşlara itibar etmeyiniz.",
+    "url": "https://lothbrog.com/iletisim/",
+    "pass": 3
+   },
+   {
+    "quote": "LOTHBROG MAKİNE LTD.ŞTİ. - maktekfuari.com — Kuruluşumuzun üzerinden geçen 5 yıl sonrasında 1000’in üzerinde Fiber Lazer teslimatı ile tüm rakiplerinden açık ara önde olan Lothbrog Makine Ltd. Şti. Sac metal işleme teknolojileri hakkında 15 yıllık bilgi, birikim ve tecrübesini GWEIKE Türkiye Yetkili Distribütörlüğü ile sizlere sunuyor.",
+    "url": "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "LOTHBROG MAKİNE LTD.ŞTİ. - Maktek Konya — Kuruluşumuzun üzerinden geçen 5 yıl sonrasında 1000’in üzerinde Fiber Lazer teslimatı ile tüm rakiplerinden açık ara önde olan Lothbrog Makine Ltd. Şti. Sac metal işleme teknolojileri hakkında 15 yıllık bilgi, birikim ve tecrübesini GWEIKE Türkiye Yetkili Distribütörlüğü ile sizlere sunuyor.",
+    "url": "https://maktekkonya.com/en/brand/lothbrog-makine-ltdsti",
+    "pass": 3
+   },
+   {
+    "quote": "LOTHBROG MAKİNE LTD.ŞTİ. - SMTECH Eurasia — Müşterilerin bakış açılarına dayalı yeni değerlerin yaratılmasının ve sağlanmasının, müşterilerimiz ve Lothbrog arasındaki karşılıklı güven ilişkisini güçlendireceğine ve karşılıklı gelişim kaynağı olacağına inanıyoruz.",
+    "url": "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://lothbrog.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lothbrog.com/iletisim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lothbrog.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lothbrog.com/yonetimden/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://maktekkonya.com/en/brand/lothbrog-makine-ltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/become-a-partner",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.godaddy.com/reseller-program",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://lothbrog.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/lothbrog-makine-limited-sirketi",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/lothbrog/476488542",
+    "status": "http_403",
+    "method": "http"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ.",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/brand/lothbrog-makine-ltdsti",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "株式会社LOTHBROG MAKİNE LTD.ŞTİ.",
+   "results": [
+    "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://lothbrog.com/",
+    "https://lothbrog.com/hakkimizda/",
+    "https://tubeandwireeurasia.com/en/brand/lothbrog-makine-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. 株式会社",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "ＬＯＴＨＢＲＯＧ　ＭＡＫİＮＥ　ＬＴＤ．ŞＴİ．",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/brand/lothbrog-makine-ltdsti",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LOTHBROGMAKİNELTD.ŞTİ.",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. Japan",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.linkedin.com/company/lothbrog-makine",
+    "https://www.kariyer.net/is-ilani/lothbrog-makine-ltd-sti-satis-pazarlama-sorumlusu-4592771",
+    "https://tubeandwireeurasia.com/en/brand/lothbrog-makine-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. 日本",
+   "results": [
+    "https://lothbrog.com/",
+    "https://smtech-eurasia.com/en/product-detail/smtech-eurasia.com/en/product-detail/brand/lothbrog-makine-ltdsti",
+    "https://lothbrog.com/iletisim/",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2",
+    "https://www.linkedin.com/company/lothbrog-makine",
+    "https://www.kariyer.net/is-ilani/lothbrog-makine-ltd-sti-satis-pazarlama-sorumlusu-4592771",
+    "https://tubeandwireeurasia.com/en/brand/lothbrog-makine-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. K.K.",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/yonetimden/",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.maktekfuari.com/brand/lothbrog-makine-ltdsti",
+    "https://www.volza.com/company-profile/lothbrog-makine-limited-company-58430410/",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://www.linkedin.com/company/lothbrog-makine",
+    "https://www.crunchbase.com/organization/lothbrog-makine-limited-sirketi"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. Japan",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.linkedin.com/company/lothbrog-makine",
+    "https://www.kariyer.net/is-ilani/lothbrog-makine-ltd-sti-satis-pazarlama-sorumlusu-4592771",
+    "https://tubeandwireeurasia.com/en/brand/lothbrog-makine-ltdsti"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/yonetimden/",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://maktekkonya.com/en/brand/lothbrog-makine-ltdsti",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2",
+    "https://www.linkedin.com/company/lothbrog-makine",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.maktekfuari.com/en/brand/lothbrog-makine-ltdsti",
+    "https://lg.hesabim.com.tr/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.godaddy.com/become-a-partner",
+    "https://www.godaddy.com/reseller-program",
+    "https://www.learnworlds.com/blog/market-sell/white-label-courses-to-resell/",
+    "https://www.pcmag.com/picks/the-best-reseller-web-hosting-services",
+    "https://music.youtube.com/",
+    "https://open.spotify.com/",
+    "https://maps.google.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://lothbrog.com/",
+    "https://www.crunchbase.com/organization/lothbrog-makine-limited-sirketi",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.zoominfo.com/c/lothbrog/476488542",
+    "https://lothbrog.com/hakkimizda/",
+    "https://kimuretir.com/en/company/lothbrog",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2",
+    "https://www.volza.com/company-profile/lothbrog-makine-limited-company-58430410/",
+    "https://www.crunchbase.com/organization/loenbro",
+    "https://maktekkonya.com/en/brand/lothbrog-makine-ltdsti"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:note.com LOTHBROG MAKİNE LTD.ŞTİ.",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/brand/lothbrog-makine-ltdsti",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LOTHBROG MAKİNE LTD.ŞTİ.",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/brand/lothbrog-makine-ltdsti",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com LOTHBROG MAKİNE LTD.ŞTİ.",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/brand/lothbrog-makine-ltdsti",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com LOTHBROG MAKİNE LTD.ŞTİ.",
+   "results": [
+    "https://lothbrog.com/",
+    "https://lothbrog.com/iletisim/",
+    "https://smtech-eurasia.com/brand/lothbrog-makine-ltdsti",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.maktekfuari.com/brand/lothbrog-makine-ltdsti",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://kimuretir.com/en/company/lothbrog-makine-ltd-sti-2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. note 社長",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "LOTHBROG MAKİNE LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://x.com/LothbrogMakine",
+    "https://lothbrog.com/",
+    "https://www.instagram.com/gweike.lazer.turkiye/",
+    "https://lothbrog.com/iletisim/",
+    "https://www.otomotivsanayi.com/tr/firmalar/lothbrog-makine-limited-sirketi",
+    "https://www.dnb.com/business-directory/company-profiles.lothbrog_makine_limited_sirketi.7944ab17241b189a2d12eb9f40251e98.html",
+    "https://www.youtube.com/watch?v=f7s8smy5BTs"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部16頁・検索20回）"
+ }
+}

@@ -1,0 +1,826 @@
+{
+ "name": "PEMAMO SA",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T14:47:30.327610+00:00",
+ "official_url": "https://pemamo.ch/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "QUALITÉ. PRÉCISION. HAUT DE GAMME.",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Nos appareils sont la solution idéale pour réaliser des trous de précision à un coût abordable. Ces appareils s’installent aisément sur une machine-outil tel que tour, perceuse ou fraiseuse.",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Nos rodoirs pour trous borgnes ou traversants sont destinés à la réalisation d’alésage de très haute précision. Ils permettent d’atteindre des géométries inférieures à 0.001mm ainsi que des états de surface de l’ordre de Ra0.015.",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Notre approche de la fabrication provient d’une longue tradition de la précision suisse et d’une passion pour l’ingénierie.",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Conseil personnalisé pour l’optimisation du processus de fabrication afin de diminuer les coûts de production.",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Préconisation d’une solution lors de vos nouveaux projets grâce à plus de 30 années d’expérience et d’accompagnement de clients dans plus de 40 pays à travers le monde.",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Nous proposons des produits de rodage à la pointe de la technologie dans les domaines de l’automobile, l’énergie, l’aéronautique, l’aérospatiale, la santé, l’horlogerie et la défense.",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Construire une relation de confiance et de partenariat avec nos clients est au centre de nos préoccupations",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Nous sommes présents dans plus de 40 pays",
+    "url": "https://pemamo.ch/",
+    "pass": 1
+   },
+   {
+    "quote": "Supplier & Product Research",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Search Among 500,000 Products",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Podcasts, Interviews & Success Stories",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Book Your Video Production Now",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Advertise with Our Best Price Guarantee",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Interested in our services? Explore our Media Kit to discover our advertising opportunities.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Chemin de Prapion 3",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Service Spectrum: Represented in 1 categories",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.category_title_singular }}",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "{{ product.categories }}",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "{{ stripHTML(product.description) }}",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Our main objective is to remain continually at the forefront of our industry. We develop our machines and tools according to the needs of our customers to provide them with the best quality products.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Our approach to manufacturing stems from a long-standing tradition of Swiss precision coupled with a passion for engineering. Our team applies this mindset to the design, production and service of each Pemamo product.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "- High precision honing operations, even within 1 µm, can be achieved by untrained operators after minimal instruction (½ day).",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "- Extremely short preparation time and quick tool changeover.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "- Outstanding price/performance relationship.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "To get the whole functionality of IndustryArena Forum you need to login or register. This process is absolutely free.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "The controller within the meaning of Art. 4(7) GDPR is: IndustryArena GmbH, Schneiderstr. 6, 40764 Langenfeld, Germany.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "You may reach our data protection officer under",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Purpose of processing",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "We process your personal data concerning the use of the contact form and the communication with the company of the newsroom as well as the transmission of your data to this company in accordance to Art. 6 (1a) GDPR. This constitutes a legitimate interest for us in accordance to Art. 6 (1f) GDPR.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Personal data will only be transmitted to third parties if this is necessary for the aforementioned purposes or if another legal basis exists. If necessary, we conclude the corresponding data protection agreements with third parties, in particular pursuant to Art. 28 GDPR.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Your data will be transmitted to the company of the newsroom for further processing. The period of storing is the duration of the processing of your request by the respective company.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "São Tomé and Príncipe",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Pemamo Sa Company Profile — SWOT, Financials & Market Coverage | Market Research Intellect",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Verified Company Profile",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "A ready-to-download, analyst-grade intelligence profile of Pemamo Sa — financials, credit & risk, executives, strategy, SWOT and competitive benchmarking, drawn from our 10M+ company datapoint database.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Buy this company profile",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is ready with us — delivered the instant you pay.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Pemamo Sa is profiled as a key player in 6+ market research reports spanning Construction and Manufacturing. Explore the reports below to see how Pemamo Sa is positioned against competitors.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Precision Honing Systems Market Size, Share, Scope & Forecast 2035",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Intelligence on Pemamo Sa",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "The Pemamo Sa Company Profile serves as a valuable resource for business development professionals, competitive intelligence analysts, and strategic decision-makers seeking deep, data-backed insights.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "What's inside the profile",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "One comprehensive, analyst-reviewed profile — seven modules covering the whole company.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Business model, history, mission, products & services, locations, subsidiaries and market positioning.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "C-suite and decision-maker profiles, M&A activity, investments and the road ahead.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Structured SWOT plus benchmarking against primary competitors on the metrics that matter.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Segment Breakdown & Product Benchmarking",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Segment- and product-level performance with a side-by-side portfolio comparison.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Fully-formatted profile delivered as a PDF the moment your payment succeeds — no waiting.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Get the full profile for $299",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "We maintain a database of over 10 million company datapoints across 500,000+ companies. That means your profile is not built from scratch after you order — it is already researched, structured and quality-checked, so you receive it as a polished PDF the moment you pay.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "No 24-hour wait — the profile downloads immediately after checkout.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Every profile is structured and validated by our research team, not auto-scraped.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "The Pemamo Sa Company Profile is designed for professionals across multiple disciplines.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Improve your sales approach and elevate your likelihood of achieving success",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehend Pemamo Sa's strategic endeavors and pinpoint expansion avenues",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Gain anticipatory perspectives from hiring patterns, patenting trends, and innovation signals",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Premium plans starting from",
+    "url": "https://www.northdata.com/Pemamo+SA,+La+Neuveville/CHE-106.793.859",
+    "pass": 3
+   },
+   {
+    "quote": "A dossier provides comprehensive company details as a PDF, together",
+    "url": "https://www.northdata.com/Pemamo+SA,+La+Neuveville/CHE-106.793.859",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PEMAMO SAのすべてのカタログと技術パンフレット — PEMAMO SAのカタログと技術パンフレット内を検索する",
+    "url": "https://pdf.directindustry.com/ja/pdf/pemamo-sa-24702.html",
+    "pass": 3
+   },
+   {
+    "quote": "Honing machines and tools | Pemamo Suisse — PEMAMO SA was founded in 1988 as a manufacturer of high precision honing machines and tools.",
+    "url": "https://pemamo.ch/en/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO SA - LinkedIn — PEMAMO SA | 342 followers on LinkedIn. Your way to the Micron | Serving customers in 40 countries for 35 years, PEMAMO offers honing precision tools and equipment to ensure accurate results. With ...",
+    "url": "https://www.linkedin.com/company/pemamo-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Home - PEMAMO SA — About PEMAMO SA Our main objective is to remain continually at the forefront of our industry. We develop our machines and tools according to the needs of our customers to provide them with the best quality products.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Home - PEMAMO SA — PEMAMO SA Home - Our approach to manufacturing stems from a long-standing tradition of Swiss precision coupled with a passion for engineering. Our team applies this mindset to the design, production and service of each Pemamo product. Your benefits - High precision honing operations, even within 1 µm, can be achieved by untrained operators after minimal instruction (½ day). - Ac",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Home shop - Pemamo — Address PEMAMO SA Chemin de Prapion 3 CH-2520 La Neuveville Contact pemamo@pemamo.com +41 32 751 44 55",
+    "url": "https://pemamo.ch/en/home-shop/",
+    "pass": 3
+   },
+   {
+    "quote": "Pemamo Sa Company Profile — SWOT, Financials & Market ... — Pemamo Sa company profile: SWOT analysis, financial performance, competitive benchmarking, key executives, and coverage in 6 market research reports across Construction and Manufacturing. Updated November 2026.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO SA - LinkedIn — At PEMAMO, we believe in close collaboration with customers to find personalized solutions for their unique needs. We're committed to delivering dedicated support and ensuring customer satisfaction.",
+    "url": "https://www.linkedin.com/company/pemamo-sa",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO SA Information - RocketReach — PEMAMO SA is a Machinery Manufacturing, Industrial Machinery & Equipment, and Manufacturing company located in Berne, CH with $5 million in revenue and 6 employees. Find top employees, contact details and business statistics at RocketReach.",
+    "url": "https://rocketreach.co/pemamo-sa-profile_b5e949d2f42e827a",
+    "pass": 3
+   },
+   {
+    "quote": "Pemamo SA, La Neuveville, Switzerland - North Data — Apr 27, 2024 · Revenue Revenue CAGR Revenue per employee Taxes Tax ratio Total assets Total public funding per year Trademarks per year Wages and salaries Events Address change Annual report Capital change Change of control Company statute Continuation Insolvency filing Insolvency proceedings update Legal form change LEI Allocation Liquidation M",
+    "url": "https://www.northdata.com/Pemamo+SA,+La+Neuveville/CHE-106.793.859",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO SA (992128769) : Chiffre d'affaires, statuts, extrait ... — PEMAMO SA à LA NEUVEVILLE (2520) : Bilans, statuts, chiffre d'affaires, dirigeants, actionnaires, levées de fonds, annonces légales, APE, NAF, TVA, RCS, SIREN, SIRET.",
+    "url": "https://www.pappers.fr/entreprise/pemamo-sa-992128769",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Take advantage of a digital showroom and secure here your spot at the year-round virtual trade show for the manufacturing industry",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Our approach to manufacturing stems from a long-standing tradition of Swiss precision coupled with a passion for engineering. Our team applies this mindset to the design, production and service of each Pemamo product.",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "- High precision honing operations, even within 1 µm, can be achieved by untrained operators after minimal instruction (½ day).",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Pemamo Sa is profiled as a key player in 6+ market research reports spanning Construction and Manufacturing. Explore the reports below to see how Pemamo Sa is positioned against competitors.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial CNC Vertical Honing Machine Market Size, Share, Scope & Forecast 2035",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Construction and Manufacturing · Updated Oct 2026",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Construction and Manufacturing · Updated Sep 2026",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Honing Machine Market Size, Share, Scope & Forecast 2035",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "{{ errors.first('email') }}",
+    "url": "https://en.industryarena.com/pemamo",
+    "pass": 3
+   },
+   {
+    "quote": "Secure Stripe checkout · instant confirmation · emailed receipt",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   },
+   {
+    "quote": "Email notifications for new publications, people, addresses",
+    "url": "https://www.northdata.com/Pemamo+SA,+La+Neuveville/CHE-106.793.859",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Revenue, P&L, balance sheet, cash flow and the key ratios behind the numbers.",
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "PEMAMO SA - LinkedIn PEMAMO SA | 342 followers on LinkedIn. Your way to the Micron | Serving customers in 40 countries for 35 years, PEMAMO offers honing precision tools and equipment to ensure accurate results. With ...",
+    "url": "https://www.linkedin.com/company/pemamo-sa",
+    "pass": 3
+   },
+   {
+    "quote": "Serguei Morel – PEMAMO HONING SA | LinkedInPEMAMO Vertical Honing machine | PEMAMO SA - LinkedInReto Decker – Directeur Général chez PEMAMO SA | Spécialiste ...#pemamo #honing #honingtool #cnc #machining #precision # ...PEMAMO SA on LinkedIn: #pemamo #honing #honingtool #cnc # ...Newsletter SIAMS 2026 #mechanical #honing #robot | PEMAMO SA Berufserfahrung: PEMAMO HONING SA · Ausbildung: Beet Langu",
+    "url": "https://ch.linkedin.com/in/serguei-morel-6417061a9",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO Vertical Honing machine | PEMAMO SA - LinkedIn PEMAMO Vertical Honing machine with One Spindel Measuring Station - Honing Auto-Compensation Brushing Station Rotative table with 4 positions Robot interface #PEMAMO #HONING",
+    "url": "https://www.linkedin.com/posts/pemamo-sa_pemamo-vertical-honing-machine-activity-7024360533432655872-aLJV",
+    "pass": 3
+   },
+   {
+    "quote": "Reto Decker – Directeur Général chez PEMAMO SA | Spécialiste ...#pemamo #honing #honingtool #cnc #machining #precision # ...PEMAMO SA on LinkedIn: #pemamo #honing #honingtool #cnc # ...Newsletter SIAMS 2026 #mechanical #honing #robot | PEMAMO SA Directeur Général chez PEMAMO SA | Spécialiste en rodage · Berufserfahrung: PEMAMO SA · Standort: Neuenburg · 404 Kontakte auf LinkedIn. Sehen Sie sich da",
+    "url": "https://ch.linkedin.com/in/reto-decker-2428713a",
+    "pass": 3
+   },
+   {
+    "quote": "Newsletter SIAMS 2026 #mechanical #honing #robot | PEMAMO SA For over 35 years, PEMAMO SA has been developing ultra-high-precision honing solutions, recognized for their reliability and ability to achieve sub-micron tolerances with outstanding surface ...",
+    "url": "https://www.linkedin.com/posts/activity-7450508380647043072-umW1",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "PEMAMO SA | La Neuveville - FacebookPEMAMO Vertical Honing machine - FacebookPEMAMO SA - \"Proudly serving customers in 40 countries for...PEMAMO SA - PEMAMO Vertical Honing machine with One... | FacebookCompany overview | Building a relationship of trust and ...Discover new design of the PEMAMO segment honing tools ...PEMAMO SA - HONING NEWS - Tandem hone with 2 sets of ... Apr 23, 2026 · PEMAMO S",
+    "url": "https://www.facebook.com/pemamo.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO Vertical Honing machine - Facebook Jan 26, 2023 · PEMAMO SA Jan 26, 2023 PEMAMO Vertical Honing machine PEMAMO Vertical Honing machine with One Spindel Measuring Station - Honing Auto-Compensation Brushing Station Rotative table with 4 positions",
+    "url": "https://www.facebook.com/pemamo.ch/videos/pemamo-vertical-honing-machine/405455338454539/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO SA - \"Proudly serving customers in 40 countries for... \"Proudly serving customers in 40 countries for 35 years, PEMAMO offers honing precision tools and equipment to ensure accurate results. With a history of innovation and excellence, we stay ahead of...",
+    "url": "https://www.facebook.com/pemamo.ch/posts/proudly-serving-customers-in-40-countries-for-35-years-pemamo-offers-honing-prec/710450704216344/",
+    "pass": 3
+   },
+   {
+    "quote": "PEMAMO SA - PEMAMO Vertical Honing machine with One... | Facebook Jan 26, 2023 · PEMAMO Vertical Honing machine with One Spindel Measuring Station - Honing Auto-Compensation Brushing Station Rotative table with 4 positions Robot interface",
+    "url": "https://www.facebook.com/pemamo.ch/posts/pemamo-vertical-honing-machinewithone-spindelmeasuring-station-honing-auto-compe/651078466820235/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://pemamo.ch/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://pdf.directindustry.com/ja/pdf/pemamo-sa-24702.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/en/company/detail/2078739/category/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://flexmech.com/pemamo/?lang=ja",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pemamo-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.industryarena.com/pemamo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.industryarena.com/pemamo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pemamo-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://upcloud.com/global/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/pemamo-sa-profile_b5e949d2f42e827a",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northdata.com/Pemamo+SA,+La+Neuveville/CHE-106.793.859",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getlatka.com/companies/momo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pemamo-sa",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/serguei-morel-6417061a9",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/pemamo-sa_pemamo-vertical-honing-machine-activity-7024360533432655872-aLJV",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/reto-decker-2428713a",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pemamo.ch/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pemamo.ch/videos/pemamo-vertical-honing-machine/405455338454539/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pemamo.ch/posts/proudly-serving-customers-in-40-countries-for-35-years-pemamo-offers-honing-prec/710450704216344/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pemamo.ch/posts/pemamo-vertical-honing-machinewithone-spindelmeasuring-station-honing-auto-compe/651078466820235/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/posts/activity-7450508380647043072-umW1",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PEMAMO SA 日本 導入",
+   "results": [
+    "https://pdf.directindustry.com/ja/pdf/pemamo-sa-24702.html",
+    "https://pemamo.ch/en/",
+    "https://mono.ipros.com/en/company/detail/2078739/category/",
+    "https://flexmech.com/pemamo/?lang=ja",
+    "https://mono.ipros.com/company/detail/2078739/",
+    "https://mono.ipros.com/en/product/detail/2000442203/",
+    "https://flexmech.com/our-products-2/pemamo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMAMO SA 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://pemamo.ch/en/",
+    "https://www.linkedin.com/company/pemamo-sa",
+    "https://en.industryarena.com/pemamo",
+    "https://pemamo.ch/en/contact/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.airbus.com/ja/about-us/our-worldwide-presence/airbus-in-asia-pacific/airbus-in-japan"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMAMO SA Japan",
+   "results": [
+    "https://pemamo.ch/en/",
+    "https://en.industryarena.com/pemamo",
+    "https://pemamo.ch/en/home-shop/",
+    "https://pemamo.ch/",
+    "https://pdf.directindustry.com/ja/pdf/pemamo-sa-24702.html",
+    "https://pemamo.ch/en/about/",
+    "https://mono.ipros.com/en/company/detail/2078739/category/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMAMO SA manufacturing customer case study",
+   "results": [
+    "https://pemamo.ch/en/",
+    "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "https://pemamo.ch/",
+    "https://www.linkedin.com/company/pemamo-sa",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://www.youtube.com/watch?v=jwxv0noVkMw",
+    "https://en.industryarena.com/pemamo"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMAMO SA white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.seoreseller.com/",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.logicmonitor.com/partners"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMAMO SA founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/pemamo-sa-profile_b5e949d2f42e827a",
+    "https://www.marketresearchintellect.com/companies/pemamo-sa/",
+    "https://www.northdata.com/Pemamo+SA,+La+Neuveville/CHE-106.793.859",
+    "https://getlatka.com/companies/momo",
+    "https://www.pappers.fr/entreprise/pemamo-sa-992128769",
+    "https://craft.co/pemamo",
+    "https://pemamo.ch/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PEMAMO SA",
+   "results": [
+    "https://note.com/dashboard",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/elastic_dale5686/n/n3d1463fcae79",
+    "https://note.com/tiyu/n/nf9fff74208ab",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PEMAMO SA",
+   "results": [
+    "https://x.com/",
+    "https://x.com/SSPTechnology",
+    "https://x.com/BankPekaoSA",
+    "https://x.com/hashtag/Pekao",
+    "https://x.com/canapensante/status/2127687540433985658",
+    "https://x.com/jcohenap/status/2127488579702288423",
+    "https://x.com/Pekao_Analizy"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PEMAMO SA",
+   "results": [
+    "https://www.linkedin.com/company/pemamo-sa",
+    "https://ch.linkedin.com/in/serguei-morel-6417061a9",
+    "https://www.linkedin.com/posts/pemamo-sa_pemamo-vertical-honing-machine-activity-7024360533432655872-aLJV",
+    "https://ch.linkedin.com/in/reto-decker-2428713a",
+    "https://www.linkedin.com/posts/pemamo-sa_pemamo-honing-honingtool-activity-7118130745998524416-9Vtl",
+    "https://www.linkedin.com/posts/pemamo-sa_pemamo-honing-honingtool-activity-7143228261534240769-JGNZ",
+    "https://www.linkedin.com/posts/activity-7450508380647043072-umW1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PEMAMO SA",
+   "results": [
+    "https://www.facebook.com/pemamo.ch/",
+    "https://www.facebook.com/pemamo.ch/videos/pemamo-vertical-honing-machine/405455338454539/",
+    "https://www.facebook.com/pemamo.ch/posts/proudly-serving-customers-in-40-countries-for-35-years-pemamo-offers-honing-prec/710450704216344/",
+    "https://www.facebook.com/pemamo.ch/posts/pemamo-vertical-honing-machinewithone-spindelmeasuring-station-honing-auto-compe/651078466820235/",
+    "https://www.facebook.com/pemamo.ch/videos/company-overview/1487338861444651/",
+    "https://www.facebook.com/reel/254306867140393/",
+    "https://www.facebook.com/pemamo.ch/posts/honing-news-tandem-hone-with-2-sets-of-segments-separately-adjustable-on-a-mvrl-/490818842846199/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMAMO SA note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://pemamo.ch/en/",
+    "https://rocketreach.co/pemamo-sa-management_b5e949d2f42e827a",
+    "https://pemamo.ch/",
+    "https://www.linkedin.com/company/pemamo-sa",
+    "https://kr.kompass.com/c/pemamo-sa/ch027795/",
+    "https://en.industryarena.com/pemamo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PEMAMO SA X 投稿",
+   "results": [
+    "https://pemamo.ch/en/",
+    "https://pemamo.ch/",
+    "https://www.instagram.com/pemamo.sa/",
+    "https://www.linkedin.com/posts/activity-7450508380647043072-umW1",
+    "https://x.com/pmmo_iim",
+    "https://x.com/makinosayano/status/2128101597515526418",
+    "https://tv.yandex.com/search?text=+色+喵+semiao&lr=21206&missword=1"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

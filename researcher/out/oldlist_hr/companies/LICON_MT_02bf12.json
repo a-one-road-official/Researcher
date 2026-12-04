@@ -1,0 +1,627 @@
+{
+ "name": "LICON MT",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T14:04:02.248929+00:00",
+ "official_url": "http://www.licon.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "For more information, please visit our privacy policy:",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Twin-spindle for high-precision machining quality",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Highest productivity on reduced floor space",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "From LiFLEX machining centers and our proven i³-technology to LiCON automation solutions and 5-axis simulations in real-time – get an overview of our broad range of competencies.",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "More videos on YouTube",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "i- and i³-Technology for Precision & Efficiency",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Each Process has a Best Fit Loading Option.",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With our three LiFLEX loading options, we configure efficient machines depending on the process.",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "\"For us, the speed in the realization of the project and the enormously high production efficiency of the machines were decisive for placing the order.\"",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "- Chris Guthrie, President Trace Die Cast",
+    "url": "https://www.licon.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The twin-spindle machine features innovative LiCON i³ technology, enabling high-precision machining with independent X, Y, and Z axis.",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "Integrated temperature sensors and intelligent algorithms minimize thermal influences, ensuring outstanding positioning accuracy throughout the machining process by correcting in all three axis.",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "Designed for demanding applications where precision, stability, and reliability matter most.",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "High Precision Machining with Two Spindles",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "Experience our LiFLEX II twin-spindle machines with spindle distances from 400 mm to 1,500 mm for double output and highest precision.",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "LiFLEX II Twin-Spindle Machining Center: Doubling production output of highly precise parts",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "Highest Productivity on Reduced Space",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "The LiFLEX IV 244 Four-Spindle Machining Center takes productivity to the next level.",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "LiFLEX IV Four-Spindle Machining Centers: Highest Productivity on Reduced Space",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "When it comes to automation solutions, we follow the principle of \"one face to the customer\". We are a full system supplier for the automation of production lines.",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "LiCON Machining Centers, Automation, Process Technology – Maximum Performance the Whole Life Cycle",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "Whitehouse Machine Tools corporate video v4 02 11 2026 1080p",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "TOS VARNSDORF - Company Profile",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "China CNC Machine And Tool Expo 2026 Walkthrough | +100 Suppliers and Factory Newest Products",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "Fanuc Oi TF Plus - Manual Guide i Training Basic Part Program",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "One spindle, 2 spindles, 4 spindles machines | 4 or 5 axis | automation | process",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "Precise machining and economical production",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "Our twin-spindle machines are designed to deliver the highest levels of precision and reliability. This is achieved through the integration of our innovative i³-technology, which utilizes independent spindles in the X-, Y-, and Z-axis.",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "LiCON supplies integrated, cost-effective advanced manufacturing solutions for multi-stage finishing in an automated process, from the raw to the finished part.",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "As leading experts in the field of machining, we provide optimized fixtures and tooling solutions. These solutions are designed to ensure the highest quality standards, while also achieving minimum cycle times and maximizing tool life.",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "When it comes to automation solutions, we follow the principle of \"one face to the customer\". We are a full system supplier for the automation of production lines.",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "China CNC Machine And Tool Expo 2026 Walkthrough | +100 Suppliers and Factory Newest Products",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "LiCON supplies integrated, cost-effective advanced manufacturing solutions for multi-stage finishing in an automated process, from the raw to the finished part.",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Tel: +49 7392 962-0 | Email: info@licon.com",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "Tel: +49 7392 962-0 | Email: info@licon.com",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "大量生産工場で日本の職人が輝く理由｜魂を込める製造プロセス",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   },
+   {
+    "quote": "【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "LiCON MT - YouTube — LiCON MT - YouTube YouTube https://www.youtube.com > @licon_mt",
+    "url": "https://www.youtube.com/@licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "CNC machines | fixtures & tools | automation – LiCON mt — CNC machines | fixtures & tools | automation – LiCON mt YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "LiCON MT GmbH - LinkedIn LiCON MT GmbH - LinkedIn LinkedIn https://www.linkedin.com > licon_mt",
+    "url": "https://www.linkedin.com/company/licon_mt",
+    "pass": 3
+   },
+   {
+    "quote": "Christopher Withers - LiCon mt LP - LinkedIn Christopher Withers - LiCon mt LP - LinkedIn LinkedIn https://www.linkedin.com > chris-wit...",
+    "url": "https://www.linkedin.com/in/chris-withers-jr",
+    "pass": 3
+   },
+   {
+    "quote": "LiCON MT GmbH - LinkedIn About us LiCON MT is a global system supplier of modular machining centers for high-precision, series machining of complex components.",
+    "url": "https://www.linkedin.com/company/licon_mt",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Licon mt GmbH | Laupheim - Facebook Licon mt GmbH | Laupheim - Facebook Facebook https://www.facebook.com > liconmt",
+    "url": "https://www.facebook.com/liconmt/",
+    "pass": 3
+   },
+   {
+    "quote": "Licon mt GmbH (@liconmt) - Videos | Facebook Licon mt GmbH (@liconmt) - Videos | Facebook Facebook https://www.facebook.com > ... > Licon mt GmbH",
+    "url": "https://www.facebook.com/liconmt/videos/",
+    "pass": 3
+   },
+   {
+    "quote": "A Record Milestone for LiCON We are proud to announce the ... A Record Milestone for LiCON We are proud to announce the ... Facebook https://www.facebook.com > liconmt > posts > a-record-m...",
+    "url": "https://www.facebook.com/liconmt/posts/a-record-milestone-for-licon-we-are-proud-to-announce-the-largest-order-in-licon/1655247503268402/",
+    "pass": 3
+   },
+   {
+    "quote": "LiFLEX II Twin-Spindle Machines - Facebook LiFLEX II Twin-Spindle Machines - Facebook Facebook https://www.facebook.com > ... > Licon mt GmbH > Videos",
+    "url": "https://www.facebook.com/liconmt/videos/liflex-ii-twin-spindle-machines-maximum-flexibility-with-spindle-distances-rangi/4424891554458666/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.licon.com/en",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.machinetools.com/ja/brands/licon",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://kurukura.jp/article/102034-20260306-104/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/hokuriku/list/p17/pg190/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.enapart.co.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%83%BC/honsberg/6016/pdf/honsberg_catalog",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.peitzmeier.jp/rizoma_custom/Yamaha_MT-09_20.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://japanese.alibaba.com/g/ferreira-international-ltda.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/@licon_mt",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://circle.so/blog/best-white-label-community-platform",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://getuniqcli.com/partners/program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.honeywell.com/us/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.usda.gov/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.inc.com/regionals",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.justice.gov/usao-mt/pr/construction-company-owners-admit-income-tax-fraud-building-billings-mansion",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.ceofinanceacademy.com/post/roofing-franchise-owner-financial-clarity",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fortune.com/ranking/fortune500/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/licon_mt",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/chris-withers-jr",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/liconmt/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/liconmt/videos/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/liconmt/posts/a-record-milestone-for-licon-we-are-proud-to-announce-the-largest-order-in-licon/1655247503268402/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/liconmt/videos/liflex-ii-twin-spindle-machines-maximum-flexibility-with-spindle-distances-rangi/4424891554458666/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/licon_mt",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "LICON MT 日本 導入",
+   "results": [
+    "https://www.licon.com/en/",
+    "https://www.machinetools.com/ja/brands/licon",
+    "https://www.licon.com/en/company/news/licon-sets-the-course-for-the-future",
+    "https://kurukura.jp/article/102034-20260306-104/",
+    "https://www.liebherr.com/ja-jp/モバイルクレーンとクローラークレーン/モバイルクレーン/移動式クレーン技術/liccon3クレーン制御システム-4522422",
+    "https://motor-fan.jp/article/1686774/",
+    "https://carview.yahoo.co.jp/news/detail/69dc045845b51747ff79931609dc9fbc1e31f924/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LICON MT 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tenshoku.mynavi.jp/hokuriku/list/p17/pg190/",
+    "https://www.enapart.co.jp/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%87%E3%83%BC/honsberg/6016/pdf/honsberg_catalog",
+    "https://www.peitzmeier.jp/rizoma_custom/Yamaha_MT-09_20.html",
+    "https://japanese.alibaba.com/g/ferreira-international-ltda.html",
+    "https://tenshoku.mynavi.jp/hokuriku/list/p17/min0500/only/pg50/",
+    "https://www.peitzmeier.jp/rizoma_custom/Yamaha_MT-07_20.html",
+    "https://www.peitzmeier.jp/rizoma_custom/Yamaha_MT-07.html",
+    "https://www.peitzmeier.jp/rizoma_custom/Yamaha_MT-03.html",
+    "https://www.licon.com/en/",
+    "https://www.viconjapan.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "LICON MT Japan",
+   "results": [
+    "https://www.licon.com/en/company/locations",
+    "https://www.licon.com/en",
+    "https://www.youtube.com/@licon_mt",
+    "https://www.youtube.com/watch?v=jCAvZ8lrWMc",
+    "https://www.youtube.com/watch?v=IXtezT1RruQ",
+    "https://www.ibarmia.com/en/ibarmia-live/ibarmia-modig-licon-imts-amb-2026/",
+    "https://www.licon.com/en/company/company-profile",
+    "https://www.youtube.com/watch?v=TS1jryG9iW8",
+    "https://innovativetechsales.com/licon/",
+    "https://www.cncsystemsales.com/licon-mt"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "LICON MT manufacturing customer case study",
+   "results": [
+    "https://www.licon.com/en/company/news/platform-concept-enables-customized-manufacturing-solutions",
+    "https://www.licon.com/en/company/news/licon-surprisingly-positive",
+    "https://www.licon.com/media/pages/unternehmen/succes-stories/highspeed-und-praezision-fuer-die-elektromobilitaet/c0fecb4ff6-1705915535/licon-success-story-trace-die-cast-en-2024-01-19.pdf",
+    "https://www.autodesk.com/customer-stories/case-studies",
+    "https://www.hpe.com/us/en/customer-case-studies.html",
+    "https://www.planet-lean.com/categories/case-studies",
+    "https://www.cisco.com/site/us/en/about/case-studies-customer-stories/index.html",
+    "https://www.laserfiche.com/resources/customer-stories/",
+    "https://www.honeywell.com/us/en",
+    "https://www.licon.com/en/company/succes-stories"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "LICON MT white label OR reseller OR partner program",
+   "results": [
+    "https://circle.so/blog/best-white-label-community-platform",
+    "https://getuniqcli.com/partners/program",
+    "https://www.honeywell.com/us/en",
+    "https://www.usda.gov/",
+    "https://wildlife.ca.gov/Conservation/Mammals/Mountain-Lion",
+    "https://www.tsa.gov/",
+    "https://www.amtrak.com/home",
+    "https://www.fs.usda.gov/",
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "LICON MT founded funding employees revenue",
+   "results": [
+    "https://www.inc.com/regionals",
+    "https://www.justice.gov/usao-mt/pr/construction-company-owners-admit-income-tax-fraud-building-billings-mansion",
+    "https://www.ceofinanceacademy.com/post/roofing-franchise-owner-financial-clarity",
+    "https://fortune.com/ranking/fortune500/",
+    "https://www.calcalistech.com/ctechnews/article/rjgulkbbgx",
+    "https://www.ironmountain.com/about-us/sustainability/im-community",
+    "https://www.brkenergy.com/investors/financial-filings.aspx",
+    "https://data.census.gov/table/ECNCRFIN2022.EC2252CRFIN",
+    "https://www.cap-az.com/about/history-of-cap/",
+    "https://pitchbook.com/profiles/company/549562-78"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com LICON MT",
+   "results": [
+    "https://note.com/sumikiki/n/n6f0af4859021?hl=en",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/hayakawagomi/n/n682bacc31330",
+    "https://note.com/narumi/n/n5fa598e40140",
+    "https://note.com/beatangel/n/nbb5d33bc4341"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com LICON MT",
+   "results": [
+    "https://x.com/secotools",
+    "https://x.com/mateolicon10",
+    "https://x.com/GenoRamsey",
+    "https://x.com/UTEPTrack",
+    "https://x.com/Coach_Licon/status/2095873110050500761",
+    "https://x.com/Coach_Licon",
+    "https://x.com/mmlicon",
+    "https://x.com/lico68679",
+    "https://x.com/GLiconOficial",
+    "https://x.com/TheeOmegaGhost"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "site:linkedin.com LICON MT",
+   "results": [
+    "https://www.linkedin.com/company/licon_mt",
+    "https://www.linkedin.com/in/chris-withers-jr",
+    "https://www.linkedin.com/posts/theworldwidemachinist_how-do-you-double-production-without-cutting-activity-7482464930760302592-u3Bm",
+    "https://www.linkedin.com/in/benny-noerenberg-21958098",
+    "https://www.linkedin.com/posts/licon_mt_successful-pre-acceptance-of-our-liflex-ii-activity-7307734841586831360-mrHB",
+    "https://ph.linkedin.com/company/seco-tools",
+    "https://de.linkedin.com/in/thomas-brust-014004201",
+    "https://de.linkedin.com/in/martin-trautmann-3885798a",
+    "https://www.linkedin.com/in/jeremy-carson-219190b8",
+    "https://de.linkedin.com/company/licon_mt"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com LICON MT",
+   "results": [
+    "https://www.facebook.com/liconmt/",
+    "https://www.facebook.com/liconmt/videos/",
+    "https://www.facebook.com/liconmt/posts/a-record-milestone-for-licon-we-are-proud-to-announce-the-largest-order-in-licon/1655247503268402/",
+    "https://www.facebook.com/liconmt/videos/liflex-ii-twin-spindle-machines-maximum-flexibility-with-spindle-distances-rangi/4424891554458666/",
+    "https://www.facebook.com/liconmt/posts/we-recently-had-the-pleasure-of-hosting-our-colleagues-from-modig-us-and-ibarmia/1524460289680458/",
+    "https://www.facebook.com/modigmachinetool/posts/last-week-we-had-the-pleasure-of-welcoming-christoph-czoske-director-of-operatio/1331275242355174/",
+    "https://www.facebook.com/liconmt/videos/einfach-erkl%C3%A4rt-mit-keanu-nennleistung-scheinleistung-blindleistung-licon-ausbil/1173103063968696/",
+    "https://www.facebook.com/SolidSystemTeam/posts/wie-modernisiert-man-eine-gewachsene-cad-cam-plm-landschaft-ohne-laufende-prozes/1575927307869814/",
+    "https://www.facebook.com/modigmachinetool/",
+    "https://www.facebook.com/Licon-MT-1377919729109138/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "LICON MT note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.licon.com/en/company/news/licon-sets-the-course-for-the-future",
+    "https://www.linkedin.com/company/licon_mt",
+    "https://www.licon.com/de/",
+    "https://industrialmachinerydigest.com/articles/licon-sets-the-course-for-the-future-licon-mt-gmbh-co-kg-becomes-licon-mt-gmbh",
+    "https://cn.linkedin.com/company/licon_mt",
+    "https://rocketreach.co/licon-mt-gmbh-co-kg-management_b45d4080fc61fec3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "LICON MT X 投稿",
+   "results": [
+    "https://www.facebook.com/modigmachinetool/?locale=ja_JP",
+    "https://www.reddit.com/r/LinusTechTips/comments/1shk1ac/new_moderators_and_rule_clarifications/?tl=ja",
+    "https://ascii.jp/elem/000/004/237/4237163/",
+    "https://www.instagram.com/p/DYb1UUxEuUh/",
+    "https://syukatsu-kaigi.jp/companies/42353/word_mouths/employee/ages/20",
+    "https://x.com/mateolicon10",
+    "https://www.licon.com/de/",
+    "https://www.youtube.com/@licon_mt",
+    "https://x.com/Mt17361423Mt/status/2122141319799922808",
+    "https://x.com/i/status/2084125127818764691"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部24頁・検索12回）"
+ }
+}

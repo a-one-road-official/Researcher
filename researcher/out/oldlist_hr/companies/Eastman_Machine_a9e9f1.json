@@ -1,0 +1,1315 @@
+{
+ "name": "Eastman Machine",
+ "aliases": [],
+ "context": "旧営業リスト｜COMPOSITE_CUTTING_EQUIPMENT｜未接触",
+ "researched_at": "2026-12-04T14:00:00.287460+00:00",
+ "official_url": "https://www.eastmancuts.com/",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1888",
+    "url": "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Buffalo, New York",
+    "url": "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "$50-100M (estimated)",
+    "url": "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Providing industry-leading cutting solutions for manufacturers worldwide for over 130 years.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Computer-controlled, digital cutting for dry & prepreg composites, industrial and technical textiles, non-wovens and flexible soft goods",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Dynamic, all-inclusive software packages for file import, design, nesting, cut control function and reporting to streamline production.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Increase productivity and streamline workflow with versatile material handling solutions designed specifically for your Eastman.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman engineers are continuously innovating and expanding our product offering to meet the demands of evolving material compositions. By manufacturing a comprehensive family of products in collaboration with world-renowned material producers and industrial manufacturers, Eastman has remained a leading supplier for over a century.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our global team is ready to answer your pre- or post-sales questions. You can reach the experienced professionals at Eastman by calling +1 716-856-2200. To have one of our team members contact you, use the button below.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Our promise to craft reliable, quality, American-made solutions means that your Eastman product is guaranteed to perform and ensure your production requirements are realized. You’re partnering with a team dedicated to your productivity and performance.",
+    "url": "https://www.eastmancuts.com/about/",
+    "pass": 1
+   },
+   {
+    "quote": "Intense product design phase",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "C.P. Stevenson Leads through Acquisitions",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "In 1988, Chuck Stevenson’s sons Robert L. Stevenson, then president of Eastman Machine Company, and Wade Stevenson, then president of Eastman Export (the international arm), bought the company from their father. Under the new",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman created proprietary software for the industrial markets that includes system control software, design and nesting software and industry specific application software.",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Comprehensive Equipment Line",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2008, the company acquired Saber Industries, emphasizing Eastman’s role as a complete resource for material handling, spreading and cutting equipment. The acquisition allowed Eastman to offer a comprehensive package for front-end preparation of the fabric, capable of handling up to 2,200 pound rolls of material for spreading.",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Our global team is ready to answer your pre- or post-sales questions. You can reach the experienced professionals at Eastman by calling +1 716-856-2200. To have one of our team members contact you, use the button below.",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "The Eastman Ningbo and Hong Kong offices provide an additional support network for automated cutting system customers and prospects throughout the Pacific Rim.",
+    "url": "https://www.eastmancuts.com/about/locations/",
+    "pass": 1
+   },
+   {
+    "quote": "Our global team is ready to answer your pre- or post-sales questions. You can reach the experienced professionals at Eastman by calling +1 716-856-2200. To have one of our team members contact you, use the button below.",
+    "url": "https://www.eastmancuts.com/about/locations/",
+    "pass": 1
+   },
+   {
+    "quote": "2024-More-than-a-Machine-Company-Profile.mp4",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "As new applications emerge, Eastman continues to strengthen its industrial cutting systems and technical support. Our solutions are designed for both small and large quantities of advanced, technical, and engineered textiles used for outdoor furniture, inflatable products, tension structures, and more.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman systems and accessories are suitable for cutting aero-related composites, from airline interior seating and carpets to cargo-handling systems. Our manually-operated and automatic cutting systems are equipped to handle materials like glass fiber, aramid and carbon fiber in both dry and pre-preg form.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman’s insulation cutting solutions tackle industry-specific challenges like material thickness with automation, high-flow vacuum systems, and other technology designed for reliability and precision. Cut materials ranging from silicone coated fiberglass and graphite to duct wrap and canvas.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman offers innovative digital cutting technology for boat builders, MRO pros and cover designers. Our systems are built for cutting a variety of materials used in hulls, decks, and boat and yacht structures, including fiberglass, carbon, vinyl and carpet.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman offers flexible cutting systems and technical support for medical products. Our robust medical industry cutting systems are high-performing in demanding production environments, handling the widest range of materials with proficiency and accuracy.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Robust and production-proven cutting solutions for fabrics incorporated with innovative material or technology.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "In collaboration with industry specialists, Eastman delivers cutting and material handling solutions designed to precisely process advanced textiles, from high-performance fabrics, bio-based fibers, nano-enhanced materials, and sustainable textiles.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "neoprene, urethane, elastics",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Our automated cutting machines are computer-controlled for accuracy and repeatability, which improves productivity and eliminates waste. Better yet, every machine is completely customizable to suit your exact requirements.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Continuous conveyor system designed for single- to low-ply cutting of rolled materials with precise, high-speed automation.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "A powerful, rechargeable, professional-grade cordless power tool for complete control when cutting through technical textiles.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "We chose to work with Eastman because we feel they offer the best platform for their customers to integrate into their production and build upon. It’s made our production as lean as possible while running the machine minimally, and simultaneously freeing up our operators to do other tasks.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Willy Totten, Production Engineer at Go Fast Campers",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman software helps boost customer production capabilities. Choose InMotion™ to cut fabric continuously while conveying materials; draft, edit, finalize, and arrange patterns in a single, easy-to-use interface with patternPRO.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Our global team is ready to answer your pre- or post-sales questions. You can reach the experienced professionals at Eastman by calling +1 716-856-2200. To have one of our team members contact you, use the button below.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman systems are suitable for cutting multiple materials required for airline interiors, such as seating, carpets, headliners, and cargo-handling systems. Composites, including glass fiber, aramid, and carbon fiber, can be cut in both dry and prepreg form, with or without peel ply.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman’s automated machines are easy to set up and optimized for operating performance and quality. This enables unmatched capabilities for R&D—such as experimentation and concept testing—and full-scale production alike.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The C135 cuts and conveys continuously with InMotion™ software and is ideal for extra-long patterns and precise, efficient production.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The S135 cuts, marks, and punches with speed and precision, holding material firmly in place for clean, consistent results.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The Talon Multi-Ply cuts stacked materials with power and precision, making it ideal for industrial fabrics, composites, and technical textiles.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The Blue Jay spreads and cuts fabric at the press of a button, with options like a Pull-Off clamp and guided knife for fast, accurate straight-line cuts.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The Buzzaird uses air power and custom blade shapes to slice, chop, or shear technical fabrics with total precision and control.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The Hornet is a rechargeable, lightweight cordless cutter with variable speeds and high torque for precise, powerful cutting of heavy industrial materials.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Eastman machine has allowed us to set industry tolerance and quality standards for fit when it comes to aircraft flooring. We are proud to work with nearly every major commercial carrier and their regional partners as well as original equipment manufacturers to fabricate flooring to customer requirements and design specifications.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Ongoing customer service and technical support ensure your Eastman machine will last. Every Eastman is designed to meet production goals, avoid downtime, and execute your desired repeatable results.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Our global team is ready to answer your pre- or post-sales questions. You can reach the experienced professionals at Eastman by calling +1 716-856-2200. To have one of our team members contact you, use the button below.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive production involves a wide range of materials, from textiles and composites to glass and rubber components. Maintaining consistency across varying materials and production volume is critical. Eastman cutting solutions are designed to support these demands with reliability and repeatability to support high-throughput production within a single system.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Working with commercial automotive producers and hobbyists, we’ve designed our cutting solutions for improved flexibility, reliability, and quality, reducing reliance on manual labor and decreasing time to market.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The Talon cuts multiple layers of material with precision and strength, delivering automated performance for high-volume cutting needs.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The S135 delivers high-speed precision for cutting, marking, and punching flexible materials, with advanced features to boost productivity.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Featuring a compact, high-torque motor with versatile blade options, the Cardinal delivers precise cutting across a wide range of challenging materials.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Machinery for American-Made Products",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Our global team is ready to answer your pre- or post-sales questions. You can reach the experienced professionals at Eastman by calling +1 716-856-2200. To have one of our team members contact you, use the button below.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Composite Cutting Machines - Dry & Prepreg - Eastman Machine",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "Composite manufacturing requires precision cutting solutions capable of handling glass fiber, carbon fiber, and aramid in both dry and prepreg forms while maintaining accuracy and reliability.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "Static Table – Vinylester Hybrid Prepreg with TeXtreme Fabric",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "Cutting-vinylester-hybrid-prepreg-with-TeXtreme-fabric-with-Eastman-S125-Static-Table-1010.mp4",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The C135 cuts and conveys continuously with InMotion™ software and is ideal for extra-long patterns and precise, efficient production.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The S135 cuts, marks, and punches with speed and precision, holding material firmly in place for clean, consistent results.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The Talon Multi-Ply cuts stacked materials with power and precision, making it ideal for industrial fabrics, composites, and technical textiles.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The Blue Jay spreads and cuts fabric at the press of a button, with options like a Pull-Off clamp and guided knife for fast, accurate straight-line cuts.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The Buzzaird uses air power and custom blade shapes to slice, chop, or shear technical fabrics with total precision and control.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The Hornet is a rechargeable, lightweight cordless cutter with variable speeds and high torque for precise, powerful cutting of heavy industrial materials.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Providing industry-leading cutting solutions for manufacturers worldwide for over 130 years.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Computer-controlled, digital cutting for dry & prepreg composites, industrial and technical textiles, non-wovens and flexible soft goods",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman Machine Company designs custom cutting solutions for elite manufacturers in a wide variety of industries. Our machines are backed by 130 years of cutting innovation and excellence. The team of experts at our headquarters in Buffalo, New York (USA) is here to serve our customers, based in more than 100 countries, with sales and service offices located globally.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman engineers are continuously innovating and expanding our product offering to meet the demands of evolving material compositions. By manufacturing a comprehensive family of products in collaboration with world-renowned material producers and industrial manufacturers, Eastman has remained a leading supplier for over a century.",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman created proprietary software for the industrial markets that includes system control software, design and nesting software and industry specific application software.",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman Competes by Manufacturing Abroad",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Major Milestone in Modern Day Manufacturing – 125 Years in Business",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to the expansion, Eastman Machine recently acquired 707 Washington Street and will now occupy the entire city block between Washington and Ellicott streets, south of Goodell Street and north of E. Tupper Street. The neighboring building is a unique space of 12,589-square-feet and, once renovated, will serve as additional manufacturing floorspace.",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1902, the headquarters facility located in the heart of downtown Buffalo has undergone seven expansions and features nearly 220,000 square feet of modern manufacturing space. This location is also home to Eastman’s sales, engineering, service and administrative personnel.",
+    "url": "https://www.eastmancuts.com/about/locations/",
+    "pass": 1
+   },
+   {
+    "quote": "As new applications emerge, Eastman continues to strengthen its industrial cutting systems and technical support. Our solutions are designed for both small and large quantities of advanced, technical, and engineered textiles used for outdoor furniture, inflatable products, tension structures, and more.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "A large variety of materials, sizes, and applications make versatile equipment essential in the automotive industry. Eastman’s cutting and handling systems are customizable, flexible, and reliable, making them the ideal solution for cutting carpet, fiberglass, carbon fiber, laminated glass, and rubber.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Over 125 years ago, Eastman introduced the first electric cloth-cutting machine, sparking an evolution in the clothing industry. We continue to deliver cutting machines engineered to cut a diverse range of traditional, modern and industrial fabrics in today’s market.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial textiles & components",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Fabric Cutting Machines",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "We chose to work with Eastman because we feel they offer the best platform for their customers to integrate into their production and build upon. It’s made our production as lean as possible while running the machine minimally, and simultaneously freeing up our operators to do other tasks.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Cutting Machines - Eastman Machine Company",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Aerospace Cutting Machines",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The Talon Multi-Ply cuts stacked materials with power and precision, making it ideal for industrial fabrics, composites, and technical textiles.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "The Hornet is a rechargeable, lightweight cordless cutter with variable speeds and high torque for precise, powerful cutting of heavy industrial materials.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Eastman machine has allowed us to set industry tolerance and quality standards for fit when it comes to aircraft flooring. We are proud to work with nearly every major commercial carrier and their regional partners as well as original equipment manufacturers to fabricate flooring to customer requirements and design specifications.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Engineered With Manufacturers",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Cutting Machines - Eastman Machine Company",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman’s customizable cutting solutions can handle large and intricate patterns for interior components and other vehicle applications for the automotive industry.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive production involves a wide range of materials, from textiles and composites to glass and rubber components. Maintaining consistency across varying materials and production volume is critical. Eastman cutting solutions are designed to support these demands with reliability and repeatability to support high-throughput production within a single system.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Cutting Tools",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Working with commercial automotive producers and hobbyists, we’ve designed our cutting solutions for improved flexibility, reliability, and quality, reducing reliance on manual labor and decreasing time to market.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Machinery for American-Made Products",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Quality control is a driving force in the automotive industry. Eastman’s digital systems ensure our cutting tools minimize human error and material waste while maximizing cut quality for all materials.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "All of Eastman’s automotive cutting machines are backed by our commitment to personalized service, long-term relationships, and around-the-clock technical support. No matter what you need, we’re here to keep your machine operational.",
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Composite manufacturing requires precision cutting solutions capable of handling glass fiber, carbon fiber, and aramid in both dry and prepreg forms while maintaining accuracy and reliability.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "Cutting and trimming composites isn’t without challenges. We focus on creating reliable, accurate, and versatile machines that address key obstacles such as material costs, evolving inputs, operator safety, and manufacturing environments.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The Talon Multi-Ply cuts stacked materials with power and precision, making it ideal for industrial fabrics, composites, and technical textiles.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "The Hornet is a rechargeable, lightweight cordless cutter with variable speeds and high torque for precise, powerful cutting of heavy industrial materials.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted By Industry Leaders",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman’s engineers develop, build, and customize our cutting machines to serve the ever-growing composite market. Manufacturers in aerospace, wind energy, automotive, sporting goods, electronics, and marine industries all rely on our solutions.",
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Foam Cutting Machines - Eastman Machine Company",
+    "url": "https://www.eastmancuts.com/industries/foam/",
+    "pass": 1
+   },
+   {
+    "quote": "Foam fabrication demands robust cutting solutions. Whether you’re cutting large shapes or small, intricate designs, Eastman offers both manual and automated cutting solutions to meet diverse manufacturing demands efficiently.",
+    "url": "https://www.eastmancuts.com/industries/foam/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Foam Cutting Machines",
+    "url": "https://www.eastmancuts.com/industries/foam/",
+    "pass": 1
+   },
+   {
+    "quote": "Our machines feature seamless CAD integration, standard software compatibility, and multiple tool head options, ensuring manufacturers can use a singular cutting solution for a range of materials without sacrificing product quality or production efficiency.",
+    "url": "https://www.eastmancuts.com/industries/foam/",
+    "pass": 1
+   },
+   {
+    "quote": "Furniture manufacturers rely on dependable, flexible cutting systems. Eastman furniture and upholstery cutting equipment is designed to handle a wide range of materials on a single system. Eastman cutting solutions are engineered to deliver consistent operation over extended production cycles while maintaining exceptional cut quality.",
+    "url": "https://www.eastmancuts.com/industries/furniture-fibre/",
+    "pass": 1
+   },
+   {
+    "quote": "MANUFACTURER APPROVED",
+    "url": "https://www.eastmancuts.com/industries/furniture-fibre/",
+    "pass": 1
+   },
+   {
+    "quote": "Cutting insulation comes with inherent challenges, from material thickness to legacy manufacturing processes. Eastman cutting solutions address these challenges with reliability, repeatability, and automation to streamline operations.",
+    "url": "https://www.eastmancuts.com/industries/insulation/",
+    "pass": 1
+   },
+   {
+    "quote": "There are inherent challenges when cutting insulation, particularly material thickness. Eastman’s application specialists work with manufacturers to cut materials including silicone coated fiberglass, Insulfrax, duct wrap, graphite, foil, canvas, and silica.",
+    "url": "https://www.eastmancuts.com/industries/insulation/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial Insulation Cutters",
+    "url": "https://www.eastmancuts.com/industries/insulation/",
+    "pass": 1
+   },
+   {
+    "quote": "Laminated glass manufacturing requires precision cutting solutions capable of handling multiple interlayer materials in a variety of thicknesses.",
+    "url": "https://www.eastmancuts.com/industries/laminated-glass/",
+    "pass": 1
+   },
+   {
+    "quote": "Boatbuilders and marine manufacturers rely on equipment that can adapt to a wide range of flexible and technical materials. Eastman machines are engineered to replace the use of scissors and shears with automated technology that enhances speed, accuracy, and repeatability across all stages of production.",
+    "url": "https://www.eastmancuts.com/industries/marine/",
+    "pass": 1
+   },
+   {
+    "quote": "With deep application expertise, we support the cutting of materials used across marine manufacturing, including:",
+    "url": "https://www.eastmancuts.com/industries/marine/",
+    "pass": 1
+   },
+   {
+    "quote": "The Hornet is a rechargeable cordless cutter offering high-torque, multiple-speed control for effortless cutting of heavy industrial materials.",
+    "url": "https://www.eastmancuts.com/industries/marine/",
+    "pass": 1
+   },
+   {
+    "quote": "Designed With and For Manufacturers",
+    "url": "https://www.eastmancuts.com/industries/marine/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman cutting solutions are designed to support facilities manufacturing products ranging from apparel to upholstery.",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Made for Soft Goods Manufacturing",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "The manufacturing of sewn products and other soft goods demands versatile, customizable, and dependable equipment. Eastman’s cutting solutions are designed specifically for high-volume multi-ply production with accuracy and repeatability, creating more efficient supply chains.",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Supporting Production Facilities Manufacturing",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman has a solution for every sewn product manufacturer. Large-scale productions, hobbyists, and everyone in between can boost production and increase end-product quality using our machines optimized for reliability and repeatability.",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial multi-layer cutting solution manages stacked textiles efficiently while maintaining clean, precise edge control.",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrial continuous conveyor systems handle low-ply fabrics with controlled feed, repeatable cutting, and optimized material use.",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "We’re proud to have introduced the first electric cloth cutting machine in 1888. Our team is still committed to that same desire to develop new solutions that advance our customers’ manufacturing capabilities.",
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Machinery for American-Made Products - Eastman Machine",
+    "url": "https://www.eastmancuts.com/manufacturing-machinery-for-american-made-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing Machinery for American-Made Products",
+    "url": "https://www.eastmancuts.com/manufacturing-machinery-for-american-made-products/",
+    "pass": 1
+   },
+   {
+    "quote": "From classic fibers to modern composites, Eastman’s US-based customers cut a wide variety of materials for their own American-made products. As a machinery manufacturer in the US, we help companies",
+    "url": "https://www.eastmancuts.com/manufacturing-machinery-for-american-made-products/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "C.P. Stevenson Leads through Acquisitions",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2008, the company acquired Saber Industries, emphasizing Eastman’s role as a complete resource for material handling, spreading and cutting equipment. The acquisition allowed Eastman to offer a comprehensive package for front-end preparation of the fabric, capable of handling up to 2,200 pound rolls of material for spreading.",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman Machine Announces Building Acquisition and Expansion of Headquarters",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "In addition to the expansion, Eastman Machine recently acquired 707 Washington Street and will now occupy the entire city block between Washington and Ellicott streets, south of Goodell Street and north of E. Tupper Street. The neighboring building is a unique space of 12,589-square-feet and, once renovated, will serve as additional manufacturing floorspace.",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman’s large selection of flexible composite cutting solutions offers a wide array of capabilities and technical support. We offer both manual and automated cutting systems for materials like glass fiber, aramid and carbon fiber.",
+    "url": "https://www.eastmancuts.com/industries/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman software helps boost customer production capabilities. Choose InMotion™ to cut fabric continuously while conveying materials; draft, edit, finalize, and arrange patterns in a single, easy-to-use interface with patternPRO.",
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Eastman machine has allowed us to set industry tolerance and quality standards for fit when it comes to aircraft flooring. We are proud to work with nearly every major commercial carrier and their regional partners as well as original equipment manufacturers to fabricate flooring to customer requirements and design specifications.",
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": ".” During the COVID-19 pandemic, the strengths of an American supply chain are on display. Companies sourcing their equipment and materials domestically have a distinct advantage in a time when efficient procurement matters immensely. These resources are more readily available and can arrive faster than their overseas counterparts.",
+    "url": "https://www.eastmancuts.com/manufacturing-machinery-for-american-made-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Eastman is proud of its longstanding role within this supply chain, even as a part of the process that end users often don’t consider. Manufacturing companies in the US, including Eastman, form close relationships with their points of contact within the domestic supply chain, enhancing the quality of both the partnership and the finished goods.",
+    "url": "https://www.eastmancuts.com/manufacturing-machinery-for-american-made-products/",
+    "pass": 1
+   },
+   {
+    "quote": "Participating Eastman Matchmaker companies are listed on:",
+    "url": "https://www.glassonweb.com/news/customers-unite-offer-contract-cutting-resources-eastman-machine-company",
+    "pass": 3
+   },
+   {
+    "quote": "On average, firms project a slight increase in net revenue this year, and a slight decline in 2024",
+    "url": "https://www.glassonweb.com/news/customers-unite-offer-contract-cutting-resources-eastman-machine-company",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Company has an estimated 100-200 employees, with revenue in the $50-100M range (estimated).",
+    "url": "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "pass": 3
+   },
+   {
+    "quote": "This profile is part of a public-data sample of the full LightSource directory. Book a demo to see the full LightSource marketplace and supplier discovery platform — 1M+ credible suppliers, with AI-run sourcing events.",
+    "url": "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "NauticExpoでお客様は以下が可能です：近くの販売代理店を見つける | 製造元に連絡を取り、見積もり表や価格を受け取る | 製品に関する詳細を確認する| オンラインで資料とPDFカタログを見る",
+    "url": "https://www.nauticexpo.com/ja/seihin-seizomoto/eastmanno-qie-duanshisutemu-fu-san-bu-ji-25621-12245.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "造船所用切断工具 - Buzzaird® - Eastman Machine Company — 造船所用切断工具 - Buzzaird® - Eastman Machine Company NauticExpo https://www.nauticexpo.com > ... > 造船所用切断工具",
+    "url": "https://www.nauticexpo.com/ja/prod/eastman-machine-company/product-27499-186211.html",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Company - Well-Crafted Cutting Solutions — Eastman Machine Company - Well-Crafted Cutting Solutions Eastman Machine https://www.eastmancuts.com",
+    "url": "https://www.eastmancuts.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Locations - About Us - Eastman Machine Company — Locations - About Us - Eastman Machine Company Eastman Machine https://www.eastmancuts.com > about",
+    "url": "https://www.eastmancuts.com/about/locations/",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Company products - DirectIndustry — Eastman Machine Company products - DirectIndustry DirectIndustry https://www.directindustry.com > prod",
+    "url": "https://www.directindustry.com/prod/eastman-machine-company-54829.html",
+    "pass": 3
+   },
+   {
+    "quote": "News - Eastman Machine Company — News - Eastman Machine Company Eastman Machine https://www.eastmancuts.com > news",
+    "url": "https://www.eastmancuts.com/news/",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Company | LinkedIn — Eastman Machine Company | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/eastman-machine-company",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine - Overview, News & Similar companies — Eastman Machine - Overview, News & Similar companies ZoomInfo https://www.zoominfo.com > eastman...",
+    "url": "https://www.zoominfo.com/c/eastman-machine-co/51825862",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Company Information - RocketReach — Eastman Machine Company Information - RocketReach RocketReach https://rocketreach.co > eastman-mac...",
+    "url": "https://rocketreach.co/eastman-machine-company-profile_b5c3858df42e0f82",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Company — Tool & Die, Buffalo, New York — Eastman Machine Company — Tool & Die, Buffalo, New York LightSource https://lightsource.ai > suppliers > east...",
+    "url": "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "pass": 3
+   },
+   {
+    "quote": "History - About Us - Eastman Machine Company — History - About Us - Eastman Machine Company Eastman Machine https://www.eastmancuts.com > history",
+    "url": "https://www.eastmancuts.com/about/history/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "I agree to be tracked via tracking pixels in emails.",
+    "url": "https://www.multistation.com/en/product/eastman-manual-cutting-systems/",
+    "pass": 3
+   },
+   {
+    "quote": "We use tracking pixels in our emails to see which ones you open and interact with, so we can send you more relevant content.",
+    "url": "https://www.multistation.com/en/product/eastman-manual-cutting-systems/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Eastman Machine Co (@EastmanMachine) on X Eastman Machine Co (@EastmanMachine) on X X https://x.com > @EastmanMachine",
+    "url": "https://x.com/EastmanMachine/status/1451328355891097600",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Co - X Eastman Machine Co - X X https://x.com > @EastmanMachine",
+    "url": "https://x.com/EastmanMachine/status/1251183673845612544?ref_src=twsrc%5Etfw",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Eastman Machine Company | LinkedIn Eastman Machine Company | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/eastman-machine-company",
+    "pass": 3
+   },
+   {
+    "quote": "Steven Calzi - Eastman Machine Company - LinkedIn Steven Calzi - Eastman Machine Company - LinkedIn LinkedIn https://www.linkedin.com > stevencalzi",
+    "url": "https://www.linkedin.com/in/stevencalzi",
+    "pass": 3
+   },
+   {
+    "quote": "Carl Leinweber - Eastman Machine Company - LinkedIn Carl Leinweber - Eastman Machine Company - LinkedIn LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/carl-leinweber-60021b27",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman Machine Company | LinkedIn Eastman Machine Company | LinkedIn LinkedIn https://jp.linkedin.com > eastman-machine-company",
+    "url": "https://jp.linkedin.com/company/eastman-machine-company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Eastman Machine Co, Buffalo's oldest manufacturer since 1888 Eastman Machine Co, Buffalo's oldest manufacturer since 1888 Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/855505714485399/posts/4517619341607333/",
+    "pass": 3
+   },
+   {
+    "quote": "️ Precision meets power with the Eastman Cut Off Machine ... ️ Precision meets power with the Eastman Cut Off Machine ... Facebook https://www.facebook.com > EastmanTool > posts > preci...",
+    "url": "https://www.facebook.com/EastmanTool/posts/precision-meets-power-with-the-eastman-cut-off-machine-ecm-355-built-for-worksho/1442229297921313/",
+    "pass": 3
+   },
+   {
+    "quote": "Eastman 8 inch straight knife cutting machine for sale Eastman 8 inch straight knife cutting machine for sale Facebook https://www.facebook.com > groups > posts",
+    "url": "https://www.facebook.com/groups/213220239782380/posts/1445297759907949/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eastmancuts.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/about/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/about/history/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/about/locations/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/advanced-textiles/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/aerospace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/composites/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/foam/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/furniture-fibre/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/insulation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/laminated-glass/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/marine/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/medical/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/industries/sewn-products/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eastmancuts.com/manufacturing-machinery-for-american-made-products/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.eastmancuts.com/wp-content/uploads/2020/03/John-Cislo-in-machine-shop2.png",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.embclub.co.jp/products_3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mono.ipros.com/product/detail/2000406914/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nauticexpo.com/ja/seihin-seizomoto/eastmanno-qie-duanshisutemu-fu-san-bu-ji-25621-12245.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.aeroexpo.online/ja/seizomoto-aero/kiwado-2209.html",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.embclub.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.embclub.co.jp/products_3.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tezukacorp.com/product/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nauticexpo.com/ja/prod/eastman-machine-company/product-27499-186211.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.multistation.com/en/product/eastman-manual-cutting-systems/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=eANDNhf52uo",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.slalom.com/us/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexera.com/resources/case-studies/eastman",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://regoconsulting.com/case-study-eastman/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.glassonweb.com/news/customers-unite-offer-contract-cutting-resources-eastman-machine-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eastman-machine-company",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.eastman.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/eastman-machine-co/51825862",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/eastman-machine-company-profile_b5c3858df42e0f82",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/EastmanMachine/status/1451328355891097600",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/EastmanMachine/status/1251183673845612544?ref_src=twsrc%5Etfw",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eastman-machine-company",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/stevencalzi",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/carl-leinweber-60021b27",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/855505714485399/posts/4517619341607333/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/EastmanTool/posts/precision-meets-power-with-the-eastman-cut-off-machine-ecm-355-built-for-worksho/1442229297921313/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/213220239782380/posts/1445297759907949/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/eastman-machine-company",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Eastman Machine 日本 導入",
+   "results": [
+    "https://www.embclub.co.jp/products_3.html",
+    "https://mono.ipros.com/product/detail/2000406914/",
+    "https://www.nauticexpo.com/ja/seihin-seizomoto/eastmanno-qie-duanshisutemu-fu-san-bu-ji-25621-12245.html",
+    "https://www.aeroexpo.online/ja/seizomoto-aero/kiwado-2209.html",
+    "https://www.fareastnetwork.co.jp/plapedia/04-trend/toshi-doko-kaigai/theme33328/",
+    "https://www.ipros.com/product/detail/2000406930/",
+    "https://www.directindustry.com/ja/prod/eastman-machine-company/product-54829-436596.html",
+    "https://www.nexty-ele.com/news/detail/new187_j/",
+    "https://www.yoshikawa-elex.co.jp/news_single_201904.html",
+    "https://www.eastmancuts.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Eastman Machine 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.embclub.co.jp/",
+    "https://www.embclub.co.jp/products_3.html",
+    "https://www.tezukacorp.com/product/",
+    "https://www.nauticexpo.com/ja/prod/eastman-machine-company/product-27499-186211.html",
+    "https://www.taketon.jp/company/apparelmashine",
+    "https://mono.ipros.com/product/detail/2000526760/",
+    "https://yamaichi-ind.co.jp/product/",
+    "https://www.tokyopr.co.jp/extrusion/tag/eastman",
+    "https://www.starryoil.com/_assets/pdf/Eastman_Turbo_Oil_2380J_JUN2016.pdf",
+    "https://www.eastmancuts.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Eastman Machine Japan",
+   "results": [
+    "https://www.eastmancuts.com/",
+    "https://www.eastmancuts.com/about/locations/",
+    "https://www.multistation.com/en/product/eastman-manual-cutting-systems/",
+    "https://www.youtube.com/watch?v=eANDNhf52uo",
+    "https://www.directindustry.com/prod/eastman-machine-company-54829.html",
+    "https://www.chingsung.com/products.php?ptid=12",
+    "https://rfsupply.com/cutting-machines/cloth-cutting-machines-round-knife/?srsltid=AY6E962w5SXG167f2oq-Om1Osi9hAjpERfFRYsmtfR2YOFWpD_5NCMPI",
+    "https://www.aeroexpo.online/ja/prod/eastman-machine-company-182984.html",
+    "https://www.eastmancuts.com/products/",
+    "https://www.eastman.com/en/who-we-are/locations/tokyo-japan"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "Eastman Machine manufacturing customer case study",
+   "results": [
+    "https://www.slalombuild.com/case-studies/eastman",
+    "https://www.flexera.com/resources/case-studies/eastman",
+    "https://www.eastmancuts.com/news/",
+    "https://regoconsulting.com/case-study-eastman/",
+    "https://www.microsoft.com/en/customers/story/25673-eastman-chemical-company-microsoft-fabric",
+    "https://www.renishaw.com/en/machine-builder-case-studies--47747?srsltid=AY6E962L9M76TltgBH5kqK5_hFIrAycu5thZ-4T3QfsLfLxrXRwmOTzm",
+    "https://www.deloitte.com/us/en/insights/topics/technology-management/tech-trends/2024/eastman-gen-ai-use-cases-in-manufacturing.html",
+    "https://www.focusedonmachining.com/customer-case-studies",
+    "https://www.powerflex.com/customers/eastman",
+    "https://www.casestudies.com/company/clevermethod/case-study/eastman-machine-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Eastman Machine white label OR reseller OR partner program",
+   "results": [
+    "https://www.eastmancuts.com/",
+    "http://www.glassonweb.com/news/customers-unite-offer-contract-cutting-resources-eastman-machine-company",
+    "https://www.linkedin.com/company/eastman-machine-company",
+    "https://www.eastman.com/en",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://www.compositesworld.com/news/eastman-machine-samxl-to-advance-pick-and-place-integration-with-automated-cutting",
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://webinone.com/reseller-program",
+    "https://easysignage.com/digital-signage-software-partner-white-label/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Eastman Machine founded funding employees revenue",
+   "results": [
+    "https://www.zoominfo.com/c/eastman-machine-co/51825862",
+    "https://rocketreach.co/eastman-machine-company-profile_b5c3858df42e0f82",
+    "https://lightsource.ai/m/suppliers/eastman-machine-company",
+    "https://www.eastmancuts.com/about/history/",
+    "https://s29.q4cdn.com/397220757/files/doc_financials/2024/ar/2024-annual-report.pdf",
+    "https://growjo.com/company/Eastman_Machine_Company",
+    "https://www.eastman.com/en/media-center/news-stories/2026/eastman-announces-second-quarter-2026-financial-results",
+    "https://www.linkedin.com/company/eastman-machine-company",
+    "https://www.glass.org/member-spotlight/eastman-machine-company",
+    "https://compworth.com/company/eastman-machine-company"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:note.com Eastman Machine",
+   "results": [
+    "https://note.com/nishino30320/n/nb145e931d5f8",
+    "https://note.com/toratugumi/n/n3eca6cabc431?hl=en",
+    "https://note.com/okmr0000/n/ndd303426c786?hl=en",
+    "https://note.com/trans_n_ai/n/n340ba59b3db1?hl=en",
+    "https://note.com/monsieurcub/n/n73c1e0ba1e88?hl=en",
+    "https://note.com/tomoth88/n/n4b68c84de627?hl=en",
+    "https://note.com/giorno_gold_ex/n/n6a3240d56910",
+    "https://note.com/hirokimiyano/n/n9ea61468d2dc?hl=en",
+    "https://note.com/sparkplugtokyo/n/n35b6ccc920e9?hl=en",
+    "https://note.com/ready_guppy3801"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:x.com Eastman Machine",
+   "results": [
+    "https://x.com/EastmanMachine/status/1451328355891097600",
+    "https://x.com/EastmanMachine/status/1251183673845612544?ref_src=twsrc%5Etfw",
+    "https://x.com/eastman",
+    "https://x.com/sewingdirectory/status/953899947316957184",
+    "https://x.com/brhydon",
+    "https://x.com/EastmanDental",
+    "https://x.com/EastmanMuseum",
+    "https://x.com/Kodak",
+    "https://x.com/brhydon/status/2100791767369195531",
+    "https://x.com:2096/EastmanMachine"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:linkedin.com Eastman Machine",
+   "results": [
+    "https://www.linkedin.com/company/eastman-machine-company",
+    "https://www.linkedin.com/in/stevencalzi",
+    "https://www.linkedin.com/in/trevor-stevenson-12511b188",
+    "https://www.linkedin.com/in/carl-leinweber-60021b27",
+    "https://www.linkedin.com/in/alan-gorecki-167386147",
+    "https://www.linkedin.com/in/patrick-lomot-3b7579145",
+    "https://www.linkedin.com/in/lucas-kozub-828520209",
+    "https://www.linkedin.com/in/rich-gordon-a53400215",
+    "https://www.linkedin.com/in/will-bogacz-b0473719",
+    "https://www.linkedin.com/company/eastman"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com Eastman Machine",
+   "results": [
+    "https://www.facebook.com/groups/855505714485399/posts/4517619341607333/",
+    "https://www.facebook.com/EastmanTool/posts/precision-meets-power-with-the-eastman-cut-off-machine-ecm-355-built-for-worksho/1442229297921313/",
+    "https://www.facebook.com/groups/213220239782380/posts/1445297759907949/",
+    "https://www.facebook.com/EastmanTool/videos/eastman-cordless-drill-ecd-10nk/1095892399157596/",
+    "https://www.facebook.com/groups/276740653022492/",
+    "https://www.facebook.com/MarkMiddleEastLLC/videos/carpet-cutting-machine/1026677899404679/",
+    "https://www.facebook.com/CollierEquipment/videos/its-not-common-that-we-get-cutting-knives-in-that-look-so-good-the-eastman-brute/790959996835036/",
+    "https://www.facebook.com/groups/44366967126/posts/10161133877932127/",
+    "https://www.facebook.com/pages/Eastman+Machine/481692391852208/",
+    "https://www.facebook.com/fb-answers/eastman-machine-company-products/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "Eastman Machine note 社長",
+   "results": [
+    "https://www.eastmancuts.com/about/",
+    "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%BB%E3%82%A4%E3%83%BC%E3%82%B9%E3%83%88%E3%83%9E%E3%83%B3",
+    "https://www.glass.org/member-spotlight/eastman-machine-company",
+    "https://jp.linkedin.com/company/eastman-machine-company",
+    "https://www.jeccomposites.com/news/spotted-by-jec/robert-stevenson-president-and-ceo-of-eastman-machine-company-trevor-stevenson-vice-president-of-eastman/?news_type=announcement,business&end_use_application=equipment-and-machinery&tax_product=laser-cutting,textile-cutting",
+    "https://www.instagram.com/reel/C1XuKGkJ_UI/",
+    "https://www.pbs.org/wgbh/americanexperience/features/george-eastman/",
+    "https://www.btpm.org/business-economy/2021-12-02/more-than-a-century-later-eastman-still-a-fabric-of-downtown-buffalo-manufacturing",
+    "https://rocketreach.co/eastman-machine-company-profile_b5c3858df42e0f82",
+    "https://www.eastmancuts.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "Eastman Machine X 投稿",
+   "results": [
+    "https://www.eastmancuts.com/",
+    "https://www.instagram.com/eastmancuts/",
+    "https://www.sewnproducts.com/uploads/7/7/1/5/77156939/m9000_instruction_and_service_manual.pdf",
+    "https://www.youtube.com/watch?v=nAHmlbalmnw",
+    "https://www.ibexshow.com/ibex365/news/2021-ibex-news/eastman-machine-achieves-record-setting-exhibition-at-30th-annual-ibex-show/",
+    "https://www.youtube.com/user/eastmancuts",
+    "https://www.metstrade.com/products-and-services/eastman-machine-co",
+    "https://www.jeccomposites.com/news/spotted-by-jec/eastman-exhibits-cutting-automation-at-jec-world/?news_type=process-manufacturing&tax_product=aramid,carbon,glass-fiber,other-software,prepreg,robots-automation&exceptionaltags=jec-world",
+    "https://x.com/EastmanMachine",
+    "https://help.eastmancuts.com/hc/en-us/requests/new"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部28頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部28頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部28頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式17頁／PDF・画像1件／外部28頁・検索12回）"
+ }
+}

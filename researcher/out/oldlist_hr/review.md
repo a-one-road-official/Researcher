@@ -3928,6 +3928,9 @@
 - 「kitagawa 上海北川铁社贸易有限公司 日本 卡盘 数控分度盘」（https://www.kitagawa.com.cn/）
 - 「Fuchu, Hiroshima, Japan」（https://www.kitagawa.com.cn/）
 
+## KODUCT CO.,LTD（https://koduct.tradekorea.com/）
+- 「UAE,China,Japan,Saudi Arabia,Turkey,Taiwan,USA」（https://koduct.tradekorea.com/company.do）
+
 ## L.K. MACHINERY（https://lkmachinery.co.in/）
 - 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=S8crtwvW6UQ）
 
@@ -4027,6 +4030,9 @@
 - 「SWJapanは、ITシステムの企画・導入・運用を一貫して支援する」（https://www.swjapan.tokyo/）
 - 「SWJapanは、2025年11月に創業したITコンサルティングファームです」（https://www.swjapan.tokyo/）
 
+## TAITRA TAIWAN EXTERNAL TRADE DEVELOPMENT COUNCIL（）
+- 「: Strengthening Taiwan’s position as a vital partner in the global supply chain through specialized Trade and Investment Centers in the U.S., Europe, and Japan.」（https://www.taitra.org.tw/en/cp.aspx?n=148）
+
 ## TUNGALOY-NTK（https://tsr.tungaloy.com/）
 - 「2808 Iwazaki Komaki-City, Aichi 485-8510, Japan [」（https://ntkcuttingtools.com/about/network/）
 - 「Iwaki, Japan – November 2026 – Tungaloy Corporation (President: Satoshi Kinoshi…」（https://tungaloy.com/us/）
@@ -4094,6 +4100,10 @@
 - 「2139-15, Kaminaoe, Hikawa-cho, Izumo city, Shimane, 699-0624 Japan」（https://segtec.jp/english/contents/about.html）
 - 「12-8-302, Nishinakajima-5, Yodogawa, Osaka, 532-0011 Japan」（https://segtec.jp/english/contents/about.html）
 - 「43-5-702, Minamiurawa-3, Minamiku, Saitama, 3360017 Japan」（https://segtec.jp/english/contents/about.html）
+
+## LICON MT（http://www.licon.com）
+- 「大量生産工場で日本の職人が輝く理由｜魂を込める製造プロセス」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
+- 「【世界が驚愕】もう浄化槽はいらない!? 日本の革命的な新技術！」（https://www.youtube.com/watch?v=jCAvZ8lrWMc）
 
 ## Aura3D Technology Inc（https://aura3dofficial.com）
 - 「Company certification profile across FCC, KR KC, CMIIT, NCC, ANATEL, and Japan Giteki records.」（https://fccid.io/company/Aura3D-Technology-Inc）

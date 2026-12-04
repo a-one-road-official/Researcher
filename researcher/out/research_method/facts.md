@@ -1600,6 +1600,11 @@
 ## 情報機関の分析基準（ODNIの分析基準）を市場調査に使う（ODNI analytic standards applied business research）
 - 文脈：型
 - 手順・やり方：
+  - 「では、いま立っている場所のかたちを読む方法を、」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「では、地図の上でどう動くかを決める方法を、」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「「早く気づける」かどうかを、当たり・見逃し・空振り・先行期間で確かめる方法」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「本連載の第2回と第3回では、データから作った地図（可微分多様体）の上で、次のことを計算して求める方法を紹介しました」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「methodologies: Analytic products should identify underlying sources and methodologies upon」（https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf）
   - 「マルウェアを発見したときに本当にマルウェアか確認する方法【初心者向け完全ガイド】」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「タスクマネージャの使い方・便利な使い方・解析利用方法と分析ポイントを初心者向けに完全解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「Splunkの初期設定・データの入れ方・データの整え方・時刻の整合方法を解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
@@ -1610,28 +1615,26 @@
   - 「a business improvement framework for determining transferability of」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
   - 「the concept by evolving and applying its multiple frameworks and methodologies. 22 In 2011,」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
   - 「process-improvement methodologies aim to minimize.23」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
-  - 「do this comparison, the editors created a job aid and method for using it to apply a tag to an edit.」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
-  - 「One method to answer that questions is to solicit, col -」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
-  - 「この記事では、プログラミング初心者・セキュリティ初心者でも理解できるように、GitHubの仕組みから使い方、プログラムのアップロード、さらにはサーバを借りて自分のサービスを公開するところまで、ステップごとに丁寧に解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「AWS CloudTrail・Azure Monitor・GCP Audit Logsを使ったインシデント調査の手順と課題を初心者にも分かるよう完全解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「【初心者OK】ペネトレーションテストとは？自分のサーバを安全に攻撃する全手順」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
 - 突き合わせ・推定：
+  - 「地図（作成した可微分多様体）はデータから推定したものなので、推定し直すたびに少しずつ変わります」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「例：「崖までの近さは 0.47」と報告されたら、「地図を推定し直すと、その数値はどこからどこまで動くのか」を問う」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「例：VaR、KRI、予実差異、RAROC は「問題なし」と言っているのに、地図は「崖に近づいている」と言うなら、その食い違いの理由を問う」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「使ったデータと地図の版、3つの条件の確認の結果、近さの推定の幅、前提」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「この架空のストーリには、資産運用会社の損失の推定（期待ショートフォール）を、実際の損失が3倍以上も上回る場面があります」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「これに対して、海運会社のアクチュアリー（保険数理の専門家）のエミリー・ハートフォードと、メリディアン社のリルル教授は、БЕЛЫЙ-7 が見せなかった数字まで含めた、すべての記録から、北極海の航路の本当のリスクを推定します」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「そして、「ロシアなど3か国の保険会社が組んだ保険の枠では払いきれない大きな事故が、1シーズンの航海の中で少なくとも1回起きる確率」を、0.34 と推定します」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「ただし、記録が少ないので、この推定には幅があります」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「局面Aの期末の崖までの近さ（地図を20回推定し直した幅）：中央値 0.17、10〜90% の範囲 0.06〜0.25」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「地図は、データから推定したものです」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「地図をノイズのある観測から20回推定し直すと、局面Aの期末の崖までの近さは、中央値0.17、10〜90％の範囲で0.06〜0.25と揺れました」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
   - 「なお、防衛分野の信号情報市場は2026年に約196億ドルと推計される一方(Mordor Intelligence, 2026)、市場規模や成長率の推計は情報源によって大きく食い違っている(SDKI Analytics, 2025)」（https://note.com/everprogress/n/nde8351a93d60）
   - 「一つの推計を鵜呑みにせず、複数の情報源で裏づける(トライアンギュレーション)必要があることは、方法論上の重要な教訓である」（https://note.com/everprogress/n/nde8351a93d60）
   - 「この流れは、商業的な市場調査における「目的の設定、仮説の立案、調査の設計、データの収集、分析、意思決定」という調査設計と構造的によく似ており、両者を比べるための共通の物差しになる(矢野経済研究所, n.d.; SATORI, 2025)」（https://note.com/everprogress/n/nde8351a93d60）
   - 「市場規模や成長率の推計が情報源によって大きく食い違う例が確認されたため、一つの情報源に頼らず、複数の情報源で裏づけること(トライアンギュレーション)を方法論上の原則とした」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「よく知られた事例では、商用衛星が撮った小売店の駐車場の画像から車の台数を数え、小売業者の四半期の売上を推計する手法が使われた」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「要点は、公開データを実行に移せるインテリジェンスに変える手順、すなわち情報を検証し、文脈の中で分析し、意思決定者に使いやすい形で届ける手順を備えることである」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「情報源の質と信頼性を記述すること、主要な判断に伴う不確実性を明示すること、根拠となる情報と分析官の仮定を区別すること、代替仮説を検討すること、顧客にとっての意味を示すこと、明快で論理的な論証を用いることなどが、すべての分析製品が満たすべき技法基準とされる(ODNI, 2015)」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「この検証の段階では、複数の情報源による裏づけを通じて情報の出所と信頼性を確かめることが、実務上の要点として強調されている(三和コムテック, 2025; GMOインターネットグループ, 2025)」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「同じ論考は、協力者の側が大規模言語モデルでもっともらしい偽情報を作って渡す危険にも触れており、AIは情報源の検証をこれまで以上に重要にする(Mulligan, 2026)」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「防衛分野の信号情報市場は2026年に約196億ドルで、年平均約6.05%の成長率で2031年には約263億ドルに達すると推計される(Mordor Intelligence, 2026)」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「一方、この市場の規模や成長率の推計は情報源によって大きく食い違っており(SDKI Analytics, 2025)、一つの推計に頼らず複数の情報源で裏づける必要がある」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「計測・痕跡情報は、地震活動と大気試料の監視で核実験の実施を探知する軍備管理の検証や、固有のレーダー特性から敵の装備を識別する戦場情報で、大きな成果を挙げてきた」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「衛星画像は画像情報の一種だが、車の台数を数える、影の長さから建設の進み具合を推定する、夜間の光の量から経済活動を推定するといったパターンを分析するとき、それは公開画像に対して計測・痕跡情報の方法で分析を行っていることになる」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「実際、ジャーナリストや投資家はこの種の作業を行うことが知られており、工場の煙突を観察したり、ドローンで撮影したりして、工場の産出量や貯蔵施設の在庫を推定してきた」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「たとえば小売業者は、市場全体の消費支出の動向を把握し、競合の売上を推定するために、合法的に提供され匿名化された集計済みのクレジットカード取引データを使える」（https://note.com/everprogress/n/nde8351a93d60）
 - 一次情報の探し方：
+  - 「当時は全面的には採用されませんでしたが、」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「第2回の記事のPDFと、Pythonのコード（JAX）」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「https://www.dni.gov/files/documents/ICD/ICD-203.pdf」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
   - 「documents/ICD/ICD-203_TA_Analytic_Standards_21_Dec_2022.pdf.」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
   - 「intelshare.intelink.ic.gov/sites/odni-mi/mpac/AIS/Annual%20Reports/2022%20 Annual%20Briefing.pdf.」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
   - 「sites/odni-mi/mpac/AIS/Documents/ODNI%20 rating%20scale%2020151106.pdf.」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
@@ -1644,10 +1647,12 @@
   - 「企業は、衛星画像サービスに加入し、センサー測定値のデータを購入し、気象、気候、交通センサーなどの公的なデータベースを利用できる」（https://note.com/everprogress/n/nde8351a93d60）
   - 「金融情報の要点は、資金の流れが銀行の記録、電信送金、ペーパーカンパニーの登記といった痕跡を残し、それらをつなぎ合わせられることにある」（https://note.com/everprogress/n/nde8351a93d60）
   - 「ヘッジファンドは、決算発表の前に企業の業績を測るために、クレジットカードデータを購入したり、電子商取引の購入記録を集めたりすることで知られている」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「資金を調達しているか(ベンチャー投資のデータベースや、社債を発行していれば証券取引委員会への提出書類を見る)、大きな資産を買ったか(不動産登記や地元の報道が新施設に触れることがある)、積極的に採用しているか(求人情報や給与税の登録に表れる)といった問いである」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「求人情報のような兆候は第3節でも述べたとおりで、金融情報と公開情報の分析が実務では連続していることを示している」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「報道、ソーシャルメディア、特許、ウェブサイトなど、自社の業界に関する公開データを継続的に監視するための道具と手順を整える」（https://note.com/everprogress/n/nde8351a93d60）
 - 失敗・落とし穴：
+  - 「受け取る側は、示された数字だけでなく、「示されなかった数字」にも注意を払う必要があります」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「：人は、最初に見た1つの数字に引きずられやすく（アンカリング）、珍しい出来事の起こりやすさを見誤りがちです」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「objectivity, bias, politicization, or other issues in Standards application in analytic products.」（https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf）
+  - 「practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by」（https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf）
+  - 「well as source access, validation, motivation, possible bias, or expertise. Source summary」（https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf）
   - 「撮る道具と読む道具の違い、最初に使う6つのプラグイン、2つの名簿（pslistとpsscan）の見比べ方、Python 3.14での落とし穴、旧版Volatility 2との違い、メモリダンプを扱うときの注意まで図解します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
   - 「objectivity, bias, politicization, or other issues in Standards application in analytic products.」（https://publish-01.obsidian.md/access/09cfa50ec31c0f01873549787f02a7e0/assets/intel/ICD+203+Analytic+Standards.pdf）
   - 「practical mechanisms that reveal and mitigate bias. Analysts should be alert to influence by」（https://publish-01.obsidian.md/access/09cfa50ec31c0f01873549787f02a7e0/assets/intel/ICD+203+Analytic+Standards.pdf）
@@ -1658,28 +1663,24 @@
   - 「なお、これらの手法をまとめて「インテリジェンス」と呼ぶ際には、概念上の緊張関係に注意が必要である」（https://note.com/everprogress/n/nde8351a93d60）
   - 「競争インテリジェンスを強化するために元情報機関の職員を雇う企業もあるが、その際には倫理と法の一線を越えないよう注意しなければならない(United Press International [UPI], 2001)」（https://note.com/everprogress/n/nde8351a93d60）
   - 「一つの推計を鵜呑みにせず、複数の情報源で裏づける(トライアンギュレーション)必要があることは、方法論上の重要な教訓である」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「ただし、こうした公開情報からの人物特定の技法は、前述の攻撃者によるソーシャルエンジニアリングと表裏一体である点に注意が必要である」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「競合が不注意でデータを露出させた場合、たとえば保護されていないウェブサイトのディレクトリやWi-Fiの位置情報の公開データベースなどは、合法的に入手できる限り分析が許される」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「企業は第三者のデータ提供者にも注意を払うべきである」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「ただし、こうした間接的な代理指標は誤差や見せかけの相関を含みうるため、複数の情報源で裏づけて初めて信頼できる推論になる点に注意が必要である」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「注意すべきなのは、重要な非公開の財務情報は内部情報にあたりうる点である」（https://note.com/everprogress/n/nde8351a93d60）
 - 実例：
-  - 「Burp Suite の HTTP History を読む際に注目すべき 6 つのアタックサーフェスカテゴリ と、レスポンスのステータスコードから読み取れる情報 を、実例を交えながら徹底解説」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「potential best practices, to introduce one agency’s potential example best」（https://www.govinfo.gov/content/pkg/GOVPUB-PREX28-PURL-gpo255315/pdf/GOVPUB-PREX28-PURL-gpo255315.pdf）
-  - 「本記事では、ITの知識がゼロでも理解できるよう、しくみから実際の操作手順・応用事例・そして「自分を守る対策」まで、一気通貫で解説します」（https://yasashii-cybersecurity.com/osint-information-evaluation-guide/）
-  - 「各機関がこれらの手法をどのように使ってきたかを比較したうえで、インテリジェンスの考え方を経営戦略に取り入れた企業の事例を含めて、企業への応用の可能性を探る」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「事例研究は、インテリジェンスの考え方を取り入れることが戦略上の優位につながることを示している」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「画像データや取引データなどの代替データを投資判断に使うヘッジファンドや、デューデリジェンスと競合分析のために民間の調査会社を使う事例がその例である(Black Cube, n.d.)」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「以下の各節では、各分野の詳しい比較分析、企業での応用事例、倫理的に実践するための指針を示す」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「各分野について、CIA(米国)、モサド(イスラエル)、MI6(英国)、KGB(ソ連・ロシア)がどのように情報を集めてきたかを概観し、それぞれに固有の手法や歴史上の事例を示す」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「本報告書は、インテリジェンスに関する文献や経済報道の事例研究を含む公開情報源に基づいている」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「インテリジェンスを活かした経営戦略が実際に機能する様子を示すため、実社会の事例を収めた」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「3.3 応用と事例」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「よく知られた事例では、商用衛星が撮った小売店の駐車場の画像から車の台数を数え、小売業者の四半期の売上を推計する手法が使われた」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「この事例は、公開情報を巧みに分析すれば、実行に移せる市場情報を生み出せることを示している」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「今日のデジタル社会でも、対面での諜報と情報源の育成は続いており、企業や外交の場で潜入工作員が摘発された近年の事例がそれを裏づけている」（https://note.com/everprogress/n/nde8351a93d60）
-  - 「衛星画像で小売の業績を予測した事例研究は、型破りなデータでも、適切に計測して分析すれば収益につながる知見に変わることを示している」（https://note.com/everprogress/n/nde8351a93d60）
+  - 「KPI は主に「すでに起きた結果」を見る指標、KRI は「高まりつつあるリスクの早い兆候」を見る指標」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「KPI が主に「すでに起きた結果」を見るのに対し、KRI は「高まりつつあるリスクの早い兆候」を示す指標だと区別」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「施策の順番を入れ替えると結果が変わるかどうか（Lie括弧）」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「社会経済の多様体上で、実際に以上を計算して求めた結果が、経営にとって何を意味するのかを、次の表にまとめます」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「同じ一歩でも、場所によって結果がどれだけ変わるか」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「表の各数値の結果を、経営判断を下す上で、経営者にとって支えとなる情報（インテリジェンス）としてまとめる」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「作成した経営環境の情勢報告書・経営施策の効果予測結果報告書を、経営陣、経営会議、取締役会に報告する」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「使ったデータと地図の版、3つの条件の確認の結果、近さの推定の幅、前提」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「変化を示す計算の結果と、偶然では説明しにくいかの確認」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「架空のケーススタディ・ストーリ 投資ファンド業界編「曲率の裁定」」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「本稿執筆者の架空のケーススタディ「Eight Eyes の多様体」」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「別のケーススタディ・ストーリー 繊維業界編「生存の幾何学」」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「現実のデータで同じ結果になるとは限りません」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「⑪の表は、この計算の結果です」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
+  - 「上の結果は、このコードを本稿執筆者の環境で実行して得たものです」（https://qiita.com/etale_cohomology/items/5037336b6ac7a34d1365）
 - 検索結果の抜粋：
+  - 「ICD 203 Analytic Standards — ICD 203 Analytic Standards Internet Archive PDF https://dn790009.ca.archive.org > items > 6217544-...」（https://dn790009.ca.archive.org/0/items/6217544-ICD-203-Analytic-Standards/6217544-ICD-203-Analytic-Standards_text.pdf）
   - 「Analytic Standards - DNI .gov - ODNI — Analytic Standards - DNI .gov - ODNI DNI.gov PDF https://archive.dni.gov > documents > ICD > ICD-203」（https://archive.dni.gov/files/documents/ICD/ICD-203.pdf）
   - 「ICD 203 Analytic Standards Overview Study Guide - Quizlet — ICD 203 Analytic Standards Overview Study Guide - Quizlet Quizlet https://quizlet.com > study-guides > ic...」（https://quizlet.com/study-guides/icd-203-analytic-standards-overview-9f91d1c5-d52a-4436-a8da-5a1c25dea1b0）
   - 「Analytic Standards - DNI .gov — Analytic Standards - DNI .gov DNI.gov PDF https://archive.dni.gov > documents > ICD > ICD-203」（https://archive.dni.gov/files/documents/ICD/ICD-203.pdf）
@@ -1855,6 +1856,8 @@
 ## 登記簿・会社番号から会社を確かめる方法（法人番号・OpenCorporates・EDGAR）（company registry verification OpenCorporates EDGAR）
 - 文脈：探し方
 - 手順・やり方：
+  - 「同じ名前の経営者を取り違えないよう、登記と有価証券報告書の役員の略歴を組み合わせて見分ける手順をまとめた解説です」（https://note.com/joshima_s/n/n1adfe91dd30e）
+  - 「How to map company networks using the OpenCorporates API + Relationships File」（https://blog.opencorporates.com/category/use-case/entity-verification/）
   - 「この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「法人番号・官報・登記情報の3つのツールを組み合わせて、企業の動きを追う方法をまとめた解説です」（https://note.com/joshima_s/n/n1adfe91dd30e）
@@ -1868,8 +1871,6 @@
   - 「混雑状況によりますが、比較的早く受け取りやすい方法です」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
   - 「手数料は請求方法によって異なるため、法務局の公式サイトで最新の金額を確認してください」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
   - 「合同会社の法人番号は、株式会社と同じ方法で調べられますか」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
-  - 「清算中の会社や組織変更と同時の本店移転｜進め方と注意点」（https://kaisha-hajimekata.com/guide/houjin-bangou-touki-shirabekata）
-  - 「法人番号の調べ方｜公表サイトでの検索手順と出てこないときの確認点 | 企業リスト収集ツール Urizo」（https://urizo.jp/knowhow/98）
 - 突き合わせ・推定：
   - 「結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/n1adfe91dd30e）
@@ -1877,6 +1878,12 @@
   - 「公開情報を突き合わせて、ネット上の情報を確かめる方法を発信しています」（https://note.com/joshima_s/n/nf7b375482338）
   - 「このような場合でも、法人番号は原則として継続して使用されるため、過去情報と現在情報を照合する際には、法人番号を基準に確認するとスムーズです」（https://toukishinsei.com/column/how-to-look-up-a-corporate-registration-number/）
 - 一次情報の探し方：
+  - 「法人番号や登記など、個人でも使える公開情報の基本的な調べ方をまとめた解説です」（https://note.com/joshima_s/n/nf7b375482338）
+  - 「設立登記法人なら法人番号の右側12桁」（https://urizo.jp/knowhow/98）
+  - 「国の機関・地方公共団体・登記した法人・届出をした団体」（https://urizo.jp/knowhow/98）
+  - 「登記簿がある会社・法人など（商号を登記した個人事業主にもある）」（https://urizo.jp/knowhow/98）
+  - 「税金の書類なら13桁の法人番号、登記の申請書なら12桁の会社法人等番号です」（https://urizo.jp/knowhow/98）
+  - 「法人番号指定年月日は国税庁が番号を指定した日で、登記上の設立年月日とは違います」（https://urizo.jp/knowhow/98）
   - 「ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け｜城島誠一郎」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「ネットの告発記事を、公開情報でどう確かめるか｜法人番号・登記・官報・裁判例の使い分け」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「けれども、記事に書かれた主張の中には、誰でも使える公的な記録で確かめられるものと、確かめられないものが混ざっています」（https://note.com/joshima_s/n/n1adfe91dd30e）
@@ -1886,12 +1893,6 @@
   - 「公的な記録で確かめられる主張：会社の名前や所在地、役員、設立や移転の時期、合併や解散などの手続き、裁判の判決、行政処分など」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「公的な記録では確かめられない主張：会社の内部でのやりとり、人の意図や関係の深さ、匿名の証言、公開されていない資料にもとづく話など」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「「誰が役員を務めていたか」「いつ設立されたか」「どんな事業を目的に掲げているか」といった主張は、法務局の登記事項証明書で確かめられます」（https://note.com/joshima_s/n/n1adfe91dd30e）
-  - 「画面で内容を見るだけなら、民事法務協会の登記情報提供サービスも使えます」（https://note.com/joshima_s/n/n1adfe91dd30e）
-  - 「役員の就任・退任の日付は登記に残るので、記事が述べる時期と照らし合わせることができます」（https://note.com/joshima_s/n/n1adfe91dd30e）
-  - 「一方で、株主が誰か、実際に経営を動かしているのは誰か、といった点は登記には載っていません」（https://note.com/joshima_s/n/n1adfe91dd30e）
-  - 「登記事項証明書でまず見たい3つの欄｜公開情報の読み方③」（https://note.com/joshima_s/n/n1adfe91dd30e）
-  - 「会社の合併や会社分割、資本金の額の減少、解散や清算などの手続きは、法律で官報への公告が求められるものがあります」（https://note.com/joshima_s/n/n1adfe91dd30e）
-  - 「記事が「会社をたたんだ」「別の会社と一緒になった」と述べている場合は、官報の公告欄が、その手続きがあったことを確かめる手がかりになります」（https://note.com/joshima_s/n/n1adfe91dd30e）
 - 失敗・落とし穴：
   - 「この記事では、告発記事を読んだときに、主張の種類ごとにどの公的記録を見ればよいか、照らし合わせる手順と注意点を整理します」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「裁判例検索の使い方と、読むときの注意点｜公開情報の読み方④」（https://note.com/joshima_s/n/n1adfe91dd30e）
@@ -1909,6 +1910,8 @@
   - 「労働保険番号や雇用保険の事業所番号は別の番号なので、書く欄を取り違えないよう注意してください（年末調整の書類は」（https://urizo.jp/knowhow/98）
   - 「新設法人リストを無料で作る方法｜業種別の絞り込みと電話番号の注意点」（https://urizo.jp/knowhow/98）
 - 実例：
+  - 「Case study: Why automating fund verification is the new standard for Client Lifecycle Management (CLM) providers」（https://blog.opencorporates.com/category/use-case/entity-verification/）
+  - 「Case study: How Tradeverifyd automatically identifies and analyzes supply chain risks」（https://blog.opencorporates.com/category/use-case/entity-verification/）
   - 「結果を三つに分ける：「記録と一致した」「記録と食い違った」「記録では確かめられなかった」に振り分ける」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「確かめた結果を人に伝えるときも、目的に必要な範囲にとどめるよう気をつけたいところです」（https://note.com/joshima_s/n/n1adfe91dd30e）
   - 「結果は「一致」「食い違い」「確かめられない」に分け、確かめられない主張は保留する」（https://note.com/joshima_s/n/n1adfe91dd30e）
@@ -1922,8 +1925,6 @@
   - 「This includes company registration information, trademark data, trade records, and in some cases, sanctions lists.」（https://veridion.com/insights/articles/opencorporates-alternatives）
   - 「Still, monthly updates keep the data quite fresh for most business use cases.」（https://veridion.com/insights/articles/opencorporates-alternatives）
   - 「Overall, Success.ai’s data is collected for various use cases, from sales prospecting, lead generation, and account-based marketing to investment research and even supplier vetting.」（https://veridion.com/insights/articles/opencorporates-alternatives）
-  - 「なお、登記上の本店の住所が住居表示の実施などで廃止され、今は存在しない表記になっている法人は「検索対象除外法人」として、通常の検索結果から外れています」（https://note.com/joshima_s/n/nf7b375482338）
-  - 「検索結果に表示される 13 桁の番号が法人番号です」（https://www.ssl-store.jp/houjin-bangou/）
 - 検索結果の抜粋：
   - 「OpenCorporates vs Companies House vs SEC EDGAR for Company ... — May 27, 2026 · OpenCorporates Role: Registry-derived company records across supported jurisdictions First-pass company verification, jurisdiction lookup, company-number checks, officer/director pivots, and public-register source discovery. Read this evidence lane against the comparison methodology and limits instead of treating any p」（https://osint4all.com/comparison/opencorporates-vs-companies-house-vs-sec-edgar-for-company-due-diligence/）
 
@@ -8477,25 +8478,30 @@
 ## OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento）（osint.dev evidence capture workflow mistakes Berkeley Protocol registry corroboration）
 - 文脈：一次情報の探し方
 - 手順・やり方：
-  - 「How to run an OSINT investigation — Sixtyfour」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「How to run an OSINT investigation with Sixtyfour」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「That last pivot is the lead. The rest of the method is about how much weight it can bear.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「sets out how to weigh a shared value by the number of accounts that have it.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「What are the steps of an OSINT investigation?」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「Deciding whether separate records belong to the same person is an old statistical problem. How the method works, what each identifier is evidence of, the two errors that matter, and how to write a match down so someone else can check it.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「How to find out who owns a website」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「Most registration records now hide the owner. The pivots that still work, what each one is evidence of, and how to tell today's operator from a domain's earlier owners.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「How to investigate a phone number」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「Reports often arrive with nothing but a phone number. What it can prove, how to date it, and why today's holder may not be the one you want.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「How to investigate an email address」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「How to find out what companies someone owns」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「No single register lists every company a person owns, and many registries cannot be searched by a person's name at all. Where a person's companies show up on the record, how to tell two people with the same name apart, and why a name on a company's record is not always its owner.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「OSINT API: how to build open-source research into your tools」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「An OSINT API takes an identifier and returns what open sources say about it, with the source. The kinds a developer meets, and how we run OSINT lookups on Sixtyfour's research API: which endpoint fits which job, keys and credits, batches, webhooks, rate limits and how to store what comes back.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「is the first book of its kind to teach the methods and best-practice of open source research for human rights investigation, documentation, and accountability.」（https://osr4rights.org/guide-to-osr/）
+  - 「How to detect vendor fraud, from ghost vendors to kickbacks」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「Much vendor fraud runs through a company's own supplier list: a fake vendor set up from inside, a real one that overbills, a kickback or an undisclosed interest. The tests that surface each one, how to research who is behind a vendor, and how to keep the review quiet and the evidence intact.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「A reverse lookup API takes an email address or phone number and returns the person it points to. The two kinds a developer meets, and how to build reverse lookups on Sixtyfour's research API: the current route, what a match and no match look like, batches, errors, and how to confirm a match before anyone acts on it.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「How to tell if a website is legit」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
+  - 「OSINT: Open Source Intelligence — Definition, Methods, Sources & Tools | OSINT.dev」（https://osint.dev/osint）
+  - 「This requirement-driven view is consistent with the current U.S. Intelligence Community definition, which describes OSINT as intelligence derived exclusively from publicly or commercially available information that addresses specific intelligence priorities, requirements or gaps. It also aligns with professional investigation frameworks that distinguish collection from verification and analysis.」（https://osint.dev/osint）
+  - 「OSINT can draw from many source families. The source is only one part of the assessment: access method, provenance, reliability, context and intended use matter too.」（https://osint.dev/osint）
+  - 「A tool is useful when it serves a defined step in the workflow. OSINT.dev classifies tools through the same live taxonomy used across the platform.」（https://osint.dev/osint）
+  - 「The same open-source methodology appears across security, journalism, research, due diligence and investigations; the requirement and evidentiary standard change by context.」（https://osint.dev/osint）
+  - 「Systematically collect and analyze public evidence while documenting methods, limitations and source provenance.」（https://osint.dev/osint）
+  - 「The fact that information can be reached on the open web does not remove privacy obligations, contractual restrictions, data-protection rules, evidentiary duties or risks to people involved. The applicable standard depends on the collection method, purpose, jurisdiction and context.」（https://osint.dev/osint）
+  - 「A source being technically reachable does not automatically authorize every collection method or downstream use.」（https://osint.dev/osint）
+  - 「Learn OSINT through methods, not tool lists.」（https://osint.dev/osint）
+  - 「Tool lists are useful, but training people around interfaces creates dependency. Durable OSINT education should teach questions, signal meaning, source criticism, limitations, evidence states and judgment — with tools inside the method.」（https://osint.dev/osint）
 - 突き合わせ・推定：
   - 「published by the CIA, Sherman Kent recalled a 1951 intelligence estimate that called an attack on Yugoslavia that year a "serious possibility". Kent meant odds of about 65 to 35 in favour of an attack. The State Department officials reading it had taken it to mean much lower odds, and when Kent asked the colleagues who had agreed the wording, their answers ran from about 20 to 80 up to 80 to 20.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「There are both pros and cons to using open source information as evidence in litigation. A significant pro is its ability to complement more traditional testimonial, physical and documentary evidence. Incorporating such digital data allows for triangulation and corroboration of survivors’ testimonies.」（https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/）
 - 一次情報の探し方：
+  - 「The defining characteristic is not simply that the source is open. A public webpage, company filing, image, DNS record or social post is still information until it is evaluated in relation to a question. OSINT begins to emerge when the investigator establishes provenance, checks reliability, connects evidence, tests explanations and communicates what the evidence means.」（https://osint.dev/osint）
+  - 「Company registries, court records, filings, procurement data, public notices and other official records.」（https://osint.dev/osint）
+  - 「Research corporate ownership, public filings, counterparties, sanctions exposure and material public records.」（https://osint.dev/osint）
+  - 「Primary sources and reference standards」（https://osint.dev/osint）
+  - 「Plan the hash and the signers before filing, not after」（https://innefu.com/preserving-osint-as-court-evidence-india/）
   - 「Innsight is designed around this broader OSINT workflow. Its product documentation describes collection and analysis across surface, deep and dark web sources, social media and news sources, along with capabilities including link analysis, alerts, trends, sentiment, timelines, translation and individual or organisation profiling. 7. Innsight 7. Innsight」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
   - 「PDF Portable Document Format」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
@@ -8506,12 +8512,8 @@
   - 「at https://ohchr.org/Documents/Publications/AttributingIndividualResponsibility.pdf.」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「uploads/2017/04/vicarioustrauma.pdf); Center for Human Rights and Global Justice, “Human rights resilience project launches new」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「at www.itu.int/en/action/gender-equality/Documents/EQUALS%20Research%20Report%202019.pdf.」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「Development” (Geneva, 2018). Available at www.ohchr.org/Documents/Issues/HRIndicators/GuidanceNoteonApproachtoData.pdf.」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「PDF Portable Document Format」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
-  - 「p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
-  - 「Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
-  - 「Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.」（https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf）
 - 失敗・落とし穴：
+  - 「The investigator checks relevance, origin, quality and potential bias.」（https://osint.dev/osint）
   - 「2026 study of confirmation bias in police investigations」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「cites an earlier experiment in which participants told explicitly to try to falsify their first hypothesis showed less confirmation bias, while participants who only generated alternative hypotheses did not.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「13 Common OSINT Mistakes Investigators Should Avoid」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
@@ -8526,75 +8528,75 @@
   - 「Inherent biases in the Internet’s architecture」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「counterbalance such biases by applying」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
   - 「correct for their own biases, which may be」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
-  - 「Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of」（https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf）
 - 実例：
+  - 「What publicly observable infrastructure is associated with example.com, and which findings can be corroborated independently?」（https://osint.dev/osint）
+  - 「Collect what is relevant to the case, and no more」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「Page source or an archive of the page (for example a web archive file)」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「Prioritise what is relevant to the case and at risk of disappearing. The Berkeley Protocol pairs preservation with data minimisation: collect what is relevant, and avoid over-collection without under-collecting.」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「Use a dedicated, secured and logged device or environment, set up before work begins. Keep it separate from personal accounts and from the systems where case files are stored.」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「Record the case reference, what was captured, the URL, date and time, the person who captured it, the tool, the hash and where the file is stored. A one-page log completed at the time of capture is far better than a reconstruction later. A template is below.」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「FIR or internal case number」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「Collect what is relevant to the case」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「Organisations also preserve online material for brand impersonation, fraud, defamation and intellectual property matters, and may later hand it to an agency or produce it in court. A written procedure for capture, hashing, storage and certification, agreed with the legal team, and a decision in advance on who signs Part A, saves time when a case arises.」（https://innefu.com/preserving-osint-as-court-evidence-india/）
+  - 「This is not straightforward, because the platform’s server is not in the investigator’s control. Many teams certify their own capture process and seek platform records for key items through lawful process. Legal advice is recommended on how to approach this in a particular case.」（https://innefu.com/preserving-osint-as-court-evidence-india/）
   - 「Sixtyfour, our research agent, runs the pivots from the identifiers you hold and returns every finding with its source. This guide follows one invented case from the first question to the write-up. Our guides to」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「before the searching starts, setting out the objectives, priorities, strategy and a timeline. In this case the scope covers both shops' identifiers. The buyers who complained, the operator's family and anything that would need contact with the seller are out. The time box is one afternoon.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「fenwray.optics@example.com」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「fenwrayoptics.example」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
   - 「In the case, four pivots matter.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「quillaperture@example.net」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「Sixtyfour runs pivots like these from each identifier you give it and returns each result with the page it came from. In this case it would find the March 2024 ad from the phone number.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「Dated, the case becomes a sequence: the ad in March 2024, quillaperture's listings from January to May 2026, the ban in May, the domain registered in August, the first Fenwray listing in September. The phone number appears under no other name anywhere in that period. That does not prove it never changed hands, and the report will say so.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「The case's findings, written that way:」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「Use a fixed set of likelihood words, say what range each one means, and give the evidence and assumptions behind every judgement. The US intelligence community's analytic standards, for example, tie "likely" to 55 to 80 percent and "very likely" to 80 to 95 percent, and keep statements of likelihood separate from statements of confidence.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「See how Sixtyfour researches a case from a single identifier, with a source behind every finding.」（https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation）
-  - 「For example, instead of asking:」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
-  - 「For example, if an image is claimed to show an incident in Delhi in October 2026, the investigator should not stop after determining that the image itself is genuine. The next questions are whether the location is actually Delhi, whether the image relates to the stated incident and whether its timing is consistent with the claim.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
-  - 「For example, if an AI system suggests that two accounts are connected, the investigator should go back to the underlying sources and independently assess the evidence. Then independently inspect the underlying sources.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
-  - 「A professional assessment does not become weaker because it acknowledges uncertainty. In many cases, clearly stating what cannot yet be established makes the overall assessment more credible.」（https://innefu.com/common-osint-mistakes-that-waste-investigators-time/）
 
 ## 会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検）（fiscal year calendar year alignment comparing statistics company data）
 - 文脈：失敗
 - 手順・やり方：
-  - 「つまり、変則期間は「12か月より短くする」方法と「12か月より長くする（最長18か月）」方法の両方がとれます」（https://ipo-method.com/accounting/11383/）
-  - 「ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります」（https://ipo-method.com/accounting/11383/）
-  - 「延長型（15か月）にしたときの会社法と税法の期間」（https://ipo-method.com/accounting/11383/）
-  - 「短縮型（12か月未満）の特徴」（https://ipo-method.com/accounting/11383/）
-  - 「3月決算から12月決算への変更で4〜12月の9か月とするのが典型です」（https://ipo-method.com/accounting/11383/）
-  - 「延長型（12か月超）の特徴」（https://ipo-method.com/accounting/11383/）
-  - 「3月決算から6月決算への変更で、4月から翌年6月までの15か月とする方法です」（https://ipo-method.com/accounting/11383/）
-  - 「短縮型（例：4〜12月の9か月）」（https://ipo-method.com/accounting/11383/）
-  - 「延長型（例：4月〜翌6月の15か月）」（https://ipo-method.com/accounting/11383/）
-  - 「図4 短縮型は移行が早く終わり、延長型は比較の年度が12か月を下回らない」（https://ipo-method.com/accounting/11383/）
-  - 「また、固定資産の減損の兆候のうち「営業活動から生ずる損益が継続してマイナス」の判定は、変則期間の損益をどう位置づけるか（年換算するか、直近12か月で見るか）を決めて、毎期一貫した方法で判定します」（https://ipo-method.com/accounting/11383/）
-  - 「年換算か直近12か月か、方法の一貫性」（https://ipo-method.com/accounting/11383/）
-  - 「短縮型の場合、会社法上の事業年度と税務上の事業年度は一致するため、変則期間の所得で法人税等を計算します」（https://ipo-method.com/accounting/11383/）
-  - 「延長型の場合は、会計上の15か月の中に税務上の事業年度末が1回あるため、12か月目に税務申告を行い、変則期末には残り3か月分の税金を計上します」（https://ipo-method.com/accounting/11383/）
-  - 「一見わかりやすい方法ですが、A社のように季節性がある会社では実態を歪めます」（https://ipo-method.com/accounting/11383/）
+  - 「その会社は大型案件を獲得し、受注残が前年より増えています」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「決算後に明らかになった事実を使って、決算前の判断を簡単だったように説明してしまうと、調査手順の改善にはつながりません」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「公表済みの予定についても、直前の公式情報で変更の有無を確認することを、調査手順に含めます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「製品を販売する会社、長期契約で工事を進める会社、継続的な利用料金を受け取る会社では、同じ売上成長率でも、収益の持続性を確かめる方法が異なります」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「第１０章では、この記録を調査票や決算前後の更新手順へまとめ、翌年にも引き継げる形を考えます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「売上の伸びを確認した後に、セグメント情報や会計方針へ戻ると、連結範囲の変更や数字の集計方法が比較に影響していないかを調べられます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「計算方法、除外した費用、集計する事業の範囲を確認します」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「1本で、業界の儲け方・強いプレイヤーの条件・株価が反応しやすいニュースの型・決算で見る数字3つが分…」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します」（https://ipo-method.com/accounting/11430/）
+  - 「子会社の決算日が違うとき、選べる方法は何か？」（https://ipo-method.com/accounting/11430/）
+  - 「3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？」（https://ipo-method.com/accounting/11430/）
+  - 「どの方法を選ぶか、どう判断するか？」（https://ipo-method.com/accounting/11430/）
+  - 「は、子会社の決算日そのものを連結決算日に変える方法です」（https://ipo-method.com/accounting/11430/）
+  - 「は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です」（https://ipo-method.com/accounting/11430/）
+  - 「は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します」（https://ipo-method.com/accounting/11430/）
 - 突き合わせ・推定：
+  - 「本書でいうデューデリジェンスは、企業についての仮説を、根拠となる資料と照らし合わせて検証する作業です」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「それぞれを行き来することで、過去の検証を次の確認作業へつなげられる構成にしています」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「こうした問いを残すために、過去を検証します」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「決算発表の前に何を整理し、発表後に何を照合するのか」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「現在の仮説、その根拠となる資料、まだ確認できていない点、次に見直す時期を書きます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「一つの企業を丁寧に理解し、一つの仮説を根拠に照らして見直す」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「これらを一続きの確実な情報として扱わず、資料と仮定をそれぞれ示すことで、後から説明を検証できます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「仮説を作る段階では、それを修正する条件も用意します」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「単月の悪化で仮説を捨てるのか、複数期間の傾向を見るのかも、事業の特性に合わせて考えておきます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「会社の説明を読むだけでなく、可能な範囲で顧客や取引先の開示、業界統計と照合すると、需要の変化を別の立場から確認できます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「定時株主総会の日程表｜決算日から3か月をどう逆算するか」（https://ipo-method.com/accounting/11430/）
+  - 「ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
   - 「定時株主総会の日程表｜決算日から3か月をどう逆算するか」（https://ipo-method.com/accounting/11383/）
   - 「残高確認書の差異を毎期の調査で終わらせない、発送範囲の決め方と差異の原因を月次の照合に戻す手順」（https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/）
   - 「実務では、親子間の債権債務の残高照合表を作るところから始めます」（https://ipo-method.com/accounting/3393/）
-  - 「決算日を揃えるかどうかの判断、子会社の決算を使う場合の整理の手順づくり、親子間の残高照合表の様式、在外子会社の換算レートの整理まで通してお受けします」（https://ipo-method.com/accounting/3393/）
-  - 「毎期、差異期間の親子間取引の一覧と残高照合表を作り、金額の大きいものから調整の要否を判断してください」（https://ipo-method.com/accounting/3393/）
-  - 「If holiday sales represented 40% of annual EBITDA and came in 8% below expectations, Company A's reported results reflect this weakness while Company B's forward estimates may not yet be adjusted. An analyst using unadjusted forward multiples could undervalue Company A by 15-20% relative to Company B, despite identical underlying business performance.」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「For companies without quarterly reporting or in situations where you need forward-looking metrics, the weighted average approach estimates results for partial periods by prorating annual figures.」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「7 months actual + 5 months estimated」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「FY2025 is 11 months actual + 1 month estimated (ends June 2025)」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「This creates a systematic bias where companies with fiscal years ending soon after the valuation date appear to trade at lower forward multiples (because "forward" is nearly complete and thus more certain), while companies with fiscal years ending well after the valuation date appear more expensive (because "forward" is mostly estimated and includes more uncertainty).」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Obtaining consensus analyst estimates (from Bloomberg, FactSet, or S&P Capital IQ)」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Weighting fiscal year estimates accordingly」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「This approach ensures that all forward multiples reflect the same time horizon and similar levels of estimate uncertainty, creating true comparability.」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Consensus estimates for forward periods」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
-  - 「Validate that forward estimates align with consensus ranges」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
 - 一次情報の探し方：
-  - 「自社が決算期を変更したときの会計と開示｜変則期間の財務諸表と比較情報」（https://ipo-method.com/accounting/11383/）
-  - 「グループの決算日をそろえたい、繁忙期と決算作業が重なるのを避けたい、親会社や海外の取引先の会計年度に合わせたい――こうした理由で決算期を変更すると、変更後の最初の事業年度は12か月ではない「変則期間」になります」（https://ipo-method.com/accounting/11383/）
-  - 「結論からいえば、決算期変更は会計方針の変更ではなく、同じ会計方針を短い（または長い）期間に当てはめる作業です」（https://ipo-method.com/accounting/11383/）
-  - 「本記事では、自社が決算期を変更したときの変則期間の財務諸表の作り方、期間按分が必要な項目、比較情報の扱いと補足の仕方を、3月決算から12月決算へ変える架空のA社の数値例で解説します」（https://ipo-method.com/accounting/11383/）
-  - 「決算期を変えると財務諸表の何が変わるのか？」（https://ipo-method.com/accounting/11383/）
-  - 「決算期（事業年度の末日）は、通常は定款で定めています」（https://ipo-method.com/accounting/11383/）
-  - 「そのため決算期を変えるには、株主総会の特別決議による定款変更が必要です（会社法第466条・第309条第2項第11号）」（https://ipo-method.com/accounting/11383/）
-  - 「決算期を変えると、変更後の最初の事業年度は、前の事業年度の末日の翌日から新しい決算日までの期間になります」（https://ipo-method.com/accounting/11383/）
-  - 「3月決算の会社が12月決算に変えるなら、4月1日から12月31日までの9か月がひとつの事業年度です」（https://ipo-method.com/accounting/11383/）
-  - 「決算期変更が影響する3つの領域」（https://ipo-method.com/accounting/11383/）
-  - 「3月決算から12月決算へ変えたときの期間」（https://ipo-method.com/accounting/11383/）
-  - 「決算期の変更は、会計処理の原則や手続を変えるものではありません」（https://ipo-method.com/accounting/11383/）
-  - 「ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります」（https://ipo-method.com/accounting/11383/）
-  - 「「決算期をそろえるついでに親会社の方針に合わせる」という場面では、どこまでが決算期変更で、どこからが会計方針の変更かを分けて整理することが大切です」（https://ipo-method.com/accounting/11383/）
-  - 「「○年4月1日以後開始する事業年度の期首から適用」のように開始日や終了日で適用時期が決まる基準は、変則期間をはさむことで、決算期を変えなかった場合や、はじめから新しい決算日だった場合と比べて、適用する年度が前後することがあります」（https://ipo-method.com/accounting/11383/）
+  - 「決算発表を読み、ニュースを確認し、株価の動きを追っていても、その会社の利益を本当に左右するものが何なのか、次に何を確認すればよいのかが、はっきりしない」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「同じ「好決算」という言葉の中にも、確かめるべき論点はいくつもあります」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「また、暦年の2026年、2026年度、各社の決算期間を混同せず、何月から何月までの数字を比較しているのかをそろえます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「決算後に明らかになった事実を使って、決算前の判断を簡単だったように説明してしまうと、調査手順の改善にはつながりません」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「決算発表の前に何を整理し、発表後に何を照合するのか」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「その影響を確認できるのは、制度の発表時点なのか、実施後の決算なのか」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「結論に至った道筋があれば、次の決算で何を見直すべきかが分かります」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「第１０章では、この記録を調査票や決算前後の更新手順へまとめ、翌年にも引き継げる形を考えます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「その積み重ねを、次の決算へ、次の調査へ、そして翌年の判断へとつないでいきましょう」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「決算、業績予想の修正、配当、買収、資金調達など、調査対象の会社に何が起きたかを時系列で追うために使います」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「金融庁のEDINETは、有価証券報告書、有価証券届出書、大量保有報告書などの法定開示書類を閲覧するためのシステムです」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「有価証券報告書を開いたら、事業の内容、経営成績の説明、事業等のリスク、財務諸表と注記を行き来します」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「企業のIRサイトでは、決算説明資料、説明会の質疑応答、中期経営計画などを探します」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「同じ決算に関する資料でも、公表時点が違えば、含まれる情報の範囲が異なります」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「会社の説明を読むだけでなく、可能な範囲で顧客や取引先の開示、業界統計と照合すると、需要の変化を別の立場から確認できます」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
 - 失敗・落とし穴：
+  - 「減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です」（https://ipo-method.com/accounting/11430/）
   - 「連結グループでは子会社の取込期間に注意する」（https://ipo-method.com/accounting/11383/）
   - 「会計上の償却とは別に、税務上も変則事業年度の月数で償却限度額を計算する点に注意します」（https://ipo-method.com/accounting/11383/）
   - 「連結グループでは子会社の取込期間の重複・欠落にも注意してください」（https://ipo-method.com/accounting/11383/）
@@ -8609,8 +8611,13 @@
   - 「確定した受注ではなく、顧客の関心の表明である点には注意したい」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
   - 「上限は州知事らの要求で設けられたもので、価格が「本来の需給で決まった水準」より低く抑えられている可能性にも注意したい」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
   - 「提示された弱気予測には、OpenAIとAnthropicがOSS規制に失敗し、Googleが性能の高いGeminiを大幅に安く提供し、xAIがGrokのオープン化を進め、AI企業のARR成長が鈍化するという仮説が含まれる」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「実務では確認、再試行、分岐、失敗からの復旧で品質を改善できる」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
 - 実例：
+  - 「結果だけが予想と一致していても、そこに至る仕組みが違えば、翌年の見方を修正する必要があります」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「この時点では2026年の暦年は終了しておらず、通年の結果は確定していません」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「例えば、日本取引所グループが公表するTOPIXの見直しでは、2027年10月に移行措置銘柄を再評価し、継続基準を満たす銘柄について段階的なウエイト低減を停止する予定が示されています」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「結果に合わせて当初の説明を書き換えるのではなく、どの前提が変わったのかを残すことが大切です」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「例えば、架空のサービス企業が、既存店舗では安定して利益を生み、新規出店によって将来の成長を目指しているとします」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
+  - 「これらを一つの資料だけで把握しようとすると、重要な注記を読み落としたり、会社の目標をすでに実現した結果のように受け取ったりするおそれがあります」（https://note.com/tatsuya_sabato/n/n7d52068093b9）
   - 「会計方針の変更の注記の記載例｜5つの場面と上場会社の開示事例」（https://ipo-method.com/accounting/11383/）
   - 「①から③の結果、連結上の商品はP社の原価と同じ1,600万円（2,000万円－400万円）になり、この取引から生じる売上高と売上原価は残りません」（https://ipo-method.com/accounting/3393/）
   - 「Real-World Impact: The Retail Sector Example」（https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29）
@@ -8620,12 +8627,6 @@
   - 「例えば、一方の会社は4月からの累計、もう一方は9月からの累計だったとします」（https://note.com/gentle_whale205/n/nacbbb94f6294）
   - 「例えば、グループ会社を2つの企業群に分け、一方を8月決算、もう一方を2月決算とする」（https://note.com/gentle_whale205/n/nacbbb94f6294）
   - 「例えば、決算月に関係なく、すべての事業会社について3月から翌年2月までの月次損益を積み上げる」（https://note.com/gentle_whale205/n/nacbbb94f6294）
-  - 「例えば、親会社が事業会社から受け取る経営指導料や不動産賃料」（https://note.com/gentle_whale205/n/nacbbb94f6294）
-  - 「事業会社の成果を確かめ、その結果を踏まえて、親会社の翌期を決める」（https://note.com/gentle_whale205/n/nacbbb94f6294）
-  - 「象徴的な事例が、OpenAI向け「Stargate」計画の旗艦拠点の一つであるニューメキシコ州のProject Jupiterである」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「IEAの「Energy and AI」（2025年4月）は、世界のデータセンター電力消費を2024年約415TWh、2030年の基本ケース約945TWhと推計した」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「2026年7月14日に結果が出た2028/2029年度分も、域内全体で上限の325ドルに張り付き、確保量は138,318MWだった」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
-  - 「原油高によるインフレ、財政赤字に伴う国債増発、実質金利の上昇が重なった結果である」（https://note.com/kagawatomo/n/nfc3ca8f1e6ba）
 
 ## 本文と定型文（メニュー・サイドバーの記事一覧・関連記事）を中身の手がかりで分ける抽出の方法と失敗の型（boilerplate removal main content extraction heuristics link density evaluation trafilatura readability）
 - 文脈：失敗
@@ -13281,7 +13282,7 @@
   - 「case the arithmetic looks rigorous and the conclusion is confidently wrong, because the analysis answered the question」（https://metricgate.com/blogs/survivorship-bias/）
   - 「It is easy to confuse survivorship bias with its cousins. Selection bias is the general case of any non-random entry into a sample;」（https://metricgate.com/blogs/survivorship-bias/）
   - 「Survivorship bias is a specific flavor of selection bias. Selection bias covers any non-random way units enter a sample; survivorship bias is the case where units are removed over time based on an outcome (failure, death, delisting). See」（https://metricgate.com/blogs/survivorship-bias/）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ0頁・検索12回）
 
 ## 指標ごとに基準の出どころを1つ決めて突き合わせる実務（データの照合・許容の幅を指標の種類で変える・食い違いの記録）（data reconciliation single source of truth per metric tolerance thresholds discrepancy log）
 - 文脈：突き合わせ
@@ -15603,11 +15604,11 @@
 
 ## 外資系の日本法人・日本の会社の海外現地法人の探し方（外資系企業総覧・海外進出企業総覧・図書館の調べ方案内・A1の②の会社探し・4-108）（how to find foreign-affiliated companies in Japan and Japanese overseas subsidiaries directory research guide library）
 - 文脈：会社
-- 手順・やり方：記載なし（読んだ0頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ0頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ0頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ0頁・検索12回）
-- 実例：記載なし（読んだ0頁・検索12回）
+- 手順・やり方：記載なし（読んだ24頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ24頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ24頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ24頁・検索12回）
+- 実例：記載なし（読んだ24頁・検索12回）
 
 ## 規制当局の検査・届出の記録を調べ物に使う実務（検査記録・事故調査・化学物質の届出の集計・PRTR・労基署の公表・調査報道の書き手・IRE・4-109）（using regulatory inspection and filing records in investigative reporting IRE public records data）
 - 文脈：探し先
@@ -16214,11 +16215,11 @@
 
 ## データの誤りの型の点検表（見せかけの精度・手で作った表の兆し・基準の年の選び方・先頭の0・Quartz の bad data guide の後継と日本語の記事・4-116）（bad data guide false precision hand-edited data red flags journalism checklist）
 - 文脈：裏取り
-- 手順・やり方：記載なし（読んだ30頁・検索12回）
-- 突き合わせ・推定：記載なし（読んだ30頁・検索12回）
-- 一次情報の探し方：記載なし（読んだ30頁・検索12回）
-- 失敗・落とし穴：記載なし（読んだ30頁・検索12回）
-- 実例：記載なし（読んだ30頁・検索12回）
+- 手順・やり方：記載なし（読んだ28頁・検索12回）
+- 突き合わせ・推定：記載なし（読んだ28頁・検索12回）
+- 一次情報の探し方：記載なし（読んだ28頁・検索12回）
+- 失敗・落とし穴：記載なし（読んだ28頁・検索12回）
+- 実例：記載なし（読んだ28頁・検索12回）
 
 ## 結論が1つの証拠に寄るときの点検（要の証拠・lynchpin・前提の書き出し Key Assumptions Check・見直しの合図 indicators of change の実務ブログ・4-116）（key assumptions check linchpin evidence indicators of change analyst blog）
 - 文脈：裏取り
@@ -16299,81 +16300,85 @@
 ## 貿易統計のミラー分析と食い違いの元（輸入CIF・輸出FOB・計上時点・相手国の帰属・再輸出・UN IMTS の編集の手引き・World Customs Journal・日本の財務省の説明・4-117）（mirror statistics bilateral trade asymmetry CIF FOB reconciliation method Comtrade）
 - 文脈：推定
 - 手順・やり方：
-  - 「貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります」（https://www.kanzei.or.jp/tradestats/）
-  - 「なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります」（https://www.kanzei.or.jp/tradestats/）
-  - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes」（https://lanes.info/un-comtrade-guide/）
-  - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴」（https://lanes.info/un-comtrade-guide/）
-  - 「基本の検索手順——指定するのは4点だけ」（https://lanes.info/un-comtrade-guide/）
-  - 「毎回この手順を踏むのが大変なら——地図で見る選択肢」（https://lanes.info/un-comtrade-guide/）
-  - 「なお、日本の輸入に絞って相手国シェアやHHI（輸入集中度）を財務省貿易統計で調べる通し手順は、別記事「」（https://lanes.info/un-comtrade-guide/）
-  - 「単発の調査なら、本記事のComtradeの手順で十分です」（https://lanes.info/un-comtrade-guide/）
-  - 「輸入依存度の調べ方｜貿易統計とHSコードで相手国シェア・HHIを計算する3ステップ」（https://lanes.info/un-comtrade-guide/）
-  - 「IMTS Bilateral asymmetries – how to measure, analyze, reduce and way forward」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「publications on bilateral asymmetries and to offer step-by-step guidance, with templates and examples,」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「• variations in data compilation and estimation methods, and confidentiality among other reasons.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step I. Check existence of bilateral asymmetries」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Step II. Examine sources of differences」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Methods for estimating freight and insurance on imports」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
+  - 「第 2 節において, 中ロの貿易統計方法が基本的に」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「シアから中国への原油の輸出方法が関係しており,」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「examines an estimation method for international seaborne container transportation cost based on」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「2.2 不整合問題の評価方法…・…・…・…・」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「3.3.1 推計方法と使用データー…14」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「2. 2 不整合問題の評価方法」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「提出方法は、原則、メールにて、」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「CSVファイルが表計算ソフトやデータベースソフト（例：エクセル）で開けない場合は、ご覧になりたいCSVファイルをご利用のパソコンに一旦保存し、同ファイルを開く方法をお試しください」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「額の算出方法は、財務省貿易統計から公表されている貿易財を8つの」（https://www.publication.law.nihon-u.ac.jp/pdf/law/law_87_4/each/15.pdf）
+  - 「Research Methods & Statistics」（https://casrai.org/guides/un-comtrade）
+  - 「Learn how to extract UN Comtrade data, calculate merchandise trade balances, reconcile CIF-FOB margins, and analyze bilateral trade mirror flows.」（https://casrai.org/guides/un-comtrade）
+  - 「platforms and national customs frameworks, Comtrade standardizes international trade flows under the Harmonized Commodity Description and Coding System (HS), Standard International Trade Classification (SITC), and Classification by Broad Economic Categories (BEC). Economists frequently combine Comtrade trade records with」（https://casrai.org/guides/un-comtrade）
+  - 「Step 1: Compute CIF-to-FOB Valuation Margin on Imports」（https://casrai.org/guides/un-comtrade）
+  - 「Step 2: Compute Headline Merchandise Trade Balance (CIF Imports)」（https://casrai.org/guides/un-comtrade）
+  - 「Step 3: Compute Balance of Payments Trade Balance (FOB Imports)」（https://casrai.org/guides/un-comtrade）
 - 突き合わせ・推定：
-  - 「【示唆】「どこで作られたか」を知りたいときは、再輸出を除いた国産品輸出（Domestic Export）を選べるか確認するか、経由地を挟まない相手国側の輸入報告と突き合わせて読むのが安全です」（https://lanes.info/un-comtrade-guide/）
-  - 「補足すると、BACIはComtradeの生データからCIF費用を推計して取り除き、報告国の信頼性で重み付けすることで、輸出側と輸入側の食い違いを1つの値に調整した研究用データセットです（現行版は202601、HS17版は2017〜2024年を収録）」（https://lanes.info/un-comtrade-guide/）
-  - 「鏡像の突き合わせを自分でやりたくない分析には、BACIのような調整済みデータが向きます」（https://lanes.info/un-comtrade-guide/）
-  - 「HSコードを調べ、ReporterとPartnerを切り替え、鏡像を突き合わせる——一度なら数十分でも、月次のルーチンにするには重い作業です」（https://lanes.info/un-comtrade-guide/）
-  - 「データは鏡像調整済みのCEPII BACI（HS17）なので、輸出側・輸入側の報告を自分で突き合わせる必要もありません」（https://lanes.info/un-comtrade-guide/）
-  - 「differences, including undetected under and over -declaration of values, different value estimates for」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Source: UN Comtrade estimates」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate of the import value impacted by time lag $」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate as percent (%) of R total imports %」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「The m ethod to estimate time lags would depend on dominant mode of transport. In case of sea」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate of the import value in million impacted by time lag $234」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Estimate as percent (%) of CAN total imports 0.5%」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「CIF/FOB valuation estimate –」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「*CIF/FOB estimate 1.2」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「*CIF/FOB estimate 0」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
+  - 「そこで今回は、国際貿易統計の“裏側”を読み解くために、**ミラー統計（Mirror Statistics）**を使って検証した」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「を突き合わせて、乖離率（R）を算出した」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「中国の輸出統計は、ミラー分析でも大きな矛盾はない」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「「数字をそのまま信じるのではなく、構造的に検証する」」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「「貿易は赤字」なのに「経常は黒字」？ どちらも本当だった｜ケンシン｜数字の裏側を検証」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「ただ、2つの食い違いには、こんな傾向があります」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「本稿の目的は, 中呈禄易統計の食い違いの原因を分析す」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「中ロの貨易統計では商品分類が同じであることから, 商品分類ごとに統計の食い違い」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「統計の食い違いは年々増えており, 1994年には11」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「中品貿易統計の食い違いについての情報は断片」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「統計の食い違いについては, 山本・野田 (1997a:」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「中米貿易統計の食い違いの主要な原因は, 香港経」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「なる2国間の貿易統計の食い違いについては,」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「目ごとに中ロ禄易統計の食い違いを分析しており,」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「このような2 国間質易統計の食い違いに関する」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
 - 一次情報の探し方：
-  - 「なお、統計データは毎月、財務省より公表されています」（https://www.kanzei.or.jp/tradestats/）
-  - 「貿易統計と国際収支統計における貿易収支とは、計上時点（国際収支では所有権の移転）、価額の計上方法（国際収支では輸出入ともFOB価格）などの点で統計の計上方法が異なります」（https://www.kanzei.or.jp/tradestats/）
-  - 「輸入する貨物の引取申告の際に申告された価格（仕入書その他の輸入取引に係る書類に記載された貨物の価格でも可）を用いて作成する輸入統計」（https://www.kanzei.or.jp/tradestats/）
-  - 「輸入する貨物の納税申告の際に申告された価格（CIF価格）を用いて作成する貿易統計」（https://www.kanzei.or.jp/tradestats/）
-  - 「なお、統計計上時点は、水産品等の洋上輸出、郵便物の輸出入など貨物の性質、取扱方法等により若干の例外があります」（https://www.kanzei.or.jp/tradestats/）
-  - 「品目分類は輸出（入）統計品目表（昭和62年大蔵省告示第94号）によっており、「国際統一商品分類」（HS）に準拠して作成されているものです」（https://www.kanzei.or.jp/tradestats/）
-  - 「なお、輸出統計品目表と輸入統計品目表とでは、HS条約の品目表の6桁までの番号区分は共通ですが、統計細分の体系は国ごとに異なっています」（https://www.kanzei.or.jp/tradestats/）
-  - 「数量は、統計品目表記載の単位によっており、単位未満は切り捨てています」（https://www.kanzei.or.jp/tradestats/）
-  - 「貿易統計における数量および価額の符号は下記によります」（https://www.kanzei.or.jp/tradestats/）
-  - 「さらに、各国の貿易統計を比較分析するためにも、品目表は各国同一であることが望ましい」（https://www.kanzei.or.jp/tradestats/）
-  - 「HSは、下記に述べる「部」、「類」、「項」及び「号」という区分に分けられており、更に、各表は国内法令等に基づき、号の下に税表細分及び統計細分を設定することで、より詳細な商品分類がなされています」（https://www.kanzei.or.jp/tradestats/）
-  - 「輸出入統計品目表に基づくもので、号を統計目的のためさらに分類区分したものであり、3桁の数字で表記」（https://www.kanzei.or.jp/tradestats/）
-  - 「輸出統計品目表および輸入統計品目表の階層順テーブル」（https://www.kanzei.or.jp/tradestats/）
-  - 「1996年4月から貿易統計のドル建て表示が財務省から発表されなくなり、円建てのみの公表となった関係で月次のドル換算レートも発表されなくなりました」（https://www.kanzei.or.jp/tradestats/）
-  - 「為替レートに関連して貿易収支が取り上げられる場合、そのデータ元は「国際収支統計」（財務省・日本銀行）」（https://note.com/todobuono/n/n5d38cbc70d73）
+  - 「中国の貿易統計をミラー分析して見えてきたこと── 速報値は“ほぼ実体どおり”」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「そこで今回は、国際貿易統計の“裏側”を読み解くために、**ミラー統計（Mirror Statistics）**を使って検証した」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「■ ミラー統計で見えた“20％の乖離”はどう読むべきか」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「なぜなら、ミラー統計には構造的なズレが必ず存在するからだ」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「この“絶妙な差”が、むしろ中国統計の特徴をよく表している」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「中国の輸出統計は、ミラー分析でも大きな矛盾はない」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「今回のミラー統計分析は、」（https://note.com/ianak_20251121/n/n43e3dbafea1a）
+  - 「・「貿易統計」と「国際収支の貿易収支」は、同じ貿易でも別の統計で、数え方が違うこと」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「・1996年から2025年まで、毎年、貿易統計の数字のほうが、国際収支の貿易収支より小さいこと」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「2026年9月16日、8月の貿易統計（速報）が出て、輸出と輸入の差は約1.1兆円の赤字でした」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「2026年8月の貿易統計は、8月の1か月だけで、約1.1兆円の赤字（速報）でした」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「この2つは、統計も期間も違う数字です」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「貿易統計の、輸出と輸入の差：約」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「国際収支は、海外との取引（品物・サービス・投資など）をまとめた国の統計です」（https://note.com/behindthenumber/n/ndefc8226e3e0）
+  - 「：輸送や旅行、特許の使用料など、形のないサービスの取引の差」（https://note.com/behindthenumber/n/ndefc8226e3e0）
 - 失敗・落とし穴：
+  - 「特に為替市場では、黒字・赤字だけでなく、季節調整後の推移、貿易総額（輸出額+輸入額）の内訳が重要で、ファンダメンタル分析の対象と考えて下さい」（https://note.com/fundalia_fxinout/n/nb0c138242444）
+  - 「それでは、ファンダメンタル的に経済指標を確認しましょう！」（https://note.com/fundalia_fxinout/n/nb0c138242444）
+  - 「数週間でファンダメンタル（基礎的経済の諸条件）が激変しました」（https://note.com/fundalia_fxinout/n/nb0c138242444）
+  - 「ファンダメンタルが安定している（予想外の動きではない）とき、貿易収支はほぼ値動きに関わりません」（https://note.com/fundalia_fxinout/n/nb0c138242444）
+  - 「あくまで、貿易に大きなファンダメンタル変動があった場合は、一転して重要な経済指標になります」（https://note.com/fundalia_fxinout/n/nb0c138242444）
+  - 「また、輸出入とも6桁目までは共通ですが、7桁目以降の国内細分については、輸出と輸入では必ずしも同じでありませんので、ご注意ください」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「されている統計の解釈に注意が必要であることが指摘されている」（https://www.publication.law.nihon-u.ac.jp/pdf/law/law_87_4/each/15.pdf）
+  - 「こは注意する必要があることが指摘されている」（https://www.publication.law.nihon-u.ac.jp/pdf/law/law_87_4/each/15.pdf）
+  - 「omitted variable bias」（https://casrai.org/guides/un-comtrade）
+  - 「Assumptions and Common Mistakes」（https://casrai.org/guides/un-comtrade）
+  - 「Working with UN Comtrade records requires awareness of administrative customs conventions. Researchers must avoid the following common pitfalls:」（https://casrai.org/guides/un-comtrade）
   - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴 | Lanes」（https://lanes.info/un-comtrade-guide/）
   - 「UN Comtradeの使い方｜世界の貿易統計を無料で調べる手順とデータの落とし穴」（https://lanes.info/un-comtrade-guide/）
   - 「本記事では、登録からデータの落とし穴、類似データベースとの使い分けまでを一気に解説します」（https://lanes.info/un-comtrade-guide/）
   - 「データの落とし穴3点」（https://lanes.info/un-comtrade-guide/）
-  - 「「報告国によるデータの欠落・遅延」「鏡像統計の不一致」「再輸出・経由地の扱い」の3点を押さえると、数字の読み間違いを防げます」（https://lanes.info/un-comtrade-guide/）
-  - 「注意したいのは、2023年に旧サイトから新プラットフォーム「UN Comtrade Plus」（comtradeplus.un.org）へ移行している点です」（https://lanes.info/un-comtrade-guide/）
-  - 「ベトナム側の報告とは一致しません（理由は後述の落とし穴②で説明します）」（https://lanes.info/un-comtrade-guide/）
-  - 「Recognising the challenge of adjusting trade in goods data from an overseas trade statistics (OTS) to a balance of payments (BoP) basis, we are reviewing our balance of payments adjustments and we will continue to investigate the potential of alternative reconciliation analysis such as the measurement of bias in global asymmetries.」（https://www.ons.gov.uk/economy/nationalaccounts/balanceofpayments/articles/asymmetriesintradedataaukperspective/2017-07-13）
-  - 「pitfalls of commonly used trade asymmetry measures and is therefore more suited for」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
-  - 「trade balance using unmirrored (one-sided) data will naturally be biased due to the structural」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
-  - 「(Farhad et al., 2023). Alternatively, compositional bias can be addressed using complex」（https://documents1.worldbank.org/curated/en/099743506042435986/pdf/IDU-c7240652-37ed-4409-a8be-d65d86b26564.pdf）
 - 実例：
-  - 「例えば、みずほ銀行チーフ・マーケット・エコノミストの唐鎌大輔氏は、下記のnote(comemo）で」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「例えば、最新の2023年３月の実績値が公表されたのは2023年5月11日で１ヵ月強かかっています」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「例えば、あるモノ（財）を海外に送ると、貿易統計上は輸出とカウントされます」（https://note.com/todobuono/n/n5d38cbc70d73）
-  - 「例えば、日本がアメリカ製の人工衛星を購入し、アメリカで打ち上げるケースについては、人工衛星の所有権がアメリカから日本に移転した時点で国際収支統計の貿易収支には計上されますが、人工衛星は関税境界を越えませんので、貿易統計には計上されません」（https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/difference.html）
-  - 「結果の見方で重要なのは、表示される金額が「Reporterに選んだ国の報告値」だという点です」（https://lanes.info/un-comtrade-guide/）
-  - 「publications on bilateral asymmetries and to offer step-by-step guidance, with templates and examples,」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「inclusion of commodities (scope) . In these cases, compensating adjustments are needed if the」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「i. in the case of imports, the country of origin should be recorded,6」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「ii. in the case of exports, the country of last known destination should be recorded.」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「reliable valuation of goods in all cases, especially for problem atic categories and irrespective of」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「4 For IFFs, see for example: https://www.oecd.org/corruption/Illicit_Financial_Flows_from_Developing_Countries.pdf」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「different economic meaning. For example, if the US would record imports on the country of consignment basis then all」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「From examples above, many commodities can be impacted by asymmetries whether they are primary」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「9 The case study is adapted from Statistics Canada (2018), Comparing Canada’s and China’s bilateral trade data. URL:」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
-  - 「Example: Trade between Canada (CAN) and China (CHN)」（https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf）
+  - 「例えば, 2006年に, 中米貿易」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「例えば, 木材の場合は」（https://www.jstage.jst.go.jp/article/jjce/45/2/45_2_2_31/_pdf/-char/en）
+  - 「3.3.2 推計結果・上トートードーにーー14」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「例えば、筆者らは、質易統計データに」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「貿易統計の活用事例として、国際輸送コストを推」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「在し、結果として輸出業者が「経由国」を相手国」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「例えば、輸入関」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「使用データに関して、同様の抽出を行った結果、」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「定データの結果であり、図-7 は調整データの結果」（https://www.nmri.go.jp/service/repository_data/PNM21140403-00.pdf）
+  - 「例えば、１月から６月までの輸出入を予定しているときに、半年分をまとめて申請することはできますか」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「検索ページで、9桁の統計番号を入力して検索を行っても結果が表示されません」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「例えば、品別国別表では、統計番号ごとにどの国とどれぐらい貿易（輸出又は輸入）しているか集計した表ということになります」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「貿易統計は、税関への輸出入の申告などを基にして作成していますが、例えば修正申告などにより申告後に輸出入情報に修正等が生じることがあります」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「貿易統計では、例えば一の統計番号の輸出又は輸入が１者のみまたは２者による場合など、輸出入貨物の数量や金額が明らかになることで輸出入者の営業上の秘密が開示されることとなる場合には、法令に従い当該数量及び金額に関し、非公表化の処理を行うことが可能です」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
+  - 「６−３ 例えば、１月から６月までの輸出入を予定しているときに、半年分をまとめて申請することはできますか」（https://www.customs.go.jp/toukei/sankou/howto/faq.htm）
 
 ## 記者・アナリストの数字の点検の手引き（ポイントと%・基準の効果・小さい母数の増減率・1人あたり・平均と中央値・実質と名目・合計が合わない表・Poynter Math for Journalists・Journalist's Resource・4-118）（journalism numeracy guide percent change base effect per capita inflation adjustment errors）
 - 文脈：推定

@@ -1,0 +1,975 @@
+{
+ "name": "TRUMPF",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T14:13:24.434986+00:00",
+ "official_url": "http://www.trumpf.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "再販・ホワイトラベル": [
+   {
+    "quote": "」を掲げる工機HDの理念に反するものであり、metabo OEM製品や",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "の事例のようにHiKOKIブランドとしてマルチボルト対応した日本市場対応品のOEM販売を進めるのが道理となります",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "TRUMPF（トルンプ）日本で充電式パワーツールを取扱開始、metaboCAS上陸となるか ｜ VOLTECHNO",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツに本社を置く工作機械メーカー TRUMPF（トルンプ）の日本法人であるトルンプ株式会社（横浜市）は、公式Webサイト上で同社が展開する充電式パワーツール TruToolシリーズの日本語掲載を行った",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "同シリーズは独metabo社の展開する共通バッテリー規格 CASに対応する電動工具であり、国内展開が行われればCAS初の日本上陸シリーズとなる",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF（トルンプ）日本法人、コードレスパワーツールを展開",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "ドイツに本社を置く工作機械メーカー TRUMPF（トルンプ）の日本法人であるトルンプ株式会社（横浜市）は、日本向け公式サイト上で同社が展開する",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "metabo CASに対応する充電式電動工具の日本市場への正式展開はTRUMPF社の製品が初と考えられ、プロ向け用途の充電式電動工具シリーズとして最も先進的かつユーザーフレンドリーであるバッテリー共通規格のCASシリーズの本格的な日本上陸に期待されます",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内のメーカーが販売する充電式の板金加工機は、需要の小ささから種類も少なく、低価格なモータボディを採用したディスクグラインダ転用製品が主流ですが、TRUMPF社の製品は",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "バッテリーこそmetabo CASとなるので日本国内において特殊な立場にいる欠点こそありますが、その本体性能においては世界有数トップクラスの充電式板金加工機であり、まさにmetabo社のCASの理念とバッテリー技術は無くても機械加工機に強みを持つそれぞれの企業の利点を掛け合わせた要注目の製品と言えるでしょう",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "metaboCASの日本到来は歓迎、工機HDはどう対応するか",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "工機HDはmetabo社の親会社に当たる企業なのでmetaboに対して直接意見でき、事実上metaboブランドの日本展開を止めている立場にあります",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "しかし工機HDはCAS参画企業に対してまで日本向けの製品展開を差し止める権利はありません",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "（ライセンス契約上、日本展開や工機HDの方針に従う構文が無い場合に限る）",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "今回のように欧州のCAS参画企業や取扱を望む商社が表れた場合、工機HDはそれらのCAS参画企業に対して、日本展開を拒否できるような正当性はないと考えています",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "（ただしmetabo社側が自主的に日本市場展開を避けたり採算性の問題から日本規格取得を避けているケースも予想されます）",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "している関係上、日本市場において新たな競合の登場を快く思わない工機HDが親会社の権利を行使すれば日本のCAS普及を拒むことは可能です",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "欧州市場でmetabo CASの活動を工機HDが黙認していた以上、日本市場だけ特例としてユーザーや販売店のニーズを無視してまでCAS参画製品の排他を行ってしまうのは工機HDの理念と矛盾することになります",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "もしユーザーの要望に対しCASの日本展開を拒否するのであれば、それは「",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "の事例のようにHiKOKIブランドとしてマルチボルト対応した日本市場対応品のOEM販売を進めるのが道理となります",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "その最中にお膝元の日本市場だからと言ってCAS参画企業の日本活動を差し止めて販売中止になる事態だけは避けてほしいところでしょうか",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "工機HDはスライド10.8Vシリーズに関して製品拡充を進めておらず、子会社のmetaboが12VバッテリーでCAS 12Vの展開を始めたのなら、そちらに統合してしまうのが合理的ではないだろうか",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Trumpf - IncFact",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "See Exact Annual Revenue",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the company's size? (Annual sales and employees)",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf's annual revenues are Over $500 million",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "(see exact revenue data)",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Trumpf's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Trumpf and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "トルンプ - Wikipedia — トルンプ ... トルンプ （ドイツ語: TRUMPF SE + Co. KG）は、 バーデン＝ヴュルテンベルク州 の シュトゥットガルト 近郊、 ディッツィンゲン に本拠を置くドイツの同族経営企業である [1][2]。 同社は、ユリウス・ガイガーの機械工場を起源とする。",
+    "url": "https://ja.wikipedia.org/wiki/トルンプ",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF SE + Co. KG | TRUMPF — すべての要素をどう組み合わせるかが非常に重要になります。 TRUMPFのマシン、ソフトウェアとサービスは、オーダーの準備から製造、そして生産現場の改善に至るまで、一貫性のあるソリューションを形成しています。",
+    "url": "https://www.trumpf.com/ja_JP/",
+    "pass": 3
+   },
+   {
+    "quote": "会社案内 - TRUMPF — ハイテク企業であるTRUMPFは、工作機械、レーザ技術及びパワーエレクトロニクスの分野で製造ソリューションを提供してい ...",
+    "url": "https://www.trumpf.com/ja_JP/会社案内/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF（トルンプ）日本で充電式パワーツールを取扱開始、metaboCAS上... — Dec 2, 2021 · metabo CASに対応する充電式電動工具の日本市場への正式展開はTRUMPF社の製品が初と考えられ、プロ向け用途の充電式電動工具シリーズとして最も先進的かつユーザーフレンドリーであるバッテリー共通規格のCASシリーズの本格的な日本上陸に期待されます。",
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "pass": 3
+   },
+   {
+    "quote": "5年以内にマシン事業と同規模を目指す、トルンプのエレ事業戦略：新拠... — Nov 16, 2023 · トルンプ（TRUMPF）は2023年10月27日、エレクトロニクス事業を拡大し、5年以内にマシン事業と同規模を目指すと発表した。 同年12月には、日本国内でのサポート充実に向け、現行の3倍のキャパシティーを持つ新サービス拠点（仙台市）を設立する。",
+    "url": "https://eetimes.itmedia.co.jp/ee/articles/2311/16/news071.html",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF SE + Co. KG | TRUMPF — TRUMPFはハイテク企業として、工作機械、レーザ技術、エレクトロニクスおよびインダストリー4.0の分野で製造ソリューションを提供しています。",
+    "url": "https://www.trumpf.com/ja_JP/",
+    "pass": 3
+   },
+   {
+    "quote": "Locations | TRUMPF — All TRUMPF locations and addresses worldwide. The group is represented in nearly every European country, in North and South America, and in Asia.",
+    "url": "https://www.trumpf.com/en_US/company/profile/locations/country/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF SE + Co. KG | TRUMPF — TRUMPF treibt die Halbleiterfertigung voran – mit effizienten, innovativen und nachhaltigen EUV-, Laser- und Plasmalösungen für modernste Mikroprozessoren und KI-Chips.",
+    "url": "https://www.jp.trumpf.com/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF Japan | LinkedIn — TRUMPF Japan | 632 followers on LinkedIn. トルンプは1923年にドイツで誕生した「板金加工機」「レーザ技術」「パワーエレクトロニクス」分野における ...",
+    "url": "https://www.linkedin.com/company/trumpf-corporation",
+    "pass": 3
+   },
+   {
+    "quote": "Customer success stories | TRUMPF — Over the years, NPP has chosen TRUMPF as its partner. The new investment – the TruBend 5170 with automated Starmatik – is another step toward securing the company’s future.",
+    "url": "https://www.trumpf.com/en_INT/solutions/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer success stories | TRUMPF — We value TRUMPF as a supplier above all for its reliability and the low repair frequency of its machines. The Flex Cell can be uncoupled, moved, re-coupled and recalibrated in just 25 minutes.",
+    "url": "https://www.trumpf.com/en_GB/solutions/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF - Customer Case Study — TRUMPF (Machinery Manufacturing) partnered with Belden Inc. (Appliances, Electrical, and Electronics Manufacturing) to solve key challenges. \"TRUMPF - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/belden-inc/case-study/trumpf-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF Case Study | Logisnext — Known for being a leader in machine tools and lasers for industrial manufacturing, their technology is cutting edge, but their material handling process was stuck in the past – until they partnered with Jungheinrich® and Logisnext.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF - Customer Case Study — TRUMPF (Machinery) partnered with Strichpunkt to solve key challenges. \"TRUMPF - Customer Case Study\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/strichpunkt/case-study/trumpf-customer-case-study",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf - Wikipedia — It originates from Julius Geiger's mechanical workshop. The Trumpf and Leibinger families transformed the medium-sized company into a globally recognized industrial group. [5] Today, the company is one of the world’s largest suppliers of machine tools and a leader in laser technology.",
+    "url": "https://en.wikipedia.org/wiki/Trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF Fiscal Year Figures 2025/26 — TRUMPF closed the fiscal year with an increased order intake and significantly higher profit than in the previous year. Our order intake increased by 7 percent compared to 2025 (4.2 billion euros) to 4.5 billion euros.",
+    "url": "https://www.trumpf.com/en_US/newsroom/fiscal-year-figures-2025-26/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF 2026 Company Profile: Valuation, Funding & Investors ...Trumpf - WikipediaAnnual Revenue, Growth & Competitor Analysis Report for ...TRUMPF - Crunchbase Company Profile & FundingTRUMPF North America Financials - Craft.co — Mar 23, 2026 · Information on valuation, funding, acquisitions, investors, and executives for TRUMPF. Use the PitchBook Platform to explore the full profile. It originate",
+    "url": "https://pitchbook.com/profiles/company/56371-24",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...TRUMPF - Crunchbase Company Profile & FundingTRUMPF North America Financials - Craft.co — Nov 23, 2026 · A competitive analysis shows these companies are in the same general field as Trumpf, even though they may not compete head-to-head. These are the largest companies by revenue. TRUMPF specializes in the manufacturing of sheet metal fabr",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF - Crunchbase Company Profile & Funding — TRUMPF specializes in the manufacturing of sheet metal fabrication machinery, power tools, industrial lasers, and medical technologies.",
+    "url": "https://www.crunchbase.com/organization/trumpf-d87e",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "The TRUMPF Group is an industrial machine manufacturing company with a focus on automation. Known for being a leader in machine tools and lasers for industrial manufacturing, their technology is cutting edge, but their material handling process was stuck in the past – until they partnered with Jungheinrich® and Logisnext.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Customer and Central Services Manager for TRUMPF, Robert Leahy, describes TRUMPF’s philosophy as identifying waste and replacing it “with an automatic process.”",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Their material handling process needed an overhaul, and the Automated Guided Vehicle Systems by Jungheinrich®️ was exactly what they were looking for.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "The Jungheinrich EKS 215a is an automated vertical order picker more than capable of moving necessary material around the TRUMPF warehouse. Instead of taking an operator away from their station to move material back and forth, the Jungheinrich AGV is now bringing raw material directly to the operator and taking their finished product to the next station.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "“They make your life a lot simpler,” says Ivan Manrique, an operator at TRUMPF. “I can just focus on my work area and increase my production time.”",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Megan Baumgartner, system control engineering supervisor for TRUMPF, says she is “seeing an increase in productivity because [my operators are] not leaving their work center to go find a part.”",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "SUPPORTING THE WORKFORCE",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Jungheinrich AGVs supplement their workforce.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "“The Automated Guided Vehicles are here to support the workforce,” says Megan. With the time savings and increased production they’re seeing, they can use their operators for more important tasks. “We are able to take our employee and increase their skillset.”",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Explore Available Automation Products",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Company Profile & Annual Report for Trumpf",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Access the complete profile.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf's Annual Report & Profile shows critical firmographic facts:",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Details in Premium Report",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Trademark applications show the products and services that Trumpf is developing and marketing.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "its existing business rather than expanding into new products and markets.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Trademarks may include brand names, product names, logos and slogans.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Competitive advantage comes from offering better pricing or superior products/service.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Trumpf and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "証拠画像｜出典：TRUMPF、文書名「Semicon Taiwan: TRUMPF Enables Integrated Chip Cooling for the Next Generation of AI Chips」、2026年9月1日、節「TRUMPF lasers enable industrial production of cooling structures」、",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "“at least five times faster than conventional etching processes”に相当する記述と、その直前にあるSiC加工の説明",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "Open Compute ProjectのCold Plate Development and Qualification",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "証拠画像｜出典：Open Compute Project、文書名「Cold Plate Development and Qualification」、発行日記載なし、11ページ・Figure 5、",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "TRUMPF Case Study | Logisnext",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "The autonomous factory of the future relies on Jungheinrich® AGVs",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "The TRUMPF Group is an industrial machine manufacturing company with a focus on automation. Known for being a leader in machine tools and lasers for industrial manufacturing, their technology is cutting edge, but their material handling process was stuck in the past – until they partnered with Jungheinrich® and Logisnext.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "The TRUMPF Smart Factory outside of Chicago, Illinois is setup as a demonstration facility for their autonomous operations -- and is dedicated to bringing the concept of a 'Smart factory' to life for its visitors.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Inside the factory, sheet metal is cut with high-powered lasers, bent and shaped by robotic arms and loaded onto pallets by conveyor belts. Those pallets were then moved by human operators using traditional forklifts.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "The Jungheinrich EKS 215a is an automated vertical order picker more than capable of moving necessary material around the TRUMPF warehouse. Instead of taking an operator away from their station to move material back and forth, the Jungheinrich AGV is now bringing raw material directly to the operator and taking their finished product to the next station.",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "Megan Baumgartner, system control engineering supervisor for TRUMPF, says she is “seeing an increase in productivity because [my operators are] not leaving their work center to go find a part.”",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "“The Automated Guided Vehicles are here to support the workforce,” says Megan. With the time savings and increased production they’re seeing, they can use their operators for more important tasks. “We are able to take our employee and increase their skillset.”",
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "pass": 3
+   },
+   {
+    "quote": "333517 Machine Tool Manufacturing",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf is classified as operating in the Machine Tool Manufacturing industry, NAICS Code 333517.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "P & L DEVELOPMENT & MANUFACTURING",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Trumpf and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "pass": 3
+   },
+   {
+    "quote": "証拠画像｜出典：TRUMPF、文書名「Semicon Taiwan: TRUMPF Enables Integrated Chip Cooling for the Next Generation of AI Chips」、2026年9月1日、節「TRUMPF lasers enable industrial production of cooling structures」、",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "TRUMPF「5倍」は量産を変えるか――チップ内蔵冷却の本当の難所 Sep 5, 2026 · 2026年9月1日、レーザー加工大手のTRUMPFは、AIチップの内部に冷却構造を作る新しい加工技術を発表した。 対象材料として挙げたのは、炭化ケイ素、いわゆるSiCとダイヤモンドである。",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "TRUMPF「5倍」は量産を変えるか――チップ内蔵冷却の本当の難所｜ねる",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF「5倍」は量産を変えるか――チップ内蔵冷却の本当の難所",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "2026年9月1日、レーザー加工大手のTRUMPFは、AIチップの内部に冷却構造を作る新しい加工技術を発表した。対象材料として挙げたのは、炭化ケイ素、いわゆるSiCとダイヤモンドである。",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "同社の説明では、超短パルスレーザーによって微細な構造を加工でき、その速度は従来のエッチング工程と比べて「少なくとも5倍」に達する。",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "5倍という数字だけを見ると、チップ内蔵冷却を量産するうえで、加工時間の問題は解決に近づいたように思える。発表資料には流路の幅、深さ、加工面積、比較したエッチング方式、表面粗さ、洗浄時間、歩留まり、良品UPHが載っていない。",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "本稿では、TRUMPFの発表を、Georgia Tech、imec、EPFL、TSMCなどの実験データと接続する。熱抵抗だけでなく、圧力損失、ポンプ動力、封止、漏れ、加工後洗浄、歩留まり、UPH、TCOまで順に追う。",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "冷却設備がラックからチップへ置き換わるわけではない。チップ内部に流路を作っても、受け取った熱はラックの配管、CDU、施設側の冷却設備を通り、最後は外気や冷却塔へ捨てなければならない。",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   },
+   {
+    "quote": "変わるのは、発熱するトランジスタと冷媒の距離だ。接合部から冷媒までの熱抵抗を下げられれば、同じ接合温度で扱える電力を増やせる。同時に、微細流路の圧力損失、粒子詰まり、封止不良を新たな故障経路として管理する必要がある。封止後に不良が見つかれば、高価なダイまで失う。発生確率は公開資料から算定できない。",
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "TRUMPF Inc. (@TRUMPFinc) / X A glimpse into Manufacturing Day 2023 at #TRUMPF 💙 Each year, TRUMPF hosts local students to teach the next generation about the modern manufacturing industry through presentations, facility tours, and machine demonstrations.",
+    "url": "https://x.com/trumpfinc",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF (@TRUMPF_News) / X TRUMPF opened its new French headquarters yesterday in Villepinte, near Paris. On a site covering approximately 5,000 square meters, the new building brings a showroom, training rooms, and offices all under one roof.",
+    "url": "https://x.com/TRUMPF_News",
+    "pass": 3
+   },
+   {
+    "quote": "Jonathan Trumpf (@Trumpfy) / Posts / X Jonathan Trumpf (@Trumpfy) - Posts - Everybody's second favorite doctor, lawyer, teacher, plumber, astronaut, firefighter, police officer... | X (formerly Twitter)",
+    "url": "https://x.com/Trumpfy",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF Maschinen (@TRUMPFExpress) / X TRUMPF Maschinen’s posts @TRUMPFExpress hasn’t posted When they do, their posts will show up here.",
+    "url": "https://x.com/TRUMPFExpress",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF (@TRUMPF_News) / X TRUMPF ist Preisträger des Game Changer Awards 2025 von @manager_magazin und @BainandCompany in der Kategorie „Product & Services Innovation“. Stephan Mayer, CEO MT, nahm stellvertretend die Auszeichnung am Donnerstagabend in Berlin entgegen.",
+    "url": "https://x.com/TRUMPF_News",
+    "pass": 3
+   },
+   {
+    "quote": "Jonathan Trumpf (@Trumpfy) / Posts / X Jan 15, 2010 · Jonathan Trumpf (@Trumpfy) - Posts - Everybody's second favorite doctor, lawyer, teacher, plumber, astronaut, firefighter, police officer... | X (formerly Twitter)",
+    "url": "https://x.com/Trumpfy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TRUMPF - LinkedIn TRUMPF - Unlocking technological worlds for generations to come TRUMPF was founded in 1923 as a series of mechanical workshops, and has since developed into one of the world's leading companies...",
+    "url": "https://www.linkedin.com/company/trumpf-se-co-kg",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF North America - LinkedIn TRUMPF Inc. is the North American subsidiary of TRUMPF SE + Co. KG. based near Stuttgart, Germany. The TRUMPF Group is a world leader in sheet metal fabrication machinery and industrial lasers.",
+    "url": "https://www.linkedin.com/company/trumpf-north-america",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF North America - LinkedIn TRUMPF Inc. is the North American subsidiary of TRUMPF SE + Co. KG. based near Stuttgart, Germany. The TRUMPF Group is a world leader in sheet metal fabrication machinery and industrial lasers.",
+    "url": "https://ca.linkedin.com/company/trumpf-north-america",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF México | LinkedIn TRUMPF es líder mundial en el ramo de la metalmecánica gracias una amplia cartera de productos y servicios como son máquinas herramienta, tecnología láser, software, electrónica de potencia,...",
+    "url": "https://mx.linkedin.com/company/trumpf-méxico",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TRUMPF Inc. | Farmington CT - FacebookTrumpf | Ditzingen - FacebookTRUMPF - FacebookTRUMPF Career | Ditzingen - Facebook台灣創浦股份有限公司 - FacebookSpotlight on Spatter Guard! What is Spatter Guard? This ...TRUMPF Philippines | Taguig - Facebook Nov 23, 2026 · TRUMPF is hitting the road to hear these stories directly from you, the makers who shape our world. For the next several months, TRUMPF on Tour wi",
+    "url": "https://www.facebook.com/TRUMPFUSA/",
+    "pass": 3
+   },
+   {
+    "quote": "Trumpf | Ditzingen - FacebookTRUMPF - FacebookTRUMPF Career | Ditzingen - Facebook台灣創浦股份有限公司 - FacebookSpotlight on Spatter Guard! What is Spatter Guard? This ...TRUMPF Philippines | Taguig - Facebook Nov 10, 2026 · At the TRUMPF booth at EuroBLECH in Hanover, these developments come to life. The technologies on display, from connected manufacturing solutions to applications supporting the expansi",
+    "url": "https://www.facebook.com/trumpf.group/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF - Facebook Nov 23, 2026 · According to Trumpf, the license is linked to the original memory card. At the moment, the Windows system is working properly, but the Delem application does not start.",
+    "url": "https://www.facebook.com/groups/53594820892/",
+    "pass": 3
+   },
+   {
+    "quote": "TRUMPF Career | Ditzingen - Facebook台灣創浦股份有限公司 - FacebookSpotlight on Spatter Guard! What is Spatter Guard? This ...TRUMPF Philippines | Taguig - Facebook Oct 22, 2026 · TRUMPF turns up the heat with the AI Summer WEEKS: From keynotes, hackathons and workshops to short sessions and Q&As, TRUMPF employees worldwide have had the chance to experience AI, not just hear about it. They also learned abou",
+    "url": "https://www.facebook.com/TRUMPF.Career/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.trumpf.com/",
+    "status": "http_403",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%83%B3%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://voltechno.com/blog/trumpf-cas-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AB%E3%83%B3%E3%83%97",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.trumpf.com/de_INT/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/belden-inc/case-study/trumpf-customer-case-study",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.tp-link.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Trumpf",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/56371-24",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/trumpf-farmington-ct/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/nicks701/n/n9905e1721fe6",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/trumpfinc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TRUMPF_News",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Trumpfy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TRUMPFExpress",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/trumpf-se-co-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/trumpf-north-america",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ca.linkedin.com/company/trumpf-north-america",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://mx.linkedin.com/company/trumpf-méxico",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TRUMPFUSA/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/trumpf.group/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/53594820892/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TRUMPF.Career/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TRUMPF_News",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Trumpfy",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TRUMPF 日本 導入",
+   "results": [
+    "https://ja.wikipedia.org/wiki/トルンプ",
+    "https://www.trumpf.com/ja_JP/",
+    "https://www.trumpf.com/ja_JP/会社案内/",
+    "https://voltechno.com/blog/trumpf-cas-2/",
+    "https://eetimes.itmedia.co.jp/ee/articles/2311/16/news071.html",
+    "https://eetimes.itmedia.co.jp/ee/articles/2510/31/news094.html",
+    "https://xtech.nikkei.com/atcl/nxt/column/18/02221/111000023/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRUMPF 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.trumpf.com/ja_JP/",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.n-denkei.co.jp/search/results/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRUMPF Japan",
+   "results": [
+    "https://ja.wikipedia.org/wiki/トルンプ",
+    "https://www.trumpf.com/ja_JP/",
+    "https://www.trumpf.com/en_US/company/profile/locations/country/japan/",
+    "https://www.jp.trumpf.com/",
+    "https://www.linkedin.com/company/trumpf-corporation",
+    "https://japan.ahk.de/en/membership/member-directory/trumpf-corporation",
+    "https://www.careercross.com/en/company/jobs-420261"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRUMPF manufacturing customer case study",
+   "results": [
+    "https://www.trumpf.com/en_INT/solutions/success-stories/",
+    "https://www.trumpf.com/en_GB/solutions/success-stories/",
+    "https://www.casestudies.com/company/belden-inc/case-study/trumpf-customer-case-study",
+    "https://www.logisnextamericas.com/en/logisnext/customer-stories/trumpf",
+    "https://www.casestudies.com/company/strichpunkt/case-study/trumpf-customer-case-study",
+    "https://www.fronius.com/en/about-us/our-clients/trumpf",
+    "https://nnc-services.com/our-work/trumpf/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRUMPF white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.tp-link.com/",
+    "https://partner.vw.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.canva.com/partners/reseller/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRUMPF founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Trumpf",
+    "https://www.trumpf.com/en_US/newsroom/fiscal-year-figures-2025-26/",
+    "https://pitchbook.com/profiles/company/56371-24",
+    "https://incfact.com/company/trumpf-farmington-ct/",
+    "https://www.crunchbase.com/organization/trumpf-d87e",
+    "https://www.trumpf.com/en_INT/company/profile/annual-report/",
+    "https://craft.co/trumpf/financials"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com TRUMPF",
+   "results": [
+    "https://note.com/nicks701/n/n9905e1721fe6",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/mul73/n/n161a9eb31c37",
+    "https://note.com/mounting_p/n/n729c50630c3b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TRUMPF",
+   "results": [
+    "https://x.com/trumpfinc",
+    "https://x.com/TRUMPF_News",
+    "https://x.com/Trumpfy",
+    "https://x.com/TRUMPFExpress",
+    "https://x.com/TrumpfClothing",
+    "https://x.com/TrumpfMarc8103",
+    "https://x.com/TRUMPF_News/status/2112461811983196582"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TRUMPF",
+   "results": [
+    "https://www.linkedin.com/company/trumpf-se-co-kg",
+    "https://www.linkedin.com/company/trumpf-north-america",
+    "https://ca.linkedin.com/company/trumpf-north-america",
+    "https://mx.linkedin.com/company/trumpf-méxico",
+    "https://br.linkedin.com/company/trumpfbrasil",
+    "https://jp.linkedin.com/company/trumpf-corporation",
+    "https://ie.linkedin.com/company/trumpf-laser-machinery-ireland"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TRUMPF",
+   "results": [
+    "https://www.facebook.com/TRUMPFUSA/",
+    "https://www.facebook.com/trumpf.group/",
+    "https://www.facebook.com/groups/53594820892/",
+    "https://www.facebook.com/TRUMPF.Career/",
+    "https://www.facebook.com/trumpf/",
+    "https://www.facebook.com/TRUMPFUSA/videos/spatter-guard-technology/1077001664117628/",
+    "https://www.facebook.com/TrumpfPH/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRUMPF note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.trumpf.com/ja_JP/会社案内/プロフィール/取締役会/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://note.jp/n/n51b6ea4b0bd6",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://www.trumpf.com/filestorage/TRUMPF_JP/user_upload/20241000_TRUMPF-Japan_CorporateBrochure_R.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TRUMPF X 投稿",
+   "results": [
+    "https://x.com/TRUMPF_News",
+    "https://x.com/Trumpfy",
+    "https://www.youtube.com/watch?v=9ouoh19EkDw",
+    "https://www.my.trumpf.com/",
+    "https://www.trumpf.com/en_US/",
+    "https://www.huffingtonpost.jp/entry/story_jp_678eaad7e4b0f0325851b68c",
+    "http://supertrumptracker.com/",
+    "https://search.yahoo.co.jp/realtime/search/トランプ/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部31頁・検索12回）"
+ }
+}

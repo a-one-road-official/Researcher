@@ -8,9 +8,177 @@
  ],
  "context": "一次情報の探し方",
  "kind": "market",
- "researched_at": "2026-12-02T09:46:55.564092+00:00",
+ "researched_at": "2026-12-04T13:58:21.456142+00:00",
  "evidence": {
   "手順・やり方": [
+   {
+    "quote": "is the first book of its kind to teach the methods and best-practice of open source research for human rights investigation, documentation, and accountability.",
+    "url": "https://osr4rights.org/guide-to-osr/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How to detect vendor fraud, from ghost vendors to kickbacks",
+    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Much vendor fraud runs through a company's own supplier list: a fake vendor set up from inside, a real one that overbills, a kickback or an undisclosed interest. The tests that surface each one, how to research who is behind a vendor, and how to keep the review quiet and the evidence intact.",
+    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A reverse lookup API takes an email address or phone number and returns the person it points to. The two kinds a developer meets, and how to build reverse lookups on Sixtyfour's research API: the current route, what a match and no match look like, batches, errors, and how to confirm a match before anyone acts on it.",
+    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How to tell if a website is legit",
+    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "OSINT: Open Source Intelligence — Definition, Methods, Sources & Tools | OSINT.dev",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This requirement-driven view is consistent with the current U.S. Intelligence Community definition, which describes OSINT as intelligence derived exclusively from publicly or commercially available information that addresses specific intelligence priorities, requirements or gaps. It also aligns with professional investigation frameworks that distinguish collection from verification and analysis.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "OSINT can draw from many source families. The source is only one part of the assessment: access method, provenance, reliability, context and intended use matter too.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A tool is useful when it serves a defined step in the workflow. OSINT.dev classifies tools through the same live taxonomy used across the platform.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The same open-source methodology appears across security, journalism, research, due diligence and investigations; the requirement and evidentiary standard change by context.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Systematically collect and analyze public evidence while documenting methods, limitations and source provenance.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The fact that information can be reached on the open web does not remove privacy obligations, contractual restrictions, data-protection rules, evidentiary duties or risks to people involved. The applicable standard depends on the collection method, purpose, jurisdiction and context.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A source being technically reachable does not automatically authorize every collection method or downstream use.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Learn OSINT through methods, not tool lists.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Tool lists are useful, but training people around interfaces creates dependency. Durable OSINT education should teach questions, signal meaning, source criticism, limitations, evidence states and judgment — with tools inside the method.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A practical argument for staying narrow and passive as long as possible in public web research, before broader or more interaction-heavy methods start adding noise.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Definitions and methodology on this page are grounded first in institutional and professional sources. Vendor explainers are not used as the primary authority for the core definition.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Primary · professional methodology",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A practical framework for the professional, legal and ethical collection, preservation, verification and analysis of digital open-source information.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Practitioner · methodology",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Preserving OSINT as Court Evidence in India: How to Capture, Document and Certify Online Material - Innefu Labs",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Preserving OSINT as Court Evidence in India: How to Capture, Document and Certify Online Material",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This was reported under the old Section 65B framework, and the report does not mention Section 63 of the BSA. Even so, the practical lesson carries over: a screenshot, by itself, is a weak foundation.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "The person who captured the material may be asked how, with what and when. A clear log and a repeatable method make that straightforward.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A printout of a screenshot is a further step removed from the original",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A named capturer, a log and a repeatable method",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "A trained person using an authorised, secured and logged setup, who is able to explain the method later. Departmental procedures decide the details.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This is not straightforward, because the platform’s server is not in the investigator’s control. Many teams certify their own capture process and seek platform records for key items through lawful process. Legal advice is recommended on how to approach this in a particular case.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "How to run an OSINT investigation — Sixtyfour",
     "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
@@ -582,7 +750,673 @@
     "first_seen": "2026-11-06"
    }
   ],
+  "一次情報の探し方": [
+   {
+    "quote": "The defining characteristic is not simply that the source is open. A public webpage, company filing, image, DNS record or social post is still information until it is evaluated in relation to a question. OSINT begins to emerge when the investigator establishes provenance, checks reliability, connects evidence, tests explanations and communicates what the evidence means.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Company registries, court records, filings, procurement data, public notices and other official records.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Research corporate ownership, public filings, counterparties, sanctions exposure and material public records.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Primary sources and reference standards",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Plan the hash and the signers before filing, not after",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Innsight is designed around this broader OSINT workflow. Its product documentation describes collection and analysis across surface, deep and dark web sources, social media and news sources, along with capabilities including link analysis, alerts, trends, sentiment, timelines, translation and individual or organisation profiling. 7. Innsight 7. Innsight",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "PDF Portable Document Format",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "pdf?x32994.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "interior_cover2.pdf. Hearsay evidence is information outside the direct knowledge of the testifying witness. In some jurisdictions, hearsay",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "at https://ohchr.org/Documents/Publications/AttributingIndividualResponsibility.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "uploads/2017/04/vicarioustrauma.pdf); Center for Human Rights and Global Justice, “Human rights resilience project launches new",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "at www.itu.int/en/action/gender-equality/Documents/EQUALS%20Research%20Report%202019.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Development” (Geneva, 2018). Available at www.ohchr.org/Documents/Issues/HRIndicators/GuidanceNoteonApproachtoData.pdf.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "PDF Portable Document Format",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "pdf?x32994.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "interior_cover2.pdf. Hearsay evidence is information outside the direct knowledge of the testifying witness. In some jurisdictions, hearsay",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "at https://ohchr.org/Documents/Publications/AttributingIndividualResponsibility.pdf.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "uploads/2017/04/vicarioustrauma.pdf); Center for Human Rights and Global Justice, “Human rights resilience project launches new",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "at www.itu.int/en/action/gender-equality/Documents/EQUALS%20Research%20Report%202019.pdf.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Development” (Geneva, 2018). Available at www.ohchr.org/Documents/Issues/HRIndicators/GuidanceNoteonApproachtoData.pdf.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "humanrights.berkeley.edu/sites/default/files/publications/bellagio_report_july2018_final.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "leiden-guidelines.com/assets/DDE%20in%20ICL.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.usip.org/sites/default/files/resources/sr170.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.icc-cpi.int/sites/default/files/RelatedRecords/CR2019_00267.PDF",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "trialinternational.org/wp-content/uploads/2019/12/Manuel-pratique-preuve-audiovisuelle.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "piac.asn.au/wp-content/uploads/2023/03/Investigating-Perpetrators_PIAC-HRC_2023.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www1.essex.ac.uk/hrc/documents/Introductory_Guide_to_Open_Source_Inteligence_and_Digitial%20Verification.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.eyewitness.global/documents/How-To-Info-Booklet.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.eyewitness.global/documents/What-happens-when-you-upload-footage.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "humanrights.berkeley.edu/sites/default/files/digital_lockers_report5.pdf",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Вопросы и ответы: Использование расследований по открытым источникам в судебных процессах по правам человека (PDF)",
+    "url": "https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "published by the CIA, Sherman Kent recalled a 1951 intelligence estimate that called an attack on Yugoslavia that year a \"serious possibility\". Kent meant odds of about 65 to 35 in favour of an attack. The State Department officials reading it had taken it to mean much lower odds, and when Kent asked the colleagues who had agreed the wording, their answers ran from about 20 to 80 up to 80 to 20.",
+    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "There are both pros and cons to using open source information as evidence in litigation. A significant pro is its ability to complement more traditional testimonial, physical and documentary evidence. Incorporating such digital data allows for triangulation and corroboration of survivors’ testimonies.",
+    "url": "https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "失敗・落とし穴": [
+   {
+    "quote": "The investigator checks relevance, origin, quality and potential bias.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "2026 study of confirmation bias in police investigations",
+    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "cites an earlier experiment in which participants told explicitly to try to falsify their first hypothesis showed less confirmation bias, while participants who only generated alternative hypotheses did not.",
+    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "13 Common OSINT Mistakes Investigators Should Avoid",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Common OSINT Mistakes That Waste Investigators’ Time",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The biggest OSINT mistakes usually happen when investigators",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "These mistakes can turn a potentially useful investigation into hours of searching with very little reliable intelligence at the end.",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "The bigger problem behind many OSINT mistakes: confirmation bias",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "Several of the mistakes above have the same underlying problem. An investigator starts with an assumption, finds information that supports it and gradually stops asking whether another explanation is possible. Good OSINT requires the opposite mindset. Investigators should distinguish between:",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "1. What is the biggest mistake investigators make in OSINT?",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "One of the biggest mistakes is treating information discovered online as established fact before verifying its source, context, time, location and relevance. A disciplined investigation starts with a defined intelligence question and works systematically toward a supported finding.",
+    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "and structural biases to affect their work and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Inherent biases in the Internet’s architecture",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "counterbalance such biases by applying",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "correct for their own biases, which may be",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "chances of biased selection, interpretation and",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "biases in the data available online. All of",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "and structural biases to affect their work and",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Inherent biases in the Internet’s architecture",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "counterbalance such biases by applying",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "correct for their own biases, which may be",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "chances of biased selection, interpretation and",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "biases in the data available online. All of",
+    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Because these actions are easy to see, they are often mistaken for the discipline itself.",
+    "url": "https://osint.dev/articles/osint-is-not-just-searching",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "The mistake is treating it as the final skill.",
+    "url": "https://osint.dev/articles/osint-is-not-just-searching",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Despite the utility of digital evidence, it is not without its pitfalls. In the wake of a mass of new uploads, Twitter recently mistakenly suspended a number of accounts reporting from Ukraine.",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "E. Culliford, ‘Twitter Says It Mistakenly Took Down Accounts Posting on Russian Military’,",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "www.reuters.com/world/twitter-says-it-mistakenly-took-down-accounts-posting-russian-military-2022-02-23/",
+    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "). The latter includes, for example, confirmation bias, through which investigators unintentionally overvalue information that supports their preferred working hypothesis of who did what to whom and when, and undervalue or ignore contradictory information.",
+    "url": "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Yvonne McDermott, Alexa Koenig and Daragh Murray, “Open Source Information’s Blind Spots: Human and Machine Bias in International Criminal Investigations,” Journal of International Criminal Investigations (2021).",
+    "url": "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 1 — Screenshot without URL",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 2 — URL without timestamp",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 3 — Hash without capture context",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 4 — Archive URL without understanding archive limits",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 5 — Preserving only derived artifacts",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 6 — Capturing everything",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 7 — No research question",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 8 — No limitation note",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 9 — Publicly archiving sensitive material",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 10 — Assuming one file format solves evidence",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 11 — Relying on proprietary storage only",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Mistake 12 — No backup",
+    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "As for methods, it’s important to build online search skills and verification skills, and to understand how access and human and machine biases might interfere with an objective search. On the team at Berkeley,",
+    "url": "https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
   "実例": [
+   {
+    "quote": "What publicly observable infrastructure is associated with example.com, and which findings can be corroborated independently?",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Collect what is relevant to the case, and no more",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Page source or an archive of the page (for example a web archive file)",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Prioritise what is relevant to the case and at risk of disappearing. The Berkeley Protocol pairs preservation with data minimisation: collect what is relevant, and avoid over-collection without under-collecting.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Use a dedicated, secured and logged device or environment, set up before work begins. Keep it separate from personal accounts and from the systems where case files are stored.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Record the case reference, what was captured, the URL, date and time, the person who captured it, the tool, the hash and where the file is stored. A one-page log completed at the time of capture is far better than a reconstruction later. A template is below.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "FIR or internal case number",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Collect what is relevant to the case",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Organisations also preserve online material for brand impersonation, fraud, defamation and intellectual property matters, and may later hand it to an agency or produce it in court. A written procedure for capture, hashing, storage and certification, agreed with the legal team, and a decision in advance on who signs Part A, saves time when a case arises.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This is not straightforward, because the platform’s server is not in the investigator’s control. Many teams certify their own capture process and seek platform records for key items through lawful process. Legal advice is recommended on how to approach this in a particular case.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "Sixtyfour, our research agent, runs the pivots from the identifiers you hold and returns every finding with its source. This guide follows one invented case from the first question to the write-up. Our guides to",
     "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
@@ -1111,608 +1945,13 @@
     "pass": 3,
     "first_seen": "2026-11-06"
    }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "2026 study of confirmation bias in police investigations",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "cites an earlier experiment in which participants told explicitly to try to falsify their first hypothesis showed less confirmation bias, while participants who only generated alternative hypotheses did not.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "13 Common OSINT Mistakes Investigators Should Avoid",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Common OSINT Mistakes That Waste Investigators’ Time",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The biggest OSINT mistakes usually happen when investigators",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "These mistakes can turn a potentially useful investigation into hours of searching with very little reliable intelligence at the end.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The bigger problem behind many OSINT mistakes: confirmation bias",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Several of the mistakes above have the same underlying problem. An investigator starts with an assumption, finds information that supports it and gradually stops asking whether another explanation is possible. Good OSINT requires the opposite mindset. Investigators should distinguish between:",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1. What is the biggest mistake investigators make in OSINT?",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "One of the biggest mistakes is treating information discovered online as established fact before verifying its source, context, time, location and relevance. A disciplined investigation starts with a defined intelligence question and works systematically toward a supported finding.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "and structural biases to affect their work and",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Inherent biases in the Internet’s architecture",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "counterbalance such biases by applying",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "correct for their own biases, which may be",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "chances of biased selection, interpretation and",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "biases in the data available online. All of",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "and structural biases to affect their work and",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Inherent biases in the Internet’s architecture",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "counterbalance such biases by applying",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "correct for their own biases, which may be",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Oxford University Press, 2020) (discussing the ways in which the selection of search engines and search terms can bias the results of",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "of bias, see chap. II.C below on ethical principles and chap. V.B below on digital landscape assessment.",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "24 See, e.g., Forensic Science Regulator, Cognitive Bias Effects Relevant to Forensic Science Investigations, FSR-G-217 (Birmingham, United",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Kingdom, 2015) (discussing various categories of cognitive bias that can negatively affect investigative quality, including expectation",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "bias, confirmation bias, anchoring, contextual bias, and role and reconstruction effects); Wayne A. Wallace, The Effect of Confirmation",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Bias on Criminal Investigative Decision Making (Minneapolis, Walden University ScholarWorks, 2015) (explaining confirmation bias",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "excusing disconfirmatory evidence”); Michael Pittaro, “Implicit bias within the criminal justice system”, Psychology Today, 21 November",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2018 (discussing biases that can influence criminal investigations generally and suggesting known debiasing techniques); Jon S. Byrd,",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "“Confirmation bias, ethics, and mistakes in forensics”, Forensic Pathways, 21 March 2020 (discussing various cognitive and ethical",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "chances of biased selection, interpretation and",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "biases in the data available online. All of",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Because these actions are easy to see, they are often mistaken for the discipline itself.",
-    "url": "https://osint.dev/articles/osint-is-not-just-searching",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "The mistake is treating it as the final skill.",
-    "url": "https://osint.dev/articles/osint-is-not-just-searching",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Despite the utility of digital evidence, it is not without its pitfalls. In the wake of a mass of new uploads, Twitter recently mistakenly suspended a number of accounts reporting from Ukraine.",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "E. Culliford, ‘Twitter Says It Mistakenly Took Down Accounts Posting on Russian Military’,",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.reuters.com/world/twitter-says-it-mistakenly-took-down-accounts-posting-russian-military-2022-02-23/",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "). The latter includes, for example, confirmation bias, through which investigators unintentionally overvalue information that supports their preferred working hypothesis of who did what to whom and when, and undervalue or ignore contradictory information.",
-    "url": "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Yvonne McDermott, Alexa Koenig and Daragh Murray, “Open Source Information’s Blind Spots: Human and Machine Bias in International Criminal Investigations,” Journal of International Criminal Investigations (2021).",
-    "url": "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 1 — Screenshot without URL",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 2 — URL without timestamp",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 3 — Hash without capture context",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 4 — Archive URL without understanding archive limits",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 5 — Preserving only derived artifacts",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 6 — Capturing everything",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 7 — No research question",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 8 — No limitation note",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 9 — Publicly archiving sensitive material",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 10 — Assuming one file format solves evidence",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 11 — Relying on proprietary storage only",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Mistake 12 — No backup",
-    "url": "https://osint.dev/articles/building-a-lightweight-evidence-capture-workflow",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "As for methods, it’s important to build online search skills and verification skills, and to understand how access and human and machine biases might interfere with an objective search. On the team at Berkeley,",
-    "url": "https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "Innsight is designed around this broader OSINT workflow. Its product documentation describes collection and analysis across surface, deep and dark web sources, social media and news sources, along with capabilities including link analysis, alerts, trends, sentiment, timelines, translation and individual or organisation profiling. 7. Innsight 7. Innsight",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "PDF Portable Document Format",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "pdf?x32994.",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "interior_cover2.pdf. Hearsay evidence is information outside the direct knowledge of the testifying witness. In some jurisdictions, hearsay",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "at https://ohchr.org/Documents/Publications/AttributingIndividualResponsibility.pdf.",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "uploads/2017/04/vicarioustrauma.pdf); Center for Human Rights and Global Justice, “Human rights resilience project launches new",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "at www.itu.int/en/action/gender-equality/Documents/EQUALS%20Research%20Report%202019.pdf.",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "Development” (Geneva, 2018). Available at www.ohchr.org/Documents/Issues/HRIndicators/GuidanceNoteonApproachtoData.pdf.",
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-11"
-   },
-   {
-    "quote": "PDF Portable Document Format",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "p. E-7. Available at https://aspe.hhs.gov/system/files/pdf/77196/rpt_Disclosure.pdf. See also David E. Pozen, “The mosaic theory,",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Documents/HRBodies/HRCouncil/CoIBurundi/TermsofreferenceCOIBurundiENGL.pdf.",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Doc.3_Framework%20of%20Analysis%20for%20Atrocity%20Crimes_EN.pdf.",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "pdf?x32994.",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "interior_cover2.pdf. Hearsay evidence is information outside the direct knowledge of the testifying witness. In some jurisdictions, hearsay",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "at https://ohchr.org/Documents/Publications/AttributingIndividualResponsibility.pdf.",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "uploads/2017/04/vicarioustrauma.pdf); Center for Human Rights and Global Justice, “Human rights resilience project launches new",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "at www.itu.int/en/action/gender-equality/Documents/EQUALS%20Research%20Report%202019.pdf.",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Development” (Geneva, 2018). Available at www.ohchr.org/Documents/Issues/HRIndicators/GuidanceNoteonApproachtoData.pdf.",
-    "url": "https://www.ohchr.org/sites/default/files/2024-01/OHCHR_BerkeleyProtocol.pdf",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "humanrights.berkeley.edu/sites/default/files/publications/bellagio_report_july2018_final.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "leiden-guidelines.com/assets/DDE%20in%20ICL.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.usip.org/sites/default/files/resources/sr170.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.icc-cpi.int/sites/default/files/RelatedRecords/CR2019_00267.PDF",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "trialinternational.org/wp-content/uploads/2019/12/Manuel-pratique-preuve-audiovisuelle.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "piac.asn.au/wp-content/uploads/2023/03/Investigating-Perpetrators_PIAC-HRC_2023.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www1.essex.ac.uk/hrc/documents/Introductory_Guide_to_Open_Source_Inteligence_and_Digitial%20Verification.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.eyewitness.global/documents/How-To-Info-Booklet.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "www.eyewitness.global/documents/What-happens-when-you-upload-footage.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "humanrights.berkeley.edu/sites/default/files/digital_lockers_report5.pdf",
-    "url": "https://www.cambridge.org/core/journals/leiden-journal-of-international-law/article/closing-cases-with-opensource-facilitating-the-use-of-usergenerated-opensource-evidence-in-international-criminal-investigations-through-the-creation-of-a-standing-investigative-mechanism/981CEFF9D5AF80B6FD0A75BE6A1A384C",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Вопросы и ответы: Использование расследований по открытым источникам в судебных процессах по правам человека (PDF)",
-    "url": "https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "published by the CIA, Sherman Kent recalled a 1951 intelligence estimate that called an attack on Yugoslavia that year a \"serious possibility\". Kent meant odds of about 65 to 35 in favour of an attack. The State Department officials reading it had taken it to mean much lower odds, and when Kent asked the colleagues who had agreed the wording, their answers ran from about 20 to 80 up to 80 to 20.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "There are both pros and cons to using open source information as evidence in litigation. A significant pro is its ability to complement more traditional testimonial, physical and documentary evidence. Incorporating such digital data allows for triangulation and corroboration of survivors’ testimonies.",
-    "url": "https://ehrac.org.uk/en_gb/blog/qa-using-open-source-investigations-in-human-rights-litigation/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
   ]
  },
  "figures": {},
  "checked": {
   "pass3": [
    {
-    "url": "https://note.com/solo_style/n/n985b3c636ab6",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/platypus2000jp/n/n908cf3d0301e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/dds_field_note/n/n820dbccacd9f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/dds_field_note/n/neccd096ac071",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/dds_field_note/n/n7e979f5f57d5",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/magic_vole6213/n/ned75084de255",
+    "url": "https://note.com/ayako_iuchi/n/n1d5d4ea4eb27",
     "status": "ok",
     "method": "http"
    },
@@ -1727,22 +1966,22 @@
     "method": "http"
    },
    {
-    "url": "https://osint.dev/articles/osint-is-not-just-searching",
+    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.loc.gov/item/2024740877/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://osr4rights.org/guide-to-osr/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.coe.int/en/web/kyiv/-/osint-and-electronic-evidence-legal-requirements-and-practical-application-in-criminal-proceedings-on-war-crimes-in-ukraine",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://ethosrisk.com/blog/osint-best-practices/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://blogs.icrc.org/law-and-policy/2023/12/05/deploying-osint-in-armed-conflict-settings-law-ethics-theory-of-harm/",
+    "url": "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
     "status": "ok",
     "method": "http"
    },
@@ -1772,7 +2011,7 @@
     "method": "http"
    },
    {
-    "url": "https://www.ibm.com/jp-ja/think/topics/osint",
+    "url": "https://globe.asahi.com/article/14757751",
     "status": "ok",
     "method": "http"
    },
@@ -1782,39 +2021,44 @@
     "method": "http"
    },
    {
-    "url": "https://globe.asahi.com/article/14757751",
+    "url": "https://www.osint.industries/case-studies",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://codebook.machinarecord.com/cyber-intelligence/44497/",
+    "url": "https://search.criminalip.io/ja/asset/report/211.40.26.148",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://digitalforensic.jp/wp-content/uploads/2021/05/gl8-20210520.pdf",
+    "url": "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.cyber.go.jp/pdf/policy/inquiry/taioujirei_beta.pdf",
     "status": "ok",
     "method": "pdf"
    },
    {
-    "url": "https://deepdive.or.jp/en/news/308/",
-    "status": "ok",
-    "method": "browser"
-   },
-   {
-    "url": "https://jicss.org/newsletter-june26/",
+    "url": "https://www.intrace.ai/ja/resources/guide/why-osint-can-feel-stuck-in-the-stone-ages",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "url": "https://osint.dev/osint",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "url": "https://osint.dev/articles/osint-is-not-just-searching",
     "status": "ok",
-    "method": "pdf"
+    "method": "http"
+   },
+   {
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "status": "ok",
+    "method": "http"
    },
    {
     "url": "https://osint.dev/articles",
@@ -1822,17 +2066,12 @@
     "method": "http"
    },
    {
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "url": "https://ethosrisk.com/blog/osint-best-practices/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://osint.dev/tools/singlefile/docs/evidence-capture-workflow",
+    "url": "https://authentic8.com/blog/osint-collaboration-challenges/",
     "status": "ok",
     "method": "http"
    }
@@ -1842,31 +2081,25 @@
   {
    "query": "OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento） site:note.com",
    "results": [
-    "https://note.com/solo_style/n/n985b3c636ab6",
-    "https://note.com/platypus2000jp/n/n908cf3d0301e",
-    "https://note.com/dds_field_note/n/n820dbccacd9f",
-    "https://note.com/dds_field_note/n/neccd096ac071",
-    "https://note.com/dds_field_note/n/n7e979f5f57d5",
-    "https://note.com/magic_vole6213/n/ned75084de255",
-    "https://note.com/nikinusu318/n/nf6a8daf345d3"
+    "https://note.com/ayako_iuchi/n/n1d5d4ea4eb27"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 1
   },
   {
    "query": "OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento） note",
    "results": [
     "https://www.ohchr.org/en/publications/policy-and-methodological-publications/berkeley-protocol-digital-open-source",
     "https://humanrights.berkeley.edu/projects/developing-the-berkeley-protocol-on-digital-open-source-investigations/",
-    "https://osint.dev/articles/osint-is-not-just-searching",
-    "https://www.coe.int/en/web/kyiv/-/osint-and-electronic-evidence-legal-requirements-and-practical-application-in-criminal-proceedings-on-war-crimes-in-ukraine",
+    "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "https://www.loc.gov/item/2024740877/",
+    "https://osr4rights.org/guide-to-osr/",
+    "https://www.leighday.co.uk/news/blog/2020-blogs/berkeley-protocol-on-digital-open-source-investigations/",
     "https://ethosrisk.com/blog/osint-best-practices/",
-    "https://blogs.icrc.org/law-and-policy/2023/12/05/deploying-osint-in-armed-conflict-settings-law-ethics-theory-of-harm/",
-    "https://journals.law.harvard.edu/hrj/2019/04/open-source-evidence-and-the-international-criminal-court/",
-    "https://opiniojuris.org/2025/04/28/institutionalization-a-way-forward-to-prove-the-role-of-open-source-intelligence-to-the-courts/",
-    "https://www.debunk.org/osint-investigation-techniques"
+    "https://osint.dev/articles",
+    "https://www.debunk.org/explained/what-is-osint"
    ],
    "engines": [
     "yahoo_jp"
@@ -1882,9 +2115,9 @@
     "https://product.sct.co.jp/blog/security/what-is-osint",
     "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
     "https://www.crowdstrike.com/ja-jp/cybersecurity-101/threat-intelligence/open-source-intelligence-osint/",
-    "https://www.ibm.com/jp-ja/think/topics/osint",
     "https://globe.asahi.com/article/14757751",
-    "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja"
+    "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja",
+    "https://cloud.google.com/learn/security/mandiant-academy-courses/ir2osint?hl=ja"
    ],
    "engines": [
     "yahoo_jp"
@@ -1896,13 +2129,13 @@
    "results": [
     "https://www.tisi.jp/special/security-diagnosis-column-019/",
     "https://globe.asahi.com/article/14757751",
-    "https://codebook.machinarecord.com/cyber-intelligence/44497/",
-    "https://digitalforensic.jp/wp-content/uploads/2021/05/gl8-20210520.pdf",
-    "https://deepdive.or.jp/en/news/308/",
-    "https://jicss.org/newsletter-june26/",
-    "https://blogs.jpcert.or.jp/ja/2018/02/jsac2018report2.html",
-    "https://oist.repo.nii.ac.jp/records/1643",
-    "https://orphe.io/publications"
+    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
+    "https://www.osint.industries/case-studies",
+    "https://www.criminalip.io/ja/asset/report/211.40.26.148",
+    "https://jp.linkedin.com/pulse/how-hackers-exploit-osint-find-vulnerabilities-sonny-sehgal-tu4te?tl=ja",
+    "https://www.cyber.go.jp/pdf/policy/inquiry/taioujirei_beta.pdf",
+    "https://www.intrace.ai/ja/resources/guide/why-osint-can-feel-stuck-in-the-stone-ages",
+    "https://www.proofpoint.com/sites/default/files/white-papers/IDC-CIO-Summit_ITM_case-study_Proofpoint_YukimiSohta_20230222a_dl.pdf"
    ],
    "engines": [
     "yahoo_jp"
@@ -1914,36 +2147,24 @@
    "results": [
     "https://www.ohchr.org/en/publications/policy-and-methodological-publications/berkeley-protocol-digital-open-source",
     "https://humanrights.berkeley.edu/projects/developing-the-berkeley-protocol-on-digital-open-source-investigations/",
-    "https://osint.dev/articles/osint-is-not-just-searching",
-    "https://authentic8.com/blog/osint-chain-of-custody-digital-evidence/",
+    "https://osint.dev/osint",
     "https://www.stoprapenow.org/wp-content/uploads/2023/11/OHCHR_BerkeleyProtocol-1.pdf",
+    "https://osint.dev/articles/osint-is-not-just-searching",
+    "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "https://osint.dev/articles",
-    "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
     "https://ethosrisk.com/blog/osint-best-practices/",
-    "https://lieber.westpoint.edu/strengthening-atrocity-cases-digital-open-source-investigations/",
-    "https://osint.dev/tools/singlefile/docs/evidence-capture-workflow"
+    "https://authentic8.com/blog/osint-collaboration-challenges/"
    ],
    "engines": [
-    "ddgs:bing",
     "yahoo_jp"
    ],
-   "n_hits": 15
+   "n_hits": 9
   },
   {
    "query": "site:note.com OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento）",
-   "results": [
-    "https://note.com/platypus2000jp/n/n908cf3d0301e",
-    "https://note.com/dds_field_note/n/n820dbccacd9f",
-    "https://note.com/dds_field_note/n/n7e979f5f57d5",
-    "https://note.com/dds_field_note/n/neccd096ac071",
-    "https://note.com/nikinusu318/n/nf6a8daf345d3",
-    "https://note.com/chan0419/n/n78bfff16ae26",
-    "https://note.com/magic_vole6213/n/ned75084de255"
-   ],
-   "engines": [
-    "ddgs:google"
-   ],
-   "n_hits": 7
+   "results": [],
+   "engines": [],
+   "n_hits": 0
   },
   {
    "query": "site:x.com OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento）",
@@ -1954,38 +2175,39 @@
   {
    "query": "site:linkedin.com OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento）",
    "results": [
-    "https://jp.linkedin.com/pulse/learning-osint-through-real-world-case-study-bridget-ngugi-salwf?tl=ja",
-    "https://jp.linkedin.com/pulse/osint-gone-wrong-strava-aircraft-carrier-leak-james-grew-3ly5e?tl=ja",
-    "https://www.linkedin.com/posts/tomoko-tanizaki_hack-fes-2026でのワークショップmythos世代のネットワークosint-activity-7485312493448364033-itHP",
-    "https://jp.linkedin.com/pulse/osint-unlocked-building-transparent-defensible-toby-langston-a2yde?tl=ja",
-    "https://jp.linkedin.com/pulse/from-surface-secrets-osint-first-strike-modern-panchal-osint-ctia-xju9f?tl=ja",
-    "https://jp.linkedin.com/pulse/foundational-flaw-open-source-intelligence-osint-dr-jerry-a-smith?tl=ja",
-    "https://www.linkedin.com/feed/update/urn:li:activity:7510850937654112256/"
+    "https://www.linkedin.com/posts/human-rights-center-uc-berkeley_osint-digitalinvestigations-berkeleyprotocol-activity-7525605219120873472-UfUH",
+    "https://www.linkedin.com/posts/human-rights-center-uc-berkeley_osint-digitalinvestigations-berkeleyprotocol-activity-7529234672791392256-0GAF",
+    "https://www.linkedin.com/posts/international-center-for-transitional-justice_it-is-a-fact-that-digital-open-source-activity-7440093800787562496-491q",
+    "https://www.linkedin.com/top-content/corporate-social-responsibility/navigating-cybersecurity-challenges/osint-challenges-for-digital-forensics/",
+    "https://www.linkedin.com/top-content/technology/cybersecurity-research-frameworks/passive-osint-methods-for-forensic-research/",
+    "https://www.linkedin.com/posts/noemi-eckhoff_free-osint-resource-pdf-link-below-activity-7324490263962247168-2YHJ",
+    "https://www.linkedin.com/posts/alozano-cibergy_e062-osint-facebook-activity-7256690293897396224-VeQq",
+    "https://www.linkedin.com/top-content/technology/ethical-hacking-techniques/how-to-conduct-practical-osint-investigations/",
+    "https://www.linkedin.com/posts/wilfridus-handaya-46717153_going-undercover-5-solid-opsec-moves-every-activity-7319423832904122368-IJ9H",
+    "https://www.linkedin.com/posts/richardhoskins_osint-opensourceintelligence-investigations-activity-7501934699737587712-RmZU"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 10
   },
   {
    "query": "site:facebook.com OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento）",
    "results": [
-    "https://www.facebook.com/qiita/posts/100lgtm-普段の調査で利用するosintまとめ-by-_roku_/2926902907345529/",
-    "https://www.facebook.com/nihonmatsu/posts/確かにosintは技術よりも倫理が大切だと思います脅威インテリジェンスは攻撃者の文化的背景組織構造経済政治的要因を元に攻撃者の意図を読み解きプライバシーに踏み込/24188431947432357/",
-    "https://www.facebook.com/reel/1025187558774077/",
-    "https://www.facebook.com/InteropTokyo/photos/-注目講演security-days-東京日本ハッカー協会-杉浦代表理事がosint-でランサムグループの実態を可視化リークサイト交渉痕跡暗号資産の動きから-組/1532652158197756/",
-    "https://www.facebook.com/Securitydays13/photos/-注目講演security-days-東京日本ハッカー協会-杉浦代表理事がosint-でランサムグループの実態を可視化リークサイト交渉痕跡暗号資産の動きから-組/122176936220783877/",
-    "https://www.facebook.com/oiri.kitchen/videos/裏スキをスキなおす広がりすぎた裏押しもかまぼこ砥石を使えば狭めれますかまぼこ型に削った砥石でひたすら本当は径の変わらないサンドペーパーでやるのが良さそう/1581104570477196/",
-    "https://www.facebook.com/nihonmatsu/videos/こんばんはいかがお過ごしでしょうか-今宵のサイバーセキュリティーについて気になること-をお伝えしますosintを利用した標的型メール攻撃手法に関する基礎検討ht/1727596821079421/"
+    "https://www.facebook.com/cyberdubey/posts/osint-basics-first-level-investigation-mobiarmour-atharva-hackcrimesonlineamazon/1488983573250941/",
+    "https://www.facebook.com/groups/1401692143762454/posts/2022603405004655/",
+    "https://www.facebook.com/synovaink/videos/google-is-not-an-investigation-facebook-snooping-is-not-an-investigation-a-searc/1574828793995014/",
+    "https://www.facebook.com/osintleak/"
    ],
    "engines": [
-    "ddgs:google"
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 4
   },
   {
    "query": "OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento） note 社長",
    "results": [
+    "https://techpolicy.press/mayu-tobin-miyaji",
     "https://www.tisi.jp/special/security-diagnosis-column-019/",
     "https://globe.asahi.com/article/14757751",
     "https://note.com/everprogress/n/nde8351a93d60",
@@ -1993,8 +2215,7 @@
     "https://codebook.machinarecord.com/cyber-intelligence/44497/",
     "https://note.com/terueda/n/n5707498651c3",
     "https://www.sbbit.jp/article/sp/70874",
-    "https://guardianproject.info/ja/press/",
-    "https://www.youtube.com/watch?v=ri2EUdvo9ck"
+    "https://guardianproject.info/ja/press/"
    ],
    "engines": [
     "yahoo_jp"
@@ -2004,15 +2225,15 @@
   {
    "query": "OSINT の証拠保全の失敗の型と登記での裏取り（osint.dev・Berkeley Protocol・Memento） X 投稿",
    "results": [
-    "https://ethosrisk.com/blog/osint-best-practices/",
-    "https://www.youtube.com/watch?v=lr-4eNnBKNA",
-    "https://globe.asahi.com/article/14757751",
-    "https://osint.jp/",
-    "https://codebook.machinarecord.com/cyber-intelligence/osint/15117/",
-    "https://x.com/osintjapan",
-    "https://hwdream.com/about_osint/",
-    "https://qiita.com/securitytimes/items/5c380709711cfedae0bc",
-    "https://ja.exploratory.io/note/6412637879363595/5147932562192300/note_content/note.html"
+    "https://x.com/osintnewsletter",
+    "https://www.criminalip.io/ja/asset/report/211.40.26.148",
+    "https://www.reddit.com/r/Military/comments/1918d0a/please_be_aware_several_of_these_twitter_osint/?tl=ja",
+    "https://www.youtube.com/watch?v=n3FxJkEzAP0",
+    "https://news.google.com/read/CBMiVEFVX3lxTE0zdWw4cF9PVFF0Z3RzOXVVM0RnLVlTY21xdlNGWW9EalJvb2FGWU1NUy1yTkpOV2tmSDRxR08xYUxlRmllTFVyblo5bGtleEZPcUxuUg?hl=ja&gl=JP&ceid=JP%3Aja",
+    "https://www.businessinsider.jp/15055520/sp_bi_inread_fix",
+    "https://www.cc.uec.ac.jp/blogs/news/",
+    "https://www.youtube.com/watch?v=p4TBPKpanf8",
+    "https://diamond.jp/articles/-/404131"
    ],
    "engines": [
     "yahoo_jp"
@@ -2022,319 +2243,293 @@
   {
    "query": "osint.dev evidence capture workflow mistakes Berkeley Protocol registry corroboration site:linkedin.com",
    "results": [
-    "https://nl.linkedin.com/in/david-hasman-b82916139",
     "https://www.linkedin.com/in/vtnguye",
     "https://www.linkedin.com/in/ruchir-joshi-94b478230",
     "https://www.linkedin.com/in/wellsgr",
     "https://www.linkedin.com/in/himanshunimonkar",
-    "https://www.linkedin.com/posts/activity-7513484300533673985-Gm0j",
-    "https://www.linkedin.com/posts/human-rights-center-uc-berkeley_osint-digitalinvestigations-berkeleyprotocol-activity-7529234672791392256-0GAF",
-    "https://es.linkedin.com/posts/aníbal-argüello_berkeley-protocol-on-digital-open-source-activity-7508233504204156929-eXf7",
-    "https://pe.linkedin.com/posts/tareqomairi_berkeleyprotocol-humanrights-digitalforensics-activity-7217883024992940033-r0ZA",
-    "https://es.linkedin.com/posts/consultora-panorámica_berkeley-protocol-on-digital-open-source-activity-7508232337587978240-SZDe"
+    "https://nl.linkedin.com/in/david-hasman-b82916139"
    ],
    "engines": [
-    "ddgs:google",
     "yahoo_jp"
    ],
-   "n_hits": 12
+   "n_hits": 5
   }
  ],
  "missing": {},
  "new_this_run": {
   "手順・やり方": [
    {
-    "quote": "How to run an OSINT investigation — Sixtyfour",
+    "quote": "is the first book of its kind to teach the methods and best-practice of open source research for human rights investigation, documentation, and accountability.",
+    "url": "https://osr4rights.org/guide-to-osr/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "How to detect vendor fraud, from ghost vendors to kickbacks",
     "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "How to run an OSINT investigation with Sixtyfour",
+    "quote": "Much vendor fraud runs through a company's own supplier list: a fake vendor set up from inside, a real one that overbills, a kickback or an undisclosed interest. The tests that surface each one, how to research who is behind a vendor, and how to keep the review quiet and the evidence intact.",
     "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "That last pivot is the lead. The rest of the method is about how much weight it can bear.",
+    "quote": "A reverse lookup API takes an email address or phone number and returns the person it points to. The two kinds a developer meets, and how to build reverse lookups on Sixtyfour's research API: the current route, what a match and no match look like, batches, errors, and how to confirm a match before anyone acts on it.",
     "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "sets out how to weigh a shared value by the number of accounts that have it.",
+    "quote": "How to tell if a website is legit",
     "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "What are the steps of an OSINT investigation?",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "OSINT: Open Source Intelligence — Definition, Methods, Sources & Tools | OSINT.dev",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Deciding whether separate records belong to the same person is an old statistical problem. How the method works, what each identifier is evidence of, the two errors that matter, and how to write a match down so someone else can check it.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "This requirement-driven view is consistent with the current U.S. Intelligence Community definition, which describes OSINT as intelligence derived exclusively from publicly or commercially available information that addresses specific intelligence priorities, requirements or gaps. It also aligns with professional investigation frameworks that distinguish collection from verification and analysis.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "How to find out who owns a website",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "OSINT can draw from many source families. The source is only one part of the assessment: access method, provenance, reliability, context and intended use matter too.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Most registration records now hide the owner. The pivots that still work, what each one is evidence of, and how to tell today's operator from a domain's earlier owners.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "A tool is useful when it serves a defined step in the workflow. OSINT.dev classifies tools through the same live taxonomy used across the platform.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "How to investigate a phone number",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "The same open-source methodology appears across security, journalism, research, due diligence and investigations; the requirement and evidentiary standard change by context.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Reports often arrive with nothing but a phone number. What it can prove, how to date it, and why today's holder may not be the one you want.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "Systematically collect and analyze public evidence while documenting methods, limitations and source provenance.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "How to investigate an email address",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "The fact that information can be reached on the open web does not remove privacy obligations, contractual restrictions, data-protection rules, evidentiary duties or risks to people involved. The applicable standard depends on the collection method, purpose, jurisdiction and context.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "How to find out what companies someone owns",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "A source being technically reachable does not automatically authorize every collection method or downstream use.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "No single register lists every company a person owns, and many registries cannot be searched by a person's name at all. Where a person's companies show up on the record, how to tell two people with the same name apart, and why a name on a company's record is not always its owner.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "Learn OSINT through methods, not tool lists.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "OSINT API: how to build open-source research into your tools",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "Tool lists are useful, but training people around interfaces creates dependency. Durable OSINT education should teach questions, signal meaning, source criticism, limitations, evidence states and judgment — with tools inside the method.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "An OSINT API takes an identifier and returns what open sources say about it, with the source. The kinds a developer meets, and how we run OSINT lookups on Sixtyfour's research API: which endpoint fits which job, keys and credits, batches, webhooks, rate limits and how to store what comes back.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "A practical argument for staying narrow and passive as long as possible in public web research, before broader or more interaction-heavy methods start adding noise.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Professional OSINT methodologies therefore focus on much more than finding information. The Berkeley Protocol, developed by the UC Berkeley Human Rights Center in partnership with the UN Office of the High Commissioner for Human Rights, sets out professional standards around the identification, collection, preservation, verification, analysis and presentation of digital open-source information.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "quote": "Definitions and methodology on this page are grounded first in institutional and professional sources. Vendor explainers are not used as the primary authority for the core definition.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "A simple starting framework",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "quote": "Primary · professional methodology",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "The problem starts when the investigation becomes a sequence of tools rather than a sequence of questions. An investigator finds one tool, gets a result, moves to another tool, gets another result, then moves to another platform without a clear framework for determining what information is actually relevant.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "quote": "A practical framework for the professional, legal and ethical collection, preservation, verification and analysis of digital open-source information.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "What verification steps were performed",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "quote": "Practitioner · methodology",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "The exact requirements depend on the organisation and purpose of the investigation, but investigators should generally maintain a research trail showing relevant sources, access information, search methodology, preservation steps, verification work and the basis for important conclusions.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "quote": "Preserving OSINT as Court Evidence in India: How to Capture, Document and Certify Online Material - Innefu Labs",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "実例": [
-   {
-    "quote": "Sixtyfour, our research agent, runs the pivots from the identifiers you hold and returns every finding with its source. This guide follows one invented case from the first question to the write-up. Our guides to",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "before the searching starts, setting out the objectives, priorities, strategy and a timeline. In this case the scope covers both shops' identifiers. The buyers who complained, the operator's family and anything that would need contact with the seller are out. The time box is one afternoon.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "Preserving OSINT as Court Evidence in India: How to Capture, Document and Certify Online Material",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "fenwray.optics@example.com",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "This was reported under the old Section 65B framework, and the report does not mention Section 63 of the BSA. Even so, the practical lesson carries over: a screenshot, by itself, is a weak foundation.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "fenwrayoptics.example",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "The person who captured the material may be asked how, with what and when. A clear log and a repeatable method make that straightforward.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "In the case, four pivots matter.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "A printout of a screenshot is a further step removed from the original",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "quillaperture@example.net",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "A named capturer, a log and a repeatable method",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Sixtyfour runs pivots like these from each identifier you give it and returns each result with the page it came from. In this case it would find the March 2024 ad from the phone number.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "A trained person using an authorised, secured and logged setup, who is able to explain the method later. Departmental procedures decide the details.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "Dated, the case becomes a sequence: the ad in March 2024, quillaperture's listings from January to May 2026, the ban in May, the domain registered in August, the first Fenwray listing in September. The phone number appears under no other name anywhere in that period. That does not prove it never changed hands, and the report will say so.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "This is not straightforward, because the platform’s server is not in the investigator’s control. Many teams certify their own capture process and seek platform records for key items through lawful process. Legal advice is recommended on how to approach this in a particular case.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The case's findings, written that way:",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Use a fixed set of likelihood words, say what range each one means, and give the evidence and assumptions behind every judgement. The US intelligence community's analytic standards, for example, tie \"likely\" to 55 to 80 percent and \"very likely\" to 80 to 95 percent, and keep statements of likelihood separate from statements of confidence.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "See how Sixtyfour researches a case from a single identifier, with a source behind every finding.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, instead of asking:",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, if an image is claimed to show an incident in Delhi in October 2026, the investigator should not stop after determining that the image itself is genuine. The next questions are whether the location is actually Delhi, whether the image relates to the stated incident and whether its timing is consistent with the claim.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "For example, if an AI system suggests that two accounts are connected, the investigator should go back to the underlying sources and independently assess the evidence. Then independently inspect the underlying sources.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "A professional assessment does not become weaker because it acknowledges uncertainty. In many cases, clearly stating what cannot yet be established makes the overall assessment more credible.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "2026 study of confirmation bias in police investigations",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "cites an earlier experiment in which participants told explicitly to try to falsify their first hypothesis showed less confirmation bias, while participants who only generated alternative hypotheses did not.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "13 Common OSINT Mistakes Investigators Should Avoid",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Common OSINT Mistakes That Waste Investigators’ Time",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The biggest OSINT mistakes usually happen when investigators",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "These mistakes can turn a potentially useful investigation into hours of searching with very little reliable intelligence at the end.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "The bigger problem behind many OSINT mistakes: confirmation bias",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "Several of the mistakes above have the same underlying problem. An investigator starts with an assumption, finds information that supports it and gradually stops asking whether another explanation is possible. Good OSINT requires the opposite mindset. Investigators should distinguish between:",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "1. What is the biggest mistake investigators make in OSINT?",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "One of the biggest mistakes is treating information discovered online as established fact before verifying its source, context, time, location and relevance. A disciplined investigation starts with a defined intelligence question and works systematically toward a supported finding.",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "一次情報の探し方": [
    {
-    "quote": "Innsight is designed around this broader OSINT workflow. Its product documentation describes collection and analysis across surface, deep and dark web sources, social media and news sources, along with capabilities including link analysis, alerts, trends, sentiment, timelines, translation and individual or organisation profiling. 7. Innsight 7. Innsight",
-    "url": "https://innefu.com/common-osint-mistakes-that-waste-investigators-time/",
+    "quote": "The defining characteristic is not simply that the source is open. A public webpage, company filing, image, DNS record or social post is still information until it is evaluated in relation to a question. OSINT begins to emerge when the investigator establishes provenance, checks reliability, connects evidence, tests explanations and communicates what the evidence means.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Company registries, court records, filings, procurement data, public notices and other official records.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Research corporate ownership, public filings, counterparties, sanctions exposure and material public records.",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Primary sources and reference standards",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Plan the hash and the signers before filing, not after",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ],
-  "突き合わせ・推定": [
+  "失敗・落とし穴": [
    {
-    "quote": "published by the CIA, Sherman Kent recalled a 1951 intelligence estimate that called an attack on Yugoslavia that year a \"serious possibility\". Kent meant odds of about 65 to 35 in favour of an attack. The State Department officials reading it had taken it to mean much lower odds, and when Kent asked the colleagues who had agreed the wording, their answers ran from about 20 to 80 up to 80 to 20.",
-    "url": "https://www.sixtyfour.ai/blog/how-to-run-an-osint-investigation",
+    "quote": "The investigator checks relevance, origin, quality and potential bias.",
+    "url": "https://osint.dev/osint",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "実例": [
+   {
+    "quote": "What publicly observable infrastructure is associated with example.com, and which findings can be corroborated independently?",
+    "url": "https://osint.dev/osint",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Collect what is relevant to the case, and no more",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Page source or an archive of the page (for example a web archive file)",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Prioritise what is relevant to the case and at risk of disappearing. The Berkeley Protocol pairs preservation with data minimisation: collect what is relevant, and avoid over-collection without under-collecting.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Use a dedicated, secured and logged device or environment, set up before work begins. Keep it separate from personal accounts and from the systems where case files are stored.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Record the case reference, what was captured, the URL, date and time, the person who captured it, the tool, the hash and where the file is stored. A one-page log completed at the time of capture is far better than a reconstruction later. A template is below.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "FIR or internal case number",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Collect what is relevant to the case",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "Organisations also preserve online material for brand impersonation, fraud, defamation and intellectual property matters, and may later hand it to an agency or produce it in court. A written procedure for capture, hashing, storage and certification, agreed with the legal team, and a decision in advance on who signs Part A, saves time when a case arises.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "This is not straightforward, because the platform’s server is not in the investigator’s control. Many teams certify their own capture process and seek platform records for key items through lawful process. Legal advice is recommended on how to approach this in a particular case.",
+    "url": "https://innefu.com/preserving-osint-as-court-evidence-india/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 14,
+ "runs": 15,
  "first_researched_at": "2026-11-06T15:02:21.264875+00:00"
 }

@@ -168,6 +168,7 @@
 ## エッジAIチップ（edge AI chip）
 - 文脈：1 AI・半導体 ②中核半導体
 - 痛み・損（深さの印）：
+  - 「マッキンゼーはまた、新設されるファウンドリ（半導体製造工場）に必要な労働力、生産能力の立ち上げ、既存および新規労働力の離職率といった要因もモデルに組み込み、2024年から2029年までの総労働力需要は約16.4万人分（フルタイム換算）と試算している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
   - 「サムスン電子、4nm受託生産のキャパシティ枯渇 AI受注残が50兆ウォン超に — BigGo ファイナンス」（https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799）
   - 「サムスン電子、4nm受託生産のキャパシティ枯渇 AI受注残が50兆ウォン超に」（https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799）
   - 「現在の受注残高は約50兆ウォン（約5兆2,700億円）に達し、今年第4四半期には黒字化が見込まれている」（https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799）
@@ -182,24 +183,25 @@
   - 「大手全社の減産にもかかわらず、半導体メモリーの在庫解消に時間がかかっている旨」（https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html）
   - 「◇Chip Industry Sees Labor Shortages Threatening US Expansion Plan―US chip growth at risk from 67K too few skilled workers (7月25日付け BNN Bloomberg (Canada))」（https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html）
   - 「◇Chip Industry Sees Labor Shortages Threatening US Expansion Plan―Based on graduation rates, many jobs could be hard to fill―Biden administration is trying to foster domestic chipmaking (7月25日付け Bloomberg)」（https://www.semiconportal.com/archive/blog/insiders/nagami/230731-pickup739.html）
-  - 「【化学15社】倒産危険度ランキング2027最新版！13位DIC、前回5位のUBEは何位に？」（https://amiko.consulting/%E5%8D%8A%E5%B0%8E%E4%BD%93%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9-20261104/）
 - 顧客（金を払う側）：
-  - 「中古ブランド品の査定から販売まで一気通貫──ペンギントレード、約25億円調達で海外展開を加速」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「ロボットタクシーの実用化を目指す──ムービーズ、3.8億円調達で米国進出も視野」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「Broadcomが公表したカスタムAIチップの顧客は、Google、Meta、OpenAI、Anthropic、Appleなど6社規模に広がった」（https://note.com/trex_ai/n/n205759772a77）
-  - 「Appleは2026年に新たに開示された顧客だ」（https://note.com/trex_ai/n/n205759772a77）
-  - 「Anthropicは2025年12月に100億ドル（約1.5兆円）規模のカスタムチップを発注しており、BroadcomはGoogleと2031年まで続く長期のTPU供給契約も結んでいる（2026年4月）」（https://note.com/trex_ai/n/n205759772a77）
-  - 「興味深いのは、設計が2社に偏っているのに、顧客側はむしろ「2社の併存」を望んでいる点だ」（https://note.com/trex_ai/n/n205759772a77）
-  - 「NVIDIA一択を疑わずに引いた中期の調達計画ほど、見直しの圧力にさらされやすい」（https://note.com/trex_ai/n/n205759772a77）
-  - 「情シスのIT商材の選定・調達をAIで支援──Entaar、約14億円調達で新たなプラットフォーム構築へ」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「「刺さないニードル」で美容から医療へ──bionto、8000万円調達」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「本調査レポートでは、エッジAIチップの市場、技術、有力企業について解説します」（https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148）
-  - 「Car Manufacturers with Human-Machine Interaction Functions using AI」（https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148）
-  - 「Who are IDTechEx's customers?」（https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148）
-  - 「IDTechEx has served over 35,000 customers globally. These range from large corporations to ambitious start-ups, and from Governments to research centers. Our customers use our work to make informed decisions and save time and resources.」（https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148）
-  - 「IDTechEx was established in 1999, and is headquartered in Cambridge, UK. Since then, the company has significantly expanded and operates globally, having served customers in over 80 countries. Subsidiary companies are based in the USA, Germany and Japan.」（https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148）
-  - 「When paying successfully by credit card, reports can be accessed immediately. For new customers, when paying by bank transfer, reports will usually be released when the payment is received. Report access will be notified by email.」（https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148）
+  - 「キオクシアが3位に返り咲き NANDメーカー世界ランキング」（https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html）
+  - 「AI半導体の需要と供給課題：企業が取るべき3つの戦略 | IBM」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「製造業のクラウド活用と統合を検討する経営層向けに、製造オペレーション部門とIT部門がテクノロジー優先課題を推進しやすい企業の特徴を解説」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「全米で高スキル労働者の不足が深刻化しており、米国各地で計画されている新規半導体工場の建設を遅延させ、将来のチップ生産を制限する可能性がある」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「智通財経APPが入手した情報によると、新たに発表された調査報告書は、全米で拡大する高スキル半導体労働者の不足が、米国各地で計画されている数十億から数百億ドル規模の大型半導体製造工場（ファブ）の建設プロセス、およびトランプ政権が念願とする「半導体などの高度製造分野の米国回帰」の実現プロセスを大幅に遅らせる脅威となっており、AIチップを含む将来の米国国内における半導体製造・テスト・パッケージング（封測）の生産能力を制限しかねないと指摘しています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「火曜日の米国株式市場終値時点で、「世界の半導体株の風向計」と称されるフィラデルフィア半導体指数は4.9%下落し、インテル、AMD、マイクロン・テクノロジー、マーベル・テクノロジーなどの高ベータAI半導体サプライチェーンのリーダー企業が下落を主導しました」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「つまり、AIコンピューティングインフラの需要が持続的に堅調であり、政府の現金または株式性質の補助金が適切に供給され、タイワン・セミコンダクター、マイクロン・テクノロジー、サムスン電子、インテルなどの半導体大手の投資計画が非常に壮大であっても、米国国内の半導体工場（ファブ）の復興は「半導体人材の供給能力」というボトルネックによって阻まれる可能性があるということです」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「米国半導体産業復興の足かせは人材ボトルネック：2030年までに高スキル労働者が15万7,000人不足する可能性、半導体工場（ファブ）建設に重大な遅延リスク」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「この研究報告書は、人材不足により、タイワン・セミコンダクターのアリゾナ州における最大12基の半導体製造・チップパッケージング大型製造施設への2,650億ドル規模の壮大な投資計画が停滞する可能性があるほか、米国メモリーチップのリーダーであるマイクロン・テクノロジーのニューヨーク州におけるメモリーチップ生産のための1,000億ドル規模の生産能力拡張ビジョン、およびサムスン電子のテキサス州におけるロジックチップ製造・パッケージング・テスト工場にも影響を与える可能性があると述べています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「マッキンゼーはまた、新設されるファウンドリ（半導体製造工場）に必要な労働力、生産能力の立ち上げ、既存および新規労働力の離職率といった要因もモデルに組み込み、2024年から2029年までの総労働力需要は約16.4万人分（フルタイム換算）と試算している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「半導体業界に焦点を当てるウォールストリートのアナリストたちの見方によれば、労働力の課題は、マイクロン・テクノロジー、タイワン・セミコンダクター、サムスン電子などの大手半導体メーカーが米国内での製造拠点拡大を図り、数十年前にアジアへと移転した生産能力の潮流を逆転させようとする際の、最新かつ重大な障害となっている」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「一方、半導体業界で労働者不足が予想される中、前例のない世界的な人工知能（AI）ブーム、および世界各国の企業がこれに争って投資計画を立てている状況は、テクノロジー業界を含む労働市場の他の主要分野における大規模な人員削減の一因とも見なされている」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「報告書は、迅速な対応がなされない場合、米国内の半導体業界における労働力不足は、企業による数十億ドルから数百億ドル規模の大規模な投資計画を損なうだけでなく、2022年「CHIPS（チップス）・アンド・サイエンス法」に基づき国内半導体生産能力拡大を促進することを目的とした連邦政府の助成金の効果も弱める可能性があると指摘している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「「CHIPS法」の助成を受けた大規模プロジェクトは、新工場で働く技術者の数を増やすのに役立つが、これらの取り組みは、製造およびハードウェア関連の上級エンジニアの需要という問題にはほとんど対応していない」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「半導体企業を対象としたこの調査報告書によると、現在、雇用主の約4分の3がエンジニアの採用に重大な困難を感じていると報告している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
 - 顧客の顧客（発注元が求めること）：
+  - 「中長期的には、米国国内製造の建設コストと立ち上げリスクを押し上げ、投資家により高いレベルのリスクプレミアムを要求させることになる」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「また、PUFによる機体認証やモデル改ざんの検知、ハートビートと確信度の出力といった安全設計も特長だ」（https://smart-mobility.jp/_ct/17879954）
   - 「具体的には、原材料とサプライヤーに関する情報、エッジAI推論チップの製造コスト構造の詳細分析、製造プロセスの分析、およびエッジAI推論チップの産業チェーン構造が説明されています」（https://www.atpress.ne.jp/news/7287213）
   - 「Founded in 1991, Unigen is a global OEM leader delivering memory, storage, AI, and EMS solutions with advanced manufacturing across the U.S. and Asia.」（https://www.edgecortix.com/en/partners）
   - 「信システムの開発・製造基盤強化及びデジタル社会と脱炭素化の両立の実」（https://www.meti.go.jp/shingikai/sankoshin/shomu_ryutsu/next_generation_semiconductor/pdf/008_04_00.pdf）
@@ -213,25 +215,24 @@
   - 「Axelera AI、Skydio、Prophesee、Boston Dynamicsなどの新興サプライヤーは、特化型アクセラレーター、自律性、ビジョンセンシング、フィジカルAIプラットフォームの分野におけるイノベーションに貢献している」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
   - 「ISO 9001:2015認証取得企業」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
   - 「地熱熱供給ネットワーク市場、2035年に160億米ドルへ拡大予測｜脱炭素化と地域熱エネルギーの高度利用が牽引、年平均成長率18.3％」（https://newscast.jp/smart/news/4932143）
-  - 「日本と欧州は産業オートメーション、自動車電子、マシンビジョン、高信頼性組み込みシステムで重要な市場であり、台湾および東南アジアは半導体・ODM/OEM供給網の重要拠点である」（https://www.dreamnews.jp/press/0000362391）
-  - 「主要な参入障壁はAI演算効率、ソフトウェアツールチェーン、モデル互換性、メモリアーキテクチャ、電力・熱設計、機能安全、サイバーセキュリティ、顧客認証、長期供給能力である」（https://www.dreamnews.jp/press/0000362391）
 - 顧客の競合（奪いに来る側）：
-  - 「ロボットタクシーの実用化を目指す──ムービーズ、3.8億円調達で米国進出も視野」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「売上高ベースでは、2025年に世界トップ2社が市場シェアの約%を占めました」（https://newscast.jp/news/7287213）
-  - 「本インサイトレポートは、世界のエッジAI推論チップ市場の全体像を包括的に分析し、製品セグメンテーション、企業動向、売上高、市場シェア、最新動向、M&A活動に関連する主要なトレンドを明らかにします」（https://newscast.jp/news/7287213）
-  - 「本レポートでは、製品タイプ、用途、主要メーカー、および主要地域・国別に、エッジAI推論チップ市場の包括的な概要、市場シェア、成長機会を提示しています」（https://newscast.jp/news/7287213）
-  - 「さらに、NPU中心型、GPUベース、DSPベース、その他といったタイプ別、<1W、1-10W、10-50W、>50Wといった消費電力エンベロープ別、家電、車載電子機器、産業オートメーション、通信・データセンター、医療機器、その他といったアプリケーション別のセグメント分析が詳細に示されており、それぞれのセグメントにおける2021年から2026年までの世界販売市場シェア、収益と市場シェア、および販売価格が網羅的に分析されています」（https://newscast.jp/news/7287213）
-  - 「具体的には、2021年から2026年までの企業別の年間販売量と販売市場シェア、年間収益と収益市場シェア、企業別の販売価格が提供されています」（https://newscast.jp/news/7287213）
-  - 「さらに、中国、日本、韓国、東南アジア、インド、オーストラリア、中国台湾といった主要国/地域ごとの市場状況が個別に扱われています」（https://newscast.jp/news/7287213）
-  - 「韓国の業界関係者は、「昨年のテスラのAIチップ受注を皮切りに、サムスンファウンドリが受注するAIサーバー向け半導体の受注は急成長段階に入った」（https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799）
-  - 「一方、米国のAI大手Anthropicも、サムスンの2nmプロセスを用いたカスタムAIチップの開発を評価している」（https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799）
-  - 「6月24日には、競合のOpenAIがブロードコムと共同で、初のカスタムAI推論チップ「Jalapeño」を発表した」（https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799）
-  - 「エッジAIハードウェア市場 サイズとシェア 2026-2035」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
-  - 「Appleは2025年に16.5%を超える市場シェアを獲得し、首位に立った」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
-  - 「EU AI法、インドのデジタル個人データ保護法、BFSIおよび医療分野の業種別規制など、データの保管場所に関する規制枠組みにより、規制対象環境の機密性の高い業務では、クラウド経由のAI推論がますます認められなくなっている」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
-  - 「米国商務省産業安全保障局（BIS）の規則が2025年5月に発効」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
-  - 「インド、サウジアラビア、アラブ首長国連邦、シンガポールを含む約120カ国で、先進AIチップの輸入に年間の国別上限が設けられる」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
+  - 「「ISSCC 2027」採択論文の45％が中国に Huaweiから注目論文も」（https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html）
+  - 「15万7000人規模の人材不足が、米国半導体産業の国内回帰を阻む深刻な制約要因となっている」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「全米で高スキル労働者の不足が深刻化しており、米国各地で計画されている新規半導体工場の建設を遅延させ、将来のチップ生産を制限する可能性がある」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「智通財経APPが入手した情報によると、新たに発表された調査報告書は、全米で拡大する高スキル半導体労働者の不足が、米国各地で計画されている数十億から数百億ドル規模の大型半導体製造工場（ファブ）の建設プロセス、およびトランプ政権が念願とする「半導体などの高度製造分野の米国回帰」の実現プロセスを大幅に遅らせる脅威となっており、AIチップを含む将来の米国国内における半導体製造・テスト・パッケージング（封測）の生産能力を制限しかねないと指摘しています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「サムスン電子の株価は6.9%下落、SKハイニックスは6%下落、韓国総合株価指数（KOSPI）は4.9%下落で終了し、この下落圧力は米国市場にも波及しました」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「火曜日の米国株式市場終値時点で、「世界の半導体株の風向計」と称されるフィラデルフィア半導体指数は4.9%下落し、インテル、AMD、マイクロン・テクノロジー、マーベル・テクノロジーなどの高ベータAI半導体サプライチェーンのリーダー企業が下落を主導しました」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「米国の半導体労働者不足に関する報告書は、今回のAI半導体関連人気株の大幅な調整局面に、より深い「供給側の説明」ロジックを補足するものです」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「つまり、AIコンピューティングインフラの需要が持続的に堅調であり、政府の現金または株式性質の補助金が適切に供給され、タイワン・セミコンダクター、マイクロン・テクノロジー、サムスン電子、インテルなどの半導体大手の投資計画が非常に壮大であっても、米国国内の半導体工場（ファブ）の復興は「半導体人材の供給能力」というボトルネックによって阻まれる可能性があるということです」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「NNMEはマッキンゼーの調査を引用し、2030年までに米国の半導体労働力不足は12万7,000人から15万7,000人に達する可能性があるとしています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「マッキンゼーはまた、米国の半導体関連投資は2032年までに2,500億ドルを超え、16万を超える新たなエンジニアリングおよび技術サポート職の需要を生み出すと指摘しています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「国際半導体産業協会（SIA）が以前に発表した分析報告書も、2030年までに米国の半導体業界の雇用は約34万5,000人から約46万人に増加すると試算していますが、新規創出される職種のうち約6万7,000件は、現在の米国大学教育の卒業率不足により埋められない可能性があるとしています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「上記のNNMEは、米国科学財団（NSF）と商務省（DOC）が「CHIPS＆サイエンス法」に基づいて共同で資金提供して設立した半導体人材育成組織であり、地域連合の調整、標準化されたカリキュラムの提供、教員研修などを通じて、基礎スキルから高度な研究開発までをカバーする全階層の半導体人材育成を目的としています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「米国半導体産業復興の足かせは人材ボトルネック：2030年までに高スキル労働者が15万7,000人不足する可能性、半導体工場（ファブ）建設に重大な遅延リスク」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「マッキンゼー・アンド・カンパニー、半導体業界団体SEMI、米国科学財団などが実施した雇用主調査を含む最新の研究報告書によると、労働力不足はテキサス州、カリフォルニア州、アリゾナ州、ニューヨーク州、オハイオ州などで最も深刻になると予測されており、これらの州では多くの新規半導体製造施設の建設計画が進められています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「この研究報告書は、人材不足により、タイワン・セミコンダクターのアリゾナ州における最大12基の半導体製造・チップパッケージング大型製造施設への2,650億ドル規模の壮大な投資計画が停滞する可能性があるほか、米国メモリーチップのリーダーであるマイクロン・テクノロジーのニューヨーク州におけるメモリーチップ生産のための1,000億ドル規模の生産能力拡張ビジョン、およびサムスン電子のテキサス州におけるロジックチップ製造・パッケージング・テスト工場にも影響を与える可能性があると述べています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
 - 自社の競合（商社・代理店・仲介）：
+  - 「Try the Renesas MCP and enable your AI agents to access product info and documentation.」（https://www.renesas.com/en/about/newsroom/renesas-partners-edgecortix-streamline-aiml-development?srsltid=AY6E961NzhYmspu85ZPtYLQ8Iu3IT6K8AbNalwcdXfVY1oPzS1hfRuOX）
   - 「Try the Renesas MCP and enable your AI agents to access product info and documentation.」（https://www.renesas.com/en/about/newsroom/renesas-partners-edgecortix-streamline-aiml-development?srsltid=AY6E960peWWK3PQ3CJD-4EzrZQ7SrdkW0tHOPPb-H-FJqwmcFh4rrIbQ）
   - 「その情報を一次調査と市場規模推計に活用し、販売代理店、メーカー、業界団体などの主要関係者による検証を受けます」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
   - 「第11章「Marketing, Distributors and Customer」では、販売チャネル（直接チャネル、間接チャネル）、超エッジAIチップセットの販売業者、および超エッジAIチップセットの顧客に関する情報が記載されている」（https://newscast.jp/smart/news/9440001）
@@ -246,71 +247,70 @@
   - 「Japan’s robotics and telecom sectors are primed for low‑power AI; local distributors such as Koshida can accelerate market penetration.」（https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/）
   - 「Partnerships with Japanese distributors give DEEPX immediate access to telecom and manufacturing customers, shortening sales cycles.」（https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/）
   - 「IBM + AWS: Agentic approach to application migration and modernization」（https://techedgeai.com/deepx-unveils-mass-produced-dx-m1-edge-ai-chip-at-japan-it-week-2026/）
-  - 「開発初期段階から半導体商社だけでなく、メモリベンダーの技術部門とコンタクトを取り、長期的なフォーキャスト（需要予測）を提示することで、優先的な供給枠を確保する交渉を戦略的に行うことが重要です」（https://media.tcdigital.jp/ai-knowledge-flow/articles/edge-ai-hbm-memory/）
 - 政治（法・予算・規制）：
+  - 「半導体の対中規制、次の焦点は「歩留まり」か 米MATCH法案の波紋」（https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html）
+  - 「ただし、業界が資源を統合し、政府が継続的な資金支援を提供すれば、この状況は回避できる可能性があります」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「つまり、AIコンピューティングインフラの需要が持続的に堅調であり、政府の現金または株式性質の補助金が適切に供給され、タイワン・セミコンダクター、マイクロン・テクノロジー、サムスン電子、インテルなどの半導体大手の投資計画が非常に壮大であっても、米国国内の半導体工場（ファブ）の復興は「半導体人材の供給能力」というボトルネックによって阻まれる可能性があるということです」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「報告書は、迅速な対応がなされない場合、米国内の半導体業界における労働力不足は、企業による数十億ドルから数百億ドル規模の大規模な投資計画を損なうだけでなく、2022年「CHIPS（チップス）・アンド・サイエンス法」に基づき国内半導体生産能力拡大を促進することを目的とした連邦政府の助成金の効果も弱める可能性があると指摘している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「同報告書の執筆者らは、政府による資金補助の継続、半導体専門課程の拡充、そして学生層がより早い段階でチップ製造に関連する高度製造業のキャリアに触れる機会を増やすことなど、一連の解決策を提案している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「カナダでは、moomooアプリを介して提供できるサービスは注文実行のみであり、当該ブローカーサービスはMoomoo Financial Canada Inc.によって提供され、カナダ投資規制機関（CIRO）の管理を受けております」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「EdgeCortix、NEDOから40億円の補助金を受け、ポスト5G通信システム向けにエネルギー効率の高いAIチップレットを開発」（https://www.edgecortix.com/ja/press-releases）
+  - 「今回の調達には、2024年末以降に採択された政府助成金も含まれている」（https://kepple.co.jp/articles/xabhkzzr05）
+  - 「EdgeCortixによれば、複数産業での導入実績が順調に進み、国内外の投資家や政府機関から事業成長性を評価されたことが調達拡大の背景となった」（https://kepple.co.jp/articles/xabhkzzr05）
+  - 「②サプライチェーンにおけるチョークポイントとして経済安全保障上重要な物資や技術であること」（https://www.meti.go.jp/policy/mono_info_service/ai_semiconductor_frame/ai_semiconductor_frame.html）
   - 「令和７年度補正予算（PR資料）」（https://www.meti.go.jp/policy/mono_info_service/ai_semiconductor_frame/ai_semiconductor_frame.html）
   - 「令和７年度当初予算」（https://www.meti.go.jp/policy/mono_info_service/ai_semiconductor_frame/ai_semiconductor_frame.html）
   - 「令和７年度当初予算（PR資料）」（https://www.meti.go.jp/policy/mono_info_service/ai_semiconductor_frame/ai_semiconductor_frame.html）
   - 「令和６年度補正予算」（https://www.meti.go.jp/policy/mono_info_service/ai_semiconductor_frame/ai_semiconductor_frame.html）
   - 「令和６年度補正予算（PR資料）」（https://www.meti.go.jp/policy/mono_info_service/ai_semiconductor_frame/ai_semiconductor_frame.html）
-  - 「米国、AI半導体の迂回輸出とクラウド利用への規制を強化 ―日本企業への影響と規制の実効性―｜日本総研」（https://www.jri.co.jp/page.jsp?id=125610）
-  - 「米国、AI半導体の迂回輸出とクラウド利用への規制を強化 ―日本企業への影響と規制の実効性―」（https://www.jri.co.jp/page.jsp?id=125610）
-  - 「米商務省は11月16日、先端AI（Artificial Intelligence）半導体の対中規制を強める暫定最終規則を公表した」（https://www.jri.co.jp/page.jsp?id=125610）
-  - 「５カ国向けの輸出管理」（https://www.jri.co.jp/page.jsp?id=125610）
-  - 「３委員長はこの事例を挙げ、先端半導体などの遠隔利用を米政府が一定の条件で規制できるようにする法案の早期成立も訴えた（HPSCI［2026］）」（https://www.jri.co.jp/page.jsp?id=125610）
-  - 「米商務省によれば、2023年の規制でも、中国企業などがデータセンターの唯一の遠隔利用者である場合や、施設の総計算能力の過半を遠隔利用する場合、その企業のために行う対象機器の輸出・再輸出・国内移転には許可が必要だった」（https://www.jri.co.jp/page.jsp?id=125610）
-  - 「坂東眞理子基金「第19回昭和女子大学女性文化研究賞」募集開始 男女共同参画や女性文化研究に寄与する2026年刊行書を顕彰」（https://www.atpress.ne.jp/news/4932143）
-  - 「（AI・半導体産業基盤強化フレームにおける各予算事業について）」（https://www.meti.go.jp/shingikai/sankoshin/shomu_ryutsu/next_generation_semiconductor/pdf/008_04_00.pdf）
-  - 「令和6年度補正予算」（https://www.meti.go.jp/shingikai/sankoshin/shomu_ryutsu/next_generation_semiconductor/pdf/008_04_00.pdf）
-  - 「AI専用シリコンは、高価格帯の消費者向けデバイスにとどまらず、産業オートメーション、監視、モビリティ、規制対象の企業環境へと広がっている」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
 - 経済（規模・価格・為替）：
-  - 「中古ブランド品の査定から販売まで一気通貫──ペンギントレード、約25億円調達で海外展開を加速」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「ロボットタクシーの実用化を目指す──ムービーズ、3.8億円調達で米国進出も視野」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「予測期間 2025 - 2034 CAGR」（https://www.gminsights.com/ja/industry-analysis/edge-artificial-intelligence-chips-market）
-  - 「情シスのIT商材の選定・調達をAIで支援──Entaar、約14億円調達で新たなプラットフォーム構築へ」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「「刺さないニードル」で美容から医療へ──bionto、8000万円調達」（https://kepple.co.jp/articles/vh_svobtf62p）
-  - 「デバイス上で大規模言語モデルを実行できるNPUを背景に、生成AI搭載スマートフォンの世界出荷台数は2024年に2億3,420万台に達し、前年比363.6%増となった」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
-  - 「産業用ロボットの世界稼働台数は2024年に466万4,000台に達し、前年比9%増となった」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
-  - 「予測期間中の約16%の年平均成長率（CAGR）には、景気循環による減速局面が織り込まれている」（https://www.gminsights.com/ja/industry-analysis/edge-ai-hardware-market）
-  - 「「エッジAI推論チップ業界予測」では、過去の売上実績を検証し、2025年の世界全体のエッジAI推論チップ売上高を分析するとともに、2026年から2032年までの予測売上高について、地域および市場セクター別の包括的な分析を提供します」（https://newscast.jp/news/7287213）
-  - 「さらに、NPU中心型、GPUベース、DSPベース、その他といったタイプ別、<1W、1-10W、10-50W、>50Wといった消費電力エンベロープ別、家電、車載電子機器、産業オートメーション、通信・データセンター、医療機器、その他といったアプリケーション別のセグメント分析が詳細に示されており、それぞれのセグメントにおける2021年から2026年までの世界販売市場シェア、収益と市場シェア、および販売価格が網羅的に分析されています」（https://newscast.jp/news/7287213）
-  - 「具体的には、2021年から2026年までの企業別の年間販売量と販売市場シェア、年間収益と収益市場シェア、企業別の販売価格が提供されています」（https://newscast.jp/news/7287213）
-  - 「日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...」（https://www.dreamnews.jp/press/0000367069）
-  - 「供給が逼迫して価格が高騰し、1年前と比べて3〜4倍の金額に達しつつある」（https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html）
-  - 「鴻海、ソニーセミコンの車載カメラモジュール事業買収へ 約72億円」（https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html）
-  - 「医学的根拠に基づく臨床判断を支援──ニヒンメディア、5.2億円調達で臨床支援AIの普及を目指す」（https://kepple.co.jp/articles/vh_svobtf62p）
+  - 「世界半導体市場は27年に400兆円超へ わずか2年で3倍超」（https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html）
+  - 「DRAM価格の上昇鈍化へ、27年後半に横ばいも TrendForce」（https://eetimes.itmedia.co.jp/ee/articles/2605/12/news057.html）
+  - 「野村の研究フレームワークによれば、2026年と2027年のAIサーバーの売上高はそれぞれ78％と76％の成長が見込まれており、世界のデータセンタープロジェクトは240から280に増加し、そのうちギガワット級プロジェクトは約50件、2027年の新規コンピューティング能力のデプロイメントは32GWに達すると予測され、2028年についても23GWの可視性がある」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「【松のすっとびストラテジー】（2）為替：米金利の上昇や安全資産の需要ドルの下支えも…」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「2026エッジAI推論SoC市場規模マップ：シェア・動向・フレームワーク、年平均成長率（CAGR）18.5%の高成長 | LP Information Co.,Ltdのプレスリリース」（https://www.dreamnews.jp/press/0000362391）
+  - 「2026エッジAI推論SoC市場規模マップ：シェア・動向・フレームワーク、年平均成長率（CAGR）18.5%の高成長」（https://www.dreamnews.jp/press/0000362391）
+  - 「、世界のエッジAI推論SoC市場規模は、2025年に約83億米ドル、2026年に約101.5億米ドルとなり、2032年には約281.05億米ドルに達すると予測される」（https://www.dreamnews.jp/press/0000362391）
+  - 「2026～2032年のCAGRは約18.50%である」（https://www.dreamnews.jp/press/0000362391）
+  - 「第2章では、エッジAI推論SoCの世界市場規模を詳細に調査し、製品の分類と用途の規模、販売量、収益、価格、市場シェア、その他の主要指標を含まれています」（https://www.dreamnews.jp/press/0000362391）
+  - 「第3章では、エッジAI推論SoCの世界市場における主要な競争動向に焦点を当て、主要企業の売上高、収益、市場シェア、価格戦略、製品タイプと地域分布、産業の集中度、新規参入、M&A、生産能力拡大などを紹介します」（https://www.dreamnews.jp/press/0000362391）
+  - 「第4章では、エッジAI推論SoCの世界市場規模を、主要地域における数量、収益、成長率の観点から分析します」（https://www.dreamnews.jp/press/0000362391）
+  - 「第6章では、アジア太平洋地域におけるエッジAI推論SoC市場規模と各種用途を、販売量と収益を中心に分析します」（https://www.dreamnews.jp/press/0000362391）
+  - 「第12章では、エッジAI推論SoCの世界市場規模を地域と製品タイプ別の売上高、収益、その他の関連指標で予測します」（https://www.dreamnews.jp/press/0000362391）
+  - 「第13章では、エッジAI推論SoC市場の主要メーカーについて、基本情報、製品仕様と用途、販売量、収益、価格設定、粗利益率、主力事業、最近の動向などの詳細情報を紹介します」（https://www.dreamnews.jp/press/0000362391）
+  - 「音声記録装置市場調査：規模・状況・調べ方・算出方法——年平均成長率（CAGR）約3.07％」（https://www.dreamnews.jp/press/0000362391）
 - 社会（人・担い手）：
-  - 「ソフトウェアからハードウェアまでを一貫して設計する独自の技術力で、人手不足に悩む現場の明日を支えます」（https://tokyo-ai.co.jp/）
-  - 「加えて、これらを推進する上で重要な人材育成や次世代半導体に係る事」（https://www.meti.go.jp/shingikai/sankoshin/shomu_ryutsu/next_generation_semiconductor/pdf/008_04_00.pdf）
-  - 「加えて、これらを推進する上で重要な人材育成等に取り組む」（https://www.meti.go.jp/shingikai/sankoshin/shomu_ryutsu/next_generation_semiconductor/pdf/008_04_00.pdf）
-  - 「Anthropicはこの動きに向けて人材採用を開始し、OpenAIのカスタムチップチームの初期メンバーであるクライブ・チェン氏を引き抜いた」（https://finance.biggo.jp/news/328faa90-0b2a-42fa-abf9-2fe4dfbf7799）
-  - 「さらには、AIに特化した新世代の半導体製品のリリースを視野に入れた技術人材の獲得や、エッジデバイスに低消費電力のマルチモーダル生成AI、自動生成AIや最適言語モデル機能を提供するなど、革新的なエネルギー効率の実現を目指します」（https://www.edgecortix.com/ja/press-releases/edgecortix-closes-20-million-in-additional-funding-round）
-  - 「AIを使ったシステムを現場に持ち込んで、顧客の人手不足を解決しています」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「TAIのシステムを導入することで、人手で行っていた作業を削減し、人手不足問題にダイレクトにアプローチできています」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「一方で、賃金は上昇していて、人手不足＋人件費高騰で困っているインフラや鉄道、製造業の問題を解決するサービスが必要とされています」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「顧客の環境や状況によっては、一部をAIによる置き換えだけではなく、ロボットや自動運転とAIを活用して完全無人化による人手不足へのアプローチに取り組んでいます」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「【２０３０年人手不足社会の問題への解決をしたい】」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「2030年になると少ない労働者を高い賃金で雇用しなければならず、継続困難な事業者も出ることが予想されています」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「TAI は、今までの ICT 技術では実現が困難であった高度なタスクを AI として実現し、様々なシーンに導入することで、少子高齢化社会における人手不足、技術継承、安心・安全などにおける課題を解消し、人々がより豊かな生活を送ることが出来るように支援します」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「TAI は産学官民連携を通じ、特に博士課程人材の育成によるエキスパートを送り出すことで、新コンピュテーション技術創出とその社会実装への貢献を目指します」（https://www.wantedly.com/companies/tokyo-ai/about）
-  - 「深刻な人手不足を解決し、日本の持続可能な未来を」（https://tokyo-ai.co.jp/recruit/）
-  - 「現在、日本は深刻な人手不足に直面しています」（https://tokyo-ai.co.jp/recruit/）
+  - 「15万7000人規模の人材不足が、米国半導体産業の国内回帰を阻む深刻な制約要因となっている」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「つまり、AIコンピューティングインフラの需要が持続的に堅調であり、政府の現金または株式性質の補助金が適切に供給され、タイワン・セミコンダクター、マイクロン・テクノロジー、サムスン電子、インテルなどの半導体大手の投資計画が非常に壮大であっても、米国国内の半導体工場（ファブ）の復興は「半導体人材の供給能力」というボトルネックによって阻まれる可能性があるということです」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「国際半導体産業協会（SIA）が以前に発表した分析報告書も、2030年までに米国の半導体業界の雇用は約34万5,000人から約46万人に増加すると試算していますが、新規創出される職種のうち約6万7,000件は、現在の米国大学教育の卒業率不足により埋められない可能性があるとしています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「上記のNNMEは、米国科学財団（NSF）と商務省（DOC）が「CHIPS＆サイエンス法」に基づいて共同で資金提供して設立した半導体人材育成組織であり、地域連合の調整、標準化されたカリキュラムの提供、教員研修などを通じて、基礎スキルから高度な研究開発までをカバーする全階層の半導体人材育成を目的としています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「米国半導体産業復興の足かせは人材ボトルネック：2030年までに高スキル労働者が15万7,000人不足する可能性、半導体工場（ファブ）建設に重大な遅延リスク」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「マッキンゼー・アンド・カンパニー、半導体業界団体SEMI、米国科学財団などが実施した雇用主調査を含む最新の研究報告書によると、労働力不足はテキサス州、カリフォルニア州、アリゾナ州、ニューヨーク州、オハイオ州などで最も深刻になると予測されており、これらの州では多くの新規半導体製造施設の建設計画が進められています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「この研究報告書は、人材不足により、タイワン・セミコンダクターのアリゾナ州における最大12基の半導体製造・チップパッケージング大型製造施設への2,650億ドル規模の壮大な投資計画が停滞する可能性があるほか、米国メモリーチップのリーダーであるマイクロン・テクノロジーのニューヨーク州におけるメモリーチップ生産のための1,000億ドル規模の生産能力拡張ビジョン、およびサムスン電子のテキサス州におけるロジックチップ製造・パッケージング・テスト工場にも影響を与える可能性があると述べています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「報告書は、インテルのオハイオ州における既に大幅に遅延している280億ドルの投資計画についても、生産量が何らかの形で増加した場合、同様に人材不足に直面すると指摘しています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「前述の8.8万人という統計範囲は、米国における半導体人材不足に関するマッキンゼーの最新モデルに基づくものであり、2029年までに予測される米国の半導体エンジニア需要を示しており、「エンジニア需要量」に近く、SIA（米国半導体工業会）が算出した「最終的に充足されないポジション数」とは異なる」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「エンジニアと技術者という二つの主要な人材プールにおける潜在的な不足は、約5.9万人から14.6万人の範囲と見積もられている」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「「人材の基盤は、単純に足りていないのです」と、報告書作成に携わったマッキンゼーのパートナー、テイラー・ラウンドツリー氏は述べている」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「半導体企業を対象としたこの調査報告書によると、現在、雇用主の約4分の3がエンジニアの採用に重大な困難を感じていると報告している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「米国のチップ復興が直面しているのは単なる資本の問題ではなく、産業組織力、エンジニア人材の供給、製造文化の再構築、地域労働力エコシステムといったシステミックな制約である」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「米国の「CHIPS and Science Act（チップ法）」は、NSF（国立科学財団）や商務省などのメカニズムを通じて半導体人材育成に対して最大約2億ドルの投資を確かに提供しており、NNME（National Network for Microelectronics Education）も既に最初の4つの地域ハブを立ち上げ、325以上の組織と連携している」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「警備や検査、災害現場・原発施設など人間が従事するには危険な環境における労働の担い手として、ハッキング耐性のあるヒューマノイドロボットが期待されている」（https://smart-mobility.jp/_ct/17879954）
 - 技術（新しい技術・実証）：
-  - 「05/25-2｜『自前AIチップ』の裏で設計2社が95%独占」（https://note.com/trex_ai/n/n205759772a77）
-  - 「Broadcom受注残730億ドル、NVIDIAの価格支配が崩れた｜Trex IT NEWS｜Trex｜上場企業社長250人を取材した男／AIブリッジエンジニア」（https://note.com/trex_ai/n/n205759772a77）
-  - 「Trex｜上場企業社長250人を取材した男／AIブリッジエンジニア」（https://note.com/trex_ai/n/n205759772a77）
-  - 「大手クラウド各社が「自前のAIチップ」を掲げる裏で、その設計を実際に担うのはBroadcomとMarvellの2社に集中し、カスタムAI半導体の共同設計市場の約95%を握る」（https://note.com/trex_ai/n/n205759772a77）
-  - 「Broadcom単独のAI半導体売上は四半期で84億ドル（前年比106%増）に達し、2027年に年間1000億ドルを掲げる」（https://note.com/trex_ai/n/n205759772a77）
-  - 「NVIDIAのGPU一強を前提に組んだAIインフラ調達計画は、設計を握る2社の台頭で前提から作り直しになる」（https://note.com/trex_ai/n/n205759772a77）
-  - 「設計受託2社がAI半導体の主導権を握った」（https://note.com/trex_ai/n/n205759772a77）
-  - 「Google、Amazon、Microsoft、Meta、OpenAIといった巨大クラウド事業者は、いずれも「独自のAIチップを開発している」と発信してきた」（https://note.com/trex_ai/n/n205759772a77）
-  - 「設計のコア部分を受託しているのがBroadcomとMarvellで、この2社がカスタムAI半導体の共同設計（co-design）市場のおよそ95%を占める」（https://note.com/trex_ai/n/n205759772a77）
-  - 「うちAI半導体が84億ドルで、前年同期比106%増と倍増した」（https://note.com/trex_ai/n/n205759772a77）
-  - 「同社CEOは第2四半期のAI半導体売上を107億ドルと見込み、2027年に年間1000億ドル規模のAI関連売上を目標に掲げる」（https://note.com/trex_ai/n/n205759772a77）
-  - 「受注残（バックログ）はAIだけで730億ドルに積み上がっている」（https://note.com/trex_ai/n/n205759772a77）
-  - 「前年同期のAI半導体売上は65億ドルだったので、わずか1年で水準が一段跳ね上がった計算だ」（https://note.com/trex_ai/n/n205759772a77）
-  - 「この急拡大は、半導体メーカーが自力で需要を作っているというより、巨大クラウド各社のAI投資がそのまま設計受託に流れ込んでいる結果だ」（https://note.com/trex_ai/n/n205759772a77）
-  - 「実際、同社の第1四半期決算では、AI比率の上昇に伴って粗利率がわずかに下がる見通しも示された」（https://note.com/trex_ai/n/n205759772a77）
+  - 「AI半導体の需要と供給課題：企業が取るべき3つの戦略 | IBM」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「AIの優位性を高める3つの戦略」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「AIコンサルティング・サービス (will open in a new window)」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「生成AI導入で業務効率を高め、チームのAIスキルと価値を向上」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「AIと科学的根拠に基づくアプローチを活用し、ソリューションを提供します」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「ハイブリッドクラウド環境全体に安全なAI対応インフラストラクチャーを提供します」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「受注残増大や生産能力制約、サプライチェーン、セキュリティ、データ主権の課題に対し、AIでどう対応すべきかを示す調査レポート」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「量子コンピューティングで航空宇宙業界の設計・材料開発を加速」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「数値流体力学と有限要素解析を用いた航空機設計シミュレーションの高度化や材料開発などのユースケースを紹介」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「次世代の製造オペレーションを支えるクラウド技術」（https://www.ibm.com/thought-leadership/institute-business-value/jp-ja/report/semiconductors-ai-race）
+  - 「AI半導体の調整の背景には、単なるレバレッジ縮小や「利益確定売り」以上の要因がある」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「智通財経APPが入手した情報によると、新たに発表された調査報告書は、全米で拡大する高スキル半導体労働者の不足が、米国各地で計画されている数十億から数百億ドル規模の大型半導体製造工場（ファブ）の建設プロセス、およびトランプ政権が念願とする「半導体などの高度製造分野の米国回帰」の実現プロセスを大幅に遅らせる脅威となっており、AIチップを含む将来の米国国内における半導体製造・テスト・パッケージング（封測）の生産能力を制限しかねないと指摘しています」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「火曜日の世界株式市場の終値時点で、史上最高の買い過ぎ（クラウディング）状態にあり、レバレッジポジションが拡大していたAI半導体関連の取引テーマは、マクロ的な金利ショック、中東地政学的紛争の再燃、サムスンの堅調な業績発表を受けた「事実売り（セル・ザ・ニュース）」の動きなど、一連の要因により調整局面に入りました」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「火曜日の米国株式市場終値時点で、「世界の半導体株の風向計」と称されるフィラデルフィア半導体指数は4.9%下落し、インテル、AMD、マイクロン・テクノロジー、マーベル・テクノロジーなどの高ベータAI半導体サプライチェーンのリーダー企業が下落を主導しました」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
+  - 「米国の半導体労働者不足に関する報告書は、今回のAI半導体関連人気株の大幅な調整局面に、より深い「供給側の説明」ロジックを補足するものです」（https://www.moomoo.com/ja/news/post/72609674/the-ai-semiconductor-pullback-reflects-more-than-just-deleveraging-and）
 - 検索結果の抜粋：
   - 「エッジAIチップ の世界 市場 （ 2026 年～2032年） - アットプレス — エッジAIチップ の世界 市場 （ 2026 年～2032年） - アットプレス アットプレス https://www.atpress.ne.jp > news」（https://www.atpress.ne.jp/news/1035453）
   - 「エッジ 用途向け AIチップ 2026-2036年：技術、市場、予測 — エッジ 用途向け AIチップ 2026-2036年：技術、市場、予測 IDTechEx https://www.idtechex.com > ai-chips-for-edge-applications」（https://www.idtechex.com/ja/research-report/ai-chips-for-edge-applications/1148）
@@ -1314,53 +1314,53 @@
   - 「A320neoファミリー、 737MAXは、商業用航空機で最も受注残を抱える機種であり、両機種で仏」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20240822_archive/evtl06/140120240821574806.pdf）
   - 「を超える受注残となっており、今後の生産拡大が期待される」（https://www.nikkei.com/markets/ir/irftp/data/tdnr/tdnetg3/20240822_archive/evtl06/140120240821574806.pdf）
 - 顧客（金を払う側）：
-  - 「転職する若者の口コミから見えた「意外な結果」 選ばれる企業の秘訣」（https://www.asahi.com/articles/DA3S15931121.html）
-  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
-  - 「環境にやさしいエンジンに対する必要性と企業の責任が高まる中、種々の最先端技術を生かした次世代エンジンの研究開発も進めています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「受注が5,000台を超えるベストセラーエンジンで、IHIはファンモジュール、低圧シャフトなどを供給しており、整備にも力を入れています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「米国ゼネラルエレクトリック（ＧＥ）社を中心とするメーカーの共同開発です」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「米国ゼネラルエレクトリック（GE）社とIHIを中心とするメーカーの共同開発です」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「ギアードターボファンシステムを採用したエンジンで、IHIは複合材ファン部品の開発を担当しています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「米国ゼネラルエレクトリック（GE）社のライセンスによりIHIが主契約者として量産しています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「日本で独自に開発され、量産されたエンジンとしてはJ3エンジンに次いで二番目のものです」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「防衛省により日本で独自に開発されたエンジンの量産化製造を行っています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「民間航空機エンジンメーカーにおける国際分業の構造」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「表 １ ：川崎重工業の明石及び西神工場における民間航空機エンジン事業」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「表 ４ ：日本企業が参画する民間航空機エンジンのプログラム（RSP 方式を中心に）」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「manufacturers. Second, Japanese companies cannot be involved in engine core」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
+  - 「現場に無理をさせる受注を防ぐには？ ISO 9001:2026と経営者の責任｜VICTOR CONSULTING」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「現場に無理をさせる受注を防ぐには？ ISO 9001:2026と経営者の責任」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「無理な受注を防ぐには、」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「受注する前に、能力と負荷を数字で比べ、一定の線を超えたら経営者が判断する仕組み」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「公表された品質不正の調査報告書を読むと、工程の能力に見合わない受注や、過度に短い日程が、現場の不正の背景にあったことが分かります」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「無理は、現場ではなく、受注や計画の判断の段階で生まれます」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「この記事では、マシニングセンタの負荷の仮想計算で、受注前の確認と判断の方法を示します」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「現場に無理を強いる受注は、品質と倫理の両方を損なう最大の原因の一つです」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「：工程の能力に見合わない仕様での受注、硬直的な短い開発日程、試験設備や人員の不足」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「受注の前に能力を確かめること（判断）と、無理が生じたときに経営者に上がる経路を作ること（仕組み）です」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「仮想事例：600個の追加受注」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「この会社では、負荷率90％以下を受注の目安としている」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「：負荷率が目安を超える、初めての仕様、特別な検査がある場合は、受注の前に経営者が判断する」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「受注の時点で正しく判断しても、設備の故障や不良で計画は崩れます」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「受注前に、能力と負荷を数字で比べる」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
 - 顧客の顧客（発注元が求めること）：
+  - 「ISO 9001は、2015年版から、製品やサービスを提供する約束をする前に、その要求事項を満たす能力があることを確かめるよう求めています（8.2.3 製品及びサービスに関する要求事項のレビュー）」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「：数量、納期、仕様、新しい要求の有無」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「：分納・納期の交渉、外注、設備や人への投資、辞退のいずれかを決める」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「分納や納期の交渉を、営業任せにせず、必要なら自ら取引先と話す」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「⚫ 我が国の航空機産業は、戦後７年間の空白期間を経て、米軍機の修理等から再開し、海外OEMとの機体、」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「実際に我が国においても中小サプライヤー含めて多くの企業が参画」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「◆ 航空機生産には、個別に厳格な安全認証が存在し、代替には大きなコス」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「年におよそ 3 万社だったサプライヤー数を」（https://www.nri.com/content/900034748.pdf）
+  - 「しており、任せられるサプライヤーを厳選し」（https://www.nri.com/content/900034748.pdf）
+  - 「のヒエラルキー構造や、これを支える中小企業を中心とした部品サプライヤーの機能と役割を探っていく」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「特徴を整理し、サプライヤーとして何が求められているのか、今後どのような展開が期待されるのか、また、新」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「ただし、本稿のように裾野の広い部品サプライヤーに焦点」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「決定、③サプライヤー選定、④見積り・条件決定、⑤生産体制構築、⑥工程凍結、⑦監理、⑧納品、⑨在」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
   - 「ウーバーイーツ側を公取委が聴取、飲食店に競合との契約制限を要求か」（https://www.asahi.com/articles/DA3S15931121.html）
   - 「代わりに、日本市場の航空機エンジン需要に応えている海外サプライヤーについて述べます」（https://outpour348.inkrich.com/posts/aircraft-engines-347928-mveskylp）
-  - 「航空機エンジン市場における国内サプライヤーと海外サプライヤーを技術、品質、価格、サービスで比較すると、国内にはGeneral ElectricやUnited Technologies、Textron、Honeywell International、CFM International、Engine Allianceといった企業が存在する一方、海外にはRolls-Royce HoldingsやSafran、International Aero Engines、MTU Aero Enginesなどが位置する」（https://outpour348.inkrich.com/posts/aircraft-engines-347928-mveskylp）
-  - 「軍事航空では、防衛費の増額や周辺海域の安全保障環境の変化を背景に、防衛省や航空自衛隊が戦闘機や輸送機、哨戒機などの調達・改修を進めており、それに伴うエンジン需要も拡大しています」（https://outpour348.inkrich.com/posts/aircraft-engines-347928-mveskylp）
-  - 「こうした需要を支える購買層は、民間では航空会社やリース会社、整備会社、軍事では防衛省や関連メーカーが中心です」（https://outpour348.inkrich.com/posts/aircraft-engines-347928-mveskylp）
-  - 「これらの要求に満足するため高額な開発費を投じてエンジンを開発した」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「２．２ OEM(Original Equipment Manufacturer) のアフターマーケット･ビジネス戦略」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「OEM もこれらのベンダーを自らの製品をサポートする会社として認知し、彼らの開発」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「を救済したり、より安価な PMA 部品を採用することによって OEM の部品が売れなくな」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「ることから、OEM はこれらのベンダーの開発したものを認めることはせず、次の様な提」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「OEM にとっては、整備ビジネスによって利益を得られると同時に、 契約航空会社から、」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「修理ベンダーや PMA 部品の購入を排除することが出来、OEM 部品の販売を維持確保出」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「On Site Support、On Site Warehouse と言う考えは、OEM が OEM の部品を使用する」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「OEM は自らの部品を航空会社に置くことにより、」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「（４）OEM 部品の値引き」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「「密輸」「遠隔利用」が4割超 エヌビディアのAI半導体求める中国」（https://www.asahi.com/articles/DA3S15931121.html）
-  - 「ウーバーイーツ側を公取委が聴取、飲食店に競合との契約制限を要求か」（https://www.asahi.com/articles/DA3S15931121.html）
-  - 「充電1回で台湾縦断の鴻海EV テスラより安い秘訣はスマホに共通点」（https://www.asahi.com/articles/DA3S15931121.html）
-  - 「ヘグセス米国防長官の後任相談か トランプ氏、与野党反発で」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
-  - 「米国ゼネラルエレクトリック（GE）社を中心とする開発プログラムに参画し、低圧タービンの回転系部分および高圧圧縮機後段を中心に、約13％のワークシェアで参入しています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「米国ゼネラルエレクトリック（ＧＥ）社を中心とするメーカーの共同開発です」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「米国ゼネラルエレクトリック（GE）社とIHIを中心とするメーカーの共同開発です」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「米国ゼネラルエレクトリック（GE）社のライセンスによりIHIが主契約者として量産しています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
-  - 「中国、東南アジア→日本」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「2023年3月16日、欧州委員会は「重要原材料の安定的かつ持続可能な供給確保に向けた規制枠組み」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「ただしTextronは米国企業であり、日本企業ではありません」（https://outpour348.inkrich.com/posts/aircraft-engines-347928-mveskylp）
-  - 「航空機エンジン業界の世界市場シェアの分析 | deallab」（https://deallab.info/aircraft-engine/）
-  - 「航空機エンジン業界の世界市場シェアの分析 - deallab」（https://deallab.info/aircraft-engine/）
-  - 「航空機エンジン業界の世界シェア・売上高ランキング・市場規模について分析をしています」（https://deallab.info/aircraft-engine/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
+  - 「（競合相手は同じく国際コラボJVのCFMI）」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_06_00.pdf）
+  - 「エアライン・航空業界の世界市場シェアの分析」（https://deallab.info/aircraft-engine/）
+  - 「エアライン・航空業界の世界市場シェアと市場規模の情報について分析をしております」（https://deallab.info/aircraft-engine/）
+  - 「デルタ、アメリカン、ユナイテッド、JAL、ANA、中国系3社（中国南方、東方、エアチャイナ）、LCC（ライアン、イージージェット）といった大手エアライン会社の概...」（https://deallab.info/aircraft-engine/）
+  - 「コンタクトレンズ業界の世界市場シェアの分析」（https://deallab.info/aircraft-engine/）
+  - 「コンタクトレンズメーカーの世界市場シェアと市場規模について分析をしています」（https://deallab.info/aircraft-engine/）
+  - 「9 競合状況」（https://newscast.jp/news/1478379）
+  - 「ボーイングの状況：半分が内製、外注も米国企業」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
+  - 「⚫ 米国の航空機産業と比較すると、日本は航空機機体（主に構造部位等）とエンジンに比べて、装備品の」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
 - 自社の競合（商社・代理店・仲介）：
   - 「Perox is the authorized distributor for ROTAX aircraft engines across Southeast and East Asia. Officially launched in Malaysia in 2025, our territories include Cambodia, Indonesia, Japan, Laos, Malaysia, Mongolia, Singapore, South Korea, Taiwan, Timor-Leste, Thailand, and Vietnam.」（https://www.flyrotax.com/dis/perox）
   - 「GEアディティブは、航空宇宙、自動車、重工業をはじめとする主要産業を中心に、日本国内の企業に対して直販および国内の代理店を通じて金属3Dプリンターと造形素材の販売を行っています」（https://www.ge.com/news/press-releases/ge-additive-selected-honda-aircraft-engine-rd-center-provide-consulting-services/jp）
@@ -1378,22 +1378,28 @@
   - 「商社志望の人にとっては、企業研究を具体化するよい時期だと思います」（https://note.com/shukatsu_care/n/n56bf0a1d3478）
   - 「でも、それだけだと商社同士の違いが見えてきません」（https://note.com/shukatsu_care/n/n56bf0a1d3478）
 - 政治（法・予算・規制）：
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
+  - 「δϯͷࣜܕঝೝͷͨΊʹ͸ɼ࿈๜نۭߤଇ ʢFederal Aviation Regulation: FARʣ ͷ଱ۭੑ ʢୈ」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
+  - 「しかし、イタリア政府による監督権・介入権が発動され反対する決定を下された」（https://deallab.info/aircraft-engine/）
+  - 「一時は英政府により国有化されましたが、ドイツのBMWとの航空機エンジン事業を子会社化する等、積極的な買収により成長しました」（https://deallab.info/aircraft-engine/）
+  - 「いては、固有番号まで認定対象になるので、同性能の」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「防衛用の発注数量は、公表されている防衛予算の」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「その後政府の委託事業を獲得して、」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「には、ボーイングの規格として認定される必要がある」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「そこで、まず JAXA 規格の認定を取得することとした」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
+  - 「認定を取得する必要があるが、コンサルタントを入れて」（https://www.jfc.go.jp/n/findings/pdf/soukenrepo_11_03.pdf）
   - 「 777Xの国際共同開発への基金助成」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
   - 「 GE9Xの国際共同開発への基金助成」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
   - 「れまでとは異なる段階に進むための基礎として、政府においては、完成機事業に係る環境整備を進めるととも」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「• 貿易保険法改正（海外航空会社に対する航空機リース事業を営む国内事業者」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「⚫ 経済産業省と欧米政府・企業との協力枠組を活用し、マッチングや共同技術開発支援を通じて日本企業と」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「○グリーンイノベーション基金事業「次世代航空機の開発」プロジェクト」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「国際共同開発促進基金」での助成スキームを運用」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「局の認定を受けた装備品メーカー等が安全性を確認する制度を2022年６月から」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
-  - 「特に燃費効率と騒音規制への対応が求められ、高性能エンジンへの置き換え需要が高まっています」（https://outpour348.inkrich.com/posts/aircraft-engines-347928-mveskylp）
-  - 「GI基金／水素航空機向けコア技術開発 2026年度予算 約24.4億円」（https://www.mlit.go.jp/koku/content/001992753.pdf）
-  - 「GI基金／水素燃料電池電動推進システム技術開発 2026年度予算 約31.5億円」（https://www.mlit.go.jp/koku/content/001992753.pdf）
-  - 「は製造国政府によって承認されるが、更に運航する航空会社は初期設定からその後の運航」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「（公財）航空機国際共同開発促進基金 【解説概要 15-4-4】」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「の様な不具合が生じても年間の整備コストを定額に押さえることが出来、予算を立て易い」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
-  - 「たいという航空会社からの規制緩和の要望に基づき 1993 年 2 月 26 日 サーキュラー」（https://www.iadf.or.jp/document/pdf/15-4-4.pdf）
 - 経済（規模・価格・為替）：
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
+  - 「京王電鉄、27年3月期の営業益20億円下方修正 情報悪用なら補塡検討」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
+  - 「自治体側に4.4億円支払い命令 敦賀ごみ処分、差し戻し控訴審判決」（https://www.asahi.com/articles/DA3S15931121.html）
+  - 「日銀が今月利上げしても円安進行？ 日米財務相の会談後も161円台」（https://www.asahi.com/articles/DA3S15931121.html）
+  - 「当社は、海外グローバル大手航空機関連メーカーとの間で、2026年から2036年までを供給期間とする商業用航空機関連部品の長期供給契約を締結し、マシニングセンター、研削盤、特殊工程用設備及び非破壊検査装置等を中心とした約17億円の設備投資を実施するとともに、量産技術の確立ならびに品質保証体制の構築を進めてまいりました」（https://aeroedge.co.jp/news/press-release/1884/）
   - 「⚫ 我が国航空機産業は着実に成長を続けており、コロナ前には売上高ベースで2兆円規模にまで発展した」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
   - 「*1,2,3：主要企業の売上高合計（2010年）現代航空論より *4：主要企業の売上高合計（2012年）Airline Businessより」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
   - 「*5：主要企業の保有機材価値（2013年現在）、Airline Businessより *6:主要企業の売上高合計（2012年）Airline Businessより」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_04_00.pdf）
@@ -1403,13 +1409,9 @@
   - 「調査会社フォーチュンビジネスインサイツによると、2024年の同業界の市場規模は1,537億ドルです」（https://deallab.info/aircraft-engine/）
   - 「2032年にかけて年平均7.77%で成長し、規模は2,798億ドルへと拡大することを見込んでいます」（https://deallab.info/aircraft-engine/）
   - 「航空機エンジン業界の世界市場規模の年平均成長率見込み(2024年) ©2025 Deallab」（https://deallab.info/aircraft-engine/）
-  - 「注）記載の金額は各社航空部門の売上額（2022年時点、一部2021年時点）」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
-  - 「（※）民間部門から撤退 売上額は2018年のもの防衛機事業に参画民間航空機事業にも参画」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
-  - 「1.38兆円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
-  - 「2.84兆円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
-  - 「全部門の連結売上7607億」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
-  - 「1783億円」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/2023_001_02_00.pdf）
 - 社会（人・担い手）：
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
   - 「人材育成 国際標準化活動の戦略・方針を踏まえた認証に係る人材育成の検討・促進」（https://www.meti.go.jp/shingikai/mono_info_service/kokuki_datsutanso/pdf/005_01_00.pdf）
   - 「⇒認証レベルの試験を経験した人材の育成促進」（https://www.meti.go.jp/shingikai/mono_info_service/kokuki_datsutanso/pdf/005_01_00.pdf）
@@ -1423,25 +1425,24 @@
   - 「野尻湖畔のリゾート事業 後継者は幼少時から知るスキーヤー」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
   - 「ベトナムで進む「日本離れ」 外国人材最大の送り出し国、向かう先は」（https://www.asahi.com/articles/ASRBT671JRBTULFA02T.html）
   - 「若手後継者の挑戦を支援、熱い思いを発信！」（https://journal.meti.go.jp/policy/201808/1569/）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGKKZO75626020W3A021C2TB1000/）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
 - 技術（新しい技術・実証）：
-  - 「「密輸」「遠隔利用」が4割超 エヌビディアのAI半導体求める中国」（https://www.asahi.com/articles/DA3S15931121.html）
-  - 「収縮力は「世界最強」培養筋肉を開発 100円玉をくいっと持ち上げ」（https://www.asahi.com/articles/DA3S15931121.html）
-  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
-  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
-  - 「E-mail ɿyama@fc.ritsumei.ac.jp」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「ϥϯεͷ SafranʢSafran Aircraft Enginesɼ౰࣌͸ Snecmaʣ͕.ˋɼIHI ͕.ˋɼGEnx」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「（ ３ ）開発と販売のプロセスにみる主導性：初期設計・システム統合・アフターマーケット」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「Newhouse, John () Boeing versus Airbus : the inside story of the greatest international」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「Peter, James St. () The History of Aircraft Gas Turbine Engine Development in the United」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「The Structure of International Division of Labor in the Commercial Aircraft」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「international division of labor in terms of commercial aircraft engine manufacturing.」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「Meanwhile, the leadership position is maintained by engine makers and Japanese」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「is required in terms of technology, and Japanese companies have accumulated technology」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「companies have leadership in this domain. Third, Western companies lead in terms of the」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
-  - 「E-mail: yama@fc.ritsumei.ac.jp」（https://www.ritsumei.ac.jp/acd/re/ssrc/result/memoirs/kiyou37/37-01.pdf）
+  - 「：工程の能力に見合わない仕様での受注、硬直的な短い開発日程、試験設備や人員の不足」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「新しい部品なら、試作で確かめるまで余裕を見込みます」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「https://www.daihatsu.com/jp/news/2023/report_1.pdf」（https://note.com/victorconsulting/n/n8c5ff907ae0f）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOUC267CU0W3A021C2000000/）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOUC24CUR0U3A021C2000000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOGN1001Z0Q5A510C2000000/）
+  - 「米Pratt＆Whitney社、独MTU社と日本航空機エンジン協会により共同開発、生産されるエンジンで、中型機のエアバス社A３２０neo型機に搭載されます」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
+  - 「ギアードターボファンシステムを採用したエンジンで、IHIは複合材ファン部品の開発を担当しています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
+  - 「日米共同開発されたF-2戦闘機用の新鋭エンジン」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
+  - 「日本で独自に開発され、量産されたエンジンとしてはJ3エンジンに次いで二番目のものです」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
+  - 「防衛省により日本で独自に開発されたエンジンの量産化製造を行っています」（https://www.ihi.co.jp/products/aeroengine_space_defense/aircraft_engines/）
+  - 「◼ 技術実証完了・2023~25量産」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_06_00.pdf）
+  - 「◼ 技術実証中・2025年頃」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/kokuki_uchu/pdf/002_06_00.pdf）
 - 検索結果の抜粋：
+  - 「Aircraft Engine MRO Market Size & Share 2026 - 2031 — Aircraft Engine MRO Market Size & Share 2026 - 2031 Mordor Intelligence https://www.mordorintelligence.com > ...」（https://www.mordorintelligence.com/industry-reports/aircraft-engine-mro-market）
   - 「航空機エンジン の 日本 企業と 海外メーカー | 記事 - inkrichブログ — 航空機エンジン の 日本 企業と 海外メーカー | 記事 - inkrichブログ inkrich https://outpour348.inkrich.com > posts > aircraft-engines-...」（https://outpour348.inkrich.com/posts/aircraft-engines-347928-mveskylp）
   - 「航空機エンジン 向け先進材料 技術 の開発・ 実証 」ステージ ... — 航空機エンジン 向け先進材料 技術 の開発・ 実証 」ステージ ... NEDO https://www.nedo.go.jp > activities > ZZJP2_100435」（https://www.nedo.go.jp/activities/ZZJP2_100435.html）
   - 「航空機エンジン市場 の 規模 、シェア、トレンド（2035年まで） — 航空機エンジン市場 の 規模 、シェア、トレンド（2035年まで） Global Market Insights Inc. https://www.gminsights.com > aircraft-engine-market」（https://www.gminsights.com/ja/industry-analysis/aircraft-engine-market）
@@ -1456,7 +1457,6 @@
   - 「Jet Engine Market 2026: Leading Technologies and Top Market ... — Aug 30, 2026 · The jet engine industry is among the most consolidated in global manufacturing, with four manufacturers supplying approximately 99% of aircraft engines and barriers to entry measured in development decades rather than capital outlay. All four raised full-year guidance during 2025 and the first half of 2026.」（https://trendxinsights.com/blogs/jet-engine-market-leaders-2026/）
   - 「航空機エンジン市場 | 市場規模 分析 予測 2026-2032年 【市場調査レ... — Jul 9, 2026 · 航空機エンジン市場の市場規模はどのように予測されていますか？ 2025年に889億6,000万米ドル、2026年には973億7,000万米ドル、2032年までには1,716億4,000万米ドルに達すると予測されています。 CAGRは9.84%です。 航空機エンジン市場の成長を促進する要因は何ですか？」（https://www.gii.co.jp/report/ires2084891-aircraft-engines-market-by-engine-type-aircraft.html）
   - 「Aircraft Engines Market - Global Forecast 2026-2032Aircraft Engine Market By Engine Type (Turbofan, Turboprop ...Aircraft Engines Market Report 2026 - Research and MarketsAircraft Engine Market Companies, Size & Trends 2026-2035 — The region’s aircraft engine opportunity spans high-thrust turbofans for widebody routes, efficient narrowbody engines for high-frequency domestic markets, turboprops fo」（https://www.researchandmarkets.com/reports/5094037/aircraft-engines-market-global-forecast-2026）
-  - 「Aircraft Engine Market By Engine Type (Turbofan, Turboprop ... — Jun 16, 2026 · GE Aerospace's GE9X engine powers Emirates' Boeing 777X fleet, which is expected to enter service in 2026, and the GEnx engine services a portion of the existing 787 fleet operated by Gulf carriers.」（https://www.emergenresearch.com/jp/industry-report/aircraft-engine-market）
 
 ## 産業用ドローン（commercial drone）
 - 文脈：6 航空・宇宙 ②無人航空機
@@ -2590,6 +2590,8 @@
 ## 船舶修繕（ship repair）
 - 文脈：8 造船 ②船舶修繕
 - 痛み・損（深さの印）：
+  - 「国内の造船会社の受注残（手持ち工事量）は、6月末現在3508万CGTに達するものと集計された」（https://japan.hani.co.kr/arti/economy/43973.html）
+  - 「受注残基準の世界の造船所順位集計で、サムスン重工業や現代重工業、大宇造船海洋、現代三湖など国内の造船所が1～4位を独占した」（https://japan.hani.co.kr/arti/economy/43973.html）
   - 「ウクライナ軍、ロシア最大のオムスク製油所を初攻撃 稼働停止で燃料…」（https://tokyonewsmedia.com/archives/21191）
   - 「舶用エンジン大手のジャパンエンジンコーポレーション（J-ENG）は、2026年4〜6月期の受注高が104億9,000万円（前年同期比22.9%増）、6月末の受注残高は375億6,000万円（同36.3%増）でした」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
   - 「厚板・舶用エンジン・船舶塗料など裾野の部材メーカーで受注・受注残の増加が数字として出ており、AIロボットや人材育成サービスなど造船所を直接の顧客としない分野にも事業機会が広がっています」（https://sellwell.jp/column/shipbuilding-industry-growth17-2026/）
@@ -2603,57 +2605,59 @@
   - 「後継者難倒産が高止まり、10月は過去最多」（https://www.logi-today.com/991055）
   - 「造船・舶用に関わる人の必修ニュース 2026年8月第2週｜中国受注残トップが恒力造船に交代・韓国2強の受注爆発・川重24%増益──これだけ押さえれば情報通」（https://zosenblog.com/zosen-hitode-fukayomi/）
   - 「中国の受注残首位が新興・恒力造船に交代、HD現代の上期受注90%増、川崎重工の船舶部門24%増益、商談は2030年代納期へ」（https://zosenblog.com/zosen-hitode-fukayomi/）
-  - 「他方で、職人不足や高齢化で技能継承が進まないほか、協力会社の廃業なども重なり、増産要請に人的・設備面で余力に乏しく、受注は堅調でも売上計上が進まない例もみられた」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「また、ティア2における倒産（経営破綻）のリスクが高まる「債務超過（自己資本がマイナス）」の割合は、サプライチェーン全体で2024年度に12.82％となった」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
 - 顧客（金を払う側）：
-  - 「工場内AMRの自律性向上に5GとAI、NVIDIA」（https://www.logi-today.com/991055）
-  - 「⚫ 部品調達を含めて国内に基盤を有し、」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「⚫ 国内生産比率が約８割、地域生産比率９割以上であるのに加え、ほぼ全ての部品を国内調達しており、地域の経」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「⚫ 受注と竣工の期間が長い（近年は３～４年）」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「船舶受注後（船価確定後）に材料を調達するため、物」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「建造能力拡大には長期間・多額の設備投資が必要」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「⚫ こうした市況変動のため、大規模な施設・設備投資のリスクが大きい」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「の受注を行い、今後建造量の増」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「⚫ 世界的な発注の低迷の中、2020年にかけて日本の受注量・シェアが減少」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「修繕ヤードはむしろ減少する傾向にあり、大型船を手掛けることができる修繕ヤードは、三井造船由良工場（和歌山）、常石造船カンパニー（広島）、佐世保重工（長崎）、三菱重工…」（https://www.jmd.co.jp/article.php?no=115253）
-  - 「株式会社帝国データバンクは、保有する「商流圏」データをもとに、国内の主要造船12社・グループに対して部品などのモノやサービスを提供する周辺産業をサプライチェーン企業とし、財務や海外輸出の視点を加えて調査・分析を行った」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「造船サプライチェーンを構築する企業は全国に1万8766社判明し、年間最大3兆3335億円規模の取引が、造船サプライチェーン内で発生していることが判明した」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「官民ともに船舶受注の拡大が見込める点は追い風となるが、建造現場での「人手不足」を補う生産性向上が課題」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「[注] 業績等のデータについては、2026年1月時点における帝国データバンクが保有する企業概要ファイル（COSMOS2、約150万社収録）、および企業信用調査報告書（CCR、約200万社収録）、外部情報などを基に集計した」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「参考:＜主要造船12社・グループ＞日本造船工業会に所属する造船企業」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
+  - 「以下であった我が国船主による中国造船所への発注割合びが、こご数年で 3<4 割にまで」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「併せて、日本企業の受注拡大を後押しするために、」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「諸外国と同様の支援措置を導入することも重要である」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「さらに、日本の強みである舶用機器メーカー、ひいては海事産業全体のさらなる競争」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「力を確保するために、海外企業との提携等に日本連合で戦略的に取り組のべきである」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「日本政府は、日本下業が海外企業と提携等を行うにあたっての信用力強化和や、提携等を」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「行う海外企業とのシナジー向上のために必要な追加投資等に資する金融面・財政面で」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「を活用して、DX 技術を駆使したバーチャルエンジニアリングや企業の業態を超えたデー」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「タ連携の導入を加速し、船舶の開発設計建造システムを抜本的に高度化*効率化すると」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「繋げるための国内船主による発注喚起への支援策を講じるべきである」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「船の導入促進のための国際的枠組みの早期条約化を果たすなど、我が国造船業の優位」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「そのため、政府は、新たな仕組みを構築し、日本企業が海外において提携*技術供与や」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「5.日本船主等の競争力強化*発注喚起を通じた安定的な新造船二要の確保」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「維持し続けるため、支配船腹量を維持・拡大するとともに、新造船の発注促進を通じた人造」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「船業の安定的な受注量を確保すべぐ、本年度未に期限が到来する船舶の特別償却制度」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
 - 顧客の顧客（発注元が求めること）：
+  - 「3.脱炭素化への対応等を通じたゲームチェンジ」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「防衛省、海上保安庁」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「出典：ジャパンマリンユナイテッド、防衛省、海上保安庁」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「３．脱炭素化への対応等を通じたゲームチェンジ」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「防衛省、海上保安庁の船舶の全てを建造・修繕」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「【事項要求】日米協力を踏まえた造船についての強靭なサプライチェーンの構築 ＋ 造船分野関連 1,203億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「国交省、脱炭素・エネルギー転換で知見共有、北東アジア港湾局長会議」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
+  - 「《シリーズ》海外船社の視点と展望2026、CMB.TECHのサベリスCEO、事業多角化と脱炭素化が柱、アンモニア・水素燃料船導入を牽引」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
+  - 「基幹労連の来春闘、賃金改善要求1.5万円以上で検討、格差改善分も上乗せへ」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
+  - 「国交省、脱炭素・エネルギー転換で知見共有、北東アジア港湾局長会議」（https://www.kaijipress.com/news/old/2001/11/15670/）
+  - 「《シリーズ》海外船社の視点と展望2026、CMB.TECHのサベリスCEO、事業多角化と脱炭素化が柱、アンモニア・水素燃料船導入を牽引」（https://www.kaijipress.com/news/old/2001/11/15670/）
+  - 「基幹労連の来春闘、賃金改善要求1.5万円以上で検討、格差改善分も上乗せへ」（https://www.kaijipress.com/news/old/2001/11/15670/）
   - 「ワンハイ、高雄港の新CT開業、処理能力2倍、スマート化・脱炭素化推進」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
   - 「【OXExpo】横浜市、環境NGOと覚書締結、港湾・海運の脱炭素化へ国際連携」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
   - 「ワンハイ、高雄港の新CT開業、処理能力2倍、スマート化・脱炭素化推進」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「【OXExpo】横浜市、環境NGOと覚書締結、港湾・海運の脱炭素化へ国際連携」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「風力補助推進・性能予測の蘭ソフト、NKの革新技術認証を取得」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
-  - 「風力補助推進・性能予測の蘭ソフト、NKの革新技術認証を取得」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「風力補助推進・性能予測の蘭ソフト、NKの革新技術認証を取得」（https://www.kaijipress.com/news/shipbuilding/2026/04/200841/）
-  - 「官公庁船や内航船の修繕需要が増える中で、地域のドックがその受け皿になれるかが問われます」（https://digital-supporter.net/mirai-ai/17invest/senpaku-shuuzen.html）
-  - 「国内修繕リソースを柔軟に活用し、外航船・内航船・官公庁船の修繕需要の拡大に対応できる体制を構築することが目標です」（https://digital-supporter.net/mirai-ai/17invest/senpaku-shuuzen.html）
-  - 「・内航船や、増加・複雑化する官公庁船の修繕需要に確実に対応できるよう、官公庁船の修繕時期の平準化を図る」（https://digital-supporter.net/mirai-ai/17invest/senpaku-shuuzen.html）
-  - 「備えた護衛艦といった官公庁船、 洋上風力発電の建設やメンテナンスに活用する特殊な船」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「国際海運における 脱炭素化に 貢献する ことができるポテンシャルがあり、 九州地域は国際」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「上記の各事業者（OEM ）のもと、それぞれ約 100～500 社程度の事業者がサプライチェー」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「支える数百社規模のサプライヤーが市内を中心に集積している」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「300 社のサプライヤーが集積している」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「ダイムラーT、欧州販売・整備網6割拡大計画」（https://www.logi-today.com/991055）
-  - 「《連載》欧州海運レポート⑦、欧州銀の積極融資、競合激化でSLBが苦境、中国リース復権で」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
-  - 「LNG船、新造発注は来年も年間100隻規模か、韓国に加え中国も強気予測」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
-  - 「記者座談会／造船この1カ月、中国造船、「異次元」の拡大続く」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
-  - 「・主要修繕ドック一覧（東アジア・欧州・中東編）」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「《連載》欧州海運レポート⑦、欧州銀の積極融資、競合激化でSLBが苦境、中国リース復権で」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「LNG船、新造発注は来年も年間100隻規模か、韓国に加え中国も強気予測」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「記者座談会／造船この1カ月、中国造船、「異次元」の拡大続く」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「具体的な国名の記載はないが、関係筋によると、米国建造船などが想定されているという」（https://www.jmd.co.jp/article.php?no=314367）
-  - 「米国政府による中国建造船への入港料政策などを踏まえ浮上したようだ」（https://www.jmd.co.jp/article.php?no=314367）
-  - 「2022年以降、日本船主の発注に占める中国造船所の割合」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai10/shiryou4.pdf）
-  - 「さらに２０２６年２月２８日に米国及びイスラエルがイランに対す」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
-  - 「⚫ 中国、韓国は海事産業に対して強力な政策的支援を行っている」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
-  - 「（中国の価格は日本の６０」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
-  - 「⚫ 一方、中国、韓国の海上輸出入貨物量が世界の海上輸送量に占める割合」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
+  - 「不況を経験するとともに、近年は、中国・韓国との競争激化に加え、一部事業者による造」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「以下であった我が国船主による中国造船所への発注割合びが、こご数年で 3<4 割にまで」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「さらに、米国の中国建造船に対する入港料上乗せ措置に代表される、中国造船業への依」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「199O年以降に台頭してきだ韓国、中国の造船業が、後発の利を活かした大規模かつ先」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「また、生産のみならず、設計においても、中国では、国営造船所が設計機能を一が所に」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「進させる技術協力等のプログラムを設けることで、自由で開かれたインド太平洋構想へ」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「具体的には、米国造船所の技術力向上に貢献することを目的とした提携*技術供写の」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「開かれたインド太平洋構想へ貢献するとともに、日本の造船産業や安全保障にも資する」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「ける米軍艦船の修繕の拡大に向けた、米国との協力を着実に進めるべきである」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「国内造船所における同志国等の艦船の建造・修繕を拡大し、インド太平洋地域における建」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「船舶の修繕ではパーツを解体して部品の摩耗や損傷の具合など、中身を確認する工程が発生するが、日本籍の外航船の場合、船主の判断で、中国などでも修繕が行われている」（https://wedge.ismedia.jp/articles/-/40499?page=2）
+  - 「「日本で最新鋭の技術力を用いて外航船を建造しても、中国をはじめ、海外で修繕されれば中身を見られてしまう」（https://wedge.ismedia.jp/articles/-/40499?page=2）
+  - 「自民党が在大阪中国総領事館主催会合への出席自粛を要請 薛剣総領事…」（https://tokyonewsmedia.com/archives/21191）
+  - 「インド発の成長戦略でホンダ超えへ スズキ、世界販売355万台を計…」（https://tokyonewsmedia.com/archives/21191）
+  - 「韓国、上半期の造船受注４年ぶりに再び世界１位…「仕事多いのに人手不足」深刻 : 経済 : ハンギョレ新聞」（https://japan.hani.co.kr/arti/economy/43973.html）
 - 自社の競合（商社・代理店・仲介）：
+  - 「ＩＭＣ、センブコープ改修船事業の日本総代理店に | - | ニュース | 海事プレスONLINE」（https://www.kaijipress.com/news/old/2001/11/15670/）
+  - 「ＩＭＣ、センブコープ改修船事業の日本総代理店に」（https://www.kaijipress.com/news/old/2001/11/15670/）
+  - 「石川島播磨重工の子会社、アイ・エイチ・アイ・マリン（ＩＭＣ、今清水義紀社長）は12月１日、センブコープ・マリン・グループの船舶改造・修理事業の日本総代理店として業務を開始する」（https://www.kaijipress.com/news/old/2001/11/15670/）
+  - 「ＩＭＣが代理店業務を行うのはシンガポール国内４...」（https://www.kaijipress.com/news/old/2001/11/15670/）
   - 「Claude Code Skills 使い方完全ガイド｜SKILL.mdの作り方・保存場所・Agent Skills標準化」（https://ai-revolution.co.jp/media/ai-in-shipbuilding/）
   - 「Agentic Visionや空間知能、人工意識FSR-ACを核とし、環境認識から状況理解、意思決定、エッジAI、さらにはロボットの行動分析まで、人と共生するロボティクスの実現に不可欠な技術・製品群を多角的に展開しています」（https://prtimes.jp/main/html/rd/p/000000458.000001318.html）
   - 「内装改修は任意性が高く、所有者の交代、チャーター向けの訴求力を高める改装、オーナーの好みに左右されるため、仲介取引の動向や個人オーナーの景況感に連動する」（https://www.gminsights.com/ja/industry-analysis/yacht-maintenance-and-refit-market）
@@ -2665,75 +2669,74 @@
   - 「ONE、シーノーティクスをシリア代理店に起用」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
   - 「海運業、船舶貸渡業、船舶代理店業」（https://www.dainichishouji.co.jp/clients/）
   - 「ONE、シーノーティクスをシリア代理店に起用」（https://www.kaijipress.com/news/shipbuilding/2026/04/200841/）
-  - 「ONE、シーノーティクスをシリア代理店に起用」（https://www.kaijipress.com/news/shipbuilding/2026/08/203904/）
-  - 「ONE、シーノーティクスをシリア代理店に起用」（https://www.kaijipress.com/news/shipbuilding/2026/03/199998/）
-  - 「・近年、エージェント型AI(Agentic AI)の発展もあり、産業や行政でのAI利活用の」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf）
-  - 「 エージェント型AI(Agentic AI)の社会実装やAIを軸とした経営改革（AX）の進展により、想定以上の付加価値の創出が期待されて」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/rm2026.pdf）
 - 政治（法・予算・規制）：
-  - 「大洋マリン工業は、その希少な認定を持つ整備工場として」（https://taiyo-marine.com/）
-  - 「当社は、三菱重工マリンマシナリ株式会社（MET型）、株式会社三井E&S（MITSUI MAN B&W NA・TCA型）の過給機整備認定工場として、貴社の過給機を確かな技術で保守いたします」（https://taiyo-marine.com/）
-  - 「三菱重工製過給機の整備認定業社であり、三井E&S、ヤンマーエンジニアリングの協力工場として長年の信頼と実績を築いております」（https://taiyo-marine.com/）
-  - 「日本海事協会認定溶接士が多数在籍し、ガス、アーク、TIG溶接など学びながら働ける環境があります」（https://taiyo-marine.com/）
-  - 「内閣官房「日本成長戦略」（2026年7月21日閣議決定）本文 p.20〜21:」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「舶の建造も担うとともに、 経済安全保障上不可欠な石油備蓄基地に 順次配置が予定されて」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「おいて強みを有する、いわば国内外の トップランナーであ り、とりわけ GHG 規制強化を背」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「経済安全保障推進法に基づく経済安全保障重要技術育成プログラム「K Program 」に」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「また、同 事業所では現在、政府の「造船業再生ロードマップ」に対応 し、政府支援」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「① 量産フェーズ金融の制度化：造船業再生基金・GX 移行債権・ツーステップローン」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「規制・制度改革 ・特区制度等の活用による許認可・制度の簡素化・迅速化（港」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「＜別表＞戦略産業クラスターに集積する投資案件 （補助金既採択案件に限定）」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
-  - 「FleetManagers.Net とは、あらかじめ船舶の詳細を入力しておくことで、ドック作業の仕様決定から見積取得、ヤード選定、予算管理から工程管理まで、大幅な省力化とコストの低減化をはかることのできる、中国生まれの次世代の船舶修理プラットフォームです」（https://www.komc.co.jp/solutions/）
-  - 「東京都港湾局・27年度予算要求、CT予約制の実証やモーダルシフト推進」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
-  - 「東京都港湾局・27年度予算要求、CT予約制の実証やモーダルシフト推進」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
+  - 「上記の危機を宮服し、数十年に一度のチャンスを掴ずべぐ、政府を挙げて、総合的かつ」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「そのような問題意識に立ち、海運・造船対策特別委員会及び経済安全保障推進本部に」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「役割を担つ重要な産業であることを政府において明確にするとともに、「日本の船は、日」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「経済安全保障推進法に基づき「有船体]を新たな特定重要物資として指定したつえで、」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「その際には、政府として、予見性と柔軟性を併せ持ちながら、造」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「その際、経済安全保障推進法に基づく支」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「ために、国主導による GOCO(Government-Owned, Contractor-0perated) の活用による」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「日本政府は、日本下業が海外企業と提携等を行うにあたっての信用力強化和や、提携等を」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「K Program(経済安全保障重要技術育成プログラム) 芯防衛生産基盤強化法の制度等」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「政府は、造船業界の産業競争力強化に資する取組に対して、産業競争力」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「いよつ、政府は独禁法上の基本的な考え方を整理して、産業界に周知するとともに、併」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「ニア等の新燃料船の開発普及のような、政府による新たな国家プロジェクトは連携の取」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「これらの取組を各地域において効果的に推進するため、政府は、造船業が地域雇用の」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「グブリーンイノベーション基金を活用した開発・実証を加速するとともに、騙後とも技術的」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「る国際連携等の経済安全保障上重要な取組を、我が国造船業に強みのある技術や我が」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
 - 経済（規模・価格・為替）：
-  - 「フリーランスが急増中 年間総報酬は約20兆円、派遣社員を上回る人…」（https://tokyonewsmedia.com/archives/21191）
-  - 「⚫ 令和7年度補正予算で1,200億円を措置」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「「官民投資１兆円」のフレーム」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「⚫ 「造船業再生ロードマップ」に基づき、2035年までに官民で１兆円規模の投資実現を目指す」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「（官:3,800億円規模）」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「（官民:2,800億円規模）」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「【造船業再生基金：成果目標の達成状況を見て検討し、10年間で合計3,500億円規模を目指す】」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「（民:3,500億円規模）」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「9,000億円規模の官民投資が計画」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai10/shiryou4.pdf）
-  - 「だけで 1 兆円」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai10/shiryou4.pdf）
-  - 「船舶修繕で 0.1兆円」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai10/shiryou4.pdf）
-  - 「（中国の価格は日本の６０」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
-  - 「※２ 日本の海事産業群全体 の付加価値額は４．４兆円、生産額 は１１．７兆円（２０２０年）であり、」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
-  - 「✓ 広島県 8,862 億円」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
-  - 「✓ 愛媛県 6,687 億円」（https://www.jpmac.or.jp/data/recommendation01/document01.pdf）
+  - 「船業を支援していく確たる意思を明確にするため、当面、国主導で1兆円以上の投資を可」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「３．建造の動向１．市場価格の動向 ２．受注の動向」（https://wwwtb.mlit.go.jp/tohoku/content/000338449.pdf）
+  - 「ゼロエミッション船等の生産基盤強化補助（R6年度開始分 5年間 ６００億円）」（https://wwwtb.mlit.go.jp/tohoku/content/000338449.pdf）
+  - 「2023年～2026年（５か年） 106億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「2024～2028年（5か年） 600億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「2025～2029年（5か年） 300億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「2024年～2028年（５か年） 120億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「GI基金408.8億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「財政融資：1,088億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「現在はLNG船とメタノール船の導入実証に年5億円規模」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「• 経済安全保障推進法に基づき「船体」を新たに特定重要物資に指定、国主導で1兆円以上の投資」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「討し、総額 3,500 億円規模を目指す」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「行債によるゼロエミッション船建造支援等を含め、官民連携して１兆円規模の投資」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「令和７年度 海事局関係補正予算案 1,208億円 ＋ 関係部局計上予算」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「１ 海事産業の競争力強化 1.8億円」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
 - 社会（人・担い手）：
-  - 「現場の人材不足が深刻で、ゼロエミッション船や次世代船舶の修繕にはより高い技術が必要です」（https://digital-supporter.net/mirai-ai/17invest/senpaku-shuuzen.html）
-  - 「②人材の確保・育成に向けた教育体制等の整備」（https://digital-supporter.net/mirai-ai/17invest/senpaku-shuuzen.html）
-  - 「・修繕人材の確保に向けて、新造船分野における人材確保・育成の取組と一体的に、女性も含めた働きやすい職場環境の整備、魅力ある職場づくりの在り方の検討、修繕業の魅力発信を行う」（https://digital-supporter.net/mirai-ai/17invest/senpaku-shuuzen.html）
-  - 「主要造船のサプライチェーン 全国1.8万社 取引規模は3兆円 受注「倍増」で1万人超の人手不足、試算生産性向上が課題に | 株式会社帝国データバンクのプレスリリース」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「主要造船のサプライチェーン 全国1.8万社 取引規模は3兆円 受注「倍増」で1�万人超の人手不足、試算生産性向上が課題に」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「官民ともに船舶受注の拡大が見込める点は追い風となるが、建造現場での「人手不足」を補う生産性向上が課題」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「他方で、職人不足や高齢化で技能継承が進まないほか、協力会社の廃業なども重なり、増産要請に人的・設備面で余力に乏しく、受注は堅調でも売上計上が進まない例もみられた」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「次世代燃料船などの技術開発や、設備投資、人材育成を重点的に支援する方針で、官民で1兆円規模の投資を行う計画も判明している」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「他方で、造船のサプライチェーン企業からは人手不足や職人の高齢化などに直面しており、設備更新による生産効率化などの対応に迫られている」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「なお、少子高齢化が今後も進み、就業者を確保できないことで現状より従業員数が1割減少した状態では、最大で計1.7万人が不足する試算となった」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「いずれの計画内容も、全国平均の水準を上回っており、老朽化した設備の更新や人手不足に対応した省人化投資といった需要は引き続き大きい様子がみられた」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「他方で、職人の不足や高齢化による技能継承の遅れ、設備投資への消極的な姿勢が造船サプライチェ―ンの成長を阻害するリスク要因となる可能性もある」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「近年は防衛・沿岸警備向け各種艦艇の修繕需要も旺盛となるなか、ドック等の設備を有する地域では「人手不足が顕著」という指摘はサプライヤーからも多く、今後は案件増に耐えうるだけの受注能力をそろえることができるかが焦点となる」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「昨今では少子高齢化で従業員の増加が難しいなか、受注増に対応するためには大幅な生産性向上を実現する設備投資が課題となる」（https://prtimes.jp/main/html/rd/p/000001290.000043465.html）
-  - 「知識を習得することができる九州大学や長崎総合科学大学、 特殊技能を有する 造船技能者」（https://www.cas.go.jp/jp/seisaku/chiikimirai2/sangyo-keikaku/pdf/keikaku14.pdf）
+  - 「併せて、人材不足や立地制約により失いつつある有船舶建造や修繕での競争力を補つ」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「2.地域や産学官連携による造船人材の育成*確保」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「造船人材が集まる魅力的かつ将来性が感じられる業界を目指していく」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「た上で、造船業全体としての人材確保・育成の取組を加速さするとともに、導地域単位で」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「具体的には、官民連携の下での造船人材の育成拠点の整備推進に加え、労務環境の」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「備などの人材確保に資する投資も積極的に支援すべきである」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「となった造船人材の確保・育成の先進的な取組を実効性・持続件のあるものとすべぐ、政」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「ってしてもなお不足する人材について、外国人実習生や特定技能外国人等による優秀」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「に合わせだ柔軟かつ効果的な技能等の習得ができるような受け入れ体制を構築しつつ、」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「また、人材送出国との間での人材育成交流を促」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「これらの取組を各地域において効果的に推進するため、政府は、造船業が地域雇用の」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「地域における人材育成拠点の整備等を戦略的に支援すべきである」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「なお、上記のような地域に着目した対策に加え、造船人材を含む我が国産業の人材確」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「国で育成した外国人材の有効活用を視野に入れながら、戦略的に進めることもーつの」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「との間での人材育成交流を促進させる技術協力等のプログラムを設けることで、自由で」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
 - 技術（新しい技術・実証）：
-  - 「自動運転AIの開発基盤高度化、ティアフォー」（https://www.logi-today.com/991055）
-  - 「デジタルツインを対話で構築、富士通が新技術」（https://www.logi-today.com/991055）
-  - 「スカリー、AI配送管理技術で米EC市場参入」（https://www.logi-today.com/991055）
-  - 「工場内AMRの自律性向上に5GとAI、NVIDIA」（https://www.logi-today.com/991055）
-  - 「床の凹凸を可視化、搬送自動化支える精密計測」（https://www.logi-today.com/991055）
-  - 「大館市、鉄道モーダルシフト実証を公開、内陸デポ構想実現へ」（https://www.kaijipress.com/news/shipbuilding/2026/06/202428/）
-  - 「大館市、鉄道モーダルシフト実証を公開、内陸デポ構想実現へ」（https://www.kaijipress.com/specialissue/issue_theme/2026/03/200010/）
-  - 「「設備投資」で必要な方向性として、作業の自動化▽生産性向上による建造期間の短期化▽複数隻の同時建造―を示した」（https://www.jmd.co.jp/article.php?no=314367）
-  - 「製造業30社が国産AIに結集へ ソフトバンク主導でフィジカルAI…」（https://tokyonewsmedia.com/archives/21191）
-  - 「富士フイルム、台湾で開発・製造・物流を集約」（https://www.logi-today.com/991055）
-  - 「道の駅を物流拠点に、北海道が地域配送実証」（https://www.logi-today.com/991055）
-  - 「ロボットハンドの把持制御に新機軸、5機能を集約」（https://www.logi-today.com/991055）
-  - 「⚫ 設備能力増強（大規模化・自動化等）による高効率化」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「⚫ 高付加価値の確保（ゼロエミッション船に代表される次世代船舶」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
-  - 「その中では、ゼロエミッション船を始めとする次世代船舶の需要が」（https://wwwtb.mlit.go.jp/tohoku/content/000366415.pdf）
+  - 「ゼロエミッション般等の次世代船舶が近い将来海運市場を巻すると見込まれている」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「統合し、新技術に対応し、効率的な生産を可能とする豊富な設計体制を構築している一」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「タ連携の導入を加速し、船舶の開発設計建造システムを抜本的に高度化*効率化すると」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「量族でない複雑な巨大構造物を建造する造船現場のロボット化を加速することで、深」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「接などの工程のさらなる自動化を実現するべきである」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「ニア等の新燃料船の開発普及のような、政府による新たな国家プロジェクトは連携の取」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「を商用化し、次世代船舶の分野での国際市場における支配力を獲得することを目指し、」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「グブリーンイノベーション基金を活用した開発・実証を加速するとともに、騙後とも技術的」（https://storage2.jimin.jp/pdf/news/policy/210931_2.pdf）
+  - 「向島ドックでは、「モノづくりは人づくりである」という考え方がある一方で、AIも積極的に活用する」（https://wedge.ismedia.jp/articles/-/40499?page=2）
+  - 「従来は、職人の勘や経験に頼る部分が大きかったのですが、これまでの実績やデータを基に、作業内容や手順、所要時間を整理して作業指示書を作成する際に、AIを活用しています」（https://wedge.ismedia.jp/articles/-/40499?page=2）
+  - 「属人的だった知見をAIによって見える化することで、職人の技能をデータという〝資産〟に転換して活用できるようになりました」」（https://wedge.ismedia.jp/articles/-/40499?page=2）
+  - 「自動翻訳やAIがあるのに、なぜ英語を学…」（https://wedge.ismedia.jp/articles/-/40499?page=2）
+  - 「グーグルAI検索に「参照拒否」 英国発の新ルールが突きつける課題…」（https://tokyonewsmedia.com/archives/21191）
+  - 「日本の社会ニーズに応じた船舶・機器を設計・開発」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
+  - 「③SC強靭化、システム開発」（https://www.meti.go.jp/policy/kyoso_seisaku/20251212003.pdf）
 - 検索結果の抜粋：
+  - 「船舶 修理の日本市場（ 2026 年～2034年） - Newscast.jp — 船舶 修理の日本市場（ 2026 年～2034年） - Newscast.jp Newscast.jp https://newscast.jp > news」（https://newscast.jp/news/5374038）
+  - 「船舶修繕強化へ官民219億円横浜市、造船クラスター計画策定 | 造船・... — 4 days ago · 横浜市は26日、船舶修繕能力の強化を柱とする「造船分野における地域産業クラスター計画」を公表した。 2035年までに官民で219億円を投資する目標を掲げ、港内の浚渫や全天候型浮きドックの建造、クレーンの増強などを進める構想。」（https://www.kaijipress.com/news/shipbuilding/2026/11/205949/）
+  - 「Japan Ship Repairing Market Size & Share, Demand 2034 — Nov 26, 2026 · Japan Ship Repairing Market Overview: The Japan ship repairing market size reached USD 2,537.8 Million in 2025. Looking forward, IMARC Group expects the market to reach USD 5,377.7 Million by 2034, exhibiting a growth rate (CAGR) of 8.70% during 2026-2034.」（https://www.imarcgroup.com/japan-ship-repairing-market）
   - 「「SEA JAPAN 2026」に出展 - 向島ドック株式会社 — 「SEA JAPAN 2026」に出展 - 向島ドック株式会社 向島ドック株式会社 https://www.dock.co.jp > info」（https://www.dock.co.jp/info/6893/）
   - 「Repair Service|TSUNEISHI SHIPBUILDING Co.,Ltd. — Our main dry dock, one of the leading facilities in Japan, can accommodate vessels up to 200,000-DWT. We can flexibly handle ships of various sizes, and make efforts to shorten the ship off-hire period.」（https://www.tsuneishi.co.jp/english/tech/repair/）
   - 「Japan Ship Repairing Market Size & Share, Demand 2034 — Nov 26, 2026 · Technological development and sustainability are boosting Japan's ship repair business, facilitating its growth. IMARC Group provides an analysis of the key trends in each segment of the market, along with forecasts at the country and regional level for 2026-2034.」（https://www.imarcgroup.com/japan-ship-repairing-market）
@@ -2746,13 +2749,12 @@
   - 「Ship Building and Repairing Market Report 2026 — Ship Building and Repairing Market Global Report 2026 provides strategists, marketers and senior management with the critical information they need to assess the market.」（https://www.researchandmarkets.com/reports/5939089/ship-building-repairing-market-report）
   - 「Ship Repair Industry Statistics | Verified 2026 Data ... — Nov 22, 2026 · The global ship repair and maintenance services market is projected at $40.33 billion in 2026, with demand supported by an ageing fleet, emissions compliance and expanding naval maintenance requirements.」（https://worldmetrics.org/ship-repair-industry-statistics/）
   - 「Repair Service|TSUNEISHI SHIPBUILDING Co.,Ltd. — We have 4 dry docks and 7 wharves. Our main dry dock, one of the leading facilities in Japan, can accommodate vessels up to 200,000-DWT. We can flexibly handle ships of various sizes, and make efforts to shorten the ship off-hire period.」（https://www.tsuneishi.co.jp/english/tech/repair/）
-  - 「Shipyards & Ship Repair Companies in Japan (Japan, Imabari) 2026 — 48 shipyards and ship repair companies in Japan (Japan, Imabari, Hiroshima) — drydocks up to 990 m, 1,414 documented vessel dockings in 12 months. Compare dock dimensions, facilities and repair track records.」（https://www.trusteddocks.com/shipyards/country/jp）
-  - 「2026 年 – ページ 6 – 広島・尾道の 船舶修繕 ・修理 — 2026 年 – ページ 6 – 広島・尾道の 船舶修繕 ・修理 向島ドック株式会社 https://www.dock.co.jp > 2026 > page」（https://www.dock.co.jp/2026/page/6/?pcview=on）
-  - 「船舶 修理の日本市場（ 2026 年～2034年）、 市場規模 （一般 ... — 船舶 修理の日本市場（ 2026 年～2034年）、 市場規模 （一般 ... Newscast.jp https://newscast.jp > news」（https://newscast.jp/news/5374038）
 
 ## LNG運搬船（LNG carrier）
 - 文脈：8 造船 ③LNG運搬船
 - 痛み・損（深さの印）：
+  - 「韓国の造船各社は今後3～4年分の受注残高を確保しており、当面の業績打撃は限定的だが、新規発注で後れを取り始めれば2028年以降のドック稼働率や高付加価値船の比率に影響し得る」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「【不動産69社】倒産危険度ランキング2027最新版！大手デベロッパーも上位にランクイン、1位・2位は経営悪化で資金繰りに窮する」（https://diamond.jp/articles/-/387553）
   - 「ハイブリッドSTaGEパッケージはタービンと補助ガスエンジンを組み合わせ、特定の輸送用途を取り込んでいるが、その受注残における3%のシェアは高い複雑性を反映している」（https://www.mordorintelligence.com/ja/industry-reports/lng-carriers-market）
   - 「カタールの北部ガス田拡張プロジェクトは2030年までに122隻の新造船を確保し、受注残の勢いを強化し、液天然ガスキャリア市場の成長を下支えしている」（https://www.mordorintelligence.com/ja/industry-reports/lng-carriers-market）
   - 「事業承継税優遇の特例延長 贈与負担減で廃業防止」（https://www.sanyonews.jp/article/1891626）
@@ -2766,9 +2768,14 @@
   - 「【寺崎電気産業】国策の造船活況が驚異の受注残に」（https://note.com/tag/LNG%E9%81%8B%E6%90%AC%E8%88%B9）
   - 「【寺崎電気産業（6637）3Q決算解説】｜船舶システム好調、700億円超の受注残が示す成長ポテンシャル」（https://note.com/tag/LNG%E9%81%8B%E6%90%AC%E8%88%B9）
   - 「円高は造船業に何をもたらすか──28年ぶり日米協調介入を深読み解説｜手持ち4年分の受注残・為替ヘッジ・プラザ合意の教訓」（https://zosenblog.com/zosen-hitode-fukayomi/）
-  - 「船価1億ドルで8億円変わる為替の重み、手持ち4年分の受注残への影響、為替ヘッジのしくみ、プラザ合意の教訓と今の違いまで、業界目線で整理しました」（https://zosenblog.com/zosen-hitode-fukayomi/）
-  - 「2005 年当初、受注残は 1 隻であった中国の Hudong-Zhonghua シッピングが受注高を 5」（https://eneken.ieej.or.jp/data/pdf/1359.pdf）
 - 顧客（金を払う側）：
+  - 「・発注者である荷主（電力・ガス事業者等）や海運事業者による国内造船所への継続的かつ安定的な発注を確保するとともに中長期的な需要サイド・供給サイドの協働に関する合意を得て、同合意に基づき、国内造船所における供給体制の構築を図る」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
+  - 「一方、発注する側から見ると、造れるかわからない造船所には注文しにくい」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
+  - 「を解くために、「長期で発注します」「その代わり体制を整えます」という約束を先に結ぼう、という考え方です」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
+  - 「また、構築すべき機能の「次世代LNG運搬船を開発する能力」は、地域の大学・高専の研究や、断熱材・低温機器などの地元企業の技術と結びつく可能性があります」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
+  - 「荷主（電力・ガス事業者等）や海運事業者による国内造船所への継続的・安定的な発注を確保し、需要サイド・供給サイドの協働に関する合意に基づいて供給体制を構築することが勝ち筋です」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
+  - 「・供給サイドによる技術獲得、技能者育成、設備投資等」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC276ZF0X20C26A1000000/）
   - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC276ZF0X20C26A1000000/）
   - 「これにより資金調達コストが低下し、民間銀行による融資が成立しやすくなります」（https://forourclimate.org/ja/insights/99）
@@ -2777,14 +2784,15 @@
   - 「2026年3月時点における、建造国別のLNG運搬船受注状況」（https://forourclimate.org/ja/insights/99）
   - 「1990年代以降、LNG運搬船の受注は韓国の3つの造船企業によって主導されてきました：」（https://forourclimate.org/ja/insights/99）
   - 「これらのタンクを商業規模で製造するための技術を国内で十分に有しておらず、海外企業から技術を利用するために数十億ドル規模の費用を支払っています」（https://forourclimate.org/ja/insights/99）
-  - 「公的資金によって裏付けられた保険、融資、保証、さらには出資は、日本の民間企業や民間銀行によるLNGプロジェクトへの参画を促進しています」（https://forourclimate.org/ja/insights/99）
-  - 「気候対策を先延ばしにする企業や政府の責任を追及し、訴訟を含む多様な法的戦略を用いて政策改善を促します」（https://forourclimate.org/ja/insights/99）
-  - 「韓国造船、人員不足で悲鳴 受注増もリストラ裏目に 中国勢の躍進許す - 日本経済新聞」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
-  - 「企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
-  - 「ウクライナ危機の余波などで液化天然ガス（LNG）運搬船の受注が急増する一方、不況期に人員を半減したことが裏目となり、建造を担う技術者が足りないためだ」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
-  - 「「造船業の受注量増加にもかかわらず、人材流出や採用難が深刻だ」」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
-  - 「中国の造船受注2.7倍 1〜6月、米国のイラン攻撃が追い風に」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
 - 顧客の顧客（発注元が求めること）：
+  - 「Hudong-Zhonghua ShipbuildingとJiangnan ShipyardがMISCやADNOC L&Sなどから受注を積み上げ、納期短縮と1隻あたり2億2,500万ドル（約360億円）水準の低価格攻勢が奏功したとの分析だ」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「国交省、脱炭素・エネルギー転換で知見共有、北東アジア港湾局長会議」（https://www.kaijipress.com/news/shipbuilding/2026/08/203904/）
+  - 「《シリーズ》海外船社の視点と展望2026、CMB.TECHのサベリスCEO、事業多角化と脱炭素化が柱、アンモニア・水素燃料船導入を牽引」（https://www.kaijipress.com/news/shipbuilding/2026/08/203904/）
+  - 「基幹労連の来春闘、賃金改善要求1.5万円以上で検討、格差改善分も上乗せへ」（https://www.kaijipress.com/news/shipbuilding/2026/08/203904/）
+  - 「天然ガスは脱炭素社会までの移行期をしのぐ重要なエネルギー源であるだけでなく、長期的にも利用されていくとみられている」（https://diamond.jp/articles/-/387553）
+  - 「LNG船は「つなぎ」か「本命」か IMO脱炭素ルールの攻防と日本の海運・造船の賭け｜宮野宏樹」（https://note.com/hirokimiyano/n/nb41586c419df）
+  - 「LNG船は「つなぎ」か「本命」か IMO脱炭素ルールの攻防と日本の海運・造船の賭け」（https://note.com/hirokimiyano/n/nb41586c419df）
+  - 「日経新聞が「潮目を読めず、海運・造船は脱炭素戦略を見定められずにいる」と書いたのは、まさにこの状態です」（https://note.com/hirokimiyano/n/nb41586c419df）
   - 「「LNGを「脱炭素化された燃料」として位置づけ、その利用拡大を推進する日本の政策は、排出削減に寄与しないだけでなく、日本のエネルギー安全保障が抱える根本的な課題の解決を先送りしているにすぎません」（https://forourclimate.org/ja/newsroom/1252）
   - 「2年間の納期ラグがスポット運賃の高止まりを維持し、抗力を5%削減する先進的な船体塗装などの限定的な改造を促している」（https://www.mordorintelligence.com/ja/industry-reports/lng-carriers-market）
   - 「造船所はデュアルフューエル水素設計のパイロットを実施しており、資産の将来性を確保し早期脱炭素プレミアムを獲得できる可能性がある」（https://www.mordorintelligence.com/ja/industry-reports/lng-carriers-market）
@@ -2792,15 +2800,11 @@
   - 「【OXExpo】横浜市、環境NGOと覚書締結、港湾・海運の脱炭素化へ国際連携」（https://www.kaijipress.com/news/shipbuilding/2026/08/203904/）
   - 「内航船や官公庁船はほぼ全て国内で修繕されている一方で、外航船の修繕は海外の特定国への依存度が高い」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
   - 「国内の修繕ドックに係る実態を踏まえ、海事産業群内でのデータの共有化や国内で修繕需要が見込まれる外航船・内航船・官公庁船の修繕能力向上、総合的な人材確保・育成を進めるとともに、同志国での修繕拠点の確保等を多角的に図る」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「・国内の修繕リソースを柔軟にフル活用できる形での国内で修繕需要が見込まれる外航船・内航船・官公庁船の修繕キャパシティの増加や、同志国との連携による我が国船主の外航船の修繕需要に持続的に対応できる体制の構築を目指す」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「・修繕ドックに係る実態の把握、海事産業群内でのデータの共有化等による技術力・生産性の向上や修繕工期の短縮、官公庁船の修繕時期の平準化を進める」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「修繕ドックの実態を踏まえ、海事産業群内でのデータ共有化、外航船・内航船・官公庁船の修繕能力向上、総合的な人材確保・育成、同志国での修繕拠点の確保」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「実態把握とデータ共有化で修繕工期短縮、官公庁船の修繕時期の平準化、ドック・クレーン・塗装・洗浄設備の拡充・高度化、AI・ロボット等で自動化・省人化、教育訓練と人材交流、同志国の修繕ドックの活用」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「巡視船や調査船などの官公庁船の修繕がある時期に集中すると、ドックが混み合い、ほかの船の修繕も滞ります」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「内航船や官公庁船はほぼ全て国内で修繕されている一方、外航船の修繕は海外の特定国への依存度が高いと原文は指摘しています」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「海事産業群内でのデータ共有化による修繕工期の短縮、官公庁船の修繕時期の平準化、AI・ロボット等による自動化・省人化に取り組みます」（https://digital-supporter.net/mirai-ai/seichou17/zousen.html）
-  - 「本記事を読むことで、読者は「LNG運搬船の新造船価格・納期動向が、今後数年のスポット運賃や長期傭船契約の交渉力学にどう跳ね返るか」を先回りして把握でき、エネルギー調達やシップファイナンスに関わる意思決定における判断材料としての「需給バランスの変曲点」を見極めるリスク回避の視座を得られる」（https://note.com/deltacf/n/n8540ff94f2e7）
 - 顧客の競合（奪いに来る側）：
+  - 「長期化するウクライナ戦争、米国の変節で弱まる停戦圧力 鶴岡路人氏」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
+  - 「造船、シェア低下に危機感 大型投資、LNG船再開も - 日本経済新聞」（https://www.nikkei.com/article/DGKKZO92099080S5A021C2TB1000/）
   - 「日本では2019年以降LNG運搬船の建造が途絶えている一方、韓国・中国の造船所は継続的に建造実績を積み重ねています」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
   - 「第7次エネルギー基本計画でLNGは「カーボンニュートラル実現後も重要なエネルギー源」と位置付けられ、米国・カタール等からの輸送需要でLNG運搬船の建造需要は拡大する見込みです」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
   - 「一方、韓国・中国造船所は継続的にLNG運搬船の建造実績を積み重ねている」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
@@ -2812,11 +2816,9 @@
   - 「2021年のCOP26では、米国とEUが主導して」（https://forourclimate.org/ja/insights/99）
   - 「欧州連合（EU）の代替燃料インフラ整備指令」（https://forourclimate.org/ja/insights/99）
   - 「中国、日本、ドイツの公的金融機関が」（https://forourclimate.org/ja/insights/99）
-  - 「1990年代以降、LNG運搬船の受注は韓国の3つの造船企業によって主導されてきました：」（https://forourclimate.org/ja/insights/99）
-  - 「韓国は低温貯蔵システム（クライオジェニック技術）における比較優位と専門性を有しており、LNG運搬船の船主にとって主要な建造先となっています」（https://forourclimate.org/ja/insights/99）
-  - 「しかし、韓国はLNG運搬船建造で優位に立つ一方で、貨物タンクを含む主要部品の多くを輸入に依存しています」（https://forourclimate.org/ja/insights/99）
-  - 「LNG運搬船の建造を加速する韓国・ハンファオーシャン」（https://forourclimate.org/ja/insights/99）
 - 自社の競合（商社・代理店・仲介）：
+  - 「【独自】NTTドコモに代理店100社削減構想が浮上、最大3400万円の“手切れ金”で経営譲渡の圧力も…内部資料で判明した「ドコモショップ大再編」の全貌とは？」（https://diamond.jp/articles/-/387553）
+  - 「12月4日の結論は、海運・造船だけでなく、エネルギー、商社、そして輸入品の価格を通じて私たちの暮らしにまで影響します」（https://note.com/hirokimiyano/n/nb41586c419df）
   - 「12. マーケティング、チャネル、販売代理店、顧客」（https://jp.pmarketresearch.com/lng-carrier-integrated-automation-system-ias-jp/）
   - 「表：LNG運搬船統合自動化システム (IAS)の販売代理店および顧客リスト」（https://jp.pmarketresearch.com/lng-carrier-integrated-automation-system-ias-jp/）
   - 「ロシアとウクライナ、米仲介の3カ国協議を再開 欧州含む安保を議論」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
@@ -2830,9 +2832,12 @@
   - 「代理店から、LNG バンカー船にあっては運行会社から、衛星電話などにより直ちに地」（https://www.mlit.go.jp/common/001012458.pdf）
   - 「https://www.r-agent.com/kensaku/kyujin/20250404-125-01-053.html」（https://note.com/oh_no/n/n279a56d625f6）
   - 「しかし、船舶仲介業者バンチェロ・コスタの集計では状況はさらに切迫している」（https://finance.biggo.jp/news/872adf75-d4ee-48da-abb3-2644ab2dc852）
-  - 「23日、グローバル船舶仲介会社アロー・シップブロキング・グループによると、世界の新造船発注サイクルは2030年代半ばに至ってようやくピークを迎え、4万6,000隻の船舶が15年にわたり新たに建造されると予測される」（https://biz.chosun.com/jp/jp-industry/2026/03/23/3ZDALGIYDNBQLPFWA76UVVSCHY/）
-  - 「2025年末時点で、日本の船社、需要家（商社、ガス会社、電力会社）のLNG船隊は約200隻※」（https://www.mlit.go.jp/maritime/content/002015885.pdf）
 - 政治（法・予算・規制）：
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGKKZO92099080S5A021C2TB1000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXMZO29727360T20C18A4X12000/）
+  - 「オーストラリア政府は、2026 年 10 月 14 日、国内向けガス供給留保制度法案を議会」（https://eneken.ieej.or.jp/data/13638.pdf）
+  - 「政府によれば、 この制度はオーストラリアの産業界や家庭のためにガス」（https://eneken.ieej.or.jp/data/13638.pdf）
   - 「今回は、公的資金 - すなわち政府資金 - が、LNG拡大を可能にし、後押しし、結果として正当化している構造に焦点を当てます」（https://forourclimate.org/ja/insights/99）
   - 「PFIは、公的投資の管理、政策実施の支援、経済成長に資する活動やプロジェクトへの資金供給を目的とした政府系金融機関です」（https://forourclimate.org/ja/insights/99）
   - 「これらは、LNG運搬船建造に対して政府支援付きの融資、保証、保険を提供しています」（https://forourclimate.org/ja/insights/99）
@@ -2843,28 +2848,24 @@
   - 「以上のとおり、LNG運搬船の果たす機能を経済安全保障上重要だと捉え直した上で、施策の実」（https://www.mlit.go.jp/maritime/content/002015885.pdf）
   - 「日本企業40社はなぜ中国の輸出規制対象に？中国専門家が理由を解説―台湾メディア」（https://www.recordchina.co.jp/pics.php?id=971462）
   - 「高市早苗内閣による造船業の国家戦略産業指定と、2035年目標（年間1,800万GT・3,500億円基金）」（https://note.com/deltacf/n/nef4aadcef86b）
-  - 「今治造船・常石造船など非上場大手の動向は直接株価に反映されにくいが、川崎重工業・三菱重工・IHI等の上場造船関連銘柄においては政府の3,500億円基金の配分先と受注回復の時間軸が株価の分岐点となるため、「人材確保施策の進捗」を決算説明会で質すことが今後の投資判断の核心になる」（https://note.com/deltacf/n/nef4aadcef86b）
-  - 「脱炭素規制（IMOの2050年ネットゼロ目標）を背景とした代替需要、老齢船の更新需要、LNG・アンモニア・メタノール等の代替燃料対応船の需要拡大——これらが重なり、造船所のオーダーブックは概ね2027〜2028年分まで埋まりつつある」（https://note.com/deltacf/n/nef4aadcef86b）
-  - 「2035年までに年間建造量を現在の約2倍にあたる1,800万総トンへ引き上げること、そのための10年間3,500億円規模の基金である」（https://note.com/deltacf/n/nef4aadcef86b）
-  - 「韓国政府は「K造船次世代イニシアチブ」として2028年までに9兆ウォン、2026年のR&D予算を前年比63%増の1,944億ウォンとするなど、資金面での手当ては急ピッチで進む」（https://note.com/deltacf/n/nef4aadcef86b）
-  - 「3,500億円基金の実施と国家戦略産業指定により、中堅・中小造船所への設備投資と人材育成支援は一定程度進む」（https://note.com/deltacf/n/nef4aadcef86b）
 - 経済（規模・価格・為替）：
+  - 「IHIは18年3月期の経常利益が210億円と、2月に発表した前回の予想から180億円下方修正した」（https://www.nikkei.com/article/DGXMZO29727360T20C18A4X12000/）
+  - 「JMUは非上場で業績を開示していないが、従来300億円超とみられていた18年3月期の赤字額がさらに拡大することになりそうだ」（https://www.nikkei.com/article/DGXMZO29727360T20C18A4X12000/）
+  - 「今治造船、26年3月期売上高が過去最高 LNG船建造「複数社で議論」」（https://www.nikkei.com/article/DGXMZO29727360T20C18A4X12000/）
+  - 「大島造船所、香焼工場に180億円規模投資 国の助成活用し増産へ」（https://www.nikkei.com/article/DGXMZO29727360T20C18A4X12000/）
+  - 「Hudong-Zhonghua ShipbuildingとJiangnan ShipyardがMISCやADNOC L&Sなどから受注を積み上げ、納期短縮と1隻あたり2億2,500万ドル（約360億円）水準の低価格攻勢が奏功したとの分析だ」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「約180億元（約4,300億円）を投資して年間建造能力を6隻から10隻に引き上げ、LNG船を建造できる中国の造船所も1カ所から5カ所に増えた」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「Jiangnan ShipyardはLNG運搬船を1隻あたり2億2,500万ドル（約360億円）で受注し、市場の基準価格を下回る条件を提示したと伝えられた」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「10月末時点の17万4,000㎥級LNG運搬船の新造船価は2億4,500万ドル（約390億円）で、超大型タンカー（VLCC）の1億3,150万ドル（約210億円）や超大型コンテナ船（2万2,000～2万4,000TEU級）の2億4,000万ドル（約380億円）を上回る水準だ」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC239390T20C26A6000000/）
+  - 「LNG運搬船統合自動化システム（IAS）の世界市場（2026年～2032年）、市場規模（ハードウェア、ソフトウェア）・分析レポートを発表 | 株式会社マーケットリサーチセンター」（https://www.atpress.ne.jp/news/9425401）
+  - 「2021年から2026年までの中東・アフリカ地域における国別（エジプト、南アフリカ、イスラエル、トルコ、GCC諸国）、タイプ別、およびアプリケーション別の市場規模が示されています」（https://www.atpress.ne.jp/news/9425401）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
   - 「LNG運搬船市場は、2032年までにCAGR7.71％で261億2,000万米ドル規模に拡大すると予測されています」（https://newscast.jp/smart/news/8465940）
   - 「CAGR（%） 7.71%」（https://newscast.jp/smart/news/8465940）
   - 「CAGRは7.71%です」（https://newscast.jp/smart/news/8465940）
-  - 「小麦粉ふるい機の世界市場（2026年～2032年）、市場規模（処理能力範囲：2000 kg/h、処理能力範囲：2400 kg/h、その他）・分析レポートを発表」（https://newscast.jp/smart/news/8465940）
-  - 「デッドシャフトプーリーの世界市場（2026年～2032年）、市場規模（直径：400 mm以下、直径：400～800 mm、直径：800 mm超）・分析レポートを発表」（https://newscast.jp/smart/news/8465940）
-  - 「ナイロン66ディップドコードファブリックの世界市場（2026年～2032年）、市場規模（破断強度 7.0、破断強度 14.0、破断強度 22.0、破断強度 32.0、破断強度 29.0）・分析レポートを発表」（https://newscast.jp/smart/news/8465940）
-  - 「アンジェリカ種子油の世界市場（2026年～2032年）、市場規模（複合精油、単一精油）・分析レポートを発表」（https://newscast.jp/smart/news/8465940）
-  - 「「BeReal」で同級生の下着姿撮影、40万円賠償命令 大阪地裁」（https://www.asahi.com/articles/ASV9251M1V92ULFA001M.html）
-  - 「政府は国内造船の再興に向けて総額3500億円規模の基金で後押しする」（https://www.nikkei.com/article/DGXZQOUC219ML0R20C26A4000000/）
-  - 「今治造船、26年3月期売上高が過去最高 LNG船建造「複数社で議論」」（https://www.nikkei.com/article/DGXZQOUC219ML0R20C26A4000000/）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC219ML0R20C26A4000000/）
-  - 「は外資 USD 30M 超で最大投資額の 30%（中央 60% + 地方 40% 負担）— 造船・舶用機器製造は対象業種」（https://globaldeal.io/finder/ja/articles/japan-south-korea-shipbuilding-market-entry）
-  - 「— 造船・舶用機器製造の FIPA グラント枠は最大投資額の 30%、地方政府（蔚山広域市、慶尚南道、釜山広域市、全羅南道）の追加補助 5-15% も乗る」（https://globaldeal.io/finder/ja/articles/japan-south-korea-shipbuilding-market-entry）
-  - 「LNG運搬船市場規模・シェア分析レポート2031年」（https://www.mordorintelligence.com/ja/industry-reports/lng-carriers-market）
 - 社会（人・担い手）：
+  - 「日本側は国内の専門人材不足やコスト競争力の低さ、零細な産業構造など構造的な限界から、自力での再建は困難と判断し、韓国政府と」（https://www.recordchina.co.jp/b999644-s39-c20-d0195.html）
   - 「ぴあ矢内廣社長「覚悟の給与削減」で雇用守る 赤字転落から最高益へ」（https://www.nikkei.com/article/DGXZQOUC276ZF0X20C26A1000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC276ZF0X20C26A1000000/）
   - 「「造船業の受注量増加にもかかわらず、人材流出や採用難が深刻だ」」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
@@ -2879,8 +2880,14 @@
   - 「地域未来戦略では、「造船所と連携した専門技能の育成プログラム」「工業高校・高専での造船・溶接教育の充実」といった形で書いておくと、投資の具体化に合わせて動きやすくなります」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
   - 「投資内容は、需要サイドによる長期安定発注と、供給サイドによる技術獲得・技能者育成・設備投資等です」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
   - 「韓国造船業の外国人ビザ廃止検討、現場は人手不足に懸念＝韓国ネット「韓国人雇用が先」「外国人なしでは…」」（https://www.recordchina.co.jp/pics.php?id=971462）
-  - 「Chosun Biz JP 掲載「日本造船人材難で受注1％台に低下」（2026年4月30日公開）を基礎情報として活用」（https://note.com/deltacf/n/nef4aadcef86b）
 - 技術（新しい技術・実証）：
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOGM11C3H0R10C22A4000000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGKKZO92099080S5A021C2TB1000/）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXMZO29727360T20C18A4X12000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXMZO29727360T20C18A4X12000/）
+  - 「造船業界の関係者も「中国がLNG運搬船市場でシェアを高めるのは自然な流れ」とし「韓国は技術開発で競争優位をできるだけ長く維持すべきだ」と語った」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOUC276ZF0X20C26A1000000/）
   - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC276ZF0X20C26A1000000/）
   - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUC276ZF0X20C26A1000000/）
   - 「これらの機関は本来、開発支援を目的としています」（https://forourclimate.org/ja/insights/99）
@@ -2889,14 +2896,12 @@
   - 「日本は、化石燃料への資金供給において国際的に大きな影響力を持ち、探査・開発から輸送、発電、最終消費に至るまで、バリューチェーン全体に関与しています」（https://forourclimate.org/ja/insights/99）
   - 「これらの仕組みは、海外のLNG輸出プロジェクトへの直接投資を促進し、日本をアジア太平洋地域におけるLNG開発の主要な推進役としています」（https://forourclimate.org/ja/insights/99）
   - 「過去10年間で、日本の公的金融機関は海外LNG開発プロジェクトに対して」（https://forourclimate.org/ja/insights/99）
-  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
-  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGKKZO60443160Y2A420C2FFJ000/）
-  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGKKZO92099080S5A021C2TB1000/）
-  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGKKZO92099080S5A021C2TB1000/）
-  - 「中国で開発・設計された17万5000立方メートル級の液化天然ガス（LNG）運搬船「海瀚号」が1月28日、大連で引き渡された」（https://spap.jst.go.jp/china/news/260201/topic_2_03.html）
-  - 「「密輸」「遠隔利用」が4割超 エヌビディアのAI半導体求める中国」（https://www.asahi.com/articles/ASV9251M1V92ULFA001M.html）
-  - 「収縮力は「世界最強」培養筋肉を開発 100円玉をくいっと持ち上げ」（https://www.asahi.com/articles/ASV9251M1V92ULFA001M.html）
 - 検索結果の抜粋：
+  - 「LNG船 の10月受注、中国5隻対韓国2隻…「K造船の庭」で初の ... — LNG船 の10月受注、中国5隻対韓国2隻…「K造船の庭」で初の ... BigGo ファイナンス https://finance.biggo.jp > news」（https://finance.biggo.jp/news/9f03a68b-04ff-476f-be76-cc9d7cca406c）
+  - 「LNG運搬船統合自動化システム（IAS）市場指標：市場規模、地域別内訳... — Nov 5, 2026 · LNG運搬船統合自動化システム（IAS）は、市民のLNGキャリアや軍用LNGキャリアにおいて、効率的な運航を実現するための重要なソリューションです。 これにより、貨物の積み卸し、航行監視、エネルギー管理が自動化され、運用パラメータが最適化されます。」（https://jp.linkedin.com/pulse/lng運搬船統合自動化システムias市場指標市場規模地域別内訳市場プレイヤー分析予測2026-2033-uotpe）
+  - 「LNG運搬船とは｜官民投資ロードマップの目標年3-5隻建造・投資の考え... — Oct 6, 2026 · ①LNG運搬船供給体制の構築（荷主・海運事業者による継続的で安定的な発注の確保と需要サイド・供給サイドの協働の働きかけ、合意に基づく供給体制の構築、集積地域での取組の検討）、②同志国との連携（日本の大規模なLNG需要を基盤に同志国の建造 ...」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
+  - 「Japan Liquefied Natural Gas (LNG) Carrier Market (2025-2031 ... — Japan's liquefied natural gas (LNG) carrier import shipments in 2024 continued to showcase high concentration, with the top exporting countries being the UK, Singapore, China, Australia, and Panama.」（https://www.6wresearch.com/industry-report/japan-liquefied-natural-gas-lng-carrier-market）
+  - 「Naming ceremony held for first Wind Challenger-equipped LNG ... — 13 hours ago · The Energy Bloom is scheduled to transport LNG for Tokyo Gas Co., Ltd. (President: Shinichi Sasayama; Head Office: Minato-ku, Tokyo). Equipped with two Wind Challenger units, hard sail wind-assisted propulsion system (Note 1), it becomes the first LNG carrier for a Japanese energy company to be fitted with a wind-assi」（https://www.ajot.com/news/naming-ceremony-held-for-first-wind-challenger-equipped-lng-carrier-serving-a-japanese-energy-company）
   - 「日本 の金融機関34社に共同書簡 17.7億ドルの LNG運搬船 融資 ... — 日本 の金融機関34社に共同書簡 17.7億ドルの LNG運搬船 融資 ... SFOC https://forourclimate.org > newsroom」（https://forourclimate.org/ja/newsroom/1252）
   - 「LNGを運ぶ船を海外任せにしない 日本が国産LNG運搬船の建造再開へ - ... — 日本が、液化天然ガスを運ぶLNG運搬船の国内建造再開へ動き始めました。国土交通省は2026年8月21日、造船業界、海運業界、荷主、関係省庁による「LNG運搬船の安定的な供給体制の構築に向けた懇談会」を開催しました。」（https://tech.antique-nagomi.com/2026/08/28/japan-domestic-lng-carrier-construction/）
   - 「LNG運搬船とは｜官民投資ロードマップの目標年3-5隻建造・投資の考え... — Oct 6, 2026 · LNG運搬船とは何か、官民投資ロードマップ（2026年7月21日）の原文と解説で。2019年以降途絶えた国内建造を再開し、2035年以降に年3-5隻建造の安定的供給体制を築く目標、需要サイドと供給サイドの協働、投資額は今後精査、人材1,000人規模の育成、自治体が地域未来戦略に生かす方法まで。」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
@@ -2907,11 +2912,6 @@
   - 「【市場調査レポート】 LNGバンカリングの日本市場（2026年-2034年） — The Japan LNG bunkering market reached USD 198.3 Million in 2025 and is projected to reach USD 321.3 Million by 2034, exhibiting a CAGR of 5.51% during 2026-2034. The rapid expansion of Japan's LNG-fueled vessel fleet and sustained government subsidies for LNG bunkering port infrastructure are the primary growth catalysts. NYK plans to construct 20 LNG-powe」（https://www.marketresearch.co.jp/data1/japan-lng-bunkering-market-2026/）
   - 「Japan LNG Carrier Market Size & Forecast 2032 — Oct 30, 2026 · Japan LNG Carrier Market is projected to reach USD 1,131 Million by 2032 from USD 817 Million in 2025, at a CAGR of 4.8% during 2026–2032.」（https://www.6wresearch.com/industry-report/japan-lng-carrier-market）
   - 「Japan LGC and VLGC LNG Shipyard Carrier Market 2026 — Japan LGC and VLGC LNG Shipyard Carrier Market is projected to reach USD 615 Million by 2032 from USD 415 Million in 2025, at a CAGR of 5.8% during 2026–2032.」（https://www.6wresearch.com/industry-report/japan-lgc-and-vlgc-lng-shipyard-carrier-market）
-  - 「Japan's Tokyo Gas to add LNG carrier in 2026 - Argus Media — Japan's Tokyo Gas to add LNG carrier in 2026 - Argus Media Argus Media https://www.argusmedia.com > 25446...」（https://www.argusmedia.com/ja/news-and-insights/latest-market-news/2544609-japan-s-tokyo-gas-to-add-lng-carrier-in-2026）
-  - 「LNGを運ぶ船を海外任せにしない 日本が国産LNG運搬船の建造再開へ - ... — 日本が、液化天然ガスを運ぶLNG運搬船の国内建造再開へ動き始めました。 国土交通省は2026年8月21日、造船業界、海運業界、荷主、関係省庁による「LNG運搬船の安定的な供給体制の構築に向けた懇談会」を開催しました。」（https://tech.antique-nagomi.com/2026/08/28/japan-domestic-lng-carrier-construction/）
-  - 「LNG運搬船とは｜官民投資ロードマップの目標年3-5隻建造・投資の考え... — Oct 6, 2026 · 答え： ①LNG運搬船供給体制の構築（荷主・海運事業者による継続的で安定的な発注の確保と需要サイド・供給サイドの協働の働きかけ、合意に基づく供給体制の構築、集積地域での取組の検討）、②同志国との連携（日本の大規模なLNG需要を基盤に同志国の ...」（https://digital-supporter.net/mirai-ai/17invest/lng-unpansen.html）
-  - 「Japan Lng Carrier Market Outlook, 2033 - Grand View Research — Oct 22, 2026 · This country databook contains high-level insights into Japan Lng Carrier Market Outlook from 2021 to 2033, including revenue numbers, major trends, and company profiles.」（https://www.grandviewresearch.com/horizon/outlook/lng-carrier-market/japan）
-  - 「韓国・中国に敗北？ LNG船受注 の現実！ 「400億円」超えで ... — 韓国・中国に敗北？ LNG船受注 の現実！ 「400億円」超えで ... merkmal-biz.jp https://merkmal-biz.jp > 業界動向」（https://merkmal-biz.jp/post/93452）
 
 ## 永久磁石（permanent magnet）
 - 文脈：9 マテリアル ①永久磁石
@@ -2932,38 +2932,44 @@
   - 「2026年上半期には新造船受注の72%を獲得し、受注残全体の65%を握る」（https://www.businessinsider.jp/article/2609-market-intelligence-transport-nothing-happens-until-something-moves/）
   - 「それでも保有するのは、利益が本物で、受注残が契約済みだから」（https://www.businessinsider.jp/article/2609-market-intelligence-transport-nothing-happens-until-something-moves/）
 - 顧客（金を払う側）：
-  - 「（２）廃磁石からのレアアース原料リサイクル技術の開発・導入 ................................................... 18」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「れが発生する等の事態が生じたこと、永久磁石の生産企業が主に中国、日本の２か国に偏っ」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「石製造が可能な中国企業が大幅な生産能力増強 を行うことにより日本のシェアが低下し続」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「8 例えば、エアコンの駆動用に永久磁石モーターを採用した場合、誘導モーターを採用した場合と比較すると約30％以上省エネであ」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「エネ家電や工場の自動化に伴う産業機器の需要増大等により、2030 年のネオジム磁石の」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「ては、日本が一定のシェア及び強みを有する分野だが、海外メーカーは、コスト競争力を」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「ネオジム磁石の世界市場 （生産量） における日本企業のシェアは、2021 年において、」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「約 15％、ドイツ企業のシェアは、約１％、残りを中国企業が占めている状況にあり、」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「世界全体がネオジム磁石を中国企業に大きく依存している12」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「ーについて、2020 年の世界シェア（生産台数）において日本企業が約半数を占めてい」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「動モーターは日本企業のネオジム磁石が搭載されていると考えられること、海外自動」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「車メーカーでも日本企業の磁石利用もあることから、電動車駆動モーターにおいては、」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「自国内で実施できる国であり、日本企業よりも低コストで永久磁石を製造することが」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「できること、さらに、大規模生産設備投資を行うことにより中国企業はシェアを拡大」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「しており、このままでは 2025 年には日本企業の世界シェアは 10％を下回ることが予」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
+  - 「特定国以外で高性能磁石の供給能力を持つのは事実上日本のみとされ、日本の磁石企業の不可欠性を高める絶好の機会とされています」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「目標は、2030年時点の需要量に対する生産能力の確保、2030年までの省レアアース/レアアースフリー磁石の量産技術の確立、2030年時点で国内供給される永久磁石の原材料の約3割をリサイクルで賄うことです」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「勝ち筋は、原材料の調達源を複線化した日本メーカーの高性能磁石の安定供給、レアアース使用量の削減による低コスト化、リサイクルによる国内自給率の向上です」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「政策パッケージには、技術開発支援、リサイクル設備投資への支援、国産磁石への切替え支援、技術流出防止、同志国との磁石リサイクルネットワーク構築が含まれます」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「今後、EVの普及等に伴い、世界需要は増加することが見込まれる中、日本磁石メーカーの自律性・不可欠性確保を図るためには、（１）原材料（レアアース）の安定調達確保、（２）需要増に対する磁石生産能力の確保などが課題」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・この状況に鑑み、①原材料の調達先の多角化に加え、②廃棄された磁石のリサイクルに係る技術開発及びスキーム確立、③省レアアース/レアアースフリー磁石等の開発や④永久磁石の製造能力増強を進める」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「（１）原材料の安定調達確保」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「①原材料の調達先の多角化 / ②リサイクル / ③省レアアース・レアアースフリー化」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「レアアースは産出や精製が一部の国に偏っているため、調達が止まると磁石が造れなくなります」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「磁石メーカーやモーター・自動車部品の工場がある地域では、磁石の生産ライン増強や国産磁石への切替えの動きが、地域の製造業に直接関わります」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「永久磁石の官民投資ロードマップは、原材料の調達先の多角化、磁石のリサイクル、省レアアース/レアアースフリー磁石の開発、製造能力の増強を進める計画です」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「欧米においては、磁石の安定供給確保に向けた国内生産支援等を行うとともに、一部の下流企業は日本製磁石からの調達も検討中」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「足下で、特定国以外で高性能磁石の供給能力を有するのは事実上我が国のみであるなど、我が国磁石企業の不可欠性の向上を図る絶好の機会」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・省レアアース/レアアースフリー磁石の技術開発・量産化や、レアアースの国内自給率向上に向けた、工程くずや使用済最終製品からの磁石の回収スキーム/技術の確立、レアアース分離精製技術開発/設備増強等の取組を通じ、安定供給を図ることが重要」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「原文はさらに、工場で出る」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
 - 顧客の顧客（発注元が求めること）：
-  - 「ウーバーイーツ側を公取委が聴取、飲食店に競合との契約制限を要求か」（https://www.asahi.com/articles/ASV2K25GJV2KULFA00VM.html）
-  - 「ISO認証取得工場による厳格な品質管理と、環境に配慮した製造プロセスを強みとし、日本国内の主要企業との取引実績を有しております」（https://www.neomagshop.jp/?srsltid=AY6E960YMV5YEt4fz9MV5aNNDY7FN8lBGJAh-K_KTvJPZEVAJqSvpVY1）
-  - 「ISO 9001（品質管理）とISO 14001（環境管理）のダブル認証を取得しています」（https://www.neomagshop.jp/?srsltid=AY6E960YMV5YEt4fz9MV5aNNDY7FN8lBGJAh-K_KTvJPZEVAJqSvpVY1）
-  - 「●温度特性に優れているので温度安定性が要求される用途や高温度状況（250-350°C）に最適」（https://mono.ipros.com/cg2/%E6%B0%B8%E4%B9%85%E7%A3%81%E7%9F%B3/）
-  - 「品質面では、TS16949, ISO,9001, ISO14001を認証取得（中国本社）しており、安定した品質管理の下、日々生産、改善に勤めていますので、高品質製品をお客様に自信を持ってお届けします」（https://mono.ipros.com/cg2/%E6%B0%B8%E4%B9%85%E7%A3%81%E7%9F%B3/）
-  - 「温度に対する磁力の変化が比較的小さく、温度安定性が要求される用途や高温度使用に適しています」（https://mono.ipros.com/cg2/%E6%B0%B8%E4%B9%85%E7%A3%81%E7%9F%B3/）
-  - 「1)発生磁界〜電磁力の論理計算→短納期試作→実測により、お客様の開発課題と磁場の関係を正確に抑えることができます」（https://mono.ipros.com/cg2/%E6%B0%B8%E4%B9%85%E7%A3%81%E7%9F%B3/）
-  - 「オーダーメイド磁石で基本形状の短納期製作や特殊形状の製作も弊社に相談して下さい」（https://mono.ipros.com/cg1/%E7%A3%81%E7%9F%B3/）
-  - 「要求仕様・製品仕様に合わせカスタマイズいたします」（https://mono.ipros.com/cg1/%E7%A3%81%E7%9F%B3/）
-  - 「磁気特性等のご要求仕様、あるいは製品図面等の製品仕様において、」（https://mono.ipros.com/cg1/%E7%A3%81%E7%9F%B3/）
-  - 「1：製作数 ２：納期 ３：目標価格などの条件を総合的に満足できる最善のご提案をさせていただきたいと考えております」（https://mono.ipros.com/cg1/%E7%A3%81%E7%9F%B3/）
-  - 「永久磁石市場の対象となるのは、永久磁性材料や部品を購入する相手先ブランド製造業者（OEM）およびエンドユーザーから得られる需要側の売上高である」（https://www.gminsights.com/ja/industry-analysis/permanent-magnet-market）
-  - 「この動向により、発電機のサプライチェーンへの参入資格を得た磁石サプライヤーには、複数年にわたる計画策定の機会が生まれる」（https://www.gminsights.com/ja/industry-analysis/permanent-magnet-market）
-  - 「高効率基準によって製品仕様が変わる場合、永久磁石同期モーターのサプライヤーには恩恵が期待できる」（https://www.gminsights.com/ja/industry-analysis/permanent-magnet-market）
-  - 「ただし、受注時期は更新サイクル、OEMの認証スケジュール、高保磁力材料の認定品の供給状況に左右される」（https://www.gminsights.com/ja/industry-analysis/permanent-magnet-market）
+  - 「クションプラン 「レアアース磁石及びモーター ： 欧州行動要求」 を公表しており、」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
+  - 「これを踏まえ、 経済産業大臣は、 取組の実施に当たり、 認定供給確保事業者がサプライヤー」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
+  - 「長期の安定供給確保に資するサプライヤーによる設備投資等が可能となるような取引価格」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
+  - 「基準・認証、規制」（https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html）
+  - 「BIS強制認証に直面するインド日系企業（1）製造業の7割に影響」（https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html）
+  - 「BIS強制認証に直面するインド日系企業（2）現地日系企業の声」（https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html）
+  - 「外縁見えぬ経済安保業務に情報要求の明確化を求める声（世界）」（https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html）
+  - 「磁場設計や接着作業、組立などOEMやODMでの対応も行います」（https://metoree.com/categories/5361/）
+  - 「【短納期！】 在庫品は即日発送、 国内外の調達ネットワークで短納期を実現！」（https://metoree.com/categories/5361/）
+  - 「又、強力な磁石の設計や接着、組立等もOEM・ODMで対応しています」（https://metoree.com/categories/5361/）
+  - 「市販品で流通が少ないグレードの製造可否や納期を社内確認してくれている段階であり、国内在庫や短納期の回答が得られれば非常に有力な選択肢となります」（https://metoree.com/categories/5361/）
+  - 「ISO認証取得工場による厳格な品質管理と、環境に配慮した製造プロセスを強みとし、日本国内の主要企業との取引実績を有しております」（https://www.neomagshop.jp/?srsltid=AY6E962haMvEwi-fGB6uQr5fXp937Cr_vZFVXtnLQhGDlJIYOMd2pBNQ）
+  - 「ISO 9001（品質管理）とISO 14001（環境管理）のダブル認証を取得しています」（https://www.neomagshop.jp/?srsltid=AY6E962haMvEwi-fGB6uQr5fXp937Cr_vZFVXtnLQhGDlJIYOMd2pBNQ）
+  - 「オーダーメイド磁石で基本形状の短納期製作や特殊形状の製作も弊社に相談して下さい」（https://mono.ipros.com/cg2/%E6%B0%B8%E4%B9%85%E7%A3%81%E7%9F%B3/）
+  - 「要求仕様・製品仕様に合わせカスタマイズいたします」（https://mono.ipros.com/cg2/%E6%B0%B8%E4%B9%85%E7%A3%81%E7%9F%B3/）
 - 顧客の競合（奪いに来る側）：
+  - 「・国内外の電動車（EVの駆動用モーター等）や風力発電、産業機械等向けの高性能磁石市場におけるシェア拡大を目指す」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「国内外の電動車・風力発電・産業機械等向けの高性能磁石市場でのシェア拡大が目標です」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・産官学連携による安価な省レアアース/レアアースフリー磁石の量産技術の確立」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「国内外の電動車（EVの駆動用モーター等）や風力発電、産業機械等向けの高性能磁石市場でシェアを拡大することです」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「国内外の電動車・風力発電・産業機械等向けの高性能磁石市場でのシェア拡大を目指します」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「中国のレアアース輸出管理（1）日本への磁石輸出に大きな影響 | 高まる経済安全保障リスク、各国・地域の自律性向上と不可欠性確保に向けた戦略とは - 特集 - 地域・分析レポート - 海外ビジネス情報 - ジェトロ」（https://www.jetro.go.jp/biz/areareports/special/2026/0101/5229e687b7a111eb.html）
   - 「具体的には、永久磁石の原材料であるレアアースが中国含む特定国」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
   - 「に依存しており、実際に 2010 年には中国によるレアアースの輸出管理措置、さらに、2025」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
   - 「れが発生する等の事態が生じたこと、永久磁石の生産企業が主に中国、日本の２か国に偏っ」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
@@ -2973,61 +2979,57 @@
   - 「永久磁石については、いずれの磁石においても、中国が世界最大の生産国となっている」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
   - 「自国内に保有することを強みにシェアを拡大し続けている」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
   - 「ては、日本が一定のシェア及び強みを有する分野だが、海外メーカーは、コスト競争力を」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「ネオジム磁石の世界市場 （生産量） における日本企業のシェアは、2021 年において、」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「約 15％、ドイツ企業のシェアは、約１％、残りを中国企業が占めている状況にあり、」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「世界全体がネオジム磁石を中国企業に大きく依存している12」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「ーについて、2020 年の世界シェア（生産台数）において日本企業が約半数を占めてい」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「一定数のシェアを維持していることが考察される」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「11 出典：米国エネルギー省(ＤＯＥ)「Rare Earth Permanent Magnets Supply Chain Deep Dive Assessment」2022、欧州原材料アライ」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
 - 自社の競合（商社・代理店・仲介）：
-  - 「「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め」（https://business.nikkei.com/atcl/gen/19/00620/080700030/）
-  - 「カタログに自社製品を登録されたい事業者様・販売代理店様へ」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「カタログに登録したい事業者・代理店様および、中小企業省力化投資補助金を活用して機器・製品を導入したい中小企業様どちらにもサポートを提供しております」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「本田通信工業では、電子部品商社としてのグローバルネットワークを活かし、「規制対象物質を含まない」手法でマグネットの安定供給を実現しています」（https://www.hondatsushin.co.jp/product/magnet/）
-  - 「経営課題解決に役立つ、M&A仲介の賢い使い方」（https://business.nikkei.com/atcl/gen/19/00620/080700030/）
-  - 「ILUKAは、同社のジルコンやイルメナイト等チタン原料の総代理店であるラサ商事のサポートも必要に応じて受けながら、この新たなレアアース製品の供給開始にともない様々な業界への販売を目指している」（https://www.iru-miru.com/article/68414）
-  - 「国内最大 約3400社 の代理店・取扱店情報を掲載中」（https://www.indexpro.co.jp/Category/1478）
-  - 「問題となっているのは、連邦取引委員会（Federal Trade Commission：“FTC”）が導入した新たな届出様式・情報提出義務が、HSR法上の権限の範囲を超えるか否か、及びそのコストと便益のバランスが合理的かどうかという点です」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
-  - 「The European Commission adopts the Foreign Subsidies Regulation Guidelines」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
-  - 「Seven Major Changes in the European Commission’s Proposal for an EU Digital Networks Act」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
-  - 「European Commission Proposes Targeted Amendments to NIS2 to Simplify Compliance and Align With Proposed Cybersecurity Act 2」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
-  - 「European Commission Proposes Cybersecurity Act 2: New EU Supply Chain Rules and Certification Reforms」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
-  - 「European Commission Announces 2030 Consumer Policy Strategy」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
-  - 「EU CBAM – Commission Proposes Expansion to Complex Metal Products」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
-  - 「European Commission Issues Guidelines on Article 18 of the European Media Freedom Act」（https://www.cov.com/en/news-and-insights/insights/2026/03/march-2026-monthly-roundup）
+  - 「商社・流通 / 50名未満」（https://metoree.com/categories/5361/）
+  - 「リチウムイオン電池パックの引き合いでしたが、まず代理店若しくは販売店からの確認となりました、回答も特に問題ありませんでした」（https://metoree.com/categories/5361/）
+  - 「メーカーメインのまとめて見積もり依頼だったので、販売店もしくは代理店メインで問い合わせできたらなお効率的かとおもいました」（https://metoree.com/categories/5361/）
+  - 「依頼当日に返信有りましたが、代理店を通さなければ見積りの提出は不可とのこと」（https://metoree.com/categories/5361/）
+  - 「結果、他代理店様から連絡があり、特定ユーザー向けとのことで今回は見送りとなりました」（https://metoree.com/categories/5361/）
+  - 「: 一部商社などの取扱い企業なども含みます」（https://metoree.com/categories/5361/）
+  - 「ランキングは、一部商社などの取扱い企業なども含みます」（https://metoree.com/categories/5361/）
+  - 「手数料等のマージンも頂いておりませんので、安心してご利用ください」（https://metoree.com/categories/5361/）
+  - 「多くの企業にご賛同いただき、10,000社以上のメーカー・代理店がメトリーに製品登録しています」（https://metoree.com/categories/5361/）
+  - 「「日本磁石工業」の代理店2社 注目ランキング【2026年】| Metoree」（https://metoree.com/companies/2215/distributors/）
+  - 「日本磁石工業の代理店が全国で2社」（https://metoree.com/companies/2215/distributors/）
+  - 「代理店の支店や営業所等の各地拠点情報も含めて探すことができます」（https://metoree.com/companies/2215/distributors/）
+  - 「全国の日本磁石工業の代理店2社」（https://metoree.com/companies/2215/distributors/）
+  - 「日本磁石工業を含め667社の代理店登録有り」（https://metoree.com/companies/2215/distributors/）
+  - 「日本磁石工業を含め54社の代理店登録有り」（https://metoree.com/companies/2215/distributors/）
 - 政治（法・予算・規制）：
-  - 「（４）法第三十条に規定する関税定率法に基づく職権調査の求めの実施等 .................................... 21」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「第７節 複数事業者が申請する供給確保計画の認定に関する事項 ...................................................... 26」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「第８節 供給確保計画の認定に当たって配慮すべき事項 ..................................................................... 27」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「第３節 安定供給確保支援独立行政法人基金の管理に関する事項 ...................................................... 28」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「に依存しており、実際に 2010 年には中国によるレアアースの輸出管理措置、さらに、2025」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「年４月にはレアアース及びレアアース磁石の輸出管理措置が実施され、磁石生産と供給に遅」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「する法律（令和４年法律第 43 号」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「③ 我が国及び諸外国・地域の政府及び民間の動向」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「20 この発表の中で、米政府は、サプライチェーン全体にわたる国内生産体制の強化、国産磁石の需要促進、リサイクルの促進、サプラ」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「このほか、英政府は、2022 年、 「将来に向けたレジリエンス：英国重要鉱物戦略」」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「2020 年、 「輸出管理法」 施行により中国製の規制品目を」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「含む製品の再輸出の際に、中国域外であっても中国政府の許可を義務付けた（規制」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「サビリティ等の規制と罰則を明文化している（2022 年９月現在 ： 未公布）」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「て、一部政府の支援もありつつ、鉱山開発から、分離精製設備の新設、磁石製造設」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「一部政府支援を受けた鉱山開発から磁石製造まで一貫製造を推進すべきとの提言が」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
+  - 「また、フィジカルAIのサプライチェーンを国内で確保することは経済安全保障上の」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「性認証制度や安全規制の在り方をAISIと連携しながら検討」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「不可欠であり、経済安全保障上極めて重要な物資」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「・政府調達や制度改革により初期需要を積極的に喚起し、開発投資支援で事業拡大を加」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「経済安全保障でよく使われる2つの考え方です」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・省レアアース/レアアースフリー磁石を含む国内磁石生産ラインの増強・自動化にかかる設備投資補助金」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「①国内投資支援：省レアアース/レアアースフリー磁石の技術開発支援、リサイクルの技術開発・設備投資への支援、環境配慮設計の技術開発、生産ラインの増強・自動化の設備投資補助金を進めます」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「①国内投資支援として省レアアース/レアアースフリー磁石の技術開発支援、リサイクルの技術開発・設備投資への支援、国内磁石生産ラインの増強・自動化への設備投資補助金、②需要創出・市場確保として国内製造業の国産磁石への切替え支援、③立地競争力強化として官民による技術管理の徹底と使用済み磁石のリサイクルスキーム整備、④国際連携として同志国との国際的な磁石リサイクルネットワークの構築を進めます」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「Q. 永久磁石の補助金や公募はありますか？」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「ロードマップには、省レアアース/レアアースフリー磁石の技術開発支援、リサイクルの設備投資への支援、国内磁石生産ラインの増強・自動化にかかる設備投資補助金、国産磁石への切替え支援などの方向性が書かれていますが、具体的な補助事業・予算・公募の内容は記載されていません」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「中国レアアース輸出規制と磁石輸入に関するJETROレポートまとめ」（https://www.magna-tokyo.com/news/2026/?p=32508）
+  - 「1. 輸出管理強化の概要（JETROレポートより）」（https://www.magna-tokyo.com/news/2026/?p=32508）
+  - 「中国政府は近年、経済安全保障上の観点から、レアアースを含む軍民両用（デュアルユース）品目について輸出管理を段階的に強化しています」（https://www.magna-tokyo.com/news/2026/?p=32508）
+  - 「4. 今回の規制強化の特徴（JETROの分析視点）」（https://www.magna-tokyo.com/news/2026/?p=32508）
+  - 「JETROの一連の分析からは、今回のレアアース輸出管理について、」（https://www.magna-tokyo.com/news/2026/?p=32508）
 - 経済（規模・価格・為替）：
-  - 「兆円を超える市場規模となることが予測されている9」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「10 国内の洋上風力発電の市場規模予測は2020 年度20 億円から2030 年度9,200 億円にまで増加することの試算もある」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「ス価格が７倍程度に高騰、永久磁石生産に遅れが発生した」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「1.量子コンピュータの産業化に向けた開発の加速及び環境整備【518 億円、国庫債務負担行為を含め 1,000 億円規模】（一部再掲）」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「2.宇宙戦略基金事業【1,000 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「3.再生・細胞医療・遺伝子治療製造設備投資補助金【100 億円、国庫債務負担行為を含め 380 億円規模】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「4.ディープテック・スタートアップに対する事業開発支援事業【76 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「5.スタートアップのグローバル化強化事業【44 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「6.大企業等のスタートアップ連携・調達加速化事業【2.1 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「7.地域大学のインキュベーション・産学融合拠点の整備事業【30 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「8.地域未来人材の育成に資する民間サービス等利活用促進事業【15 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「9.介護 DX を利用した抜本的現場改善事業【19 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「10.デジタルヘルスケア開発・導入加速化事業【9.2 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「開発促進事業【14 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
-  - 「12.地域の社会課題解決に向けたデジタルライフライン整備加速事業【58 億円】（再掲）」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
+  - 「しかし鉱山技師不足や中国の価格攻勢など課題は多く、日本の対中依存度も15年で90％から60～70％への低下にとどまる」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「2026年には中国以外に100億ドル（約1.6兆円）の公的資金が投じられる見通しで、各国で永久磁石の商業生産が始まれば、5年後に「勝利」の第一歩となる」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「同社は中国外で最大のレアアース加工拠点を運営し、米国防総省と9600万ドル（約150億円）の供給契約を締結」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「国防総省から4億ドル（約630億円）の出資を受けたMPマテリアルズ（MP Materials）は、2026年後半にも重レアアースの分離精製を開始する見通しだ」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「米国防総省出資4億ドル（優先株・ワラント、出資比率15%）＋NdPr価格110ドル/kgの10年間下限保証」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「こうした価格攻勢への対抗策として、米国防総省はMPマテリアルズとの契約で、レアアース磁石の主原料であるネオジム・プラセオジム（NdPr）酸化物の価格に「1キログラムあたり110ドル」の10年間の下限保証を設定した」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「2026年には、中国以外の供給網に対して100億ドル（約1.6兆円）規模の公的資金が投じられると予測されており、まさに大きな転換点を迎えている」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「（２）官民投資の具体像 ①投資内容、②投資額（注１）、③定量的インパクト：投資による経済波及効果（注２）」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「（注１）官民投資額については、当該分野に見識のある学者、シンクタンク、企業関係者などにより構成される戦略17分野の各WGでの議論を踏まえ、「主要な製品・技術」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「当該官民投資額は、官民投資ロードマップ策定後も、１）予算編成の過程を通じて、新たな発想や視点に基づく真に効果」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「（注２）経済波及効果については、各「主要な製品・技術等」の官民投資額及び当該官民投資による生産増加額をインプットとして、産業連関分析を実施して算出」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「的には、産業連関表を用いて、（１）当該製品・技術等に係る最終需要額（投資額・生産額）の増加が、生産工程の川上産業（部品、部素材、原料といった関連」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「20兆円の市場獲得を目指す」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「市場規模として50兆ドルが見込まれるとの見方（NVIDIA社）もある」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
+  - 「自治体側に4.4億円支払い命令 敦賀ごみ処分、差し戻し控訴審判決」（https://www.asahi.com/articles/ASV2K25GJV2KULFA00VM.html）
 - 社会（人・担い手）：
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOGM1428V0U5A610C2000000/）
+  - 「投資額は最低2億2,300万ドルで、520人以上の新規雇用を創出する予定だ」（https://www.jetro.go.jp/biznews/2025/09/1f3d39e3b988cc86.html）
   - 「「最上義光像」を鋳造、山形鋳物の老舗が破産 消えゆく伝統工芸の担い手」（https://business.nikkei.com/atcl/gen/19/00620/080700030/）
   - 「8.地域未来人材の育成に資する民間サービス等利活用促進事業【15 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
   - 「13.デジタル人材育成エコシステム構築事業【21 億円】」（https://mono-support.com/corona/keizaisanngyousyou_hoseiyosan2/）
@@ -3041,25 +3043,26 @@
   - 「AI導入を成果にする鍵は人、DXCのHuman+人材育成」（https://business.nikkei.com/atcl/gen/19/00620/080700030/）
   - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUC068VJ0W6A300C2000000/）
   - 「電気・配管工事の技能者不足が顕著、DC特需で一般建築にしわ寄せも」（https://xtech.nikkei.com/atcl/nxt/column/18/03562/041000005/?P=2）
-  - 「人材 (1)」（https://infobank-vn.com/import/vietnam-rare-earth-export-rules/）
-  - 「16.保育人材の確保」（https://www5.cao.go.jp/keizai1/keizaitaisaku/20251121_sesaku3.pdf）
 - 技術（新しい技術・実証）：
-  - 「（２）廃磁石からのレアアース原料リサイクル技術の開発・導入 ................................................... 18」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「（３）省レアアース磁石の開発等 ...................................................................................................... 18」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「（２）供給能力の維持又は強化のための継続投資又は研究開発 ...................................................... 25」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「まれる、 モーターの性能を決定付ける基幹部品であり、自動車等の輸送機器、ロボット等の」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「向けネオジム磁石の世界需要について、2017 年 0.8 万トンから2030 年 4.1 万トンまで増加することが試算されている（出典： 「次世代」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「自動車向け高効率モーター用磁性材料技術開発モーターに関する成果報告書」2022 年）」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「エネ家電や工場の自動化に伴う産業機器の需要増大等により、2030 年のネオジム磁石の」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「ネオジム磁石の製造に必要な特許ライセンスにより国内で製造される電動車駆」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「11 出典：米国エネルギー省(ＤＯＥ)「Rare Earth Permanent Magnets Supply Chain Deep Dive Assessment」2022、欧州原材料アライ」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「新しい鉱山の開発 に加え、米国や欧州に分離・」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「国際資源開発等、戦略的なサプライチェーンの強靱化を図るとしている」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「イチェーン強靱化に係る同盟国との協力、人材育成支援及び脆弱性軽減に向けた研究開発支援の方針を明示している」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「て、一部政府の支援もありつつ、鉱山開発から、分離精製設備の新設、磁石製造設」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「一部政府支援を受けた鉱山開発から磁石製造まで一貫製造を推進すべきとの提言が」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
-  - 「レアアース（特に重希土類）フリー磁石の磁石開発、磁石からレアアース原料リサイク」（https://www.meti.go.jp/policy/economy/economic_security/magnet/magnet_hoshin_260331.pdf）
+  - 「米MPマテリアルズやブラジルのメテオリック・リソーシズも開発を加速する」（https://finance.biggo.jp/news/31a8348a-a1ca-40cf-89bc-8bb8d56dd3a3）
+  - 「政策パッケージには、技術開発支援、リサイクル設備投資への支援、国産磁石への切替え支援、技術流出防止、同志国との磁石リサイクルネットワーク構築が含まれます」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・この状況に鑑み、①原材料の調達先の多角化に加え、②廃棄された磁石のリサイクルに係る技術開発及びスキーム確立、③省レアアース/レアアースフリー磁石等の開発や④永久磁石の製造能力増強を進める」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「自治体AIヤマトくんの開発者・記事の著者の解説」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「永久磁石の官民投資ロードマップは、原材料の調達先の多角化、磁石のリサイクル、省レアアース/レアアースフリー磁石の開発、製造能力の増強を進める計画です」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・国内では省レアアース/レアアースフリー磁石（重レアアースフリーネオジム磁石や完全レアアースフリー磁石等）の技術開発を並行的に実施中であり、早いものでは2028年度頃を目標に開発終了予定」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・省レアアース/レアアースフリー磁石の技術開発・量産化や、レアアースの国内自給率向上に向けた、工程くずや使用済最終製品からの磁石の回収スキーム/技術の確立、レアアース分離精製技術開発/設備増強等の取組を通じ、安定供給を図ることが重要」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「省レアアース/レアアースフリー磁石を開発中」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・省レアアース/レアアースフリー磁石の技術開発を進め、レアアース使用量削減による高性能磁石の低コスト化を図る」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「省レアアース/レアアースフリー磁石の技術開発で、レアアース使用量を減らし高性能磁石の低コスト化を図ります」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・省レアアース/レアアースフリー磁石の技術開発（重レアアースフリーネオジム磁石、完全レアアースフリー磁石等）」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・リサイクル設備（回収、選別、取出、分離・精製）の低コスト化・高効率化等の技術開発、設備投資」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「・省レアアース/レアアースフリー磁石を含む国内磁石生産ラインの増強・自動化」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「（回収・選別・取出・分離精製）の低コスト化・高効率化の技術開発と設備投資」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
+  - 「投資内容は、重レアアースフリーネオジム磁石や完全レアアースフリー磁石等の技術開発と、リサイクル設備の低コスト化・高効率化等の技術開発・設備投資です」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
 - 検索結果の抜粋：
+  - 「レアアース・ 永久磁石 の供給網再編2027–2030｜どの企業に — レアアース・ 永久磁石 の供給網再編2027–2030｜どの企業に note https://note.com > ビジネス > 営業」（https://note.com/wish11_11/n/n1b7747b16477）
+  - 「米ジョージア州知事、韓国 永久磁石メーカー のジェイエス ... — 米ジョージア州知事、韓国 永久磁石メーカー のジェイエス ... ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > biznews > 2025/09」（https://www.jetro.go.jp/biznews/2025/09/1f3d39e3b988cc86.html）
+  - 「「安定供給確保支援基金事業（永久磁石）に関する効果検証調査」の公... — Aug 5, 2026 · 国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「安定供給確保支援基金事業（永久磁石）に関する効果検証調査」の実施者を広く一般に公募いたします。 本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。」（https://hojyokin-search.jp/subsidy/a0WJ200000CDYv8MAH）
   - 「永久磁石 とは｜省レアアース化とリサイクルで2030年に ... — 永久磁石 とは｜省レアアース化とリサイクルで2030年に ... 日本DX地域創生応援団 https://digital-supporter.net > mirai-ai > eikyuu-jishaku」（https://digital-supporter.net/mirai-ai/17invest/eikyuu-jishaku.html）
   - 「2026 年10月 中国希土類系 永久磁石 輸出概況 日本 向けは214.6 ... — 2026 年10月 中国希土類系 永久磁石 輸出概況 日本 向けは214.6 ... Iru-miru.com https://www.iru-miru.com > article」（https://www.iru-miru.com/article/87453）
   - 「永久磁石モーター市場規模とシェアレポート、2034 年 — Nov 16, 2026 · 永久磁石モーター技術により励磁電流への依存性が低減され、動作効率と長期信頼性が向上します。 スマートファクトリー、電化への取り組み、次世代産業機器の採用の増加により、永久磁石モーターの市場分析と業界の見通しは再構築され続けています。」（https://www.fortunebusinessinsights.com/jp/業界-レポート/永久磁石モータ市場-101738）
@@ -3072,9 +3075,6 @@
   - 「Japan's Permanent Magnet Market Report 2026 - Prices, Size ...Tokyo Ferrite Mfg. Co., Ltd TOKYO FERRITE MFG. CO.,LTDjapan Permanent Magnet Market Size, Share,Trends, Growth ...Magna's Technology | Manufacturing and Sales of Permanent ...Magnetic Materials - Daido Kogyo Co., Ltd. — In 2023, the Japanese permanent magnet market increased by X% to $X, rising for the third consecutive year after two y」（https://www.indexbox.io/store/japan-permanent-magnets-market-analysis-forecast-size-trends-and-insights/）
   - 「永久磁石 に係る安定供給確保を図るための取組方針 令和5年 ... — 永久磁石 に係る安定供給確保を図るための取組方針 令和5年 ... パブリックコメント PDF https://public-comment.e-gov.go.jp > download」（https://public-comment.e-gov.go.jp/pcm/download?seqNo=0000291644）
   - 「2025年のお知らせ｜ 永久磁石 の製造 販売 - 株式会社マグナ — 2025年のお知らせ｜ 永久磁石 の製造 販売 - 株式会社マグナ magna-tokyo.com https://www.magna-tokyo.com > news > date」（https://www.magna-tokyo.com/news/date/2025）
-  - 「永久磁石 ブロックの世界 市場 （ 2026 年～2032年） — 永久磁石 ブロックの世界 市場 （ 2026 年～2032年） アットプレス https://www.atpress.ne.jp > news」（https://www.atpress.ne.jp/news/3640143）
-  - 「レアアースフリー 永久磁石市場 は2035年に49億 ... - Newscast.jp — レアアースフリー 永久磁石市場 は2035年に49億 ... - Newscast.jp Newscast.jp https://newscast.jp > smart > news」（https://newscast.jp/smart/news/4424103）
-  - 「永久磁石業界の最新動向：調達購買部門が知るべきサプライチェーン戦... — Oct 17, 2024 · 永久磁石は、電動自動車や再生可能エネルギーなどの分野で需要が急増しています。 しかし、その需要増加に伴い、供給側には様々な課題が生じています。 特に、稀土材料の供給不足や価格の変動が顕著です。」（https://newji.ai/procurement-purchasing-management/latest-trends-in-the-permanent-magnet-industry-supply-chain-strategies-that-procurement-departments-need-to-know/）
 
 ## グリーンスチール（green steel）
 - 文脈：9 マテリアル ②グリーン鉄
@@ -3089,6 +3089,12 @@
   - 「なお、ここでは2019年から2030年までに見込まれる減産の影響も考慮している」（https://transitionasia.org/low-carbon-steel-development-in-japan/?lang=ja）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUA302220Q6A730C2000000/）
 - 顧客（金を払う側）：
+  - 「EUの炭素国境調整措置、企業の排出量報告、消費者保護関連法により、日本のグリーンスチールで採用されるマスバランス方式の価値が損なわれる可能性」（https://forourclimate.org/ja/newsroom/1292）
+  - 「欧州の規制が鉄鋼の生産に伴う実際の排出量をより重視するようになる中、自動車メーカーなど、こうした鉄鋼を購入する下流企業が環境性能をうたう場合、グリーンウォッシングとの指摘を受けるリスクがあります」（https://forourclimate.org/ja/newsroom/1292）
+  - 「本分析では、日本のグリーンスチール認証方式が、EU炭素国境調整メカニズム（CBAM）、企業の排出量報告、消費者保護に関するルールとどのような関係にあるのかを検証しています」（https://forourclimate.org/ja/newsroom/1292）
+  - 「日本の大手鉄鋼メーカーの間で、マスバランス方式を用いた「GXスチール」、「グリーンスチール」の販売が広がっています」（https://forourclimate.org/ja/newsroom/1292）
+  - 「報告書で検証された基準の下では、欧州の購入企業がこうした証書を利用するだけで、購入した鉄鋼に伴う排出量を低く報告することはできません」（https://forourclimate.org/ja/newsroom/1292）
+  - 「認証を受けた鉄鋼を使用し、自動車などの製品を「低炭素」として販売する企業は、EUの消費者保護ルール上のリスクに直面する可能性があります」（https://forourclimate.org/ja/newsroom/1292）
   - 「それでもトラック業界の主要企業の一部は、いち早く動き出しています」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「は、より多くの業界の有力企業が大胆にネットゼロへの移行に取り組むことを後押しすることを目指しています」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「メルセデス・ベンツやゼネラルモーターズ（GM）は、電炉を主力とする鉄鋼メーカーから鋼材を調達するようになっています」（https://www.econetworks.jp/translationtips/2025/04/green-steel/）
@@ -3098,13 +3104,11 @@
   - 「調達戦略を改善するための、データに基づく5つのヒントをご紹介しています」（https://www.sylvera.com/ja/blog/green-steel）
   - 「プロジェクトの格付け確認や強みの評価、高品質なカーボンクレジットの調達に加え、プロジェクトの進捗状況のモニタリング（特に発行前段階で投資している場合）も可能です」（https://www.sylvera.com/ja/blog/green-steel）
   - 「Sylveraの無料デモを予約して、調達機能やレポーティング機能を体験しましょう」（https://www.sylvera.com/ja/blog/green-steel）
-  - 「スクラップを原料とする電気炉（EAF）生産によって排出量を40％削減した鉄鋼メーカーは、水素還元を行わなくても、他社とは明確に差別化されています」（https://www.sylvera.com/ja/blog/green-steel）
-  - 「しかし、いくつかの要因により、鉄鋼メーカーは二酸化炭素排出量の削減と、持続可能な鉄鋼の優先を迫られています」（https://www.sylvera.com/ja/blog/green-steel）
-  - 「自動車メーカー、建設会社、テクノロジー企業は、低炭素鋼を積極的に調達し、自社のバリューチェーン目標に組み込んでいます」（https://www.sylvera.com/ja/blog/green-steel）
-  - 「例えば、セメントメーカーは、既存の設備に炭素回収技術、代替燃料、あるいはクリンカー代替材を導入することで、排出量を段階的に削減することができます」（https://www.sylvera.com/ja/blog/green-steel）
-  - 「鉄鋼業界においては、脱炭素化の主要な道筋として、メーカーが生産プロセス全体を一から刷新することが求められます」（https://www.sylvera.com/ja/blog/green-steel）
-  - 「生産者は高炉・転炉（BF-BOF）設備に炭素回収・貯留（CCS）システムを後付けで導入することは可能ですが、回収率は限定的であり、コストも高額です」（https://www.sylvera.com/ja/blog/green-steel）
 - 顧客の顧客（発注元が求めること）：
+  - 「本分析では、日本のグリーンスチール認証方式が、EU炭素国境調整メカニズム（CBAM）、企業の排出量報告、消費者保護に関するルールとどのような関係にあるのかを検証しています」（https://forourclimate.org/ja/newsroom/1292）
+  - 「認証を受けた鉄鋼を使用し、自動車などの製品を「低炭素」として販売する企業は、EUの消費者保護ルール上のリスクに直面する可能性があります」（https://forourclimate.org/ja/newsroom/1292）
+  - 「マスバランス認証そのものが違法であるとは結論付けていません」（https://forourclimate.org/ja/newsroom/1292）
+  - 「なぜグリーンアイアン貿易が鉄鋼業界の脱炭素化を後押しするのか - SteelWatch」（https://steelwatch.org/steelwatch-explainers/greeniron/?lang=ja）
   - 「FMCは、企業の購買力を活用し、世界の排出量の30%を占める7つの「削減困難な」産業分野の脱炭素化を目指す世界的な取り組みです」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「この脱炭素化を実現する技術はまだ発展途上にあるため、「先駆者」は、若々しい例えを用いるならば、最初にダンスフロアに出る人たちです」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「これは、この製品に市場があることを鉄鋼サプライヤーに強く知らせるシグナルとなります」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
@@ -3116,27 +3120,24 @@
   - 「風力のモノパイル等にも利用されるなど、脱炭素化製品に必要不可欠な素材の一つである」（https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf）
   - 「・製鉄プロセスの脱炭素化に向けた技術開発は世界各国でも行われており、日本以外の」（https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf）
   - 「多くの海外鉄鋼メーカーも2050年カーボンニュートラルを宣言し、脱炭素化に向けた世界的」（https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf）
-  - 「脱炭素化技術を開発し、「グリーンスチール」を実現することが不可欠となる」（https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf）
-  - 「▪ パイロットプラント建設の遅延（納期遅延、作業遅延等）」（https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf）
-  - 「▪ 脱炭素政策やマクロ環境動向に伴う産業構造変化の影響」（https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf）
-  - 「－災害時のマニュアル整備やBCP訓練による被害の抑制」（https://green-innovation.nedo.go.jp/resources/pdf/development-co2-separation-recovery/item-001-2/vision-nipponsteel-001.pdf）
 - 顧客の競合（奪いに来る側）：
+  - 「グリーンスチールへの需要シグナルでは、別途、米国務省と世界経済フォーラム（WEF）が2021年に発足したFirst Movers Coalition（FMC）が同じく2023年9月、国際キャンペーン「ニアゼロ・スティール2030チャレンジ」を開始した」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「2028年までに米国への納入可能な量産規模の生産能力を備えた新規または改修プロジェクト」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「【EU】欧州製造業24団体、中・下流産業の競争力強化に向け新連合設立」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「【EU】欧州委、核融合戦略を初策定」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「【台湾】台湾、住民投票で脱原発撤回が可決」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「【中国】政府、太陽光発電の出力抑制是正で「利用率監視」へ」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「【国際】欧州大手7社、COP31で電化推進企業連合発足」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「【夫馬賢治の視点】米国中間選挙・民主党圧勝で米国政治はどうなるか？ [2026年11月号]」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
+  - 「現地ルポ／ニッポン・スチール・スロバキア（上）／欧州のインサイダーへ／...」（https://www.japanmetaldaily.com/articles/-/231429）
+  - 「英カラニッシュ社、２月にインドで初の国際会議／本紙も後援、読者には１０...」（https://www.japanmetaldaily.com/articles/-/231429）
+  - 「米国 GE Vernova製変圧器に日本製鉄が提供する低CO」（https://www.nipponsteel.com/product/nscarbolex/news/）
   - 「例えばスカニアの最初の一歩は、欧州の事業部門が2030年までに鉄鋼購入量の100%をグリーンスチールにすることを約束したことです」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「例えば欧州は、2005年以降、排出量取引制度（ETS）によって炭素に価格を設定しており、最近では炭素国境調整メカニズム（CBAM）を提案しました」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「一方、米国では、バイデン大統領のインフレ抑制法が、再生可能エネルギーやグリーン水素を含む気候変動対策技術に対して、数十億ドル規模の税額控除を提供しています」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「今後数十年にわたる世界経済のシミュレーションにおいて、気候変動が消え去る、あるいは化石燃料で製造された素材が安価で入手可能であり続けるというシナリオは一つもありません」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
-  - 「欧州中心に製品のライフサイクル全体の環境負荷を評価する動きが広がっており、環境負荷低減技術を用いた素材の需要が今後拡大するとみられている」（https://newswitch.jp/p/48765）
-  - 「日本製鉄による米USスチールの買収は、米国の政権交代に巻き込まれながらも、2025年6月18日に完了した」（https://business.nikkei.com/atcl/gen/19/00159/080100334/）
-  - 「買収額は141億8900万ドル（約2兆円）で、米国政府と結んだ国家安全保障協定により28年までに約110億ドル（約1兆6000億円）の追加投資も約束した」（https://business.nikkei.com/atcl/gen/19/00159/080100334/）
-  - 「投資額の妥当性について、6月19日に開催した記者会見に登壇した橋本英二会長兼最高経営責任者（CEO）は「2300万tの生産能力が2兆円というのは、1t当たり10万円と安価」と言い切った」（https://business.nikkei.com/atcl/gen/19/00159/080100334/）
-  - 「2-3 欧州の企業・政策は 2030 年低炭素製鉄実現にむけて動き出している ..................... 16」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「[BOX 3] 米国連邦政府の Buy Clean イニシアティブ .......................................... 53」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「図 5 主要国の電炉シェア ................................................................................ 10」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「図 18 鉄鋼製品の要求性能と電炉のシェア ............................................................ 37」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「欧州自動車メーカーなどを中心に、「グリーン」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「● 欧州などで始動している低炭素製鉄プロジェクトの半数は水素直接還元法を採用している」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「し、この方法の前提となるのは、安価なグリーン水素を大量に利用できることである」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
 - 自社の競合（商社・代理店・仲介）：
+  - 「払われる金銭的な金額であり、税、賦課金、手数料、温室効果ガス排出権取引制度」（https://content.forourclimate.org/files/research/EjE4Ulf.pdf）
   - 「ETC Energy Transitions Commission 1.5℃目標達成に向け、勧告等を行う、世」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
   - 「17 Energy Transitions Commission, “Keeping 1.5 ℃ Alive: Closing the Gap in the 2020s” （2021」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
   - 「出所： European Commission, COM(2026)100 (2026/3/4)、European Parliament, Draft Report PE792.067v02-00 (2026/9/9)」（https://www.meti.go.jp/shingikai/mono_info_service/green_steel/follow_up/pdf/004_03_00.pdf）
@@ -3151,8 +3152,11 @@
   - 「2020年代に入り、日本の7大商社が相次いで海外の再生可能エネルギーに手を伸ばしている」（https://www.decarbonation-tech.com/vehicle_103/）
   - 「グローバルインフォメーションはTechNavio（テクナビオ）の日本における正規代理店です」（https://newscast.jp/smart/news/3642637）
   - 「＜アジア最大の市場調査レポート販売代理店＞」（https://newscast.jp/smart/news/3642637）
-  - 「鋼材マージン低迷が鉄鋼メーカーの業績を圧迫」（https://www.nipponsteel.com/ir/individual/presentation/pdf/20250625individualbriefing.pdf）
 - 政治（法・予算・規制）：
+  - 「欧州の各国政府・州は 2030 年前に脱炭素化への道筋をつ」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
+  - 「し、うち 1237 社が目標設定の認定を受けている」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
+  - 「は影響力の低い企業や団体組織も巻き込み、より多くの企業や政府等が集合することで、低炭素／脱」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
+  - 「本政府も FMC に参加しており、積極的な活動が期待されている」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
   - 「また、規制という未知の要素もあります」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「各国政府は、炭素集約型の産業プロセスに課税したり、低炭素の代替手段を奨励したりする措置を、ますます講じています」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「そこでは、気候への圧力が素材の供給を圧迫し、規制による罰則のリスクを高めます」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
@@ -3164,26 +3168,22 @@
   - 「２５年度にグリーン鉄を導入する自動車メーカーのエコカー購入への補助金を増額したほか、２６年度からは公共工事での試行活用を始める」（https://newswitch.jp/p/48765）
   - 「政府は公共調達や採用製品の購入支援などで市場形成を後押しし、」（https://newswitch.jp/p/48765）
   - 「[BOX 3] 米国連邦政府の Buy Clean イニシアティブ .......................................... 53」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「政府の 2050 年シナリオに基づ」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「一方、政府の」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「政府含めて、製品や建物のデザイン・設計から中間処理、回収までを考えた、総合的な対策が必要で」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「持を考慮し、政府や自治体のリードのもとに地域のステイクホルダーと対話し戦略化していく必要がある」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
 - 経済（規模・価格・為替）：
+  - 「１０月の薄板輸入価格／９月比で２１００円上昇／数量は３０万トン台に増加」（https://www.japanmetaldaily.com/articles/-/231429）
+  - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょ...」（https://www.japanmetaldaily.com/articles/-/231429）
+  - 「世界のグリーンスチール市場は、2025年から2030年にかけて291億9,190万米ドル成長し、予測期間中のCAGRは43.8％になると予測されています」（https://www.gii.co.jp/report/infi2031017-global-green-steel-market.html）
+  - 「本レポートでは、世界のグリーンスチール市場について、包括的な分析、市場規模と予測、動向、成長要因、課題に加え、約25社のベンダーを対象としたベンダー分析を提供しています」（https://www.gii.co.jp/report/infi2031017-global-green-steel-market.html）
+  - 「第4章 市場規模」（https://www.gii.co.jp/report/infi2031017-global-green-steel-market.html）
+  - 「市場規模、2025年」（https://www.gii.co.jp/report/infi2031017-global-green-steel-market.html）
+  - 「第5章 市場規模実績」（https://www.gii.co.jp/report/infi2031017-global-green-steel-market.html）
+  - 「IEA World Energy Outlook 2025で参照されている炭素価格見通しの想定」（https://www.meti.go.jp/shingikai/mono_info_service/green_steel/follow_up/pdf/004_03_00.pdf）
+  - 「4.5万円/t 8.2万円/t」（https://www.meti.go.jp/shingikai/mono_info_service/green_steel/follow_up/pdf/004_03_00.pdf）
+  - 「HBI価格は財務省貿易統計（2024年度）より算定」（https://www.meti.go.jp/shingikai/mono_info_service/green_steel/follow_up/pdf/004_03_00.pdf）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUA302220Q6A730C2000000/）
   - 「例えば欧州は、2005年以降、排出量取引制度（ETS）によって炭素に価格を設定しており、最近では炭素国境調整メカニズム（CBAM）を提案しました」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「は大型電炉の導入などに総額８６８７億円を投じ、２８―２９年度にかけて国内３カ所で電炉転換を進める」（https://newswitch.jp/p/48765）
   - 「ＪＦＥスチールも３２９４億円を投じて西日本製鉄所倉敷地区（岡山県倉敷市）に大型電炉を導入する」（https://newswitch.jp/p/48765）
   - 「買収額は141億8900万ドル（約2兆円）で、米国政府と結んだ国家安全保障協定により28年までに約110億ドル（約1兆6000億円）の追加投資も約束した」（https://business.nikkei.com/atcl/gen/19/00159/080100334/）
-  - 「投資額の妥当性について、6月19日に開催した記者会見に登壇した橋本英二会長兼最高経営責任者（CEO）は「2300万tの生産能力が2兆円というのは、1t当たり10万円と安価」と言い切った」（https://business.nikkei.com/atcl/gen/19/00159/080100334/）
-  - 「生産能力は年間270万t、投資額は約58億ドルで、1t当たり約30万円と高い」（https://business.nikkei.com/atcl/gen/19/00159/080100334/）
-  - 「は、㎥当たりの改修額は 6.5 百万円なのに対し、2020 年代の改修は 10.2 百万円となっている25」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「トンとすると、上昇額は 3 万円程度、自動車価格の 1％程度であり、製品価格への転嫁が可能な水準と考えられる」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「「２兆円の基金を造成し、官民で野心的かつ具体的な目標を共有した上で、これに経営課題として取」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「2008 年から 2020 年までに 433 億円の政府支援のもとに進められてきた」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「イノベーション基金事業として、2030 年度までに 1,935 億円の助成が計画されている」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「年4兆円前後」（https://sasla.jp/knowledge/green-steel-japan.html）
-  - 「（2025年は約3.9兆円、」（https://sasla.jp/knowledge/green-steel-japan.html）
-  - 「前提として、日本の粗鋼生産は2025年に約8,068万トン（前年比4.0%減）と半世紀ぶりの低水準に沈んだ（」（https://sasla.jp/knowledge/green-steel-japan.html）
-  - 「を立ち上げ、2兆円の基金を造成（」（https://sasla.jp/knowledge/green-steel-japan.html）
 - 社会（人・担い手）：
   - 「さらに、人材不足も重要なリスクである」（https://www.nri.com/jp/media/column/mcs_blog/20260203.html）
   - 「GX分野への参入に際し新設備や新技術を導入する場合、その運用・保守が可能な技術系人材が必要となる」（https://www.nri.com/jp/media/column/mcs_blog/20260203.html）
@@ -3201,6 +3201,10 @@
   - 「のシフトをシームレスに進めていくなど、地域の雇用と経済の維持を考慮した戦略が必要である」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
   - 「力会社についても約 2000 人が影響を受けるとしている（同社は従業員 1200 人については配置転換などで雇用を確」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
 - 技術（新しい技術・実証）：
+  - 「DAC Direct air capture （CO2 の）大気からの直接回収」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
+  - 「IDDRI Institute for Sustainable Development and」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
+  - 「また、自動車向けの高級鋼材の生産などに向け、技術開発が必要であ」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
+  - 「戦略 3 洋上風力開発とあわせた国内における水素直接還元製鉄の最適地の選択」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
   - 「このページは、生成AIにより自動翻訳されています」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「もう一つのモデルは、この技術を開発している企業に投資することです」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
   - 「このモデルの利点は、サプライヤーと共同で研究開発を行い、自社の用途に最適な製品となるよう取り組めることです」（https://jp.weforum.org/stories/manufacturing-and-value-chains/how-to-turn-trucks-green-using-low-emissions-steel）
@@ -3212,11 +3216,13 @@
   - 「New Grain-Oriented (GO) electrical…」（https://steelwatch.org/steelwatch-explainers/greeniron/?lang=ja）
   - 「戦略３：洋上風力開発と合わせた国内における水素直接還元製鉄の最適地の選択 ........... 49」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
   - 「図 10 研究開発・社会実装計画 ....................................................................... 22」（https://www.renewable-ei.org/pdfdownload/activities/REI_greensteel2022.pdf?utm）
-  - 「」でも書かれているとおり、コークス用炭など原料炭の開発に金融機関が投融資を続けていることが一つ挙げられます」（https://www.econetworks.jp/translationtips/2025/04/green-steel/）
-  - 「は、高炉から電炉への転換が進まないことや、グリーン水素を生産する上で必要となる大規模な再生可能エネルギーの開発が進んでいないことを挙げています」（https://www.econetworks.jp/translationtips/2025/04/green-steel/）
-  - 「次世代リーダー育成がうまくいかない根本的な原因と対策」（https://frontier-eyes.online/iron-scrap-business_book5/）
-  - 「Boston Metalなどの企業がこの手法の開発を進めていますが、商業規模での実用化にはまだ数年を要する見込みです」（https://www.sylvera.com/ja/blog/green-steel）
 - 検索結果の抜粋：
+  - 「グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 — グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 Business Research Insights https://www.businessresearchinsights.com > market-reports」（https://www.businessresearchinsights.com/jp/market-reports/green-steel-market-119950?srsltid=AY6E963Q-XkmF45gv0LjvKI4IAizTqy_w6lv7PxrelEwCKl91GliefUr）
+  - 「グリーンスチール市場規模 |業界動向 [2035] - Industry Research — グリーンスチール市場規模 |業界動向 [2035] - Industry Research Industry Research https://www.industryresearch.biz > market-reports > green...」（https://www.industryresearch.biz/jp/market-reports/green-steel-market-120143）
+  - 「グリーンスチール市場規模 ・シェアおよび2031年成長 ... — グリーンスチール市場規模 ・シェアおよび2031年成長 ... Mordor Intelligence https://www.mordorintelligence.com > green-steel-market」（https://www.mordorintelligence.com/ja/industry-reports/green-steel-market）
+  - 「Japan's Green Steel Strategy and the Future of Its Steel Industry — Japan's Green Steel Strategy and the Future of Its Steel Industry GCIRD https://gcird.org > 2026/11/20 > japa...」（https://gcird.org/2026/11/20/japan-green-steel-strategy-industrial-prospects/）
+  - 「Japan's Green Steel Problem Is on the Demand Side — Japan's Green Steel Problem Is on the Demand Side Tech for Impact Summit https://tech4impactsummit.com > blog」（https://tech4impactsummit.com/blog/japan-green-steel-demand-side-2026/）
+  - 「Japan's METI seeks JPY 1.26 trillion for green transformation ... — Japan's METI seeks JPY 1.26 trillion for green transformation ... SteelOrbis https://www.steelorbis.com > steel-news」（https://www.steelorbis.com/steel-news/latest-news/japans-meti-seeks-jpy-126-trillion-for-green-transformation-including-eaf-and-green-steel-support-1474329.htm）
   - 「グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 — グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 Business Research Insights https://www.businessresearchinsights.com > market-reports」（https://www.businessresearchinsights.com/jp/market-reports/green-steel-market-119950?srsltid=AY6E963OAJnKbjJj-QeNV369pF53LUsuFlglpVJRdmAXcS5zce6JasC8）
   - 「【北米】SSBP加盟7社、 グリーンスチール 共同購入プロセス ... — 【北米】SSBP加盟7社、 グリーンスチール 共同購入プロセス ... Sustainable Japan https://sustainablejapan.jp > 2024/10/01 > ssbp-green-steel」（https://sustainablejapan.jp/2024/10/01/ssbp-green-steel/106334）
   - 「グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 — グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 Business Research Insights https://www.businessresearchinsights.com > market-reports」（https://www.businessresearchinsights.com/jp/market-reports/green-steel-market-119950?srsltid=AY6E962qgqJc8KQYL6wwgpngP_Zj-WAXKLPeEFY3ctXITOesF3B_RZ3P）
@@ -3226,12 +3232,6 @@
   - 「日立エナジーとスウェーデン・H2 グリーンスチール が、 電化 ... — 日立エナジーとスウェーデン・H2 グリーンスチール が、 電化 ... Hitachi Global https://www.hitachi.com > 日本 Home > プレスリリース」（https://www.hitachi.com/ja-jp/press/articles/2022/07/0721a/）
   - 「グリーンスチール 鉄鋼業での変革により気候変動対策を加速 — グリーンスチール 鉄鋼業での変革により気候変動対策を加速 エコネットワークス https://www.econetworks.jp > 2025/04 > green-steel」（https://www.econetworks.jp/translationtips/2025/04/green-steel/）
   - 「BMW、ザルツギッターから グリーン 鉄鋼を調達(ドイツ) — BMW、ザルツギッターから グリーン 鉄鋼を調達(ドイツ) ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > biznews > 2022/02」（https://www.jetro.go.jp/biznews/2022/02/48e89cd225d386b4.html）
-  - 「グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 — グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 Business Research Insights https://www.businessresearchinsights.com > market-reports」（https://www.businessresearchinsights.com/jp/market-reports/green-steel-market-119950?srsltid=AY6E960LedHRwfK_3mrPNOlogQPxfSiuzsdpCKttVqnuI1o8d4YMlc4V）
-  - 「グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 — グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 Business Research Insights https://www.businessresearchinsights.com > market-reports」（https://www.businessresearchinsights.com/jp/market-reports/green-steel-market-119950?srsltid=AYCX9vJMVRxuGVEdz2GnIdoR6iQuV8IwohRJu-nnGRpNwGgwe6Kv4-Lk）
-  - 「グリーンスチール とは？普及への課題や日本・世界の取り組み ... — グリーンスチール とは？普及への課題や日本・世界の取り組み ... スマートエネルギーWEEK https://www.wsew.jp > hub > ja-jp > blog > article_102」（https://www.wsew.jp/hub/ja-jp/blog/article_102.html）
-  - 「グリーンスチール とは？普及への課題や 日本 ・世界の取り組み ... — グリーンスチール とは？普及への課題や 日本 ・世界の取り組み ... スマートエネルギーWEEK https://www.wsew.jp > hub > ja-jp > blog > article_102」（https://www.wsew.jp/hub/ja-jp/blog/article_102.html）
-  - 「グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 — グリーンスチール市場 2026 -2035 | 規模 、シェア、予測 Business Research Insights https://www.businessresearchinsights.com > market-reports」（https://www.businessresearchinsights.com/jp/market-reports/green-steel-market-119950?srsltid=AYCX9vI69Hwhj33uiXp3V_8K-sKtw-JkQZUNzh3O8XaOYCq0MU0TxTrG）
-  - 「「 グリーン 鉄」年300万トン超の市場獲得へ…政府が設備投資 ... — 「 グリーン 鉄」年300万トン超の市場獲得へ…政府が設備投資 ... ニュースイッチ by 日刊工業新聞社 https://newswitch.jp > ...」（https://newswitch.jp/p/48765）
 
 ## 耐熱合金（superalloy）
 - 文脈：9 マテリアル ③革新的金属部素材
@@ -3242,6 +3242,8 @@
   - 「ＪＦＥスチール／千葉豪雨・台風で粗鋼７０万トン減産、減益影響５００億円...」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「新型コロナウイルスの影響による部材不足や納期遅れが問題視されるなか、イノウエでは迅速な対応で、お客様の納期に確実に対応しています」（https://www.kk-inoue.co.jp/material/）
 - 顧客（金を払う側）：
+  - 「ある自動車メーカーの技術者は最近、強烈な危機感を覚えているという」（https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/）
+  - 「１０月末の薄板３品在庫／２カ月連続減、３８９万トン／メーカー、需要見合いの生産」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「TASS2026 台湾最大級サステナ展開催 開催にあたって 呉忠信・国立高雄科技大学校長 学生と企業交流の場提供」（https://www.japanmetal.com/news-t20260421148605.html）
   - 「日鉄鋼板の経営戦略／原田活社長に聞く／「ＳＧＬユナイト」軸に高付加価値化追求／新たな顧客接点、鋼板・部材の提案に生かす」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「使用済み製品由来の供給は、自動車の受注ではなく、車両の経年に応じて増加する」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
@@ -3255,9 +3257,12 @@
   - 「需要は消費時点で算定されるため、市場は製鉄所の生産量ではなく、自動車や航空機の生産、建設着工、機械の受注、包装材の生産、エネルギー事業と連動する」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
   - 「自動車、包装、航空宇宙分野の調達チームは現在、再生材含有率、排出量データ、国内由来であることを供給契約に盛り込んでいる」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
   - 「Novelisのアラバマ州ベイミネット工場は、2026年10月の発表時点で試運転中であり、圧延アルミニウムの年間生産能力を60万メートルトン追加する」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「使用済み飲料缶を現地で溶解する板材の国内供給源を缶メーカー、自動車メーカー、特殊加工業者に提供し、供給が逼迫する市場の緩和につながる」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「顧客認定がmid-2027を過ぎる場合、効果の発現は遅れる」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
 - 顧客の顧客（発注元が求めること）：
+  - 「北野ＪＦＥＨＤ社長／脱炭素やサーキュラーエコノミー／「グループ挙げ貢献」」（https://www.japanmetaldaily.com/articles/-/258208）
+  - 「国立研究開発法人 新エネルギー・産業技術総合開発機構（NEDO）が推進する本事業は、統合型金属積層造形システムの確立を目指し、造形技術・金属粉末・設計技術などの要素技術を一体的に開発するとともに、品質保証の規格化・認証基準の策定を行い、オンサイトでの高機能部品製造・納期短縮を実現する生産プロセスの確立を目指す大型プロジェクトです」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
+  - 「船舶や航空宇宙分野への金属積層造形技術の用途拡大が進む中、造形速度の高速化や造形品の高精度化・大型化といった多様な要求に応える技術が求められています」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
+  - 「・要求される性能から構造・特性を提案し、これを実現する材料・プロセスを最適化するための逆問題MIの手法を開発」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
+  - 「しかしながら、本プロセスが要求する複雑多岐に渡るパラメータの最適化が非常に難しいのが現状である」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
   - 「超微細や大型化など加工の変化に加え、自動化、省人化の要求が加速するなどユーザーニーズは多様化している」（https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/）
   - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょう表明／「人への投資」継続求める」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょ...」（https://www.japanmetaldaily.com/articles/-/258208）
@@ -3268,11 +3273,6 @@
   - 「2025年 AS9120Bの認証取得」（https://www.kk-inoue.co.jp/added-value/）
   - 「具体的には、再生材含有率、認証済みの低炭素由来、高い重量当たり強度、認定に数年を要する耐熱鋼種などが重視されている」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
   - 「国内産アルミニウムや鉄鋼のコイルを使用すれば完成品への関税を引き下げられるため、米国のサプライヤーにおける製鋼所の認定が製品計画の一部となる」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「買い手がリサイクル材含有率、低炭素認証金属、国内産、あるいは認定が難しい鋼種に対価を払う分野では、1トン当たりの価値が数量を上回るペースで上昇する」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「スポンジチタンの供給国は少数に限られ、納期も長いため、航空機の生産ペースと防衛計画が市場の動向を決める」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「買い手は認証とトレーサビリティに対価を支払うため、このセグメントはトン数では小規模ながら、1トン当たりの価値が高い」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「北米での新たな圧延投資は、従来輸入品が供給していた薄板鋼種を対象としており、大口顧客による工場の認定がサプライヤー切り替えの障壁となっている」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「プログラムの仕様は数年前から定められるため、合金サプライヤーはスポット価格ではなく、設計凍結の段階で受注を獲得する」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
 - 顧客の競合（奪いに来る側）：
   - 「TASS2026 台湾最大級サステナ展開催 資源循環、日常生活の視点で」（https://www.japanmetal.com/news-t20260421148605.html）
   - 「TASS2026 台湾最大級サステナ展開催 開催にあたって 呉忠信・国立高雄科技大学校長 学生と企業交流の場提供」（https://www.japanmetal.com/news-t20260421148605.html）
@@ -3306,6 +3306,11 @@
   - 「東京都/商社・卸売り」（https://mono.ipros.com/cg2/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91/）
   - 「金属材料の専門商社として、ニッケル（Ni）系の非鉄金属材料を中心に取り扱っております」（https://mono.ipros.com/cg1/%E5%90%88%E9%87%91/%E8%80%90%E7%86%B1/）
 - 政治（法・予算・規制）：
+  - 「本課題は、申請時に大阪大学における厳格な多段階での学内審査のもとで、軍事目的ではない平和利用の基礎基盤研究であることへの認定を受けたうえで応募し、採択されました」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
+  - 「経済安全保障重要技術育成プログラム（K-Program）への参画」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
+  - 「3DPTec統合センターは、国が経済安全保障の強化・推進の観点から創設した大型研究開発プログラム「経済安全保障重要技術育成プログラム（K-Program）」に、複数テーマで中核的に参画しています」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
+  - 「本プログラムは、先端的な重要技術の研究開発から技術実証までを迅速かつ柔軟に推進するものであり、金属積層造形（AM）分野においても大型の予算のもとで国家規模の研究開発体制が構築されています」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
+  - 「令和3年度文部科学省 科学研究費補助金 学術変革領域（A）」（https://3dp.eng.osaka-u.ac.jp/pj2026/）
   - 「TASS2026 台湾最大級サステナ展開催 台湾シンクタンクの見方 国際環境規制に対応 中華経済研究院緑色経済研究センター 温麗琪首席顧問 林俊旭主任」（https://www.japanmetal.com/news-t20260421148605.html）
   - 「現地ルポ／ニッポン・スチール・スロバキア（上）／欧州のインサイダーへ／現地政府・ＥＵに「対話チャンネル」、電炉新設でも後押し」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「Ａ・ミッタルの高炉一貫製鉄所／南アフリカ政府が３８年ぶり〝再国有化〟／英でも国有化拡大、ブリティッシュスチールが休止工場買収」（https://www.japanmetaldaily.com/articles/-/258208）
@@ -3316,12 +3321,8 @@
   - 「Executive Office of the President of the United States. “Further Adjusting the Tariff Regimes for Imports of Aluminum, Steel, and Copper Into the United States.” federalregister.gov」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
   - 「機械、空調設備、自動車部品の加工業者に対し、輸入品に先立って米国製の鉄鋼・アルミニウム合金を認定するよう促す」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
   - 「北米では長年、圧延アルミニウムが不足しており、その状況は認定に要する期間の長さにも表れている」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「使用済み缶を現地で再溶解する国内供給元を顧客が認定できるためである」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「顧客認定の遅れや缶材需要の低迷は効果の発現を先送りする一方、自動車生産の増加は前倒しにつながる」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「米国では、鉄鋼、アルミニウム、銅の輸入品に対する関税が通関価格全額に適用されるようになり、米国内で金属が製錬または溶解された製品が関税率上優遇される」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「国内産アルミニウムや鉄鋼のコイルを使用すれば完成品への関税を引き下げられるため、米国のサプライヤーにおける製鋼所の認定が製品計画の一部となる」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「特定の派生製品に対する軽減税率は2027年までしか適用されず、その後は引き上げられるため、買い手は関税率表が変更される前に国内供給契約を締結しようとする」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
 - 経済（規模・価格・為替）：
+  - 「１０月の薄板輸入価格／９月比で２１００円上昇／数量は３０万トン台に増加」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょう表明／「人への投資」継続求める」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょ...」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「炉を内蔵し銅と鋼を造形する50万円台の卓上の金属3Dプリンター「Mesa 1」がクラファン開始」（https://fabscene.com/new/news/ai-self-driving-lab-nicocr-alloys/）
@@ -3336,7 +3337,6 @@
   - 「2026年の市場規模」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
   - 「2035年の市場規模予測」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
   - 「年平均成長率（CAGR）（2026〜2035年）」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
-  - 「出荷開始に伴い、2027年以降の北米におけるアルミニウム合金の売上高を下支えする」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
 - 社会（人・担い手）：
   - 「例えば、半導体関連分野など、常に人材不足の課題があがる企業に高度な加工技術を持て余している加工企業を結びつけるなど、隣接業種間における加工メーカーのコラボレーションにも注力」（https://www.kk-inoue.co.jp/added-value/）
   - 「高齢化とアジアおよび中東における処置件数の増加が需要を押し上げ、買い手はトレーサビリティが確保された超高純度溶解材にプレミアムを支払う」（https://www.gminsights.com/ja/industry-analysis/metal-alloys-market）
@@ -3354,6 +3354,7 @@
   - 「人手不足にギガキャスト、現場の課題解決にしのぎを削る | 日経クロステック（xTECH）」（https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00161/00008/）
   - 「人手不足にギガキャスト、現場の課題解決にしのぎを削る」（https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00161/00008/）
 - 技術（新しい技術・実証）：
+  - 「ID：202612@japanmetaldaily.com」（https://www.japanmetaldaily.com/articles/-/258208）
   - 「超微細や大型化など加工の変化に加え、自動化、省人化の要求が加速するなどユーザーニーズは多様化している」（https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/）
   - 「卸商社はこうした要望に応えるため、販売店やユーザから集まる豊富な情報を活かし、商品開発を強化している」（https://nihonsanki-shimbun.com/%E8%80%90%E7%86%B1%E5%90%88%E9%87%91%E7%94%A8%E5%B7%A5%E5%85%B7%E8%88%AA%E7%A9%BA%E6%A9%9F%E3%82%84%E8%BB%8A%E5%90%91%E3%81%91%E3%81%A7%E9%9C%80%E8%A6%81%E5%A2%97%E3%80%81%E5%BF%9C%E7%94%A8%E3%81%AE/）
   - 「大同特殊鋼は20日、同社の完全子会社である日星精工（本社＝名古屋市南区、温品昌泰社長）が、大同特殊鋼製の耐熱合金を用いた「超耐熱六角ボルト」および「超耐熱六角穴付ボルト」を開発し市場に投入、高機能ボルトのラインアップを拡充したと発表した」（https://www.japanmetal.com/news-t20260421148605.html）
@@ -3368,7 +3369,6 @@
   - 「2.5CarpenterTechnologyCorporation」（https://www.dreamnews.jp/press/0000326042）
   - 「2.13BeijingCisri-GaonaMaterials&Technology」（https://www.dreamnews.jp/press/0000326042）
   - 「今後も新しいエネルギー技術や次世代輸送機器の発展に伴い、耐熱合金の重要性は一層高まっていくと考えられます」（https://www.dreamnews.jp/press/0000326042）
-  - 「日本の半導体製造装置市場：売上高48.2％増、AI半導体の拡大、先端ファ...」（https://www.dreamnews.jp/press/0000326042）
 - 検索結果の抜粋：
   - 「耐熱合金 用CBNインサート材種 BX815の発売 開始 — 耐熱合金 用CBNインサート材種 BX815の発売 開始 Tungaloy Corporation https://tungaloy.com > press-release > pr_bx815」（https://tungaloy.com/jp/press-release/pr_bx815/）
   - 「TS1385 Nickel-based Super Alloy Powder (Ni-base Super Alloy ) — TS1385 Nickel-based Super Alloy Powder (Ni-base Super Alloy ) Stanford Advanced Materials https://www.samaterials.com > 1385-...」（https://www.samaterials.com/thermal-spraying-coatings/1385-nickel-based-super-alloy-powder-ni-base-super-alloy.html）
@@ -3397,53 +3397,53 @@
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUC169BG0W3A210C2000000/）
   - 「エアバスは2025年に793機の民間航空機を納入し、8,754機という過去最高の受注残を計上しており、航空宇宙プログラムにサービスを提供するアルミニウムメーカーや合金専門業者にとって好機となっている」（https://straitsresearch.com/jp/report/aluminum-market）
 - 顧客（金を払う側）：
+  - 「その電力を再生可能エネルギーである水力発電由来の電力を採用することで、約70%のCO」（https://www.iwatani.co.jp/jpn/business/material/metals/products/low-carbon-aluminum/）
+  - 「当社は、低炭素アルミ地金の調達から材料、加工品までさまざまな工程や分野での提案が可能です」（https://www.iwatani.co.jp/jpn/business/material/metals/products/low-carbon-aluminum/）
+  - 「クリーンエネルギーLPガス・LNGで、店舗や業務用施設、工場の省エネ・省CO」（https://www.iwatani.co.jp/jpn/business/material/metals/products/low-carbon-aluminum/）
+  - 「超硬工具のＭＯＬＤＩＮＯ／生産工程の一貫自動化目指す／国内工場に加工モデルライン導入」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「ＢＨＰとルンディン／南米大型銅鉱山案件の投資承認／設備投資額１兆４０００億円／３０年の生産開始目指す」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「１０月末の薄板３品在庫／２カ月連続減、３８９万トン／メーカー、需要見合いの生産」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「各品種ともＪＩＳサイズのほか、代表メーカーの製品サイズを見やす...」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「顧客はエンボディド・エミッションを含めたスコープ3を削減できるようになる」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「「PremiAL」は、国内外5つの全アルミ製造拠点で製造できるため、量産が可能となり、価格の据え置きも可能となったと説明した」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【日本】中堅・中小企業RE Action 100、再エネ率50.6%で初の5割超」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【日本】LGBT企業表彰「PRIDE指標」2026年の受賞企業発表」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【EU】EFRAG、CSRDの域外企業向けESRS-40a見直しへ」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【国際】欧州大手7社、COP31で電化推進企業連合発足」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【インタビュー】CSRアジア赤羽氏「日本企業の課題は『報告』」」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
   - 「フォームの構築や、工程間及び企業間でのデータ」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「が原材料の調達から廃棄・リサイクルまでの全」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「植物工場の照明から出た熱をアルミで回収し、LEDの長寿命化や工場の合理化を試みた」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「中小企業の生産現場での見える化によりアルミバ」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「フォームを活用した企業間連携による新たな応用」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「企業の試作や調査をアルミコンソが伴走支援し、将来のビジネスのタネを模索する事業で、令和3年度より毎年3〜4件の事案が採択となっている」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「県内のアルミ関連企業の協力を得て実施している」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「人材育成では県内外の大学生・高専生を対象に県内アルミ関連企業へのインターンシップを実施」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「個別企業が行う、新卒学生の雇用を目的としたインターンシップより間口を広く構え、富山のアルミ産業の魅力を伝えるために行うもの」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「首都圏や関西の大学から参加する学生もあり、県内アルミ関連企業の製造や開発の現場で、その魅力を体験しているという（令和6年度実績／登録企業20社、うち実習実施10社、参加学生県外7名、県内12名）」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「「他の受賞団体は、日本を代表するような大企業の方々で、成果を着々と上げておられます」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「対して私たちは行政の支援を受けているとはいえ、メインは富山の中小企業の集まりで、成果はこれからといったところです」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「中小企業はグリーン化云々より、今日・明日の売上やコストダウンに目が向かいがちですが、そこを敢えてグリーン化にチャレンジしている」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「富山のアルミ関連企業は、100年以上にわたる産業の歩みを背景に、アルミ産業の集積にとどまらず、脱炭素社会に向けた「グリーン化」への挑戦にも踏み出し始めた」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「とやま中小企業チャレンジファンドが“リニューアルオープン”」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
 - 顧客の顧客（発注元が求めること）：
+  - 「北野ＪＦＥＨＤ社長／脱炭素やサーキュラーエコノミー／「グループ挙げ貢献」」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「通常のアルミニウム材料と比べ、高純度アルミニウムの価値は基礎製錬ではなく、不純物管理、安定量産、形状転換、顧客認証に集中しています」（https://www.atpress.ne.jp/news/5076987）
+  - 「特に半導体・ディスプレイ材料では、供給企業は高純度アルミニウムを基礎インゴットからターゲット母材、蒸着材料、線材、箔材、その他カスタム形状へ転換し、クリーン度、均一性、不純物プロファイル、長期ロット一貫性に関する顧客要求を満たす必要があります」（https://www.atpress.ne.jp/news/5076987）
+  - 「主な障壁には、高純化工程管理、微量不純物分析、ロット一貫性、クリーン包装と物流、下流顧客の長期認証、設備投資、電力コスト管理があります」（https://www.atpress.ne.jp/news/5076987）
+  - 「同時に、一次アルミニウムと電力価格の変動、顧客認証期間の長さ、下流プロジェクトの進捗変化、低炭素コンプライアンス要求の上昇、他の薄膜材料による部分代替圧力も存在します」（https://www.atpress.ne.jp/news/5076987）
+  - 「第三に、主要メーカーは単一の高純度金属サプライヤーから、カスタム電子材料サプライヤーへと移行し、純度、不純物管理、製品形態、顧客認証、地域別供給能力を軸に長期的な競争優位を構築していくと考えられます」（https://www.atpress.ne.jp/news/5076987）
+  - 「第10章では、高純度アルミニウムに使用される原材料、サプライヤー、生産コスト、製造プロセス、関連サプライチェーンを調査します」（https://www.atpress.ne.jp/news/5076987）
+  - 「アルミニウムは、リサイクルすることで原料から製造する際と比較してCO2排出量を約97％削減できるため、脱炭素社会の実現に向け重要な役割を担っています」（https://www.asahiseiren.com/news/detail.php?id=107）
+  - 「これにより、年間で原油16.87万kLに相当する省エネルギー効果を創出し、アルミ産業全体の脱炭素化に大きく貢献する見込みです」（https://www.asahiseiren.com/news/detail.php?id=107）
   - 「省脱炭素成長型経済構造移行推進審議官賞」を受」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
   - 「そのアルミコンソが今年1月、LCA日本フォーラム表彰において、最高賞の「経済産業省脱炭素成長型経済構造移行推進審議官賞」を受賞した」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
   - 「「とやまアルミコンソーシアム」がLCA日本フォーラム表彰の最高賞「経済産業省脱炭素成長型経済移行推進審議官賞」を受賞できたのは、これらの取組みや成果が評価されてのことか…」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
   - 「富山のアルミ関連企業は、100年以上にわたる産業の歩みを背景に、アルミ産業の集積にとどまらず、脱炭素社会に向けた「グリーン化」への挑戦にも踏み出し始めた」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
   - 「再生エネルギーから生まれるグリーンアルミニウム、脱炭素社会へ向けて」（https://katokei.co.jp/sdgs/）
   - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょう表明／「人への投資」継続求める」（https://www.japanmetaldaily.com/articles/-/258282）
-  - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょ...」（https://www.japanmetaldaily.com/articles/-/258282）
-  - 「中国調査船が台湾EEZで不明機器を投入 民兵船4隻伴走、海巡署が退去要求」（https://japan.storm.mg/articles/1172126）
-  - 「数値の信頼性を高めるため、国際規格に準拠した第三者認証「SuMPO EPD」を取得した」（https://project.nikkeibp.co.jp/ESG/atcl/column/00005/100600536/）
-  - 「【日本】日本製鉄、東邦チタニウムのチタン精錬脱炭素化プロジェクトに参画」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
-  - 「米国のインフレ抑制法（IRA）は、国内の再生可能エネルギーと先進製造業に対して大幅な税制優遇措置と補助金政策を導入し、地元の製造業者に生産能力の拡大と認証のアップグレードを加速させています」（https://www.qinkai-systems.com/ja/news/global-aluminum-track-market-trends-2026-green-transition-smart-manufacturing-and-cross-industry-expansion-reshape-overseas-demand/）
-  - 「2026年には、北米の大手アルミニウムトラックサプライヤーがUL 2703認証ソーラートラックシステムを完全に普及させ、地域の厳しい構造安全基準と防火基準への準拠を確保しました」（https://www.qinkai-systems.com/ja/news/global-aluminum-track-market-trends-2026-green-transition-smart-manufacturing-and-cross-industry-expansion-reshape-overseas-demand/）
-  - 「欧州のCE認証、北米のUL認証、新興市場の現地産業規格は、グローバル企業の国境を越えた事業展開における研究開発および認証コストを増加させている」（https://www.qinkai-systems.com/ja/news/global-aluminum-track-market-trends-2026-green-transition-smart-manufacturing-and-cross-industry-expansion-reshape-overseas-demand/）
-  - 「さらに、世界中の政府は、脱炭素化に沿った分野でのアルミニウムの使用を促進するために規制を実施し、インセンティブを提供しています」（https://www.marketresearchfuture.com/ja/reports/aluminum-market-2031）
-  - 「これらの合金は、進化する生産効率の要求を満たす複雑な形状を可能にする優れた鋳造能力を提供します」（https://www.marketresearchfuture.com/ja/reports/aluminum-market-2031）
 - 顧客の競合（奪いに来る側）：
-  - 「令和元年度 とやま起業未来塾（シェアライフ富山 社長 姫野泰尚氏 インタビュー）」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGKKZO94902110Q6A310C2BZ0000/）
-  - 「その中で、欧州や中国等のアルミメーカーは、政府の支援も受けつつ、低炭素化に向けた技術開発・投資やスクラップの確保を推進している」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「・リチウムイオン蓄電池では、中国等によりリサイクル促進のための政府支援が積極的に行われており、また、欧州バッテリー規則では、2031年より再生材の使用が義務付けられる」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「欧州に蓄電池を売るには、リサイクル材を使えることが条件になっていくわけです」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「欧州バッテリー規則では2031年より再生材の使用が義務付けられ、低炭素金属部素材の供給体制の構築は危機管理投資と位置づけられています」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「・インフラ：安価・安定な脱炭素電力の確保について不透明」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「安価・安定な脱炭素電力の確保、高価格となる低炭素金属部素材への需要、GX価値の見える化と国際標準への反映が課題とされています」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「生産基盤構築の初期投資負担が大きいこと、世界的にスクラップ・ブラックマスやグリーンな原材料への需要が高まる中で安定調達が必要なこと、安価・安定な脱炭素電力の確保が不透明なこと、高価格となる低炭素金属部素材への需要が創出されるか不透明でGX価値の見える化と国際標準への反映が道半ばであることの4点です」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「AWSと連携し、低炭素「Nuton」銅を米国データセンターに供給（」（https://www.riotinto.com/ja-jp/jp/news/stories/sustainability-update-jan-feb-2026）
-  - 「リオティントは、Amazon Web Services（AWS）と戦略的に連携し、低炭素バイオリーチング技術Nuton®で生産した銅を米国のデータセンター向けに供給します」（https://www.riotinto.com/ja-jp/jp/news/stories/sustainability-update-jan-feb-2026）
-  - 「本取り組みでは、米国アリゾナ州のジョンソンキャンプ鉱山でNutonにより生産された初めての銅が、AWSのデータセンターで使用される電力ケーブル、変圧器、回路基板、プロセッサーのヒートシンクなどに活用されます」（https://www.riotinto.com/ja-jp/jp/news/stories/sustainability-update-jan-feb-2026）
-  - 「リオティントは、中国アルミニウム（Chalco）と共同で、ヴォトランチン社が保有するブラジルの Companhia Brasileira de Alumínio（CBA） の支配株式68.596%を取得します」（https://www.riotinto.com/ja-jp/jp/news/stories/sustainability-update-jan-feb-2026）
-  - 「現地ルポ／ニッポン・スチール・スロバキア（上）／欧州のインサイダーへ／現地政府・ＥＵに「対話チャンネル」、電炉新設でも後押し」（https://www.japanmetaldaily.com/articles/-/258282）
-  - 「現地ルポ／ニッポン・スチール・スロバキア（上）／欧州のインサイダーへ／...」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「・他方、欧州を中心に素材製造プロセスの脱炭素化を求める動きがあり、高機能性に加えて低炭素な部素材を求めるように需要家の嗜好が変化する動きが見られる」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
+  - 「・欧州をはじめとし、製造時のCO₂排出量が多い製品の市場参入規制が導入される動きが見られる中で、需要サイドでも高機能性に加えて低炭素金属部素材を求めるように嗜好が変わる動きが見られる」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
+  - 「LIXIL、インドに新たなサッシ工場を建設 ハウジング事業のグローバル展開を加速」（https://newsroom.lixil.com/ja/2026101301）
+  - 「【EU】欧州製造業24団体、中・下流産業の競争力強化に向け新連合設立」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「欧州清涼飲料協会（UNESDA）等欧州の製造業界24団体は11月16日、欧州のバリューチェーンの中・下流に位置する製造業の競争力強化に向けた連合「Downstream4EU」を設立した」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【EU】欧州委、核融合戦略を初策定」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【台湾】台湾、住民投票で脱原発撤回が可決」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「中国CATL、CO2排出ゼロへEV電池取引先を選別 欧州は勢力拡大警戒」（https://www.nikkei.com/article/DGXZQOUC169BG0W3A210C2000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUC169BG0W3A210C2000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUC169BG0W3A210C2000000/）
+  - 「循環経済が支える戦略的自律と経済安全保障――欧州委JRCレポートを読む」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「EUの「簡素化」は、循環経済政策の後退か?―環境規制簡素化パッケージから見る、欧州委のねらい」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「中国、再生資源回収の新方針を公表」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「韓国は半導体、ディスプレイパネル、メモリ、電子材料サプライチェーンに支えられ、ターゲット材料、蒸着材料、精密電子材料における高純度アルミニウム需要を形成しています」（https://www.atpress.ne.jp/news/5076987）
+  - 「北米と欧州は市場規模では相対的に小さいものの、先端半導体、航空宇宙、研究用材料、低炭素金属供給、高機能電子材料において高い価値密度を有しています」（https://www.atpress.ne.jp/news/5076987）
 - 自社の競合（商社・代理店・仲介）：
   - 「現地の販売代理店やプロジェクト請負業者は、建設効率の向上とエンジニアリングコストの削減のため、付属品一式と加工済み構造を備えた統合型トラックキットを好んでいます」（https://www.qinkai-systems.com/ja/news/global-aluminum-track-market-trends-2026-green-transition-smart-manufacturing-and-cross-industry-expansion-reshape-overseas-demand/）
   - 「――アルミ製品の輸入販売においては、環境負荷の低減にどう取り組んでいるのでしょうか？」（https://www.mitsui.com/solution/contents/solutions/13）
@@ -3461,22 +3461,30 @@
   - 「国際貿易政策や関税が日本の輸出競争力に影響を与え、特定の国際市場では輸出量とマージンが圧迫されています」（https://newscast.jp/news/7951293）
   - 「グローバルインフォメーションはTechNavio（テクナビオ）の日本における正規代理店です」（https://newscast.jp/news/5205099）
 - 政治（法・予算・規制）：
+  - 「【日本】政府、下水道から浄化槽に転換へ」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUC169BG0W3A210C2000000/）
+  - 「LCE ALLOY 低炭素アルミニウムテクノロジー株式会社では、革新的なアイデアから鉄鋼業界の環境保護発展に向けたソリューションを生み出し、リサイクル材料から作られた革命的な製品であるLCX96脱酸剤は、低炭素プロセスを促進する特許技術を示すだけでなく、環境管理および持続可能な規制の最前線に立っています」（https://www.lce-alloy.com/ja/home-%E6%97%A5%E6%9C%AC%E8%AA%9E/）
+  - 「国内外のサーキュラーエコノミーに関する最新ニュースから法規制動向、大企業やスタートアップ企業の取り組みなどを幅広くリサーチし、ニュースとしてお届けしています」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「【解説動画付き】法規制ウォッチから循環型ビジネスの収益試算まで」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「EU、包装材EPRの認定代理人選任義務を一時停止」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「循環経済が支える戦略的自律と経済安全保障――欧州委JRCレポートを読む」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「EUの「簡素化」は、循環経済政策の後退か?―環境規制簡素化パッケージから見る、欧州委のねらい」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「独電池リサイクルのcylib、独政府機関から出資受ける」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
+  - 「国内EVシェア初の5％超え、11月販売は過去最多: 補助金終了で12月は急減へ」（https://www.alterna.co.jp/161116/）
   - 「ご要望に応じて一般社団法人日本品質保証機構(JQA)が認定している「グリーン電力証書」付きで貴社製品(グリーンアルミニウム)を押出製造します」（https://katokei.co.jp/sdgs/）
   - 「グリーン電力証書とは、一般社団法人日本品質保証機構（JQA）が認定を行う、民間の取り扱う環境価値証書」（https://katokei.co.jp/sdgs/）
   - 「MASSパートナーズ法律事務所と顧問契約を締結しました」（https://katokei.co.jp/sdgs/）
   - 「カナダ政府と連携しガリウム金属の研究開発プロジェクトを推進（」（https://www.riotinto.com/ja-jp/jp/news/stories/sustainability-update-jan-feb-2026）
   - 「リオティントは、カナダ政府とのパートナーシップのもと、ガリウム金属の研究開発プロジェクトを前進させています」（https://www.riotinto.com/ja-jp/jp/news/stories/sustainability-update-jan-feb-2026）
-  - 「現地ルポ／ニッポン・スチール・スロバキア（上）／欧州のインサイダーへ／現地政府・ＥＵに「対話チャンネル」、電炉新設でも後押し」（https://www.japanmetaldaily.com/articles/-/258282）
-  - 「【中国】政府、太陽光発電の出力抑制是正で「利用率監視」へ」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
-  - 「【日本】政府パワーGX戦略、電力インフラ確保加速化パッケージ提示」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
-  - 「その実践として、独自の社内認定制度「Resonac Pride 製品・サービス」を通じ、環境貢献の可視化と事業成長の両立を推進する方針を提示した」（https://japan.storm.mg/articles/1172126）
-  - 「規制強化で需要拡大が見込まれるが、再生資源の確保と量産技術で先行できるか」（https://project.nikkeibp.co.jp/ESG/atcl/column/00005/100600536/）
-  - 「Ａ・ミッタルの高炉一貫製鉄所／南アフリカ政府が３８年ぶり〝再国有化〟／英でも国有化拡大、ブリティッシュスチールが休止工場買収」（https://www.japanmetaldaily.com/articles/-/258282）
-  - 「【日本】政府、地域未来戦略で地場産業プラン支援を強化」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
-  - 「【中国】政府、仮想発電所（VPP）の電力市場取引参加促進」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
-  - 「【日本】経産省、EV補助金「CEV」を予算満了で終了」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
-  - 「【日本】政府、成長戦略実行計画案提示」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
 - 経済（規模・価格・為替）：
+  - 「ＢＨＰとルンディン／南米大型銅鉱山案件の投資承認／設備投資額１兆４０００億円／３０年の生産開始目指す」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「ＪＸ金属、銅建値５万円上げ」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「１０月の薄板輸入価格／９月比で２１００円上昇／数量は３０万トン台に増加」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「弱酸性可溶性リン酸肥料の世界市場（2026年～2032年）、市場規模（カルシウム・マグネシウムリン酸肥料、脱フッ素リン酸肥料、製鋼スラグリン酸肥料、その他）・分析レポートを発表」（https://newscast.jp/news/7951293）
+  - 「工業用布ダクトテープの世界市場（2026年～2032年）、市場規模（ポリエステル（PET）布ダクトテープ、ポリエチレン（PE）布ダクトテープ、綿布ダクトテープ、その他）・分析レポートを発表」（https://newscast.jp/news/7951293）
+  - 「ダイレクトレーザー彫刻機の世界市場（2026年～2032年）、市場規模（プレートへの直接レーザー彫刻、ローラーへの直接レーザー彫刻）・分析レポートを発表」（https://newscast.jp/news/7951293）
+  - 「手術室用天井の世界市場（2026年～2032年）、市場規模（モジュラー式天井システム、天井取り付け型ブーム、統合型気流システム）・分析レポートを発表」（https://newscast.jp/news/7951293）
+  - 「自動車用ゴム製ジョウンスバンパーの世界市場（2026年～2032年）、市場規模（天然ゴム、合成ゴム）・分析レポートを発表」（https://newscast.jp/news/7951293）
   - 「低炭素金属部素材とは｜官民投資ロードマップのアルミ・レアメタル目標・投資額0.7兆円をやさしく解説｜官民投資ロードマップをやさしく読む」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
   - 「2040年度までで0.7兆円」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
   - 「2040年度までで6.7兆円」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
@@ -3484,14 +3492,6 @@
   - 「2040年度までで0.7兆円と想定」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
   - 「2040年度までで6.7兆円と想定」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
   - 「官民投資額は2040年度までで0.7兆円、投資による経済波及効果は2040年度までで6.7兆円と想定されています」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「生産基盤構築の初期投資負担が大きいこと、世界的にスクラップ・ブラックマスやグリーンな原材料への需要が高まる中で安定調達が必要なこと、安価・安定な脱炭素電力の確保が不透明なこと、高価格となる低炭素金属部素材への需要が創出されるか不透明でGX価値の見える化と国際標準への反映が道半ばであることの4点です」（https://digital-supporter.net/mirai-ai/17invest/teitanso-kinzoku.html）
-  - 「CO₂排出量50％削減の循環型低炭素アルミ「PremiAL」をLIXIL製品のアルミに価格据え置きで標準展開｜Newsroom｜LIXIL」（https://newsroom.lixil.com/ja/2025091701）
-  - 「CO₂排出量50％削減の循環型低炭素アルミ「PremiAL」をLIXIL製品のアルミに価格据え置きで標準展開」（https://newsroom.lixil.com/ja/2025091701）
-  - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょう表明／「人への投資」継続求める」（https://www.japanmetaldaily.com/articles/-/258282）
-  - 「２７年春闘／基幹労連、ベア１．５万円以上要求へ／産別統一要求水準、きょ...」（https://www.japanmetaldaily.com/articles/-/258282）
-  - 「同ファンドは、1億台湾ドル（約5億円）の資金調達を......」（https://japan.storm.mg/articles/1172126）
-  - 「パナソニック、AI向け電子材料に920億円 中国・タイでMEGTRON増産、台湾も世界5拠点の一角」（https://japan.storm.mg/articles/1172126）
-  - 「パナソニックグループ傘下のパナソニック インダストリーは10月30日、AIサーバー向けの関連材料や電子部品の生産能力拡大に向け、約920億円を投じると発表した」（https://japan.storm.mg/articles/1172126）
 - 社会（人・担い手）：
   - 「機関、団体等含）が、富山県知事を会長とするアルミコンソーシアム推進委員会（富山大学や富山県立大学、富山県内の各種産業界、県商工労働部や当機構等が委員）のもと、アルミの特性を活かす研究開発の推進や、大学や高専のシーズを活かしたアルミ産業分野における新事業創出、さらには次世代の人材育成や海外の研究者との交流などを行う事業体のこと」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
   - 「前述のような研究開発の支援の他に、アルミコンソでは人材育成や国際交流の事業にも取り組んでいる」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
@@ -3509,21 +3509,21 @@
   - 「４．人材育成 ......................................................... 52」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs2026.pdf）
   - 「の技術、人材、産業基盤は弱まり、成長の機会を失う」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/pdf/jgs2026.pdf）
 - 技術（新しい技術・実証）：
-  - 「機関、団体等含）が、富山県知事を会長とするアルミコンソーシアム推進委員会（富山大学や富山県立大学、富山県内の各種産業界、県商工労働部や当機構等が委員）のもと、アルミの特性を活かす研究開発の推進や、大学や高専のシーズを活かしたアルミ産業分野における新事業創出、さらには次世代の人材育成や海外の研究者との交流などを行う事業体のこと」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「近時は自動車や産業機械、航空宇宙関係等の機器の部材にも使われ、アルミの特性（軽い、強い、加工しやすい、錆びにくい、熱・電気を伝えやすい等々）を活かしての用途開発は一層進んできた」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「アルミコンソは平成30（2018）年に設立されたが、アルミのメリット・デメリットを総合的に把握し、高性能・高品質なアルミ製品を市場に送ること（血液の流れに例えて動脈産業）を支援するとともに、アルミのリサイクル技術の向上やリサイクルしたアルミの活用・用途開発（血液の流れに例えて静脈産業）の助成にも注力」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「術、スピニング加工技術を活かして試作された水」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「開発されたアルミ製の LED廃熱回収装置（左）」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「アルミコンソ設立初年度（平成30年度）には、次の4つのテーマを掲げ、研究開発が進められた」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「「エネルギーの輸送・貯蔵のための軽量容器等製造開発プロジェクト」では、（株）Tan-ei-syaと富山大学が連携」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「「マルチマテリアル化による軽量・高強度構造部材の開発プロジェクト」も富山大学が協力し、（株）小矢部精機が取り組んだ事業」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「3つ目の「高品位リサイクルアルミ合金の活用と肉厚アルミ構造部材の高能率加工技術開発プロジェクト」は、肉厚で長尺のアルミ部材を溶接し、耐荷重が求められる構造材に用いようというもの」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「部材の深部まで溶かして溶接の強度を増そうと、（株）三和製作所が富山大学の協力を仰いで開発にあたった」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「そして最後は「未利用エネルギー活用による高効率熱循環システム開発プロジェクト」だ」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「この開発には、アルミファクトリー（株）が富山県立大学のサポートを受けてチャレンジ」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「アルミのグリーン化に関する研究開発も、令和3年より盛んに行われた」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「「鋳造用アルミ合金材の連続溶解プロセスにおける素材の溶融歩留まり向上や廃棄生成物の低減のための溶解技術の開発」は、北陸アルミニウム（株）が富山県立大学の協力を得て取り組んだプロジェクト」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
-  - 「そして3つ目は、（株）三和製作所が富山県産業技術研究開発センターの協力を仰いで進めた「アルミ鋳造製の大型建築部材の軽量化及び部材の水平リサイクルのための大出力レーザを用いた溶接組立加工技術の開発」だ」（https://www.tonio.or.jp/joho/tonionews/topic/bn82.html）
+  - 「株式会社LIXIL 執行役専務 LIXIL Housing Technology担当の吉田聡は次のようにコメントしています」（https://newsroom.lixil.com/ja/2025091701）
+  - 「LIXILは、現在、そして未来の環境や社会、人々の暮らしを見据えた私たちの取り組みが事業成長の持続性に繋がると信じ、急速に変化する世界において日々の暮らしと社会にインパクト（良い影響）を生み出す製品やサービスの開発に取り組んでいきます」（https://newsroom.lixil.com/ja/2025091701）
+  - 「LIXIL、「Reuters Global Sustainability Awards 2026」の「Circularity」部門において最優秀賞を受賞」（https://newsroom.lixil.com/ja/2025091701）
+  - 「溶接用ロボットをはじめ、FAシステム、電子部品製造装置、医薬品製造設備、環境関連設備などの産業機械を幅広く取り揃えています」（https://www.iwatani.co.jp/jpn/business/material/metals/products/low-carbon-aluminum/）
+  - 「ID：202612@japanmetaldaily.com」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「超硬工具のＭＯＬＤＩＮＯ／生産工程の一貫自動化目指す／国内工場に加工モデルライン導入」（https://www.japanmetaldaily.com/articles/-/258282）
+  - 「実証2基整備へ」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「【日本】エネ庁、省エネ・非化石転換法でPPAや電源開発にインセンティブ」（https://sustainablejapan.jp/2025/09/28/lixil-recycled-aluminum/117683）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC169BG0W3A210C2000000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOUC169BG0W3A210C2000000/）
+  - 「LCE ALLOY 低炭素アルミニウムテクノロジー株式会社では、革新的なアイデアから鉄鋼業界の環境保護発展に向けたソリューションを生み出し、リサイクル材料から作られた革命的な製品であるLCX96脱酸剤は、低炭素プロセスを促進する特許技術を示すだけでなく、環境管理および持続可能な規制の最前線に立っています」（https://www.lce-alloy.com/ja/home-%E6%97%A5%E6%9C%AC%E8%AA%9E/）
+  - 「LIXIL、「Reuters Global Sustainability Awards 2026」の「Circularity」部門において最優秀賞を受賞」（https://www.lixil.co.jp/lineup/s/premial/）
+  - 「「PremiAL」は、開発者の粘り強い意思で実現しました」（https://www.lixil.co.jp/lineup/s/premial/）
+  - 「(About Sustainability: PremiAL R100)」（https://www.lixil.co.jp/lineup/s/premial/）
+  - 「環境省、高品位鉄スクラップ生産の実証事業に2件採択」（https://cehub.jp/news/hydro-mercedes-benz-low-carbon-recycled-aluminium-agreement/）
 - 検索結果の抜粋：
   - 「低炭素アルミ の未来／ルサール・ジャパン 村上歩社長に聞く — 低炭素アルミ の未来／ルサール・ジャパン 村上歩社長に聞く japanmetal.com https://www.japanmetal.com > news-to20220120114306」（https://www.japanmetal.com/news-to20220120114306.html）
   - 「低炭素 か、循環か？ グリーン アルミ 3つの選択肢を目的別に整理 — 低炭素 か、循環か？ グリーン アルミ 3つの選択肢を目的別に整理 エミダス https://ja.nc-net.or.jp > company > product > detail」（https://ja.nc-net.or.jp/company/106127/product/detail/266873/）
@@ -3544,6 +3544,9 @@
 ## レアメタルリサイクル（e-waste precious metal recovery）
 - 文脈：9 マテリアル ⑤製錬・分離精製・リサイクル
 - 痛み・損（深さの印）：
+  - 「仏ステランティス、シェア低下で減産拡大、鉄鋼・アルミの部材需要に下押し圧力」（https://www.iru-miru.com/）
+  - 「イタリアの製鉄所が本格減産か クリスマス休暇延長の動き・外電 天然ガス価格の高騰で」（https://www.iru-miru.com/）
+  - 「仏ステランティス、シェア低下で減産拡大、鉄鋼・アルミの部材需要に下押し圧力」（https://www.iru-miru.com/article/87630）
   - 「国内ステンレススクラップ市況 12月入りで一斉5円下げ 304系240円台は一旦消滅 日鉄減産と冶金・新型電炉不調が響く 400系も下げ？」（https://www.iru-miru.com/）
   - 「フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安」（https://www.iru-miru.com/）
   - 「よる被害額が世界で 年間2.6兆円にも及ぶ中、ローカライズによる正規版流通を進」（https://www.mhlw.go.jp/content/12602000/001753784.pdf）
@@ -3583,21 +3586,21 @@
   - 「○希尐金属代替材料開発プロジェクト：平成２４年度要求額 ８．２億円」（https://www.meti.go.jp/shingikai/sankoshin/sangyo_gijutsu/haikibutsu_recycle/pdf/018_03_00.pdf）
   - 「また、低炭素金属部素材（鉄鋼以外）の項目においても、「アルミニウムやレアメタルを中心に、欧州では素材製造 プロセスの脱炭素化要請が高まる中、製造工程の脱炭 素化やリサイクルシステム構築は製造業の国際競争力 維持・強化の観点から急務」としたうえで、生産基盤の強化に加え、「リサイクル施設への技術開発・設備投資支援、国・自治体による優先的調達・購入といった初期需要創出に向けた取組を通じ、高品質な低炭素金属部素材を世界に先駆けて商業化し、競争優位性の確立につなげる」と方針が示された」（https://www.iru-miru.com/article/82478）
 - 顧客の競合（奪いに来る側）：
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
+  - 「インドネシア 「2000億ドル超」のレアアース新鉱床発見を表明」（https://www.iru-miru.com/）
+  - 「インドネシア「ニッケル王」にマネロン容疑 検察が巨額の現金と38キロ近い金塊を押収」（https://www.iru-miru.com/）
+  - 「ヴァーレ、ニッケル戦略を転換 インドネシア発の安値に対抗」（https://www.iru-miru.com/）
+  - 「インドネシア、27年のニッケル採掘割当量は最大2億5000万トン規模か 26年から引き下げ」（https://www.iru-miru.com/）
+  - 「銅板輸出Report #86 2026年 高付加価値銅板 成田から米国向け輸出増加」（https://www.iru-miru.com/）
+  - 「仏ステランティス、シェア低下で減産拡大、鉄鋼・アルミの部材需要に下押し圧力」（https://www.iru-miru.com/）
+  - 「MARKET TALK 現地12月2日 Cu・Al続伸、欧州株高が支援も上げ幅縮小 Niは反落」（https://www.iru-miru.com/）
   - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
   - 「中国の海外鉱山開発に｢資源ナショナリズム｣の逆風」（https://toyokeizai.net/articles/-/892988?display=b）
   - 「アフリカや中南米で高まる保護主義､中国企業はどう向き合うのか」（https://toyokeizai.net/articles/-/892988?display=b）
   - 「アフリカや中南米で高まる保護主義､中国企業はどう向き合うのか〈再配信〉」（https://toyokeizai.net/articles/-/892988?display=b）
   - 「中国の水産物｢輸入停止｣よりもヤバい資源の実態…1つの国に輸出入で過度に依存してはいけない」（https://toyokeizai.net/articles/-/892988?display=b）
   - 「"中国依存"が裏目に出た東南アジアのAIデータセンター リモートアクセスを阻止…」（https://toyokeizai.net/articles/-/892988?display=b）
-  - 「基本の豚汁から、がっつり主食級、洋食風、韓国風などアレンジも満載！簡単＆時短の５４レシピ」（https://toyokeizai.net/articles/-/892988?display=b）
-  - 「米国と日本のパートナーシップがサプライチェーンの安全性を強化 ― 日本のレアアース金属市場が拡大、今後大きなビジネス成長と投資機会 | ＫＤマーケットインサイツ株式会社のプレスリリース」（https://www.dreamnews.jp/press/0000332942）
-  - 「米国と日本のパートナーシップがサプライチェーンの安全性を強化 ― 日本のレアアース金属市場が拡大、今後大きなビジネス成長と投資機会」（https://www.dreamnews.jp/press/0000332942）
-  - 「本調査レポートでは、KDマーケットインサイトの研究者が一次および二次分析手法を用いて、市場競争の評価、競合他社のベンチマーク、そして市場参入戦略（GTM）の理解を行いました」（https://www.dreamnews.jp/press/0000332942）
-  - 「台湾危機「既に経済有事」レアアースが配給制になる日 有識者12人分析」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
-  - 「フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安」（https://www.iru-miru.com/）
-  - 「マレーシア手袋のワン・グローブ、レアアース精錬を強化 脱中国依存進める」（https://www.iru-miru.com/）
-  - 「MLCC輸出入Report #92輸出 2026年台湾向けの輸出平均単価上昇中」（https://www.iru-miru.com/）
 - 自社の競合（商社・代理店・仲介）：
   - 「アジア•ヨーロッパなどの製錬所、商社、エンドユーザーなどと多数の実績があるので、幅広いニーズにお応えできます」（https://www.kohwa-s.co.jp/）
   - 「レアメタルリサイクルの専門商社『メタルドゥ』のご紹介」（https://mono.ipros.com/cg2/%E3%83%AC%E3%82%A2%E3%83%A1%E3%82%BF%E3%83%AB/）
@@ -3615,6 +3618,9 @@
   - 「近年ではレアメタルリサイクル技術の研究・開発、実用化が進められていることから、レアメタルリサイクルの重要性が増々高まってきており、当社はレアメタル・レアアースの取り扱いに特化した独自のノウハウやルートを活かして、今後もレアメタル・レアアースの専業商社としてリサイクル事業に取り組んでまいります」（https://www.fuji-material.co.jp/service.html）
   - 「レアメタル・レアアースの専門商社の知見を活かし資源リサイクル事業も手掛ける│アドバンストマテリアルジャパン株式会社代表取締役社長 福田 聡 | アルコニックス株式会社」（https://www.alconix.com/media/owned/2026/01/13/AMJ.html）
 - 政治（法・予算・規制）：
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
+  - 「再生錫プレミアム＆スクラップ市場近況2026＃2 地金・原料で明暗分かれる展開に――地金は輸出規制、原料は、建値が今後の焦点に」（https://www.iru-miru.com/）
+  - 「豪オローラ、缶の再生材比率77％に 国際UBC市場で物流・規制・品質が供給の壁に」（https://www.iru-miru.com/）
   - 「政府投資案件の建設「AI活用」要件、4.8万人分を省力化 成長戦略計画」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
   - 「東洋エンジ株が一時10.9%高 「政府がレアアース開発に3000億円」報道」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
   - 「経済安全保障の観点での「資源循環」の必要性」（https://toyokeizai.net/articles/-/892988?display=b）
@@ -3627,10 +3633,11 @@
   - 「多くの場合、環境規制や社会的受容性といった「環境制約」がボトルネックになります」（https://www.jeri.or.jp/survey/202606-07_09/）
   - 「たとえばオーストラリアで採掘しても、環境規制の厳しさから別の国で処理（いわゆるロンダリング）を挟む形でサプライチェーンが組まれている実例もあります」（https://www.jeri.or.jp/survey/202606-07_09/）
   - 「基礎研究としては有意義でも、資源セキュリティや経済安全保障に資するアクションにはなりにくいというのが私の見解です」（https://www.jeri.or.jp/survey/202606-07_09/）
-  - 「日本政府は、中国に大きく依存している現状を踏まえ、供給源の多様化、国内リサイクル能力の向上、戦略備蓄の強化などを積極的に進めています」（https://www.dreamnews.jp/press/0000332942）
-  - 「政府は2050年までのカーボンニュートラル達成とグリーントランスフォーメーション（GX）の推進を目指しており、リサイクルと技術革新による国内サプライチェーン構築を後押ししています」（https://www.dreamnews.jp/press/0000332942）
-  - 「サプライチェーンの強靭化 - 非中国系供給源の確保と重要鉱物の備蓄を促進する政府施策」（https://www.dreamnews.jp/press/0000332942）
 - 経済（規模・価格・為替）：
+  - 「青山鋼鉄、12月の高炭素フェロクロム購入価格を150元引き下げ 市場は底を打ったか」（https://www.iru-miru.com/）
+  - 「日本の銅箔輸出Report #68 2026年後半 輸出平均単価キロ1万円超 でも輸出量増加継続」（https://www.iru-miru.com/）
+  - 「スズ地金輸出入Report #138輸入 2026年輸入平均単価上昇でも輸入量昨年並み維持」（https://www.iru-miru.com/）
+  - 「日本の銅箔輸出Report #68 2026年後半 輸出平均単価キロ1万円超 でも輸出量増加継続」（https://www.iru-miru.com/article/82043）
   - 「東洋エンジ株が一時10.9%高 「政府がレアアース開発に3000億円」報道」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
   - 「｢魚が獲れず､輸入価格も上がり続ける…｣安くておいしい魚を日本に取り戻す"たった1つ"の現実解」（https://toyokeizai.net/articles/-/892988?display=b）
   - 「日本の半導体製造向け静電チャック市場：TOTOによる600億円の投資、AI半導体需要、次世代セラミック技術が市場機会を拡大」（https://www.dreamnews.jp/press/0000332942）
@@ -3642,11 +3649,8 @@
   - 「ナイロン66ディップドコードファブリックの世界市場（2026年～2032年）、市場規模（破断強度 7.0、破断強度 14.0、破断強度 22.0、破断強度 32.0、破断強度 29.0）・分析レポートを発表」（https://newscast.jp/news/8926979）
   - 「資源価格の高騰や資源安全保障への関心の高まりを背景に、2026年4月1日から改正資源有効利用促進法が施行される見通しです」（https://www.isz.co.jp/circular/column/1683/）
   - 「その概念は1980年代には提唱されていたが、近年のレアメタル価格の暴騰などにより、廃パソコンや廃スマートフォンの部品から希少資源を回収する取り組みが、世界的に再注目されている」（https://www.aist.go.jp/aist_j/magazine/20260624.html）
-  - 「日本への輸出が止まったレアアースが一時的に10倍近い価格に跳ね上がった」（https://www.aist.go.jp/aist_j/magazine/20260624.html）
-  - 「WSTS2026年秋季半導体市場予測報告 2026年は前年比2.26倍の1.8兆ドル、2027年は2.6兆ドル予想」（https://www.iru-miru.com/）
-  - 「Fe scrap watch2026#26 中部鋼鈑事故の影響か、東京製鐵・名古屋の鉄スクラップ価格引き下げ」（https://www.iru-miru.com/）
-  - 「フェロシリコン（FeSi）グローバル価格分析（11.16-11.27）：インドのみ上昇、中国は減産下でも小幅安」（https://www.iru-miru.com/）
 - 社会（人・担い手）：
+  - 「米11月民間雇用 予想下回る 前月分も下方修正」（https://txbiz.tv-tokyo.co.jp/breakthrough/vod/post_332922）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUA052OI0V00C26A3000000/）
   - 「700超の自治体と協定を締結し、都市鉱山リサイクルを推進するとともに、障がい者雇用1万人の創出を掲げて「環福連携モデル」の実現を目指している」（https://toyokeizai.net/articles/-/892988?display=b）
   - 「株式会社ゲシェルは、国際色豊かで多様な人材を強みに、海外イノベーションリサーチやアドバイザリー、」（https://times.gesher.co.jp/article/e-waste-expo-frankfurt）
@@ -3661,7 +3665,6 @@
   - 「４．人材育成 ......................................................... 52」（https://www.mhlw.go.jp/content/12602000/001753784.pdf）
   - 「の技術、人材、産業基盤は弱まり、成長の機会を失う」（https://www.mhlw.go.jp/content/12602000/001753784.pdf）
   - 「作っていくことにより、全産業を変え、日本の人材や産業の高付加価値化を実現し」（https://www.mhlw.go.jp/content/12602000/001753784.pdf）
-  - 「特に、先端技術の開発と社会実装の主要な担い手であるスタートアッ」（https://www.mhlw.go.jp/content/12602000/001753784.pdf）
 - 技術（新しい技術・実証）：
   - 「レアメタルのリサイクルに非鉄各社が注力 「脱・中国」で供給網強靱化 国も技術開発支援 - 産経ニュース」（https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/）
   - 「レアメタルのリサイクルに非鉄各社が注力 「脱・中国」で供給網強靱化 国も技術開発支援」（https://www.sankei.com/article/20260723-RAEEWNJSW5ICNL36HZLRMVD6LA/）
@@ -3688,6 +3691,10 @@
 ## マテリアルズインフォマティクス（materials informatics）
 - 文脈：9 マテリアル ⑥AI活用材料
 - 痛み・損（深さの印）：
+  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「海外流出や機会損失、衛星の輸送費やエンジニアの長」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「ファンドが投資している有価証券や⾦融商品において債務不履⾏が発⽣あるいは懸念される場合、またはその発⾏体が経営不安や倒産等」（https://www.smd-am.co.jp/news/fund/2026/20260731_203302_pr.pdf）
+  - 「の倒産等により取引が実⾏されないこと）が⽣じる可能性があります」（https://www.smd-am.co.jp/news/fund/2026/20260731_203302_pr.pdf）
   - 「労働供給制約による機会損失が生じているのは観光や流通だけではありません」（https://vdata.nikkei.com/newsgraphics/labor-supply-constraint/）
   - 「社会全体ではどれほどの機会を逃しているのでしょうか？ 日本経済新聞と日本総合研究所調査部の西岡慎一主席研究員は人手不足が招いた機会損失額の計算を試みました」（https://vdata.nikkei.com/newsgraphics/labor-supply-constraint/）
   - 「算出された雇用の不足率を各年の付加価値額に置き換えると、人手不足による機会損失額がはじき出せます」（https://vdata.nikkei.com/newsgraphics/labor-supply-constraint/）
@@ -3699,154 +3706,150 @@
   - 「実際、スタッフに急な欠員が出た際の対応として「自分が店に入る」が最多」（https://forbesjapan.com/articles/detail/108537）
   - 「また「その日は休業する」「その日の営業時間を短くする」も一定数あり、欠員がその日の営業縮小につながるケースもみられた」（https://forbesjapan.com/articles/detail/108537）
   - 「人材不足で16兆円の機会損失 – M&Aや会社売却なら「M&Aファイナンス新聞」」（https://ma-japan.info/archives/157979）
-  - 「人材不足で16兆円の機会損失」（https://ma-japan.info/archives/157979）
-  - 「日本における人材不足問題は極めて深刻で、その結果として生じる機会損失は年間16兆円にのぼります」（https://ma-japan.info/archives/157979）
-  - 「Japan’s labor shortage has become extremely serious, resulting in an estimated annual economic loss of 16 trillion yen due to missed opportunities. Of this, 13 trillion yen occurs in non-manufacturing sectors such as hotels and nursing care. This suggests that simply stimulating demand is not enough—greater efficiency through software adoption is essential.」（https://ma-japan.info/archives/157979）
-  - 「In the long term, if orders are placed with adequate compensation, the labor shortage should naturally ease. The fundamental issue, therefore, lies in the accumulation of low-margin or underpaid work that fails to attract or retain talent.」（https://ma-japan.info/archives/157979）
 - 顧客（金を払う側）：
-  - 「2025年6月、外部のパートナー企業を通じて、国内の製造業を中心とする技術者・研究者を対象にWebアンケートを実施しました」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「回答者118名のうち、企業の研究開発部門と分析・評価部門に所属する82名（82社）の回答を集計の対象としています（品質管理・生産管理・企画部門や大学・研究機関などの回答は対象外としました）」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「建設業界で8割が「人手不足により受注を見送る」という調査結果 | Forbes JAPAN 公式サイト（フォーブス ジャパン）」（https://forbesjapan.com/articles/detail/93940）
-  - 「建設業界で8割が「人手不足により受注を見送る」という調査結果」（https://forbesjapan.com/articles/detail/93940）
-  - 「寝そべって聴くオーケストラが10万人動員を達成――マーケティング支援企業indiが事業に挑むワケ」（https://forbesjapan.com/articles/detail/93940）
-  - 「〜決断する人のAI〜インフラ企業はAIとどう向き合うべきか」（https://forbesjapan.com/articles/detail/93940）
-  - 「建設業界では慢性的な人手不足が続いているといわれるが、その影響は実際の受注機会にも及んでいるようだ」（https://forbesjapan.com/articles/detail/93940）
-  - 「株式会社NITACOは、建設業従事者を対象に「建設業の人手不足による案件受注の見送りに関する調査」を実施した」（https://forbesjapan.com/articles/detail/93940）
-  - 「その結果からは、建設業界において人材不足が現場レベルだけでなく、受注の機会にも影響を及ぼしている実態が浮かび上がった」（https://forbesjapan.com/articles/detail/93940）
-  - 「調査概要：人手不足による案件受注の見送りに関する調査」（https://forbesjapan.com/articles/detail/93940）
-  - 「人手不足で受注を見送った経験、8割超」（https://forbesjapan.com/articles/detail/93940）
-  - 「人手不足を理由に案件受注を見送ったことがあるかを尋ねたところ、「よくある」が30.5％、「たまにある」が52.3％となり、合計で約８割の人が受注見送りの経験があると回答した」（https://forbesjapan.com/articles/detail/93940）
-  - 「受注機会の見送りが常態化しているとすれば、それは企業の売上機会だけでなく、社会全体のインフラ整備のスピードにも影響を与える」（https://forbesjapan.com/articles/detail/93940）
-  - 「受注見送りの主な原因としてもっとも多かったのは「技能者／作業員不足」で67.2％だった」（https://forbesjapan.com/articles/detail/93940）
-  - 「人手不足対策、採用強化と外注活用が中心」（https://forbesjapan.com/articles/detail/93940）
+  - 「新卒もダイレクト採用 配属確約で辞退抑止 | 日経クロステック（xTECH）」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「大手SIerは新卒・中途ともに採用戦略を大きく転換させつつある」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「中途採用では、他業種からの採用も増え始めている」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「新卒採用・中途採用のいずれでも重要な施策として存在感を高めているのが「ダイレクトリクルーティング（採用）」の手法だ」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「ダイレクト採用では、求職者が求人掲載サービスにプロフィルなどを登録し、その情報を見て企業の採用担当者が求職者へ直接メッセージを送る」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「ダイレクト採用はこれまで一般的だった採用の仕方とは大きく異なる」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「従来の新卒採用は企業が「総合職」などで学生を募集し、学生が応募する形式が一般的だった」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「一方、中途採用では、応募者が企業を能動的に探して直接応募したり、エージェントからの紹介を受けたりして、企業の面接を受ける形が一般的だ」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「これら従来のやり方に対し、ダイレクト採用は企業側...」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「楽天証券が情報漏洩原因を公表、顧客データを加工せず検証に 防御設定に穴」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「Microsoft 365障害、企業が12月中に確認すべき2点 補償内容と偽通知」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「発覚を恐れて不正を重ねた開発担当者、顧客側で製品回収に発展」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「スズキ、EV電池の「BYD頼み」脱却できるか 29年に国内LFP工場」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「世田谷区が内水氾濫防ぐ「雨庭」を住宅地に導入、都内初の流域対策指針」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
 - 顧客の顧客（発注元が求めること）：
-  - 「その背景には、生成AIによるインバース設計や自律実験（Self-Driving Lab）の進展、企業のR&Dデジタル化、脱炭素ニーズの高まりなどがあります」（https://note.com/svp_japan/n/nd666fed34554）
-  - 「さらに、脱炭素やサーキュラーエコノミーへの対応が求められる中で、MIは環境対応材料の創出を支える戦略的な技術として、その重要性を高めています」（https://note.com/svp_japan/n/nd666fed34554）
-  - 「@ 信和3年度 概算要求中」（https://www8.cao.go.jp/cstp///material/1kai/siryo3.pdf）
-  - 「修士（工学） 環境省認定脱炭素アドバイザー 専門：高分子材料」（https://jpn.nec.com/MIConsulting/index.html）
-  - 「ランサム被害の大崎電気工業、出荷停止続く 多要素認証の隙突かれた可能性」（https://xtech.nikkei.com/atcl/nxt/column/18/03088/102700026/）
-  - 「MCP・API・JSONの役割を図書検索の流れで区別し、AIへ追加する前の認証、権限、送信先、ログ、外部操作の確認方法を解説します」（https://media.deskrex.ai/chemical-rd-investment-top20-2026/）
-  - 「導入が加速している理由は、研究開発の長期化・熟練者の引退・脱炭素対応という構造課題に、国の政策とツールの成熟が重なったためだ」（https://ai-revolution.co.jp/media/ai-in-chemical/）
-  - 「脱炭素材料・次世代電池・半導体材料など競争が激しい領域にいる企業」（https://ai-revolution.co.jp/media/ai-in-chemical/）
-  - 「NAGASEグループは、190年以上の歴史の中で築いたサプライヤー、メーカーとの強力なパートナーシップのもと、複雑な国際取引やサプライチェーンの構築、化学品法令・規制に対応します」（https://www.nagase.com/jp/ja/discover/resources/materials-informatics）
-  - 「⚫ 最終顧客の要求機能の高度化により、軽量・高耐熱・高周波特性・加工性といった複数の性能を両立できる」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf）
-  - 「⚫ 欧州を中心とした素材製造プロセスの脱炭素化により、高機能性に加えて低炭素な部素材を求めるように需要家の嗜好が変化」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf）
-  - 「・各国も脱炭素化に向けた技術開発や投資を進める中、日本でも低炭素金属部素材の供給体制を」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf）
-  - 「・各国も脱炭素化に向けた技術開発や投資を推進している中、日本でもグリーン鉄の供給体」（https://www.meti.go.jp/shingikai/sankoshin/seizo_sangyo/pdf/020_02_00.pdf）
-  - 「ビジネス上の要求を、AIが最適化すべき具体的な目標（物性、コストなど）に変換する」（https://www.jsol-cae.com/tech-blog/20260122.html）
-  - 「大成建設がAI使い脱炭素型材料、NIMSとセンター設置し共同開発」（https://xtech.nikkei.com/theme/mi/）
+  - 「生コン不正でJIS認証取り消し、190現場に出荷か 麻生コンクリート工業」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「4. 新たな知見の創出：異なるサプライヤーの原料を使った場合の影響、加工条件を変更した場合何が起こるか、新しい配合を用いるとどうなるか、新しい特性は何になるのかなど、さまざまな価値ある知見を創出します」（https://prtimes.jp/main/html/rd/p/000000015.000080925.html）
+  - 「国内市場でも自動車業界や自動車部品サプライヤーをはじめ素材・化学業界などでMI導入を検討する企業が増えつつありますが、国内市場にはデファクトソリューションが存在せず、汎用的なプログラミング言語で個社ごとに取り組まれているのが現状です」（https://www.nikkei.com/article/DGXZRSP636091_Y2A700C2000000/）
+  - 「※MIとは、データサイエンスや機械学習アルゴリズムを活用することで、従来の経験や勘に頼った材料検討を高速化し、材料の要求性能の達成もしくは、従来以上の性能改善に向けて利用される材料開発手法です」（https://www.nikkei.com/article/DGXZRSP636091_Y2A700C2000000/）
+  - 「・脱炭素効果の高い革新的技術開発を支援する「グリーンイノベーション基金」による代表例」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「脱炭素化と国内社会インフラの維持の両立を目的とし」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「【適切な産業集積の再構成と脱炭素を進める設備投資】」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「地域に偏在する脱炭素電源等を核に、」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「④類型では、脱炭素電源を活用する事業者支援を行う」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「②データセンター集積型 ③脱炭素電源活用型（GX産業団地）」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「（脱炭素電源を活用し、当該電源の立地地域に貢献する事業者の設備投資を後押し）」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「脱炭素電源を活用した団地を整備し、当」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「⚫ 脱炭素のための設備更新等のため、」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「脱炭素に向けた共同行為は、」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
+  - 「◼ 経済産業大臣は、排出枠の割当てに関する実施指針を策定し、当該指針において、事業者が脱炭素投資の実施等により達成すべき」（https://www.meti.go.jp/policy/mono_info_service/material_industry/pdf/materialslides.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「・マテリアルDXの市場動向や競合分析を基に全体的な市場を把握したい」（https://www.yano.co.jp/market_reports/C67121000?srsltid=AY6E960itJzyyqtJeaFOcUIZXGu05r7O0BA3frciEbe3v-vpx0zSS76L）
-  - 「本調査手法では、根拠のない市場規模の推計、市場シェアの主張、および推測に基づく予測を避け、代わりに証拠に基づいた促進要因、導入パターン、技術的実現要因、障壁、および戦略的意味合いに焦点を当てています」（https://newscast.jp/news/2795941）
-  - 「第18章 競合情勢」（https://newscast.jp/news/2795941）
-  - 「ポリプロピレン繊維：市場シェア分析、業界動向と統計、成長予測（2026～2031年）」（https://newscast.jp/news/2795941）
-  - 「AI画像認識：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）」（https://newscast.jp/news/2795941）
-  - 「マーケティングオートメーションソフトウェア市場：市場シェア分析、業界動向と統計、成長予測（2026～2031年）」（https://newscast.jp/news/2795941）
-  - 「ハイドロゲル：市場シェア分析、業界動向と統計、成長予測（2026～2031年）」（https://newscast.jp/news/2795941）
-  - 「3D細胞培養：市場シェア分析、業界動向と統計、成長予測（2026年～2031年）」（https://newscast.jp/news/2795941）
-  - 「応用広がる「高温超電導体」、Supremaは欧州最大規模の製造工場の建設へ」（https://xtech.nikkei.com/atcl/nxt/column/18/03088/102700026/）
-  - 「スペースXを猛追する中国ニュースペース、3750件の特許で見る開発の布陣」（https://xtech.nikkei.com/atcl/nxt/column/18/03088/102700026/）
-  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/column/18/03088/102700026/）
-  - 「電池パックのフタは車の床、中国EV「B05」を分解 コスパの源泉に迫る」（https://xtech.nikkei.com/atcl/nxt/column/18/03088/102700026/）
-  - 「AD/ADASで攻勢かけるヴァレオ、欧州品質と中国スピードを融合」（https://xtech.nikkei.com/atcl/nxt/column/18/03088/102700026/）
-  - 「同大学大学院工学研究科助教を経て、米国カリフォルニア工科大学にて上級客員研究員および客員アソシエートとして研究に従事」（https://miconf.mi-6.co.jp/2026）
-  - 「ノーベル化学賞の受賞者2人らが共同創業した米国のスタートアップH2MOFが手掛けており、2026年からドローンに搭載して実証試験を始める」（https://xtech.nikkei.com/theme/mi/）
+  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「みずほもライオンも選んだ「中国AI」、10月の会員に読まれたAI関連記事」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「電池パックのフタは車の床、中国EV「B05」を分解 コスパの源泉に迫る」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「ホンダ、インド生産のEV「アルファ」発売 LFP電池はCATLのインドネシア産」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「アーチオン小木曽CTO「丸かぶり」を強みに、マルチパスウェイで中国勢に挑む」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「韓国・現代建設、作業員の退勤後にロボットが資材運搬…ソウルの現場で実証」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「事例④：三菱ケミカル——"競合とデータを共有する"という発想」（https://note.com/ideal_lemur777/n/ne425544e0f80）
+  - 「競合同士がMI基盤技術を共有するこの動きは、国内MI業界ならではの特徴だと思います」（https://note.com/ideal_lemur777/n/ne425544e0f80）
+  - 「NIMS・産総研のハブ機能強化、基礎研究の「シェアリングエコノミー」形成、国際標準化の主導を提言」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「触媒・セラミックス・セルロースナノファイバー等の製造プロセスデータを一気通貫かつハイスループットで収集する装置群を、産総研の地域センター（つくば・中部・中国）に整備」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「添加元素の候補をMIでスクリーニングし、成果は米国化学会誌」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「本来競合する企業が材料AIの基盤部分で協調するモデルは、日本固有の強みとして評価されている」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「その後、欧州や中国、韓国でも同様のプロジェクトが立ち上がった」（https://www.nikkei.com/article/DGKKZO67497760R10C23A1TB2000/）
+  - 「日本勢、半導体素材でシェア守る 自動車・二輪は停滞」（https://www.nikkei.com/article/DGKKZO67497760R10C23A1TB2000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGKKZO67497760R10C23A1TB2000/）
 - 自社の競合（商社・代理店・仲介）：
-  - 「サプライチェーンを脅かすメール攻撃──専門商社が実践したセキュリティ対策」（https://japan.zdnet.com/article/35226837/）
-  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/93940）
-  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/108537）
-  - 「M＆A仲介・アドバイザーを事業としたい方・既にされている方へ」（https://ma-japan.info/archives/157979）
-  - 「This is a paid press release. Contact the press release distributor directly with any inquiries.」（https://finance.yahoo.com/technology/ai/articles/global-materials-informatics-market-report-145500332.html）
-  - 「Foundation models, generative AI, LLMs, algorithms, and agentic AI scientists」（https://finance.yahoo.com/technology/ai/articles/global-materials-informatics-market-report-145500332.html）
-  - 「1.14.11 Agentic AI Scientists」（https://finance.yahoo.com/technology/ai/articles/global-materials-informatics-market-report-145500332.html）
-  - 「3.3.16.3 Agentic LLMs and Autonomous Research」（https://finance.yahoo.com/technology/ai/articles/global-materials-informatics-market-report-145500332.html）
-  - 「グローバルインフォメーションは360iResearch (360iリサーチ)の日本における正規代理店です」（https://newscast.jp/news/2795941）
-  - 「＜アジア最大の市場調査レポート販売代理店＞」（https://newscast.jp/news/2795941）
-  - 「1.14.11 Agentic AI Scientists 38」（https://www.futuremarketsinc.com/the-global-materials-informatics-market-2027-2037/）
-  - 「3.3.25 Agentic LLMs and Autonomous Research 72」（https://www.futuremarketsinc.com/the-global-materials-informatics-market-2027-2037/）
-  - 「AgentFEM Material Loading Memory」（https://github.com/tilde-lab/awesome-materials-informatics）
-  - 「NAGASEグループは化学品関連の市況情報をグローバルに提供するICIS (International Commodity Intelligence Service) が2024年に発行した「Top 100 Chemical Distributors」にて、アジアパシフィック地域の第1位、グローバルで第4位にランキングされました」（https://www.nagase.com/jp/ja/discover/resources/materials-informatics）
-  - 「商社機能、製造（メーカー）機能、研究開発機能を持つNAGASEグループならではの強みを活かし、フード、電気機器、半導体、モビリティ、化学工業、ライフサイエンスといったさまざまな市場のニーズに応じて、ものづくりの課題を素材（マテリアル）を通じて解決していきます」（https://www.nagase.com/jp/ja/discover/resources/materials-informatics）
+  - 「EAGLYS、第一実業と販売代理店契約を締結 次世代MIソリューション「EAGLYS ALCHEMISTA」の販路拡大へ | EAGLYS」（https://eaglys.co.jp/resource/news/press-release/20241105-0）
+  - 「EAGLYS、第一実業と販売代理店契約を締結 次世代MIソリューション「EAGLYS ALCHEMISTA」の販路拡大へ」（https://eaglys.co.jp/resource/news/press-release/20241105-0）
+  - 「EAGLYS株式会社（本社：東京都渋谷区、代表取締役社長：今林 広樹、以下「当社」）は、総合機械商社の第一実業株式会社（本社：東京都千代田区、代表取締役 社長執行役員： 宇野一郎、以下「第一実業」）と販売代理店契約を締結いたしました」（https://eaglys.co.jp/resource/news/press-release/20241105-0）
+  - 「三洋貿易、Polymerize社との代理店契約を締結 | 三洋貿易株式会社のプレスリリース」（https://prtimes.jp/main/html/rd/p/000000015.000080925.html）
+  - 「三洋貿易、Polymerize社との代理店契約を締結」（https://prtimes.jp/main/html/rd/p/000000015.000080925.html）
+  - 「三洋貿易株式会社（本社:東京千代田区、代表取締役社⾧:新谷 正伸、以下「三洋貿易」）は、AIを搭載したマテリアルズ・インフォマティックス（MI）のクラウドプラットフォームを提供するPolymerize社と国内代理店契約を締結しました」（https://prtimes.jp/main/html/rd/p/000000015.000080925.html）
+  - 「三洋貿易は2024年３月に国内代理店契約を締結しました」（https://prtimes.jp/main/html/rd/p/000000015.000080925.html）
+  - 「ファインケミカル、モビリティ、サステナビリティ、ライフサイエンスの4分野で市場ニーズの高い製品とサービスの輸出入および販売を手掛けるニッチトップ専門商社です」（https://prtimes.jp/main/html/rd/p/000000015.000080925.html）
+  - 「SCSK、Citrine Informatics社と「Citrine Platform」の販売代理店契約を締結 - 日本経済新聞」（https://www.nikkei.com/article/DGXZRSP636091_Y2A700C2000000/）
+  - 「Citrine Informatics社と「Citrine Platform」の販売代理店契約を締結」（https://www.nikkei.com/article/DGXZRSP636091_Y2A700C2000000/）
+  - 「株式会社（本社:東京都江東区、代表取締役 執行役員 社長 最高執行責任者:當麻 隆昭、以下SCSK）は、Citrine Informatics, Inc.（本社:米国・カリフォルニア州、CEO:Greg Mulholland、以下 Citrine Informatics 社）と革新的な材料開発の高速化を実現するマテリアルズ・インフォマティクスソリューション「Citrine Platform（シトリンプラットフォーム）」の販売代理店契約を締結し、本日より提供開始します」（https://www.nikkei.com/article/DGXZRSP636091_Y2A700C2000000/）
+  - 「Looking for a Japanese Distributor｜Sanyo Trading Co., Ltd. Scientific Equipment Division」（https://www.sanyo-si.com/en/for-overseas-manufacturers）
+  - 「Looking for a Japanese Distributor?」（https://www.sanyo-si.com/en/for-overseas-manufacturers）
+  - 「We are a specialized Japanese distributor of advanced scientific instruments used in research, development, and quality control.」（https://www.sanyo-si.com/en/for-overseas-manufacturers）
+  - 「Looking for a Japanese Distributor」（https://www.sanyo-si.com/en/for-overseas-manufacturers）
 - 政治（法・予算・規制）：
-  - 「3-2．政府の「マテリアル革新力強化戦略」」（https://www.yano.co.jp/market_reports/C67121000?srsltid=AY6E960itJzyyqtJeaFOcUIZXGu05r7O0BA3frciEbe3v-vpx0zSS76L）
-  - 「日本政府も2025年6月に「マテリアル革新力強化戦略」を改定し、取り組むべきアクションの一つとして、データ基盤の活用を軸とした「マテリアルDX」の更なる推進を掲げました」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「マテリアルは、AIや量子技術などと並び、日本政府が分野別の戦略を定めている基盤技術分野の一つです」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「2025年6月、日本政府は統合イノベーション戦略推進会議において「マテリアル革新力強化戦略」を改定しました」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「さらに2026年7月に閣議決定された「統合イノベーション戦略2026」では、従来比10倍のマテリアル開発速度の実現を目指し、AIを活用した材料開発（AI for Materials）の加速と、マテリアルDXプラットフォームの発展が、特に重点を置くべき施策として掲げられています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「日本政府が描くこうした方向性と、調査で見えた現場の実態の間には、まだ距離があります」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「日本政府が「マテリアル革新力強化戦略」で描く「知のバリューチェーン」の構築とも重なる、材料開発のあり方そのものを変えていく取り組みだと言えます」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「ここまで見てきた「専門人材の不足」という課題は、日本政府の戦略文書でも「研究者・研究開発マネジメント・エンジニアリング人材の育成」が、取り組むべき課題として明記されています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「・ 『統合イノベーション戦略2026』（令和8年7月14日閣議決定）」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「JMAA認定M&Aアドイザー資格取得およびJMAA会員に入会」（https://ma-japan.info/archives/157979）
-  - 「5.7 Geopolitics, Export Controls and MI」（https://finance.yahoo.com/technology/ai/articles/global-materials-informatics-market-report-145500332.html）
-  - 「各業界が、製品性能の向上、資源集約度の低減、変化する規制への準拠、そして強靭なサプライチェーンの確保という圧力に直面する中、マテリアル・インフォマティクスは、純粋に調査に焦点を当てたツールではなく、戦略的な能力となりつつあります」（https://newscast.jp/news/2795941）
-  - 「本エグゼクティブサマリーは、検証済みの2次調査、分野固有の分析、および公開されている技術的・規制的・制度的情報の三角検証を中心とした、体系的な調査手法に基づいて作成されています」（https://newscast.jp/news/2795941）
-  - 「産業界や政府は、イノベーションサイクルの短縮、サプライチェーンのレジリエンス強化、材料性能の向上、そして環境面での成果の改善を追求しています」（https://newscast.jp/news/2795941）
-  - 「今日、体系的なマテリアル・インフォマティクスの能力を構築する組織は、技術的な複雑さ、規制上の圧力、資源の制約、そして高性能で持続可能な材料に対する需要の高まりに、より適切に対応できる立場に立つことになるでしょう」（https://newscast.jp/news/2795941）
+  - 「AWSがFDEの認定制度を新設、パートナー向け まずNTTデータなど22社」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「化学・素材業界のAI活用を、マテリアルズインフォマティクス（MI）の手法・6つの業務領域・国内18社の成果数値・主要ツール比較・2026年11月時点の補助金まで整理」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「導入コストと2026年度の補助金」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「予算計画では後者を過小評価しないことが重要だ」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「中小製造業のAI導入完全ガイド｜費用相場・補助金・ROI計算」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「2026年度に使える主な補助金」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「デジタル化・AI導入補助金の第7次を狙う場合、11月中旬からでは支援事業者との調整を含めて日程に余裕がない点にも注意したい」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「データの秘匿、知財、装置の操作権限、CBRN規制、出力の検証、品質保証の記録は、導入前に扱いを決めておく必要がある」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「4. 化学業界固有の論点：CBRN規制で汎用LLMが答えないケースがある」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「品質保証部門や受託試験でGLP・GMPなどの規制に沿った運用をしている部署では、AIモデルを「計算に使うソフトウェア」として扱い、バリデーションの記録を残す必要が出てくる」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「公的データ基盤・大学連携・補助金を組み合わせる」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「運用を継続する人材・予算を確保できない企業」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「用途探索AIを本格運用する前に、知財部門と発明者認定のルールを合意しておくべきだ」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「扱うデータが実験値・物性値・プロセス条件であること、機密性が極端に高いこと、そしてAI規制（CBRN）の影響を直接受ける点が違う」（https://ai-revolution.co.jp/media/ai-in-chemical/）
 - 経済（規模・価格・為替）：
-  - 「AI社員AIKATA｜月30万円で、業務まかせ放題」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「月額数千円〜3万円程度のプラン契約」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「料金は月30万円の月額定額、追加費用は0円です」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「月30万円の定額で、経理・請求処理・データ入力などの定型業務をAI社員が丸ごと代行」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「10〜30万円」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「30〜50万円」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「50〜100万円」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「100万円以上」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「・労働生産性：年平均伸率2%以上」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf）
-  - 「・投資利益率：年平均15%以上」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf）
-  - 「最低投資合計額：5,000万円」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf）
-  - 「 平成31年度概要40.3億円を要求中」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf）
-  - 「2019年3月 住友化学  新中期経営計画（2019-2021年度）で600億円のIT関連投資を予定」（https://www.smbc.co.jp/hojin/report/investigationlecture/resources/pdf/3_00_CRSDReport090.pdf）
-  - 「市場規模については調査会社間で定義の差が大きく、Grand View Researchは2023年に約1.35億米ドル（年平均成長率16.5%）、360iResearchは2025年に約7.2億米ドル（同18.34%）と推計に幅がありますが、高い成長率が見込まれている点は共通しています」（https://www.evorix.jp/blog/materials-informatics-ai-patent-benrishi）
-  - 「しかしながら、世界のマテリアルズ・インフォマティクスの市場規模は、2023年の1億2,900万米ドルから、2028年までに2億7,600万米ドルに成長すると予測されています（※1）」（https://www.mi-seek.com/）
+  - 「ゆうちょ銀が勘定系をオープン化へ、2574億円でNTTデータが落札」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「溶接不良2.8万カ所のカナデビアを提訴、再製作費52億円求める 日本橋梁」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「成長率が2倍以上違うのは、外部ベンダーが提供するMIサービスだけを数えるか、ソフトウェアや周辺サービスまで広く含めるかという定義の差による」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「市場規模の数字は投資判断の主軸にはせず、「年率1桁後半〜20％程度で伸びている領域」という大まかな目安として扱うのが実務的だ」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「運用開始から3カ月で社内AIアプリが約750個作られたと公表しており、「生成AIアクティブユーザー率100％」「DXによる事業貢献1,000億円」を目標に置く」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「3番目の型は投資額が小さく、中堅企業でも着手しやすい」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「2026年11月時点でも、公開価格は確認できなかった」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「既存システムの改修 100万円〜」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「PoC 300万円〜（税別）」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGKKZO67497760R10C23A1TB2000/）
+  - 「10億658万円」（https://prtimes.jp/main/html/rd/p/000000015.000080925.html）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZRSP636091_Y2A700C2000000/）
+  - 「2030年のAI・データ駆動型材料開発の世界市場規模は7兆2,000億円規模へ」（https://www.yano.co.jp/press-release/show/press_id/4179?srsltid=AY6E961Q7u0fLZe8ljLgFtG37Q_St-wqEQYou-au156KYX84XFSOyDB4）
+  - 「2030年のAI・データ駆動型材料開発の市場規模は、国内は6,000億円、世界市場は7兆2,000億円になると予測する」（https://www.yano.co.jp/press-release/show/press_id/4179?srsltid=AY6E961Q7u0fLZe8ljLgFtG37Q_St-wqEQYou-au156KYX84XFSOyDB4）
+  - 「2050年のAI・データ駆動型材料開発の市場規模は、国内は6兆4,900億円、世界市場は74兆5,000億円まで拡大すると予測する」（https://www.yano.co.jp/press-release/show/press_id/4179?srsltid=AY6E961Q7u0fLZe8ljLgFtG37Q_St-wqEQYou-au156KYX84XFSOyDB4）
 - 社会（人・担い手）：
-  - 「前向きな層では、人材が大きな壁になっています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「計算化学では「専門的な知識やスキルを持つ人材が不足している」が71%（活用中・検討中の41名中29名）」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「MIでも人材不足（39%）が、データの整備・収集の難しさ（44%）、社内の理解・体制の不足（41%）と並んで上位に入りました」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「ここまで見てきた「専門人材の不足」という課題は、日本政府の戦略文書でも「研究者・研究開発マネジメント・エンジニアリング人材の育成」が、取り組むべき課題として明記されています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「当社では、日本向けにハンズオン形式のウェビナーを実施するなど、情報発信や人材育成の取り組みを進めています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「建設業界で8割が「人手不足により受注を見送る」という調査結果 | Forbes JAPAN 公式サイト（フォーブス ジャパン）」（https://forbesjapan.com/articles/detail/93940）
-  - 「建設業界で8割が「人手不足により受注を見送る」という調査結果」（https://forbesjapan.com/articles/detail/93940）
-  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/93940）
-  - 「建設業界では慢性的な人手不足が続いているといわれるが、その影響は実際の受注機会にも及んでいるようだ」（https://forbesjapan.com/articles/detail/93940）
-  - 「株式会社NITACOは、建設業従事者を対象に「建設業の人手不足による案件受注の見送りに関する調査」を実施した」（https://forbesjapan.com/articles/detail/93940）
-  - 「その結果からは、建設業界において人材不足が現場レベルだけでなく、受注の機会にも影響を及ぼしている実態が浮かび上がった」（https://forbesjapan.com/articles/detail/93940）
-  - 「調査概要：人手不足による案件受注の見送りに関する調査」（https://forbesjapan.com/articles/detail/93940）
-  - 「人手不足で受注を見送った経験、8割超」（https://forbesjapan.com/articles/detail/93940）
-  - 「人手不足を理由に案件受注を見送ったことがあるかを尋ねたところ、「よくある」が30.5％、「たまにある」が52.3％となり、合計で約８割の人が受注見送りの経験があると回答した」（https://forbesjapan.com/articles/detail/93940）
-  - 「多くの建設事業者が、人手不足を理由に案件を受けられない状況を経験していることがわかる」（https://forbesjapan.com/articles/detail/93940）
+  - 「人材不足が深刻化するなか、打開に向けた柱の1つが「採る」戦略だ」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「一方で、データ不足やデータのサイロ化、人材不足、導入コストといった課題も顕在化しています」（https://note.com/svp_japan/n/nd666fed34554）
+  - 「事例⑤：旭化成「MI-Hub」——人材育成のための研修システム」（https://note.com/ideal_lemur777/n/ne425544e0f80）
+  - 「MI人材を600人以上育成する」（https://note.com/ideal_lemur777/n/ne425544e0f80）
+  - 「2026年秋には、他社と秘密を守ったままデータを持ち寄るMIや、LLM（大規模言語モデル）が次の実験条件を提案して装置まで動かす仕組みが国内から相次いで発表され、「データが足りない」「専門人材がいない」という2つの壁に別の解き方が出てきた」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「人材育成目標として、マテリアル関係の修士・博士修了者 約1.7万人に加え、リスキリングで約1.3万人を想定」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「これまでMatlantisは「計算化学の専門人材がいる企業向け」という位置づけだったが、実験側の研究者にも入口を開く検証が始まった形だ」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「高い（データ整備・モデル開発・人材が必要）」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「計算化学の専門人材がいると立ち上がりが早い」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「社内にMI人材がおらず、進め方から相談したい」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「コストの比重は、「ツール利用料」より「データ整備」と「人材」のほうが大きい」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「データサイエンス×材料科学の両方を理解する人材」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「：何のためにやるか（開発期間短縮／試作回数削減／人材育成のどれか）」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「：既存研究員のリスキリングと外部人材採用を併用する」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「2026年3月頃には、OpenAIとAnthropicが化学・生物リスクの専門人材採用を進めていると報じられ、2026年6月には両社の経営層が合成核酸のスクリーニング義務化を求める公開書簡に署名している」（https://ai-revolution.co.jp/media/ai-in-chemical/）
 - 技術（新しい技術・実証）：
-  - 「材料開発の技術者は、計算化学・MIをどう見ているか――82名への独自調査からわかる二分された現場のギャップ | Matlantis」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「材料開発の技術者は、計算化学・MIをどう見ているか――82名への独自調査からわかる二分された現場のギャップ」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「人類が持続的に発展していくには新しい材料の創出が欠かせず、そのためには計算化学やAIをはじめとする計算の力を最大限に使い、発見を加速することが必要だと考えています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「では、こうした計算技術は材料開発の現場で実際にどこまで使われているのでしょうか」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「回答者118名のうち、企業の研究開発部門と分析・評価部門に所属する82名（82社）の回答を集計の対象としています（品質管理・生産管理・企画部門や大学・研究機関などの回答は対象外としました）」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「実際の材料開発の意思決定に繋げるのが難しい」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「マテリアルは、AIや量子技術などと並び、日本政府が分野別の戦略を定めている基盤技術分野の一つです」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「この戦略は、取り組むべきアクションの一つとして、データ基盤の活用を軸とした「マテリアルDX」の更なる推進を掲げ、具体策として「ユーザビリティ向上、データ共用の加速」「AIの活用、ロボティクスとの融合」「データ駆動型研究開発の普及、成果創出」を示しています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「さらに2026年7月に閣議決定された「統合イノベーション戦略2026」では、従来比10倍のマテリアル開発速度の実現を目指し、AIを活用した材料開発（AI for Materials）の加速と、マテリアルDXプラットフォームの発展が、特に重点を置くべき施策として掲げられています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「だからこそ、材料開発は長く実験を中心に進められてきました」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「AIエージェントとは、大規模言語モデルを核に、与えられた目標に向けて自らファイルやコードを作成・編集し、その実行結果を踏まえて修正を重ねながら、次に行うべき処理も判断して作業を進めるシステムです」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「当社はこうした変化を踏まえ、材料開発の現場がすぐに使える形でこれらの技術を届けることを目指しています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「専門チームによるサポート体制を整えているほか、AIエージェント連携機能も提供しています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「日本政府が「マテリアル革新力強化戦略」で描く「知のバリューチェーン」の構築とも重なる、材料開発のあり方そのものを変えていく取り組みだと言えます」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
-  - 「ここまで見てきた「専門人材の不足」という課題は、日本政府の戦略文書でも「研究者・研究開発マネジメント・エンジニアリング人材の育成」が、取り組むべき課題として明記されています」（https://matlantis.com/ja/resources/blog/survey-of-rdprofessionals/）
+  - 「AWSがオープンウエートのAIモデル「Ergo」発表、GPT-6 Cyberも利用可能に」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「「日本をAIネーティブに」と掲げる米Motorola、新機種でAIの影が薄い理由」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「倒産最多のIT業界、AIが引き起こす多重下請け構造の崩壊／インド半導体、3倍速でまずは後工程シェア10％ 注目記事を音声化」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「NTTデータ、AIでCOBOLをJavaにリビルド 「可変状態」の保持が重要」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「みずほもライオンも選んだ「中国AI」、10月の会員に読まれたAI関連記事」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「エヌビディアのファンCEOが辞任 「AIの中央銀行」に動揺」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「インテルとAMD、推論向けでアーム陣営警戒 AIモデル最適化処理を共通化」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「日本流、フィジカルAIのつくり方」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「パナもソニーもいない技術の祭典「CES」 AI時代、日本に漂う所在なさ」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「三菱電機、パワー半導体「踊り場脱しつつある」 次世代は酸化ガリウム有望」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
+  - 「フィジカルAIも「カイゼン」、トヨタの勝ち筋 人が嫌がる作業をロボットに」（https://xtech.nikkei.com/atcl/nxt/mag/nc/18/111000388/111000002/）
 - 検索結果の抜粋：
+  - 「大手化学メーカー5社に学ぶMI活用のリアル - note — 大手化学メーカー5社に学ぶMI活用のリアル - note note https://note.com > ビジネス > データ・分析」（https://note.com/ideal_lemur777/n/ne425544e0f80）
+  - 「Europe | Asia | Middle East - Materials Informatics Conferences — Europe | Asia | Middle East - Materials Informatics Conferences 9th Edition of Advanced Materials Science World Congress https://www.materialsscienceconference.com > ...」（https://www.materialsscienceconference.com/tracks/materials-informatics）
+  - 「化学・素材業界のAI活用事例18社｜MI 導入 の費用・失敗しない ... — 化学・素材業界のAI活用事例18社｜MI 導入 の費用・失敗しない ... AI革命株式会社 https://ai-revolution.co.jp > メディア」（https://ai-revolution.co.jp/media/ai-in-chemical/）
+  - 「三井化学・萩原工業・丸喜産業・NEC、 マテリアルズ ... — 三井化学・萩原工業・丸喜産業・NEC、 マテリアルズ ... 三井化学株式会社 https://jp.mitsuichemicals.com > ... > 2025年」（https://jp.mitsuichemicals.com/jp/release/2025/2025_1007/index.htm）
+  - 「大手化学 メーカー 5社に学ぶMI活用のリアル - note — 大手化学 メーカー 5社に学ぶMI活用のリアル - note note https://note.com > ビジネス > データ・分析」（https://note.com/ideal_lemur777/n/ne425544e0f80）
+  - 「2030年へのポートフォリオ変革―成長分野を「勝ち筋 ... - PwC — 2030年へのポートフォリオ変革―成長分野を「勝ち筋 ... - PwC PwC https://www.pwc.com > chemicals > chemicals2604-2」（https://www.pwc.com/jp/ja/knowledge/journal/chemicals/chemicals2604-2.html）
+  - 「シリーズAで総額6.5億円の資金 調達 。累計14億円を 調達 | MI-6 ... — シリーズAで総額6.5億円の資金 調達 。累計14億円を 調達 | MI-6 ... PR TIMES https://prtimes.jp > 経営情報」（https://prtimes.jp/main/html/rd/p/000000008.000034072.html）
+  - 「2026 年の マテリアルズインフォマティクス のブレークスルー ... — 2026 年の マテリアルズインフォマティクス のブレークスルー ... note https://note.com > 科学・テクノロジー > AI・機械学習」（https://note.com/yh1973/n/na1fd433d5731）
+  - 「Materials Informatics 2027-2037: Markets, Strategies, Players — Materials Informatics 2027-2037: Markets, Strategies, Players IDTechEx https://www.idtechex.com > materials...」（https://www.idtechex.com/en/research-report/materials-informatics/1183）
   - 「マテリアルズ ・ インフォマティクス の 導入 で変わるデータ獲得 ... — マテリアルズ ・ インフォマティクス の 導入 で変わるデータ獲得 ... MI-6株式会社 https://milab.mi-6.co.jp > article」（https://milab.mi-6.co.jp/article/t0021）
   - 「and Data-Driven Materials Informatics Expected to Reach 7.2 ... — and Data-Driven Materials Informatics Expected to Reach 7.2 ... Yano Research https://www.yanoresearch.com > press」（https://www.yanoresearch.com/press/press.php/4179）
   - 「マテリアルズ ・ インフォマティクス の導入・活用・推進 ... - MI-6 — マテリアルズ ・ インフォマティクス の導入・活用・推進 ... - MI-6 MI-6株式会社 https://mi-6.co.jp > セミナー」（https://mi-6.co.jp/webinars/ff2gwh7zk/）
   - 「【 2026 年12月 最新 】 マテリアルズインフォマティクス （MI ... — 【 2026 年12月 最新 】 マテリアルズインフォマティクス （MI ... genai-ai.co.jp https://genai-ai.co.jp > ... > ブログ > AI用語解説」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
   - 「マテリアルズ ・ インフォマティクス （MI）とは？材料開発の ... — マテリアルズ ・ インフォマティクス （MI）とは？材料開発の ... スマートエネルギーWEEK https://www.wsew.jp > hub > ja-jp > blog > article_35」（https://www.wsew.jp/hub/ja-jp/blog/article_35.html）
   - 「2周目のMIへ踏み出すための処方箋 | DOORS DX — 2周目のMIへ踏み出すための処方箋 | DOORS DX BrainPad https://www.brainpad.co.jp > Home > 記事」（https://www.brainpad.co.jp/doors/contents/01_materials_informatics_2nd_knowledge/）
-  - 「マテリアルズ ・ インフォマティクス が気になっている - miLab — マテリアルズ ・ インフォマティクス が気になっている - miLab MI-6株式会社 https://milab.mi-6.co.jp > article」（https://milab.mi-6.co.jp/article/e0002）
-  - 「【2026年12月最新】 マテリアルズインフォマティクス （MI ... — 【2026年12月最新】 マテリアルズインフォマティクス （MI ... genai-ai.co.jp https://genai-ai.co.jp > ... > ブログ > AI用語解説」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「MI Conf 2026 - Materials Informatics Conference- - MI-6株式会社 — MI Conf 2026 - Materials Informatics Conference- - MI-6株式会社 MI Conf https://miconf.mi-6.co.jp > 2026」（https://miconf.mi-6.co.jp/2026）
-  - 「【 2026 年12月最新】 マテリアルズインフォマティクス （MI ... — 【 2026 年12月最新】 マテリアルズインフォマティクス （MI ... genai-ai.co.jp https://genai-ai.co.jp > ... > ブログ > AI用語解説」（https://genai-ai.co.jp/ai-kanri/blog/materials-informatics/）
-  - 「マテリアルズインフォマティクス 開発 会社10社 - メトリー — マテリアルズインフォマティクス 開発 会社10社 - メトリー Metoree https://metoree.com > サービス」（https://metoree.com/categories/8864/）
-  - 「化学・素材業界のAI活用事例18社｜MI導入の費用・失敗しない ... — 化学・素材業界のAI活用事例18社｜MI導入の費用・失敗しない ... AI革命株式会社 https://ai-revolution.co.jp > メディア」（https://ai-revolution.co.jp/media/ai-in-chemical/）
-  - 「生成AI時代、MI・PIはどこまで要らなくなったのか | AlcheMia — 生成AI時代、MI・PIはどこまで要らなくなったのか | AlcheMia aist-solutions.co.jp https://www.aist-solutions.co.jp > column_20261111-01」（https://www.aist-solutions.co.jp/contents/alchemia/column/column_20261111-01.html）
-  - 「Global Materials Informatics Market Report 2026 -2036 — Global Materials Informatics Market Report 2026 -2036 Yahoo Finance https://finance.yahoo.com > articles」（https://finance.yahoo.com/technology/ai/articles/global-materials-informatics-market-report-145500332.html）
-  - 「The Global Materials Informatics Market 2027–2037 — The Global Materials Informatics Market 2027–2037 futuremarketsinc.com https://www.futuremarketsinc.com > t...」（https://www.futuremarketsinc.com/the-global-materials-informatics-market-2027-2037/）
 
 ## ペロブスカイト太陽電池（perovskite solar cell）
 - 文脈：12 GX ①ペロブスカイト
@@ -4179,22 +4182,27 @@
   - 「ENEOSグループの製油所閉鎖・大規模設備廃止の公表 → 主力のメンテナンス需要（上期売上の61%）の前提が崩れ、受注残・利益水準・配当方針のすべてに波及」（https://haito-lab.com/6379-raiznext-20261117/）
   - 「人手不足が「交渉力」から「消化不能」に転じる → 受注残の消化遅延、工事損失引当金の急増（500百万円超）、粗利率の四半期8%割れ」（https://haito-lab.com/6379-raiznext-20261117/）
 - 顧客（金を払う側）：
-  - 「企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「ガスタービンとは データセンター向け電力需要増で受注好調」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「ただし、営業CF（31.0億円）では、設備投資（33.8億円）と上期に支払った配当（38.9億円）の合計を賄えていません」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「不足分は短期借入金75億円で調達しています」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「営業CF31.0億円では、設備投資33.8億円と上期に支払った配当38.9億円の合計を賄えず、不足分を短期借入金75億円で調達しています」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「受注高・受注残高は「両方向型」として、質の指標とセットで判定しました」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「受注残高は前年同期比+27.4%と大きく増えましたが、メモの基準値（85,000百万円）に対しては+10.1%で、「±20%以内」に収まるため○です」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「受注残高は1Q末から約42億円減りました」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「2Q単独の売上（47,487百万円）が受注（43,222百万円）を上回り、受注残を消化する局面に入ったためです」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「上期は、営業CFだけでは配当と設備投資を賄えず、短期借入金75億円で補った形です」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「完工が期末に向けて積み上がる受注産業では、中間期の営業CFは構造的に弱く出やすいと考えられます」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「損益・受注・引当金・配当予想はいずれも○〜◎で、基本項目のうち△は営業CFの1項目のみです」（https://haito-lab.com/6379-raiznext-20261117/）
+  - 「人事戦略と企業理念、連携に課題」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
+  - 「Yaraはまた、必要な公的共同資金と規制の枠組みが整うことを前提に、ノルウェーにあるアンモニア工場を電化し、年間80万トンのCO2を削減できる可能性がある計画を最近発表しました」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「複数の産業に排出削減の圧力が高まる中、企業がグリーン水素（ひいてはグリーンアンモニア）のコスト競争力を高めようと競争しているのは当然のことです」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「異なる分野の世界の企業が、2026年までにグリーン水素の生産量を50倍に増やすことを目指しています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/topics/22AC0174）
+  - 「＊本レポートは、複数の民間企業のご協力に基づき執筆しています」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「向上に向けて、従来のエネルギー輸出地域・国に限定されない エネルギー調達網を確保できる」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「(2) 低炭素な系統電力の調達」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「さらに、調達した系統電」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「低炭素水素・アンモニアの火力発電所での混焼・専焼の導入初期には燃料調達コストが高く」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「的にカーボンプライシングが導入されることも見据えた制度とすることが重要である」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「なお、水素・アンモニアの安定的な調達を実現するためには、複数の供給プロジェクトが立」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「水素・アンモニアの導入初期においては、 より安価な低炭素水素を」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「る水素・アンモニアの安定的な調達体制の構築も同時に促進できる 点を考慮した制度設計の」（https://eneken.ieej.or.jp/data/11322.pdf）
 - 顧客の顧客（発注元が求めること）：
+  - 「投資、公的資金、制度的枠組みによって、エネルギー集約型産業からの排出を削減し、食料の脱炭素化を進め、グリーン水素経済を実現し、グリーンエネルギーの数十億ドル規模の市場を創出できます」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「再生可能エネルギーからアンモニアを製造（グリーンアンモニア）して採算が取れるようになれば、食料の脱炭素化を後押しし、水素経済に向けた大きな一歩を踏み出すことができます」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「しかし、グリーン肥料によって食料を脱炭素化するだけでなく、海運用燃料の脱炭素化も可能になります」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「民間セクターは、脱炭素化された海運を実現するため、技術、安全性、燃料供給、商業的実行可能性といった障壁の克服において主導的な役割を果たしています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「より高価な脱炭素化された食料の市場が存在するか、アンモニア製造の原料としてのグリーン水素の価格が下がるかのいずれかです」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
   - 「JERA、国内最大の石炭火力でアンモニア発電 混焼率6割で脱炭素へ」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
   - 「UH Partners関連・光通信グループ系の保有比率の大幅拡大、具体的な提言・要求の公表」（https://haito-lab.com/6379-raiznext-20261117/）
   - 「供給力拡張の成果で増益基調に戻り、市場の要求利回りが3.6%へ低下」（https://haito-lab.com/6379-raiznext-20261117/）
@@ -4205,27 +4213,22 @@
   - 「この目標は現在の稼働実績と比べて大きく、したがって予測では、発表済みの計画案件だけでなく、買い手を確保し、資金調達済みの生産能力を持ち、認証取得への道筋が明確なプロジェクトを重視している」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
   - 「価格低下は買い手層を広げる一方、これから建設されるプラントの採算性に対する要求水準も高める」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
   - 「欧州の拘束力ある水素割当目標と、アジア向けの認証済み輸出貨物が需要を前倒しで押し上げている一方、燃料需要の行方を左右する要因は依然として海運規則である」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「2026年11月時点で、Envisionの内モンゴル自治区・赤峰パークは、RFNBOおよびISCCの認証を受けたグリーンアンモニアを年間32万トン生産している」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「貨物が通関、輸送、認証を通過できることを示しており、韓国、日本、欧州の買い手が長期契約を締結する際のリスク認識を低下させる」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「日本と韓国向けの認証済み貨物がさらに増えれば、2028〜2032年の見通しは強まる一方、EU国境で認証をめぐる紛争が起きれば弱まる」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「そのため、買い手は契約先を慎重に選び、すでにRFNBO認証を取得した製品を供給する事業者を優先している」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「再生可能水素から認証済み貨物、船舶、受入ターミナルに至る一連のサプライチェーンが商業運転に至り、納入が一件完了するたびに、次のプラントへの融資前に貸し手が抱く疑問が一つずつ解消される」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
 - 顧客の競合（奪いに来る側）：
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「日経・東証IRフェア2026に社長が登壇（9/15）、YouTube対談動画（7/7）、シェアードリサーチのレポート更新（6/9）（決算説明資料P.12）」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「【高配当研究所 継続チェック】SUBARU/7270/営業益1,160億円の中身は「570億円の追い風」込み――配当の原資は年間配当の2.7倍、A-据え置きの理由は米国の赤字」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「グリーンアンモニア生産市場 サイズとシェア 2026-2035」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「市場シェアを獲得し、首位に立った」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「欧州の拘束力ある水素割当目標と、アジア向けの認証済み輸出貨物が需要を前倒しで押し上げている一方、燃料需要の行方を左右する要因は依然として海運規則である」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「大規模プロジェクトの中止と米国の税額控除の適用期限が迫ることが成長ペースを抑え、引き取り先を確保し、低コストの再生可能電力を利用できる案件へと成長を誘導している」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「欧州の肥料・化学品メーカーに再生可能アンモニアまたは水素の契約を義務付け、規制対応を目的とする肥料グレードのグリーンアンモニアの買い手層を生み出す」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「2028年から2035年にかけて欧州の肥料需要を押し上げる」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「欧州委員会が指令を改定し、産業向け割当を緩和または延期すれば、欧州の需要量は同 दशक後半に先送りされる」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「貨物が通関、輸送、認証を通過できることを示しており、韓国、日本、欧州の買い手が長期契約を締結する際のリスク認識を低下させる」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「日本と韓国向けの認証済み貨物がさらに増えれば、2028〜2032年の見通しは強まる一方、EU国境で認証をめぐる紛争が起きれば弱まる」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「欧州の需要を生み出しているのは、支払意思ではなく法規制である」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「加盟国による割当目標の国内法への反映にはばらつきがあり、欧州委員会による再生可能水素規則の見直しも完了していない」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「したがって予測では、欧州を需要主導型市場と位置付け、その立ち上がり時期は技術の準備状況ではなく、規制の執行に左右されるとしている」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
+  - 「米国のCF Industries、スペインのFertiberiaおよびIberdrola、オーストラリアのAsian Renewable Energy HubおよびFortescue Metals Groupなどは、ほかにも、世界各地でグリーンアンモニアのパイロット事業を開始しています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「韓国と日本は、今後数年間の水素関連投資と政策を導くためのロードマップを、いずれも策定しています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「また、中東（世界で最も安価な風力・太陽光発電を有する地域）は、グリーン水素の主要な担い手となることを目指しています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/topics/22AC0174）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/topics/22AC0174）
+  - 「米国、チリから水素を液化水素、 メチルシクロヘキサン（MCH）またはアンモニアに変換し日本に」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「豊富な再エネポテンシャルを有するチリは、主に太陽光と風力をエネルギー源とした安価なグ」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「設備利用率が高く安価なチリの再エネ電力を利用したグリーン水素・アンモニアは、世界トップ」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「クラスの価格競争力を持ちうるが、他国に対する価格競争力を確実にするためには、制度上の支」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「要家は、現状で CI（Carbon Intensity） 値が高くとも安価かつ供給時期が早い長期購買契約を」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「水素・アンモニアの導入初期においては、 より安価な低炭素水素を」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「欧州や英国では既に再エネ水素の定義や条件が打ち出され」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「2021 年 11 月、日本エネルギー経済研究所（2021）3は、オーストラリア、サウジアラビア、米国、」（https://eneken.ieej.or.jp/data/11322.pdf）
 - 自社の競合（商社・代理店・仲介）：
   - 「Ramnath N. Iyer, Shu Xuan Tan, United Nations Economic and Social Commission for Asia and the Pacific (UNESCAP)...」（https://ieefa.org/resources/japanese-version/japans-ammonia-strategy-constrained%20by%20cost%20supply%20and%20timing）
   - 「一方、IHIや日揮、三菱商事、三井物産など日本のエネルギー系のメーカーや商社は数年前から（2）、つまりCO」（https://xtech.nikkei.com/atcl/nxt/column/18/00001/08423/）
@@ -4243,38 +4246,40 @@
   - 「販売代理店、提携、直接参入の選択肢」（https://www.indexbox.io/ja/blog/jera-signs-binding-agreement-with-am-green-for-70000-tonnes-of-green-ammonia-annually/）
   - 「700億円の自社株買い・増配・株式4分割も発表済みで、株主還元の姿勢は商社トップクラスだ」（https://note.com/lowlight280/n/nc12b51e00e00）
 - 政治（法・予算・規制）：
-  - 「また「時間外労働規制への対応として工期を延ばす対応が顧客にも受け入れられつつあり、価格転嫁も想定どおりに進んでいる」と記載（決算説明資料P.9）」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「さらに「時間外労働規制への対応として工期を延ばす対応が顧客にも受け入れられつつあり、価格転嫁も想定どおり」と記載しています」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「税金・法律に関するご判断は、税理士・弁護士などの専門家にご相談ください」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「欧州の肥料・化学品メーカーに再生可能アンモニアまたは水素の契約を義務付け、規制対応を目的とする肥料グレードのグリーンアンモニアの買い手層を生み出す」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「規制対象となる燃料強度基準が設けられれば、海運燃料としてのアンモニア需要は実証段階の発注から、ゼロまたはニアゼロの基準を満たすアンモニアの契約需要へと移行する」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「欧州の需要を生み出しているのは、支払意思ではなく法規制である」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「したがって予測では、欧州を需要主導型市場と位置付け、その立ち上がり時期は技術の準備状況ではなく、規制の執行に左右されるとしている」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「船舶に関する規制は、最大の促進要因である一方、最も不確実性が高い」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「船主はアンモニア対応船を発注しているものの、燃料契約を結ぶ前に規制の確定を待っている」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「そのため、日本やドイツの計画のように、政府が価格を下支えする仕組みや戦略的な買い手を持つプロジェクトが有利となり、商業販売を前提とする計画は不利になる」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「規制が買い手側を、プロジェクトファイナンスが供給側を左右し、その両者の隔たりが、発表された生産能力が実際の供給量を上回ることが多い理由を説明している」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「肥料が引き続き最初の需要先となる一方、燃料と貯蔵の需要は、単一の予算サイクルの中で付与も撤回も可能な規則や補助金に左右される」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「需要はスポット市場の採算性ではなく政府の価格支援策に左右されるため、契約の落札状況が先行指標となり、このセグメントは段階的な成長を示す」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「そのため、制約となるのはハードウェアではなく、燃料供給と規制である」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
-  - 「取扱量はトン数ベースでは少なく、認定には長い期間を要し、電気化学的製法は求められる純度にも適している」（https://www.gminsights.com/ja/industry-analysis/green-ammonia-production-market）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
+  - 「Yaraはまた、必要な公的共同資金と規制の枠組みが整うことを前提に、ノルウェーにあるアンモニア工場を電化し、年間80万トンのCO2を削減できる可能性がある計画を最近発表しました」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「民間セクターは、（コスト削減を進めるため）大規模なグリーン水素およびグリーンアンモニアの生産を急いでいますが、BloombergNEFは、この産業が2030年までに1,500億米ドルの補助金と、さらに多くの全体的な投資を必要とすると推計しています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/topics/22AC0174）
+  - 「補助金や 税制優遇、規制緩和、環境許認可プロ」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「そのため、日本政府が「ファーストムーバー 2」を対象に検討している、低炭」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「イチェーン構築プロジェクトへの政府支援は輸送技術や貯蔵技術、輸送コスト低減につながる革」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「早期に理解や協力を得るためには、政府からの毒性・可燃性ガスの大量取り」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「現在政府が検討している電源トラッキングシステムとも親和性あり、カーボンプライシングが」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「アンモニアを製造できるかどうかという見通しが、輸出国政府やファイナンス関係者によるプロジェ」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「チリで 2022 年 9 月に否決された憲法改正案の中に水利権の廃止が盛り込まれたり、リチ」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「トに対する日本政府による事業者への支援のほか、日本企業が開発を進めてきた最先端技術の」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「出産業育成のため、チリ政府は 2020 年 11 月、南米で初めて、「国家グリーン水素戦略」を策定」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「現在、国内では水素・アンモニアの製造・輸送・貯蔵に必要な法規制の整」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「(注) ブルーアンモニアの価格は、安値は 350～452$/t（政府目標～発電コスト検証 WG 想定 11）、高値は」（https://eneken.ieej.or.jp/data/11322.pdf）
 - 経済（規模・価格・為替）：
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「【高配当研究所 継続チェック】レイズネクスト／6379／上期営業益は計画比142%、それでも格付けはA-へ――営業CF「あと3,000万円」が問う配当原資 | 高配当研究所」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「【高配当研究所 継続チェック】レイズネクスト／6379／上期営業益は計画比142%、それでも格付けはA-へ――営業CF「あと3,000万円」が問う配当原資」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「上期営業利益は6,470百万円で、期初の上期計画4,550百万円を42.2%上回りました」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「格下げの理由は、今回初めて確認できた中間営業CFが+3,097百万円で、判定ラインとした中間配当総額3,127百万円に約30百万円（約1%）届かなかったことです」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「中間営業CFは+3,097百万円」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「（前年同期は△2,491百万円）でした」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「前年から約56億円改善しています」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「ただし、継続チェックメモで定めた判定ライン「上期配当総額（中間配当総額）」の3,127百万円（半期報告書p.22）には、」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「約30百万円（約1%）届きませんでした」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「上期営業利益は6,470百万円で、期初の上期計画4,550百万円を42.2%上回りました（決算説明資料P.2）」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「自己資本92,035百万円÷自己株式控除後株式数で当研究所も同値を確認」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「約1,558億円（11/17）」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「29/3期目標：売上高1,950億円、営業利益163億円、純利益112億円、ROE10%以上」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「中間期の完成工事高86,321百万円のうち、72,393百万円（83.9%）が「一定の期間にわたり移転される財」です（半期報告書p.18）」（https://haito-lab.com/6379-raiznext-20261117/）
+  - 「（６）価格とカーボンフットプリントを表示する追跡制度の導入」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「 事業規模:約27億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「 支援規模*：約23億円（既支出額:約11.3億円）」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「 事業規模:約615億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「 支援規模*：約362億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「 事業規模 ：約75億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「 支援規模*：約75億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「価格差に着目した支援において、２件のアンモニア発電事業が認定」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「アンモニア製造新触媒の開発・実証 約34億円 約34億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「グリーンアンモニア電解合成 約11億円 約11億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「約321億円 約184億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「約22億円 約22億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「アンモニア専焼ガスタービンの研究開発 約75億円 約75億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/energy_structure/pdf/035_05_00.pdf）
+  - 「初期段階の財政的インセンティブ：2029-30年度までに1,749億ルピー（約3,060億円、1ルピー＝1.75円）を支出予定」（https://www.jetro.go.jp/biz/areareports/special/2024/1002/d0c73bb3275a18fa.html）
+  - 「もっとも、日本の3兆円規模とされる経済産業省の「」（https://www.jetro.go.jp/biz/areareports/special/2024/1002/d0c73bb3275a18fa.html）
 - 社会（人・担い手）：
+  - 「また、中東（世界で最も安価な風力・太陽光発電を有する地域）は、グリーン水素の主要な担い手となることを目指しています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZRSP646223_V11C22A2000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
   - 「方針撤回の引き金として想定されるのは、①ENEOSグループの製油所閉鎖・大規模設備の廃止による主力のメンテナンス需要の急減、②大型EPC案件での大幅な工事損失、③人手不足が深刻化し、受注を消化できずに売上が大きく減る、の3つです」（https://haito-lab.com/6379-raiznext-20261117/）
@@ -4288,25 +4293,25 @@
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZRSP688799_V20C25A3000000/）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZRSP688799_V20C25A3000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC2738P0X20C26A1000000/）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC2738P0X20C26A1000000/）
-  - 「ACCELの下での初の投資案件として、本プロジェクトはまた、ADBと日本が、エネルギー安全保障を、いかに新たな市場の開拓や雇用の創出につながる具体的な投資へと転換することが出来るかを示すものでもある」と述べた」（https://www.adb.org/ja/news/adb-japan-back-one-world-largest-green-ammonia-plants-first-accel-investment）
 - 技術（新しい技術・実証）：
-  - 「三菱重工が年内にも水素ガスタービン発電実証、3Dプリンター活用した燃焼器も」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
-  - 「レイズネクスト株式会社（RAIZNEXT Corporation）」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「本記事はAI（Claude／Anthropic社）を活用して作成したコンテンツです」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「本記事に登場する「車野蔵人（くるまの くろうど）」は、AIが生成した架空のキャラクターです」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「© 高配当株研究所 ※本記事はAIによる分析を含みます」（https://haito-lab.com/6379-raiznext-20261117/）
-  - 「「国産エネルギー」を掲げる高市政権、輸入アンモニア混焼で石炭火力延命の矛盾｜サステナブル・ブランド ジャパン | Sustainable Brands Japan」（https://www.sustainablebrands.jp/news/1311483/）
-  - 「愛知県の碧南火力発電所では、2024年に20%混焼の実証を行っている」（https://www.sustainablebrands.jp/news/1311483/）
-  - 「碧南火力発電所におけるアンモニア発電実証事業 出典：碧南20%実証試験紹介（JERA・IHI、NEDO成果発表会資料）」（https://www.sustainablebrands.jp/news/1311483/）
-  - 「混焼はいまだ実証、技術開発のレベルである」（https://www.sustainablebrands.jp/news/1311483/）
-  - 「実現に大きな努力や技術開発、またコストがかかるものから、比較的達成し易いものまで様々である」（https://www.sustainablebrands.jp/news/1311483/）
-  - 「例えば、長距離の船舶などでは大量の蓄電池を積むことは難しく、アンモニア燃料船の利用も想定され、実際に研究開発が進められている」（https://www.sustainablebrands.jp/news/1311483/）
-  - 「混焼での技術開発は、ほぼ無駄になるというのである」（https://www.sustainablebrands.jp/news/1311483/）
-  - 「うち2件は、従来のハーバー・ボッシュ法および電気分解に比べてコスト低減が可能な新たなアンモニア製造方法の開発を目的としていた」（https://ieefa.org/Japanese_Subsidy-reduction-signals-headwinds-for-Japan%E2%80%99s-ammonia-co-firing-plans）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOUC272V50X21C23A2000000/）
+  - 「このページは、生成AIにより自動翻訳されています」（https://jp.weforum.org/stories/forum-in-focus/green-ammonia-stop-fossil-fuels）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/topics/22AC0174）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/topics/22AC0174）
+  - 「海上輸送で は、アンモニア焚き主機が依然として開発段階にあることを考慮し、 VLGC（大型」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「欧米勢による大規模再エネプロジェクトの開発が進む中、日本も積極的に再エネプロジェクト」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「トに対する日本政府による事業者への支援のほか、日本企業が開発を進めてきた最先端技術の」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「同戦略は大きく次の 3 つの目的を掲げる：①2025 年までに 5GW の水素製造能力の開発、」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「備を、エネルギー省や環境省、産業開発公社（CORFO）などを中心に急ピッチで進めている」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「アンモニア焚き主機は開発中であるため、」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「修された設備については、電源開発(2019) 9の試算によるアンモニア改修設備の 設備コストを基」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「資本費 資本費 受入・貯蔵・払出設備 電源開発(2019) 発電設備」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「なお、チリ北部において専用の太陽光発電を開発する場合 には、発電所から水」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「9 電源開発株式会社（2019）『終了報告書： SIP（戦略的イノベーション創造プログラム） 課題名「エネルギーキャ」（https://eneken.ieej.or.jp/data/11322.pdf）
+  - 「リア」 研究開発テーマ名「CO2 フリー水素利用アンモニア製造・貯蔵・輸送関連技術の開発」 研究題目「火力」（https://eneken.ieej.or.jp/data/11322.pdf）
 - 検索結果の抜粋：
+  - 「旭化成が製造する水素を用いた日揮HDの グリーンアンモニア ... — 旭化成が製造する水素を用いた日揮HDの グリーンアンモニア ... Asahi Kasei Corporation https://www.asahi-kasei.com > news > 2026」（https://www.asahi-kasei.com/jp/news/2026/ze260128）
+  - 「'About Japan ' webinar series 269: Green Ammonia Market in ... — 'About Japan ' webinar series 269: Green Ammonia Market in ... EU-Japan Centre https://www.eu-japan.eu > event > ab...」（https://www.eu-japan.eu/eubusinessinjapan/library/event/about-japan-webinar-series-269-green-ammonia-market-japan）
   - 「Green Ammonia Market ( 2026 - 2035) - Market Research Future — Green Ammonia Market ( 2026 - 2035) - Market Research Future Market Research Future https://www.marketresearchfuture.com > ...」（https://www.marketresearchfuture.com/reports/green-ammonia-market-11519）
   - 「一般社団法人クリーン燃料 アンモニア 協会 – CO2フリー ... — 一般社団法人クリーン燃料 アンモニア 協会 – CO2フリー ... 一般社団法人クリーン燃料アンモニア協会 https://greenammonia.org」（https://greenammonia.org/）
   - 「グリーンアンモニア プラントが商業運転を 開始 — グリーンアンモニア プラントが商業運転を 開始 engineering-japan.com https://www.engineering-japan.com > news > 110653-グ...」（https://www.engineering-japan.com/news/110653-%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%B3%E3%83%A2%E3%83%8B%E3%82%A2%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E3%81%8C%E5%95%86%E6%A5%AD%E9%81%8B%E8%BB%A2%E3%82%92%E9%96%8B%E5%A7%8B）
@@ -4320,8 +4325,6 @@
   - 「シンガポール、 2026 年から グリーンアンモニア と水素を ... — シンガポール、 2026 年から グリーンアンモニア と水素を ... IndexBox https://www.indexbox.io > ... > 無水アンモニア」（https://www.indexbox.io/ja/blog/singapore-to-integrate-green-ammonia-and-hydrogen-into-energy-mix-starting-2026/）
   - 「マリン グリーンアンモニア の世界 市場 （ 2026 年～2032年） — マリン グリーンアンモニア の世界 市場 （ 2026 年～2032年） アットプレス https://www.atpress.ne.jp > news」（https://www.atpress.ne.jp/news/6847532）
   - 「グリーンアンモニア プラントが商業運転を 開始 - ニュース — グリーンアンモニア プラントが商業運転を 開始 - ニュース engineering-japan.com https://www.engineering-japan.com > news > 110653-グ...」（https://www.engineering-japan.com/news/110653-%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%82%A2%E3%83%B3%E3%83%A2%E3%83%8B%E3%82%A2%E3%83%97%E3%83%A9%E3%83%B3%E3%83%88%E3%81%8C%E5%95%86%E6%A5%AD%E9%81%8B%E8%BB%A2%E3%82%92%E9%96%8B%E5%A7%8B）
-  - 「Japan invests in AM Green's 1.5 mtpa green ammonia plant — Japan invests in AM Green's 1.5 mtpa green ammonia plant gasworld https://www.gasworld.com > story > 2...」（https://www.gasworld.com/story/japan-invests-in-am-greens-1-5-mtpa-green-ammonia-plant/2262155.article/）
-  - 「興和、「 グリーンアンモニア 」販売へ 28年に100万トン — 興和、「 グリーンアンモニア 」販売へ 28年に100万トン 日本経済新聞 https://www.nikkei.com > 地域 > 中部」（https://www.nikkei.com/article/DGXZQOFD266VR0W2A221C2000000/）
 
 ## 合成燃料（e-fuels）
 - 文脈：12 GX ②水素等
@@ -4331,22 +4334,23 @@
   - 「受注残高 1.１兆円の確実な遂行に」（https://www.chiyodacorp.com/jp/ir/assets/2023Q2_Overview_J.pdf）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUC232U20T20C26A2000000/）
 - 顧客（金を払う側）：
+  - 「花王や積水ハウスなどCDPのAリスト入り、26年も日本企業が世界最多に」（https://www.alterna.co.jp/162592/）
+  - 「人事戦略と企業理念、連携に課題」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「※太線下線は、原料調達案件」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「競争力のあるバイオ資源の獲得競争激化（海外企業による上流権益確保の事例）」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「⚫ 米欧の石油メジャーを始めとする大手エネルギー企業は、バイオ燃料の製造事業に活発に出資しており、競争力のある資源の」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「大手石油メジャーが農業科学企業と協業してバイオ燃料原料の確保に乗り出す事例も」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「➢2026年、米国農業科学企業Cortevaとともに、バイオ燃料」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「⚫ 日本企業として単に輸入するだけではなく製造事業に出資することで、オフテイク条件にかかる交渉力の向上」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「⚫ 日本企業がバイオ燃料の製造事業に出資を行うことで、バイオ燃料の安定的かつコスト抑制的な調達の確保、」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「⚫ 国際的なGHG排出量規制強化等の背景からバイオ原料調達に係る競争が激化しており、海外における更なる上中流権益確保」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「⚫ 合成燃料 ：発電所・工場や大気等から回収された二酸化炭素（CO2）と、」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「ソリンへの直接混合も含めたバイオエタノール導入拡大により、最大濃度１０％の低炭素ガソリン供給開始を目指す」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「⚫ その上で、本格導入に向けた課題の洗い出しを行うため、2028年度を目途に沖縄本島で」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
   - 「カーボンニュートラルに向けた取り組みとは？国際的な背景と企業の導入事例を紹介」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「資源エネルギー庁「合成燃料（e-fuel）の導入促進に向けた官民協議会 中間とりまとめ（案）」」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「国内で原料調達から製造まで行った場合の製造コストは約700円/Lと想定されており、化石燃料と比較すると高い製造コストです」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「実用化のためには、今後のさらなる低価格化に向けた民間企業や研究機関のコスト削減の取り組みが求められます」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「2024年5月には、トヨタ自動車株式会社※や出光興産株式会社、ENEOS株式会社、三菱重工業株式会社の4社が協力して、自動車向けのカーボンニュートラル燃料の導入に向けた検討を開始しました」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「日本の自動車市場におけるカーボンニュートラル燃料導入のロードマップや製造の実現可能性を検討する方針です」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「トヨタ自動車株式会社「出光興産、ＥＮＥＯＳ、トヨタ自動車、三菱重工業、自動車向けカーボンニュートラル燃料の導入と普及に向けた検討を開始」」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「合成燃料は、既存の内燃機関をそのまま使用できて設備投資の負担も少ないため、中小零細事業者の多い内航海運業でカーボンニュートラルを実現する場合の有効な選択肢です」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「合成燃料の実用化は、国内の複数の企業で取り組まれています」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「以下では、3つの企業を例に合成燃料への取り組みを紹介します」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「トヨタ自動車株式会社では、合成燃料の原料調達から社会実装まで、垣根を超えた取り組みを進めています」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「合成燃料の製造プロセスは、原料も含めて国内で全て調達することが可能」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「、石油会社・自動車メーカー・ベンチャー企業によるプロジェクトが数多く進められている」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「中小規模での分散設置に適しているため、工場や水素ステーションでの設置が進められている」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「2010年代、経済産業省はLED照明の普及に向けて、照明器具メーカーに向けて巧みに要請・規制を加えていった」（https://www.decarbonation-tech.com/intro_5109/）
 - 顧客の顧客（発注元が求めること）：
+  - 「脱炭素事業を支援する「グリーンイノベーション基金」から石油事...」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
   - 「期待の高まる合成燃料（e-fuel）（Ⅹ） | 脱炭素技術センター」（https://www.decarbonation-tech.com/intro_5109/）
   - 「世界的な原発回帰への動きは、「気候変動対策（脱炭素）」と「ロシアのウクライナ侵攻によるエネルギー安保保障」、加えて「AI普及に伴うデータセンター増設による電力需要増」が大きな要因となり、欧州（フランス、ベルギー、イタリア、スイス、英国等）を始めとして、米国、中国で加速している」（https://www.decarbonation-tech.com/intro_5109/）
   - 「2011年3月の福島第一原発事故が世界的な原発撤退の流れを作ったが、その日本が2023年5月に原発の60年超運転を可能とする「GX脱炭素電源法」を成立させたことも、原発回帰に大きな影響を与えた」（https://www.decarbonation-tech.com/intro_5109/）
@@ -4361,24 +4365,27 @@
   - 「燃料に対する認証の実施体制・フローの構築、 GHGプロトコル等の海外標準・イニシアティブ等への働きかけ等を」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
   - 「⚫ 本証書制度は、国内の次世代燃料の環境価値移転を行う仕組みであるため、輸入/国内製造地点での証書認証・発行を想定」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
   - 「2026年4月21日 第21回 脱炭素燃料政策小委員会 資料7」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
-  - 「（多様な道筋：マルチパスウェイ）によって脱炭素化を進める重要性を強調」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
 - 顧客の競合（奪いに来る側）：
+  - 「ホンダ、インド生産のEV「アルファ」発売 LFP電池はCATLのインドネシア産」（https://xtech.nikkei.com/atcl/nxt/column/18/03725/082800003/?ST=singleview）
+  - 「国内EVシェア初の5％超え、11月販売は過去最多: 補助金終了で12月は急減へ」（https://www.alterna.co.jp/162592/）
+  - 「米国・欧州で相次ぐ「エコな生成AI」: チャット100回で1本植樹する新興も」（https://www.alterna.co.jp/162592/）
+  - 「編集者の視点 ｢ナトリウム電池開発、中国優位が鮮明｣」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「ドイツが27年から電力減税 3人世帯で月1350円、欧州で拡大」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「主要7カ国（G7）の閣僚会合で35年までに保有車からのCO2排出を半減する方向が示されたほか、欧州連合（EU）が合成燃料を認める方針に変えたことなどを受けた」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
+  - 「石油由来の燃料との競争では、資源量も多く相対的に安価な天然ガスと資源がタイトになりつつある原油との価格差が拡がればGTLが経済的に有利になる期待がありました」（https://www.jogmec.go.jp/about/publish/jogmec-news-plus/plus_vol06.html）
   - 「従来のように安易に海外から安価な水素の輸入を選択せずに、将来に向け国内製造による自給率の向上をめざす転機である」（https://www.decarbonation-tech.com/intro_5109/）
   - 「海外の安価な水素を輸入して、国内でe-fuelを製造する場合は約350円/L」（https://www.decarbonation-tech.com/intro_5109/）
   - 「現時点では、グリーン水素の製造・輸送コストの占める割合が高く、海外の安価な再生可能エネルギーで水素製造を行い、日本に水素を輸入するサプライチェーンが現実的にみえる」（https://www.decarbonation-tech.com/intro_5109/）
   - 「次世代エネルギーと位置付けている水素・アンモニアについても、常に安価な海外からの輸入が日本の国是のごとく常識となっているが、」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「中国が主に推進しているのは、大規模化に向いている「アルカリ水電解型システム（AWE）」である」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「安価な水素を大量に製造するために適しており、既に大規模製造実証プラントが稼働している」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「太陽光パネル、EV（蓄電池）の次はグリーン水素で世界シェアを伸ばす動きは止まらない」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「世界的な原発回帰への動きは、「気候変動対策（脱炭素）」と「ロシアのウクライナ侵攻によるエネルギー安保保障」、加えて「AI普及に伴うデータセンター増設による電力需要増」が大きな要因となり、欧州（フランス、ベルギー、イタリア、スイス、英国等）を始めとして、米国、中国で加速している」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「いよいよ「ポスト脱炭素」が始まったのか？米国の大手銀行が相次いで「ネットゼロ・バンキング・アライアンス（NZBA）」からの脱退を発表した」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「2025年1月、トランプ氏の米国大統領返り咲きで高まる政治的圧力を受け、米国の大手銀行が我が身を守るための行動とも報じられている」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「内訳はシェア80.1%の化石燃料が13.903PJで1.9%減少し、残りの原子力を含むシェア19.9%の非化石燃料が3.458PJで2.2%増加した」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「➢2016年から、米国カリフォルニア州におい」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
-  - 「うち、米国ヒュースト」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
-  - 「原料を確保するため、米国穀物メジャーの」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
-  - 「社（米国）に出資（2024年10月）」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
 - 自社の競合（商社・代理店・仲介）：
+  - 「石油元売、燃料商社、バイオ燃料・水素・e-fuel事業者で、新規事業、設備投資、原料調達、販売戦略を検討されている方」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gVEuMuMolb14dYbz_efn6Uo9vyEDrF4ORwWZF3Al5WGGfZNcn）
+  - 「図表 251 Renewable Products事業の販売マージン」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gVEuMuMolb14dYbz_efn6Uo9vyEDrF4ORwWZF3Al5WGGfZNcn）
+  - 「石油元売、燃料商社、バイオ燃料・水素・e-fuel事業者で、新規事業、設備投資、原料調達、販売戦略を検討されている方」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E960pGVY7ZjqYS2JNsCW0zCYrhkDRF908NnjqwbaetpJWocEx-JnC）
+  - 「図表 251 Renewable Products事業の販売マージン」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E960pGVY7ZjqYS2JNsCW0zCYrhkDRF908NnjqwbaetpJWocEx-JnC）
   - 「石油元売、燃料商社、バイオ燃料・水素・e-fuel事業者で、新規事業、設備投資、原料調達、販売戦略を検討されている方」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
   - 「図表 251 Renewable Products事業の販売マージン」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
   - 「支援方法： 固定価格で10年間、全量を政府支援の取引仲介企業が購入（→価格・量的リスクを低減）」（https://www.paj.gr.jp/sites/default/files/inline-files/%E3%82%AB%E3%83%BC%E3%83%9C%E3%83%B3%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%88%E3%83%A9%E3%83%AB%28CN%29%E7%87%83%E6%96%99%E3%81%AE%E5%B0%8E%E5%85%A5%E3%83%BB%E6%99%AE%E5%8F%8A%E3%81%AB%E5%90%91%E3%81%91%E3%81%A6%28%E6%8F%90%E8%A8%80%29%E3%80%90%E6%A6%82%E8%A6%81%E7%89%88%E3%80%91_2.pdf）
@@ -4390,11 +4397,12 @@
   - 「European Commission “A European strategic long-term vision for a prosperous, modern, competitive and climate neutral economy” (2018/11/28)」（https://www.renewable-ei.org/activities/column/REupdate/20230301.php）
   - 「EU「Report from the Commission to the European Parliament, the Council, the European Economic and Social Committee and the Committee of the Regions State of the Energy Union Report 2023」」（https://kpmg.com/jp/ja/insights/2025/12/auto-intelligence-biofuel02.html）
   - 「エネルギー元売り、総合商社、プラントエンジニアリング、主要需要家（航空・鉄道等）など、市場を牽引する有力企業12社の最新の実績や戦略を詳らかにし、競争環境の把握や提携すべきアライアンス先を見極めるための判断材料を提供します」（https://www.yano.co.jp/market_reports/C68105500?srsltid=AY6E962gyTQPGcTV-oo5BsJIMCKQ8kepJyVYyIYF9ModKZqnO6rkC9fm）
-  - 「エネルギー元売り、総合商社、プラントエンジニアリング、主要需要家（航空・鉄道等）など、市場を牽引する有力企業12社の最新の実績や戦略を詳らかにし、競争環境の把握や提携すべきアライアンス先を見極めるための判断材料を提供します」（https://www.yano.co.jp/market_reports/C68105500?srsltid=AY6E962wvBQ9qRMVsw5JPT4BBVZYhJJAxKtmlwP4ta3ojT1bKPsIvSyY）
-  - 「European Commission「ReFuelEU Aviation」」（https://green-transformation.jp/media/decarbonization/saf_142/）
-  - 「石油元売、燃料商社、バイオ燃料・水素・e-fuel事業者で、新規事業、設備投資、原料調達、販売戦略を検討されている方」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AYCX9vLCrmCf-KkF7z_0GRqGa5YMpZdJG3ft4PkO9O5rN3cuiJ7Jritq）
-  - 「図表 251 Renewable Products事業の販売マージン」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AYCX9vLCrmCf-KkF7z_0GRqGa5YMpZdJG3ft4PkO9O5rN3cuiJ7Jritq）
 - 政治（法・予算・規制）：
+  - 「国内EVシェア初の5％超え、11月販売は過去最多: 補助金終了で12月は急減へ」（https://www.alterna.co.jp/162592/）
+  - 「GI基金、洋上風力･合成メタンを拡充 予算上限1200億円」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「脱炭素事業を支援する「グリーンイノベーション基金」から石油事...」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
   - 「エネルギー自給率向上の観点から、政府はプレミアを付けてでも」（https://www.decarbonation-tech.com/intro_5109/）
   - 「2010年代、経済産業省はLED照明の普及に向けて、照明器具メーカーに向けて巧みに要請・規制を加えていった」（https://www.decarbonation-tech.com/intro_5109/）
   - 「すなわち、2008年の一般白熱電球の製造・販売の自粛要請、2010年の「照明器具の2020年目標」の設定、2015年の「水銀による環境の汚染の防止に関する法律」施行である」（https://www.decarbonation-tech.com/intro_5109/）
@@ -4405,28 +4413,28 @@
   - 「○ 政府：設備投資支援策 に係る柔軟な対応 、原料の」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
   - 「○更なるSAF導入に向けては、民間事業者の国際競争力向上に資する規制・支援一体的な政策を講じることが重要」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
   - 「○ 政府：航空会社へのインセンティブ(値差支援) (利」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
-  - 「める持続可能な仕組み )、政府調達やGX需要創出」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
-  - 「昨年末に第5回実行会議で公表され、本年2月に閣議決定された「GX実現に向けた基本方針（以下、GX基本方針）」では、水素・アンモニアの導入を進める方針とともに、「カーボンリサイクル燃料」を推進する方針も盛り込まれた」（https://www.renewable-ei.org/activities/column/REupdate/20230301.php）
-  - 「その背景には、近年、石油、都市ガス、LPガスの各業界や関連企業を中心に、政府を巻き込んだ合成燃料に関する官民協議会が設立され、各燃料の脱炭素化に向けた議論が進められていることがある」（https://www.renewable-ei.org/activities/column/REupdate/20230301.php）
-  - 「基本方針の参考資料として公表された文書では、「SAF、合成燃料、合成メタン等の脱炭素に資する燃料の利用促進等に向け、今後10年で技術開発・実証及び設備投資に取り組むとともに 、規制・制度の整備や、国際ルールの整備に向けた調整等にも取り組む」と記され、技術開発や制度・ルールの整備を中心とした方針が出された」（https://www.renewable-ei.org/activities/column/REupdate/20230301.php）
-  - 「政府は、これを「カーボンリサイクル」と位置付けているが、製造された合成された燃料を使用した際に発生する排気ガスがそのまま放出されれば、ニュートラルとはならない」（https://www.renewable-ei.org/activities/column/REupdate/20230301.php）
 - 経済（規模・価格・為替）：
-  - 「まで水素価格が下がると、e-fuelのコストは約200円/Lとガソリン価格に近くなる」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「国内の水素製造と海外からの水素購入を合わせて、2040年までに1200万トン/年に拡大する目標を新たに設定し、官民合わせて今後15年間で15兆円の投資を行うとした」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「The sustainable fuel market is poised for significant growth in the coming years with IDTechEx forecasting the global renewable diesel and SAF production capacity is forecast to exceed 67 million tonnes annually by 2036, growing at a CAGR of 8.1% between 2026 and 2036. This impressive growth trajectory underscores the increasing importance of sustainable fuels in the global energy mix.」（https://www.idtechex.com/ja/research-report/sustainable-biofuels-and-e-fuels-market/1144）
-  - 「The global market for SAF will reach US$50 billion in 2036. This represents a 10-year CAGR of 21%.」（https://www.idtechex.com/ja/research-report/sustainable-biofuels-and-e-fuels-market/1144）
-  - 「SAF market: 2026-2036 (US$ billion)」（https://www.idtechex.com/ja/research-report/sustainable-biofuels-and-e-fuels-market/1144）
-  - 「現在の製造コストは1リットル当たり300〜700円と、ガソリン・軽油の店頭価格の2〜4倍もする」（https://www.businessinsider.jp/article/294379/）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/topics/23032901）
-  - 「日本政府が目標に掲げる2050年時点での水素コスト（20円/Nm3）で試算した場合でも、2023年5月平均の店頭レギュラーガソリン価格168円より高いことがわかる[3]」（https://www.fortience.com/insight/column/230630-00/）
-  - 「経済産業省（2023）, “石油製品価格調査 調査の結果”,」（https://www.fortience.com/insight/column/230630-00/）
-  - 「*￡5,300万≒101億円（190円/￡）」（https://www.meti.go.jp/shingikai/energy_environment/e_fuel/pdf/003_03_00.pdf）
-  - 「2025年比では2030年に24.1％増、2035年に44.7％増となり、2025～2030年の年平均成長率（CAGR）は4.4％となる見通しです」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
-  - 「2035年までの燃料別市場規模を独自予測」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
-  - 「「第4章 市場規模予測」」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
-  - 「第4章 市場規模予測」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
-  - 「図表 9 RFSにおけるRIN価格推移」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
+  - 「GI基金、洋上風力･合成メタンを拡充 予算上限1200億円」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「HIF Global社の一部株式取得を出資対象事業として採択し、出光興産と合わせて約225億円を出資」（https://www.meti.go.jp/shingikai/energy_environment/e_fuel/shoyoka_wg/pdf/008_03_03.pdf）
+  - 「150百万米ドル（日本円で約225億円（1ドル150円換算））」（https://www.meti.go.jp/shingikai/energy_environment/e_fuel/shoyoka_wg/pdf/008_03_03.pdf）
+  - 「2024年5月には、米国やチリ、ウルグアイに工場建設を計画する米国HIFグローバル社に約180億円を出資すると表明」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「まで水素価格が下がると、e-fuelのコストは約200円/Lとガソリン価格に近くなる」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「（0℃、1気圧）と試算され、現在のLNG価格の5倍と高価で商用化には低コスト化が必須である」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「で、ルイジアナ州のLNG基地周辺に2029年の操業をめざし数百億円を投じて東邦ガスの製造プラントを設置し、液化して愛知県に海上輸送する」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「ｅ-メタンは価格がLNGの約5倍と割高なため、愛知県知多市の主力拠点でLNGが気化する際の膨張力で電気を生み出してグリーン水素を製造する実証実験を実施している」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「現時点では水素の調達コストが課題で、メタンの価格は既存品と約10倍の差がある」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「北九州市ひびきLNG基地に約10億円で新設し、2025年6月の稼働を予定する」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「通常の4倍以上である価格の低減策を検証する」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「東京都の公募事業に採択され、最大3億円まで事業費を負担する」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「瀬戸市の工場で数十億円を投じ、2025年度に生産棟を増設して量産化する」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「米国で約1000億円を投じて、米中西部ネブラスカ州か西部ワイオミング州に天然ガス改質水素を原料とする製造設備を整備」（https://www.decarbonation-tech.com/intro_5010/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
 - 社会（人・担い手）：
+  - 「ENEOSHD宮田社長、SAF生産「建設の人手不足で遅れ」 - 日経GX」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「（HD）の宮田知秀社長はNIKKEI GXのインタビューに応じ、建設業界の人手不足の影響で合成燃料や再生航空燃料（SAF）の生産開始が遅れる可能性が高いと明らかにした」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
+  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gVEuMuMolb14dYbz_efn6Uo9vyEDrF4ORwWZF3Al5WGGfZNcn）
+  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E960pGVY7ZjqYS2JNsCW0zCYrhkDRF908NnjqwbaetpJWocEx-JnC）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/topics/23032901）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/topics/23032901）
   - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AY6E963gWaxfZY4T8EYqy5eue2jzFQLKjlSm8txDtD2xQkqthaWmRs5C）
@@ -4437,28 +4445,27 @@
   - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUC232U20T20C26A2000000/）
   - 「AX推進度スコアは経営のビジョンとリーダーシップ、推進体制、人材、AI活用への社内基盤の4領域・8つの調査項目で算出」（https://xtech.nikkei.com/atcl/nxt/column/18/03725/082800003/?ST=singleview）
   - 「GX人材育成サービス「スキルアップGreen」が運営するオウンドメディア、「GX DiG」の編集部です」（https://green-transformation.jp/media/decarbonization/saf_142/）
-  - 「GXやカーボンニュートラルに関する基礎知識やGX推進に役立つ人材育成に関する情報を日々発信していきます」（https://green-transformation.jp/media/decarbonization/saf_142/）
-  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AYCX9vLCrmCf-KkF7z_0GRqGa5YMpZdJG3ft4PkO9O5rN3cuiJ7Jritq）
-  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AYCX9vI9EqmgLZVuh7nvcfZhv7FINnQhC8JENV-IarsEXSweT-FKjXRm）
-  - 「2026年版 人材ビジネス業界におけるAIの活用実態と今後の可能性」（https://www.yano.co.jp/market_reports/C68107100?srsltid=AYCX9vKzxLDZNzjvvDsJ1kl3oY9hLdYjZWNQrwByrE05l5eHTdN2J9vq）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
 - 技術（新しい技術・実証）：
-  - 「生産工程から排出する廃棄物や、使用済み車両のリサイクルなど幅広い分野で廃棄物の排出削減、有効利用技術の開発導入を推進」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「「リサイクル技術開発本多賞」「化学工学会技術賞」他資源循環、サーマルリサイクル技術に関する表彰受賞」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「合成燃料は実用化へ向けた研究・実証が進んでいる」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「例えば、電気自動車の場合はモーターの開発や充電スポットの設置が求められます」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「日本では、グリーンイノベーション基金事業やNEDOの交付金事業により、FT合成プロセスの大規模化や効率化、合成燃料の低コスト化に向けた直接合成や共電解を組み合わせたFT合成の開発が進められています」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「特に、CO2とH2から生産できる合成燃料は、SAF（Sustainable Aviation Fuel：持続可能な航空燃料）として注目されています」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「また、株式会社SUBARUやマツダ株式会社と同時※に、合成燃料にも対応する新たなエンジン開発を進めていくことを表明しています」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「トヨタ自動車株式会社「SUBARU、トヨタ、マツダ、カーボンニュートラル実現に向け、電動化時代の新たなエンジン開発を「三社三様」で宣言」」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「具体的には、FT合成で効率的に製品を作るための触媒開発、実用化に向けたプラント設計や建設の実証事業などです」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「合成燃料の商用化に向けて、国立研究開発法人新エネルギー・産業技術総合開発機構のグリーンイノベーション基金事業に参画するなど、国と連携しながら合成燃料の実装に向けて取り組んでいます」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「合成燃料の開発に取り組む企業は複数あり、合成燃料を取り巻く環境は日々変化します」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「事前に来場登録をすれば無料で参加可能で、合成燃料の開発や研究に従事する方にとって、最新の技術や知見に触れられる展示会です」（https://www.wsew.jp/hub/ja-jp/blog/article_58.html）
-  - 「見えた再使用ロケットの頻出課題、特許643件から探る日本参入の手掛かり」（https://xtech.nikkei.com/atcl/nxt/column/18/03725/082800003/?ST=singleview）
-  - 「次世代自動車：2010年代の開発」（https://www.decarbonation-tech.com/intro_5109/）
-  - 「次世代エネルギーと位置付けている水素・アンモニアについても、常に安価な海外からの輸入が日本の国是のごとく常識となっているが、」（https://www.decarbonation-tech.com/intro_5109/）
+  - 「ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」」（https://xtech.nikkei.com/atcl/nxt/column/18/03725/082800003/?ST=singleview）
+  - 「米国・欧州で相次ぐ「エコな生成AI」: チャット100回で1本植樹する新興も」（https://www.alterna.co.jp/162592/）
+  - 「合成燃料の実証設備、年内に決定」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「中部電力、ソルガムからSAF製造検討 中東で実証」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「編集者の視点 ｢ナトリウム電池開発、中国優位が鮮明｣」（https://www.nikkei.com/prime/gx/article/DGXZQOUC302KV0Q4A530C2000000）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOGR15BPQ0V10C24A8000000/）
+  - 「⚫ 合成燃料については主に研究開発等の支援を実施」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「４．次世代エネルギーの確保／供給体制」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「今後、次世代バイオ原料の国産化に向けた技術開発に関する取組を進めるとともに、次世代バイオ原料の資源国との連携を深め、」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「④ 過去にバイオ燃料実証事業の実績があること」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「SS/ローリー設備対応検証・開発、」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「（出所）次世代燃料の導入促進に向けた官民協議会」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「目標達成に向け、国際競争力のある国産SAFの開発・製造を推進するとともに、将来的な」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
+  - 「第１段階（実証）」（https://www.mlit.go.jp/maritime/content/002019948.pdf）
 - 検索結果の抜粋：
+  - 「合成燃料 までの10年をどう繋ぐか - KPMG International — 合成燃料 までの10年をどう繋ぐか - KPMG International kpmg.com https://kpmg.com > トップ > インサイト > 2025 > 12」（https://kpmg.com/jp/ja/insights/2025/12/auto-intelligence-biofuel02.html）
+  - 「合成燃料 、2030年代前半に商用化 経産省が目標前倒し — 合成燃料 、2030年代前半に商用化 経産省が目標前倒し 日本経済新聞 https://www.nikkei.com > article」（https://www.nikkei.com/article/DGXZQOUA150W00V10C23A5000000/）
+  - 「JAPAN BIOFUELS SUPPLY LLP - JBSL — The JBSL was established on January 26th, 2007 for the purpose of the effective procurement of Bio gasoline components such as Bio-ETBE and Bio-ethanol (as a feedstock for Bio-ETBE) and distributing the biofuels to the refineries all over JAPAN.」（https://jbsl.jp/english/）
+  - 「E-Fuel Market Size, Forecasts Report 2026-2035 — Nov 27, 2026 · The e-fuel market is moving from early commercial demonstration toward contracted procurement in sectors where direct electrification is technically difficult or operationally impractical.」（https://www.gminsights.com/industry-analysis/e-fuel-market）
   - 「合成燃料 の 市場規模 、2030年には701億ドルへと増加する ... — 合成燃料 の 市場規模 、2030年には701億ドルへと増加する ... Newscast.jp https://newscast.jp > news」（https://newscast.jp/news/7740472）
   - 「第3回 合成燃料 （e-fuel）の導入促進に向けた官民協議会 — 第3回 合成燃料 （e-fuel）の導入促進に向けた官民協議会 YouTube https://www.youtube.com > watch」（https://www.youtube.com/watch?v=J8uDZnKTeSo）
   - 「SOEC共電解とFT合成装置を活用した一気通貫プロセスでの液体合成燃料... — Feb 13, 2026 · 三菱重工業株式会社のプレスリリース（2026年2月13日 12時20分）SOEC共電解とFT合成装置を活用した一気通貫プロセスでの液体合成燃料製造の実証に ...」（https://prtimes.jp/main/html/rd/p/000000782.000025611.html）
@@ -4470,10 +4477,6 @@
   - 「1リットル700円、ENEOSが「合成燃料」日本初の一貫製造。鍵は低コスト... — Sep 30, 2024 · EV需要が世界的に失速するなか、車や航空機の脱炭素策として期待される「合成燃料（e-fuel）」の生産が、日本で始まりました。ENEOSホールディングスが日本で初めて、合成燃料を一貫製造できる実証プラントを稼働。2030年代の商用化を目指します。」（https://www.businessinsider.jp/article/294379/）
   - 「合成燃料 の事業会社 米国Infinium社への出資参画 | 2025年 — 合成燃料 の事業会社 米国Infinium社への出資参画 | 2025年 MITSUI & CO., LTD. https://www.mitsui.com > ホーム > トピックス」（https://www.mitsui.com/jp/ja/topics/2025/1251208_14877.html）
   - 「三菱重工、CO2から航空燃料の一貫生産に成功 独自技術で「e-fuel」低... — Feb 19, 2026 · 三菱重工業は2026年2月13日、CO2と水と電力から液体合成燃料を一貫生産する実証に長崎の研究所で成功したと発表した。 独自の管状SOECスタックで共電解とFT合成を組み合わせ、SAF基準を満たす炭化水素を抽出した。」（https://carboncredits.jp/global/mhi-saf-soec-co-electrolysis-carbon-neutral-fuel-2026/）
-  - 「Japan Synthetic Fuel E-Fuel Market Size & Forecast 2026–2030 — Oct 30, 2026 · Japan's Cabinet approves the 7th Strategic Energy Plan, formally placing e-fuels, hydrogen, ammonia, and e-methane within Japan's next-generation energy framework and positioning service stations as future integrated energy hubs supplying synthetic fuels alongside conventional petroleum.」（https://marqstats.com/reports/japan-synthetic-fuel-efuel/）
-  - 「Japan Synthetic Fuel E-Fuel Market Size & Forecast 2026–2030 — Oct 30, 2026 · Japan's synthetic fuel (e-fuel) market is transitioning from laboratory-scale validation into structured early commercialisation, driven by the country's strategic commitment to carbon-neutral liquid fuels as a complement to electrification, a pragmatic recognition of drop-in compatibility advantages, and a new wave of r」（https://marqstats.com/reports/japan-synthetic-fuel-efuel/）
-  - 「E-Fuel Market Size, Forecasts Report 2026-2035 — 5 days ago · The e-fuel market is moving from early commercial demonstration toward contracted procurement in sectors where direct electrification is technically difficult or operationally impractical.」（https://www.gminsights.com/industry-analysis/e-fuel-market）
-  - 「E-Fuel Market Size, Share And Growth Report, 2026-2050 — The e-fuel market is primarily driven by the need to decarbonize hard-to-abate sectors, such as aviation, marine, and heavy-duty transport, supported by increasingly stringent climate regulations and fuel blending mandates.」（https://www.grandviewresearch.com/industry-analysis/e-fuel-market-report）
 
 ## 地熱発電（geothermal power）
 - 文脈：12 GX ④次世代型地熱
@@ -4491,22 +4494,25 @@
   - 「最近の動きとしては、Medcoとともにインドネシアの35‑MW Ijen地熱発電所を商業運転に移行させたほか、ニュージーランドにおけるContact Energyの101‑MW Te Mihi Stage 2についてEPCに関する合意に至り、複数年にわたる受注残の見通しを強めている」（https://www.gminsights.com/ja/industry-analysis/geothermal-energy-market）
   - 「日系サプライヤーを襲う｢五重苦｣ トヨタから中国で失注」（https://www.nikkei.com/article/DGXZQOUA156IA0V10C26A4000000/）
 - 顧客（金を払う側）：
+  - 「抜本的な対策が遅れたことで、「再エネ制御」の常態化が始まり、再生可能エネルギーの導入意欲が削がれている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「2023年9月に露見した洋上風力発電を巡る国会議員の汚職事件は、贈賄の疑いがある日本風力開発だけでなく、業界団体の日本風力発電協会（JWPA）も関与が疑われ、洋上風力代表企業の三菱商事が同協会を退会するなど、混乱は拡大を見せている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「本件に関しては事実の解明を早急に進め、洋上風力発電所の導入拡大に影響を与えてはならない」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「2012年7月、「電気事業者による再生可能エネルギー電気の調達に関する特別措置法（FIT法）」が導入されて以降、太陽光発電の急速な伸びが報道されてきた」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「しかし、その後の急速なFIT買取価格の引き下げにより、認定量が激減した結果、国内導入量が5GW（500万kW）/年に鈍化している」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「エネルギー自給率を上げるためには、再生可能エネルギーの導入が有効であり、その旗頭である太陽光発電の拡大は必須であり、電力貯蔵技術の実用化、送電網の拡充などを同時並行で加速する必要がある」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「中国メーカーによる太陽光パネルの供給過剰が続けば、低コスト化が加速され、太陽光発電の導入が継続されることは間違いない」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「しかし、日本を始めとした欧米・東南アジアの競合メーカーは、価格競争に負けて撤退が加速されることも間違いない」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「同様に、世界でもオランダ、タイ、ブラジル、ロシア、シンガポール、中国、インドネシアなどで、浮体式（フロート式）太陽光発電システムの導入が進められている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「太陽光パネルの国内市場の大幅縮小と中国メーカーによる低コスト攻勢を受けて、日本の太陽光パネルメーカーはいずれも経営不振に陥り、米国のセーフガードような政府支援の発動も行われず、国内生産量の大幅縮小が続いている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「生産規模の小さい日本企業の太陽光パネルの価格は30～50%以上割高である」（https://www.decarbonation-tech.com/renewable_62/）
   - 「2025年4月、行政と民間企業が地熱発電に関して協議する「次世代型地熱推進官民協議会」が立ち上げられました」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
   - 「そこで、次世代型地熱の実証実験を国内で早期にスタートし、導入拡大を目指すための取り組みが進められています」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
   - 「世界的な動向を見ても、IT企業やAI企業が「24時間365日天候に左右されない、クリーンな電源」として、地熱発電に注目しています」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
   - 「さらに世界各国では、国が地熱発電を資金的に支援、企業やスタートアップが研究を進めるなど、実用化に向けた競争が起きています」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
-  - 「まずフェーズ1では、2030年までに「国内先行導入」として、「グリーンイノベーション基金」（」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
-  - 「日本は豊富な地熱資源量を持つ一方、実際の地熱発電の導入規模はそれほど大きくありません」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「4-3 開発期間の長さと資金調達の難しさ」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「実際に既存の温泉地の未利用熱を活用したバイナリー発電など、共存を図りながら導入されている発電事例もあります」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「150度未満の中低温の熱源でも発電できるため、既存の温泉施設でも導入しやすい方式とされています」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「こうした取り組みが進み、地域や温泉事業者の理解を得ながら開発できれば、今後さらに導入が進む可能性があるでしょう（※）」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「日本は世界第3位の地熱資源量を持ち、2025年2月に閣議決定された第7次エネルギー基本計画でも、次世代型地熱技術を含めた導入拡大の方針が示されています」（https://www.jera-cross.com/ja/blog/blog009）
-  - 「太陽光発電が夜間に発電できないという課題を補える電源として、企業の再エネ調達においても注目が高まっています」（https://www.jera-cross.com/ja/blog/blog009）
-  - 「本記事では、地熱発電の仕組みや発電方式を解説したうえで、需要家企業が地熱由来の電力を調達するメリット・留意点、そして実際の調達方法と事例を紹介します」（https://www.jera-cross.com/ja/blog/blog009）
-  - 「需要家企業の視点では、これは「地熱由来の電力は現時点では希少な調達対象である」ことを意味します」（https://www.jera-cross.com/ja/blog/blog009）
-  - 「国内の主要な地熱発電所の多くはこの方式で、企業が調達対象とする地熱由来電力もその多くがこの方式の発電所で生み出されています」（https://www.jera-cross.com/ja/blog/blog009）
 - 顧客の顧客（発注元が求めること）：
+  - 「ミリ波の掘削など実証前の技術もありますが、24時間発電できる脱炭素の電源として期待されています」（https://selectra.jp/energy/news/google-quaise-superhot-geothermal-japan-2026）
+  - 「これからも大林組は、地域の皆様のご理解とご協力を頂きながら、貴重な地下資源である地熱を利用したグリーン水素事業を推進し、水素のコストの低減や汎用性の高い供給網の確立をめざすとともに、脱炭素社会の実現に貢献してまいります」（https://www.obayashi.co.jp/news/detail/news20230207_1.html）
+  - 「当社は今後も多様なサービスを提供し、お客様が脱炭素方針やコストに応じた電力調達を選択できるよう支援してまいります」（https://www.digitalgrid.com/news/pl7a8r1m007c/）
   - 「ISO 9001:2015認証取得企業」（https://www.gminsights.com/ja/industry-analysis/geothermal-energy-market）
   - 「官公庁などが調達・売却する電力の入札情報を一覧できます」（https://pps-net.org/column/14820）
   - 「日本発！次世代ペロブスカイト太陽電池：フレキシブル発電が都市を変える 実装課題と産業戦略【第3回】社会実装シナリオと市場インパクト — 建築外皮・街路インフラ・モビリティ等の導入像／系統・蓄電（BESS）との組み合わせ／エネ安保・脱炭素効果の定量化と政策提言」（https://pps-net.org/column/14820）
@@ -4519,25 +4525,22 @@
   - 「こうしたエネルギー・電力を取り巻く事業環境の変化の中で、電気事業者は脱炭素電源の」（https://www.meti.go.jp/files/900017391.pdf）
   - 「東電は今後、GX・DXへの対応等に係る脱炭素電源投資」（https://www.meti.go.jp/files/900017391.pdf）
   - 「（ⅱ）脱炭素電源の確保・カーボンニュートラルの実現」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「ネルギー・電力の脱炭素化を抜本的に進めていくことは、我が国最大の電力会社である東」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「）や市場取引など多様な手段を活用した脱炭素電」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「電力の６割を上回る水準を脱炭素電源で確保することを目指す」（https://www.meti.go.jp/files/900017391.pdf）
 - 顧客の競合（奪いに来る側）：
-  - 「地熱資源量は2,347万kW（2012年度環境省調査） と試算されており、アメリカ、インドネシアに次いで世界第3位です（※1）」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「は、中国大手空調メーカーTICA Group の Nanjing TICA Thermal Technology Co., Ltd.」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
-  - 「（本社：中国南京市、代表：Jiang Li、以下「Nanjing TICA Thermal Technology」 ）と販」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
-  - 「以前より地熱開発は、米国のエレクトラサームのバイナリー発電機（75kW、」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
-  - 「120kW）と、中国の Nanjing TICA Thermal Technology のバイナリー発電機」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
-  - 「株式会社地熱開発(本社：東京都港区、代表取締役：大野 友史、以下「地熱開発」)は、中国大手空調メーカーTICA GroupのNanjing TICA Thermal Technology Co., Ltd.(本社：中国南京市、代表：Jiang Li、以下「Nanjing TICA Thermal Technology」)と販売代理店契約を締結し、EXERGY International Srl(本社：イタリアのヴァレーゼ、代表：Jiang Li、以下「EXERGY社」)のバイナリー発電機(*1)の提供を開始いたします」（https://www.atpress.ne.jp/news/212824）
-  - 「以前より地熱開発は、米国のエレクトラサームのバイナリー発電機(75kW、120kW)と、中国のNanjing TICA Thermal Technologyのバイナリー発電機(280kW)を取り扱ってまいりました」（https://www.atpress.ne.jp/news/212824）
-  - 「火山国ということもあり、日本の地熱はポテンシャルが高く、アメリカ、インドネシアに次いで世界第3位です」（https://www.mitsui.com/solution/contents/solutions/geothermal-power-in-japan）
-  - 「世界的な傾向としても、アメリカ、インドネシア、トルコ、ケニアといった国々は、2024年時点で、地熱発電量を大幅に増加させています」（https://www.mitsui.com/solution/contents/solutions/geothermal-power-in-japan）
-  - 「また日本企業は地熱発電タービンで世界シェアの7割を占め、技術力で世界の地熱開発に貢献しています」（https://www.mitsui.com/solution/contents/solutions/geothermal-power-in-japan）
-  - 「Catena-Xとは？ 欧州の自動車データスペースと日本のウラノス・エ...」（https://www.mitsui.com/solution/contents/solutions/geothermal-power-in-japan）
-  - 「インドネシア地熱発電の市場参入ガイド：日本企業向け | Finder」（https://globaldeal.io/finder/ja/articles/japan-indonesia-geothermal-market-entry）
-  - 「インドネシア地熱は設備容量 約 2.4 GW（2025 年、米国に次ぐ世界第 2 位）」（https://globaldeal.io/finder/ja/articles/japan-indonesia-geothermal-market-entry）
-  - 「「日本の自動車メーカーとは大違い」…中国EVにシフトしたタイから悲鳴」（https://courrier.jp/news/archives/331112/）
-  - 「的とし、欧州の洋上風力送電線や国際連系線の開発プロジェクトへの参画等を通じた電」（https://www.meti.go.jp/files/900017391.pdf）
+  - 「2022年以降、北海道、東北、中国、四国、沖縄電力、北海道、東北エリアでも実施された」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「2022年には、太陽光パネルの生産量の97％を単結晶シリコンが占めるに至り、多結晶シリコンは1％を切り、薄膜太陽電池のシェアを下回った」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「中国メーカーによる太陽光パネルの供給過剰が続けば、低コスト化が加速され、太陽光発電の導入が継続されることは間違いない」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「しかし、日本を始めとした欧米・東南アジアの競合メーカーは、価格競争に負けて撤退が加速されることも間違いない」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「そのため、中国が世界の太陽光サプライチェーンを支配することに脅威を感じる国々は、何らかの対策を講じることになる」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「同様に、世界でもオランダ、タイ、ブラジル、ロシア、シンガポール、中国、インドネシアなどで、浮体式（フロート式）太陽光発電システムの導入が進められている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「太陽光パネルの国内市場の大幅縮小と中国メーカーによる低コスト攻勢を受けて、日本の太陽光パネルメーカーはいずれも経営不振に陥り、米国のセーフガードような政府支援の発動も行われず、国内生産量の大幅縮小が続いている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「その結果、国内市場は安価な中国製パネルがシェアを高めている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「米国でのSSPSの研究が下火になった1980年代以降、 日本では京都大学がSSPS研究をリードし、1983年にロケットを使って宇宙空間でのマイクロ波送電に世界で初めて成功した」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「マイクロ波送電技術は、離島や山中への送電手段としても有効であり、電力会社でも研究が始められ、パナソニック、東芝、TDK、ペースパワーテクノロジーズ、米国オシアなども参画している」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「（認定数量は、全国895カ所、計835万kW）中でも、2012年以降には、東南アジアからの安価なパーム椰子やヤシ殻（PKS）などの輸入に基づき、バイオマス発電所285カ所の導入計画が進められている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「国内EVシェア初の5％超え、11月販売は過去最多: 補助金終了で12月は急減へ」（https://www.alterna.co.jp/83932/）
+  - 「米国・欧州で相次ぐ「エコな生成AI」: チャット100回で1本植樹する新興も」（https://www.alterna.co.jp/83932/）
+  - 「Googleは、米国のスタートアップQuaise Energyが開発する「超高温地熱」の発電所から、電力50MWを買う契約を結びました」（https://selectra.jp/energy/news/google-quaise-superhot-geothermal-japan-2026）
+  - 「日本は火山が多く、地熱資源量は米国、インドネシアに次ぐ世界第3位の2,347万kWです」（https://selectra.jp/energy/news/google-quaise-superhot-geothermal-japan-2026）
 - 自社の競合（商社・代理店・仲介）：
   - 「販売代理店契約を締結、」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
   - 「売代理店契約を締結し、EXERGY International Srl（本社：イタリアのヴァレーゼ、代」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
@@ -4555,70 +4558,74 @@
   - 「株式会社地熱開発がLU-VE Groupと販売代理店契約を締結」（https://www.atpress.ne.jp/news/212824）
   - 「海外市場では、IEAが2025年の次世代型地熱発電向け投資額が前年比80％増と急成長していると発表、米国では2026年にもgoogle用DC向けで世界初の商用機（100MW）が稼働予定であり、日本の商社・エネルギー関連企業からの出資や提携も相次いでいます」（https://www.fuji-keizai.co.jp/report/detail.html?code=112603927&la=ja）
 - 政治（法・予算・規制）：
-  - 「実際に、日本温泉協会からは、地熱開発に関する規制緩和について慎重な議論を求める要望書が提出されたこともあります（※2）」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「日本温泉協会「「地熱開発のための国立・国定公園内の規制緩和に反対する」要望書を環境省に提出しました」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「5-1 地熱開発加速化プランによる規制緩和」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「自然公園法は1994年、2012年、2015年と段階的に規制が緩和され、2021年には「地熱開発加速化プラン」が公表されました」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「このプランでは、自然環境や温泉資源に配慮しながら規制や手続きを見直し、従来10年以上かかっていた地熱発電の開発期間（リードタイム）を2年程度短縮し、最短8年程度にすることを目指しています（※）」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「A.国は地熱発電を増やすために、開発にかかる期間を短くしたり、規制や手続きを見直したりする取り組みを進めています」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「第7次エネルギー基本計画（2025年2月閣議決定）では、2040年度に地熱発電の設備容量を150万kW以上に拡大する目標が示されています」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「こうした課題に対して、国は規制や手続きを見直して開発期間を短縮する取り組みや、次世代型地熱発電の技術開発を進めています」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「なお、本事業は政府予算に基づき実施するため、予算案等の審議状況や政府方針の変更等により、事業や公募の内容等が変更されることがあります」（https://www.nedo.go.jp/koubo/FF2_100465.html）
-  - 「（3）予算規模」（https://www.nedo.go.jp/koubo/FF2_100465.html）
-  - 「別添3：ワーク・ライフ・バランス等推進企業に関する認定等の状況」（https://www.nedo.go.jp/koubo/FF2_100465.html）
-  - 「こうした規制緩和で、国内における地熱発電の導入量拡大が期待されています」（https://emira-t.jp/keyword/7697/）
-  - 「政府は現在、約1400MW（140万kW）の地熱発電容量を、大幅に拡大する野心的な計画を立てています」（https://emira-t.jp/keyword/7697/）
-  - 「また、住友商事は、インドネシアで単に発電施設を現地政府や企業に納入するのではなく、独立系発電業者（Independent Power Producer：IPP）として長期的に売電を行う方式を提案したことが大きく評価され、現在大型プロジェクトが進行しています」（https://emira-t.jp/keyword/7697/）
-  - 「日本政府は、地球環境に対して負荷の少ない再生可能エネルギーの導入を推進しており、地熱発電はそのひとつだ」（https://eleminist.com/article/3602）
+  - 「なぜ今、次世代型地熱について協議する会議が始まったのでしょうか？その背景には、2025年2月に、「第7次エネルギー基本計画」が閣議決定されたことがあります」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「次に、規制を回避できる可能性があることです」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「従来型の地熱資源は、火山活動のある山間地域にかたよって存在し、国立・国定公園などと重なって「自然公園法」の規制対象エリアとなっていたり、温泉資源を保護する「温泉法」の規制対象エリアになっていたりすることが多くありました」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「まずフェーズ1では、2030年までに「国内先行導入」として、「グリーンイノベーション基金」（」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「しかし、その後の急速なFIT買取価格の引き下げにより、認定量が激減した結果、国内導入量が5GW（500万kW）/年に鈍化している」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「太陽光パネルの国内市場の大幅縮小と中国メーカーによる低コスト攻勢を受けて、日本の太陽光パネルメーカーはいずれも経営不振に陥り、米国のセーフガードような政府支援の発動も行われず、国内生産量の大幅縮小が続いている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「（認定数量は、全国895カ所、計835万kW）中でも、2012年以降には、東南アジアからの安価なパーム椰子やヤシ殻（PKS）などの輸入に基づき、バイオマス発電所285カ所の導入計画が進められている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「国内EVシェア初の5％超え、11月販売は過去最多: 補助金終了で12月は急減へ」（https://www.alterna.co.jp/83932/）
+  - 「日本政府は2050年までに国内の118地域で開発し、7.7ギガ（ギガは10億）ワット分の発電容量確保を目指すが、まだ開発は始まっていない」（https://www.nikkei.com/article/DGXZQOUC154F70V11C26A0000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUC154F70V11C26A0000000/）
+  - 「地熱発電は世界3位の資源量を持ちながら、開発コストや国立公園規制の壁で導入量は世界10位にとどまるが、政府は2030年度に150万kW規模を目標に掲げ、規制緩和とクローズドループなど次世代技術の実用化で将来性は着実に高まっている」（https://green-with.com/technology/geothermal-future）
+  - 「開発コストや規制といった不安の正体を理解すれば、地熱発電がなぜ今後の再生可能エネルギーの主力候補になり得るのかが見えてきます」（https://green-with.com/technology/geothermal-future）
+  - 「政府は2030年度までに150万キロワット規模への引き上げを目標に掲げており、現状の導入量から見ると2倍以上の拡大が必要になります」（https://green-with.com/technology/geothermal-future）
+  - 「背景には、地熱資源の多くが国立公園や温泉地に集中しており、開発規制や地元合意の壁が導入拡大を妨げてきた事情があります」（https://green-with.com/technology/geothermal-future）
+  - 「地熱発電の将来性は、政府の政策目標、規制の緩和、そして次世代技術の実用化という3つの要因によって左右されます」（https://green-with.com/technology/geothermal-future）
 - 経済（規模・価格・為替）：
+  - 「しかし、その後の急速なFIT買取価格の引き下げにより、認定量が激減した結果、国内導入量が5GW（500万kW）/年に鈍化している」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「生産規模の小さい日本企業の太陽光パネルの価格は30～50%以上割高である」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「検針票で毎月の使用量と1kWhあたりの単価を確認する」（https://selectra.jp/energy/news/google-quaise-superhot-geothermal-japan-2026）
+  - 「福島県の土湯温泉でも源泉の蒸気と熱水を活用し、年間1億円以上を売り上げる規模まで成長しました」（https://green-with.com/technology/geothermal-future）
+  - 「2022年度からは、出力2000キロワット未満の小規模地熱に関するFIT（固定価格買取制度）の要件に地域活用要件が加えられ、発電した電気や熱を地域の防災計画に役立てることが求められるようになっています」（https://green-with.com/technology/geothermal-future）
+  - 「2023年4月にIMFが公表したケニアの2022年実質GDP成長率は5.4％」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「自動車用ゴム製ジョウンスバンパーの世界市場（2026年～2032年）、市場規模（天然ゴム、合成ゴム）・分析レポートを発表」（https://www.atpress.ne.jp/news/212824）
+  - 「手術室用天井の世界市場（2026年～2032年）、市場規模（モジュラー式天井システム、天井取り付け型ブーム、統合型気流システム）・分析レポートを発表」（https://www.atpress.ne.jp/news/212824）
+  - 「ダイレクトレーザー彫刻機の世界市場（2026年～2032年）、市場規模（プレートへの直接レーザー彫刻、ローラーへの直接レーザー彫刻）・分析レポートを発表」（https://www.atpress.ne.jp/news/212824）
+  - 「工業用布ダクトテープの世界市場（2026年～2032年）、市場規模（ポリエステル（PET）布ダクトテープ、ポリエチレン（PE）布ダクトテープ、綿布ダクトテープ、その他）・分析レポートを発表」（https://www.atpress.ne.jp/news/212824）
+  - 「弱酸性可溶性リン酸肥料の世界市場（2026年～2032年）、市場規模（カルシウム・マグネシウムリン酸肥料、脱フッ素リン酸肥料、製鋼スラグリン酸肥料、その他）・分析レポートを発表」（https://www.atpress.ne.jp/news/212824）
   - 「また、最近では資源価格の高騰で井戸1本当たりの掘削費は5億円を超しており、日本での掘削成功率は3割程度である」（https://www.decarbonation-tech.com/renewable_5000/）
   - 「地熱発電の建設単価は100万円/kW」（https://www.decarbonation-tech.com/renewable_5000/）
   - 「と、風力発電の20万円/kW、太陽光発電の37万円/kW、原子力発電の45万円/kWに比べ圧倒的に高コストである」（https://www.decarbonation-tech.com/renewable_5000/）
   - 「地熱の他、石炭火力など安定電源による電力を取引する「ベースロード市場」の8月の約定価格は13.41円/kWh（九州エリア）で、「非化石証書」の取引市場での約定価格は同0.6円/kWh（非FIT・再エネ指定）で、落札単価はこの合計14円/kWhに一定の上乗せをした金額とみられる」（https://www.decarbonation-tech.com/renewable_5000/）
-  - 「2012年7月の固定価格買取制度（FIT）後に行われた」（https://www.decarbonation-tech.com/renewable_5000/）
-  - 「2012年7月に固定価格買取制度（FIT）が施行され地熱発電が盛り込まれる」（https://www.decarbonation-tech.com/renewable_5000/）
-  - 「経済産業省は、温泉地以外でも発電できる次世代型地熱発電に2026〜2030年度に1102億円支援」（https://www.decarbonation-tech.com/renewable_5000/）
-  - 「従来、温泉業者が発電事業者に賠償請求する場合、500～3000万円程度のボーリング調査を実施する必要があり、この費用負担が問題で温泉業者が開発に反対していた」（https://www.decarbonation-tech.com/renewable_5000/）
-  - 「環境エネルギー政策研究所（ISEP）の調査によれば、固定価格買取制度（FIT）の追い風を受け、東日本大震災当時（2011年度）に比べると2022年度の太陽光発電の年間発電電力量は約19倍に増加し、」（https://www.decarbonation-tech.com/renewable_5000/）
-  - 「■1997年4月、石油価格が安定化し、原発建設が順調に進められたことから、「新エネルギー利用等の促進に関する特別措置法（新エネ法）」において、従来型の」（https://www.decarbonation-tech.com/renewable_5000/）
-  - 「2,000万円以内」（https://www.nedo.go.jp/koubo/FF2_100465.html）
-  - 「資本金 ：47 百万円」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
-  - 「資本金 ：100 million USD」（https://gpssgroup.jp/_cms/wp-content/uploads/2020/12/%E3%83%97%E3%83%AC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9_%E5%9C%B0%E7%86%B1%E9%96%8B%E7%99%BA%E3%80%81Nanjing-TICA-Thermal-Technology%E3%81%A8%E8%B2%A9%E5%A3%B2%E4%BB%A3%E7%90%86%E5%BA%97%E5%A5%91%E7%B4%84%E3%82%92%E7%B7%A0%E7%B5%90%E3%80%81EXERGY%E7%A4%BE%E3%81%AE%E4%B8%AD%E5%9E%8B%E3%83%BB%E5%A4%A7%E5%9E%8B%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%BC%E7%99%BA%E9%9B%BB%E6%A9%9F%E3%81%AE%E6%8F%90%E4%BE%9B%E3%82%92%E9%96%8B%E5%A7%8B.pdf）
-  - 「バイオベースPTT重合の世界市場（2026年～2032年）、市場規模（グルコース法、グリセリン法）・分析レポートを発表」（https://www.atpress.ne.jp/news/212824）
-  - 「アンジェリカ種子油の世界市場（2026年～2032年）、市場規模（複合精油、単一精油）・分析レポートを発表」（https://www.atpress.ne.jp/news/212824）
 - 社会（人・担い手）：
+  - 「２．ケニアの地熱発電開発を担う人材育成に向けた日本の支援」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「ケニアだけでなくJICAによる資源国の人材育成の取組みである「資源の絆プログラム」」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「に代表されるように、これまで九州大学を含めた多くの本邦大学や民間企業が、途上国における資源開発の推進に人材育成という形で貢献している」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「たとえば、人材育成を主軸とした4年間の「地熱開発のための能力向上プロジェクト」」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「自社技術者の養成と将来の自国の技術者雇用を目指し、 日本に「地熱開発技術支援協力プロジェクト」を要請した」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「発電所建設というハード面の協力のみならず、資源調査や発電事業の安定運営の分野でも活躍できる人材を育成するソフト面の協力についても、日本に対して熱い期待が寄せられた」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「本プロジェクトもまた、長期的な視野で地熱発電事業を自国で担う人材育成 を目的とした日本らしい支援の姿と言える」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「では、ケニアからの研究生を九州大学博士後期課程に招き入れ、また、同校からも現地へ講師を派遣するなど、人材育成を主眼とした事業が実施されている」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「九州大学をはじめ多くの本邦大学や研究機関による海外にも視野を広げた人材育成という貢献が、日本とケニアとの信頼関係を築いてきたと言えよう」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「両国の技術者や研究者が長い時間紡いできた良好な関係が、発電所建設というハードと人材育成というソフトの両面におけるODAの実施に繋がったものである」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUA156IA0V10C26A4000000/）
   - 「廃炉に携わる者の約７割が地元の人材であり、福島第一原子力発電所及び福島第二原子力」（https://www.meti.go.jp/files/900017391.pdf）
   - 「また、足元で律速となり得る人手不足に」（https://www.meti.go.jp/files/900017391.pdf）
   - 「そして、雇用や人材育成、産業・経済基盤の創出に貢献し、地域と一体となり廃」（https://www.meti.go.jp/files/900017391.pdf）
   - 「開発機関には、将来、理工学的知見を要する技術課題が発生したときに即応できる人材を」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「等の事例から教訓を学び、廃炉に活かしていくことや世界最高水準の技術や人材を活用す」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「このように、政府が支援する補助事業や JAEAの廃炉研究開発・人材育成事業の成」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「研究開発の成果の橋渡しの促進に向けて、JAEA の廃炉研究開発・人材育成事業などを活用」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「した観点からも引き続き、廃炉事業を通じた地域の雇用創出、人材育成、産業・経済・生活」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「共同事業体を設立することなどにより、地域の経済や雇用創出等に貢献することとしてお」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「体・JA 等と連携し、農地集積や担い手の確保・育成、高付加価値産地の形成等に貢献して」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「を強化するとともに、廃炉関連産業等の集積を通じた商工業者等の方々の事業再開や雇用創」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「建設・運転にあたっては、地域の雇用機会の」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「設備改修の完了に伴い、県内雇用創出や資機」（https://www.meti.go.jp/files/900017391.pdf）
-  - 「すことができ、国内における中長期的な技能継承にも資することから、技術力を活用し」（https://www.meti.go.jp/files/900017391.pdf）
 - 技術（新しい技術・実証）：
-  - 「今後も、地熱発電に関する研究開発や技術革新が進むことで、より効率的で安定した地熱発電が実現されることが期待されます」（https://www.alterna.co.jp/83932/）
-  - 「ツムラCOO「漢方薬とAIの親和性は高い」: 伝統薬の効果実証を加速へ」（https://www.alterna.co.jp/83932/）
-  - 「明治安田生命保険・永島社長「AI時代の経営は尊厳と信頼が核に」」（https://www.alterna.co.jp/83932/）
-  - 「データセンター開発を問う②「住民軽視なら四大公害時代と変わらない」」（https://www.alterna.co.jp/83932/）
-  - 「データセンター開発を問う①まちの未来を決めるのは誰か: 三戸安弥都議」（https://www.alterna.co.jp/83932/）
-  - 「ベッドタウンのデータセンター開発、住民は「蚊帳の外」: 街は誰のものか」（https://www.alterna.co.jp/83932/）
-  - 「地熱発電のしくみを解説！資源量世界3位の日本で開発が進まない理由とは | Green Alliance by Hanwha Japan」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「地熱発電のしくみを解説！資源量世界3位の日本で開発が進まない理由とは」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「しかし実際には、日本の地熱発電の開発はあまり進んでいないのが現状です」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「日本では自然公園法により、貴重な自然環境を守るため公園内での開発行為が厳しく制限されてきました」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「たとえば、温泉のお湯が減ったり、温度や成分が変わったりすることへの懸念があるため、地熱発電を開発する際には、周辺の温泉事業者や地域住民に計画を説明し、理解を得ながら進めることが重要です」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「実際に、日本温泉協会からは、地熱開発に関する規制緩和について慎重な議論を求める要望書が提出されたこともあります（※2）」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「日本温泉協会「「地熱開発のための国立・国定公園内の規制緩和に反対する」要望書を環境省に提出しました」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「4-3 開発期間の長さと資金調達の難しさ」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
-  - 「5-1 地熱開発加速化プランによる規制緩和」（https://greenalliancejp.com/learn/energy/geothermal-power-japan/）
+  - 「地熱発電も「次世代」へ！課題をクリアし日本の地熱を最大限に活用｜エネこれ｜資源エネルギー庁」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「地熱発電も「次世代」へ！課題をクリアし日本の地熱を最大限に活用」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「一方で、この“ポテンシャル”を活かすためには、これまでの地熱発電の課題をクリアできるような、さまざまな技術開発や制度づくりが必要となります」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「そこで期待されているのが「次世代型」と呼ばれる地熱発電です」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「地熱資源のポテンシャルを活かせる「次世代型地熱」に注目が」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「2025年4月、行政と民間企業が地熱発電に関して協議する「次世代型地熱推進官民協議会」が立ち上げられました」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「さらに10月には、日本で「次世代型地熱」を実用化していくための課題や方針をまとめた「中間取りまとめ」が公表されました」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「次世代型地熱推進官民協議会「中間取りまとめ」（PDF形式）」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「「次世代型地熱」とは、これまでの地熱発電とは異なる、新しい技術を使った地熱発電のことです」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「なぜ今、次世代型地熱について協議する会議が始まったのでしょうか？その背景には、2025年2月に、「第7次エネルギー基本計画」が閣議決定されたことがあります」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「その最新版となる「第7次エネルギー基本計画」では、次世代型地熱が、「地熱ポテンシャルを現状の4倍以上に拡大する可能性がある技術」と明記されたのです」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「従来型地熱発電＋次世代型地熱発電で地熱ポテンシャルが増大」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「これを実現するためには、深い地下の熱や熱い岩盤といった、これまで活用できていなかった地熱資源を活かせる「次世代型地熱」の存在は欠かせません」（https://www.enecho.meti.go.jp/about/special/johoteikyo/geothermal_power2026.html）
+  - 「2023年9月に露見した洋上風力発電を巡る国会議員の汚職事件は、贈賄の疑いがある日本風力開発だけでなく、業界団体の日本風力発電協会（JWPA）も関与が疑われ、洋上風力代表企業の三菱商事が同協会を退会するなど、混乱は拡大を見せている」（https://www.decarbonation-tech.com/renewable_62/）
+  - 「国内では、2017年頃から農業用ため池や貯水池を対象に、浮体式太陽光発電の開発が進められてきた」（https://www.decarbonation-tech.com/renewable_62/）
 - 検索結果の抜粋：
+  - 「ケニアに向けた 日本 の国際協力～次世代を担う 地熱発電 開発 ... — ケニアに向けた 日本 の国際協力～次世代を担う 地熱発電 開発 ... SOMPOインスティチュート・プラス https://www.sompo-ri.co.jp > 2023/05/31」（https://www.sompo-ri.co.jp/2023/05/31/8245/）
+  - 「報告書「ニュージーランドにおける 地熱発電 - 日本 への教訓」 — 報告書「ニュージーランドにおける 地熱発電 - 日本 への教訓」 自然エネルギー財団 https://www.renewable-ei.org > reports_20120914」（https://www.renewable-ei.org/activities/reports_20120914.php）
+  - 「Geothermal Energy in Japan - The Geothermal Research Society ...The State of Geothermal Power Generation in Japan地熱発電も「次世代」へ！課題をクリアし日本の地熱を最大限に活用｜...Japan — IEA Geothermal | International Energy Agency GeothermalGeothermal Power Development and Society in Japan - SpringerRole of energy finance in geothermal power development in Japan — The Japanese islands are located on the Pacific Ring of Fire an」（https://grsj.gr.jp/english/gej/）
+  - 「Role of energy finance in geothermal power development in Japan — Nov 1, 2020 · In particular, this study attempts to analyze the effect of green finance policies on the development of geothermal power in Japan. Given the breadth of barriers, the empirical study will consider the effects of economic, financial and technical factors as well as social and policy issues.」（https://www.sciencedirect.com/science/article/pii/S1059056020301258）
   - 「地熱発電 、世界で商機拡大 発電量4割増 - 日本経済新聞 — 地熱発電 、世界で商機拡大 発電量4割増 - 日本経済新聞 日本経済新聞 https://www.nikkei.com > article」（https://www.nikkei.com/article/DGKKZO72790530Q1A610C2TB2000/）
   - 「地熱発電 とは？再生可能エネルギーとしての特徴・仕組み ... — 地熱発電 とは？再生可能エネルギーとしての特徴・仕組み ... JERA Cross https://www.jera-cross.com > blog > blog009」（https://www.jera-cross.com/ja/blog/blog009）
   - 「Energy in Japan - Wikipedia — Out of the 100 volcanoes with geothermal energy potential, most of Japan's 20 major geothermal power plants are in the Tohoku and Kyushu regions, which are home to some of the country's most abundant hot springs.」（https://en.wikipedia.org/wiki/Energy_in_Japan）
@@ -4630,10 +4637,6 @@
   - 「地熱発電 技術研究開発 | 事業 - NEDO — 地熱発電 技術研究開発 | 事業 - NEDO NEDO https://www.nedo.go.jp > activities > ZZJP_100066」（https://www.nedo.go.jp/activities/ZZJP_100066.html）
   - 「第20回 解説記事：「次世代型 地熱発電 の実用化に向けた動向」 — 第20回 解説記事：「次世代型 地熱発電 の実用化に向けた動向」 一般財団法人新エネルギー財団 https://www.nef.or.jp > topics > 2026 > 20261130」（https://www.nef.or.jp/topics/2026/20261130.html）
   - 「Baseload Power Japan - Baseload Capital - Investing in ... — ベースロードパワージャパンは、地熱開発を通じて地域社会に貢献します。 地熱発電は再生可能エネルギーで、24時間365日常時運用可能です。 地熱発電所は災害に強いだけでなく、クリーンな電力と安定した温水の供給によって地域社会の活性化やビジネスの創出にも貢献します。 私たちの事業の成功要因は、地元との強力なパートナーシップと地熱事業に理解があり長期的視野を持つパートナー企業とのグローバル・ネットワークです。 スウェーデンの親会社であるベースロードキャピタルとともに、日本の地熱産業と、グローバル・ネットワークとのつながりを強化していきます。 日本は世界第3位の地熱ポテンシャルを持つ国であり、私たちはこの資源の活用を目指しています。」（https://www.baseloadcap.com/jp/baseload-power-japan/）
-  - 「Geothermal Energy in Japan - The Geothermal Research Society ...Japan — IEA Geothermal | International Energy Agency GeothermalRole of energy finance in geothermal power development in JapanGeothermal Power Development and Society in Japan - SpringerThe State of Geothermal Power Generation in Japan地熱発電も「次世代」へ！課題をクリアし日本の地熱を最大限に活用｜... — The Japanese islands are located on the Pacific Ring of Fire an」（https://grsj.gr.jp/english/gej/）
-  - 「Role of energy finance in geothermal power development in Japan — Nov 1, 2020 · This paper will explore why geothermal energy is stagnating in Japan, despite the availability of resources and technologies. The paper first analyzes the various barriers to geothermal energy deployment in Japan from social, legal, economic, financial and technical viewpoints.」（https://www.sciencedirect.com/science/article/pii/S1059056020301258）
-  - 「Geothermal Power Development and Society in Japan - Springer — Jul 16, 2025 · In Japan, various support measures are being implemented to promote geothermal development. In addition to financial support, activities to increase social acceptance are part of this effort.」（https://link.springer.com/chapter/10.1007/978-3-031-81920-9_13）
-  - 「8．忘れられた 地熱発電 が動き出すー 地熱発電 の再構築は本物 ... — 8．忘れられた 地熱発電 が動き出すー 地熱発電 の再構築は本物 ... note https://note.com > 政治・経済 > 政策・法律」（https://note.com/itoyoshiyasu/n/necf1beb922ee）
 
 ## 洋上風力（offshore wind）
 - 文脈：12 GX ⑤洋上風力
@@ -4654,6 +4657,11 @@
   - 「【化学15社】倒産危険度ランキング2027最新版！13位DIC、前回5位のUBEは何位に？」（https://diamond.jp/articles/-/358920）
   - 「コスト約40％上昇（約760億円の損失を」（https://www.meti.go.jp/shingikai/santeii/pdf/112_01_00.pdf）
 - 顧客（金を払う側）：
+  - 「人事戦略と企業理念、連携に課題」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
+  - 「洋上風力、日本も試練 三菱商事が損失522億円 4～12月 調達・建設コスト上昇、米欧で撤退相次ぐ - 日本経済新聞」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
+  - 「人事戦略と企業理念、連携に課題」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
   - 「洋上風力の案件形成と支援策を審議 調達算定委で風力...」（https://windjournal.jp/127008/）
   - 「洋上風力の案件形成と支援策を審議 調達算定委で風力発電協会が意見陳述」（https://windjournal.jp/127008/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
@@ -4664,12 +4672,13 @@
   - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC03AVL0T00C25A2000000/）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC03AVL0T00C25A2000000/）
   - 「この制度は民間企業や大学、地方公共団体などを広く対象としており、育成領域を「事業開発」「エンジニア」「専門作業員」の3つの分野に分類しています」（https://windjournal.jp/127835/）
-  - 「事業開発分野では、長崎大学が代表団体を務める産学連携洋上風力人材育成コンソーシアムが、洋上風力の導入促進に資する高度人材の育成を目的として、大学生・大学院生向けの教育プログラムやカリキュラムの整備を進めています」（https://windjournal.jp/127835/）
-  - 「GWO認証の標準規格に対応した高所や水上での安全訓練設備、風力タービン実機を用いたメンテナンス実習設備、アクセス船（CTV）の操縦シミュレータなどが導入され、作業員の技能向上を支えています」（https://windjournal.jp/127835/）
-  - 「この実証事業では、アジア太平洋地域をはじめとするグローバル市場への展開も視野に、浮体式洋上風力の低コスト化や量産化技術の確立を目指しています」（https://windjournal.jp/127835/）
-  - 「現時点での事業化の中心は着床式ですが、日本の海域環境を考慮すると、将来的には浮体式の導入が広がる可能性が高いと認識しています」（https://windjournal.jp/127835/）
-  - 「将来の浮体式導入を見据え、長期的な視点を持って専門技術や技能を備えた人材の育成を進めていただきたいと考えています」（https://windjournal.jp/127835/）
 - 顧客の顧客（発注元が求めること）：
+  - 「No.327 洋上入札評価見直し③：海外風車メーカーが日本進出を躊躇する理由 小規模・遅い納期・低価格 - 京都大学大学院 経済学研究科 再生可能エネルギー経済学講座」（https://www.econ.kyoto-u.ac.jp/renewable_energy/stage2/contents/column0327.html）
+  - 「＞ No.327 洋上入札評価見直し③：海外風車メーカーが日本進出を躊躇する理由 小規模・遅い納期・低価格」（https://www.econ.kyoto-u.ac.jp/renewable_energy/stage2/contents/column0327.html）
+  - 「No.327 洋上入札評価見直し③：海外風車メーカーが日本進出を躊躇する理由 小規模・遅い納期・低価格」（https://www.econ.kyoto-u.ac.jp/renewable_energy/stage2/contents/column0327.html）
+  - 「No.316 欧州の脱炭素・脱ロシア対策「リパワ―EU」（https://www.econ.kyoto-u.ac.jp/renewable_energy/stage2/contents/column0327.html）
+  - 「No.316 欧州の脱炭素・脱ロシア対策「リパワ―EU」」（https://www.econ.kyoto-u.ac.jp/renewable_energy/stage2/contents/column0327.html）
+  - 「メーカーからは、日本市場は規模は小さく、納期は遅く、サプライチェーンの割に価格は驚くほど低い魅力に欠ける市場とみられている」（https://www.econ.kyoto-u.ac.jp/renewable_energy/stage2/contents/column0327.html）
   - 「脱炭素を優先課題とするのではなく、電気料金と安定供給にもう少し重きを置き、生産性の高い雇用を持つ地域産業の育成を狙わないと、地域は豊かにならず、洋上風力計画地点の人口減少は加速するのではないか」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
   - 「【洋上風力ラウンド事業】長期脱炭素電源オークション...」（https://windjournal.jp/126497/）
   - 「【洋上風力ラウンド事業】長期脱炭素電源オークションは公募再開への試金石！判断迫られる事業者」（https://windjournal.jp/126497/）
@@ -4679,28 +4688,22 @@
   - 「【洋上風力ラウンド事業】長期脱炭素電源オークションは公募再開への試金石！判断迫られる事業者」（https://windjournal.jp/127835/）
   - 「【洋上風力ラウンド事業】長期脱炭素電源オークション...」（https://windjournal.jp/123479/）
   - 「【洋上風力ラウンド事業】長期脱炭素電源オークションは公募再開への試金石！判断迫られる事業者」（https://windjournal.jp/123479/）
-  - 「長期脱炭素電源オークション 上限価格と募集枠も未定」（https://windjournal.jp/126939/）
-  - 「また第2・第3ラウンドの事業者にとって大きな関心事は、長期脱炭素電源オークションの入札上限価格および募集枠の設定である」（https://windjournal.jp/126939/）
-  - 「【洋上風力ラウンド事業】長期脱炭素電源オークション...」（https://windjournal.jp/126939/）
-  - 「【洋上風力ラウンド事業】長期脱炭素電源オークションは公募再開への試金石！判断迫られる事業者」（https://windjournal.jp/126939/）
-  - 「信頼と実績を積み重ねていくことで、脱炭素化社会実現に向けて貢献していく所存です」（https://www.kbk.co.jp/ja/news/twd-japan）
-  - 「【洋上風力ラウンド事業】長期脱炭素電源オークション...」（https://windjournal.jp/126470/）
 - 顧客の競合（奪いに来る側）：
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUC03AVL0T00C25A2000000/）
-  - 「これは日本だけの話ではなく、北米でも欧州でも洋上風力事業には逆風が吹いている」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「そんな中、欧州連合（EU）と英国では逆風が和らぐ動きも出てきた」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「あるいは、日本より風況がはるかに良い欧州北海とのコストの差は縮まり、日本の設備の発電コストも国際競争力を持つとの期待は、大きなコスト上昇によりもはや崩れ元に戻ることは多分ない」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「洋上風力設備で世界をリードしていた欧州メーカのお膝元にも中国製が進出し始めた」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「中国メーカは、ここ数年続いた自国での爆発的な洋上風力導入をテコに、洋上風力の主要設備の6割から8割の世界シェアを握った」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「欧米との比較で風況が劣る日本が、欧米と競合し洋上風力に取り組めば、国際競争に負ける」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「米国原子力規制委員会が放射線防護のアララ...」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「日本の大手新聞がほとんど報じない米国の原...」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「洋上風力供給網の戦略的自立への転換点 - ウインドジャーナル｜風力発電のビジネス情報サイト」（https://windjournal.jp/126497/）
-  - 「本稿では、台湾・韓国の先行事例を参考にしつつ、その実現策について考察します」（https://windjournal.jp/126497/）
-  - 「台湾と韓国における供給網構築政策は対照的であり、示唆に富んでいます」（https://windjournal.jp/126497/）
-  - 「まず、台湾の事例は「反面教師」」（https://windjournal.jp/126497/）
-  - 「台湾政府は2018年以降、事業者に対して特定品目の域内調達要件（LCR）を設定し、未達成の場合の罰則規定までついた強硬な産業育成策をとってきました」（https://windjournal.jp/126497/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
+  - 「【JR馬喰町駅突き落とし事件】「自分が痛いのは嫌だった」「母親に会えると思った」…中国社会が抱える〈巨大な赤ん坊〉問題とは？」（https://diamond.jp/articles/-/358920）
+  - 「米国原子力規制委員会が放射線防護のアララ...」（https://ieei.or.jp/2025/04/yamamoto-blog250428/）
+  - 「○欧州では、洋上風力発電の大量導入が先行し、域内」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「米国 0.1 0.2」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「中国 4.0 41.8」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「台湾 0.9 3.0」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「韓国 0.1 0.2」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「欧州 2.7 36.7」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「◼ 2010年代は欧州市場（英国、ドイツ等）が先行するも、2022年に中国が累積導入量で欧州を超え最大市場」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「※欧州10か国：アイスランド、アイルランド、イギリス、オランダ、デンマーク、ドイツ、ノルウェー、」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「◼ 洋上風力市場が先行した欧州において風車サプライチェーン形成が進展」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
 - 自社の競合（商社・代理店・仲介）：
   - 「https://www.bundesnetzagentur.de/DE/Sachgebiete/ElektrizitaetundGas/Unternehmen_Institutionen/Ausschreibungen」（https://www.renewable-ei.org/pdfdownload/activities/REI_OffshoreWind2020.pdf）
   - 「European Commission website “National energy and climate plans (NECPs)” Final NECPs 掲載の各国資料」（https://www.renewable-ei.org/pdfdownload/activities/REI_OffshoreWind2020.pdf）
@@ -4718,37 +4721,37 @@
   - 「伊藤忠が純利益では商社首位もキャッシュフローは3位、三菱・三井が誇る「稼ぐ力」の源泉とは？」（https://diamond.jp/articles/-/358920）
   - 「7大総合商社・部門別「社員1人当たり利益額」ランキング【全57事業部門・25年度版】三井物産「金属資源」の連覇を阻んだ丸紅の“伏兵”が1位に！」（https://diamond.jp/articles/-/358920）
 - 政治（法・予算・規制）：
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
+  - 「このような点を踏まえ、再エネ海域利用法に基づく公募制度等を通じて、政府は2030年までに10GW、2040年までに浮体式も含めて30GW～45GWの洋上風力の案件形成を目指しています」（https://www.nef.or.jp/keyword/20260430.html）
+  - 「表１に示すように、政府は2040年度のエネルギー需給の見通しにおいて、風力発電（陸上および洋上）の電源構成比率を4～8%と見通しています」（https://www.nef.or.jp/keyword/20260430.html）
+  - 「入札不調や案件中止を踏まえ、各国政府や産業界が新たな市場環境に対応するための対策を見直しつつあります」（https://www.nef.or.jp/keyword/20260430.html）
+  - 「政府の財政支援がない状況のもと、2022年に5GW、2023年に6.3GWの新規洋上風力設備が新設されたことは、中国の洋上風力産業の強靱性を示しています」（https://www.nef.or.jp/keyword/20260430.html）
+  - 「一方、2025年末までに5.6GWを導入する政府目標達成は難しい状況です」（https://www.nef.or.jp/keyword/20260430.html）
+  - 「台湾のように、政府が国内調達率の目標を定めるような取り組みを参考にすべきと考えています」（https://windjournal.jp/123479/）
+  - 「陸上風力のバーチャルPPAが増加傾向 メガソーラー規制が追い風に」（https://windjournal.jp/123479/）
+  - 「辺技術に係る取組も推進されていることから、日本においても、政府が、入札や環境アセスメント」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
   - 「就任早々、連邦政府が区域を設定する領海外大陸棚での洋上風力設備の新設を禁止する大統領令に署名した」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
   - 「建設のためのインフラ設備は補助金で整備されるが、地域に一時的な建設雇用でなく、地域を支える永続的な雇用をもたらす設備、部品の生産が根付く可能性はないだろう」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
   - 「米国原子力規制委員会が放射線防護のアララ...」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
   - 「やる気は評価、しかし矛盾放置に不安-政府...」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
   - 「政府が掲げる「2040年までに国内調達比率65％」という洋上風力供給網の構築目標は、単なる産業振興策ではなく、エネルギー安全保障を他国の事情に左右されないための「攻めの防衛策」ととらえるべきです」（https://windjournal.jp/126497/）
-  - 「台湾政府は2018年以降、事業者に対して特定品目の域内調達要件（LCR）を設定し、未達成の場合の罰則規定までついた強硬な産業育成策をとってきました」（https://windjournal.jp/126497/）
-  - 「韓国政府は昨年8月、入札評価において実質的に国内産業への投資が必須となる制度を構築しました」（https://windjournal.jp/126497/）
-  - 「日本政府には、こうした入札評価基準の抜本的見直しと、供給網の中で国産化の費用対効果が高い品目への選択的支援が求められます」（https://windjournal.jp/126497/）
-  - 「陸上風力のバーチャルPPAが増加傾向 メガソーラー規制が追い風に」（https://windjournal.jp/126497/）
-  - 「十 選定事業者における再エネ特措法認定の申請の期限」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「洋上風力発電の人材育成！ 国の補助金を上手に活用する方法 - ウインドジャーナル｜風力発電のビジネス情報サイト」（https://windjournal.jp/127835/）
-  - 「洋上風力発電の人材育成！ 国の補助金を上手に活用する方法」（https://windjournal.jp/127835/）
-  - 「経済産業省の「洋上風力発電人材育成事業費補助金」は、国内における育成基盤の構築を目的に整備費用などを支援する制度です」（https://windjournal.jp/127835/）
-  - 「こうした需給のギャップを解消するため、経産省は「洋上風力発電人材育成事業費補助金」を2022年度に創設しました」（https://windjournal.jp/127835/）
-  - 「洋上風力人材育成事業補助金をもっと詳しく知る」（https://windjournal.jp/127835/）
 - 経済（規模・価格・為替）：
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC03AVL0T00C25A2000000/）
-  - 「自作の絵にも高値がついたのに…天才贋作師が「あえて偽物」を描き続けたワケ【被害総額約40億円】」（https://diamond.jp/articles/-/358920）
-  - 「2021年の洋上風力事業の入札で総取りと騒がれた三菱商事が、522億円の損失を計上した」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「その大きな理由は、22年のロシアのウクライナ侵攻を契機にしたエネルギー価格の上昇が引き起こした世界的なインフレ、資材価格の上昇だが、世界の洋上風力事業に共通する落とし穴があったことは見逃せない」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「風力発電事業でも、この傾向は顕著であり20年の国際エネルギー機関（IEA）のデータでは、16年から19年にかけ陸上風力設備投資額は2割弱、発電コストは2割強減少している」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「数年先の投資額を下落傾向が続くと想定して入札価格を弾くのは、少し軽率なようにも思えるが、欧米の多くの風力発電事業者が資材高騰による採算悪化で右往左往し、23年から24年に相次いで事業を放棄し撤退したのをみると、世界中の事業者がコスト下落の予測を信じ、事業に踏み切ったのだろう」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「英国では23年の洋上風力設備の募集では入札者がいなかったが、上限価格が66％引き上げられた24年の募集では、着床式、1MWh当たり54.23ポンドから58.87（2012年価格、24年価格では円換算14.3から15.5円/kWh）、浮体式139.93ポンド（24年円価格換算36.7円/kWh）で落札された」（https://ieei.or.jp/2025/04/yamamoto-blog250428/?doing_wp_cron=1796295561.9307739734649658203125）
-  - 「価格点を前年度比で2割削減し非価格点内の産業経済効果点を同6割増加しました」（https://windjournal.jp/126497/）
-  - 「２．基準価格・調達価格に関する事項（第８号関係）」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「8（参考）第111回調達価格等算定委員会における委員意見」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「✓ 2045年になったとしても実際にはコストが全然下がっていないにも関わらず、大量にコミットして高い価格で支援するということになると国民負担の観点では、」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「第111回 調達価格等算定委員会（2026年1月8日）における委員意見」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「令和8年度以降の調達価格等に関する意見」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「and areas of industrial growth」 （2025年6月）」（https://www.renewable-ei.org/pdfdownload/activities/REI_OW2025_infopack.pdf）
-  - 「出典） RenewableUK「Map of the UK’s wind energy supply chain and areas of industrial growth」（2025年6月）」（https://www.renewable-ei.org/pdfdownload/activities/REI_OW2025_infopack.pdf）
+  - 「彼氏が「贋作師」だと判明→別れるどころか「偽物の絵」を一緒に売った女性の心理【被害総額約40億円】」（https://diamond.jp/articles/-/358920）
+  - 「※2 ①はFIT制度適用のため調達価格」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「【グリーンイノベーション基金プロジェクト】（上限約2,100億円）」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「要素技術開発[上限約680億円]」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「浮体式洋上風力実証[上限約1,420億円]」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「三菱商事は2025年2月、秋田県能代市・三種町・男鹿市沖、由利本荘市沖、千葉県銚子市沖の3海域について、インフレ、円安、サプライチェーン逼迫、金利上昇などを背景とした事業性の再評価を公表しました」（https://www.nef.or.jp/keyword/20260430.html）
+  - 「そこで、経産省が進めるラウンド４に向けた入札制度改革の動向も踏まえつつ、入札評価の考え方（価格評価と実現性評価のバランス）、物価・金利等の変動リスクの扱い、系統接続や港湾制約を踏まえた案件形成の論点など、制度見直しで焦点となるポイントを整理して説明します」（https://www.nef.or.jp/keyword/20260430.html）
+  - 「●現在、再エネ海域利用法に基づき、沿岸海域における着床式を中心に、年平均で1GWのペースで10箇所の」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
+  - 「・ 投資額：約400億円」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
+  - 「設整備に係る支援を2022年度から実施（R4年度6.5億円、R5年度6.5億円）」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
+  - 「めていく（R6年度概算要求額8.5億円）」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
+  - 「【予算額:上限25億円】」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
+  - 「【予算額:上限100億円】」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
+  - 「【予算額:上限850億円】フ」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
+  - 「⚫ このため、予算上限額を180億円に拡充し、現時点で採択済みの約114億円を除いた約66億」（https://www.meti.go.jp/shingikai/sankoshin/green_innovation/green_power/pdf/008_04_00.pdf）
 - 社会（人・担い手）：
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUC03AVL0T00C25A2000000/）
@@ -4766,41 +4769,42 @@
   - 「2030年に人材不足が」（https://windjournal.jp/127835/）
   - 「日本風力発電協会の試算によると、洋上風力発電に関する人材需要は2030年に約1万5700人、2050年には約4万8500人に達すると見込まれています」（https://windjournal.jp/127835/）
 - 技術（新しい技術・実証）：
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
+  - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
+  - 「ロボ研究の権威・金出武雄氏「日本のフィジカルAI、大学に希望あり」」（https://www.nikkei.com/article/DGKKZO86584180X00C25A2EA2000/）
+  - 「なぜ、AIを業務知識の増幅器にできるのか？創業60年CACの知見」（https://diamond.jp/articles/-/358920）
+  - 「生成AIの爆発的普及で激変！光インフラ革新と日本の勝機」（https://diamond.jp/articles/-/358920）
+  - 「アジア気象・浮体式に適した風車開発を検討・早期に進めることで、国内技術の優位性確」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「◼ 今後、海外展開に向けた更なる実証も進めていく」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「要素技術開発[上限約680億円]」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
+  - 「浮体式洋上風力実証[上限約1,420億円]」（https://www.cas.go.jp/jp/seisaku/gx_jikkou_kaigi/senmonka_wg/dai16/shiryo1-2.pdf）
   - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
   - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
   - 「浮体式洋上風力の過酷環境実証が始動、国が海域公募を...」（https://windjournal.jp/127835/）
   - 「浮体式洋上風力の過酷環境実証が始動、国が海域公募を開始」（https://windjournal.jp/127835/）
   - 「日本流、フィジカルAIのつくり方」（https://www.nikkei.com/article/DGXZQOUC03AVL0T00C25A2000000/）
   - 「KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算」（https://www.nikkei.com/article/DGXZQOUC03AVL0T00C25A2000000/）
-  - 「浮体式洋上風力の過酷環境実証が始動、国が海域公募を...」（https://windjournal.jp/126497/）
-  - 「浮体式洋上風力の過酷環境実証が始動、国が海域公募を開始」（https://windjournal.jp/126497/）
-  - 「◼ 第68回再生可能エネルギー大量導入・次世代電力ネットワーク小委員会（2024年９月11日）において、大規模な洋上風力発」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「電については、①投資額が大きく総事業期間も長期間となることや、②サプライチェーンの混乱、インフレによる開発費用の増大等に」（https://www.meti.go.jp/shingikai/santeii/pdf/115_01_00.pdf）
-  - 「AT＆TはAIコストを最大9割減、ルーティング基盤を開発」（https://www.nikkei.com/article/DGXZQOCD0112V0R00C24A3000000/）
-  - 「この制度は民間企業や大学、地方公共団体などを広く対象としており、育成領域を「事業開発」「エンジニア」「専門作業員」の3つの分野に分類しています」（https://windjournal.jp/127835/）
-  - 「具体的な補助内容としては、カリキュラムや教材の開発・制作にかかる費用、講習の運営費、GWOなどの規格に対応した安全訓練設備や実習用機器の購入、設置費用などが含まれます」（https://windjournal.jp/127835/）
-  - 「事業開発分野では、長崎大学が代表団体を務める産学連携洋上風力人材育成コンソーシアムが、洋上風力の導入促進に資する高度人材の育成を目的として、大学生・大学院生向けの教育プログラムやカリキュラムの整備を進めています」（https://windjournal.jp/127835/）
-  - 「加えて、気象や海象条件が厳しい過酷環境下における浮体式実証事業の公募が開始されています」（https://windjournal.jp/127835/）
 - 検索結果の抜粋：
-  - 「落とし穴にはまった 洋上風力 事業 生活と産業の大きな足かせに — 落とし穴にはまった 洋上風力 事業 生活と産業の大きな足かせに NPO法人 国際環境経済研究所 https://ieei.or.jp > 2025/04 > yamamoto-blog250428」（https://ieei.or.jp/2025/04/yamamoto-blog250428/）
-  - 「「Offshore Wind Supply Chain Conference & Exhibition 2026 ... — 「Offshore Wind Supply Chain Conference & Exhibition 2026 ... jwpa.jp https://jwpa.jp > information」（https://jwpa.jp/information/13580/）
-  - 「世界の 風力 発電を取り巻く現状（後編） - mol-service.com — 世界の 風力 発電を取り巻く現状（後編） - mol-service.com mol-service.com https://www.mol-service.com > offshore-wind-power2」（https://www.mol-service.com/ja/blog/offshore-wind-power2）
-  - 「日本 の 洋上風力 産業（後編）欧州の収益化政策と秋田モデルに ... — 日本 の 洋上風力 産業（後編）欧州の収益化政策と秋田モデルに ... ジェトロ（日本貿易振興機構） https://www.jetro.go.jp > biz > areareports > 2026」（https://www.jetro.go.jp/biz/areareports/2026/c50804350cbaa5f9.html）
-  - 「洋上風力 発電の日本 市場 （ 2026 年～2034年） - アットプレス — 洋上風力 発電の日本 市場 （ 2026 年～2034年） - アットプレス アットプレス https://www.atpress.ne.jp > news」（https://www.atpress.ne.jp/news/5516646）
-  - 「ROV（水中ドローン）による洋上風力発電施設のO&M | ソリューション |... — 洋上風力発電施設のO&M（運用・保守）にROV（水中ドローン）を活用する方法を解説。 水深30mより深い場所での潜水作業の危険を避け、水中の目視検査や損傷調査を省人化する事例と、MOGOOLシリーズを紹介します。」（https://www.johnan.com/solution/technology-product/rov/rovom.html）
-  - 「契約件名 グリーンイノベーション基金事業／ 洋上風力発電の低コスト... — 契約件名 グリーンイノベーション基金事業/ 洋上風力発電の低コスト化/ 洋上風力運転保守高度化事業/ 遠隔化・自動化による運転保守高度化と デジタル技術による予防保全 発表日: 2024年12月18日 国立研究開発法人 新エネルギー・産業技術総合開発機構」（https://www.nedo.go.jp/content/800018642.pdf）
-  - 「洋上風力の現状と公募｜事業者選定の仕組みと三菱商事の撤退【2026年... — Nov 18, 2026 · 洋上風力の現状と公募｜事業者選定の仕組みと三菱商事の撤退【2026年版】 洋上風力は日本の脱炭素の柱と位置づけられ、2030年に1,000万kW、2040年に3,000〜4,500万kWの案件形成が目標に掲げられています。ただしこれは運転開始量ではなく、国の認定を受けた案件形成の目標で、実際の洋上の累積 ...」（https://www.crex-data.com/industry/machinery/wind-energy/offshore-development）
-  - 「Japan Offshore Wind Market 2027-2032: Auction Rounds, Port ... — Nov 25, 2026 · Japan offshore wind market review: Round 1 collapse and re-tender, Round 2-3 pipeline, LTDA revenue, ports, vessels and supplier openings, 2027-2032.」（https://www.jakartamarketlab.com/2026/11/japan-offshore-wind-market-2027-2032.html）
-  - 「Japan looks to offshore wind to boost energy security, but ... — Nov 20, 2026 · Floating turbines could help unlock the full potential of offshore wind in Japan, a nation encircled by a vast expanse of deep waters. The 2026 launch of the Goto Offshore Wind Farm, which uses floating turbines, marked a key milestone.」（https://news.mongabay.com/2026/11/japan-looks-to-offshore-wind-to-boost-energy-security-but-hurdles-remain/）
-  - 「Japanese Wind Turbine Market Trends 2026 - accio.com — Nov 16, 2026 · Explore Japan's booming wind turbine market in 2026, with offshore growth, floating technology, and AI-driven components. Discover top trends, forecasts, and investment opportunities.」（https://www.accio.com/business/japanese-wind-turbine）
-  - 「Japanese Offshore Wind – Status and Recent Developments — Mar 12, 2024 · This article aims to provide, at a high level, an analysis of the offshore wind market in Japan, both in terms of its potential development and its regulatory framework, to facilitate market participants considering entry into, or continued engagement with, that market.」（https://www.wfw.com/articles/japanese-offshore-wind-developments/）
-  - 「Japanese Wind Turbine Market Trends 2026 - accio.com — Nov 16, 2026 · This report provides a comprehensive analysis of the Japanese wind turbine market, focusing on utility-scale offshore developments, high-precision components, and emerging distributed energy solutions.」（https://www.accio.com/business/japanese-wind-turbine）
-  - 「Japan’s Offshore Wind Power Generation Now and the Future — Jul 25, 2025 · Offshore wind power generation attracts attention toward realizing net zero by 2050. This article presents the anticipated role of Japan's offshore wind power generation along with its future prospects.」（https://www.enecho.meti.go.jp/en/category/special/article/detail_208.html）
-  - 「世界の 洋上風力 発電は24年末まで停滞 - Offshore Engineer — 世界の 洋上風力 発電は24年末まで停滞 - Offshore Engineer Offshore Engineer Magazine https://ja.oedigital.com > news > 世界の洋上風力発電は2...」（https://ja.oedigital.com/news/%E4%B8%96%E7%95%8C%E3%81%AE%E6%B4%8B%E4%B8%8A%E9%A2%A8%E5%8A%9B%E7%99%BA%E9%9B%BB%E3%81%AF24%E5%B9%B4%E6%9C%AB%E3%81%BE%E3%81%A7%E5%81%9C%E6%BB%9E-300397）
+  - 「洋上風力 発電のデメリット・問題点と導入量 2026 ：世界92.5GW — 洋上風力 発電のデメリット・問題点と導入量 2026 ：世界92.5GW NPO法人 唐津FARM&FOOD https://karatsu-f-f.com > Karatsu Data Bank」（https://karatsu-f-f.com/offshore-wind-data.html）
+  - 「テーマ「 洋上風力 発電の国内サプライチェーン構築」 — テーマ「 洋上風力 発電の国内サプライチェーン構築」 一般財団法人新エネルギー財団 https://www.nef.or.jp > topics > 2026 > 20260630」（https://www.nef.or.jp/topics/2026/20260630.html）
+  - 「浮体式 洋上風力 発電の 日本メーカー2026 年版 - Pando — 浮体式 洋上風力 発電の 日本メーカー2026 年版 - Pando pando.life https://pando.life > 記事」（https://pando.life/article/4867386）
+  - 「ROV（水中ドローン）による洋上風力発電施設のO&M | ソリューション |... — 洋上風力発電施設のO&M（運用・保守）にROV（水中ドローン）を活用する方法を解説。水深30mより深い場所での潜水作業の危険を避け、水中の目視検査や損傷調査を省人化する事例と、MOGOOLシリーズを紹介します。」（https://www.johnan.com/solution/technology-product/rov/rovom.html）
+  - 「洋上風力発電メンテナンス人材の育成の課題と取組み — 洋上風力発電メンテナンス人材の育成の課題と取組み 2020 年 10 月 26 日、菅前総理大臣は所信表明演説において、2050 年までにカーボンニュートラルを実現することを宣言しました。とりわけ洋上風力は、1大量導入、2コスト低減、3経済波及効果の観点から再エネの主力電源化に向けた切り札と ...」（https://www.jstage.jst.go.jp/article/jwea/47/1/47_1/_pdf/-char/ja）
+  - 「洋上風力発電の人材不足の解消に 沖合の訓練施設に作業員を輸送 長崎... — Sep 14, 2026 · 起工式では洋上風力アクセス船（CTV）の完成と工事の安全を願い、自動溶接機の火入れを行いました。 CTVは洋上風力発電の作業員を沖合にある訓練タワーに輸送するための船で、建造費は約4億円です。」（https://www.fnn.jp/articles/-/1114071）
+  - 「ドローンによる風車ブレード点検の完全自動化に向けた革新的技術開発... — Nov 29, 2023 · その一環として、東芝ESSは「遠隔化・自動化による運転保守高度化とデジタル技術による予防保全（本事業 ※1）」と題し、今後建設が見込まれる浮体式洋上風力発電向けの技術として、ドローンによる風車外観点検の自動化、ロボットによるナセル ※2 の ...」（https://www.nedo.go.jp/news/press/AA5_101706.html）
+  - 「日本の洋上風力技術ロードマップ2026｜浮体式・EEZ・NEDOフェーズ2の... — Jul 29, 2025 · 浮体プラットフォーム形式、NEDOフェーズ2実証、EEZ設置許可制度——日本の洋上風力技術を2026年時点で体系整理。FLOWRAとFLOWCONの産業協調から新屋浜事故の教訓まで。2040年15GWへの技術的論点。」（https://deepwind.jp/technology-innovations-ja/offshore-wind-technology-summary/）
+  - 「洋上風力発電とは｜日本の現状・コスト・送電網・浮体式の全体像【202... — Jun 27, 2025 · 日本の洋上風力技術ロードマップ 2026｜商用化に向けた技術課題と浮体式の戦略的展望 目標30〜45GW、運転中16.8MW：日本の洋上風力の現在地（2026年11月） 政府の目標は、2030年に10GW、2040年に30〜45GWの案件形成です（洋上風力産業ビジョン）。」（https://deepwind.jp/technology-innovations-ja/offshore-wind-complete-guide-2025/）
+  - 「浮体式洋上風力発電向けTLP型ハイブリッド浮体の実海域実証に向けた技... — Aug 17, 2026 · さらに、実証で得られた技術的知見を将来的な商用規模プロジェクトに展開し、浮体式洋上風力発電の普及拡大を通じて、脱炭素社会の実現と再生可能エネルギー基盤の強化に貢献してまいります。 1MW級風車搭載浮体実海域実証イメージ図」（https://www.obayashi.co.jp/news/detail/news20260817_1.html）
+  - 「[インフォパック] 洋上風力発電の動向2026：世界と日本における現状 |... — Aug 20, 2026 · 世界と日本の洋上風力発電の最新動向を紹介。2025年末の世界の設備容量、各国・地域の導入目標や入札結果、日本の案件形成、EEZへの展開、浮体式洋上風力など、2026年の最新情報をまとめています。」（https://www.renewable-ei.org/activities/reports/20260820.php）
+  - 「熊谷組 スペイン・Saitec社が実施する浮体式洋上風力発電設備の実証事... — Nov 17, 2026 · 熊谷組は、スペインのSaitec社と関西電力がバスク海岸沖で実施しているコンクリート製浮体式洋上風力発電の実証事業（DemoSATHプロジェクト）に新規参画しました。2027年まで延長された同事業を通じ、高安定・低コストで現地調達率を高められる「SATH技術」の実海域運用データの分析や予測 ...」（https://www.kumagaigumi.co.jp/news/2026/pr-20261117-004401.html）
+  - 「List of offshore wind farms in Japan - Wikipedia — List of offshore wind farms in Japan This is a list of offshore wind farms in Japan. Japan intends to announce winners of a second contract round for 1.8 GW of capacity in March 2024. [1]」（https://en.wikipedia.org/wiki/List_of_offshore_wind_farms_in_Japan）
+  - 「Top 34 Offshore Wind Companies in Japan (2026) | ensun — The offshore wind industry in Japan is rapidly evolving, driven by the nation's commitment to renewable energy and reducing carbon emissions. Key considerations include understanding the regulatory framework, which has been established to facilitate the development of offshore wind farms, including permitting processes and grid access.」（https://ensun.io/search/offshore-wind/japan）
+  - 「RWE in Japan — RWE Renewables Japan G.K. was established to handle renewables business in Japan. RWE saw great potential for offshore wind parks on the coastline of Japan. Our strategy is to join forces with Japanese partners whose local expertise complementing with RWE's world number 2 global experience and technical know-how, and who share our values and our ambition to drive the growth of offsh」（https://jp.rwe.com/en/）
 
 ## 小型モジュール炉（small modular reactor）
 - 文脈：12 GX ⑥次世代革新炉
 - 痛み・損（深さの印）：
+  - 「中小企業の事業承継、政府・与党が税優遇10年延長へ調整 廃業を抑制」（https://www.nikkei.com/article/DGXZQOUA225740S5A221C2000000/）
   - 「このような操業停止は、カザフスタン、カナダ、ナミビアなど、世界のウラン生産量の約3分の2を占める主要なウラン採掘国で発生しました」（https://prtimes.jp/main/html/rd/p/000001172.000071640.html）
   - 「【不動産69社】倒産危険度ランキング2027最新版！大手デベロッパーも上位にランクイン、1位・2位は経営悪化で資金繰りに窮する」（https://diamond.jp/articles/-/394340）
   - 「◼ ジルコプロダクツ（燃料部材）【2017年廃業】」（https://www.meti.go.jp/shingikai/enecho/denryoku_gas/genshiryoku/kakushinro_wg/pdf/006_03_00.pdf）
@@ -4815,6 +4819,8 @@
   - 「Some SMR designs proposes cooling systems only based on thermoconvection – natural circulation – to eliminate cooling pumps that could break down. Convection can keep removing decay heat after reactor shutdown. However, some SMRs may need an active cooling system to back up the passive system, increasing cost.」（https://en.wikipedia.org/wiki/Small_modular_reactor）
   - 「BWXT（BWX Technologies）投資分析：核技術の「特許数」ではなく、認可・製造・受注残で測る」（https://note.com/tag/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89）
 - 顧客（金を払う側）：
+  - 「現在、米国では多くの原子炉メーカーが、小型軽水炉（SMR）の開発を進めている」（https://www.decarbonation-tech.com/nuclear_2116/）
+  - 「一応、国内原発メーカーである三菱重工業も「多目的軽水小型炉」の開発を進めている」（https://www.decarbonation-tech.com/nuclear_2118/）
   - 「一方、日本は当初の計画をはるかに超える再処理工場への投資や、原型炉「もんじゅ」の失敗にも懲りずに、高速炉実証炉の開発を目指し、将来的には再び高速増殖炉の開発を指向している」（https://www.decarbonation-tech.com/nuclear_2116/）
   - 「企業での記事共有や会議資料への転載・複製、注文印刷などをご希望の方は、リンク先をご覧ください」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
@@ -4828,9 +4834,11 @@
   - 「松井 康真氏が日立事業所臨海工場を訪れ、日立GEベルノバニュークリアエナジー 原子力国際技術本部の石渡 祐樹本部長との対話を通じて探ります」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
   - 「本日はここ臨海工場までお越しいただき、ありがとうございます」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
   - 「脱炭素社会の実現には、再生可能エネルギーをできるだけ多く導入することが必要です」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
-  - 「おっしゃるとおり、モビリティや工場などでも電化が進み、電力不足を訴える国も増えていますが、その中には大型炉が適するケースも多いと思われます」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
-  - 「一方でSMRは、これまで原子力発電そのものや大型炉を導入しにくかった地域やお客さまに、現実的な選択肢を提供することができます」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
 - 顧客の顧客（発注元が求めること）：
+  - 「人工知能（AI）向けの電力需要の増加や脱炭素の潮流を背景に、世界で新設計画が相次いでいる」（https://www.nikkei.com/article/DGXZQOCB126F60S6A610C2000000/）
+  - 「その魅力は拡張性、立地の柔軟性、そして専用のカーボンフリーなベースロード電力を提供できる点にある——これはAIによるエネルギー需要急増と産業の脱炭素化が定義する時代において不可欠な要素だ」（https://forbesjapan.com/articles/detail/85410）
+  - 「SMRのモジュール設計により、データセンターの近くに設置し、80MW単位で拡張することが可能となり、ハイパースケールコンピューティングの高密度・高稼働率の要求に完璧に適合する」（https://forbesjapan.com/articles/detail/85410）
+  - 「大容量の脱炭素電源を求める米ビッグテックがこぞって原子力発電所への投資に動いている」（https://business.nikkei.com/atcl/gen/19/00726/031400007/）
   - 「地球温暖化の原因とされる温室効果ガスの排出量を削減する「脱炭素化」が世界的に取り組まれる中、日本は2050年カーボンニュートラルの達成と再生可能エネルギーの主力電源化を目標として掲げている」（https://www.jaea.go.jp/04/sefard/ordinary/2022/2022090901.html）
   - 「また、蓄熱設備等の熱利用設備との併設により機動的な電気出力制御が可能になり、再生可能エネルギーの出力変動を調整する脱炭素電源となることに加え、水素製造プラント及び産業や地域への熱供給源としても利用できる」（https://www.jaea.go.jp/04/sefard/ordinary/2022/2022090901.html）
   - 「「脱炭素化」に対する機運及びSMRへの期待の高まりを受け、米国、カナダ、英国等を中心に、各国で開発及び導入検討が積極的に行われている」（https://www.jaea.go.jp/04/sefard/ordinary/2022/2022090901.html）
@@ -4842,27 +4850,25 @@
   - 「結論として、小型モジュール炉は、熱、水素、海水淡水化への応用を通じて産業の脱炭素化を支援しつつ、低炭素で調整可能なエネルギーソリューションを拡大するための信頼できる道筋を示しています」（https://newscast.jp/smart/news/9932744）
   - 「関税は、開発業者やベンダーに対し、調達計画を見直し、代替サプライヤーの検討、現地調達戦略を促しています」（https://newscast.jp/smart/news/9932744）
   - 「温暖化の原因になるとされる温室効果ガスの排出量を低減する「脱炭素化」に向け、さまざまなエネルギー分野で、イノベーションに向けた技術開発が進められています」（https://www.enecho.meti.go.jp/about/special/johoteikyo/smr_01.html）
-  - 「原子力も、脱炭素化の選択肢として例外ではありません」（https://www.enecho.meti.go.jp/about/special/johoteikyo/smr_01.html）
-  - 「「型式認証」という方法で設計認可を取得しておき、全体を一括で「工場生産＋組み立て＋輸送＋設置」するという手法です」（https://www.enecho.meti.go.jp/about/special/johoteikyo/smr_01.html）
-  - 「脱炭素化にも役立つ原子力イノベーションを支援」（https://www.enecho.meti.go.jp/about/special/johoteikyo/smr_01.html）
-  - 「米国原子力規制委員会は、新しい原子炉設計の認証を発行する予定です」（https://jp.weforum.org/stories/energy-transition/small-nuclear-reactor-modular）
 - 顧客の競合（奪いに来る側）：
+  - 「ここでは、米国ニュースケール・パワーの「VOYGR」の開発現状について観てみる」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「2020年前後から、米国では原子炉開発に多くの予算が投じられ、少なくとも7基が2020年代末の運転開始をめざして開発を加速している」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「そのため、既に米国では商用炉を用いた照射試験が行われており、中国、ロシア、フランス、韓国なども開発に乗り出している」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUC032VF0T01C21A2000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUC032VF0T01C21A2000000/）
+  - 「中西孝樹が読む中国トヨタ 合弁3.0の象徴､カローラPHV」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
+  - 「欧州CCS正念場､ドイツ主要案件が停止 輸送網整備に課題」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
+  - 「韓国電力公社子会社KPS、SMR投資2億ウォンが7年で96%損失に — BigGo ファイナンス」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「韓国電力公社子会社KPS、SMR投資2億ウォンが7年で96%損失に」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「韓国電力公社（KEPCO）子会社のKPSが、2016年に韓国製小型モジュール炉（SMR）「SMART」の事業化を目的にSmart Powerへ出資した2億ウォン（約2,300万円）が、7年を経て880万ウォン（約100万円）にまで目減りし、96%の損失を計上したことが明らかになった」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「韓国電力公社の子会社であるKPSが、韓国製小型モジュール炉（SMR）事業への参入を目的に2016年に出資していた企業の持分を、7年を経て投資額の4.4%に相当する880万ウォン（約100万円）で処分したことが確認された」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
   - 「米国の小型原子炉、AI電力の受け皿なるか 映す不安と期待 - 日本経済新聞」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
   - 「米国を取り巻くエネルギー環境が様変わりしている」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
   - 「「米国の電力需要は20年近くほぼ横ばいだったが、今後はデータセンターの増設で急速な伸びが見込まれ、需要を満...」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
   - 「韓国SKなど、米テラパワーとSMR供給網で協業 AI向け需要増」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
-  - 「欧州の防衛企業、供給網の「脱米中」急ぐ EU内での連携にも課題」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
-  - 「米国原子力規制委員会は、新しい原子炉設計の認証を発行する予定です」（https://jp.weforum.org/stories/energy-transition/small-nuclear-reactor-modular）
-  - 「7月末、米国原子力規制委員会（NRC）は」（https://jp.weforum.org/stories/energy-transition/small-nuclear-reactor-modular）
-  - 「可能性があり、監視もしやすいと、米国エネルギー省原子力局は述べています」（https://jp.weforum.org/stories/energy-transition/small-nuclear-reactor-modular）
-  - 「中国では、中国広核集団有限公司（CGN）の開発した小型原子炉「ACPR50S」（PWR、熱出力：20万kW）を搭載する海上浮揚式原子力発電所と、中国核工業集団公司（CNNC）が海南省昌江原子力発電所内のPWR型SMR「玲龍一号（ACP100）」（電気出力：12.5万kW）の開発が進められている」（https://www.decarbonation-tech.com/nuclear_2116/）
-  - 「次に、日本のSMRへの取組みに関して、参考とすべき韓国のSMR開発の状況を観てみる」（https://www.decarbonation-tech.com/nuclear_2116/）
-  - 「第3回｜FIELD REPORT 中国電力 島根原子力発電所3号機 完成間近！ 建設中の最新プラントで見た、安全と信頼のあくなき追求」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
-  - 「世界的にみて、SMRの開発で先行しているのは米国ニュースケール・パワーの「VOYGR」とGEベルノバ日立ニュークリアエナジーの「BWRX-300」である」（https://www.decarbonation-tech.com/nuclear_2118/）
-  - 「韓国は、新型炉を含むSMR市場を主導するため「SMRアライアンス」を発足させ、サプライチェーン構築や関係事業への参加を推進している」（https://www.decarbonation-tech.com/nuclear_2118/）
-  - 「米国TAE Technologies（TAEテクノロジーズ）に続き、カナダGeneral Fusion（ジェネラル・フュージョン）、英国Tokamaku Energy（トカマク・エナジー）に注目する」（https://www.decarbonation-tech.com/nuclear_2118/）
-  - 「広州ショーで占う27年の中国 ｢速成車｣の根絶宣言相次ぐ」（https://www.nikkei.com/article/DGXZQOUC032VF0T01C21A2000000/）
 - 自社の競合（商社・代理店・仲介）：
+  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/85410）
+  - 「サプライチェーンを脅かすメール攻撃──専門商社が実践したセキュリティ対策」（https://japan.zdnet.com/release/31229641/）
   - 「[6] European Commission, SMR・AMR戦略（2026年3月）; 欧州SMR産業同盟の選定9案件（2024年10月14日）」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
   - 「グローバルインフォメーションは360iResearch (360iリサーチ)の日本における正規代理店です」（https://newscast.jp/smart/news/9932744）
   - 「＜アジア最大の市場調査レポート販売代理店＞」（https://newscast.jp/smart/news/9932744）
@@ -4876,41 +4882,43 @@
   - 「※ 株式売買手数料に1約定ごとのプランがないので、1日定額制プランを掲載」（https://diamond.jp/zai/articles/-/1068973）
   - 「◆【松井証券のおすすめポイントは？】1日50万円以下の株取引は手数料0円（無料）！ その他の無料サービスと個性派投資情報も紹介」（https://diamond.jp/zai/articles/-/1068973）
   - 「信用取引の売買手数料は無料で、信用金利も低めに抑えられており、信用取引を多用するアクティブトレーダーにおすすめだ」（https://diamond.jp/zai/articles/-/1068973）
-  - 「GitHub CopilotのローカルサンドボックスがGA――MXC基盤でCLI・アプリ・VS Code Agent Hostの実行境界をOSレベルで制御」（https://labmemo.com/smr-terrapower-nuscale-ge-hitachi-bwrx-300-2026/）
-  - 「MXC（Microsoft eXecution Container）がポリシーをOSの隔離機構へ変換し、CLI・Copilotアプリ・VS Code Agent Hostでエージェント実行コマンドのファイル・ネットワーク・認証情報アクセスを制限できる」（https://labmemo.com/smr-terrapower-nuscale-ge-hitachi-bwrx-300-2026/）
 - 政治（法・予算・規制）：
+  - 「しかし、 「安全対策に終わりはない」、原子力規制委員会には慎重の上にも慎重を期して、焦ることなく審査を進めていただきたい」（https://www.decarbonation-tech.com/nuclear_2116/）
+  - 「2020年前後から、米国では原子炉開発に多くの予算が投じられ、少なくとも7基が2020年代末の運転開始をめざして開発を加速している」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUC032VF0T01C21A2000000/）
+  - 「防衛予算減っても契約額は減らない？ 核心は新規発注額、仕組み解説」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
+  - 「韓国政府がサウジアラビアを相手に韓国製SMRの初の輸出を推進していた時期に行われた投資だっただけに、公企業の投資判断と政府のSMR輸出戦略全般に対する批判が提起される見通しだ」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「当時、韓国政府は韓国・サウジSMARTパートナーシップ覚書（MOU）を締結し、韓国原子力研究院とサウジアラビアの原子力・再生可能エネルギー機関（K.A.CARE）が建設前詳細設計（PPE）協約を結ぶなど、積極的な輸出攻勢を展開した」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「韓国政府は詳細設計の完了後、サウジ側がSMART2基の建設可否を決定すると明らかにしていたが、実際の原発建設契約にはつながらなかった」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「業界関係者は「人工知能（AI）データセンターの電力需要が急増する中、SMRが安定した電力供給源として注目されている」とし、「過去に政府主導の投資失敗事例はあるが、KPSも強みを持つ原発保守技術を基盤にSMR市場への参入を準備していると承知している」と述べた」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「今回の投資損失は、政府主導で推進された韓国製SMR輸出戦略が初期段階から現実的な需要確保に失敗していたことを示す事例との評価が出ている」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「Darlington、Kemmerer、Changjiang、Shidaowan、Seadriftは、産業サイトの整備状況と確立された規制管轄区域の重要性を示している」（https://www.gminsights.com/ja/industry-analysis/small-modular-reactor-market）
+  - 「政府および国有企業は、国家原子力プログラム、防衛需要、政府系金融を通じて初期プロジェクトを支援している」（https://www.gminsights.com/ja/industry-analysis/small-modular-reactor-market）
+  - 「韓国の2026年原子力安全法改正、日本の確立された原子力技術基盤、インドの220 MWe級PHWRベース小型炉計画により、同地域の技術基盤は広がっている」（https://www.gminsights.com/ja/industry-analysis/small-modular-reactor-market）
+  - 「NuScaleは規制上の節目を維持しているものの、2023年のプロジェクト中止を受けて国際的な事業展開に軸足を移した」（https://www.gminsights.com/ja/industry-analysis/small-modular-reactor-market）
+  - 「2026年6月：米国原子力規制委員会（NRC）は、ワイオミング州ケメラーで建設されるNatriumについて、TerraPowerに商用SMRの建設許可を発給した」（https://www.gminsights.com/ja/industry-analysis/small-modular-reactor-market）
   - 「国際機関（IAEA・OECD/NEA・IEA・UNECE）と、中国・ロシア・欧州・日本・韓国・インドの政府・研究機関・学術文献を中心に構成」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「EUは規制の調和と9件の域内プロジェクトで追い上げ、日本は高温ガス炉HTTRと大型機器、韓国は一体型PWRと輸出の建設力、インドは高速増殖炉PFBRの臨界（2026年4月）と国産SMR5基の計画を持つ」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「SMRに関する報道は、設計の公表、規制の認可、着工、臨界、商業運転を、いずれも「実用化」という1つの言葉でくくりがちである」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「核反応の観点で重要なのは、熱中性子炉が既存の軽水炉の燃料と規制の知見をそのまま使えるのに対し、高速炉はウラン238をプルトニウムへ変えながら燃料を増やしたり、長寿命の放射性物質を燃やしたりできる点である」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「米国は2024年5月の法律でロシア産濃縮ウランの輸入を禁じ、例外措置は遅くとも2028年1月に終わる」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「陸上型のRITM-200Nは、ウズベキスタンのジザフで2026年3月に基礎の打設が進み、ミャンマーとも政府間協定（2025年3月）を結んだ」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「米国のクローズドループは、国内で全てを自給する閉鎖ではなく、規制・資本・需要・炉の開発企業を市場で結ぶ型である」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「：規制の調和と、域内9案件の束」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「EUの強みは単一国の速度ではなく、8か国の規制当局による共同の事前審査のように、規制と安全基準を域内共通のルールにして輸出できる点にある」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「日本：高温熱と大型機器、慎重な規制」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「水素製造施設との接続は規制当局へ申請済みで、試験開始は2028年度頃、水素製造は2030年が目標である」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「ただし規制当局は13項目の補完を求めており、2028年の認可は遅れ得る（Asia Economy、2026年8月28日）」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「2025年度予算は「原子力ミッション」に2,000億ルピーを充て、2033年までに国産SMRを少なくとも5基運転する目標を掲げた」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「現在のSMR産業は、売電の収入ではなく、政府の支援、電力会社とIT企業の引取契約、機器の受注によって支えられている」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「カナダのダーリントンでは、BWRX-300の予算が209億カナダドルと承認された（2025年5月）」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
 - 経済（規模・価格・為替）：
+  - 「1992年に建設を開始したがトラブル頻発により、2021年6月には総事業費が14.44兆円に膨らんだことを公表し、2022年9月には26回目となる工事完成の延期を発表」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「韓国電力公社（KEPCO）子会社のKPSが、2016年に韓国製小型モジュール炉（SMR）「SMART」の事業化を目的にSmart Powerへ出資した2億ウォン（約2,300万円）が、7年を経て880万ウォン（約100万円）にまで目減りし、96%の損失を計上したことが明らかになった」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「韓国電力公社の子会社であるKPSが、韓国製小型モジュール炉（SMR）事業への参入を目的に2016年に出資していた企業の持分を、7年を経て投資額の4.4%に相当する880万ウォン（約100万円）で処分したことが確認された」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「KPSが韓国国会に提出した資料によると、同社は2016年6月、韓国製小型原子炉「SMART」の事業化と輸出を目的に設立されたSmart Powerに2億ウォン（約2,300万円）を出資した」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「売却前に実施された鑑定評価では、当該持分の価値は876万ウォン（約100万円）と算定され、最終落札価格は880万ウォンだった」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「当初投資額に対する回収率はわずか4.4%にとどまる」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「PPEには2018年までに総額1億3,000万ドル（約200億円）が投入された」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「原発ルネサンス再び、三菱重工など3社売上高最高 控える32兆円米投資」（https://www.nikkei.com/article/DGXZQOCB126F60S6A610C2000000/）
+  - 「インド原発、民間開放で財閥参入競う アダニなど6社が12兆円投資へ」（https://www.nikkei.com/article/DGXZQOCB126F60S6A610C2000000/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOCB126F60S6A610C2000000/）
+  - 「ぐ 連結売上高 63. 225189」（https://www.aec.go.jp/kaigi/teirei/2025/siryo11/1-1_haifu.pdf）
+  - 「1日2万円の下請けから、来期売上高18億円へ」（https://forbesjapan.com/articles/detail/85410）
+  - 「JFEスチール、投資額3300億円の「革新電気炉」 電力は原発0.5基分必要」（https://business.nikkei.com/atcl/gen/19/00726/031400007/）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGKKZO96896400S6A610C2EA2000/）
-  - 「9.市場規模と2040年までのトレンド」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「2030年に世界のSMR容量が2GWを大きく超えることは難しく、IEAの2040年80GWへ到達するには、2030年代に年平均で約8GWずつの新設が要る」（https://odintw.com/odin/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89%EF%BC%88smr%EF%BC%89%E3%81%AE%E4%B8%96%E7%95%8C%E5%95%86%E6%A5%AD%E5%8C%96%E7%8A%B6%E6%B3%81/）
-  - 「UAMPS; DOE cost-share award of $1.355 billion is approved for UAMPS’ Carbon Free Power Project，October 2020.」（https://www.jaea.go.jp/04/sefard/ordinary/2022/2022090901.html）
-  - 「小型モジュール炉（SMR）市場は、2025年に62億9,000万米ドルと評価され、2026年には5.61％のCAGRで66億米ドルに拡大し、2032年までに92億2,000万米ドルに達すると予測されています」（https://newscast.jp/smart/news/9932744）
-  - 「CAGR（%） 5.61%」（https://newscast.jp/smart/news/9932744）
-  - 「CAGRは5.61%です」（https://newscast.jp/smart/news/9932744）
-  - 「小麦粉ふるい機の世界市場（2026年～2032年）、市場規模（処理能力範囲：2000 kg/h、処理能力範囲：2400 kg/h、その他）・分析レポートを発表」（https://newscast.jp/smart/news/9932744）
-  - 「デッドシャフトプーリーの世界市場（2026年～2032年）、市場規模（直径：400 mm以下、直径：400～800 mm、直径：800 mm超）・分析レポートを発表」（https://newscast.jp/smart/news/9932744）
-  - 「ナイロン66ディップドコードファブリックの世界市場（2026年～2032年）、市場規模（破断強度 7.0、破断強度 14.0、破断強度 22.0、破断強度 32.0、破断強度 29.0）・分析レポートを発表」（https://newscast.jp/smart/news/9932744）
-  - 「アンジェリカ種子油の世界市場（2026年～2032年）、市場規模（複合精油、単一精油）・分析レポートを発表」（https://newscast.jp/smart/news/9932744）
-  - 「バイオベースPTT重合の世界市場（2026年～2032年）、市場規模（グルコース法、グリセリン法）・分析レポートを発表」（https://newscast.jp/smart/news/9932744）
-  - 「安全対策などで建設コストが1兆円規模となる革新軽水炉への建て替えに対して、電力会社は1千億円規模で済む従来原発の運転延長を選択する可能性が高い」（https://www.decarbonation-tech.com/nuclear_2125/）
-  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUA237G00T20C26A6000000/）
 - 社会（人・担い手）：
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOCB126F60S6A610C2000000/）
+  - 「AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材」（https://forbesjapan.com/articles/detail/85410）
+  - 「三菱重工・日立、原発新設へ人材確保急ぐ 長期停滞で技能喪失まで15年」（https://business.nikkei.com/atcl/gen/19/00726/031400007/）
+  - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUC2936L0Z20C26A5000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
   - 「新卒を年収1400万円で採用する霞ヶ関キャピタル 次の狙いは研究人材」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
   - 「高度外国人材の採用拡大、企業の5割」（https://www.nikkei.com/article/DGKKZO96896400S6A610C2EA2000/）
@@ -4922,11 +4930,12 @@
   - 「データセンターの誘致に伴う地域経済への波及効果や高度専門人材の雇用創出」（https://techshift.jp/glossary/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E7%82%89/）
   - 「第4回｜FIELD REPORT 茨城・日立エリア：日立の過去・現在・未来を探る旅 (4) 人を育て、地域と歩む――技能五輪と共創プロジェクトに見る日立の心」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
   - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGXZQOUC032VF0T01C21A2000000/）
-  - 「経営人材の選考、性格特性を重視」（https://www.nikkei.com/article/DGKKZO96896400S6A610C2EA2000/）
-  - 「これはヨーロッパ初のSMR施設群となり、地元で3,000人の雇用が創出される」（https://www.astuteanalytica.com/ja/industry-report/small-modular-reactor-market）
-  - 「中学校のある教科で「志願者ゼロ」この科目の教員の人手不足が深刻化する理由とは」（https://newsdig.tbs.co.jp/articles/-/2543595）
-  - 「｜オールカントリー技人国、特定技能 from くまフジドリームヒューマンリソース」（https://note.com/kumafujidream/n/n3e14c5629979）
 - 技術（新しい技術・実証）：
+  - 「一方で、英国、米国においては核融合ベンチャーの誕生が相次いでおり、それぞれ独自の技術に基づいて開発が進められている」（https://www.decarbonation-tech.com/nuclear_2116/）
+  - 「世界的にみて、SMRの開発で先行しているのは米国ニュースケール・パワーの「VOYGR」とGEベルノバ日立ニュークリアエナジーの「BWRX-300」である」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「一応、国内原発メーカーである三菱重工業も「多目的軽水小型炉」の開発を進めている」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「ここでは、米国ニュースケール・パワーの「VOYGR」の開発現状について観てみる」（https://www.decarbonation-tech.com/nuclear_2118/）
+  - 「2020年前後から、米国では原子炉開発に多くの予算が投じられ、少なくとも7基が2020年代末の運転開始をめざして開発を加速している」（https://www.decarbonation-tech.com/nuclear_2118/）
   - 「英国、カナダ、ドイツ、フィンランド、スウェーデンなどは技術的な難易度、莫大な開発費用から、経済性が見出せないとし、高速炉を開発せず使用済核燃料を直接処分する方針を打ち出している」（https://www.decarbonation-tech.com/nuclear_2116/）
   - 「一方、日本は当初の計画をはるかに超える再処理工場への投資や、原型炉「もんじゅ」の失敗にも懲りずに、高速炉実証炉の開発を目指し、将来的には再び高速増殖炉の開発を指向している」（https://www.decarbonation-tech.com/nuclear_2116/）
   - 「米国の小型原子炉、AI電力の受け皿なるか 映す不安と期待 - 日本経済新聞」（https://www.nikkei.com/article/DGXZQOUB1908N0Z10C26A3000000/）
@@ -4937,12 +4946,13 @@
   - 「このページは、生成AIにより自動翻訳されています」（https://jp.weforum.org/stories/energy-transition/small-nuclear-reactor-modular）
   - 「この分野ではこれまでにも革新技術が承認されてきましたが、」（https://jp.weforum.org/stories/energy-transition/small-nuclear-reactor-modular）
   - 「SMRはまだ開発段階にあるものもありますが、世界で約50ある構想のうち4つは建設が進んだ段階にあると、同機関は述べています」（https://jp.weforum.org/stories/energy-transition/small-nuclear-reactor-modular）
-  - 「非軽水炉型SMRの開発動向について（XIII）」（https://www.decarbonation-tech.com/nuclear_2116/）
-  - 「英国、カナダ、ドイツ、フィンランド、スウェーデンなどは技術的な難易度と莫大な開発費用から、経済性が見出せないとし、高速炉を開発せず使用済核燃料を直接処分する方針を打ち出している」（https://www.decarbonation-tech.com/nuclear_2116/）
-  - 「日立GEベルノバニュークリアエナジーがアメリカの姉妹会社であるGEベルノバ日立ニュークリアエナジーと共同開発した「BWRX-300」は、既存のBWRで培った技術を土台とする安全設備、小型化や標準化、モジュール化により、安全性と経済性の両立をめざす小型原子炉として各国で注目されています」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
-  - 「現在、カナダのダーリントンで初号機の建設が進むBWRX-300は、どのような考え方で開発され、原子力発電の可能性をどう広げていくのか」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
-  - 「AIの普及に伴ってデータセンターの電力需要も桁違いに増えると予想されていますから、その面でもSMRが期待されているのだと思います」（https://www.hitachi.com/ja-jp/products/energy/portal/highlights/case_052/）
 - 検索結果の抜粋：
+  - 「韓国電力公社子会社KPS、 SMR 投資2億ウォンが7年で96 ... — 韓国電力公社子会社KPS、 SMR 投資2億ウォンが7年で96 ... BigGo ファイナンス https://finance.biggo.jp > news」（https://finance.biggo.jp/news/0ae57128-d76e-4f11-9c45-a169d0b1f13a）
+  - 「三菱重工業 次世代型原子炉「 SMR 」国内実用化に向け本格 ... — 三菱重工業 次世代型原子炉「 SMR 」国内実用化に向け本格 ... NHKニュース https://news.web.nhk > newsweb > na-k10015196481000」（https://news.web.nhk/newsweb/na/na-k10015196481000）
+  - 「世界の 小型モジュール炉 （ SMR ）部品製造 市場 、2035年に42 ... — 世界の 小型モジュール炉 （ SMR ）部品製造 市場 、2035年に42 ... ZDNET Japan https://japan.zdnet.com > プレスリリース」（https://japan.zdnet.com/release/31229384/）
+  - 「State of Small Modular Reactors 2026 — Annual Intelligence ... — State of Small Modular Reactors: 2026 Annual Intelligence Report The definitive intelligence briefing on the small modular reactor industry — covering deployment milestones, company landscape, reactor designs, HALEU fuel supply, nuclear-for-data-centers deals, regulatory pipeline, public equities, and the 2027 outlook.」（https://smrintel.com/state-of-smr-2026/）
+  - 「Small modular reactors (SMRs): The case of Japan - ScienceDirectJapan - Civil Nuclear Power - International Trade AdministrationThe United States, Japan, and the Republic of Korea Sign a ...GE Vernova and Hitachi to explore deployment of BWRX-300 ... — In this chapter the status of small modular reactor (SMR) R&D and deployment in Japan is described. In Japan the terminology of “SMR” normally mean」（https://www.sciencedirect.com/science/chapter/edited-volume/pii/B9780128239162000175）
+  - 「Japan - Civil Nuclear Power - International Trade Administration — Nov 18, 2025 · Although not yet commercially viable, small modular reactors (SMRs) and fusion reactors are also being examined by the GOJ and power companies.」（https://www.trade.gov/country-commercial-guides/japan-civil-nuclear-power）
   - 「小型モジュール炉 の 市場規模 、 2026 年に113億米ドル到達予測 — 小型モジュール炉 の 市場規模 、 2026 年に113億米ドル到達予測 PR TIMES https://prtimes.jp > 調査レポート」（https://prtimes.jp/main/html/rd/p/000001172.000071640.html）
   - 「SMR（小型モジュール炉）とは？種類やメリット・デメリット、世界と日... — Apr 30, 2025 · SMR（小型モジュール炉）が今、次世代エネルギーとして大きな期待を集めています。 本記事では、SMRの意味や、注目されている理由、メリット・デメリットや、世界各国と日本における開発動向など解説します。」（https://ccreb-gateway.jp/reports/smr/）
   - 「小型モジュール炉（SMR）とは？AI時代の電力課題を解決する次世代原子... — Apr 29, 2026 · 世界的な脱炭素シフトとAI普及による電力不足の解決策として注目を集める「小型モジュール炉（SMR）」。 従来の大型原発とは異なる工場でのモジュール生産による低コスト化と、自然法則を利用した極めて高い安全性が特徴です。」（https://techshift.jp/glossary/小型モジュール炉/）
@@ -4952,12 +4962,6 @@
   - 「IHIのNuScale SMR への取組み - 原子力委員会 — IHIのNuScale SMR への取組み - 原子力委員会 原子力委員会 PDF https://www.aec.go.jp > teirei > siryo11 > 1-1_haifu」（https://www.aec.go.jp/kaigi/teirei/2025/siryo11/1-1_haifu.pdf）
   - 「海外 の SMR 開発状況 — 海外 の SMR 開発状況 日本原子力研究開発機構 PDF https://www.jaea.go.jp > faq > files > material050102」（https://www.jaea.go.jp/04/sefard/faq/files/material050102.pdf）
   - 「小型モジュール炉市場規模 、シェア｜成長予測[2035年] — 小型モジュール炉市場規模 、シェア｜成長予測[2035年] Astute Analytica https://www.astuteanalytica.com > industry-report > small-...」（https://www.astuteanalytica.com/ja/industry-report/small-modular-reactor-market）
-  - 「[ 米国 ] DOE、 SMR 導入加速に向け8社に総額9400万ドルを支給 — [ 米国 ] DOE、 SMR 導入加速に向け8社に総額9400万ドルを支給 電気事業連合会 https://www.fepc.or.jp > ... > 海外電力関連 トピックス情報」（https://www.fepc.or.jp/pr/kaigai/kaigai_topics/1271701_8182.html）
-  - 「原子力にいま起こっているイノベーション（前編）～次世代の ... — 原子力にいま起こっているイノベーション（前編）～次世代の ... 資源エネルギー庁 https://www.enecho.meti.go.jp > johoteikyo > smr_01」（https://www.enecho.meti.go.jp/about/special/johoteikyo/smr_01.html）
-  - 「革新軽水炉？小型軽水炉（ SMR ）？ - 脱炭素技術センター — 革新軽水炉？小型軽水炉（ SMR ）？ - 脱炭素技術センター 脱炭素技術センター https://www.decarbonation-tech.com > nuclear_3000」（https://www.decarbonation-tech.com/nuclear_3000/）
-  - 「小型モジュール炉 ( SMR )特別法が国会通過 韓国MSIT — 小型モジュール炉 ( SMR )特別法が国会通過 韓国MSIT Science Portal Asia Pacific https://spap.jst.go.jp > korea > news > topic_nk_01」（https://spap.jst.go.jp/korea/news/260404/topic_nk_01.html）
-  - 「小型モジュール炉SMRはデータセンターの深刻な電力不足を解消できるか... — Oct 4, 2026 · 初号機プロジェクトの完工精度とコスト3割低減の検証基準 データセンター事業者が小型モジュール炉SMRの調達を本格化させるか否かは、カナダ、米国、英国で進む初号機プロジェクトの完工精度にかかっています。」（https://blogs.itmedia.co.jp/business20/2026/10/smrai.html）
-  - 「小型モジュール炉（SMR）開発の動向と原子力機構における新型炉開発の... — 小型モジュール炉（SMR）開発の動向と原子力機構における新型炉開発の取組（2022.09.09掲載） 本特集では、近年国内外で注目を集める小型モジュール炉（SMR）の開発動向を解説するとともに、原子力機構におけるSMRを含む新型炉開発に係る取組を紹介し、新型炉の国内導入に向けた今後を展望し ...」（https://www.jaea.go.jp/04/sefard/ordinary/2022/2022090901.html）
 
 ## バイオ由来化学品（bio-based chemicals）
 - 文脈：12 GX ⑦GXケミカル
@@ -4966,22 +4970,27 @@
   - 「⚫ ①減産により余剰となった製紙原料や設備を流用・転換し、バイオ化合物やSAF等に利用可能なバイオエタ」（https://www.meti.go.jp/shingikai/sankoshin/shin_kijiku/pdf/014_05_00.pdf）
   - 「海外流出や機会損失、衛星の輸送費やエンジニアの長」（https://www.meti.go.jp/policy/mono_info_service/material_industry/materialslides.pdf）
 - 顧客（金を払う側）：
-  - 「これ5らを通じ、 バイオものづくりによる日本企業の国際競争力の向上、 脱炭素化・牡環経済の実現等の社会課題への対応の進展を目指す」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「チック導入ロードマップに基づき、 2030年までにバイオマスプラスチックを最大限 (約200万トン) の導入を目指す」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「に優れる製品をバイオ由来製品に代替するには、 新規の設備投資に加えて生産性の低下等のプロセスコストの上昇が見込まれる」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「こうした需要の不確実性を解消し、 企業の市場予見性を高めるため、グ」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「既に社会実装が進おバイオプラスチックについては、 バイオプラスチック導入ロードマップに基づき、 利用促進や消費者への普及啓発、 生産体制の整備等の施策を実施して」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「トフォーム技術の基盤とな| |バイオ来調品の バイオ由来製品生産スケールアップ、 企業間の技術の結集、連携の強化、意」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「原料調達からバイゴオ由来製品生産までの地域バイオ拠点での」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「バイオ素材・バイオ由来製品製造関連技術と原料調達を」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・原料調達事業者や生産事業者等との商用化パイプラインの構築」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「地域連携による国内バイオマス資源の調達支援の」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・ これらを通じて、 日本企業の国際競争力の向上・脱炭素化・資源循環等の社会課題が進展」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「・ バイオプラスチック導入ロードマップに基づき、 2030年までにバイオプラスチックを最大限 (約200万トン) の導入」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「ラボレベルで微生物の開発・改良ができても量産段階でとん挫する「スケールアップ問題」への」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「・ 原料の安定調達、コスト上昇への対応」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「バイオ由来製品の新規の設備投資、 生産性の低下等によりコストが上昇」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
+  - 「「CO₂×微生物」で化学品を製造――米老舗買収で急成長を目指す創業5年の注目企業 | ゲシェルタイムズ」（https://times.gesher.co.jp/article/again-bio）
+  - 「「CO₂×微生物」で化学品を製造――米老舗買収で急成長を目指す創業5年の注目企業」（https://times.gesher.co.jp/article/again-bio）
+  - 「Againは創業からわずか5年となる2026年8月、バイオマス由来の糖類から化学品を設計する米国のパイオニア企業Genomaticaを買収」（https://times.gesher.co.jp/article/again-bio）
+  - 「CO₂を酢酸へ転換―石油の要らない化学工場へ」（https://times.gesher.co.jp/article/again-bio）
+  - 「石油を使わず、生物学的な手法で作れる化学製品を増やし、石油のいらない化学工場を作ろうとしているのです」（https://times.gesher.co.jp/article/again-bio）
+  - 「2024年7月、Againはシリコンバレーに拠点を置くGV（旧Google Ventures）とベルリンのHV Capitalが共同で主導したシリーズAで4,300万ドルの資金を調達した」（https://times.gesher.co.jp/article/again-bio）
+  - 「工業団地内の化学工場から回収したCO₂を用いて、酢酸を作り出す」（https://times.gesher.co.jp/article/again-bio）
+  - 「2026年4月にCFOとしてAgainに参画したマニゴールド氏はその直後から、産業バイオテクノロジーの世界的パイオニア企業である米国のGenomatica社（以下、Geno）の買収の準備を重ねてきた」（https://times.gesher.co.jp/article/again-bio）
+  - 「世界的な企業とパートナーシップを組み、そのニーズに応じてサステナブルな新しい代替素材を設計・開発し、そのライセンスを提供するという事業を展開してきた」（https://times.gesher.co.jp/article/again-bio）
+  - 「Genoには日本企業との協働経験もあり、例えば、花王は2022年、Genoによるパーム油の代替原料の開発事業にユニリーバなどと共同で出資し、すでにその原料の購入契約を発表」（https://times.gesher.co.jp/article/again-bio）
+  - 「数多くの世界的企業と提携し、事業を拡大する米国企業を、創業から5年の新興企業が買収するというのは異例のことだ」（https://times.gesher.co.jp/article/again-bio）
+  - 「私たちはまだ成長中の若い企業で、巨額のキャッシュを使えるわけではないですが、クリエイティブにファイナンスの手段を設計して買収を実現しました」（https://times.gesher.co.jp/article/again-bio）
+  - 「これは従来通り継続し、さまざまな国際的な企業とのパートナーシップも維持します」（https://times.gesher.co.jp/article/again-bio）
+  - 「2018年にCFOとして同社に参画し、3億5,000万ドル以上を調達して同社の急速な事業拡大と黒字化を主導した経験をもつ」（https://times.gesher.co.jp/article/again-bio）
+  - 「不動産テック企業から、製造までを手がけるバイオテクノロジー企業への転身は大きな転換に見えるが、本質的には繋がっているのだと話す」（https://times.gesher.co.jp/article/again-bio）
 - 顧客の顧客（発注元が求めること）：
+  - 「サプライヤーは、想定される最終用途で求められる純度と安定性を満たす必要があり、個々のポリマーや製剤セクターにおける需要が、プラットフォーム化学物質市場全体とは独立して変動する場合、多様な顧客ポートフォリオが重要となります」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「バイオナフサのハラル認証運用、廃食油の範疇がカギ」（https://chemicaldaily.com/archives/850833）
+  - 「経産省、概算要求７兆７８５９億円 : 化学工業日報 電子版」（https://chemicaldaily.com/archives/848031）
+  - 「経産省、概算要求７兆７８５９億円」（https://chemicaldaily.com/archives/848031）
+  - 「バイオナフサのハラル認証運用、廃食油の範疇がカギ」（https://chemicaldaily.com/archives/848031）
   - 「化学産業は現在、原料・エネルギーの両面で化石資源への依存度が高く、その脱炭素化は難しい」（https://times.gesher.co.jp/article/again-bio）
   - 「脱炭素化を実現するには、産業のニーズに合った、化石資源に依存しない代替原料を確保することが重要になる」（https://times.gesher.co.jp/article/again-bio）
   - 「・ これらを通じて、 日本企業の国際競争力の向上・脱炭素化・資源循環等の社会課題が進展」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
@@ -4992,27 +5001,22 @@
   - 「脱炭素の打ち手を網羅したメニュー表は、世の中にあふれています」（https://www.dctainc.com/blog/）
   - 「「中国の工場は、品質も納期も申し分ない」（https://www.dctainc.com/blog/）
   - 「〜AIとIoTが製造業の脱炭素を加速する〜」（https://www.dctainc.com/blog/）
-  - 「はじめに 第8話を振り返って第8話では、「RE100・SBT・CBAM、サプライチェーン全体の脱炭素」というテーマで、自社の壁を越えた外部圧力に向き合う3つの視点を掘り下げました」（https://www.dctainc.com/blog/）
-  - 「特に強調したのが、「脱炭素を『コスト」（https://www.dctainc.com/blog/）
-  - 「はじめに 第6話を振り返って第6話では、水素・アンモニア・合成燃料という「脱炭素第二の波」を3つの視点で掘り下げました」（https://www.dctainc.com/blog/）
-  - 「スライドには、稼働率、不良率、生産コスト、在庫回転率、納期達成率」（https://www.dctainc.com/blog/）
-  - 「規制の地雷原を歩き、PFAS代替の壁に向き合い、中国依存の深さを数値で直視し、東南アジアの現場に入り、サプライヤーを育てることの意味を考え、在庫の哲学を問い直し、デジタルの可能性と限界を見つめ、欧州規制を機会に変」（https://www.dctainc.com/blog/）
 - 顧客の競合（奪いに来る側）：
-  - 「当社は、フランスArkema社と国内向けマーケティングにつき戦略提携契約を締結の上、セバシン酸については同グループ会社であるセバシン酸世界最大のメーカーの中国CASDA Biomaterials社（製造能力4万5,000t／年）と、誘導体であるデカンジアミンについては同グループ会社である中国 Hipro Polymer社と製品の国内市場ならびに新たな用途開発に向けた取り組みを推進しております」（https://www.jftc.jp/monthly/feature/detail/entry-412.html）
-  - 「バイオケミカルの新たな技術開発が進められている中、C4ケミカルであるバイオコハク酸につき米国バイオベンチャーでタイ国営石油化学最大手PTTGCのグループ会社であるMyriant Corporationと提携し、2011年にアジア4ヵ国向け販売代理店権を獲得しました」（https://www.jftc.jp/monthly/feature/detail/entry-412.html）
-  - 「2013年夏より商業生産された米国・ルイジアナ州にて1万3,500tのバイオコハク酸をウレタン・可塑剤および生分解性樹脂用途に販売を開始しております」（https://www.jftc.jp/monthly/feature/detail/entry-412.html）
-  - 「中国において社会問題になりつつあるホワイト・ポリューション（廃棄プラスチックによる土壌汚染）の低減を目指し、PBSを用いた農業用フィルムの拡販を図り、問題の解消と生分解プラスチック市場の拡大を進めております」（https://www.jftc.jp/monthly/feature/detail/entry-412.html）
-  - 「「半導体を止める『隠れた鉱物』 タングステン・ガリウム・蛍石・黄リンと輸出規制」 【第3話】2025年2月の号砲 中国の輸出管理と対日ゼロの衝撃」（https://www.dctainc.com/blog/）
-  - 「ワットが決めるAIの勝敗 電力制約時代の製造業とデータセンター 【第３話】 米国で起きていること 電気料金の転嫁という先行事例」（https://www.dctainc.com/blog/）
-  - 「赤い金属の世紀 銅争奪戦と電化時代の製造業 【第８話】インドという新たな重心 銅管業界の現場から」（https://www.dctainc.com/blog/）
-  - 「はじめに・・・Prologueで張った三つの伏線から前回のPrologueでは、2026年1月1日にCBAM（炭素国境調整措置）が本格適用に入り、製品の値札に「炭素の重さ」が乗り始めたこと、そしてそれが遠い欧州の話では済まない理由をお話ししました」（https://www.dctainc.com/blog/）
-  - 「この日、EUの炭素国境調整措置、いわゆるCBAM（Carbon Border Adjustment Mechanism）が、報告だけの移行期間を終えて「本格適用」の段階に入りました（出典：欧州委員会 CBAM規則（EU）2023/956）」（https://www.dctainc.com/blog/）
-  - 「■はじめに前回の第4話では、インドネシアの政策と現場を見ながら、「政策は方向を示し、技術は道具を与えてくれる」（https://www.dctainc.com/blog/）
-  - 「グローバルサウスで起きている資源循環革命 現場から見たアジアの逆転 【第4話】廃棄物大国から循環大国へ インドネシア資源循環政策の現在地」（https://www.dctainc.com/blog/）
-  - 「主役は、インドネシアです」（https://www.dctainc.com/blog/）
-  - 「グローバルサウスで起きている資源循環革命 現場から見たアジアの逆転 【第2話】製造業移転の地図 ベトナム・インドネシア・インド・バングラデシュ」（https://www.dctainc.com/blog/）
-  - 「■はじめに前回の第1話では、なぜ今ASEANやインドなのか、その地政学とコスト、そしてきれいごとではない移転の本音を整理しました」（https://www.dctainc.com/blog/）
-  - 「グローバルサウスで起きている資源循環革命 現場から見たアジアの逆転 【第1話】チャイナプラスワンの現在地 なぜ今、ASEAN・インドなのか」（https://www.dctainc.com/blog/）
+  - 「米GV（旧Google Ventures）等が主導したシリーズAを経て、米国テキサス州ですでに商業運転を進めている」（https://times.gesher.co.jp/article/again-bio）
+  - 「Againは創業からわずか5年となる2026年8月、バイオマス由来の糖類から化学品を設計する米国のパイオニア企業Genomaticaを買収」（https://times.gesher.co.jp/article/again-bio）
+  - 「この出資によって、世界的な石油化学の拠点である米国テキサス州に、初の商業プラントを2026年に完成させ、すでに運転を開始している」（https://times.gesher.co.jp/article/again-bio）
+  - 「米国テキサス州で稼働を開始したAgain初の商業プラント「TXS-1」 参照元: Benedikt Manigold / LinkedIn」（https://times.gesher.co.jp/article/again-bio）
+  - 「2026年4月にCFOとしてAgainに参画したマニゴールド氏はその直後から、産業バイオテクノロジーの世界的パイオニア企業である米国のGenomatica社（以下、Geno）の買収の準備を重ねてきた」（https://times.gesher.co.jp/article/again-bio）
+  - 「Againに参画した翌日には米国行きのフライトに乗り、8月の発表までGeno買収計画を進めました」（https://times.gesher.co.jp/article/again-bio）
+  - 「数多くの世界的企業と提携し、事業を拡大する米国企業を、創業から5年の新興企業が買収するというのは異例のことだ」（https://times.gesher.co.jp/article/again-bio）
+  - 「米国テキサス州のプラントを訪れたマニゴールド氏（左） 参照元: Benedikt Manigold / LinkedIn」（https://times.gesher.co.jp/article/again-bio）
+  - 「ロボットからエネルギー、AIクラウドまで──Slush 2026で見えた欧州の「賭け」」（https://times.gesher.co.jp/article/again-bio）
+  - 「また、欧州の政策では、バイオベース材料を調達や製品目標と結びつけており、原産地や排出量の属性が購買においてより重要視されるようになっています」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「カーギル・インコーポレイテッドは、2025年に市場シェアの8％以上を占めていました」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「農業分野との統合は、特殊化学品、酵素、再生可能ポリマー、残渣転換技術と競合しています」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「第4章 競合情勢」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「豊田合成、中国のゴム部品事業を一部譲渡」（https://chemicaldaily.com/archives/850833）
+  - 「欧州で進む「再生プラ義務化」、日本にも波及か」（https://chemicaldaily.com/archives/850833）
 - 自社の競合（商社・代理店・仲介）：
   - 「バイオケミカルの新たな技術開発が進められている中、C4ケミカルであるバイオコハク酸につき米国バイオベンチャーでタイ国営石油化学最大手PTTGCのグループ会社であるMyriant Corporationと提携し、2011年にアジア4ヵ国向け販売代理店権を獲得しました」（https://www.jftc.jp/monthly/feature/detail/entry-412.html）
   - 「〜0.1%ルール・50%ルールなど、商社経由や第三国経由でも逃れられない仕組み」（https://www.dctainc.com/blog/）
@@ -5030,37 +5034,37 @@
   - 「https://www.reportocean.co.jp/commissioned-research-services」（https://www.atpress.ne.jp/news/2940985）
   - 「・近年、自律行動型AI(Agentic AI)の発展もあり、産業や行政でのAI利活用の機運」（https://www.cas.go.jp/jp/seisaku/nipponseichosenryaku/kaigi/dai5/shiryou3.pdf）
 - 政治（法・予算・規制）：
+  - 「2020年10月に、日本政府が「2050年カーボンニュートラル」を宣言して以降、これまで以上に「カーボンニュートラル」が注目を集めています」（https://greenchemicals.co.jp/about/）
+  - 「したがって、商業環境においては、下流工程での品質認定に加え、上流工程への統合が評価されます」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「リスク、制約、規制上の考慮事項」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「経産省、バイオものづくり 量産支援の新基金設置へ : 化学工業日報 電子版」（https://chemicaldaily.com/archives/850833）
+  - 「経産省、バイオものづくり 量産支援の新基金設置へ」（https://chemicaldaily.com/archives/850833）
+  - 「経済安保で中小企業など伴走支援 政府が法改正検討」（https://chemicaldaily.com/archives/850833）
+  - 「クラレ、ＧＨＧ排出削減目標でＳＢＴｉの認定取得」（https://chemicaldaily.com/archives/850833）
+  - 「モノマテ包材、日用品でＰＥ系有力 欧州規制の影響」（https://chemicaldaily.com/archives/850833）
+  - 「クラレ、ＧＨＧ排出削減目標でＳＢＴｉの認定取得」（https://chemicaldaily.com/archives/848031）
+  - 「モノマテ包材、日用品でＰＥ系有力 欧州規制の影響」（https://chemicaldaily.com/archives/848031）
+  - 「認証制度や法律への適合を判定する図ではなく、特定企業の契約条件や一般削減率を示しません」（https://iri-group.jp/knowledge/theme/energy-food/bio-based-chemicals/）
+  - 「材料メーカーが環境配慮型原料を評価しても、加工メーカーやブランドの購入予算が確保されているとは限りません」（https://iri-group.jp/knowledge/theme/energy-food/bio-based-chemicals/）
   - 「予算面では、経済産業省の令和9年度概算要求に「バイオものづくりに関する大規模生産設備整備事業」が計上され、支援の器が用意されました」（https://biogas-tech.com/jogmec-biofuel-investment/）
   - 「事業実現性を検証するため、事業性評価(FS)や各種規制、FIT・FIP、補助金の調査を行います」（https://biogas-tech.com/jogmec-biofuel-investment/）
   - 「@ 2022年度に措置されたバイオものづくりをはじめとする総額 1 兆円規模の大型予算を活用した取組方針など、 関係施策について、」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「ー ・バイオものづくり革命推進事業、G1基金、GteX等の大」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「③持続的一次生産システム 型予算を活用した取組方針を追加」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「のように社会課題を契機とした規制によって市場が創出される場合も考慮しつつ、 低コスト化や量産・横展開に向けた規制や市」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「気候変動、資源自律、 経済安全保障、 BABA, 生物多様性等の国際的議論へ」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「革命推進基金（2,700億円）」を実施中」（https://www.meti.go.jp/shingikai/energy_environment/e_fuel/shoyoka_wg/pdf/009_04_01.pdf）
-  - 「連載「化学工場の『守り』を誰が担う 保全・SDS・固定資産の外注化と人手不足」 【第8話】スマート保安は「規制緩和」より「投資の条件」 高圧ガス・電気・消防で進む制度を工場の目で読む」（https://www.dctainc.com/blog/）
-  - 「「半導体を止める『隠れた鉱物』 タングステン・ガリウム・蛍石・黄リンと輸出規制」 【Epilogue】名前を知られない素材にこそ、敬意を」（https://www.dctainc.com/blog/）
-  - 「「半導体を止める『隠れた鉱物』 タングステン・ガリウム・蛍石・黄リンと輸出規制」 【第10話】2030年の鉱物地図 「持たざる国」の勝ち筋は回収と設計にある」（https://www.dctainc.com/blog/）
-  - 「「半導体を止める『隠れた鉱物』 タングステン・ガリウム・蛍石・黄リンと輸出規制」 【第9話】中小加工業の90日 自社の「隠れた依存」を棚卸しする」（https://www.dctainc.com/blog/）
-  - 「「半導体を止める『隠れた鉱物』 タングステン・ガリウム・蛍石・黄リンと輸出規制」 【第8話】スマートファクトリーの現場から 素材選定はもう「性能だけ」では決まらない」（https://www.dctainc.com/blog/）
-  - 「「半導体を止める『隠れた鉱物』 タングステン・ガリウム・蛍石・黄リンと輸出規制」 【第7話】代替・再生・備蓄 三つの防衛線の現実」（https://www.dctainc.com/blog/）
-  - 「「半導体を止める『隠れた鉱物』 タングステン・ガリウム・蛍石・黄リンと輸出規制」 【第6話】黄リンという盲点 一国依存の細い糸」（https://www.dctainc.com/blog/）
 - 経済（規模・価格・為替）：
-  - 「@ 2022年度に措置されたバイオものづくりをはじめとする総額 1 兆円規模の大型予算を活用した取組方針など、 関係施策について、」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「@ 2030年に目指すバイオエコノミーの市場規模について、これまでの92兆円から、海外市場等を見込むおことで100兆円に」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「・ バイオものづくりについて、 2030年までに、 官民合わせて年間の投資規模を3 兆円に拡大」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「持続的一次生産システム : 目標 14.9兆円の内数 (2030年) て3.6兆円の内数 (2018年)」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「国内 1.7967 国内 0.3兆円」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「海外 13.2兆円の内数 海外 3.3兆円の内数」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「木材活用大型建築・スマート林業 : 目標 1.0兆円 (2030年) と0.5兆円 (2018年)」（https://www8.cao.go.jp/cstp/bio/bio_sanko.pdf）
-  - 「まとまらない条約、待たない市場 世界プラスチック条約と資源循環のゆくえ 【第5話】再生材市場の現実 rPETの需給・品質・価格」（https://www.dctainc.com/blog/）
-  - 「〜3カ月で約6,600億円、1年で約2.6兆円」（https://www.dctainc.com/blog/）
-  - 「ヒートポンプの可能性と限界（〜200℃まで）、JFE倉敷の世界最大級電炉導入決定（投資3,294億円、年260万t-CO2削減）、GI基金の鉄鋼4社コンソーシアム（4,500億円、3拠点実証）について、現場感覚でお伝えしました」（https://www.dctainc.com/blog/）
-  - 「製造業のCO2排出を3つの層（電力起因・燃料起因・原料起因）に分けて整理し、水素社会推進法（2024年10月施行、官民7兆円規模）、AZECの「多様な道筋」、そしてサウジNEOM 84億ドル投資の世界最大グリーン水素プロジェクトについて、現場感覚でお伝えしました」（https://www.dctainc.com/blog/）
-  - 「日本のナフサ価格は戦争開始以来60％超の高騰を見せ、5月分の石油確保は約60％にめどがついたとされる一方、ナフサ・石化原料・LNGはそれぞれ独立した調達網を持つため」（https://www.dctainc.com/blog/）
-  - 「これまでの連載で、欧州が約7,500億円、米国が約3兆円の規模でケミカルリサイクル(以下、CR)に投資していること、そして日本のCR投資累計は5年で約2,000億円にとどまっていることをお伝えしてきました」（https://www.dctainc.com/blog/）
-  - 「▶GX（グリーントランスフォーメーション）投資：政府目標10年間150兆円規模」（https://www.dctainc.com/blog/）
-  - 「▶日本・韓国のナフサ依存石油化学メーカー：ナフサ価格60%高騰によりコスト構造が急速に悪化」（https://www.dctainc.com/blog/）
+  - 「バイオ由来プラットフォーム化学品の市場 | 市場規模 市場動向 予測 2026-2035年」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「Bio-Based Platform Chemicals Market Opportunity, Growth Drivers, Industry Trend Analysis, and Forecast 2026-2035」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「バイオ由来プラットフォーム化学品市場は、2025年に151億9,000万米ドルに達し、2026年から2035年にかけてCAGR 7.49％で成長すると予測されています」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「同市場は、2035年までに310億1,000万米ドルの市場規模を超えると見込まれています」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「化学物質群別に見ると、C3プラットフォームは2025年に64億5,000万米ドルの売上を生み出しました」（https://www.gii.co.jp/report/gmi2199202-bio-based-platform-chemicals-market-opportunity.html）
+  - 「Ｐｌａｎｅｔ Ｓａｖｅｒｓ、１６億円超の資金調達」（https://chemicaldaily.com/archives/850833）
+  - 「経産省、概算要求７兆７８５９億円 : 化学工業日報 電子版」（https://chemicaldaily.com/archives/848031）
+  - 「経産省、概算要求７兆７８５９億円」（https://chemicaldaily.com/archives/848031）
+  - 「Ｐｌａｎｅｔ Ｓａｖｅｒｓ、１６億円超の資金調達」（https://chemicaldaily.com/archives/848031）
+  - 「そのロットに原料・運転・精製・検査で合計700万円かかったと仮定すると、合格品1キログラム当たり1,000円になります」（https://iri-group.jp/knowledge/theme/energy-food/bio-based-chemicals/）
+  - 「さらに設備償却、物流、在庫、停止への備え、管理費、利益を加える必要があるため、1,000円はこの仮定における販売価格ではありません」（https://iri-group.jp/knowledge/theme/energy-food/bio-based-chemicals/）
+  - 「10トン・7トン・700万円の計算は説明用の架空例で、実企業の価格・利益や確認済みのIRI支援事例ではありません」（https://iri-group.jp/knowledge/theme/energy-food/bio-based-chemicals/）
+  - 「The RevenueBase company graph: 60 million companies and 398.9 million professional contacts resolved from primary sources, queried with RevenueBase SmartSearch, the natural-language company search available to every RevenueBase user.」（https://revenuebase.ai/companies/bio-based-chemicals-companies/japan）
+  - 「60 million companies」（https://revenuebase.ai/companies/bio-based-chemicals-companies/japan）
+  - 「398.9 million professional contacts」（https://revenuebase.ai/companies/bio-based-chemicals-companies/japan）
 - 社会（人・担い手）：
   - 「株式会社ゲシェルは、国際色豊かで多様な人材を強みに、海外イノベーションリサーチやアドバイザリー、」（https://times.gesher.co.jp/article/again-bio）
   - 「株式会社ゲシェルは、国際色豊かで多様な人材を強みに、海外イノベーションリサーチやアドバイザリー、グローバルマーケティング等のサービスを提供する企業です」（https://times.gesher.co.jp/article/again-bio）
@@ -5078,22 +5082,24 @@
   - 「連載「化学工場の『守り』を誰が担う 保全・SDS・固定資産の外注化と人手不足」 【第5話】SDSとラベルの対象が約2,900物質に 2026年4月の拡大で、中小工場は何に困っているのか」（https://www.dctainc.com/blog/）
   - 「連載「化学工場の『守り』を誰が担う 保全・SDS・固定資産の外注化と人手不足」 【第4話】保全を外に出す前に決めておきたいこと アウトソーシング・統合発注・運転受託の功罪」（https://www.dctainc.com/blog/）
 - 技術（新しい技術・実証）：
-  - 「| 海洋生分解任プラスチック新素材開発に向けた支援【経 »」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「バイオ関連製品の開発・品質評価に必要な分析・測定技術の高」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「ロボット・A 1等の活用によるバイオ研究開発・生産システム」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「| |開発対象の探索 バイオプロセス最適化・連続化による 欲あるプレイヤーを中心としたルール」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・ 微生物・細胞設計プラッ ・ 選定及び製造技術の開発 コスト低減 形成による市場開拓」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・新規バイオ素材及びバイオ由来製品の利用技術開発による」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「技術開発 | 実験室での研究成果を実 eA」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・有用微生物の開発を加速する微生物等改変プラットフォーム技術の高度化」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「を原料に物質生産できる微生物等の開発・改良」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・C 0 ぅを原料に物質生産できる微生物等による製造技術等の開発・実証」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・未利用資源の収集・原料化のための開発・実証」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・産業用微生物等の開発・育種及び微生物等改変プラットフォーム技術の高度化」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・微生物等による目的物質の製造技術の開発・実証」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・微生物等によって製造した物質の分離・精製・加工技術の開発・実証」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
-  - 「・バイオものづくり製品の社会実装のための評価手法等の開発」（https://www8.cao.go.jp/cstp/bio/bio_sijomap_mono.pdf）
+  - 「デンマーク発のバイオテクノロジースタートアップAgainは、回収したCO₂を原料に、微生物の力を使って基礎化学品に転換する技術を持つ」（https://times.gesher.co.jp/article/again-bio）
+  - 「Againは創業からわずか5年となる2026年8月、バイオマス由来の糖類から化学品を設計する米国のパイオニア企業Genomaticaを買収」（https://times.gesher.co.jp/article/again-bio）
+  - 「「AIネイティブのバイオ製造プラットフォーム」を構築し、化石燃料に依存しない化学品の開発加速を目指す」（https://times.gesher.co.jp/article/again-bio）
+  - 「Againのマネージングディレクター兼最高財務責任者（CFO）のベネディクト・マニゴールド氏は、同社のビジョンについて力を込めて語る」（https://times.gesher.co.jp/article/again-bio）
+  - 「2021年、デンマーク・コペンハーゲンで創業したAgainは、CO₂を微生物の炭素源とし、ガス発酵を通じて基礎化学品に転換する技術を持つ」（https://times.gesher.co.jp/article/again-bio）
+  - 「AgainのCEOで共同創設者のMax Kufner氏（左）と、共同創設者でCSOのTorbjørn Ølshøj Jensen氏 参照元: Again Bio / LinkedIn」（https://times.gesher.co.jp/article/again-bio）
+  - 「Againは最初の製品として、回収したCO₂を使って汎用化学品である酢酸を作り出す技術を実用化した」（https://times.gesher.co.jp/article/again-bio）
+  - 「AgainはCO₂から酢酸を作ることで、従来法より温室効果ガス排出を約70％削除して製造できるとしている」（https://times.gesher.co.jp/article/again-bio）
+  - 「2024年7月、Againはシリコンバレーに拠点を置くGV（旧Google Ventures）とベルリンのHV Capitalが共同で主導したシリーズAで4,300万ドルの資金を調達した」（https://times.gesher.co.jp/article/again-bio）
+  - 「日本のDG Daiwa Ventures（DGDV）もAgainへの出資を、2025年2月に公表」（https://times.gesher.co.jp/article/again-bio）
+  - 「だが、AgainはCO₂排出源に近接させてバイオリアクターを建設し、ガスの分離や圧縮・輸送にかかるコストを最小限にすることで、製造コストを抑えている」（https://times.gesher.co.jp/article/again-bio）
+  - 「米国テキサス州で稼働を開始したAgain初の商業プラント「TXS-1」 参照元: Benedikt Manigold / LinkedIn」（https://times.gesher.co.jp/article/again-bio）
+  - 「2026年4月にCFOとしてAgainに参画したマニゴールド氏はその直後から、産業バイオテクノロジーの世界的パイオニア企業である米国のGenomatica社（以下、Geno）の買収の準備を重ねてきた」（https://times.gesher.co.jp/article/again-bio）
+  - 「Againに参画した翌日には米国行きのフライトに乗り、8月の発表までGeno買収計画を進めました」（https://times.gesher.co.jp/article/again-bio）
+  - 「世界的な企業とパートナーシップを組み、そのニーズに応じてサステナブルな新しい代替素材を設計・開発し、そのライセンスを提供するという事業を展開してきた」（https://times.gesher.co.jp/article/again-bio）
 - 検索結果の抜粋：
+  - 「バイオ由来化学品 とは？7事例に学ぶ製造・採用の条件 — バイオ由来化学品 とは？7事例に学ぶ製造・採用の条件 iri-group.jp https://iri-group.jp > ... > エネルギー・資源・フード」（https://iri-group.jp/knowledge/theme/energy-food/bio-based-chemicals/）
+  - 「Bio-based Chemicals Market Size, Share | Global Report, 2034 — Nov 16, 2026 · The global bio-based chemicals market size is projected to grow from $120.16 billion in 2026 to $249.36 billion in 2034 at a CAGR of 9.6%」（https://www.fortunebusinessinsights.com/bio-based-chemicals-market-106586）
   - 「Bio-Based Chemicals Market Report 2026 - Research and Markets — The Bio-Based Chemicals Market, valued at USD 97.15B in 2026, is projected to reach USD 149.69B by 2030, growing at a 11.4% CAGR.」（https://www.researchandmarkets.com/reports/6231824/bio-based-chemicals-market-report）
   - 「双日が行うグリーンケミカル事業について - 日本貿易会 — 双日が行うグリーンケミカル事業について - 日本貿易会 一般社団法人日本貿易会 https://www.jftc.jp > monthly > feature > detail > entry-412」（https://www.jftc.jp/monthly/feature/detail/entry-412.html）
   - 「Top 9 Bio-based chemicals companies based in Japan — Oct 8, 2026 · The top 9 of 28 company matches for bio-based chemicals companies based in Japan, ordered by contacts tracked, with recorded descriptions, Exact search membership and verified work emails.」（https://revenuebase.ai/companies/bio-based-chemicals-companies/japan）
@@ -5107,8 +5113,6 @@
   - 「バイオ プラスチック 市場 に関する調査を実施（2025年） — バイオ プラスチック 市場 に関する調査を実施（2025年） yano.co.jp https://www.yano.co.jp > press-release > show > press_id」（https://www.yano.co.jp/press-release/show/press_id/3826?srsltid=AYCX9vJX_LcAutfkmZ1lnTCtGxsZHyZWJIX0z4beiLNu2oAXEMp778Wk）
   - 「バイオ由来化学品市場 | 市場規模 業界シェア 市場分析 成長性 2026年 — Mar 17, 2026 · バイオベース化学品市場の規模は、近年急速に拡大しています。 2025年の874億2,000万米ドルから、2026年には971億5,000万米ドルへと、CAGR11.1％で成長すると見込まれています。」（https://www.gii.co.jp/report/tbrc1987599-bio-based-chemicals-global-market-report.html）
   - 「バイオ由来化学品とは？7事例に学ぶ製造・採用の条件 — Oct 7, 2026 · バイオ由来化学品の原料と製法を分け、国内外7つの企業・共同事例の生産・採用・実証を解説。精製と用途評価、合格品の採算、マスバランスと環境評価、4つの参入方法と見送り条件を整理します。」（https://iri-group.jp/knowledge/theme/energy-food/bio-based-chemicals/）
-  - 「Japan Bio Platform Chemical Market Revenue Forecast ... — Sep 3, 2026 · The Japan Bio Platform Chemical Market encompasses the production, development, and commercialization of bio-based chemicals derived from renewable biological resources.」（https://www.linkedin.com/pulse/japan-bio-platform-chemical-market-revenue-forecast-industry-mobpf）
-  - 「令和6年度 バイオ プラスチック及び再生材 利用の促進に向け ... — 令和6年度 バイオ プラスチック及び再生材 利用の促進に向け ... 環境省 PDF https://www.env.go.jp > content」（https://www.env.go.jp/content/000322560.pdf）
 
 ## バーティカルAI（vertical AI）
 - 文脈：1 AI・半導体 ③バーティカルAI

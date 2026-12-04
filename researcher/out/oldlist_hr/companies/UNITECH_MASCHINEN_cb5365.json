@@ -1,0 +1,448 @@
+{
+ "name": "UNITECH-MASCHINEN",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T14:18:21.178854+00:00",
+ "official_url": "https://www.unitech-maschinen.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "liegen in Präzision, Effizienz und Verlässlichkeit.",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit durchdachten Prozessen, modernster Technologie und einem erfahrenen Team schaffen wir Lösungen, die im Detail überzeugen.",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "bis zum fertigen Produkt",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Von der Idee bis zum fertigen Produkt",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Analyse von Werkstück, Zeichnung & Prozess",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Passgenau für Ihre Produktion",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prozess- & Technologieauslegung",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Feste Ansprechpartner",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Prozessoptimierung & Fehlersuche",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Sicherung Ihrer Produktion",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir vereinen Mechanik, Elektrik und Softwarekompetenz zu durchdachten Gesamtsystemen – präzise, effizient und individuell auf Ihre Anforderungen abgestimmt.",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "So entstehen nachhaltige Maschinenlösungen, die Produktion einfacher, sicherer und leistungsfähiger machen, für wettbewerbsfähige Stückkosten.",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "steht für nachhaltigen Service, kurze Reaktionszeiten und praxisnahe Lösungen – damit Ihre Produktion nie stillsteht.",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   },
+   {
+    "quote": "Laser bieten wir moderne Faserlaserschneidanlagen für präzise und effiziente Blechbearbeitung.",
+    "url": "https://www.unitech-maschinen.de/",
+    "pass": 1
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "UNITECH-Maschinen (@UNITECH_M) / Posts / X UNITECH-Maschinen (@UNITECH_M) - Posts - Your partner for complete, turnkey solutions in mechanical engineering. We deliver precision, qualit... | X (formerly Twitter)",
+    "url": "https://x.com/UNITECH_M",
+    "pass": 3
+   },
+   {
+    "quote": "UNITECH-Maschinen (@UNITECH_M) / Posts / X - x.com Jun 2, 2025 · UNITECH-Maschinen (@UNITECH_M) - Posts - Your partner for complete, turnkey solutions in mechanical engineering. We deliver precision, qualit... | X (formerly Twitter)",
+    "url": "https://x.com/UNITECH_M",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "UNITECH-Maschinen GmbH - LinkedIn UNITECH ist Systemhaus für den Maschinen- und Anlagenbau. Wir entwickeln, integrieren und betreuen ganzheitliche Fertigungssysteme – von der Einzelmaschine bis zur automatisierten ...",
+    "url": "https://www.linkedin.com/company/unitech-maschinen-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "UNITECH-Maschinen GmbH | Chemnitz - Facebook Oct 28, 2026 · Heute ist die UNITECH-Maschinen GmbH ein etabliertes Unternehmen der Maschinenbaubranche. UNITECH, konstruiert, baut und vertreibt Werkzeugmaschinen für die Bereiche Fräsen und Drehen aus eigener Herstellung.",
+    "url": "https://www.facebook.com/p/UNITECH-Maschinen-GmbH-100075972822438/",
+    "pass": 3
+   },
+   {
+    "quote": "UNITECH-Maschinen GmbH | Chemnitz - Facebook Jun 30, 2026 · Die UNITECH-Maschinen GmbH ist ein etabliertes Unternehmen der Maschinenbaubranche. UNITECH konstruiert, baut und vertreibt Werkzeugmaschinen für die Bereiche Fräsen und Drehen.",
+    "url": "https://www.facebook.com/people/UNITECH-Maschinen-GmbH/100075972822438/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.unitech-maschinen.de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ute.com/jp/download",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitech-net.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitech-net.jp/en/pages/34/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ute.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitech-net.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitech-net.jp/en/pages/33/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitekjapan.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ute.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitech.uk.com/case-studies-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitechmachinery.co.uk/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://unitechwashers.com/case-studies-overview/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.unitech.uk.com/case-studies/morrisons-manufacturing-changing-rooms/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ui.com/partner-hub",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://utimaco.com/partners",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.thecompanycheck.com/company/b/unitech-machines/stmlwhqjshd0lc7iu",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/unitech-machine",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/unitech-machines",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/unitech-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/UNITECH_M",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/unitech-maschinen-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/UNITECH-Maschinen-GmbH-100075972822438/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/people/UNITECH-Maschinen-GmbH/100075972822438/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/UNITECH_M",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "UNITECH-MASCHINEN 日本 導入",
+   "results": [
+    "https://www.ute.com/jp/download",
+    "https://unitech-net.jp/en/",
+    "https://unitech-net.jp/en/pages/34/",
+    "https://www.ute.com/jp",
+    "https://www.unitekjapan.co.jp/",
+    "https://www.utj.co.jp/",
+    "https://unitechkk.co.jp/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UNITECH-MASCHINEN 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "UNITECH-MASCHINEN Japan",
+   "results": [
+    "https://unitech-net.jp/en/",
+    "https://unitech-net.jp/en/pages/33/",
+    "https://www.unitekjapan.co.jp/en/",
+    "https://www.ute.com/jp",
+    "https://www.ute.com/jp/about",
+    "https://www.unitekjapan.co.jp/",
+    "https://www.unitechjp.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UNITECH-MASCHINEN manufacturing customer case study",
+   "results": [
+    "https://www.unitech.uk.com/case-studies-overview/",
+    "https://unitechmachinery.co.uk/case-studies/",
+    "https://unitechwashers.com/case-studies-overview/",
+    "https://www.unitech.uk.com/case-studies/morrisons-manufacturing-changing-rooms/",
+    "https://www.casestudies.com/company/abeam-consulting/case-study/unitech-electronics-co-ltd-customer-case-study",
+    "https://unitechmachineries.com/case-studies/",
+    "https://www.bluestarinc.com/en-us/manufacturers/unitech/resources/casestudies"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UNITECH-MASCHINEN white label OR reseller OR partner program",
+   "results": [
+    "https://suitedash.com/reseller-program/",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.ui.com/partner-hub",
+    "https://utimaco.com/partners",
+    "https://www.text.com/blog/saas-reseller-programs/",
+    "https://www.mycompanyworks.com/reseller",
+    "https://lightburnsoftware.com/pages/affiliates_resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UNITECH-MASCHINEN founded funding employees revenue",
+   "results": [
+    "https://www.thecompanycheck.com/company/b/unitech-machines/stmlwhqjshd0lc7iu",
+    "https://www.crunchbase.com/organization/unitech-machine",
+    "https://www.crunchbase.com/organization/unitech-machines",
+    "https://prospeo.io/c/unitech-revenue",
+    "https://prospeo.io/c/unitech-engineering-revenue",
+    "https://www.cbinsights.com/company/unitech-machines/financials",
+    "https://compworth.com/company/unitech-america"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com UNITECH-MASCHINEN",
+   "results": [
+    "https://note.com/fukamidorinowaki",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/light_coot554",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/hirokimiyano",
+    "https://note.com/kouga_yun/n/n73a8360976fc",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com UNITECH-MASCHINEN",
+   "results": [
+    "https://x.com/UNITECH_M",
+    "https://x.com/unitech_group",
+    "https://x.com/unitechexports",
+    "https://x.com/Unitech_Systems",
+    "https://x.com/UnitechCorp",
+    "https://x.com/TheUnitechGroup",
+    "https://x.com/unitechltd"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com UNITECH-MASCHINEN",
+   "results": [
+    "https://www.linkedin.com/company/unitech-maschinen-gmbh",
+    "https://in.linkedin.com/company/unitech-machines-limited",
+    "https://in.linkedin.com/company/unitech-machinery-limited",
+    "https://www.linkedin.com/company/unitech-kommunalmaschinen-gmbh-co-kg/",
+    "https://de.linkedin.com/in/dr-ing-tino-freigang-237756215",
+    "https://de.linkedin.com/in/sven-kirchner-78849720b",
+    "https://pe.linkedin.com/posts/unitech-maschinen-gmbh_heute-war-für-uns-nicht-nur-der-erste-tag-activity-7038931228216975360-7MCa"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com UNITECH-MASCHINEN",
+   "results": [
+    "https://www.facebook.com/p/UNITECH-Maschinen-GmbH-100075972822438/",
+    "https://www.facebook.com/people/UNITECH-Maschinen-GmbH/100075972822438/",
+    "https://www.facebook.com/UNITECH.GmbH/",
+    "https://www.facebook.com/unitechlathe/",
+    "https://www.facebook.com/Unitech-Maschinen-100757308415274/",
+    "https://www.facebook.com/Unitech-Maschinen-GmbH-360597747406933/",
+    "https://www.facebook.com/ugmggn/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UNITECH-MASCHINEN note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.unitech-maschinen.de/",
+    "https://www.unitech-maschinen.de/impressum",
+    "https://www.theofficialboard.com/org-chart/unitech",
+    "http://unitechmachines.com/",
+    "https://www.marketscreener.com/insider/MICHAEL-GRAMER-A39JXU/",
+    "https://ca.marketscreener.com/insider/MICHAEL-GRAMER-A39JXU/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "UNITECH-MASCHINEN X 投稿",
+   "results": [
+    "https://x.com/UNITECH_M",
+    "https://x.com/UnitechMach",
+    "https://www.unitech-maschinen.de/",
+    "https://linktr.ee/unitech_maschinen",
+    "https://www.facebook.com/p/UNITECH-Maschinen-GmbH-100075972822438/",
+    "http://unitechmachines.com/",
+    "https://www.youtube.com/@unitechx8363"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

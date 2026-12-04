@@ -1,0 +1,794 @@
+{
+ "name": "PITTLER",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜返信あり",
+ "researched_at": "2026-12-04T14:10:58.880192+00:00",
+ "official_url": "http://www.pittler.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bitte wähle deine Sprache",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Pittler Maschinenprogramm",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie wissen es so gut wie wir: Eine heutige Investition in eine Produktionsanlage oder Technologie muss sich auch in einigen Jahren noch rechnen. Bei PITTLER finden Sie flexible und skalierbare Lösungen, mit denen Sie immer kürzeren Produktlebenszyklen begegnen.",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "PITTLER Maschinenprogramm",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Maschinenprogramm von PITTLER basiert auf dem Baukasten der DVS TECHNOLOGY GROUP. Durch die intelligente Kombination von Hard- und Softwarelösungen schaffen wir Produktionstechnik nach Maß.",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Ihr Ansprechpartner bei PITTLER T&S",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Sie haben Rückfragen zu unserem Maschinenprogramm oder einem individuellen Anwendungsfall?",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir bieten individuelle Lösungen entsprechend der spezifischen Anwendung unserer Kunden.",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Wir erschließen für Sie die Potenziale der Digitalisierung, um die Produktion Ihrer Werkstücke und die Bedienung Ihrer Maschinen noch einfacher und effizienter zu machen.",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "chleifen, Honen – diese zerspanenden Prozesse sind das Fundament der DVS TECHNOLOGY GROUP.",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecken Sie unsere fortschrittlichen Technologien und die Maschinen, die Präzision und Innovation ermöglichen.",
+    "url": "https://www.dvs-technology.com/pittler/",
+    "pass": 1
+   },
+   {
+    "quote": "Facilitating projects from concept to design – meet Amelinda",
+    "url": "https://machines.anca.com/e-sharp-news/august-2020/achieving-aa-class-with-gcx?lang=ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Finding solutions for problems – meet Samuel",
+    "url": "https://machines.anca.com/e-sharp-news/august-2020/achieving-aa-class-with-gcx?lang=ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Apprenticeship Program",
+    "url": "https://machines.anca.com/e-sharp-news/august-2020/achieving-aa-class-with-gcx?lang=ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "– From our standard machine, which can handle most metal cutting processes, through to special machinery and solutions tailored to your specifications.",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "in order to fully exploit this vertical range of manufacturing. This is how we combine highly specialized individual technologies into a customized and integrated production concept tailored to your application.",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Gear skiving center with highest precision",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Compact gear skiving center with highest precision",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Every workpiece has its own unique requirements. The more we know about your application, the easier it is for us to recommend the best possible production sequence – for us, every good solution starts by listening carefully.",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Do you have any questions about our machine program or workpiece portfolio?",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "· Delayed Price · Currency is EUR",
+    "url": "https://stockanalysis.com/quote/fra/HETA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "products or services. It does not take any expenses into account and is therefore different from profits.",
+    "url": "https://stockanalysis.com/quote/fra/HETA/revenue/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Manufacturing Solutions",
+    "url": "https://machines.anca.com/e-sharp-news/august-2020/achieving-aa-class-with-gcx?lang=ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. H.J. Stadtfeld Power Skiving of Cylindrical Gears on Different Machine Platforms, American Gear Manufacturers Association Fall Technical Meeting, 2013",
+    "url": "https://machines.anca.com/e-sharp-news/august-2020/achieving-aa-class-with-gcx?lang=ja-JP",
+    "pass": 3
+   },
+   {
+    "quote": "in order to fully exploit this vertical range of manufacturing. This is how we combine highly specialized individual technologies into a customized and integrated production concept tailored to your application.",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Combining expertise creates unique synergies and innovations, whether in the area of ​​rotor shafts for electric vehicles or in manufacturing solutions for key components in wind turbines.",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "1. 巻頭言 植田昌克 (一社)日本歯車工業会( JGMA)海外調査対応委員長 ････････････ 1",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本ではあまり知られていませんが、知る人ぞ知る巨大メーカーです",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "幸い、日本に",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "は代理店フェッテ・ジャパン㈱があり、木村社長、鳥居担当にご尽力を頂き、今回の視察団受け",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "に日本を訪問し、私にも会いたいと連絡してきた技術部長の Mr. Eero Mäsä に申し入れました",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本に劣らない｢おもてなし｣で我々に対して友好的に接して下",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "そして何より世界の最新歯車技術を知ることで、日本の歯車技術のボトム",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "アイシン・エィ・ダブリュ株式会社 権田 瑞穂",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "と（モジュール 3 程度）で、欧州と日本では最高使用周速度の規定が異なるものの、従来実績",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "KLINGENBERG，KAPP NILES， REISHAUERにも希望者のみではあったが，日本人スタッフによ",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本だけでなく世界の製造業に於いて IoT 関連機器市場の売り上げが伸びていくと予測されて",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "そして、日本の工作",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社日立ニコトランスミッション 櫛田 一実",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社植田鉄工所 植田代表取締役社長を団長とする日本歯車工業会 欧州歯車業界視察団",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "格規模でしたが、その他、ﾔﾏｻﾞｷﾏｻﾞｯｸ、オークマ、マキノなどの日本ﾒｰｶｰもいずれも積極的な展",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "リジナル加工の面からも相談しやすい日本ﾒｰｶｰの活躍はやはり心強く、後ほどフィンランドに移",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "動して見学した ATA 社にも日本ﾒｰｶｰの複合加工機が多数導入されており、歯車加工に対する十分",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "今回の『ＥＭＯ』では、日本の歯車加工機",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "の多さもあり、JIMTOF(日本)、IMTS(米国)、CIMT(中国)とは力の入れようの違いを感じた",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "しかし、日本のものづくりの原資は「人」であることも間違い",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "両者の良き融合が今後の日本の歯車加工業界には必要であることを強く感じ",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "時間チャージは８０～１２０ユーロ（平均９０ユーロ＝約１２０００円）と日本と比較する",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "や特許の取得を通して積極的に営業をしている様子であり今後も日本の市場に力を入れて頂く事",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "アイシン・エィ・ダブリュ株式会社 竹内 一仁",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "都：ベルリン （日本の総面積：378,000km 2、人口：12,667 万人、人口密度：335.79 人/km2）",
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Pittler machine overview: Turning & milling centers and much ... — Pittler machine overview: Turning & milling centers and much ... dvs technology group https://www.dvs-technology.com > o...",
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "pass": 3
+   },
+   {
+    "quote": "Pittler - WTO, 產品類別 — Pittler - WTO, 產品類別 WTO Tools https://ecat.wto-tools.com > Pittler",
+    "url": "https://ecat.wto-tools.com/web/wto/zh_TW/WTO/Pittler/Pittler/index.xhtml",
+    "pass": 3
+   },
+   {
+    "quote": "Nicholas Pittler - Engine & aircraft pricing, lease review and ... — Nicholas Pittler - Engine & aircraft pricing, lease review and ... LinkedIn https://www.linkedin.com > nicholas-...",
+    "url": "https://www.linkedin.com/in/nicholas-pittler-318a2ab",
+    "pass": 3
+   },
+   {
+    "quote": "PIT — Pittler Maschinenfabrik Aktiengesellschaft Share Price — PIT — Pittler Maschinenfabrik Aktiengesellschaft Share Price Stockopedia https://www.stockopedia.com > pittler...",
+    "url": "https://www.stockopedia.com/share-prices/pittler-maschinenfabrik-aktiengesellschaft-FRA:PIT/",
+    "pass": 3
+   },
+   {
+    "quote": "Financial Reports – Pittler Maschinenfabrik Aktiengesellschaft — Financial Reports – Pittler Maschinenfabrik Aktiengesellschaft Pittler Maschinenfabrik AG https://pittler-maschinenfabrik.de > fi...",
+    "url": "https://pittler-maschinenfabrik.de/en_us/investor-relations/financial-reports/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "KHD Humboldt Wedag Vermögensverwaltungs-AG (FRA:HETA) Revenue",
+    "url": "https://stockanalysis.com/quote/fra/HETA/revenue/",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue, also called sales, is the amount of money a company receives from its business activities, such as sales of",
+    "url": "https://stockanalysis.com/quote/fra/HETA/revenue/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Paige McNamara- Pittler (@PaigePittler) / X Paige McNamara- Pittler (@PaigePittler) / X X https://x.com > PaigePittler",
+    "url": "https://x.com/PaigePittler",
+    "pass": 3
+   },
+   {
+    "quote": "Bradolf Pittler (@Pitler_Brad) / Posts / X Bradolf Pittler (@Pitler_Brad) - Posts - | X (formerly Twitter)",
+    "url": "https://x.com/Pitler_Brad",
+    "pass": 3
+   },
+   {
+    "quote": "Bradolf Pittler on X: \"@TheRealSkerit @YourTeenMartyr Final ... 2 2 15 Bradolf Pittler @BradolfPittler_ Final stage of Chinese fetishism: unironic Maoism 2:30 PM · Sep 10, 2026 9Views",
+    "url": "https://x.com/BradolfPittler_/status/2098162218630258805",
+    "pass": 3
+   },
+   {
+    "quote": "Bradolf Pittler on X: \"@TheRealSkerit Nigga\" @TheRealSkerit Nigga Big buff brick layer coming back from his work in his sweaty, cement-stained work clothes. Takes off that shit to reveal white tank top and veiny, bulgy biceps... Sits down on the couch, lets out a soft grunt, groans and stretches...",
+    "url": "https://x.com/BradolfPittler_/status/2107982894715318702",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Nicholas Pittler - Engine & aircraft pricing, lease review and ... Nicholas Pittler - Engine & aircraft pricing, lease review and ... LinkedIn https://www.linkedin.com > nicholas-...",
+    "url": "https://www.linkedin.com/in/nicholas-pittler-318a2ab",
+    "pass": 3
+   },
+   {
+    "quote": "Alan Pittler - Deputy General Counsel and Associate Vice ... Alan Pittler - Deputy General Counsel and Associate Vice ... LinkedIn https://www.linkedin.com > alan-pittl...",
+    "url": "https://www.linkedin.com/in/alan-pittler-71530197",
+    "pass": 3
+   },
+   {
+    "quote": "Steve Pittler - Shorr Packaging Corp. - LinkedIn Steve Pittler - Shorr Packaging Corp. - LinkedIn LinkedIn https://www.linkedin.com > steven-pit...",
+    "url": "https://www.linkedin.com/in/steven-pittler",
+    "pass": 3
+   },
+   {
+    "quote": "Garrett Pittler - Business Development Manager at Stock ... Garrett Pittler - Business Development Manager at Stock ... LinkedIn https://www.linkedin.com > garrett-pi...",
+    "url": "https://www.linkedin.com/in/garrett-pittler-a48275a6",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Pittler, Justin Lee Gender:... - Niagara County Mugshots OG ... Apr 2, 2026 · Pittler, Justin Lee Gender: Male Height: 5 Ft. 10 In. Weight: 130 lbs Age: 20 AGG UNLIC OPER-2ND: 3/MORE OPEN SUSPENSIONS ON 3/MORE DATES Date:...",
+    "url": "https://www.facebook.com/61574183127408/posts/pittler-justin-leegender-maleheight-5-ft-10-inweight-130-lbsage-20agg-unlic-oper/122160897464806104/",
+    "pass": 3
+   },
+   {
+    "quote": "Nicole Pittler (@nicole.pittler) • Facebook, Connect with friends Nicole Pittler is on Facebook. Join Facebook to connect with Nicole Pittler and others you may know. Facebook gives people the power to share and makes...",
+    "url": "https://www.facebook.com/nicole.pittler/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.dvs-technology.com/pittler/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.dvs-technology.com/_assets/5c94d40b5d0ab9062ef002a0e07df020/Images/brand-logos/logo-pittler.svg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://machines.anca.com/e-sharp-news/august-2020/achieving-aa-class-with-gcx?lang=ja-JP",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://portal.brexa-tech.jp/node/2916",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=B8SGWPw4TcQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://dumbbell.info/agents/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smd.co.jp/dealers/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://vericut.com/ja-jp/resellers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pisco-group.com/guide/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ecat.wto-tools.com/web/wto/zh_TW/WTO/Pittler/Pittler/index.xhtml",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17893349/",
+    "status": "http_203",
+    "method": "http"
+   },
+   {
+    "url": "https://www.pillar.co.jp/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.paperlessparts.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ptc.com/en/case-studies?srsltid=AY6E9601SQKRP-fhtvyuxIXqQwdXqbv5FaTO0pe607SWC46NY5YwqIYU",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tth.com/resources/case-studies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://webinone.com/reseller-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.stockopedia.com/share-prices/pittler-maschinenfabrik-aktiengesellschaft-FRA:PIT/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://pittler-maschinenfabrik.de/en_us/investor-relations/financial-reports/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://schweizer.ag/en/investors-media",
+    "status": "http_404",
+    "method": "http"
+   },
+   {
+    "url": "https://stockanalysis.com/quote/fra/HETA/revenue/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/PaigePittler",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/nicholas-pittler-318a2ab",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/alan-pittler-71530197",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/steven-pittler",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/garrett-pittler-a48275a6",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/61574183127408/posts/pittler-justin-leegender-maleheight-5-ft-10-inweight-130-lbsage-20agg-unlic-oper/122160897464806104/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/nicole.pittler/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Pitler_Brad",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BradolfPittler_/status/2098162218630258805",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/BradolfPittler_/status/2107982894715318702",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PITTLER 日本 導入",
+   "results": [
+    "https://machines.anca.com/E-Sharp-News/August-2020/Achieving-AA-class-with-GCX?lang=ja-JP",
+    "https://www.jgma.org/wp-content/uploads/2017/12/2017JGMA%E6%AC%A7%E5%B7%9E%E8%A6%96%E5%AF%9F%E5%A0%B1%E5%91%8A%E6%9B%B8.pdf",
+    "https://portal.brexa-tech.jp/node/2916",
+    "https://www.youtube.com/watch?v=B8SGWPw4TcQ",
+    "https://www.pemnet.com/jp/industrial-machines/",
+    "https://itacajapan.jp/",
+    "https://www.buehler.com/jp/",
+    "https://www.kgk-j.co.jp/solution/solution-import/solution-imp-factory/",
+    "https://www.hikari-gr.co.jp/products/foreign.html",
+    "https://www.dvs-technology.com/en/pittler"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PITTLER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://dumbbell.info/agents/",
+    "https://smd.co.jp/dealers/",
+    "https://vericut.com/ja-jp/resellers",
+    "https://www.pisco-group.com/guide/index.html",
+    "https://www.irie-shokai.co.jp/maker/",
+    "https://psp-corp.co.jp/company/history/",
+    "https://and-pro.jp/company-info-36782/",
+    "https://www.kistler.idxp.jp/about/",
+    "https://www.kgke.co.jp/business_after01",
+    "https://www.caterpillar.com/ja/company/caterpillar-in-japan/about-caterpillar-japan.html"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "PITTLER Japan",
+   "results": [
+    "https://www.dvs-technology.com/en/pittler/pittler-machinery/overview",
+    "https://ecat.wto-tools.com/web/wto/zh_TW/WTO/Pittler/Pittler/index.xhtml",
+    "https://pubmed.ncbi.nlm.nih.gov/17893349/",
+    "https://www.pillar.co.jp/en/",
+    "https://www.linkedin.com/in/nicholas-pittler-318a2ab",
+    "https://www.resale.info/pittler/used-pittler/",
+    "https://www.researchgate.net/profile/Steven-Pittler",
+    "https://pittler-maschinenfabrik.de/en_us/",
+    "https://pittler-maschinenfabrik.de/",
+    "https://www.dvs-technology.com/en/pittler/pittler-ts-gmbh/overview"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "PITTLER manufacturing customer case study",
+   "results": [
+    "https://www.paperlessparts.com/case-studies/",
+    "https://www.ptc.com/en/case-studies?srsltid=AY6E9601SQKRP-fhtvyuxIXqQwdXqbv5FaTO0pe607SWC46NY5YwqIYU",
+    "https://manufacturingleadershipcouncil.com/case-study-transforming-through-manufacturing-4-0/",
+    "https://www.tth.com/resources/case-studies",
+    "https://prototypingsolutions.com/case-studies/",
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://go.perceptyx.com/customer-stories",
+    "https://www.rittal.com/us-en_US/Solutions/Case-studies",
+    "https://thevirtualfoundry.com/manufacturing-using-3d-printing/",
+    "https://www.dvs-technology.com/en/pittler"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PITTLER white label OR reseller OR partner program",
+   "results": [
+    "https://viirtue.com/why-viirtues-white-label-reseller-program-stands-above-the-rest/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://webinone.com/reseller-program",
+    "https://suitedash.com/reseller-program/",
+    "https://help.salesplay.com/help/introducing-the-salesplay-partner-white-label-program/",
+    "https://www.preferredpatron.com/reseller-loyalty-programs",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://bidscube.com/blog/how-to-choose-white-label-reseller-program/",
+    "https://www.10comwebdevelopment.com/whitelabel-reseller-program",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "PITTLER founded funding employees revenue",
+   "results": [
+    "https://www.stockopedia.com/share-prices/pittler-maschinenfabrik-aktiengesellschaft-FRA:PIT/",
+    "https://pittler-maschinenfabrik.de/en_us/investor-relations/financial-reports/",
+    "https://schweizer.ag/en/investors-media",
+    "https://stockanalysis.com/quote/fra/HETA/revenue/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8803250/",
+    "https://www.deutz.com/fileadmin/contents/global/investoren/financial_reports/2024/2024_EN/20250320_DEUTZ_Annual_Report_2024_en_sec.pdf",
+    "https://www.dhs.gov/sites/default/files/publications/fema_foia_log_2019_2020_07_22.pdf",
+    "https://www.ams.usda.gov/sites/default/files/media/FY2024_AMSFOIALog.pdf",
+    "https://www.gbmc.org/sites/default/files/give/annual-reports/Foundation-Annual-Report-25.pdf"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:note.com PITTLER",
+   "results": [
+    "https://note.com/saketokarada/n/n515b86e1f317",
+    "https://note.com/kind_auklet292/n/n4ee866146ce0",
+    "https://note.com/roboken_ceo/n/n84ed1aa62b0c",
+    "https://note.com/saketokarada/n/nc860760cb640",
+    "https://note.com/huge_iris1665/n/n9b09331366a1",
+    "https://note.com/misasyu5/n/na151b7823474",
+    "https://note.com/rcp262626/n/n52310c030d0f",
+    "https://note.com/glad_briony3465/n/nd4dec3f682f7",
+    "https://note.com/fine_ixora8982/n/nea5bbffa39d6",
+    "https://note.com/djungariansuplex/n/n02138269ec4b"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com PITTLER",
+   "results": [
+    "https://x.com/PaigePittler",
+    "https://x.com/EdzardErnst/status/2127822925461967168",
+    "https://x.com/gloucesterrugby/status/2070114796968816963",
+    "https://x.com/YujiY0402/status/1952837013851328576",
+    "https://x.com/MikePitt_Jr",
+    "https://x.com/cultofthelamb/status/1562866625493475328",
+    "https://x.com/silenthill_jp/status/2034540377680531703",
+    "https://x.com/CallofDuty/status/1692234638977106063",
+    "https://x.com/PittGuru",
+    "https://x.com/BradolfPittler_/status/2122465193985016167"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:linkedin.com PITTLER",
+   "results": [
+    "https://www.linkedin.com/in/nicholas-pittler-318a2ab",
+    "https://www.linkedin.com/in/alan-pittler-71530197",
+    "https://www.linkedin.com/in/steven-pittler",
+    "https://www.linkedin.com/in/garrett-pittler-a48275a6",
+    "https://www.linkedin.com/in/heather-pittler-0887a160",
+    "https://www.linkedin.com/in/steven-pittler-117092284",
+    "https://www.linkedin.com/in/devin-mcnamara-pittler-525519220",
+    "https://www.linkedin.com/in/paigemcnamarapittler",
+    "https://www.linkedin.com/in/steven-j-pittler-37658029",
+    "https://www.linkedin.com/pub/dir/+/Pittler"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com PITTLER",
+   "results": [
+    "https://www.facebook.com/61574183127408/posts/pittler-justin-leegender-maleheight-5-ft-10-inweight-130-lbsage-20agg-unlic-oper/122160897464806104/",
+    "https://www.facebook.com/nicole.pittler/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/groups/681346679472012/",
+    "https://www.facebook.com/janel.pittler/",
+    "https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=945363045487295"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PITTLER note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://note.com/sadaaki",
+    "https://note.com/k4medley"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PITTLER X 投稿",
+   "results": [
+    "https://x.com/Pitler_Brad",
+    "https://www.dvs-technology.com/en/pittler",
+    "https://x.com/BradolfPittler_/status/2098162218630258805",
+    "https://x.com/BradolfPittler_/status/2107982894715318702",
+    "https://x.com/BradolfPittler_/status/2115298025807757319",
+    "https://x.com/BradolfPittler_/status/2105462052160684484",
+    "https://x.com/BradolfPittler_/status/2106286523721396461"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部34頁・検索12回）"
+ }
+}

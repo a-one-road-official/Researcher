@@ -1,0 +1,789 @@
+{
+ "name": "MAG IAS",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T14:07:10.347481+00:00",
+ "official_url": "http://www.ffg-ea.com",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "検索結果の抜粋": [
+   {
+    "quote": "德國 MAG IAS GmbH 的發展歷程與轉型戰略 ... - YouTube — 德國 MAG IAS GmbH 的發展歷程與轉型戰略 ... - YouTube YouTube https://www.youtube.com > watch",
+    "url": "https://www.youtube.com/watch?v=wbV4UCeCaP0",
+    "pass": 3
+   },
+   {
+    "quote": "MAG Ias LLC - Company Profile and News - Bloomberg Markets — MAG Ias LLC - Company Profile and News - Bloomberg Markets Bloomberg.com https://www.bloomberg.com > profile",
+    "url": "https://www.bloomberg.com/profile/company/0214604D:US",
+    "pass": 3
+   },
+   {
+    "quote": "MAG IAS - Siemens — MAG IAS - Siemens Siemens https://www.siemens.com > Home > Ecosystem",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG IAS , LLC - OEM Off-Highway — MAG IAS , LLC - OEM Off-Highway OEM Off-Highway https://www.oemoffhighway.com > m...",
+    "url": "https://www.oemoffhighway.com/engineering-manufacturing/manufacturing/manufacturing-services/company/10183115/mag-ias-llc",
+    "pass": 3
+   },
+   {
+    "quote": "MAG IAS Supplier Portal — MAG IAS Supplier Portal Gross Drehteile https://supplierportal.mag-ias.com",
+    "url": "https://supplierportal.mag-ias.com/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG IAS , LLC Information - RocketReach — MAG IAS , LLC Information - RocketReach RocketReach https://rocketreach.co > mag-ias-llc-pr...",
+    "url": "https://rocketreach.co/mag-ias-llc-profile_b5c41d25f42e0d87",
+    "pass": 3
+   }
+  ],
+  "採用・広告の製品": [
+   {
+    "quote": "Formed by Mo in 2003, MAG is a leading machine tool and systems company offering a comprehensive line of equipment and technologies.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG is a privately held, leading machine tool and systems company serving the durable-goods industry worldwide with complete manufacturing solutions.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG offers a comprehensive line of equipment and technologies including composite machining, CNC machining, process development, automated assembly, turning, milling, automotive powertrain production, maintenance, automation and software, and core components.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "Key industrial markets served by these technologies include aerospace, automotive and truck, heavy equipment, oil and gas, rail, solar energy, wind turbine production and general machining.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "With revenues reaching $1.75 billion, and approximately 4,000 employees globally in extensive international markets, MAG is one of the world’s largest and technologically advanced machine builders.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG’s flagship brands have been leading suppliers of innovative production machinery for nearly 125 years.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG Aerospace offers a comprehensive line of equipment and technologies for Aerospace manufacturers around the world.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "This includes a complete portfolio of equipment and systems for producing lightweight aircraft components. For producing Carbon Fiber Reinforced Polymers (CFRP), the line-up includes Tape Layer and Fiber Placement Systems.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "These highly sophisticated systems are installed globally to produce the skins and structural components for today’s efficient commercial and military aircraft. For metal processing of Titanium, Inconel, and Aluminum, MAG Aerospace metal cutting systems process large skins, structural frame components, and engine components with precision using the latest in automation and processing technology.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG Automotive provides a comprehensive line of equipment and machining technologies for Automotive manufacturers around the world.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "This includes a complete portfolio of equipment and systems for producing heavy-duty engine blocks, machining brake rotors, spindles and offering complete machining automation systems to improve assembly line workflow.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "Mo now spends his time and resources looking into the future. He has started M-SKO, an entrepreneurial business development firm, to explore and create advanced new forward-thinking companies that are solving modern problems and meeting consumer needs.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "©2015 - 2026 Prof. Moshe I. Meidar",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "We Value Your Privacy",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "off the shelf product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "printed circuit board",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "minimal marketable product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "minimum viable product",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "process ind and drives",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "pumps fans and compressors",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "safe release training engineer",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "With MAG's digital machine model, you can create, validate, and optimize NC programs on the digital twin of your machine – offline on the PC in production planning.",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "MAG is a privately held, leading machine tool and systems company serving the durable-goods industry worldwide with complete manufacturing solutions.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG offers a comprehensive line of equipment and technologies including composite machining, CNC machining, process development, automated assembly, turning, milling, automotive powertrain production, maintenance, automation and software, and core components.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "Key industrial markets served by these technologies include aerospace, automotive and truck, heavy equipment, oil and gas, rail, solar energy, wind turbine production and general machining.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "Aerospace machining in addition to special composite machining for all new, lightweight composite airplanes.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "Heavy machining for powertrain automotive industry.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "Special machining for powertrain automotive industry",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG Aerospace offers a comprehensive line of equipment and technologies for Aerospace manufacturers around the world.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "These highly sophisticated systems are installed globally to produce the skins and structural components for today’s efficient commercial and military aircraft. For metal processing of Titanium, Inconel, and Aluminum, MAG Aerospace metal cutting systems process large skins, structural frame components, and engine components with precision using the latest in automation and processing technology.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG Automotive provides a comprehensive line of equipment and machining technologies for Automotive manufacturers around the world.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "aerospace and defense",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "plant design engineering",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "pumped hydro plant icon",
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As Owner, Chairman and CEO of MAG IAS, LLC., Mo made some very important acquisitions to his holdings company.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "With revenues reaching $1.75 billion, and approximately 4,000 employees globally in extensive international markets, MAG is one of the world’s largest and technologically advanced machine builders.",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   },
+   {
+    "quote": "Notable Acquisitions under Mo I. Meidar",
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "【Dead cells】剣付きトンファービルドメモ｜ MagiAs - note 【Dead cells】剣付きトンファービルドメモ｜ MagiAs - note note https://note.com > ゲーム > アクションゲーム",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "箱庭タウンズ始めてみた&思うこと｜ MagiAs - note 箱庭タウンズ始めてみた&思うこと｜ MagiAs - note note https://note.com > ゲーム > スマホゲーム",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "【Dead cells】剣付きトンファービルドメモ｜MagiAs",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "【Dead cells】剣付きトンファービルドメモ",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "灯台三人衆の一人、クレイオを一番最後に倒すとドロップする武器。クリティカルの威力はとても高く、また1段目を除き踏み込みがないこと以外にはモーションに癖がなく、そこは扱いやすい",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "横に長い弧を描く様な動きで前方に超スピードで飛びかかる",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "この攻撃がこの武器最大の欠点であり最大の強みでもある。",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "この癖の強い1段目を敵かドアか何かしらに当てないと以降の攻撃がクリティカル化しない。",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "さらに、移動距離を多少前後させることはできるものの、一番短くなる入入力でも",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "その上、何も考えずに振ると罠に突っ込んだり相手の反撃を簡単にもらう",
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "pass": 3
+   },
+   {
+    "quote": "箱庭タウンズ始めてみた&思うこと｜MagiAs",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   },
+   {
+    "quote": "少し前のゲーム発展国++の無料化でカイロソフトに触れて、あっちは割とサクッと終わったから、一応ソシャゲのこれをインストールしてみた。",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   },
+   {
+    "quote": "1週間くらいやってみたけど、結論から言うと楽しい",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   },
+   {
+    "quote": "ソシャゲ自体ロスワとかは一応入れてるけどあぁいうキャラに甘んじた課金ゲーがとにかくハマれなくてまともに面白いと思ったソシャゲなんてマーベルスナップくらい(あっちも最近触ってないけど)",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   },
+   {
+    "quote": "しかしこのゲームは凄くて、みんながお店を利用して",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   },
+   {
+    "quote": "、の繰り返しなのに発展していって住人にも愛着が湧いていってでとにかくサイクルとその周りが楽しいわ楽しいわ",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   },
+   {
+    "quote": "あとこれ系なのに建設時間がそこまで長くないのもかなり良き 今まで建てた建物で一番長いのでも「競技場」のうろ覚えだけど、建設時間7時間30分。寝る前に建設開始して、起きたら完成してるのもいい。そこまで大きくない「産業A」系の施設は長くて30分くらいなのもストレスがない",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   },
+   {
+    "quote": "まぁ基本的には滅茶苦茶面白いし楽しませてもらってるんだけど、不満点もないわけじゃない。",
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Bei MAG IAS in Eislingen sollen nach internen Planungen ... - X Bei MAG IAS in Eislingen sollen nach internen Planungen ... - X X https://x.com > @E_Boeminghaus",
+    "url": "https://x.com/E_Boeminghaus/status/2074373533384282410",
+    "pass": 3
+   },
+   {
+    "quote": "Kazuma on X: \"Aine, Hybrid x Heart Magias Academy Ataraxia ... Kazuma on X: \"Aine, Hybrid x Heart Magias Academy Ataraxia ... X https://x.com > @KazumaDesu23",
+    "url": "https://x.com/KazumaDesu23/status/1723984620780151151",
+    "pass": 3
+   },
+   {
+    "quote": "Yu Arisato on X: \"Anime: Hybrid x Heart Magias Academy ... Yu Arisato on X: \"Anime: Hybrid x Heart Magias Academy ... X https://x.com > @arisato_yu",
+    "url": "https://x.com/arisato_yu/status/1682250333525889024",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Craig Pilarski - Manufacturing Manager at MAG - IAS Sterling ... Craig Pilarski - Manufacturing Manager at MAG - IAS Sterling ... LinkedIn https://www.linkedin.com > ...",
+    "url": "https://www.linkedin.com/in/craig-pilarski-056459b",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Der Maschinenbaukonzern MAG IAS baut kräftig Stellen ab ... Der Maschinenbaukonzern MAG IAS baut kräftig Stellen ab ... Facebook https://www.facebook.com > schwaebischestagblatt > posts",
+    "url": "https://www.facebook.com/schwaebischestagblatt/posts/der-maschinenbaukonzern-mag-ias-baut-kr%C3%A4ftig-stellen-ab-und-will-sein-werk-in-ro/1664964362305293/",
+    "pass": 3
+   },
+   {
+    "quote": "MAG IAS stellt die Fertigung in Rottenburg zum 31. März 2027 ... MAG IAS stellt die Fertigung in Rottenburg zum 31. März 2027 ... Facebook https://www.facebook.com > schwaebischestagblatt > posts",
+    "url": "https://www.facebook.com/schwaebischestagblatt/posts/mag-ias-stellt-die-fertigung-in-rottenburg-zum-31-m%C3%A4rz-2027-ein-die-gmbh-begr%C3%BCnd/1692798862855176/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "http://www.ffg-ea.com/",
+    "status": "ok",
+    "method": "browser"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ffg-ea.com/en/brand/mag/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://service.mag-ias.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://service.mag-ias.com/service/training/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=K0pIIn6jHws",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://ffg-ea.com/en/brand/mag/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://service.mag-ias.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/magautomotivellc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.oemoffhighway.com/engineering-manufacturing/manufacturing/manufacturing-services/company/10183115/mag-ias-llc",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ffg-ea.com/en/brand/mag/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://service.mag-ias.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961XptqdOPp77wB1LYOO3IjzhdzyBQ3xrk08_2XPkUzJSq7_GaFT",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://supplierportal.mag-ias.com/login.aspx?ReturnUrl=%2f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/mag-ias-llc-profile_b5c41d25f42e0d87",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/magautomotivellc",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.m-sko.com/company/mag-ias/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://palle.substack.com/p/amazon-from-15m-employees-to-100k",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/seirensen0815/n/na12b5119d44c",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/E_Boeminghaus/status/2074373533384282410",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/KazumaDesu23/status/1723984620780151151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/arisato_yu/status/1682250333525889024",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/craig-pilarski-056459b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schwaebischestagblatt/posts/der-maschinenbaukonzern-mag-ias-baut-kr%C3%A4ftig-stellen-ab-und-will-sein-werk-in-ro/1664964362305293/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schwaebischestagblatt/posts/mag-ias-stellt-die-fertigung-in-rottenburg-zum-31-m%C3%A4rz-2027-ein-die-gmbh-begr%C3%BCnd/1692798862855176/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "MAG IAS 日本 導入",
+   "results": [
+    "https://ffg-ea.com/en/brand/mag/",
+    "https://service.mag-ias.com/",
+    "https://service.mag-ias.com/service/training/",
+    "https://www.youtube.com/watch?v=K0pIIn6jHws",
+    "https://www.youtube.com/watch?v=wbV4UCeCaP0",
+    "https://www.vatgroup.com/ja/investor-relations/corporate-governance",
+    "https://www.jetro.go.jp/biz/areareports/2020/e3161550d29d8d4e.html",
+    "https://service.mag-ias.com/about/",
+    "https://www.youtube.com/watch?v=mHs3ykPiKjQ",
+    "https://www.siemens.com/ja-jp/ecosystem/mag-ias/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "MAG IAS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ffg-ea.com/en/brand/mag/",
+    "https://service.mag-ias.com/",
+    "https://www.linkedin.com/company/magautomotivellc",
+    "https://www.m-sko.com/company/mag-ias/",
+    "https://www.bloomberg.com/profile/company/0214604D:US",
+    "https://rocketreach.co/mag-ias-llc-profile_b5c41d25f42e0d87",
+    "https://www.machinetools.com/ja/companies/677-mag-ias-gmbh",
+    "https://service.mag-ias.com/contact/locations-us/",
+    "https://ffg-ea.com/en/products-technologies/machining-centers-and-cnc-systems/factory-automation/",
+    "https://ja.wikipedia.org/wiki/日本サムスン"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MAG IAS Japan",
+   "results": [
+    "https://www.siemens.com/ja-jp/ecosystem/mag-ias/",
+    "https://www.oemoffhighway.com/engineering-manufacturing/manufacturing/manufacturing-services/company/10183115/mag-ias-llc",
+    "https://ffg-ea.com/en/brand/mag/",
+    "https://service.mag-ias.com/",
+    "https://www.linkedin.com/company/magautomotivellc",
+    "https://www.m-sko.com/mag-ias/",
+    "https://www.wibu.com/jp/research-and-development/partners/detail/mag-ias.html",
+    "https://www.machinetools.com/en/companies/947-mag-ias-llc",
+    "https://www.bloomberg.com/profile/company/0214604D:US",
+    "https://de.wikipedia.org/wiki/MAG_IAS"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "MAG IAS manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E961XptqdOPp77wB1LYOO3IjzhdzyBQ3xrk08_2XPkUzJSq7_GaFT",
+    "https://appliedmfg.com/case-studies/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://www.oracle.com/industrial-manufacturing/industrial-manufacturing-case-studies/",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://www.madcapsoftware.com/case-studies/",
+    "https://dac.digital/machine-learning-use-cases-in-manufacturing/",
+    "https://eightgen.ai/case-studies/case-study-4",
+    "https://goamplifi.com/knowledge-base/case-study-6-case-studies-of-data-management-success-in-manufacturing",
+    "https://www.casestudies.com/company/visual-components/case-study/mag-customer-case-study"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "MAG IAS white label OR reseller OR partner program",
+   "results": [
+    "https://www.youtube.com/watch?v=x1u4hsp2EVQ",
+    "https://supplierportal.mag-ias.com/",
+    "https://trillet.ai/blogs/best-white-label-reseller-programs-2026",
+    "https://suitedash.com/best-white-label-saas-reseller-programs/",
+    "https://www.agentz.ai/partners",
+    "https://www.lmsportals.com/post/white-label-saas-reseller-programs",
+    "https://wolfbot.ai/partners",
+    "https://webinone.com/reseller-program",
+    "https://content.platfio.com/blog/software-reseller-programs-worth-joining-2026",
+    "https://partner.vw.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "MAG IAS founded funding employees revenue",
+   "results": [
+    "https://rocketreach.co/mag-ias-llc-profile_b5c41d25f42e0d87",
+    "https://www.linkedin.com/company/magautomotivellc",
+    "https://www.m-sko.com/company/mag-ias/",
+    "https://palle.substack.com/p/amazon-from-15m-employees-to-100k",
+    "https://businessviewmagazine.com/mag-automotive/",
+    "https://stockanalysis.com/stocks/ias/revenue/",
+    "https://www.facebook.com/BfloBusinessFirst/posts/manufacturer-hits-67-employees-after-77m-investment-see-the-full-article-below/1651334526992116/",
+    "https://www.oemoffhighway.com/engineering-manufacturing/manufacturing/manufacturing-services/company/10183115/mag-ias-llc",
+    "https://www.zoominfo.com/c/mag-usa-inc/405229115",
+    "https://compworth.com/company/mag-ias"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com MAG IAS",
+   "results": [
+    "https://note.com/seirensen0815/n/n6a3db61b6f99?hl=en",
+    "https://note.com/seirensen0815/n/n4b8d139dd776",
+    "https://note.com/seirensen0815/n/na12b5119d44c",
+    "https://note.com/suzukipannacotta/n/n44b47831de01?hl=en",
+    "https://note.com/msdf_issa/n/n56c0f2b24b4c",
+    "https://note.com/test_aaa114514/n/nf27ca9ad5913?hl=en",
+    "https://note.com/tag/deadcells?mode=new",
+    "https://note.com/mame96/n/n79bd6eaef5d2?hl=en",
+    "https://note.com/yamatoneko101/n/nb94a6218c6a9?hl=en",
+    "https://note.com/contrapvnctvs/n/nbe950d02aa6f?hl=en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:x.com MAG IAS",
+   "results": [
+    "https://x.com/E_Boeminghaus/status/2074373533384282410",
+    "https://x.com/KazumaDesu23/status/1723984620780151151",
+    "https://x.com/waifusanctuary/status/1505204170030264321",
+    "https://x.com/arisato_yu/status/1682250333525889024",
+    "https://x.com/arisato_yu/status/1663299999482912771",
+    "https://x.com/WaifuCollages/status/1768729767929376938",
+    "https://x.com/crunchyroll_es/status/760831820669804544",
+    "https://x.com/UFOseiren0815",
+    "https://x.com/ProtectWaifus/status/1127007170103533568",
+    "https://x.com/alphahellcat/status/2055996723680706962"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "site:linkedin.com MAG IAS",
+   "results": [
+    "https://www.linkedin.com/company/magautomotivellc",
+    "https://www.linkedin.com/in/paul-chen-38333151",
+    "https://www.linkedin.com/in/craig-pilarski-056459b",
+    "https://www.linkedin.com/posts/magautomotivellc_ffg-mag-sms-activity-7169355856931672064-8uKW",
+    "https://www.linkedin.com/in/randy-mitchell-6766034a",
+    "https://www.linkedin.com/in/manfred-morhard-024a6945",
+    "https://www.linkedin.com/in/erik-carrier-18669012",
+    "https://www.linkedin.com/in/douma-jeffrey-77b353136",
+    "https://www.linkedin.com/in/peter-mosher-340101120",
+    "https://www.linkedin.com/company/mag-india-industrial-automation-systems-pvt-ltd"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:facebook.com MAG IAS",
+   "results": [
+    "https://www.facebook.com/MAGMachines/",
+    "https://www.facebook.com/ConsulateGeneralofIndiaMunichGermany/posts/consul-general-shatrughna-sinha-met-dr-sebastian-sch%C3%B6ning-ceo-board-member-fair-/1226644772820859/",
+    "https://www.facebook.com/schwaebischestagblatt/posts/der-maschinenbaukonzern-mag-ias-baut-kr%C3%A4ftig-stellen-ab-und-will-sein-werk-in-ro/1664964362305293/",
+    "https://www.facebook.com/schwaebischestagblatt/posts/mag-ias-stellt-die-fertigung-in-rottenburg-zum-31-m%C3%A4rz-2027-ein-die-gmbh-begr%C3%BCnd/1692798862855176/",
+    "https://www.facebook.com/MAGMachines/posts/shipping-day-off-to-texas-ultimate-power-in-technology-sa-de-cv-is-a-valuable-pa/1461294055784650/",
+    "https://www.facebook.com/Dein.Rottenburg/posts/aus-f%C3%BCr-mag-ias-in-deinrottenburg-wie-das-schw%C3%A4bische-tagblatt-berichtet-wird-da/1554765880030350/",
+    "https://www.facebook.com/groups/339473293958931/",
+    "https://www.facebook.com/MAGaerospace/",
+    "https://www.facebook.com/MAGAutomotiveLLC/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "MAG IAS note 社長",
+   "results": [
+    "https://www.oemoffhighway.com/engineering-manufacturing/manufacturing/manufacturing-services/company/10183115/mag-ias-llc",
+    "https://service.mag-ias.com/",
+    "https://ffg-ea.com/en/brand/mag/",
+    "https://law.justia.com/cases/federal/appellate-courts/ca6/16-1550/16-1550-2017-04-21.html",
+    "https://www.linkedin.com/company/magautomotivellc",
+    "https://www.m-sko.com/mag-ias/",
+    "https://www.bloomberg.com/profile/company/0214604D:US",
+    "https://rocketreach.co/mag-ias-llc-profile_b5c41d25f42e0d87",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.com/ai_shacho/all"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "MAG IAS X 投稿",
+   "results": [
+    "https://r34.app/ja/posts/rule34.paheal.net/Hybrid_x_Heart_Magias_Academy_Ataraxia",
+    "https://moescape.ai/ja/models/03add016-8118-4d7f-9b11-df5071835467",
+    "https://www.reddit.com/r/anime/comments/a7rzwn/any_anime_like_hxh/?tl=ja",
+    "https://renote.net/articles/10465/page/5",
+    "https://godillots-sacados.fr/2026/12/01/health/baka-tecnolog%C3%ADa",
+    "https://gnn.gamer.com.tw/detail.php?sn=134310",
+    "https://twipla.jp/events/742861",
+    "https://www.jgvogel.cn/c/2021-03-26/1102845.shtml",
+    "https://x.com/ias_mag",
+    "https://service.mag-ias.com/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部32頁・検索12回）"
+ }
+}

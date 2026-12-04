@@ -1,0 +1,574 @@
+{
+ "name": "PAMA S.p.A.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T14:40:47.234860+00:00",
+ "official_url": "https://pamaspa.it/",
+ "identified_by": "search:ddgs:google:PAMA S.p.A.",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Attualmente l'obiettivo di PAMA è proseguire l'attività iniziata negli anni della ricostruzione, cogliendo le migliori opportunità offerte dal mercato al fine di massimizzare la redditività del portafoglio immobiliare e correlativamente effettuare operazioni di sviluppo immobiliare.",
+    "url": "https://pamaspa.it/",
+    "pass": 1
+   },
+   {
+    "quote": "A tali attività PAMA fornisce a società partecipate ed a terzi servizi specialistici di Asset & Property Management oltre a servizi di Agency e con partners di provata esperienza è in grado di coprire l'intero ciclo di investimento immobiliare: dalla ricerca, alla valutazione tecnica e commerciale, all'acquisto, alla valorizzazione urbanistica, alla costruzione/ristrutturazione, alla vendita.",
+    "url": "https://pamaspa.it/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "PAMA S.p.A. | ニデック株式会社 - NIDEC CORPORATION",
+    "url": "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産がPAMA社買収で工作機械事業強化へ - M&A HACK",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産のPAMA社買収がもたらす業界変革",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産株式会社（以下、日本電産）は、イタリアの工作機械メーカーであるPAMA S.p.A.（以下、PAMA社）を買収する方針を固めました",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産は、近年の積極的な企業買収戦略を通じて、工作機械やモータ事業の強化を進めています",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "PAMA社の買収により、日本電産は、欧州を中心としたグローバル市場でのシェア拡大を目指しています",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産は、世界的なモーターメーカーとして知られていますが、近年では工作機械分野への進出を加速しています",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産は、これらの市場動向を見据え、M&Aを通じて技術力と市場シェアを一気に高める戦略を取っています",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産は、これらの最新技術を取り込むことで、競争優位性を確保しようとしています",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産がPAMA社を買収することで得られるシナジー効果は多岐にわたります",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、日本電産は、製品ラインナップを強化し、アジア市場と欧米市場での売上を大幅に拡大することが期待されています",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産とPAMA社の技術を組み合わせることで、新たな製品やコンポーネントの開発が可能となります",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "これにより、日本電産は、製品の競争力をさらに高めることができます",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産は、PAMA社の生産拠点を活用することで、欧州、米国、アジアにおける生産の最適化を図ります",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産のPAMA社買収は、M&Aを通じた競争力強化の一例として、業界全体に影響を与える可能性があります",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産のような企業の積極的なM&A戦略は、今後も続くと予想されます",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "このような市場環境の中で、日本電産は、技術革新と市場拡大を両立させることで、さらなる成長を目指しています",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産株式会社（以下、「当社」）は、2022 年 11 月 30 日付「イタリア 工作機械メーカーPAMA 社及び同",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社のグループ会社である日本電産マシンツールとニデックオーケーケーの主要製品は、歯車機械、大形機およびマシ",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "また、両社とも日本国内市場を中心とした販売をしており、欧米市場及び今後の成長が期待される中",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産マシンツール、ニデックオーケーケー及びPAMA 三社合算の年間売上規模は、約８７０億円です",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "当社は今後とも機械の機械、マザーマシンである工作機械の業界に積極投資を続け、日本の機械業界の発展に寄",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "本件による当期連結業績への影響は軽微ですが、業績に与える影響が生じた場合には、詳細が確定次第、東京証",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "買収した PAMA 社は当社の完全子会社となりましたので、その概要と今後の当社の戦略についてお知らせいたします",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "1. 新子会社概要",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "PAMA S.p.A. | ニデック株式会社 - NIDEC CORPORATION — PAMA は、90 年以上にわたって工作機械市場で事業を展開しているイタリアの企業です。大型・中型の工作機械を製造しており、高い剛性と高精度が求められるあらゆる業界で高く評価されています。 PAMAは、製品の伝統と ...",
+    "url": "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "pass": 3
+   },
+   {
+    "quote": "日本電産がPAMA社買収で工作機械事業強化へ - M&A HACK — Apr 25, 2025 · 導入: 日本電産の戦略的M&Aが示す未来 日本電産株式会社（以下、日本電産）は、イタリアの工作機械メーカーであるPAMA S.p.A.（以下、PAMA社）を買収する方針を固めました。この動きは、業界全体に大きな影響を及ぼす可能性があります。日本電産は、近年の積極的な企業買収戦略を通じて、工作 ...",
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "pass": 3
+   },
+   {
+    "quote": "イタリア 工作機械メーカーPAMA 社及び同関連会社の 株式取得完了のお... — 日本電産株式会社(以下、「当社」)は、2022 年 11 月 30 日付「イタリア 工作機械メーカーPAMA 社及び同 関連会社の株式取得に関する譲渡契約締結のお知らせ」でお知らせした内容に基づき、PAMA S.p.A.社(以下、 「PAMA 社」)の全株式の取得を 2023 年 2 月 1 日に ...",
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "PAMA S.p.A. | ニデック株式会社 - NIDEC CORPORATION — PAMA は、90 年以上にわたって工作機械市場で事業を展開しているイタリアの企業です。大型・中型の工作機械を製造しており、高い剛性と高精度が求められるあらゆる業界で高く評価されています。 PAMAは、製品の伝統と優れた技術力により、世界的なリーダーとしての地位を確立しました ...",
+    "url": "https://pre.nidec.com/jp/corporate/network/group/pama/",
+    "pass": 3
+   },
+   {
+    "quote": "PAMA S.p.A. | ニデック株式会社 - NIDEC CORPORATION — PAMA S.p.A. PAMA は、90 年以上にわたって工作機械市場で事業を展開しているイタリアの企業です。 大型・中型の工作機械を製造しており、高い剛性と高精度が求められるあらゆる業界で高く評価されています。",
+    "url": "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "pass": 3
+   },
+   {
+    "quote": "Pama 2026 Company Profile: Valuation, Investors, Acquisition ...PAMA ’s Competitors, Revenue, Number of Employees, Funding ...PAMA - Products, Competitors, Financials, Employees ...PAMA S.p.A. Information - RocketReachPama S.p.a.: fatturato 2025 e P.IVA 01766560229 - aziendePama - Products, Competitors, Financials, Employees ... — The current revenue for Pama is . How much funding has Pama raised ",
+    "url": "https://pitchbook.com/profiles/company/170096-68",
+    "pass": 3
+   },
+   {
+    "quote": "PAMA S.p.A. Information - RocketReachPama S.p.a.: fatturato 2025 e P.IVA 01766560229 - aziendePama - Products, Competitors, Financials, Employees ... — PAMA S.p.A. is a Machinery Manufacturing, Industrial Machinery & Equipment, and Machinery (B2B) company located in Rovereto, Tn with $14.8 million in revenue and 336 employees. Find top employees, contact details and business statistics at RocketRe",
+    "url": "https://rocketreach.co/pama-spa-profile_b5c9d2cef42e30ef",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "PAMA S.p.A. | LinkedIn Pama operates globally: the main markets of Asia, America, Europe and Italy are widely supported by a widespread network of sales and service structures.",
+    "url": "https://www.linkedin.com/company/pama-s.p.a.",
+    "pass": 3
+   },
+   {
+    "quote": "PAMA S.p.A. - LinkedIn Italia PAMA S.p.A. | 8.034 follower su LinkedIn. YOUR SOLUTION PROVIDER | PAMA is one of the longest operating machine tool manufacturers in Europe and is highly recognized for providing innovative solutions and anticipating future market demands. The technological diversification of products provides PAMA solutions for boring and milling machines, horizontal and vertical mi",
+    "url": "https://it.linkedin.com/company/pama-s.p.a.",
+    "pass": 3
+   },
+   {
+    "quote": "PAMA S.p.A. - LinkedIn PAMA S.p.A. | 8.032 Follower:innen auf LinkedIn. YOUR SOLUTION PROVIDER | PAMA is one of the longest operating machine tool manufacturers in Europe and is highly recognized for providing innovative solutions and anticipating future market demands. The technological diversification of products provides PAMA solutions for boring and milling machines, horizontal and vertical mi",
+    "url": "https://de.linkedin.com/company/pama-s.p.a.",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://pamaspa.it/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sfs-inc.jp/ma/11900/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://pre.nidec.com/jp/corporate/network/group/pama/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%81%AE%E5%A4%96%E8%B3%87%E7%B3%BB%E4%BC%81%E6%A5%AD%E3%81%AE%E4%B8%80%E8%A6%A7",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%BF%E3%82%BF%E3%83%BB%E3%82%B3%E3%83%B3%E3%82%B5%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC%E3%83%BB%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B7%E3%82%BA",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.jac-recruitment.jp/market/multi-national-company/gaishi-japanese-corporation/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.msh-systems.com/partners/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pre.nidec.com/jp/corporate/network/group/pama/",
+    "status": "network_error:ReadTimeout",
+    "method": "http"
+   },
+   {
+    "url": "https://pamamachinetools.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pama.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/pama",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/company/infor/case-study/pama-supports-international-clients-with-infor-ln",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://monterovega.com/en/insights/cases/casestudy-usmca-pama-customs-administrative-pr-145/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://monterovega.com/en/insights/cases/casestudy-usmca-pama-customs-administrative-pr-25/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://paloaltonetworks.my.site.com/NextWavePartnerProgram/s/partnerlocator",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mycompanyworks.com/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.psprint.com/resources/reseller-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/pama-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/170096-68",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.owler.com/company/pamamachinetools",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.cbinsights.com/company/pama-2",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/pama-s.p.a.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://it.linkedin.com/company/pama-s.p.a.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/pama-s.p.a.",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "PAMA S.p.A.",
+   "results": [
+    "https://pamamachinetools.com/en/",
+    "https://pamamachinetools.com/en/pama-worldwide/",
+    "https://www.nidec.com/en/corporate/network/group/pama/",
+    "https://pamaspa.it/it/",
+    "https://www.linkedin.com/company/pama-s.p.a.",
+    "https://en.industryarena.com/pama-spa",
+    "https://www.nidec.com/jp/corporate/network/group/pama/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. 日本 導入",
+   "results": [
+    "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "https://sfs-inc.jp/ma/11900/",
+    "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "https://pre.nidec.com/jp/corporate/network/group/pama/",
+    "https://pamamachinetools.com/ja/pamaについて/",
+    "https://www.nidec-group.cn/technology/corporatenews/detail/20221208_1",
+    "https://pamamachinetools.com/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本の外資系企業の一覧",
+    "https://ja.wikipedia.org/wiki/日本タタ・コンサルタンシー・サービシズ",
+    "https://www.jac-recruitment.jp/market/multi-national-company/gaishi-japanese-corporation/",
+    "https://www.msh-systems.com/partners/",
+    "https://www.houjin-bangou.nta.go.jp/en/index.html",
+    "https://www.galderma.com/jp-jp/japan",
+    "https://www.jetro.go.jp/jetro/overseas/it_milano/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. Japan",
+   "results": [
+    "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "https://pre.nidec.com/jp/corporate/network/group/pama/",
+    "https://pamamachinetools.com/en/",
+    "https://pama.co.jp/",
+    "https://pamamachinetools.com/en/pama-worldwide/",
+    "https://www.nidec.com/en/corporate/network/group/pama/",
+    "https://jp.linkedin.com/company/pama-s.p.a."
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/customer/pama",
+    "https://www.casestudies.com/company/infor/case-study/pama-supports-international-clients-with-infor-ln",
+    "https://monterovega.com/en/insights/cases/casestudy-usmca-pama-customs-administrative-pr-145/",
+    "https://monterovega.com/en/insights/cases/casestudy-usmca-pama-customs-administrative-pr-25/",
+    "https://techfinders.io/project/case-study-real-world-applications-of-the-aideas-technology-suites-in-pama/",
+    "https://mibc.sg/gtm-case-study-pama-shop/",
+    "https://pamamachinetools.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. white label OR reseller OR partner program",
+   "results": [
+    "https://paloaltonetworks.my.site.com/NextWavePartnerProgram/s/partnerlocator",
+    "https://www.mastercard.com/global/en/business/payments/merchant-cloud/insights/white-label-reseller-partnerships.html",
+    "https://www.mycompanyworks.com/reseller",
+    "https://www.psprint.com/resources/reseller-program/",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/mpa-indirect-provider-faq",
+    "https://www.paloaltonetworks.com/partners/resellers",
+    "https://www.sap.com/partners/partner-program.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/pama-revenue",
+    "https://pitchbook.com/profiles/company/170096-68",
+    "https://www.owler.com/company/pamamachinetools",
+    "https://www.cbinsights.com/company/pama-2",
+    "https://rocketreach.co/pama-spa-profile_b5c9d2cef42e30ef",
+    "https://www.aziende.it/pama-s-p-a",
+    "https://www.cbinsights.com/company/pama"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com PAMA S.p.A.",
+   "results": [
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/seigo77",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/mounting_p/n/nf67b085fd09c",
+    "https://note.com/yuugure0_0/n/n4206f473e528",
+    "https://note.com/yoneyan_ss/n/n745f1f64a5d7",
+    "https://note.com/minam_oto/n/n6e436359bf96"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com PAMA S.p.A.",
+   "results": [
+    "https://x.com/pamaintl",
+    "https://x.com/pamadutyfree",
+    "https://jf.x.com/images/media-preview/2126796956982706561",
+    "https://jf.x.com/images/media-preview/2126845081118445720",
+    "https://about.x.com/en",
+    "https://x.com/pama86801/status/2110983285945823310",
+    "https://help.x.com/en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com PAMA S.p.A.",
+   "results": [
+    "https://www.linkedin.com/company/pama-s.p.a.",
+    "https://it.linkedin.com/company/pama-s.p.a.",
+    "https://de.linkedin.com/company/pama-s.p.a.",
+    "https://www.linkedin.com/company/pama-srl",
+    "https://it.linkedin.com/in/luca-miorandi/en",
+    "https://uk.linkedin.com/company/pama-and-co-international",
+    "https://www.linkedin.com/in/sergio-scotti-33787814"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com PAMA S.p.A.",
+   "results": [
+    "https://www.facebook.com/pama.spa.58/",
+    "https://www.facebook.com/padmaspasg/",
+    "https://www.facebook.com/Pama-Spa-711174492664407/",
+    "https://www.facebook.com/SPAPAMA/",
+    "https://www.facebook.com/PAMA-Spa-101590279495805/",
+    "https://www.facebook.com/PAMApalestinian/",
+    "https://www.facebook.com/Pamarredamenti/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://rocketreach.co/pama-spa-management_b5c9d2cef42e30ef",
+    "https://www.nidec.com/v=1732860491/files/topics/6795_ext_5_0.pdf",
+    "https://www.nidec.com/v=1732860371/files/topics/6562_ext_5_0.pdf",
+    "https://www.cbinsights.com/company/pama/people",
+    "https://jp.linkedin.com/company/pama-s.p.a.",
+    "https://pamamachinetools.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "PAMA S.p.A. X 投稿",
+   "results": [
+    "https://www.pama.cn/pama-worldwide/",
+    "https://www.pama.cn/",
+    "https://pamamachinetools.com/en/pama-worldwide/",
+    "https://pamamachinetools.com/en/",
+    "https://pamaspa.it/",
+    "https://www.nidec.com/jp/corporate/network/group/pama/",
+    "https://www.nidec.com/en/corporate/network/group/pama/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部27頁・検索13回）"
+ }
+}

@@ -1,0 +1,1983 @@
+{
+ "name": "SIEMENS",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T14:10:44.781269+00:00",
+ "official_url": "http://siemens.de/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Mitten im Amazonas gewinnt eine Kooperative gemeinsam mit Natura ätherische Öle aus heimischen Pflanzen. Wir haben einen digitalen Zwilling im Extraktionsprozess implementiert, der den Energie- und Wasserverbrauch senkt und das Einkommen der lokalen Gemeinschaft um 60 Prozent steigert.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Industrielle KI verändert die gesamte Wertschöpfung, vom Design über Engineering bis zu Produktion und Betrieb. Jetzt E‑Book herunterladen.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Unsere speziell entwickelte KI plant, programmiert, konfiguriert und validiert Automatisierungsaufgaben autonom und ist jetzt verfügbar.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Produkte und Dienstleistungen entdecken",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Entdecken Sie eine breite Palette an unternehmensspezifisch anpassbaren Produkten, Dienstleistungen und Lösungen, mit denen Sie die Innovation Ihres Unternehmens skalieren und Ihre digitale Transformation vorantreiben können.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erstellen, bearbeiten und evaluieren Sie Finite-Elemente-Modelle komplexer Produkte und Systeme mithilfe von Advanced Computer-Aided Engineering (CAE) Pre- und Postprozessoren, um Komponenten, Baugruppen oder Systeme zu modellieren.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Erzielen Sie eine lückenlose Rückverfolgbarkeit mit unserer leistungsstarken Serialisierungssoftware, die das Seriennummernmanagement automatisiert und Ihre Fertigungsprozesse optimiert.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der Designcenter X Software können Konstrukteure und Hersteller mithilfe leistungsstarker, integrierter CAD- und CAM-Lösungen schneller bessere Produkte liefern, die den vollen Wert des digitalen Zwillings ausschöpfen.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das ultimative PLM-Zusatzmodul (Product Lifecycle Management) für Siemens Teamcenter, speziell für Medizintechnikunternehmen entwickelt.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Ein Netzwerk von Problemlösern",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Das Siemens-Ecosystem umfasst eine umfangreiche Sammlung von Partnerprodukten, Dienstleistungen und Lösungen, mit denen Sie Ihre wichtigsten geschäftlichen Herausforderungen bewältigen können.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Software Improvement Group",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "Fertigungsproduktivität direkt in NX CAM erschließen",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "私たちは、製品の企画・設計から製造・運用までをつなぐPLM（Product Lifecycle Management）ソフトウェアやシミュレーションソリューションを提供しています",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "本日、シーメンスのDEX-Tokyo（Digital Enterprise Experience Centers）ショールームを訪問し、丸2時間にわたって「ECM-SCM視点のデジタルエンタープライズ」をテーマにしたプログラムを体験してきました",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "ラインの干渉チェックにはProcess Simulate、メカニカル特性の検証にはNX CAD、工場全体のシミュレーションにはPlant Simulationと、見たいものの目的によってツールが異なります",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "ここで初めてPLC（Programmable Logic Controller）のロジックが登場します",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.siemens.com/jp/ja/products/automation/industry-software/automation-software/tia-portal.html",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://plm.sw.siemens.com/ja-JP/tecnomatix/process-simulate-software/",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.siemens.com/jp/ja/products/automation/industry-software/automation-software/scada/simatic-wincc-v8.html",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.siemens.com/global/en/company/sustainability/carbon-footprint-app-sigreen.html",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "DEX（Digital Enterprise Experience Centers）",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.siemens.com/jp/ja/products/automation/topic-areas/digital-enterprise/dex.html",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.siemens.com/global/en/company/stories/industry/electronics-digitalenterprise-futuretechnologies.html",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://www.plattform-i40.de/IP/Redaktion/EN/Downloads/Publikation/rami40-an-introduction.html",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス、マイクロソフトと提携 産業界へAI導入を推進 | Press | Company | Siemens",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Production Solutions",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "https://press.siemens.com/global/en/pressrelease/siemens-and-microsoft-partner-drive-cross-industry-ai-adoption",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "JPPR20231106231JA",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Senseye Predictive Maintenance AIによる予知保全",
+    "url": "https://www.takagi-c.com/maker/siemens.html",
+    "pass": 3
+   },
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Software Improvement Group",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "ブランケットタイプの大型コイルに新たに対応MAGNETOM Vida Pro Edition, MAGNETOM Lumina Pro Edition発売",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "NAEOTOM Alpha.Prime for RT",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "放射線治療計画支援機能を追加したフォトンカウンティングCT「NAEOTOM Alpha.Prime for RT」を発売",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "The challenges of tomorrow demand an upgrade today. We power your ideas with artificial intelligence, simulation and smart technologies, moving you from digital blueprint to real-world impact.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover products and services",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore a wide range of modular and interoperable products, services and solutions to scale your business’s innovation and fuel your digital transformation.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Create, edit and evaluate finite element models of complex products and systems using advanced computer-aided engineering (CAE) pre- and postprocessors to model components, assemblies or systems.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Accelerate and secure the energy transition in a sustainable and profitable way.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Achieve end-to-end traceability with our powerful serialization software, automating serial number management and streamlining your manufacturing processes to ensure compliance and build a robust supply chain.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Designcenter X for design software helps designers and manufacturers deliver better products faster using powerful, integrated computer-aided design (CAD) and computer-aided manufacturing (CAM) solutions that realize the full value of the digital twin.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "The ultimate product lifecycle management (PLM) add-on module for Siemens Teamcenter, specifically designed for medical technology companies.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "A network of problem solvers",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "The Siemens ecosystem represents a vast collection of partner products, services and solutions to address your most critical business challenges.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Software Improvement Group",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Unlocking manufacturing productivity directly in NX CAM",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Delivering enterprise-wide digital transformation",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore how companies, from startups to enterprises, stay ahead of competition. Learn from part manufacturers across industries who boost their efficiency using advanced capabilities in CAD/CAM, 3D printing, and CMM inspection programming to shorten time-to-market.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "For project planning, design, validation and CNC program generation, GROB uses Plant Simulation, NX and Teamcenter with a bidirectional ERP integration, covering five engineering and manufacturing sites around the globe.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Using NX, motion simulations and filling studies for plastics as well as FEM calculations help Pollmann verify and evaluate part geometries even before the prototype phase.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "In the past, customers typically provided Haidlmair with a drawing of the parts that needed to be molded. Part of Haidlmair’s success can be attributed to the early adoption of CAD with 3D modeling technology, using NX software.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "With guidance from Grace Field and by using NX, Jiangyin Wilson realized several improvements throughout their manufacturing process, reducing its workload by 50 percent.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software solutions enable ASM Pacific Technology Ltd. to improve production efficiency and quality by 70%.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Experience cloud-based CAD/CAM with the NX X Manufacturing trial—boost productivity and customize solutions for any part complexity or process.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Unsere speziell entwickelte KI plant, programmiert, konfiguriert und validiert Automatisierungsaufgaben autonom und ist jetzt verfügbar.",
+    "url": "https://www.siemens.com/de-de/",
+    "pass": 1
+   },
+   {
+    "quote": "ラインの干渉チェックにはProcess Simulate、メカニカル特性の検証にはNX CAD、工場全体のシミュレーションにはPlant Simulationと、見たいものの目的によってツールが異なります",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "ここでMES（Manufacturing Execution System: 製造実行システム）のレイヤーが非常に重要になります",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "https://plm.sw.siemens.com/ja-JP/tecnomatix/plant-simulation-software/",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "【Center Stage】「Smart Manufacturing Transformation: From Showcase to Everyday」Merckのキーノートを聞いてきた #HM26",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスとマイクロソフト、生成AI搭載型アシスタントSiemens Industrial Copilotを導入",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "大手自動車部品サプライヤーのシェフラー社は、Siemens Industrial Copilotをいち早く採用",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Copilotを導入します",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "CloudにおけるAIの進化とシーメンスの産業分野の専門知識を組み合わせることで、Siemens Industrial Copilotを皮切りに、AIを活用した新しいツールで現場作業者と知識労働者の両方を支援します」",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Copilotは、企業の設計、開発、製造、および会社運営の方法に革命を起こす可能性を秘めています",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Industrial Copilotを利用することで、複雑なオートメーション用コードの迅速な生成、最適化、およびデバッグが可能になり、シミュレーション時間を大幅に削減できます",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Industrial Copilotは、産業部門のライフサイクル全体の生産性と効率性の向上を約束するものです",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Copilotを導入する予定です",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Industrial Copilotによって当社チームの作業効率が高まり、単純な繰返し作業が減り、創造性をより一層発揮できるようになります",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "では、Siemens Industrial Copilotの詳細をシーメンスとして発表予定です",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve launched the Eigen Engineering Agent, purpose-built AI for industrial automation engineering. It moves AI beyond generating suggestions to executing engineering tasks end-to-end. Now available for more than 600,000 TIA Portal users.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "E-book: Industrial AI across the value chain",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Bringing physical AI to the factory floor",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "We're partnering with Humanoid to deploy the HMND 01 Alpha robot in our Erlangen factory. Built on the NVIDIA physical AI stack, it completes autonomous logistics tasks across a full shift.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "The latest evolution of our Gridscale X platform brings AI-powered, agentic capabilities to PSS®E transmission planning to accelerate studies and expand team capacity for grid operators.",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "We’ve launched the Eigen Engineering Agent, purpose-built AI for industrial automation engineering. It moves AI beyond generating suggestions to executing engineering tasks end-to-end. Now available for more than 600,000 TIA Portal users.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Deep in the Amazon, a cooperative partnered with Natura to extract essential oils from native plants. We brought a digital twin to their extraction process, cutting energy and water use while boosting income for the local community by 60%.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet Fravebot. It monitors plant health, spots pests early and predicts harvests two weeks out. It learned how in a digital twin first.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "E-book: Industrial AI across the value chain",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "How industrial AI is transforming every step, from product design and engineering to production and operations.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Achieve end-to-end traceability with our powerful serialization software, automating serial number management and streamlining your manufacturing processes to ensure compliance and build a robust supply chain.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Designcenter X for design software helps designers and manufacturers deliver better products faster using powerful, integrated computer-aided design (CAD) and computer-aided manufacturing (CAM) solutions that realize the full value of the digital twin.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Cutting-edge solutions across the industrial lifecycle",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Unlocking manufacturing productivity directly in NX CAM",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Toolpath software for modern manufacturing",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Engineering the future of industrial automation",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Bringing physical AI to the factory floor",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "We're partnering with Humanoid to deploy the HMND 01 Alpha robot in our Erlangen factory. Built on the NVIDIA physical AI stack, it completes autonomous logistics tasks across a full shift.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "The latest evolution of our Gridscale X platform brings AI-powered, agentic capabilities to PSS®E transmission planning to accelerate studies and expand team capacity for grid operators.",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "NX for manufacturing case studies | Siemens",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "NX for manufacturing case studies",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore how companies, from startups to enterprises, stay ahead of competition. Learn from part manufacturers across industries who boost their efficiency using advanced capabilities in CAD/CAM, 3D printing, and CMM inspection programming to shorten time-to-market.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "View all NX for manufacturing case studies",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Featured NX for manufacturing case studies",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Check out a few case studies form our customer's success with NX for manufacturing solutions. Or,",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "When JK Machining sought to upgrade its computer-aided design and manufacturing (CAD/CAM) capabilities, the company selected NX software, which includes leading-edge CAD and CAM capabilities and specialized mold design tools",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "For project planning, design, validation and CNC program generation, GROB uses Plant Simulation, NX and Teamcenter with a bidirectional ERP integration, covering five engineering and manufacturing sites around the globe.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "With guidance from Grace Field and by using NX, Jiangyin Wilson realized several improvements throughout their manufacturing process, reducing its workload by 50 percent.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Experience cloud-based CAD/CAM with the NX X Manufacturing trial—boost productivity and customize solutions for any part complexity or process.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Hu Dewen, Senior CAD/CAM Manufacturing Manager, ASM Pacific Technology",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Explore NX X Manufacturing products",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Get more details about our wide range of cloud solutions for your specific part manufacturing needs.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "NX X Manufacturing Essentials",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Visualize 3D part data & CAM setups all cloud powered. Extend your manufacturing capabilities with add-ons for metrology, additive, production line planning & more.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "NX X Manufacturing CAD/CAM Standard",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "NX X Manufacturing CAD/CAM Advanced",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "NX X Manufacturing CAD/CAM Premium",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Conduct planning for complex assemblies and detail production lines, align technologies, balance workloads & optimize resources with seamless collaboration.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "NX X Manufacturing Value Based Licensing",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "NX X Manufacturing add-ons, delivered through our Value Based Licensing model, offer a scalable, cost-effective way to expand your manufacturing capabilities.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Our customers – spanning many industries – achieve measurable results with our digital manufacturing software. Read about their successes to learn how our solutions help them solve their business challenges.",
+    "url": "https://www.siemens.com/en-us/products/tecnomatix/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Plant Simulation provides Paulaner with key planning tool for new brewery",
+    "url": "https://www.siemens.com/en-us/products/tecnomatix/case-studies/",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "シーメンスが創造する日本のものづくりの未来 - LabBase就職",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "日本法人では、産業界に迫る「2025年の崖」の問題を打破して日本のものづくりを支援すべく、デジタル化推進のミッションに取り組んでいる",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "江戸時代にドイツのシーメンス製の電信機が日本に持ち込まれたことを皮切りに、**当社は発電機などの供給により日本における「電気」の普及に貢献してきました",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "**日本の電気の周波数が東日本で50ヘルツ、西日本で60ヘルツと異なるのは、東京地区で最初に導入された発電機がシーメンス製、大阪地区がGE製だったことによるんです",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "他社に先駆けて明治時代に日本オフィスを開設した外資系企業でもあり、130年以上にわたり私たちの社会インフラを支えています",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "――シーメンス日本法人のミッションを伺えますか？",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "「日本のDX実現を支援する」ことが当社のミッションです",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "でも、日本の新車に占めるEV比率は約3％と低く、バッテリー供給量も海外と比べて極端に少ない状態",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "航空機業界については、日本には国産の旅客機がありません",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "――日本市場全体にはどんな課題がありますか？",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "日本企業は「2025年の崖」という問題を抱えています",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "明治維新以降、日本では自動車も飛行機も欧米を追いかけることで進化してきましたが、昨今のデジタルの世界は目指す未来像が分かりにくいことが課題です",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "日本人が得意なチームワークを活かせるよう、まずは**「ビジュアル化」により課題や目標をメンバー間で直感的に共有する必要があると思います",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "日本の大都市のように交通機関が発達した場所ばかりではないですからね",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "**日本には世界随一の整った社会インフラがあり、それはデジタル化を推進するうえで大きな強みと考えています",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "こうした日本の底力をもっと発揮して、世界初のデジタルソリューションやアイデアを生み出し、世界をリードする若手を輩出していきたいですね",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "日本有数の外資系企業としての歴史と実績を礎に、シーメンスは日本の産業界に「デジタルの標準」をもたらすことでものづくり企業を力強くバックアップしている",
+    "url": "https://compass.labbase.jp/articles/974",
+    "pass": 3
+   },
+   {
+    "quote": "本日、シーメンスのDEX-Tokyo（Digital Enterprise Experience Centers）ショールームを訪問し、丸2時間にわたって「ECM-SCM視点のデジタルエンタープライズ」をテーマにしたプログラムを体験してきました",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "日本語でそのショールームを体験すること自体が貴重な機会でした",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業の多くがここで苦労していることを、シーメンス自身も認識しているからこそ、この領域に絞ってプログラムを構成しているとのことでした",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造現場で慣れ親しんだ「現場が正」という考え方とは、そもそもの順番が違っているのがものすごく印象的でした",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "ここは個人的にかなり刺さった部分で、多くの日本の製造業では『現場が強い』ことが強みである一方で、デジタル化を進める上では課題となる可能性があることを、改めて実感しました",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスの担当者は「日本のエンドユーザーさんは、あまり仕様書を細かく作っていない」と指摘していました",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "一方、日本では装置メーカーごとに好きなようにデータを上げるので、エンドユーザーが最後に全部自分たちでまとめている状態だと",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "日本の製造業にとって、シーメンスのアプローチがそのまま適用できるかどうかは、正直なところ企業の規模や成熟度によると思います",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "今回訪問したDEX-Tokyoは、シーメンスが世界各地で展開しているショールームの東京拠点です",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "生産ラインのデジタル化やデータ活用、IoTの導入事例もございます",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "【参考資料】本資料はシーメンスAG（ドイツ・ミュンヘン）が2023年10月31日（現地時間）に発表したプレスリリースを日本語に抄訳したものです",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスは、1887年に東京・築地に初めてのオフィスを開設して以来、135年以上にわたり日本のお客様から信頼を寄せられるパートナーとして、日本の産業界の発展に貢献してまいりました",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルなテクノロジーと知見、日本市場における経験を活かし、日本のお客様にデジタル化とサステナビリティの実現、競争優位性と価値創造力の強化をご支援してまいります",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "2022年9月末に終了した2022年度において、日本のシーメンスの売上高は約2,155億円、社員数はおよそ2,600人です",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社プラップジャパン 佐藤、廣重",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "日本全国に営業所があり、海外においては香港および上海に拠点を有しており、国内外のお客様をサポート",
+    "url": "https://www.takagi-c.com/maker/siemens.html",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Healthineers Japan",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "第85回日本医学放射線学会総会 ならびにITEM2026に参画いたします",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンスヘルスケア・ダイアグノスティクス株式会社",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "日本とドイツの2拠点によるグローバルな生産体制を構築して半導体センサーの供給能力を高めます",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "BorgWarner導入事例 - Insights Hub",
+    "url": "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "pass": 3
+   },
+   {
+    "quote": "See how DENTSU SOKEN is helping drive digital transformation across Japan's manufacturing sector in partnership with Siemens Digital Industries Software.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "See how DENTSU SOKEN is helping drive digital transformation across Japan's manufacturing sector in partnership with Siemens Digital Industries Software.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/service/",
+    "pass": 3
+   },
+   {
+    "quote": "In 1887, Siemens opened its first office in Japan.",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "bribes paid to Japanese naval authorities",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "\"Siemens website 1 August 2012 – 125 Years Siemens in Japan (1887–2012)\"",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Japanese Political History Since the Meiji Renovation 1868–2000",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Japan, 1914",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Kazuyuki Choji of Siemens EDA Japan K.K. detailed the new design paradigms facing the semiconductor industry and Siemens' corresponding EDA solutions.",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mr. Toshiki Yamagishi (General Manager, Enterprise Sales Division) of Siemens K.K. explained the AI strategy 'Lifecycle Intelligence' based on",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Mr. Yasunari Hamachi (General Manager, Industrial Machinery Sales Division / Vertical Industry Division) of Siemens K.K. gave a lecture on manufacturing site operations and regulatory compliance, which can be a business opportunity.",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In the current Japanese manufacturing landscape, 'invisible waste' caused by insufficient coordination between systems is being covered by human effort. As the working population declines, continuing these human-dependent operations poses a major challenge to maintaining global competitiveness.",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "being introduced in Europe has become an unavoidable regulation for Japanese equipment manufacturers.",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "またシーメンスは、世界的な大手医療技術プロバイダーとしてヘルスケアの未来を創造する上場企業Siemens Healthineersの過半数の株式を保有しています",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "In the past, customers typically provided Haidlmair with a drawing of the parts that needed to be molded. Part of Haidlmair’s success can be attributed to the early adoption of CAD with 3D modeling technology, using NX software.",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "From concept to comfort | A Siemens Xcelerator story with Polipol",
+    "url": "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens is a globally recognized leader in industrial software. Walking into a customer conversation as a Siemens partner means arriving with credibility that takes years to build independently. Our customers are manufacturers, engineers and industrial companies across virtually every sector and geography. As a partner, that customer base is yours to reach.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "A defined territory. A recognized brand. A structured path to recurring revenue. The Sell motion is built for partners who are serious about growing a sustainable software practice",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "Many Sell partners also build recurring revenue through implementation and support services alongside their resell business. The program supports both.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens is a globally recognized leader in industrial software. Walking into a customer conversation as a Siemens partner means arriving with credibility that takes years to build on your own.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "Recognition as a Siemens Service partner carries significant weight. It signals to potential clients that your team has been trained, certified and validated by Siemens itself. For large consulting firms and systems integrators, that validation is a meaningful differentiator in competitive pitches. For focused implementation practices, it's often what gets you in the room.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/service/",
+    "pass": 3
+   },
+   {
+    "quote": "Help customers connect building data, improve operations, and advance sustainability goals with platforms like Building X. Deliver digital apps and lifecycle services that create new business opportunities and recurring revenue.",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Sustainability Statement (part of the Combined Management Report)",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "2.1 Revenue growth",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "4.1 Orders and revenue by region",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "As of September 30, 2026, Siemens had around 319,000 employees on a continuing and discontinued basis.",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Our reportable segments may do business with each other, leading to corresponding orders and revenue. Such orders and revenue are",
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and Berlin, Siemens and its subsidiaries employ approximately 320,000 people worldwide and reported a global revenue of around €78 billion in 2023.",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": ", with Siemens Mobility operating as an independent entity. Major business divisions that were once part of Siemens before being",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": ") had 34,324 employees and was the seventh-largest company in the German empire by number of employees.",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "List of German companies by employees in 1907",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "acquired the UK defence and technology company",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "In 1987, Siemens acquired Kongsberg Offshore from the Norwegian Government, selling it on to",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "In 1989, Siemens bought the solar photovoltaic business, including 3 solar module manufacturing plants, from industry pioneer ARCO Solar, owned by oil firm",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "In 1991, Siemens acquired",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "In October 1991, Siemens acquired the Industrial Systems Division of",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": ". BAe and DASA acquired the British and German divisions of the operation respectively.",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "(SFS) was founded to act as a competence center for financing issues and as a manager of financial risks within Siemens. In 1998, Siemens acquired",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "In the same year, Siemens Nixdorf Informationssysteme AG became part of",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "was acquired by the Siemens's Medical Engineering Group,",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "eventually becoming part of",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": ". Also in 2000, Atecs-Mannesman was acquired by Siemens,",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "The sale was finalised in April 2001 with 50% of the shares acquired, acquisition,",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Other parts of the company were acquired by",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Also, Moore Products Co. of Spring House, PA USA was acquired by Siemens Energy & Automation, Inc.",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "In 2003, Siemens acquired the flow division of",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Also in 2003 Siemens acquired IndX software (realtime data organisation and presentation).",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": ", Denmark was acquired,",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "The same year Siemens acquired Photo-Scan (UK,",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "US Filter Corporation (water and Waste Water Treatment Technologies/ Solutions, acquired from",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Huntsville Electronics Corporation (automobile electronics, acquired from",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "division. Also in 2005 Siemens acquired Flender Holding GmbH (",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens: Employees, Funding, HQ & Competitors | Enrich Layer",
+    "url": "https://enrichlayer.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Latest: POST IPO DEBT, 1 Jul 2025.",
+    "url": "https://enrichlayer.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Siemens have?",
+    "url": "https://enrichlayer.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "As of 2026-10-29, Siemens has 136,091 employees, based on the Enrich Layer count of person profiles that list Siemens as their current employer. Its listed company size band is 10,001+.",
+    "url": "https://enrichlayer.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Number of Employees & Headcount Growth | Wrangle",
+    "url": "https://wrangle.ai/talent-insights/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "is now equipped with generative AI to solve issues such as knowledge transfer from skilled technicians and language barriers. Furthermore, to comply with new regulations such as the",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Since 2007, Siemens has invested approximately 28 billion euros (over 4 trillion yen) in software company acquisitions. Furthermore, it plans to invest over 1 billion euros over the next three years to promote AI innovation. Meanwhile, it is also actively divesting businesses, constantly optimizing its portfolio.",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Senseye allows AI to learn and integrate the knowledge of experienced technicians, retaining it as an organizational asset. Even without being a data scientist, users can have AI interpret data and provide advice in plain language. It also supports multiple languages, facilitating knowledge sharing across global locations by overcoming language barriers.",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Healthineers is an exceptionally well-rounded company within the medical device industry. With revenue of approximately 23.3 billion euros (about 3.96 trillion yen), an operating margin in the high double digits, and an order backlog reaching about 35 billion euros (about 5.95 trillion yen), the risk of short-term performance fluctuations is low.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "That is why it stuck to the strategy of 'narrow and deep,' 'responding to the most demanding customers with the highest quality.'",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This self-definition dictates everything that follows: the integration strategy, the Varian acquisition, and the stable revenue structure.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "When you try to understand the competitive advantage of Siemens Healthineers one level deeper, you arrive at the term",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The true meaning of the Varian acquisition",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The 2021 acquisition of Varian Medical Systems drew attention primarily for the size of the amount (approximately 16.4 billion dollars / approximately 2.8 trillion yen). However, the essence of this acquisition is neither \"sales scale\" nor \"profit margin.\"",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "extremely high barrier to entry.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Moreover, during that time, short-term profits will certainly be squeezed. The stronger the pressure from shareholders, the less a company can endure this \"time-consuming integration.\" Siemens Healthineers was able to take on this time precisely because it has a stable foundation of order backlogs and service revenue.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "However, when hospitals consider their next capital investment, the question of \"can we entrust everything from diagnosis to treatment to one provider?\" will certainly carry more weight.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "As we have seen so far, Siemens Healthineers' strategy is surprisingly consistent and highly perfected. Competitive advantages are structured, and the integration strategy takes effect with a time lag. Order backlogs and service revenue significantly reduce the uncertainty of short-term performance.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "to be kept as part of the integration",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Photon-counting CT is a clear first-mover advantage at present. However, the technology itself is not a permanent barrier to entry. It is highly likely that competitors will follow suit and it will become a \"given\" in a few years.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "accumulating service revenue, it is difficult for a sense of short-term crisis to emerge. This is a strength, but at the same time,",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "導入 サービス - Siemens — 導入 サービス - Siemens Siemens https://www.siemens.com > Home > 製品",
+    "url": "https://www.siemens.com/ja-jp/products/implementation-services/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス が提唱する「全てがデータ起点の製造業」を丸2 ... — シーメンス が提唱する「全てがデータ起点の製造業」を丸2 ... DevelopersIO https://dev.classmethod.jp > siemens-dex-tokyo-report",
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス 、マイクロソフトと提携 産業界へAI 導入 を推進 — シーメンス 、マイクロソフトと提携 産業界へAI 導入 を推進 Siemens Press https://press.siemens.com > pressrelease",
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens : シーメンス ホーム — Siemens : シーメンス ホーム Siemens https://www.siemens.com > ja-jp",
+    "url": "https://www.siemens.com/ja-jp/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス （ SIEMENS ） - 株式会社タカギコネクト — シーメンス （ SIEMENS ） - 株式会社タカギコネクト 株式会社タカギコネクト https://www.takagi-c.com > maker > siemens",
+    "url": "https://www.takagi-c.com/maker/siemens.html",
+    "pass": 3
+   },
+   {
+    "quote": "国際販売 代理店 - Siemens — 国際販売 代理店 - Siemens Siemens https://www.siemens.com > distributors > international",
+    "url": "https://www.siemens.com/ja-jp/partners/distributors/international/",
+    "pass": 3
+   },
+   {
+    "quote": "産業パートナーEcosystem - Siemens — 産業パートナーEcosystem - Siemens Siemens https://www.siemens.com > Home > パートナー",
+    "url": "https://www.siemens.com/ja-jp/partners/industrial-automation/",
+    "pass": 3
+   },
+   {
+    "quote": "シーメンス ヘルスケア - Siemens Healthineers — シーメンス ヘルスケア - Siemens Healthineers Siemens Healthineers https://www.siemens-healthineers.com > ...",
+    "url": "https://www.siemens-healthineers.com/jp",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens home | Siemens — Siemens home | Siemens Siemens https://www.siemens.com > en-us",
+    "url": "https://www.siemens.com/en-us/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Japan - Instagram — Siemens Japan - Instagram Instagram https://www.instagram.com > siemens",
+    "url": "https://www.instagram.com/siemens.japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens K.K. - AHK Japan — Siemens K.K. - AHK Japan AHK Japan https://japan.ahk.de > siemens-k",
+    "url": "https://japan.ahk.de/en/membership/member-directory/siemens-k.k",
+    "pass": 3
+   },
+   {
+    "quote": "NX for manufacturing case studies - Siemens — NX for manufacturing case studies - Siemens Siemens https://www.siemens.com > products",
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Software customer case studies — Siemens Software customer case studies Siemens https://www.siemens.com > company",
+    "url": "https://www.siemens.com/en-us/company/software-case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Tecnomatix customer case studies - Siemens — Tecnomatix customer case studies - Siemens Siemens https://www.siemens.com > case-studies",
+    "url": "https://www.siemens.com/en-us/products/tecnomatix/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Customer Case Studies - YouTube — Siemens Customer Case Studies - YouTube YouTube https://www.youtube.com > playlist",
+    "url": "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "pass": 3
+   },
+   {
+    "quote": "Customer Success Story - Teamcenter Manufacturing — Customer Success Story - Teamcenter Manufacturing Siemens Blog Network https://blogs.sw.siemens.com > category",
+    "url": "https://blogs.sw.siemens.com/teamcenter-manufacturing/category/customer-success-story/",
+    "pass": 3
+   },
+   {
+    "quote": "Become a Siemens partner — Become a Siemens partner Siemens https://www.siemens.com > software",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Become a Sell Partner - Siemens — Become a Sell Partner - Siemens Siemens https://www.siemens.com > en-us > sell",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Service partners — Siemens Service partners Siemens https://www.siemens.com > service",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/service/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner program | Siemens — Partner program | Siemens Siemens https://www.siemens.com > buildings",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Partner Program — Siemens Partner Program Siemens https://resources.sw.siemens.com > fa...",
+    "url": "https://resources.sw.siemens.com/en-US/fact-sheet-partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Report 2026 — Siemens Report 2026 Siemens PDF https://www.siemens.com > siemensreport",
+    "url": "https://www.siemens.com/siemensreport",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens - Wikipedia — Siemens - Wikipedia Wikipedia https://en.wikipedia.org > Siemens",
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens : Employees , Funding , HQ & Competitors | Enrich Layer — Siemens : Employees , Funding , HQ & Competitors | Enrich Layer Enrich Layer https://enrichlayer.com > siemens",
+    "url": "https://enrichlayer.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Number of Employees & Headcount Growth | Wrangle — Siemens Number of Employees & Headcount Growth | Wrangle wrangle.ai https://wrangle.ai > Talent Insights",
+    "url": "https://wrangle.ai/talent-insights/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens - Crunchbase Company Profile & Funding — Siemens - Crunchbase Company Profile & Funding Crunchbase https://www.crunchbase.com > siemens",
+    "url": "https://www.crunchbase.com/organization/siemens",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "This is a software partner program. Here is what that means.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "Ready-to-use campaigns, emails and social content through the Siemens Partner Marketing Automation platform. Siemens builds the campaigns. You run them under your own brand.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "The program has four tiers: Authorized, Silver, Gold and Platinum. As you grow, so do your benefits. You can advance by hitting co-sell targets or by earning specializations, whichever path fits your business. Full requirements are in the Partner Program Policies Guide, available once you are in.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   },
+   {
+    "quote": "Service Partner Program",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/service/",
+    "pass": 3
+   },
+   {
+    "quote": "The program has four tiers: Authorized, Silver, Gold and Platinum. As you grow, so do your benefits. You can advance by hitting co-sell targets or by earning specializations, whichever path fits your business. Full requirements are in the Partner Program Policies Guide, available once you are in.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/service/",
+    "pass": 3
+   },
+   {
+    "quote": "Partner program | Siemens",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "The buildings market is changing faster than ever. The new Siemens Partner Program helps you build the expertise, capabilities, and credibility to differentiate your business and access new opportunities. Discover a whole new partner program that lifts you up.",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Customer challenges are evolving, a skilled workforce is harder to find, and competition keeps increasing. The Siemens Partner Program gives you access to innovative technologies, trainings and certified competencies along with useful tools and dedicated support. Download the Partner Program Cheat Sheet to explore all the benefits.",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "The new Partner Program gives you everything you need to stay ahead. As a partner, you benefit from connected technologies and continuous innovation, recognized expertise and specialized training, meaningful partnership support and stronger market recognition, all within one streamlined experience.",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Access a comprehensive portfolio of building technologies, software, digital services and sustainability offerings powered by continuous innovation. From building automation and fire safety to Building X, the partner program helps you to expand into delivering solutions that your customers will value, because you make their buildings smarter, safer, more efficient and sustainable.",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover how partners are successfully growing with the partner program.",
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Ready-to-use campaigns, emails and social content through the Siemens Partner Marketing Automation platform. Siemens builds the campaigns. You run them under your own brand.",
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "Siemens ' AI Strategy in the Industrial Sector - note Siemens ' AI Strategy in the Industrial Sector - note note https://note.com > ... > AI・機械学習",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Can Siemens Healthineers Truly Grow? - note Can Siemens Healthineers Truly Grow? - note note https://note.com > ... > ビジネス全般",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・本文）": [
+   {
+    "quote": "Siemens' AI Strategy in the Industrial Sector: Launching the \"Industrial AI Revolution\"｜森山和道 ライター、書評屋",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens' AI Strategy in the Industrial Sector: Launching the \"Industrial AI Revolution\"",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens held a press conference on December 2, 2025. Positioning the current era as a \"once-in-a-century turning point,\" the company explained its strategy to become the \"top leader in AI for the industrial sector.\" It aims to fuse the real and digital worlds to help customers improve their competitiveness, resilience, and sustainability.",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "To address challenges faced by the industry, such as a shortage of AI experts (92%), a lack of trust in AI (approximately 40%), and low goal achievement rates (16%), Siemens leverages its extensive industrial software, automation technology, and vast industrial data to present the",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "\"Siemens Xcelerator\" AI platform",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The press conference covered solutions in three key areas: semiconductor design (EDA), product lifecycle management (PLM), and manufacturing operations (OT).",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Semiconductor Design (EDA):",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "In EDA (Electronic Design Automation), the company advocates for a \"Software-Defined, AI-Powered, Silicon-Enabled\" paradigm. It has developed \"Industrial-Grade EDA AI\" that meets five critical elements, including verifiability and robustness, and provides it in two modes:",
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Pitfalls of a 'Blue-Chip' Company: Can Siemens Healthineers Truly Grow?｜半導体・医療業界を分析｜高野聖義",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "The Pitfalls of a 'Blue-Chip' Company: Can Siemens Healthineers Truly Grow?",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Can Siemens Healthineers Still Grow?",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Healthineers is an exceptionally well-rounded company within the medical device industry. With revenue of approximately 23.3 billion euros (about 3.96 trillion yen), an operating margin in the high double digits, and an order backlog reaching about 35 billion euros (about 5.95 trillion yen), the risk of short-term performance fluctuations is low.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "Many corporate analyses stop here, feeling reassured. 'Blue-chip company,' 'stable growth,' 'suitable for long-term holding.' Indeed, these are all facts.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "truly valuable analysis lies beyond that point.",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "This is because the more complete a company is, and the more structured its competitive advantage,",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   },
+   {
+    "quote": "the more it structurally contains the risk of growth slowing down over the next decade",
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Siemens - X Siemens - X X https://x.com > Siemens",
+    "url": "https://x.com/Siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens USA (@SiemensUSA) / X Siemens USA (@SiemensUSA) / X X https://x.com > SiemensUSA",
+    "url": "https://x.com/SiemensUSA",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Press Office (@siemens_press) / X Siemens Press Office (@siemens_press) / X X https://x.com > siemens_press",
+    "url": "https://x.com/siemens_press",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Digital Industries Software (@siemenssoftware) / X Siemens Digital Industries Software (@siemenssoftware) / X X https://x.com > siemenssoftware",
+    "url": "https://x.com/siemenssoftware",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Siemens | LinkedIn Siemens | LinkedIn LinkedIn https://www.linkedin.com > siemens",
+    "url": "https://www.linkedin.com/company/siemens",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens : Jobs - LinkedIn Siemens : Jobs - LinkedIn LinkedIn https://www.linkedin.com > jobs",
+    "url": "https://www.linkedin.com/company/siemens/jobs",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Healthineers | LinkedIn Siemens Healthineers | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/siemens-healthineers",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Energy | LinkedIn Siemens Energy | LinkedIn LinkedIn https://www.linkedin.com > company",
+    "url": "https://www.linkedin.com/company/siemens-energy",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Siemens (@siemensusa) - Facebook Siemens (@siemensusa) - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/siemensusa/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens | Munich - Facebook Siemens | Munich - Facebook Facebook https://www.facebook.com > ... > Industrial Company",
+    "url": "https://www.facebook.com/Siemens/",
+    "pass": 3
+   },
+   {
+    "quote": "Siemens Healthineers (@SiemensHealthineers) - Facebook Siemens Healthineers (@SiemensHealthineers) - Facebook Facebook https://www.facebook.com > ... > Medical & health",
+    "url": "https://www.facebook.com/SiemensHealthineers/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.siemens.com/de-de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://images.sw.cdn.siemens.com/siemens-disw-assets/public/4NMZhEY5MUDfbGGCDO1qiC/en-US/sustaira-partner-ecosystem-gi1337590442-feature-500x500.jpg?auto=format%2Ccompress&w=500&h=500&fit=crop&crop=faces%2Cedges&q=90",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.siemens.com/ja-jp/products/implementation-services/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compass.labbase.jp/articles/974",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://metoree.com/companies/416/distributors/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2623",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.takagi-c.com/maker/siemens.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/partners/distributors/international/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/ja-jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens-healthineers.com/jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.instagram.com/siemens.japan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/company/software-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/products/tecnomatix/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/partners/software/join-partner-program/service/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://assets.new.siemens.com/siemens/assets/api/uuid:d1612b6e-ad6f-4d5c-b047-0799da13cd05/siemens-annual-report-2026.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Siemens",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://enrichlayer.com/company/siemens",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wrangle.ai/talent-insights/siemens",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/SiemensUSA",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siemens_press",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siemenssoftware",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/siemens/jobs",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/siemens-healthineers",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/siemens-energy",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/siemensusa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Siemens/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SiemensHealthineers/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Siemens",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/siemens_press",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SIEMENS 日本 導入",
+   "results": [
+    "https://www.siemens.com/ja-jp/products/implementation-services/",
+    "https://compass.labbase.jp/articles/974",
+    "https://dev.classmethod.jp/articles/siemens-dex-tokyo-report/",
+    "https://press.siemens.com/jp/ja/pressrelease/pr-20231031",
+    "https://www.siemens.com/ja-jp/",
+    "https://www.hirata.co.jp/news/archives/1664",
+    "https://assets.new.siemens.com/siemens/assets/api/uuid:5831aa9b-03ed-4fb6-9d79-a79e3810e713/j-siemens-company-presentation-with-japan-info.pdf",
+    "https://prtimes.jp/main/html/rd/p/000000154.000064235.html",
+    "https://www.siemens.com/ja-jp/products/tecnomatix/case-studies/",
+    "https://www.siemens-healthineers.com/jp/laboratory-diagnostics/customer-voice"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SIEMENS 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://metoree.com/companies/416/distributors/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2623",
+    "https://www.takagi-c.com/maker/siemens.html",
+    "https://www.siemens.com/ja-jp/partners/distributors/international/",
+    "https://www.siemens.com/ja-jp/partners/industrial-automation/",
+    "https://www.t-densei.com/eng/service/siemenssolutionpartner.html",
+    "https://metoree.com/companies/985/distributors/",
+    "https://www.siemens-healthineers.com/jp/business-opportunities/distributors",
+    "https://www.siemens.com/ja-jp/contact/",
+    "https://www.indexpro.co.jp/distributor/list-distributor?mcid=2623&prefcd=13&rgcd=3"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "SIEMENS Japan",
+   "results": [
+    "https://www.siemens.com/ja-jp/",
+    "https://www.siemens-healthineers.com/jp",
+    "https://www.siemens.com/en-us/",
+    "https://www.instagram.com/siemens.japan/",
+    "https://japan.ahk.de/en/membership/member-directory/siemens-k.k",
+    "https://jp.linkedin.com/jobs/siemens-jobs",
+    "https://ja.wikipedia.org/wiki/シーメンス",
+    "https://www.siemens.com/ja-jp/company/about/",
+    "https://www.siemens-energy.com/jp/ja/home.html",
+    "https://jobs.siemens.com/ja_JP/externaljobs/Home"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 11
+  },
+  {
+   "query": "SIEMENS manufacturing customer case study",
+   "results": [
+    "https://www.siemens.com/en-us/products/nx-manufacturing/customer-case-studies/",
+    "https://www.siemens.com/en-us/company/software-case-studies/",
+    "https://www.siemens.com/en-us/products/tecnomatix/case-studies/",
+    "https://www.youtube.com/playlist?list=PL1m1vu8_quoCwRdHxguq1COl6lZXtImhv",
+    "https://blogs.sw.siemens.com/teamcenter-manufacturing/category/customer-success-story/",
+    "https://www.geekplus.com/hubfs/Siemens-Case-Study%20(1).pdf?hsLang=en",
+    "https://blogs.sw.siemens.com/tecnomatix/category/customer-success-story/",
+    "https://business.linkedin.com/sell/customer-stories/siemens",
+    "https://www.featuredcustomers.com/vendor/siemens-plm/case-studies",
+    "https://blogs.sw.siemens.com/opcenter/category/customer-success-story/"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "SIEMENS white label OR reseller OR partner program",
+   "results": [
+    "https://www.siemens.com/en-us/partners/software/join-partner-program/",
+    "https://www.siemens.com/en-us/partners/software/join-partner-program/sell/",
+    "https://www.siemens.com/en-us/partners/software/join-partner-program/service/",
+    "https://www.siemens.com/en-us/partners/buildings/partner-program/",
+    "https://resources.sw.siemens.com/en-US/fact-sheet-partner-program/",
+    "https://www.siemens.com/en-us/company/customer-partner-terms/sw-partner/",
+    "https://www.youtube.com/watch?v=TXd9Uf8nM9Y",
+    "https://www.yumpu.com/en/document/view/43253250/white-paper-siemens-solution-partner-program-enabling-",
+    "https://www.siemens.com/en-us/partners/software/find-a-partner/",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "SIEMENS founded funding employees revenue",
+   "results": [
+    "https://www.siemens.com/siemensreport",
+    "https://en.wikipedia.org/wiki/Siemens",
+    "https://enrichlayer.com/company/siemens",
+    "https://wrangle.ai/talent-insights/siemens",
+    "https://www.crunchbase.com/organization/siemens",
+    "https://brief.bismarckanalysis.com/p/siemens-is-germanys-chance-for-economic",
+    "https://www.zoominfo.com/c/siemens/108806524",
+    "https://www.owler.com/company/siemens",
+    "https://www.siemens-stiftung.org/en/foundation/at-a-glance/",
+    "https://www.thecompanycheck.com/company/b/siemens/6kqxfd9uxp1u6cw8h"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com SIEMENS",
+   "results": [
+    "https://note.com/kmoriyama/n/n9179dfe9d3fe?hl=en",
+    "https://note.com/ya_ikegami/n/n74faa34d9c2e?hl=en",
+    "https://note.com/medicalconsult/n/ncb47e1b795cf?hl=en",
+    "https://note.com/sofurin56/n/n703a0a9eaa32?hl=en",
+    "https://note.com/bhrtaym/n/nc7aa4d257669?hl=en",
+    "https://note.com/better_equation/n/n018cd0a49f0e?hl=en",
+    "https://note.com/hiroki_morishima/n/nf06a3bb2061c?hl=en",
+    "https://note.com/medicalconsult/n/n8cd2d728fda2?hl=en",
+    "https://note.com/ya_ikegami/n/ne74b49c6e589?hl=en",
+    "https://note.com/daiki_aiwork/n/n4fb9e85abbd3?hl=en"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "site:x.com SIEMENS",
+   "results": [
+    "https://x.com/Siemens",
+    "https://x.com/SiemensUSA",
+    "https://x.com/siemens_press",
+    "https://x.com/siemenssoftware",
+    "https://x.com/Siemens/status/2125937619439689877",
+    "https://x.com/search?q=Siemens",
+    "https://x.com/Siemens_CNC_US",
+    "https://x.com/SiemensHealth",
+    "https://x.com/Siemens_Energy/with_replies",
+    "https://x.com/siemensUSA"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "site:linkedin.com SIEMENS",
+   "results": [
+    "https://www.linkedin.com/company/siemens",
+    "https://www.linkedin.com/company/siemens/jobs",
+    "https://www.linkedin.com/company/siemens-healthineers",
+    "https://www.linkedin.com/company/siemens-energy",
+    "https://www.linkedin.com/company/siemenssoftware",
+    "https://business.linkedin.com/sell/customer-stories/siemens",
+    "https://ng.linkedin.com/company/siemens/jobs",
+    "https://www.linkedin.com/jobs/siemens-data-analyst-jobs",
+    "https://www.linkedin.com/pulse/how-siemens-reshaped-its-business-model-accelerate-customers-digital-5ko1f",
+    "https://ca.linkedin.com/company/siemens"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com SIEMENS",
+   "results": [
+    "https://www.facebook.com/siemensusa/",
+    "https://www.facebook.com/SiemensEnergy/",
+    "https://www.facebook.com/Siemens/",
+    "https://www.facebook.com/SiemensHealthineers/",
+    "https://www.facebook.com/SiemensMobility/",
+    "https://www.facebook.com/SiemensGamesa/",
+    "https://www.facebook.com/SiemensDISoftware/",
+    "https://www.facebook.com/SiemensEnergy/photos/1626157272857786/",
+    "https://www.facebook.com/SiemensSEA/",
+    "https://www.facebook.com/SiemensUKNews/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 12
+  },
+  {
+   "query": "SIEMENS note 社長",
+   "results": [
+    "https://note.com/semiconnavi/n/n9233f014a68c",
+    "https://note.com/kusuura/n/n3c342c60e6c4",
+    "https://www.nikkei.com/article/DGXZQOUC217AE0R21C26A0000000/",
+    "https://jp.weforum.org/stories/technological-innovation/growth-mindset-reskilling-digital-transformation",
+    "https://note.com/no1s/n/n2d768124ac5d",
+    "https://agenda-note.com/global/detail/id=7997",
+    "https://www.siemens.com/ja-jp/company/leadership/management/",
+    "https://japan.zdnet.com/article/35107182/",
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://the-shashi.com/tse/5243/ceo/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "SIEMENS X 投稿",
+   "results": [
+    "https://x.com/Siemens",
+    "https://x.com/siemens_press",
+    "https://www.siemens.com/en-us/company/about/social-media/",
+    "https://trials.sw.siemens.com/ja-JP/trials/teamcenter-x-cloud-plm/",
+    "https://www.siemens-healthineers.com/computed-tomography/somatom/somatom-x-platform",
+    "https://www.siemens.com/ja-jp/products/capital/news/",
+    "https://resources.sw.siemens.com/ja-JP/fact-sheet-simcenter-x/",
+    "https://cad-kenkyujo.com/nx-x/",
+    "https://x.com/SiemensHealth",
+    "https://events.sw.siemens.com/en-US/u2uconference/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部39頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部39頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部39頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部39頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部39頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像1件／外部39頁・検索12回）"
+ }
+}

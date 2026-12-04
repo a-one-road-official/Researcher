@@ -1,0 +1,907 @@
+{
+ "name": "Tebis AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T14:06:47.530702+00:00",
+ "official_url": "https://www.tebis.com/en",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "View video / contact form",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "We develop CAD/CAM and MES software to help companies worldwide implement efficient and reliable manufacturing processes.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "As a process provider, we approach manufacturing from the individual component all the way to the end-to-end process—tailored to our customers’ needs.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions are used in single-part production—for example, in model, mold, and die manufacturing—as well as in series production of metal and plastic parts.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize your entire manufacturing process with CAD/CAM and MES",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Training, hotline, digital manufacturing environment, manufacturing expertise, software updates",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Practical consulting for greater manufacturing efficiency",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Premium software solutions for the manufacturing industry",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM software for CNC programming",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing-optimized CAD design with an automated end-to-end approach",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Automated and collision-checked: NC programs for all processes",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated quality inspection and automatic process correction",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Process solutions for the manufacturing industry",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Tebis decodes industrial complexity, acting as a process provider that transforms demanding challenges into clear, implementable solutions.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "SmartOps automates CAD/CAM for safe processes",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Tebis’ customers are among the most coveted partners in the global automotive, aerospace and production machining industries.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Safe NC processes for perfect surfaces",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Standardized die manufacturing processes that minimize tryout",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Flexible NC processes for a wide range of parts",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "You’ll find our representatives at events all around the world—we look forward to meeting you in person!",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Parametric CAD/CAM for end-to-end processes",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Since the implementation of Tebis at Secondo Mona, we’ve been manufacturing increasingly complex parts. We can approach the part precisely within half a millimeter when positioning, because we have the 3D model of the machine and tools in the library and we work in advance on collision avoidance.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Fabio Bertesina, Manufacturing Engineering NC Programmer, Secondo Mona S.p.A., Somma Lombardo (VA), Italy",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The new process enables exactly the same dies to be quickly and efficiently fabricated and tried out for multiple locations at the same time. Our die manufacturers worldwide have benefited from this process. It allowed us to very quickly produce the dies for Mexico in a standardized process.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "For a model of medium complexity, developing high-quality CAD design surfaces for the outer skin of a vehicle now takes roughly 50 hours. (Previously, it took about twice the time.)",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Video / Kontaktformular anzeigen",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Tebis Process Solutions",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "CAD/CAM- und MES-Trainings",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "das Digitalisieren Ihres erprobten Fertigungswissens und Ihrer Fertigungsumgebung sowie die digitale Abbildung Ihres organisatorischen und logistischen Auftragsdurchlaufs.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Update-Training Tebis 4.1: Unterstützung & Angebote für Schulung und Umstellung",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Tebis Service: Experten übernehmen Prozesspflege und Automation für Sie",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Sie profitieren von automatischen Software-Updates, dem Premium-Kundenservice und vom persönlichen Austausch mit anderen Tebis Anwendern. Mit anderen Worten: mit der Softwarewartung sind Sie dem",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Wettbewerb einen Sprung voraus und stellen sichere Weichen für die Zukunftsfähigkeit Ihres Unternehmens.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Von der Konstruktion bis zur Fräsbearbeitung mit 5 Achsen - unsere Service-Techniker sind kompetente Ansprechpartner",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Service und Trainings von Tebis sind sehr gut. Unsere Mitarbeiter können optimal mit der Software umgehen.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Trainings und Webinare: Mitarbeiter qualifizieren und fördern",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Trainings vermitteln schnell die Anwendung der Software – für gleichbleibend hohe Produktivität.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Praxis, Neuheiten, klare Prozesse & Funktionen, hilfreiche Tipps, Einblicke in CAD/CAM & MES",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Praxiserprobt und technisch versiert.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Digitale Zwillinge schaffen Automation und intelligente Produktion",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Die Fertigungsindustrie ist geprägt vom digitalen Wandel. Voraussetzung für die angestrebte \"intelligente Produktion\" ist eine digitale Infrastruktur. Dazu zählen Fertigungswissen und die Fertigungsressourcen genauso wie die Projektabläufe. Eine komplett digitale Infrastruktur entsteht jedoch nicht von heute auf morgen, deshalb sind es die",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Mit unseren Services machen wir Ihre Prozesse digital. Ihre Maschinen, Werkzeuge und Spannmittel sind anschließend Teil Ihrer Tebis Installation. Genauso wie Templates mit erprobten Methoden, mit Zerspanparametern und Schnittwerten.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Tiefgreifende Prozessveränderungen brauchen Zeit, Geduld und ein Team, welches neue Prozesse akzeptiert. Viel zu häufig scheitern Veränderungen am Menschen und nicht an der Technik.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Stefan Armbruster, Director Process Solutions",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Wir begleiten unsere Kunden auf ihrem Weg in die digitale Industrie 4.0-Zeit und verbessern sowohl ihre technischen CAD/CAM-Prozesse als auch ihre organisatorischen und logistischen MES-Prozesse.",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Virtuelle Abbilder Ihrer Fertigung schaffen die Basis für klare Prozesse",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Projekte digitalisieren",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "ProLeiS: Prozesse digital planen, steuern und bewerten – durchgängig",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "25 Jahre Erfahrung – mehr als 1.000 erfolgreiche Kundenprojekte",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Das Team von Tebis Process Solutions freut sich auf Sie!",
+    "url": "https://www.tebis.com/de/services",
+    "pass": 1
+   },
+   {
+    "quote": "Wählen Sie Ihre Sprache und Ihr Land",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Diese Seite ist in Ihrer Sprache nicht verfügbar.",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Integrierte Qualitätsprüfung und automatische Prozesskorrektur",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Aktuelle Prozesspakete",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Denn passende Lösungen je nach Branche, Technologie oder Prozess zu liefern, ist unsere Leidenschaft",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Erleben Sie die Tebis CAD/CAM-Software an konkreten Praxisbeispielen",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Trainings, Hotline, digitale Fertigungsumgebung und Fertigungswissen, Softwareupdates",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Virtuelle Abbilder Ihrer Fertigung schaffen die Basis für klare Prozesse",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "Projekte digitalisieren",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "ProLeiS: Prozesse digital planen, steuern und bewerten – durchgängig",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We develop CAD/CAM and MES software to help companies worldwide implement efficient and reliable manufacturing processes.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "As a process provider, we approach manufacturing from the individual component all the way to the end-to-end process—tailored to our customers’ needs.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Our solutions are used in single-part production—for example, in model, mold, and die manufacturing—as well as in series production of metal and plastic parts.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Optimize your entire manufacturing process with CAD/CAM and MES",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Training, hotline, digital manufacturing environment, manufacturing expertise, software updates",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Practical consulting for greater manufacturing efficiency",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Premium software solutions for the manufacturing industry",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "In manufacturing, many systems, tasks, and people interact—what matters most is that everything functions reliably.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Manufacturing-optimized CAD design with an automated end-to-end approach",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Process solutions for the manufacturing industry",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Tebis decodes industrial complexity, acting as a process provider that transforms demanding challenges into clear, implementable solutions.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Specializing in single-part and small-series manufacturing",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Tebis’ customers are among the most coveted partners in the global automotive, aerospace and production machining industries.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Standardized die manufacturing processes that minimize tryout",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Insights, know-how, and tips on manufacturing, digitalization, and trends",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Since the implementation of Tebis at Secondo Mona, we’ve been manufacturing increasingly complex parts. We can approach the part precisely within half a millimeter when positioning, because we have the 3D model of the machine and tools in the library and we work in advance on collision avoidance.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Fabio Bertesina, Manufacturing Engineering NC Programmer, Secondo Mona S.p.A., Somma Lombardo (VA), Italy",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "The new process enables exactly the same dies to be quickly and efficiently fabricated and tried out for multiple locations at the same time. Our die manufacturers worldwide have benefited from this process. It allowed us to very quickly produce the dies for Mexico in a standardized process.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Frank Eberhardt, Equipment manufacturing planner",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "With the Tebis job manager, structures and processes can be mostly automated. Manufacturing processes can therefore be more easily controlled and are faster, more reliable and more cost-effective",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "As a complete CAD/CAM provider, we’ve integrated increasingly more design and manufacturing technologies in Tebis",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Intelligent Manufacturing",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   },
+   {
+    "quote": "（プロライズ）は欧州自動車メーカー工機部門、金型メーカー、加工メーカーにおいて20年以上の実績をもつMES(Manufacturing Execution",
+    "url": "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "13 Tebis sales and service locations with a total of 400 employees support our customers worldwide. We also work with 20 distributors.",
+    "url": "https://www.tebis.com/en",
+    "pass": 1
+   },
+   {
+    "quote": "Starrag Technology GmbH",
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "Tebis ProLeiS - MES（製造実行システム）ソフトウェア | 丸紅情報システムズ株式会社",
+    "url": "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "pass": 3
+   },
+   {
+    "quote": "丸紅情報システムズは日本国内唯一のTebis社代理店です",
+    "url": "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内ユーザーすべての皆様をサポートします",
+    "url": "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "pass": 3
+   },
+   {
+    "quote": "Tebis ProLeiS（丸紅情報システムズ株式会社（開発元：Tebis AG））の特徴・提供形態・標準規格対応 | MES-DX",
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "pass": 3
+   },
+   {
+    "quote": "提供：丸紅情報システムズ株式会社（開発元：Tebis AG）",
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "pass": 3
+   },
+   {
+    "quote": "丸紅情報システムズ株式会社（開発元：Tebis AG）",
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "pass": 3
+   },
+   {
+    "quote": "ProLeiSはドイツのTebis AGが提供するMESで、丸紅情報システムズが日本国内唯一の代理店として販売しています",
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "pass": 3
+   },
+   {
+    "quote": "国内代理店が1社のため、サポート体制と要員数を導入前に確認しておく必要がある",
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社サオスの実務者が、貴社の現場に合わせた進め方をご提案します",
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Tebis ProLeiS（丸紅情報システムズ株式会社（開発元：Tebis AG））の... — Aug 25, 2026 · Tebis ProLeiS（丸紅情報システムズ株式会社（開発元：Tebis AG）／日本（東京都）／開発元はドイツ）の提供形態、対応業種、ISA-95・OPC UAへの対応状況、ライセンス体系を一次情報にもとづき整理しました。",
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "pass": 3
+   },
+   {
+    "quote": "Tebisについて — Tebis AG：お客様、従業員そして社会の信頼できるパートナー Tebisはオーナー企業の会社で、本社所在地はミュンヘン近郊のプラネッグです。 そして世界17カ国に代理店を構えています。",
+    "url": "https://www.tebis.com/ja/company",
+    "pass": 3
+   },
+   {
+    "quote": "Tebis - Wikipedia — Tebis (Technische Entwicklung Beratung und Individuelle Software) is a CAD / CAM software provided by Tebis AG, with headquarters in Martinsried near Munich / Germany.",
+    "url": "https://en.wikipedia.org/wiki/Tebis",
+    "pass": 3
+   },
+   {
+    "quote": "Tebis Ag Company Profile — SWOT, Financials & Market Coverage ... — Tebis Ag company profile: SWOT analysis, financial performance, competitive benchmarking, key executives, and coverage in 2 market research reports across Information Technology and Telecom. Updated October 2026.",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tebis-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Tebis AG: A reliable partner for customers, employees and society — Tebis AG: A reliable partner for customers, employees and society Tebis is a privately-owned company headquartered in Planegg near Munich, Germany, with locations in 17 countries. Our 400 employees around the world support our customers in the automotive, aerospace and industrial industries.",
+    "url": "https://www.tebis.com/en/company",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tebis - LinkedIn Die Tebis AG mit Sitz in Martinsried/München wurde vor über 30 Jahren gegründet und ist heute noch inhabergeführt. Dabei sind wir längst auch ein international aufgestellter Anbieter mit zahlreichen Niederlassungen und Handelspartnern. Die Tebis AG beschäftigt derzeit ca. 350 Mitarbeiter und ist nach wie vor auf Wachstumskurs.",
+    "url": "https://de.linkedin.com/company/tebis",
+    "pass": 3
+   },
+   {
+    "quote": "John Kowalczyk - President | Manufacturing Technology ...Flexible and future-oriented – Tebis AG restructures its ...Dagmar M. – Vorstandssprecherin und CFO | Nachhaltiges ...Tebis - LinkedIn Today I serve as President of Tebis America, where I lead the North American operations of Tebis AG, a global provider of CAD/CAM and digital manufacturing solutions. Flexible and future-oriented – Tebis AG r",
+    "url": "https://www.linkedin.com/in/john-kowalczyk-725a5267",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Tebis Technische Informationssysteme AG | MartinsriedTebis AG - FacebookFacebook - log in or sign upLog Into FacebookTebis Consulting - FacebookTebis 4.1... - Tebis Technische Informationssysteme AG ...Tebis Italia | Rivoli - Facebook Tebis Technische Informationssysteme AG, Martinsried. 817 likes · 21 talking about this · 145 were here. Decoding Complexity: Wir dekodieren industrielle Komplexität",
+    "url": "https://www.facebook.com/TebisAG/",
+    "pass": 3
+   },
+   {
+    "quote": "Tebis AG - Facebook Tebis AG - Facebook ... Tebis AG",
+    "url": "https://www.facebook.com/Tebis-AG-113584755324937/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tebis.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tebis.com/de/services",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tebis.com/de/unternehmen/partner",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tebis.com/de/unternehmen/ansprechpartner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.tebis.com/logos/tebis/brand-2026/tebis_logo_weiss_srgb_no_frame.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tebis.com/logos/socmed/industryarena-icon-white-_4_.svg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tebis.com/logos/partner-logos/it/2616/image-thumb__2616__wysiwyg-four-columns/logo_belotti.52fb9bc4.png",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.tebis.com/logos/partner-logos/679/image-thumb__679__wysiwyg-four-columns/hermle.89ae873b.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://www.marubeni-idigio.com/product/tebis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://mes-dx.com/vendors/marubeni-proleis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ejje.weblio.jp/content/%E6%97%A5%E6%9C%AC%E6%B3%95%E4%BA%BA",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.takebishi.co.jp/english/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Tebis",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubeni-idigio.com/product/tebis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/tebis",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/tebis",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://nebius.com/nebius-partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/tebis-ag/37666921",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/tebis-profile_b5cd3cb7f42e0b27",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dialectica.io/origin/company/tebis",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/company/tebis",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TebisAG/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Tebis-AG-113584755324937/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/john-kowalczyk-725a5267",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Tebis AG 日本 導入",
+   "results": [
+    "https://www.marubeni-idigio.com/product/tebis/",
+    "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "https://mes-dx.com/vendors/marubeni-proleis",
+    "https://www.tebis.com/ja/company",
+    "https://www.tebis.com/ja/services",
+    "https://www.marubeni-idigio.com/product/tebis/introduction.html",
+    "https://www.tebis.com/ja"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tebis AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ejje.weblio.jp/content/日本法人",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://www.linguee.com/japanese-english/translation/総代理店.html",
+    "https://www.takebishi.co.jp/english/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418",
+    "https://news.microsoft.com/source/asia/features/microsoft-names-miki-tsusaka-and-yang-hou-to-lead-its-business-across-asia/?lang=ja",
+    "https://news.microsoft.com/ja-jp/leadership/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tebis AG Japan",
+   "results": [
+    "https://en.wikipedia.org/wiki/Tebis",
+    "https://www.tebis.com/ja/company",
+    "https://www.marubeni-idigio.com/product/tebis/",
+    "https://www.marubeni-idigio.com/product/tebis/proleis/",
+    "https://www.marketresearchintellect.com/ja/companies/tebis-ag",
+    "https://www.maktekfuari.com/en/brand/tebis-ag",
+    "https://www.tebis.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tebis AG manufacturing customer case study",
+   "results": [
+    "https://www.tebis.com/references/portage-casting-mold/portage-case-study-layout_final.pdf",
+    "https://www.casestudies.com/company/tebis",
+    "https://www.tebis.com/en/company",
+    "https://www.casestudies.com/customer/tebis",
+    "https://www.featuredcustomers.com/vendor/tebis/case-studies",
+    "https://mtdcnc.com/case-studies/tebis-uk/this-software-brings-intelligent-manufacturing-into-the-heart-of-their-process/",
+    "https://pimcore.com/en/customers/tebis-ag_c60436"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tebis AG white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://nebius.com/nebius-partner-program",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.rubrik.com/partners",
+    "https://www.databricks.com/blog/introducing-new-databricks-partner-program-and-well-architected-framework-isvs-and-data"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tebis AG founded funding employees revenue",
+   "results": [
+    "https://www.tebis.com/en/company",
+    "https://www.zoominfo.com/c/tebis-ag/37666921",
+    "https://rocketreach.co/tebis-profile_b5cd3cb7f42e0b27",
+    "https://www.dialectica.io/origin/company/tebis",
+    "https://www.crunchbase.com/organization/tebis",
+    "https://www.northdata.com/Tebis+Technische+Informationssysteme+AG,+Planegg/Amtsgericht+München+HRB+97022",
+    "https://rocketreach.co/tebis-profile_b54ae9b9f62fa543"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Tebis AG",
+   "results": [
+    "https://note.com/worldpeace2024",
+    "https://note.com/okouchi340045",
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/light_coot554",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/kouga_yun/n/n73a8360976fc"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Tebis AG",
+   "results": [
+    "https://x.com/TebisUSA",
+    "https://x.com/hashtag/tebis",
+    "https://x.com/tebis59",
+    "https://x.com/TebisUK/status/1920865890804920418",
+    "https://x.com/Christian_Tebis",
+    "https://x.com/",
+    "https://x.com/ILattygeneral"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Tebis AG",
+   "results": [
+    "https://www.linkedin.com/company/tebis",
+    "https://de.linkedin.com/company/tebis",
+    "https://uk.linkedin.com/company/tebis",
+    "https://es.linkedin.com/company/tebis",
+    "https://www.linkedin.com/company/tebis-consulting/",
+    "https://it.linkedin.com/company/tebis",
+    "https://cn.linkedin.com/company/tebis"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Tebis AG",
+   "results": [
+    "https://www.facebook.com/TebisAG/",
+    "https://www.facebook.com/Tebis-AG-113584755324937/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/tebisconsulting/",
+    "https://www.facebook.com/TebisAG/posts/-tebis-41-release-12-mehr-leistung-integrierte-sicherheit-auf-jeder-maschine-mit/1556512202927963/",
+    "https://www.facebook.com/tebis.it/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tebis AG note 社長",
+   "results": [
+    "https://www.tebis.com/en/company",
+    "https://www.tebis.com/en/flexible-and-future-oriented---tebis-ag-restructures-its-board-of-directors/n3515",
+    "https://www.linkedin.com/in/john-kowalczyk-725a5267",
+    "https://www.cimdata.com/en/industry-summary-articles/item/27348-flexible-and-future-oriented-tebis-ag-restructures-its-board-of-directors",
+    "https://www.linkedin.com/company/tebis",
+    "https://note.com/studie_morii",
+    "https://de.linkedin.com/in/dagmar-m-363b3523a"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tebis AG X 投稿",
+   "results": [
+    "https://x.com/hashtag/tebis",
+    "https://www.tebis-cn.com/",
+    "https://www.instagram.com/tebisag/",
+    "https://support.tebis.com/s/topic/0TO7S000000k9dAWAQ/tebis-ag?language=en_US",
+    "https://x.com/TebisUSA",
+    "https://www.tebis.com/en",
+    "https://www.tebis.com/ja"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式4頁／PDF・画像4件／外部23頁・検索12回）"
+ }
+}

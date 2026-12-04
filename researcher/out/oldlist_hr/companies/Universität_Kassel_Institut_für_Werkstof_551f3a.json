@@ -1,0 +1,312 @@
+{
+ "name": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜FORMNEXT案件",
+ "researched_at": "2026-12-04T14:40:41.721867+00:00",
+ "official_url": "https://www.uni-kassel.de",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Studium und Praktikum im Ausland",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Englischsprachige Masterstudiengänge",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Presse und Öffentlichkeit",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Ausstellungswesen als Forschungsprojekt – DFG fördert neues Graduiertenkolleg",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Stellungnahme des Präsidiums der Universität Kassel",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Schneller zum Campus: Erster Teil des Radschnellwegs freigegeben",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "Hochschulöffentliche Anhörung vor der Präsidentschaftswahl",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   },
+   {
+    "quote": "bap-Preis für Kinderakademie",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Austausch über barrierefreies Bauen an hessischen Universitäten und Hochschulen",
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "pass": 1
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.uni-kassel.de/uni/index.html",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://firmeneintrag.creditreform.de/34125/6150293076/INSTITUT_FUER_WERKSTOFFTECHNIK_DER_UNIVERSITAET_KASSEL",
+    "status": "http_247",
+    "method": "http"
+   },
+   {
+    "url": "https://de.linkedin.com/showcase/werkstofftechnik-ifw/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.forschungsfinder-hessen.de/forschung-werkstoff/kassel",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://kobra.uni-kassel.de/bitstreams/705177ed-c8c6-41e1-b76e-604cae4fafc7/download",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kobra.uni-kassel.de/bitstreams/0d092289-3352-4ae8-88d1-4f956d5b0f4d/download",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://forschung.uni-kassel.de/converis/portal/detail/Organisation/2095228?lang=en_GB",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/1390590848697838/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.forschungsfinder-hessen.de/forschung-werkstoff/kassel",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://de.linkedin.com/showcase/werkstofftechnik-ifw/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik.html",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/fachgebiete/metallische-werkstoffe.html",
+    "https://firmeneintrag.creditreform.de/34125/6150293076/INSTITUT_FUER_WERKSTOFFTECHNIK_DER_UNIVERSITAET_KASSEL",
+    "https://de.linkedin.com/showcase/werkstofftechnik-ifw/",
+    "https://www.avk-tv.de/universitaet-kassel/",
+    "https://www.researchgate.net/profile/Thomas-Wegener",
+    "https://arbeitskreis-werkstofftechnik.de/mitglieder-des-waw/ifw-mw-portrait-niendorf/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe Japan",
+   "results": [
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik.html",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/fachgebiete/metallische-werkstoffe.html",
+    "https://www.forschungsfinder-hessen.de/forschung-werkstoff/kassel",
+    "https://kobra.uni-kassel.de/bitstreams/705177ed-c8c6-41e1-b76e-604cae4fafc7/download",
+    "https://kobra.uni-kassel.de/communities/9887add4-d64c-4a10-83cf-cf670cf9b8db",
+    "https://de.linkedin.com/showcase/werkstofftechnik-ifw/",
+    "https://arbeitskreis-werkstofftechnik.de/mitglieder-des-waw/ifw-mw-portrait-niendorf/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe manufacturing customer case study",
+   "results": [
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/fachgebiete/metallische-werkstoffe.html",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik.html",
+    "https://kobra.uni-kassel.de/bitstreams/0d092289-3352-4ae8-88d1-4f956d5b0f4d/download",
+    "https://forschung.uni-kassel.de/converis/portal/detail/Organisation/2095228?lang=en_GB",
+    "https://www.forschungsfinder-hessen.de/forschung-werkstoff/kassel",
+    "https://kobra.uni-kassel.de/communities/9887add4-d64c-4a10-83cf-cf670cf9b8db",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/universitaet-kassel-institut-fuer-werkstofftechnik---metallische-werkstoffe.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.facebook.com/groups/1390590848697838/",
+    "https://support.google.com/youtube/answer/72851?hl=en&co=GENIE.Platform=Android",
+    "https://aws.amazon.com/partners/programs/",
+    "https://sketchup.trimble.com/en/resellers"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe founded funding employees revenue",
+   "results": [
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik.html",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/fachgebiete/metallische-werkstoffe.html",
+    "https://www.forschungsfinder-hessen.de/forschung-werkstoff/kassel",
+    "https://de.linkedin.com/showcase/werkstofftechnik-ifw/",
+    "https://firmeneintrag.creditreform.de/34125/6150293076/INSTITUT_FUER_WERKSTOFFTECHNIK_DER_UNIVERSITAET_KASSEL",
+    "https://forschung.uni-kassel.de/converis/portal/detail/Organisation/2095228?lang=en_GB",
+    "https://arbeitskreis-werkstofftechnik.de/mitglieder-des-waw/ifw-mw-portrait-niendorf/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe",
+   "results": [
+    "https://note.com/likelifeshare/n/n329940f72014",
+    "https://note.com/bosai_x/n/n0951b15f41d7",
+    "https://note.com/techer/n/n0269885fe791",
+    "https://note.com/wise_turtle184/n/nb309ce01ef15",
+    "https://note.com/mentalcare_jnl/n/n1a2fc55534b1",
+    "https://note.com/quick_squid5246/n/na88bd2b8a706",
+    "https://note.com/news_knowledge/n/n4fe55d8adb0b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe",
+   "results": [
+    "https://x.com/Mittelalter_KS",
+    "https://jf.x.com/images/media-preview/2100892042461385153",
+    "https://jf.x.com/images/media-preview/2122680496702566461",
+    "https://jf.x.com/images/media-preview/2099855514264105144",
+    "https://jf.x.com/images/media-preview/2113894827335323663",
+    "https://jf.x.com/images/media-preview/2112344230274490875",
+    "https://x.com/celebsloveYE/status/2118450277837865154"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe",
+   "results": [
+    "https://www.facebook.com/technologieland.hessen/posts/machbarptw-raum-für-ideen-prototypen-und-austauscheine-idee-im-kopf-und-lust-sie/1423324460002006/",
+    "https://www.facebook.com/UniKassel/",
+    "https://www.facebook.com/UniKassel/posts/-behind-the-scenes-im-fachgebiet-metallische-werkstoffe-wir-nehmen-heute-bei-ins/5296220403762300/",
+    "https://www.facebook.com/UNIKATkassel/",
+    "https://www.facebook.com/UniKassel/posts/forschung-findet-nicht-nur-im-labor-sondern-auch-am-schreibtisch-stattprof-dr-in/3089045181146511/",
+    "https://www.facebook.com/technologieland.hessen/posts/-additive-manufacturing-2026-wo-innovation-auf-anwendung-trifftvom-24-bis-26-mär/1235904978743956/",
+    "https://www.facebook.com/technologieland.hessen/posts/-heute-startet-die-mse-2026-in-darmstadtbis-zum-1-oktober-kommt-die-fachcommunit/1416902073977578/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe note 社長",
+   "results": [
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/leitung-team.html",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik.html",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/fachgebiete/metallische-werkstoffe.html",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/fachgebiete/metallische-werkstoffe/team/niendorf.html",
+    "https://firmeneintrag.creditreform.de/34125/6150293076/INSTITUT_FUER_WERKSTOFFTECHNIK_DER_UNIVERSITAET_KASSEL",
+    "https://www.uni-kassel.de/maschinenbau/institute/werkstofftechnik/fachgebiete.html",
+    "https://arbeitskreis-werkstofftechnik.de/mitglieder-des-waw/ifw-mw-portrait-niendorf/",
+    "https://www.linkedin.com/posts/werkstofftechnik-ifw_ifw-werkstofftechnik-metallischewerkstoffe-activity-7236285513563877376-wUIt",
+    "https://www.linkedin.com/posts/werkstofftechnik-ifw_materialwissenschaft-werkstofftechnik-activity-7290313204663021569-HIyZ",
+    "https://www.researchgate.net/profile/Thomas-Wegener"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "Universität Kassel, Institut für Werkstofftechnik - metallische Werkstoffe X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部12頁・検索12回）"
+ }
+}

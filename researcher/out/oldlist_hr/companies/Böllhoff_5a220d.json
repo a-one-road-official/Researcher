@@ -1,0 +1,1445 @@
+{
+ "name": "Böllhoff",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T14:35:00.212517+00:00",
+ "official_url": "https://www.boellhoff.com/de-en/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$602,000",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Archimedesstrasse 1-4, Bielefeld, NRW 33649, DE",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1877",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "We also take a second look and support you in meeting the requirements of current development trends in the aerospace industry. We have been a partner to the industry for decades, providing special joining solutions.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "Often the technologies are extremely sensitive, consequently the production requirements are also extremely high. We support you with our custom joining solutions",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "Development of renewable energy is an essential component of environmental protection. This is a top priority for us; with our joining and assembly technology we do our part in shaping the energy future.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "Different weather conditions, permanent force effects through vibration and irregular capacity utilization significantly impact the individual components. These extreme influences pose a variety of challenges and requirements for the production of construction and agricultural machinery.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "Networked domestic appliances, low energy consumption and noise reduction play major roles in the manufacturing of domestic appliances. To manage this ever-increasing complexity, integral architectures must be provided. This is where we support you with our joining solutions and assembly solutions.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the invention of the first truck, the demands have increased. The integration of innovative materials, the reduction of emissions and the optimisation of payloads also require constant development of fastening technology. For example, we offer flexible and high-strength fastening solutions for lightweight construction and multi-material designs.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "For us, sustainable business therefore means being a strong partner for society and giving something back. As a company, we are actively involved in social projects and support our employees in making their own valuable contribution to the common good.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Böllhoff supports a wide variety of projects, initiatives and associations that make an important social contribution - both in our home region of East Westphalia-Lippe and beyond. We are committed to education, art and culture, the promotion of youth sports and charitable projects.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "In 2006, Wolfgang and Regina Böllhoff founded the \"Wolfgang and Regina Böllhoff Foundation\" together with their children. The foundation was established out of the heartfelt desire to promote equal opportunities and fair access to education for young people. After all, social background and personal circumstances often have a strong influence on educational opportunities.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Foundation Chairwoman Anja Böllhoff (2nd from right) with the programme directors",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Education programme \"Ich will\"",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "In the \"Ich will\" programme, the foundation supports young people in school (grades 8 to 11) or during their apprenticeship in their personal development.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out more about the \"Ich will\" education programme (German only)",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Education programme \"Hand in Hand\"",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The \"Hand in Hand\" programme supports immigrant young adults. The aim is to help them settle into society and feel at home in Germany.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Hand in Hand\" was launched in 2016 in response to the refugee crisis. With this educational programme, the Böllhoff Foundation aims to support immigrant young adults in their personal, social and professional integration.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out more about the \"Hand in Hand\" education programme (German only)",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Education programme “WortStark”",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "“WortStark” is a language development project for primary school children (years 1 and 2) that combines playful learning, creative inspiration and social empowerment.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "“WortStark” is a collaboration between the Böllhoff Foundation, the Arbeiterwohlfahrt Bielefeld association and the education office of the city of Bielefeld. The programme is offered at selected primary schools in Bielefeld.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Find out more about the “WortStark” education programme (German only)",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Being able to support and accompany young people in their development is a great privilege. I am grateful that we can make a contribution to this together with our foundation work.\"",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Foundation Chairwoman Anja Böllhoff and founding donor Dr Wolfgang W. Böllhoff talk about the establishment of the foundation, the generation change in 2022 and the work in both programmes.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Bielefeld Consensus: Pro Bielefeld e.V.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro Bielefeld Cultural Foundation",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The association has been supporting international students at Bielefeld University and Bielefeld University of Applied Sciences for over 30 years in emergency situations and with various programmes. The aim is to improve the integration of international students in the university environment. Michael W. Böllhoff is involved in the association as chairman.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The associated support association was founded in 1993 to provide a secure financial foundation for the work of the Bielefeld Medical Advice Centre. Megan Böllhoff supports the association as chairwoman.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The purpose of the Mechthild Böllhoff Foundation is to promote social, charitable and ecclesiastical causes in Israel, Palestine and Jordan.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The purpose of the Mechthild Böllhoff Foundation is to promote social, charitable and ecclesiastical causes in the Holy Land, particularly in Israel, Palestine and Jordan. Special support is given to medical treatment for the needy and the education of young people.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2024, Böllhoff France has also been a certified member of GEIQ Industrie Savoie, the business association for integration and qualification in the Savoy department. This brings together industrial companies from the region that actively promote and implement the integration of people with disabilities and people furthest from the labour market in their companies.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "With our compliance system, we ensure that rules and regulations are adhered to at all times and thus also protect our employees - in the spirit of working together as partners.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Bundle services and reduce costs: With our efficient procurement and supply systems for fasteners",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "ECOSIT® stands for ECOnomic Supply In Time. With our Kanban solution, we help you as a C-Parts supplier to achieve efficient standard parts management and automated processes. Kanban systems offer many advantages: the outsourcing of planning and warehousing as well as complex processes in logistics, the adaptation of production to current needs or the benefits of digitalisation.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "The Kanban system enables optimal logistics for your required C-parts, since only goods that are actually needed are delivered automatically in a cyclical replenishment process. This means that you benefit from 100% availability and security of supply of all C-parts while also avoiding unnecessary storage and transport costs – all with minimal procurement effort.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "With our extensive expertise, we optimise your processes and reduce costs in procurement, transport and storage.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Product range optimisation",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Fewer parts, improved technology: We standardise drives, dimensions, surfaces and property classes.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ECOSIT® systems run smooth and professional. Even setting up the ECOSIT® C-Parts Kanban system is completely straightforward.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "ECOFREIGHT is a sustainable transport concept. We only use components made from recycled plastic and we prevent empty journeys by collecting the empties at the same time as the delivery.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "When developing ECOSIT®, we sought to ensure the best possible efficiency in our customers’ supply chain management. The core purpose of C-Parts Kanban is economic efficiency: By outsourcing cost-intensive areas of logistics and automating ordering processes, our Kanban approach enables our customers to concentrate fully on their core business.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "We have also continued to simplify ECOSIT® to make it as accessible as possible for your employees. This means that our Kanban system can be easily integrated into your company processes.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Last but not least, we focus on the guaranteed availability of all C-Parts as needed. Our product range of over 100,000 catalogued C-Parts covers the entire range of C-Parts. Depending on your needs, we can also develop custom products – please feel free to contact us.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "\"Over 30 years of experience in Kanban systems – that’s what distinguishes Böllhoff. With ECOSIT®, we offer a supply and procurement system for joining technology which we tailor in cooperation with the customer to their individual requirements.\"",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "The C-Parts are delivered in our practical ECOBINs. RFID labels on the ECOBINs ensure quick and automatic order processing.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Process optimisation thanks to different dimensions for different shelf, pallet and goods sizes",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Clean and safe packaging thanks to dust protection lids",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Our digital shelf displays are an alternative to traditional labels. Pick-by-Signal prevents incorrect handling.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "The ECOPORTAL is your fast and flexible access point to all relevant information. Extensive reporting functions enable many approaches for increasing the efficiency of your system – for greater transparency and independence.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "The ECO-FLEXIBLE is available for table-top installation or for wall mounting. Simply scan the label and receive a visual and acoustic signal. In addition to detecting labels held in front of it, ECO-FLEXIBLE can also be used for letterboxes, or with a ground antenna or a shelf antenna. Online access provides information about open orders and a container overview.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "ECO-MOBILE provides you optical and acoustic feedback when you scan the label. It is small, lightweight and compact, and a practical and comfortable wearable device. It gives you online access to open orders and a container overview.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "The antenna in the floor mat reads all empty ECOBINs.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "With Floor-Scan, the antenna for reading the ECOBIN containers is integrated into a floor mat. The antenna reads all empty bins that are on a pallet or in a collection box placed on the floor mat.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We always utilise our customer’s existing processes. These are familiar to everyone. Our aim is not to change everything, but to integrate existing components into our system and build on them. What is important is that the customer ultimately has improved processes, constant availability, smooth communications.\"",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Our answer: It’s simple. First, you can use our process cost calculator without obligation to calculate your company’s savings potential - with a single click, without obligation and based on your company’s individual needs. This allows you to compare potential savings using standardised parameters with the initial and ongoing costs of a Kanban system as part of a cost-benefit analysis.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you already have experience with Kanban? Or would you like to implement your company’s first such system? Whatever your location, we will meet you there and work with you to design an ECOSIT® system tailored to the needs, processes and logistics requirements of your company.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Our ECOSITEURS will take care of your daily supplies. These ECOSIT suppliers are reliable, accredited logistics partners. In Germany and Austria alone, we have 15 affiliated partners, all of whom have been associated with Böllhoff for many years, some even for decades, and who play a significant role in our 360° joining technology. Our ECOSITEURS provide the following services for our customers:",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Nature is our inspiration. There is nothing that cannot be recycled here. All raw materials are in a continuous circulatory system. We are on the pursuit of this ideal. May it be our paper bag made from renewable wood or the bag made from a high proportion of recycled plastic. The result: significantly reduced CO₂ emissions.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/bag-packaging-with-ecopack/",
+    "pass": 1
+   },
+   {
+    "quote": "We reliably assemble the right fasteners for your application. In this way, we bundle processes, minimize unnecessary routes and thus achieve a better environmental balance for your applications. As with our entire portfolio, you can rely on our expert advice and certified quality management.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/bag-packaging-with-ecopack/",
+    "pass": 1
+   },
+   {
+    "quote": "Automated finishing: We finish a large number of different fasteners in one bag fully automatically and professionally.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/bag-packaging-with-ecopack/",
+    "pass": 1
+   },
+   {
+    "quote": "Smooth surface for optimum printing results",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/bag-packaging-with-ecopack/",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The structural change in the automotive industry is picking up speed. Trend topics, such as lightweight construction, powertrain electrification, autonomous driving and digitalization are complex and challenging. The requirements imposed on joining technology are correspondingly high. New ideas are needed. We have the right answers for contemporary automotive engineering issues",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "We also take a second look and support you in meeting the requirements of current development trends in the aerospace industry. We have been a partner to the industry for decades, providing special joining solutions.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "The history of railway technology has fascinated people for centuries. Worldwide, rail traffic volume has never been so high. The requirements that railway operators impose on rail vehicle manufacturers are correspondingly demanding. Whether screws, rivets, clinching or C-Parts management – we offer innovative and reliable solutions.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "Networked domestic appliances, low energy consumption and noise reduction play major roles in the manufacturing of domestic appliances. To manage this ever-increasing complexity, integral architectures must be provided. This is where we support you with our joining solutions and assembly solutions.",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive Global Expo",
+    "url": "https://www.boellhoff.com/de-en/",
+    "pass": 1
+   },
+   {
+    "quote": "During this time, the young people are supported by a personal mentor, take part in community activities and receive needs-based remedial teaching. In view of the shortage of skilled workers, career guidance is also becoming increasingly important, for example in skilled trades.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The aim of the association, which was founded in 2019, is to enable a larger number of leukemia patients to receive a successful bone marrow transplant.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 2024, Böllhoff France has also been a certified member of GEIQ Industrie Savoie, the business association for integration and qualification in the Savoy department. This brings together industrial companies from the region that actively promote and implement the integration of people with disabilities and people furthest from the labour market in their companies.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The successful security accreditation according to TISAX® shows that our measures for a high level of information security are bearing fruit. TISAX® (Trusted Information Security Assessment Exchange) is a cross-company assessment and exchange procedure for information security in the automotive industry.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "\"As an ECOSITEUR, I value the close contact with our customers and enjoy being responsible for complete item availability and a smooth full service. It feels good to provide customers with optimal and highly effective processes. I also like the diversity because I work with many different companies from a variety of industrial sectors.\"",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "WfbM uses RIVKLE® blind rivet nuts in wind power plants",
+    "url": "https://www.boellhoff.com/de-en/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive | Böllhoff",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The automotive industry meets 360° joining technology",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Lightweight construction, alternative drive technologies, autonomous driving, digitalisation: We understand the current trends in the automotive industry and are responding with intelligent fastening and assembly technologies.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Technological change in the automotive industry is in full swing. Modern and climate-friendly mobility are driving innovation in the development of vehicle and drive concepts. Innovative technologies and solutions are needed to achieve these ambitious goals. We support you in implementation with innovative fasteners and processing systems – all from a single source.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Automotive engineering meets 360° joining technology",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "Break stem rivet and automotive applications",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "360° joining technology in the automotive industry",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "pass": 1
+   },
+   {
+    "quote": "The aerospace industry meets 360° joining technology",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Böllhoff supports the aerospace industry with standard and engineered fastening solutions, automated assembly",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "From structural assemblies to interior fittings, propulsion systems and space applications, Böllhoff brings decades of aerospace expertise and a global manufacturing presence to every project. Our engineering teams work alongside yours to develop reliable, certified fastening solutions – and support you from prototype to series production.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "With manufacturing sites across Europe and Morocco, Böllhoff combines complementary product expertise with a",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "delivered with the responsiveness our aerospace customers expect.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Our dedicated center of excellence for aerospace nuts and washers. Böllhoff Snep delivers precision-machined components in a wide range of materials and coatings, fully compliant with the strictest aerospace standards.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Our Böllhoff Gillis site holds qualifications from major aerospace industry players, guaranteeing surface integrity and full traceability for every passivated component.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Trusted by aerospace manufacturers, Böllhoff Gillis delivers reliable cadmium plating with full traceability.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Approved by leading aerospace industry actors, our Böllhoff Gillis site performs silver coating treatments meeting the most demanding electrical and thermal application requirements.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Prototyping and additive manufacturing",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical and plant engineering",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "IATF 16949 Automotive Industries",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Large warehouses in France, Germany and the United Kingdom",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "360° Joining Technology in the aerospace industry",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Advanced joining technologies for the aerospace industry",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "BDLI – German Aerospace Industries Association",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "ADS – Aerospace, Defence, Security & Space",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "ADS represents more than 1100 businesses in the aerospace, defence, security and space sectors.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "GIFAS – French Aerospace Industries Association",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "GIMAS brings together 142 company members, supporting their development with the aerospace and space industry.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Competence leader for engineered fastening solutions in the aerospace industry",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Blind rivet nuts for Aerospace",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard nuts for aerospace industry",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Complete in-house manufacturing",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical parts for aerospace industry",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Mechanical and plant engineering is a key industry that supports and drives many other sectors and areas of the economy. It is an important driver of innovation, progress and prosperity in many countries.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/mechanical-engineering/",
+    "pass": 1
+   },
+   {
+    "quote": "Traffic volume has never been so high. The requirements imposed on rail vehicle manufacturers are correspondingly demanding. Increasingly shorter product cycles, the use of lighter and more environmentally friendly materials and global competition require innovative strength, efficiency and a high degree of flexibility.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Since the invention of the first truck, the demands for efficiency, safety and environmental compatibility have increased steadily. Today's commercial vehicles must meet the highest standards of reliability and performance. New powertrain technologies and autonomous driving systems present complex challenges to manufacturers and suppliers.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/commercial-vehicle-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "The cab of a commercial vehicle is crucial for the safe and comfortable operation of the vehicle and requires a variety of joining methods. These include the attachment of seats, dashboards and electronic systems such as the air conditioning and infotainment. These connections are exposed to different vibration loads caused by uneven roads, driving speeds and temperature fluctuations.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/commercial-vehicle-industry/",
+    "pass": 1
+   },
+   {
+    "quote": "Medical technology is one of the most future-oriented sectors in the developed world. This industry supplies innovative technologies to the medical sector worldwide. The technologies are often extremely sensitive, with correspondingly high manufacturing requirements. We support you with our custom joining solutions.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/medical-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "The manufacture of medical devices is an important aspect of the medical technology industry. The devices are often complex and require high levels of accuracy and reliability, which can result in higher costs and longer development times. As a manufacturer, you must also ensure that the devices meet strict regulatory requirements and are safe for human use.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/medical-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "WfbM uses RIVKLE® blind rivet nuts in wind power plants",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Now JULABO uses the ECOSIT® procurement and supply system from Böllhoff to supply its manufacturing areas with C-Parts. ECOSIT® stands for \"ECOnomic Supply In Time\".",
+    "url": "https://www.boellhoff.com/de-en/success-stories/julabo-relies-on-the-ecosit-supply-system/",
+    "pass": 1
+   },
+   {
+    "quote": "production line. We have been using RFID technology for years. If a product is running low, the worker simply inserts the label into the RFID Box to start the replacement process. We ensure that all items are available at all times, to the complete satisfaction of our customers.",
+    "url": "https://www.boellhoff.com/de-en/success-stories/julabo-relies-on-the-ecosit-supply-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Philipp Deotto, JULABO warehouse employee, uses the Pick-by-Signal function with the ECOSIT® ECOLABEL",
+    "url": "https://www.boellhoff.com/de-en/success-stories/julabo-relies-on-the-ecosit-supply-system/",
+    "pass": 1
+   },
+   {
+    "quote": "RIVSET® Automation EH self-pierce riveting systems for Vietnamese automobile manufacturer VinFast | Böllhoff",
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-automation-eh-self-pierce-riveting-systems-for-vietnamese-automobile-manufacturer-vinfast/",
+    "pass": 1
+   },
+   {
+    "quote": "Our joining solutions in the Vietnamese car manufacturer’s models",
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-automation-eh-self-pierce-riveting-systems-for-vietnamese-automobile-manufacturer-vinfast/",
+    "pass": 1
+   },
+   {
+    "quote": "The Vietnamese car manufacturer VinFast uses our RIVSET® Automation EH self-pierce riveting systems in the production of its Lux models. VinFast is a member of Vingroup - one of the largest private conglomerates in Asia. VinFast is Vietnam’s first domestic car brand and is set to conquer the international automotive world.",
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-automation-eh-self-pierce-riveting-systems-for-vietnamese-automobile-manufacturer-vinfast/",
+    "pass": 1
+   },
+   {
+    "quote": "As an expert in fastening and joining technology, Böllhoff and its newly established joint venture Bollhoff Vietnam is supporting the Vietnamese automotive company in the local manufacture of the Lux models. The RIVSET® self-pierce riveting technology is one of the solutions used in the car body production.",
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-automation-eh-self-pierce-riveting-systems-for-vietnamese-automobile-manufacturer-vinfast/",
+    "pass": 1
+   },
+   {
+    "quote": "360° joining technology in the automotive industry",
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-automation-eh-self-pierce-riveting-systems-for-vietnamese-automobile-manufacturer-vinfast/",
+    "pass": 1
+   },
+   {
+    "quote": "Since 1909, the Morgan Motors Company has been manufacturing sports cars which enjoy cult status and feature a compelling mixture of traditional craftsmanship and modern technology.",
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-self-pierce-rivets-in-the-car-body-of-the-morgan-plus-six/",
+    "pass": 1
+   },
+   {
+    "quote": "\"We test components made from a wide variety of materials with numerous test methods: from mechanical-technological tests to corrosion tests to damage analysis. It doesn’t matter whether it is a Böllhoff product or a product from another manufacturer.\"",
+    "url": "https://www.boellhoff.com/de-en/services/accredited-test-laboratory/",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "As a fourth-generation family business with regional roots, we have always put people at the heart of everything we do. This includes not only our employees, customers and business partners - but also the society in which we live.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "For us, sustainable business therefore means being a strong partner for society and giving something back. As a company, we are actively involved in social projects and support our employees in making their own valuable contribution to the common good.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "With our \"Volunteering together\" initiative, we have been supporting the personal commitment of our employees since 2010.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The aim of the association, which was founded in 2019, is to enable a larger number of leukemia patients to receive a successful bone marrow transplant.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees at our site in Brazil participating in a bone marrow donation campaign",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "\"If our efforts are enough to save one life, we have already fulfilled part of our mission!\"",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Company-wide guidelines and rules form the basis for the daily actions of all Böllhoff Group employees. This is because we can only be a reliable partner to our customers, suppliers and other stakeholders by acting in accordance with the law and regulations and by being transparent.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "We record all rules in our globally applicable compliance guidelines, which are binding for all employees. The compliance guideline is part of the induction plan for employees who are new to the company. In addition, the guideline can be viewed at any time in several language versions on our intranet.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "With our compliance system, we ensure that rules and regulations are adhered to at all times and thus also protect our employees - in the spirit of working together as partners.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "We are constantly developing our internal compliance system. We actively involve all employees in this process.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The highest level of IT security is essential. It is important to ensure the protection of intellectual property and confidential information at all times - regardless of whether it concerns sensitive data from business partners, employees' personal data or our company data.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "Equally important: At Böllhoff, all employees are involved in the topic of IT security and trained accordingly. Our IT security guidelines are available throughout the company. They set out binding rules of conduct and provides basic knowledge on data protection and information security. We also organise security awareness training for all employees with computer access.",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "The assessment was carried out by TÜV Rheinland i-sec GmbH. TISAX® results are not intended for the general public and can therefore only be accessed via the ENX portal at",
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "pass": 1
+   },
+   {
+    "quote": "We have also continued to simplify ECOSIT® to make it as accessible as possible for your employees. This means that our Kanban system can be easily integrated into your company processes.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Our answer: It’s simple. First, you can use our process cost calculator without obligation to calculate your company’s savings potential - with a single click, without obligation and based on your company’s individual needs. This allows you to compare potential savings using standardised parameters with the initial and ongoing costs of a Kanban system as part of a cost-benefit analysis.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "100% inspection: Light barrier checks, final weight checks and defined random sampling.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/bag-packaging-with-ecopack/",
+    "pass": 1
+   },
+   {
+    "quote": "Tampering protection for KWD with PARRYPLUG®",
+    "url": "https://www.boellhoff.com/de-en/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "The innovative tampering protection PARRYPLUG® for screw connections convinced KWD and prevents unauthorized loosening of connections.",
+    "url": "https://www.boellhoff.com/de-en/success-stories/",
+    "pass": 1
+   },
+   {
+    "quote": "We have supported various industry leaders in the field of railway-specific fasteners for over thirty years. As part of our 360° joining technology, we supply you with C-parts, standard parts, parts based on drawings, and Kanban solutions such as our efficient ECOSIT® system.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "PARRYPLUG® protection against tampering protects against unauthorised tampering with screw connections",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "Tampering protection for KWD with PARRYPLUG®",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "The innovative tampering protection PARRYPLUG® for screw connections convinced KWD and prevents unauthorized loosening of connections.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/railway/",
+    "pass": 1
+   },
+   {
+    "quote": "To minimise downtime in medical devices, it is important that maintenance and repair work can be carried out quickly and easily. Our SNAPLOC® plug-in connections enable easy assembly and disassembly of panels in order to quickly access the technology behind them.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/medical-technology/",
+    "pass": 1
+   },
+   {
+    "quote": "Energy distribution is an important part of the energy supply system. It enables energy to be transmitted from producers to consumers. Reliable and efficient transmission networks are vital. Reliable connection of the components is crucial to ensure the robustness and security of the transmission network.",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/energy/",
+    "pass": 1
+   },
+   {
+    "quote": "Employees working with an ECOSIT® RFID supply system",
+    "url": "https://www.boellhoff.com/de-en/success-stories/trox-relies-on-the-ecosit-rfid-supply-system/",
+    "pass": 1
+   },
+   {
+    "quote": "Sample image: Employees working with an ECOSIT® RFID supply system",
+    "url": "https://www.boellhoff.com/de-en/success-stories/trox-relies-on-the-ecosit-rfid-supply-system/",
+    "pass": 1
+   },
+   {
+    "quote": "The test procedures at our physical‑technical test laboratory are accredited in accordance with DIN EN ISO/IEC 17025:2018 guidelines. The accreditation applies to the procedures listed in the annex to the accreditation certificate.",
+    "url": "https://www.boellhoff.com/de-en/services/accredited-test-laboratory/",
+    "pass": 1
+   },
+   {
+    "quote": "€809 Mio. Revenue",
+    "url": "https://www.ivoflow.com/customers/case-studies/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "3,400 Employees",
+    "url": "https://www.ivoflow.com/customers/case-studies/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "How Böllhoff grows fastening technology revenue 8.6% with Acto | Acto",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "With more than 100,000 products and customers worldwide, Böllhoff encountered a challenge familiar to manufacturing industry leaders: massive volumes of customer data and transaction histories scattered across multiple systems made it nearly impossible for sales teams to uncover hidden revenue opportunities and act on them proactively.",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Daily Prioritized Revenue Opportunities for Sales",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "The implementation of Acto at Böllhoff had a clear objective: to create a central, intelligent platform that seamlessly integrates all relevant data from ERP, CRM, and other sources. The sales team should receive prioritized and directly actionable insights at a glance to focus on the highest-revenue potential opportunities.",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "8.6% more revenue in fastening technology",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "8.6% Revenue Growth: Pilot results demonstrated an 8.6% revenue increase among Acto users versus non-users. AI-driven analytics empowered sales teams to identify and capitalize on previously hidden, high-value customer opportunities.",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Arrange a conversation",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Group Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Group Revenue",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Böllhoff Group",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Böllhoff Group?",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Group generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Böllhoff Group have?",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Last but not least, we focus on the guaranteed availability of all C-Parts as needed. Our product range of over 100,000 catalogued C-Parts covers the entire range of C-Parts. Depending on your needs, we can also develop custom products – please feel free to contact us.",
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have specific requirements? If so, please contact us!",
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "pass": 1
+   },
+   {
+    "quote": "Let us show you how ivoflow can support your business. We are ready to showcase our procurement management system. Together we will find the perfect solution for your company. Feel free to give us a call or e-mail us today!",
+    "url": "https://www.ivoflow.com/customers/case-studies/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "サービス | Böllhoff - boellhoff.com — アプリケーションのアドバイス、実験室での接合テスト、詳細なご質問など、どのようなご要望にもお応えします。 私たちのサービスをぜひご活用ください。 This site will give you an overview of the Böllhoff services - from application engineering advice to independent testing of connections and fasteners in the laboratory.",
+    "url": "https://www.boellhoff.com/jp-ja/サービス/",
+    "pass": 3
+   },
+   {
+    "quote": "世界各地の拠点 | Böllhoff — 製品の迅速な供給と密接な協力のために、私たちは世界中でお客様のご要望にお応えしています！ 世界のBöllhoffグループ – いつも身近に。 Böllhoffでは、フルサービスの接合技術とは、常にお客様の近くにいることでもあります。 上海、デトロイト、イル・ド・フランス、ルール地方 – ワールドワイド展開に展開している世界3,300人以上の従業員が、お客様を成功に導くために、開発をお手伝いさせていただきます。 世界46ヶ所の拠点に広がる緊密なネットワークで、お客様のご要望にお応えします。 世界26ヶ国に自社拠点を整備しています。 当社は、子会社が存在しない地域においては、販売代理店と緊密に連携しています。",
+    "url": "https://www.boellhoff.com/jp-ja/世界各地の拠点/",
+    "pass": 3
+   },
+   {
+    "quote": "Locations worldwide | Böllhoff - boellhoff.com — At Böllhoff, full-service joining technology also means always being close to you. In Shanghai, Detroit, the Île-de-France or Ruhr area – our more than 3,300 employees are at your service wherever you want to create successful connections.",
+    "url": "https://www.boellhoff.com/de-en/locations-worldwide/",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff | ユサキオートメーション / 日本 | ユサキ・オートメーショ... — Böllhoff の製品は ユサキ・オートメーション合同会社 で購入できます。 幅広い種類のオリジナル Böllhoff 製品を取り揃え、お客様の産業ニーズにお応えします。",
+    "url": "https://www.yusaki-japan.com/bollhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff | 日本 - yusaki.ne.jp — Böllhoff製品は日本にてユサキ・オートメーション合同会社が販売中。正規代理店、パートナー、またはリセラーではありませんが、迅速な配送、豊富な品揃え、競争力のある価格でご提供します。",
+    "url": "https://www.yusaki.ne.jp/ブランド/Böllhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Success stories | Böllhoff - boellhoff.com — Gain an insight into some selected customer projects. It is the basis for mutual success. Just take a look inside and be inspired by our 360° joining technology. Perhaps we will write the next success story with you.",
+    "url": "https://www.boellhoff.com/us-en/success-stories/",
+    "pass": 3
+   },
+   {
+    "quote": "Procurement Agility in Volatile Markets | Böllhoff — The family-owned company Böllhoff, a globally active partner for joining technology headquartered in Bielefeld, addressed market challenges by driving a clear set of measures: material cost savings, inventory reductions, the introduction of digital tools, and comprehensive cost-reduction programs.",
+    "url": "https://www.ivoflow.com/customers/case-studies/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "How Böllhoff Increases Its Fastening Technology Revenue by 8. ... — With 43 facilities across 26 countries on 5 continents, Böllhoff serves a global customer base through its extensive distribution network. Through continuous investment in R&D, the company drives technological innovation and actively shapes the future of fastening technology.",
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Acto Case Study: Bollhoff – How Böllhoff Increases Its ... — Bollhoff (Machinery) partnered with Acto (Computer Software) to solve key challenges. \"How Böllhoff Increases Its Fastening Technology Revenue by 8.6% with Acto\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/hey-acto/case-study/how-bollhoff-increases-its-fastening-technology-revenue-by-86-with-acto",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff × A11: A New Business, Built Fast — A11 helped Böllhoff build a new, independent business unit alongside its legacy core, proving the market opportunity in the first test phase.",
+    "url": "https://www.a11.com/case-study/Boellhoff",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Group Revenue, Funding & Valuation - prospeo.io — Over 3,300 employees are shaping the future of joining technology – both at our headquarters in Bielefeld, Germany, and at our subsidiaries around the world. As a result, we achieved a total turnover of around 754 million euros in 2024.",
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Annual Report 2025 — The BFP has been a fixed part of employee development at Böllhoff since 1994, with more than 200 employees having taken part to date. Currently, 11 participants are completing the programme from 2024 to 2026 – the 21st BFP cohort.",
+    "url": "https://d3pvl60m7a4hcd.cloudfront.net/asset/948671838973/document_3ouppuflrt025f7jtghdnv3e2i/CCB1100_26-V1-EN+Annual+Report+2025.pdf?content-disposition=inline",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Group Information - RocketReachWilhelm Böllhoff - Overview, News & Similar companies ...Böllhoff Annual Report 2020 - boellhoff.com — Böllhoff Group is an Industrial Machinery Manufacturing, Business Services General, and Engineered and own manufactured special fasteners company located in Bielefeld, North Rhine-Westphalia with $814.7 million in revenue and 1,486 employees. Operating with",
+    "url": "https://rocketreach.co/bollhoff-group-profile_b5ce42e0f42e097f",
+    "pass": 3
+   },
+   {
+    "quote": "Wilhelm Böllhoff - Overview, News & Similar companies ... — Operating with a significant global footprint, Wilhelm Böllhoff employs between 1,000 and 5,000 individuals across its worldwide subsidiaries, all dedicated to advancing joining technology. The company's substantial scale is reflected in its revenue of $847.1M.",
+    "url": "https://www.zoominfo.com/c/böllhoff-group/15977564",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Annual Report 2020 - boellhoff.com — We are indebted to our more than 3,000 employees around the world for their efforts in navigating these undulations and sharp fluctuations in the global economy. Despite the numerous challenges we faced, we were able to achieve a satisfactory year-end result – and so our thanks go out to them.",
+    "url": "https://media.boellhoff.com/files/pdf13/annual-report-2020-en-9011.pdf",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Böllhoff Group - LinkedIn Böllhoff is a competence leader in 360° Joining Technology. As a family-run company, we have stood for long-term success through innovative capacity and local presence since 1877.",
+    "url": "https://www.linkedin.com/company/boellhoff-group",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff United States - LinkedIn The Böllhoff Group is a competence leader in 360° Joining Technology. As a family-run company, we have stood for long-term success through innovative capacity and local presence since 1877.",
+    "url": "https://www.linkedin.com/showcase/boellhoff-united-states/",
+    "pass": 3
+   },
+   {
+    "quote": "Dr. Dominik Böllhoff – Abteilungsleiter Staatsmodernisierung ...Böllhoff Brasil | LinkedInDr. Jörg Böllhoff – . | LinkedInBöllhoff Romania | LinkedInBÖLLHOFF Argentina - LinkedIn Sehen Sie sich das Profil von Dr. Dominik Böllhoff auf LinkedIn, einer professionellen Community mit mehr als 1 Milliarde Mitgliedern, an. No Brasil desde 1964, a Böllhoff Brasil está atualmente sediada em Jundiaí, interi",
+    "url": "https://de.linkedin.com/in/dr-dominik-böllhoff-5323b92a7",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff Brasil | LinkedIn No Brasil desde 1964, a Böllhoff Brasil está atualmente sediada em Jundiaí, interior de São Paulo e emprega aproximadamente 240 funcionários. Além da paixão por fixações de sucesso, os...",
+    "url": "https://br.linkedin.com/showcase/boellhoff-brazil/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Böllhoff GmbH | FacebookBöllhoff - FacebookBöllhoff - Drhleny Cup 2021 - FacebookFacebook - log in or sign upLog Into FacebookRainer Böllhoff (@rainer.bollhoff) • Facebook, Connect with ...Judith Böllhoff Profiles - Facebook This may be because of a technical error that we're working to get fixed. Try reloading this page. Böllhoff - Facebook ... Böllhoff Event by Mirek Svoboda on Saturday, July 31",
+    "url": "https://www.facebook.com/Böllhoff-GmbH-207586949266355/",
+    "pass": 3
+   },
+   {
+    "quote": "Böllhoff - Facebook Böllhoff - Facebook ... Böllhoff",
+    "url": "https://www.facebook.com/pages/Böllhoff/231709484280227/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.boellhoff.com/de-en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/sustainability/partnership/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/c-parts-management-with-ecosit/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/products/supply-chain-solutions/bag-packaging-with-ecopack/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/success-stories/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/automotive/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/aerospace/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/mechanical-engineering/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/railway/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/commercial-vehicle-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/medical-technology/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/energy/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/construction-and-agricultural-machinery-industry/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/industry-solutions/domestic-appliances/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/success-stories/julabo-relies-on-the-ecosit-supply-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/success-stories/trox-relies-on-the-ecosit-rfid-supply-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/success-stories/boellhoff-technologies-supports-the-development-of-the-ctu-in-prague-student-formula-car/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-automation-eh-self-pierce-riveting-systems-for-vietnamese-automobile-manufacturer-vinfast/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/success-stories/rivset-self-pierce-rivets-in-the-car-body-of-the-morgan-plus-six/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.boellhoff.com/de-en/services/accredited-test-laboratory/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://d3pvl60m7a4hcd.cloudfront.net/image/948671838973/image_jcam2lu8vd4u3342h69vn0nl5d/-C1080x720%2C420%2C0-S530-FWEBP",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://d3pvl60m7a4hcd.cloudfront.net/image/948671838973/image_g9o33no2jt03d0dqppkdrbmg3t/-C2785x1854%2C339%2C384-S575-FWEBP",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%83%8A%E3%83%8F%E3%83%BC",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/bollhoff",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ivoflow.com/customers/case-studies/boellhoff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.heyacto.com/en/customers/boellhoff",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/hey-acto/case-study/how-bollhoff-increases-its-fastening-technology-revenue-by-86-with-acto",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.servicenow.com/partners.html",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://prospeo.io/c/bollhoff-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://d3pvl60m7a4hcd.cloudfront.net/asset/948671838973/document_3ouppuflrt025f7jtghdnv3e2i/CCB1100_26-V1-EN+Annual+Report+2025.pdf?content-disposition=inline",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://rocketreach.co/bollhoff-group-profile_b5ce42e0f42e097f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/bo%CC%88llhoff-group/15977564",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/boellhoff-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/showcase/boellhoff-united-states/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/dr-dominik-böllhoff-5323b92a7",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://br.linkedin.com/showcase/boellhoff-brazil/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Böllhoff-GmbH-207586949266355/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/pages/Böllhoff/231709484280227/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Böllhoff 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Böllhoff 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://ja.wikipedia.org/wiki/ダナハー",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.balluff.com/my/home",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki",
+    "https://jpmktg.winbond.com/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "Böllhoff Japan",
+   "results": [
+    "https://www.boellhoff.com/jp-ja/サービス/",
+    "https://www.boellhoff.com/jp-ja/世界各地の拠点/",
+    "https://www.boellhoff.com/de-en/locations-worldwide/",
+    "https://www.yusaki-japan.com/bollhoff",
+    "https://www.yusaki.ne.jp/ブランド/Böllhoff",
+    "https://www.boellhoff.com/jp-ja/",
+    "https://www.boellhoff.com/jp-ja/連絡先/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Böllhoff manufacturing customer case study",
+   "results": [
+    "https://www.boellhoff.com/us-en/success-stories/",
+    "https://www.ivoflow.com/customers/case-studies/boellhoff",
+    "https://www.heyacto.com/en/customers/boellhoff",
+    "https://www.casestudies.com/company/hey-acto/case-study/how-bollhoff-increases-its-fastening-technology-revenue-by-86-with-acto",
+    "https://www.a11.com/case-study/Boellhoff",
+    "https://www.kolum.ai/en/case-studies/boellhoff",
+    "https://www.youtube.com/watch?v=BkfkabQYgWM"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Böllhoff white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://www.servicenow.com/partners.html",
+    "https://upcloud.com/partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Böllhoff founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/bollhoff-group-revenue",
+    "https://d3pvl60m7a4hcd.cloudfront.net/asset/948671838973/document_3ouppuflrt025f7jtghdnv3e2i/CCB1100_26-V1-EN+Annual+Report+2025.pdf?content-disposition=inline",
+    "https://rocketreach.co/bollhoff-group-profile_b5ce42e0f42e097f",
+    "https://www.zoominfo.com/c/böllhoff-group/15977564",
+    "https://media.boellhoff.com/files/pdf13/annual-report-2020-en-9011.pdf",
+    "https://www.boellhoff.com/ch-en/news/boellhoff-group-annual-report-2023/",
+    "https://d3pvl60m7a4hcd.cloudfront.net/asset/948671838973/document_9uq9ioii017a7a6nf9bemmss46/9011_25-V1-EN+Annual+report+2024.pdf?content-disposition=inline"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Böllhoff",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/taida_reizi/n/nce434b91bd49",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Böllhoff",
+   "results": [
+    "https://x.com/",
+    "https://x.com/MilArchive1978/status/2127157803907248284",
+    "https://x.com/BoellhoffU",
+    "https://x.com/sonson_Eupho/status/2128329373485068336",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://x.com/devilfruitbat/status/2128047972185502030",
+    "https://x.com/bnicholsonsmith/status/2127468963319996496"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Böllhoff",
+   "results": [
+    "https://www.linkedin.com/company/boellhoff-group",
+    "https://www.linkedin.com/showcase/boellhoff-united-states/",
+    "https://de.linkedin.com/in/dr-dominik-böllhoff-5323b92a7",
+    "https://br.linkedin.com/showcase/boellhoff-brazil/",
+    "https://de.linkedin.com/in/dr-jörg-böllhoff-87ba4b170",
+    "https://ro.linkedin.com/showcase/boellhoff-romania/",
+    "https://ar.linkedin.com/company/boellhoff-argentina",
+    "https://es.linkedin.com/showcase/boellhoff-spain/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 8
+  },
+  {
+   "query": "site:facebook.com Böllhoff",
+   "results": [
+    "https://www.facebook.com/Böllhoff-GmbH-207586949266355/",
+    "https://www.facebook.com/pages/Böllhoff/231709484280227/",
+    "https://lite.facebook.com/",
+    "https://secure.facebook.com/login/",
+    "https://www.facebook.com/rainer.bollhoff/",
+    "https://www.facebook.com/public/Judith-Böllhoff/",
+    "https://apps.facebook.com/events/858221598260369/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Böllhoff note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://www.boellhoff.com/jp-ja/boellhoffグループからのお知らせ/boellhoffグループ会社経営を強化/",
+    "https://www.boellhoff.com/jp-ja/沿革/",
+    "https://craft.co/bollhoff/executives"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Böllhoff X 投稿",
+   "results": [
+    "https://www.boellhoff.com/jp-ja/",
+    "https://www.boellhoff.com/us-en/",
+    "https://bsp.boellhoff.com/ngastras/astras.R6/WFE/public/master/en/US/-/login",
+    "https://x.com/BoellhoffU",
+    "https://x4portal.boellhoff.com/X4.0web/",
+    "https://x.com/thsottiaux/status/2128180097371021400",
+    "https://media.boellhoff.com/files/pdf13/snaploc-vibration-and-noise-decoupling-plug-in-connections-en-4350.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部22頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部22頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部22頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像2件／外部22頁・検索12回）"
+ }
+}

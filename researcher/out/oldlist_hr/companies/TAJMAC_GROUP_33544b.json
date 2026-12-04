@@ -1,0 +1,806 @@
+{
+ "name": "TAJMAC GROUP",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T14:02:37.462083+00:00",
+ "official_url": "https://www.tajmac-zps.cz/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Vývoj, výroba a prodej obráběcích strojů • TAJMAC-ZPS",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Souhlasem se sdílením dat nám poskytnete informace, které potřebujeme pro zlepšování, analýzu a marketing napříč těmito webovými stránkami.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Dále souhlasíte s předáním údajů třetím stranám a mimo EU. Prohlašujeme, že Vámi poskytnuté informace jsou zabezpečeny proti zneužití.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Dejte nám prosím vědět, která data nám a našim partnerům dovolíte zpracovat.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Webové stránky potřebují technická data pro správné fungování. Bez těchto dat by nebylo možné například vyhledávat, přehrát video nebo dokončit objednávku v e-shopu.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Analytické a statistické údaje nám pomáhají pochopit, jaké funkce jsou vaše oblíbené, co nám na webu nefunguje, jaké zařízení pro prohlížení stránek používáte a mnoho dalších.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Marketingová data nám prozradí, na které reklamy jste klikli nebo jak jsou naše kampaně na sociálních sítích úspěšné.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Digitální produkty ReCON",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Výrobní program společnosti TAJMAC-ZPS, a. s., se skládá z vysoce výkonných obráběcích center, dlouhotočných automatů a vícevřetenových automatů. Stroje se uplatňují v nejnáročnějších průmyslových odvětvích na všech světových trzích a získaly si velmi dobrou pověst pro svoje vysoké technické parametry, přesnost a spolehlivost.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Tradiční koncepce vačkami ovládaných soustružnických automatů vhodných pro velkosériovou a hromadnou výrobu. Základní provedení se 6 nebo 8 vřeteny, řízenými motory pro pohon vřeten a posuvů.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Plně CNC řízené stroje v provedení s 4, 6 a 8 vřeteny. Vhodné pro sériovou výrobu technologicky velmi náročných dílců.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Představujeme svým zákazníkům vysoce produktivní dlouhotočné automaty na obrábění dílců z tyčového materiálu, ze čtyřhranu i šestihranu. Tyto automatické soustruhy s posuvným vřeteníkem rozšířily výrobní program TAJMAC-ZPS a. s. po akvizici fy MANURHIN K’MX v roce 2004 a převedením výroby z Mulhouse do Zlína.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Stroj už dávno není jen železo, které produkuje další železo. Ovládací systémy stroje jsou čím dál více sofistikovanější a umožňují nám s nimi pracovat více do hloubky.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Proto se TAJMAC-ZPS, a.s., zaměřil také na digitální řešení, které nám umožní se stroji lépe pracovat, kontrolovat jejich stavy a digitálně zlepšovat jejich vlastnosti. Jedná se především o produkty v",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "produktové řadě ReCON",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "– standardizovaný protokol pro čtení dat ze stroje pomocí OPC UA serveru s možností rozšíření o MS SQL/MariaDB databázi. Možnost postavení jednoduchého PowerBI reportingu",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "– včetně APS, CMMS, REP. Monitorovací systém pro výrobu a montáže, měření výkonu strojů / pracovišť / zaměstnanců, OEE, Real-Time Data, zlepšení efektivity výrobních procesů, Local-cloud varianta nebo cloudová MS AZURE",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "– dílenské plánování výroby a fronta práce, přehledná vizualizace průběhu dávky, vyhodnocení produktivity pro každou operaci",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "– evidence poruch na stroji, plánování preventivní údržby, ticketovací systém poruch",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "– standardizované reporty, možnost propojení PowerBI",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "– připravte se na EURO7, reporting SCOPE 2, spotřeba elektrické energie, stlačeného vzduchu, nákladovost výrobku",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "– inprocesní měření kusů a online korekce do ŘS, záznamy měření kusů, evidence OK/NOK",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Hlavním cílem tohoto odvětví je dosáhnout větší efektivity a optimalizace ve výrobním procesu. Jedním z našich klíčových nástrojů pro dosažení tohoto cíle je naše inovativní platforma ReCON OPC UA.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Nespornou výhodou automatizace je snížení lidské chybovosti a závislosti na manuálních procesech. Díky tomu jsme schopni dosáhnout vyšší kvality výroby a optimalizovat využití zdrojů.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Názorným příkladem této technologie je například Výrobní buňka 4.0, která je schopna jejím provozem stáhnout náklady na přípravný čas tak, že jsme schopni vyrábět malosériovou výrobu za cenu velkosériové.",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Souhlasem se sdílením dat nám poskytnete informace, které potřebujeme pro zlepšování, analýzu a marketing napříč těmito webovými stránkami.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Dále souhlasíte s předáním údajů třetím stranám a mimo EU. Prohlašujeme, že Vámi poskytnuté informace jsou zabezpečeny proti zneužití.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Dejte nám prosím vědět, která data nám a našim partnerům dovolíte zpracovat.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Webové stránky potřebují technická data pro správné fungování. Bez těchto dat by nebylo možné například vyhledávat, přehrát video nebo dokončit objednávku v e-shopu.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Analytické a statistické údaje nám pomáhají pochopit, jaké funkce jsou vaše oblíbené, co nám na webu nefunguje, jaké zařízení pro prohlížení stránek používáte a mnoho dalších.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Marketingová data nám prozradí, na které reklamy jste klikli nebo jak jsou naše kampaně na sociálních sítích úspěšné.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Digitální produkty ReCON",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Výrobní program společnosti TAJMAC-ZPS, a. s., se skládá z vysoce výkonných obráběcích center, dlouhotočných automatů a vícevřetenových automatů. Stroje se uplatňují v nejnáročnějších průmyslových odvětvích na všech světových trzích a získaly si velmi dobrou pověst pro svoje vysoké technické parametry, přesnost a spolehlivost.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Tradiční koncepce vačkami ovládaných soustružnických automatů vhodných pro velkosériovou a hromadnou výrobu. Základní provedení se 6 nebo 8 vřeteny, řízenými motory pro pohon vřeten a posuvů.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Plně CNC řízené stroje v provedení s 4, 6 a 8 vřeteny. Vhodné pro sériovou výrobu technologicky velmi náročných dílců.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Představujeme svým zákazníkům vysoce produktivní dlouhotočné automaty na obrábění dílců z tyčového materiálu, ze čtyřhranu i šestihranu. Tyto automatické soustruhy s posuvným vřeteníkem rozšířily výrobní program TAJMAC-ZPS a. s. po akvizici fy MANURHIN K’MX v roce 2004 a převedením výroby z Mulhouse do Zlína.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Stroj už dávno není jen železo, které produkuje další železo. Ovládací systémy stroje jsou čím dál více sofistikovanější a umožňují nám s nimi pracovat více do hloubky.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Proto se TAJMAC-ZPS, a.s., zaměřil také na digitální řešení, které nám umožní se stroji lépe pracovat, kontrolovat jejich stavy a digitálně zlepšovat jejich vlastnosti. Jedná se především o produkty v",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "produktové řadě ReCON",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "– standardizovaný protokol pro čtení dat ze stroje pomocí OPC UA serveru s možností rozšíření o MS SQL/MariaDB databázi. Možnost postavení jednoduchého PowerBI reportingu",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "– včetně APS, CMMS, REP. Monitorovací systém pro výrobu a montáže, měření výkonu strojů / pracovišť / zaměstnanců, OEE, Real-Time Data, zlepšení efektivity výrobních procesů, Local-cloud varianta nebo cloudová MS AZURE",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "– dílenské plánování výroby a fronta práce, přehledná vizualizace průběhu dávky, vyhodnocení produktivity pro každou operaci",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "– evidence poruch na stroji, plánování preventivní údržby, ticketovací systém poruch",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "– standardizované reporty, možnost propojení PowerBI",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "– připravte se na EURO7, reporting SCOPE 2, spotřeba elektrické energie, stlačeného vzduchu, nákladovost výrobku",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "– inprocesní měření kusů a online korekce do ŘS, záznamy měření kusů, evidence OK/NOK",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Hlavním cílem tohoto odvětví je dosáhnout větší efektivity a optimalizace ve výrobním procesu. Jedním z našich klíčových nástrojů pro dosažení tohoto cíle je naše inovativní platforma ReCON OPC UA.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Nespornou výhodou automatizace je snížení lidské chybovosti a závislosti na manuálních procesech. Díky tomu jsme schopni dosáhnout vyšší kvality výroby a optimalizovat využití zdrojů.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Názorným příkladem této technologie je například Výrobní buňka 4.0, která je schopna jejím provozem stáhnout náklady na přípravný čas tak, že jsme schopni vyrábět malosériovou výrobu za cenu velkosériové.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Pracovní posuv: 40 m/min",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "The following pages represent an introduction to the TAJMAC Group companies and their products.",
+    "url": "http://www.tajmacgroup.com/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Each market has different needs, but all the companies share the same vision and the same goal, that is to provide quality, service and support to the metalworking companies.",
+    "url": "http://www.tajmacgroup.com/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "We provide simple solutions for complex problems.",
+    "url": "http://www.tajmacgroup.com/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to Tajmac-USA, your hub for precision and innovation in manufacturing. Explore our OEM lineup: Mori-Say, Wickman, Manurhin K’mx, and Cucchi-BLT, offering advanced multispindle lathes and CNC solutions.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet the backbone of Tajmac-USA: our proactive service manager and insightful technicians.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Formerly known as ZPS-America which stood for Závody Presenèho Strojirenstvì – “Precision Machines Factory”",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Discover Precision Engineering with Tajmac Machinery – Your Partner in Multispindle Automatic Lathes and CNC Solutions",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our dedication to quality, innovation, and unmatched customer service sets us apart from other manufacturers. As a leading provider of CAM & CNC machinery in the USA, including state-of-the-art multispindle automatic lathes and CNC solutions, we are your trusted partner for advanced manufacturing needs.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Proud Member of the following organizations",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Unrivaled Quality and Precision",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "Pro stroje připojené na ReCON CONNECT reálná data o průběhu operace",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Reakce na Vaše požadavky a připomínky",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Jak jste spokojen s reakcí na Vaše požadavky a připomínky?: *",
+    "url": "https://www.tajmac-zps.cz/",
+    "pass": 1
+   },
+   {
+    "quote": "Pro stroje připojené na ReCON CONNECT reálná data o průběhu operace",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "S firmou COMPAS spolupracujeme zejména při připojení strojních zařízení pomocí našeho produktu ReCON OPC UA. Toto spojení našich dvou produktů zaručuje konečnému zákazníkovi flexibilitu a stálost dat ze stroje.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Firma fisher Vyškov nejen nakupuje stroje od TAJMAC-ZPS, ale také projevuje zájem o hodnocení produktivity. V tomto kontextu spolupracujeme na implementaci připojení strojů prostřednictvím ReCON OPC UA, následné analyzování strojních dat pak probíhá v rámci vlastního systému zákazníka.",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Reakce na Vaše požadavky a připomínky",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   },
+   {
+    "quote": "Jak jste spokojen s reakcí na Vaše požadavky a připomínky?: *",
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Welcome to Tajmac-USA, your hub for precision and innovation in manufacturing. Explore our OEM lineup: Mori-Say, Wickman, Manurhin K’mx, and Cucchi-BLT, offering advanced multispindle lathes and CNC solutions.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Meet the backbone of Tajmac-USA: our proactive service manager and insightful technicians.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Formerly known as ZPS-America which stood for Závody Presenèho Strojirenstvì – “Precision Machines Factory”",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Our dedication to quality, innovation, and unmatched customer service sets us apart from other manufacturers. As a leading provider of CAM & CNC machinery in the USA, including state-of-the-art multispindle automatic lathes and CNC solutions, we are your trusted partner for advanced manufacturing needs.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tajmac-USA epitomizes precision and quality, offering leading multispindle automatic lathes and CNC machinery designed for today’s industrial needs. Our machinery guarantees not just advanced equipment but enduring reliability and precision.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We lead with innovation, constantly advancing in industrial CNC solutions to meet every manufacturing need. Our portfolio, from efficient screw machines to precise CNC sliding headstock machines, is crafted to boost your manufacturing capabilities.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Next-Generation Manufacturing Solutions",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Let us assist you in your journey for Excellence, Precision, and Service at the Core of Your Manufacturing Success.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tajmac-USA stands out from other manufacturers by having developed a range of machines with interchangeable equipment and tool holders on most models, contributing to the reduction of equipment costs and the flexibility of use.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "We introduce a highly productive Swiss-type Lathes for manufacturing of round bars up to diameter of 32 mm (36 mm) as well as square and hexagon bars.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Advanced Industrial CNC Solutions:",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Tajmac-Group Company and Factory",
+    "url": "https://tajmac-usa.com/about/videos/",
+    "pass": 3
+   },
+   {
+    "quote": "The TAJMAC-ZPS Production Cell 4.0 is a cutting-edge innovation that has seamlessly integrated into their manufacturing process. This indispensable production unit is showcased as an integral component of their operations, highlighting its significance in enhancing efficiency and precision in their production processes.",
+    "url": "https://tajmac-usa.com/about/videos/",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "Welcome to Tajmac-USA, your hub for precision and innovation in manufacturing. Explore our OEM lineup: Mori-Say, Wickman, Manurhin K’mx, and Cucchi-BLT, offering advanced multispindle lathes and CNC solutions.",
+    "url": "https://tajmac-usa.com/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "TAJMAC GROUP — Welcome to the TAJMAC GROUP The following pages represent an introduction to the TAJMAC Group companies and their products. Each market has different needs, but all the companies share the same vision and the same goal, that is to provide quality, service and support to the metalworking companies. In TAJMAC, engineering is rushing through our veins. We provide simple solutions for c",
+    "url": "http://www.tajmacgroup.com/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Tajmac Group - LinkedIn 日本 — Tajmac Group | LinkedInのフォロワー数596人。Welcome to the TAJMAC GROUP | The beginning of the company Starting from humble origins, Tajmac grew up to the point of becoming one of the most important machine tool producers in Europe. Founded before World War Two by Amedeo Tajariol, the company was brought to its knees by the 1944 attacks. Amedeo rebuilt the company with great ..",
+    "url": "https://jp.linkedin.com/company/tajmac-group",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the TAJMAC GROUP — The Tajmac Group philosophy Since the parts manufacturing is becoming everyday more complex and exigent, our engineers work together with our customers to develop the productive process with the goal of maximizing the customers’ competitivity and profit.",
+    "url": "http://tajmacgroup.com/the-tajmac-group.php",
+    "pass": 3
+   },
+   {
+    "quote": "TAJMAC Group • TAJMAC-ZPS — TAJMAC-MSW (TAJMAC Deutchland since 2017) and ZPS-CNC USA (2000 - 2021) are established in Germany and in the USA respectively. French company MANURHIN K'MX is the next acquisition in 2006. ZPS AMERICA becomes a part of the group in 2008. In May 2013 the group bought the company CUCCHI BLT and then ZV - Nástroje in November 2018. The determination to establish and maint",
+    "url": "https://www.tajmac-zps.cz/tajmac-group",
+    "pass": 3
+   },
+   {
+    "quote": "Welcome to the TAJMAC GROUP — Welcome to the TAJMAC GROUP The beginning of the company Starting from humble origins, Tajmac grew up to the point of becoming one of the most important machine tool producers in Europe. Founded before World War Two by Amedeo Tajariol, the company was brought to its knees by the 1944 attacks. Amedeo rebuilt the company with great determination, and the new company, Ma",
+    "url": "http://tajmacgroup.com/the-tajmac-group.php",
+    "pass": 3
+   },
+   {
+    "quote": "TAJMAC GROUP — The following pages represent an introduction to the TAJMAC Group companies and their products. Each market has different needs, but all the companies share the same vision and the same goal, that is to provide quality, service and support to the metalworking companies.",
+    "url": "http://www.tajmacgroup.com/index.php",
+    "pass": 3
+   },
+   {
+    "quote": "Videos - Tajmac USA — The Tajmac Group offers an in-depth look at the journey of creating a TAJMAC-ZPS machine, from the initial concept to the finished product. The video takes viewers through the entire manufacturing process, highlighting the meticulous steps involved in producing these advanced machines.",
+    "url": "https://tajmac-usa.com/about/videos/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Tajmac Group | LinkedIn Tajmac Group | 600 followers on LinkedIn. Welcome to the TAJMAC GROUP | The beginning of the company Starting from humble origins, Tajmac grew up to the point of becoming one of the most important machine tool producers in Europe. Founded before World War Two by Amedeo Tajariol, the company was brought to its knees by the 1944 attacks. Amedeo rebuilt the company with great ",
+    "url": "https://in.linkedin.com/company/tajmac-group",
+    "pass": 3
+   },
+   {
+    "quote": "Tajmac-USA | LinkedIn Tajmac-USA | 1,536 followers on LinkedIn. The Next Generation in Machining is Here. | TAJMAC-USA is an advanced CNC and CAM Machine Tool Company, that in partnership with the Tajmac Group, has ...",
+    "url": "https://www.linkedin.com/company/tajmac-usa/",
+    "pass": 3
+   },
+   {
+    "quote": "Tajmac Group | LinkedIn Tajmac Group | 600 Follower:innen auf LinkedIn. Welcome to the TAJMAC GROUP | The beginning of the company Starting from humble origins, Tajmac grew up to the point of becoming one of the most important machine tool producers in Europe. Founded before World War Two by Amedeo Tajariol, the company was brought to its knees by the 1944 attacks. Amedeo rebuilt the company with ",
+    "url": "https://de.linkedin.com/company/tajmac-group",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "TAJMAC IT Solutions | Karachi - FacebookTajmac Group - FacebookTAJMAC IT Solutions - FacebookTajmac-USA | Indianapolis IN - FacebookExciting News! TAJMAC invites you... - TAJMAC IT Solutions ...TAJMAC IT Solutions | 𝑾𝒆'𝒓𝒆 𝑯𝒊𝒓𝒊𝒏𝒈: 𝑶𝒅𝒐𝒐 𝑭𝒖𝒏𝒄𝒕... Join TAJMAC (Karachi Office) to lead corporate facility management and seamless events execution! Oversee premises operations, security & maintenance. Manag",
+    "url": "https://www.facebook.com/tajmac/",
+    "pass": 3
+   },
+   {
+    "quote": "Tajmac Group - Facebook Tajmac Group - Facebook ... Tajmac Group",
+    "url": "https://www.facebook.com/Tajmac-Group-123311774076993/",
+    "pass": 3
+   },
+   {
+    "quote": "TAJMAC IT Solutions - Facebook Public group · 47 members Join group About Discussion Events Media More About Discussion Events Media TAJMAC IT Solutions Join group",
+    "url": "https://www.facebook.com/groups/tajmac/media/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.tajmac-zps.cz/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tajmac-zps.cz/digitalizace-zakaznici-partneri",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "http://www.tajmacgroup.com/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fgpop.com/ja/index.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tajmac-usa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jp.linkedin.com/company/tajmac-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://tajmac-usa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tajmacgroup.com/the-tajmac-group.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tajmacgroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tajmac-usa.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://www.tajmacgroup.com/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tajmac-usa.com/about/videos/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "http://tajmacgroup.com/the-tajmac-group.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.spectrum.com/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://in.linkedin.com/company/tajmac-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tajmac-usa/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/tajmac-group",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tajmac/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Tajmac-Group-123311774076993/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/groups/tajmac/media/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "TAJMAC GROUP 日本 導入",
+   "results": [
+    "http://www.tajmacgroup.com/index.php",
+    "https://www.fgpop.com/ja/index.html",
+    "https://tajmac-usa.com/",
+    "https://jp.linkedin.com/company/tajmac-group",
+    "http://tajmacgroup.com/the-tajmac-group.php",
+    "https://www.tjk.co.jp/",
+    "http://www.t-mac.jp/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TAJMAC GROUP 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://tajmac-usa.com/",
+    "https://www.tajmac-zps.cz/tajmac-group",
+    "http://tajmacgroup.com/the-tajmac-group.php",
+    "http://www.tajmacgroup.com/",
+    "https://www.tajima.com/",
+    "https://global.jmac.co.jp/",
+    "https://www.bemac-jp.com/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TAJMAC GROUP Japan",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "TAJMAC GROUP manufacturing customer case study",
+   "results": [
+    "https://tajmac-usa.com/",
+    "http://www.tajmacgroup.com/index.php",
+    "https://tajmac-usa.com/about/videos/",
+    "http://tajmacgroup.com/the-tajmac-group.php",
+    "https://www.tajmacmtm.com/en/index.php",
+    "https://www.tajmac-zps.cz/tajmac-group",
+    "https://www.pmpa.org/wp-content/uploads/2020/08/PMPA-Technical-Member-ZPS-America-Finds-Success-in-Delivering-Cost-Effective-Solutions-and-Leading-Customer-Service.pdf"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TAJMAC GROUP white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/partner",
+    "https://partners.spectrum.com/",
+    "https://upcloud.com/partner-program/",
+    "https://partners.target.com/",
+    "https://www.servicenow.com/partners.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TAJMAC GROUP founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com TAJMAC GROUP",
+   "results": [
+    "https://note.com/madayumiko_0516",
+    "https://note.com/dashboard",
+    "https://note.com/toinomori",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/matsuda_mdfarm/n/n579f66efa982",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com TAJMAC GROUP",
+   "results": [
+    "https://x.com/tajmac",
+    "https://x.com/tajmac/status/980841491923898370",
+    "https://jf.x.com/images/media-preview/2123910098754134141",
+    "https://x.com/hashtag/TAJMAC",
+    "https://x.com/TPGchicago",
+    "https://x.com/tajmac/status/694372974405775360",
+    "https://x.com/boringcompany/status/1987686570976292911"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com TAJMAC GROUP",
+   "results": [
+    "https://in.linkedin.com/company/tajmac-group",
+    "https://www.linkedin.com/company/tajmac",
+    "https://www.linkedin.com/company/tajmac-usa/",
+    "https://de.linkedin.com/company/tajmac-group",
+    "https://ae.linkedin.com/company/tajmac",
+    "https://it.linkedin.com/in/davide-ingino-154b10329",
+    "https://it.linkedin.com/in/raffaele-pisacane-936488143"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com TAJMAC GROUP",
+   "results": [
+    "https://www.facebook.com/groups/tajmac/",
+    "https://www.facebook.com/tajmac/",
+    "https://www.facebook.com/Tajmac-Group-123311774076993/",
+    "https://www.facebook.com/groups/tajmac/media/",
+    "https://www.facebook.com/tajmacUS/",
+    "https://www.facebook.com/tajmac/posts/1017161380412027/",
+    "https://www.facebook.com/groups/tajmac/posts/9915888618440043/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TAJMAC GROUP note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.cbinsights.com/company/tajmac/people",
+    "http://tajmacgroup.com/the-tajmac-group.php",
+    "https://tajmac-usa.com/",
+    "http://www.tajmacgroup.com/",
+    "https://tajmac-usa.com/about/tajmac-group/",
+    "https://www.tajmac-zps.cz/tajmac-group"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "TAJMAC GROUP X 投稿",
+   "results": [
+    "https://tajmac-usa.com/",
+    "http://www.tajmacgroup.com/",
+    "http://tajmacgroup.com/the-tajmac-group.php",
+    "https://www.tajmac-zps.cz/tajmac-group",
+    "https://x.com/ta1daaa/status/2127368757500948796",
+    "https://x.com/",
+    "https://x.com/twitcasting_jp/status/2100831269575868441"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

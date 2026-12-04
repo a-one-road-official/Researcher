@@ -1,0 +1,706 @@
+{
+ "name": "Fischerwerke",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T14:37:14.179407+00:00",
+ "official_url": "https://www.fischer.de/de-de",
+ "identified_by": "given",
+ "profile": {
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1948",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Waldachtal , Baden-Württemberg , Germany",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   }
+  ],
+  "売上高": [
+   {
+    "label": "Revenue",
+    "value": "€864m (2018)",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Bei Befestigungssystemen aus Kunststoff, Metall oder bei chemischen Befestigungen vertrauen Handwerker und Profis weltweit auf die innovativen Produkte, Systeme und Dienstleistungen.",
+    "url": "https://www.fischer.de/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "fischer gehört zu den international führenden Unternehmen im Bereich Befestigungstechnik und bietet hochwertige Lösungen für Handwerker, Heimwerker und Planer & Statiker an. Das umfangreiche Produktsortiment deckt eine Vielzahl von Anwendungsbereichen ab und umfasst innovative mechanische und",
+    "url": "https://www.fischer.de/de-de",
+    "pass": 1
+   },
+   {
+    "quote": ". Die Produkte zeichnen sich durch ihre Qualität, Zuverlässigkeit, Langlebigkeit und einfache Handhabung aus, was sie für professionelle und private Projekte gleichermaßen geeignet macht.",
+    "url": "https://www.fischer.de/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "bieten flexible Einsatzmöglichkeiten, von der Befestigung leichter Gegenstände wie Bilderrahmen bis hin zur Montage von Regalen und anderen Möbeln. Die unkomplizierte Handhabung der fischer-Produkte erleichtert die Arbeit und sorgt für professionelle Ergebnisse.",
+    "url": "https://www.fischer.de/de-de",
+    "pass": 1
+   },
+   {
+    "quote": "Toggle the table of contents",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "Please improve this article by adding",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "is a family-owned German multinational manufacturer, best known for its fastening products for the construction and",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": ", which is still in production today. Ownership now belongs to his son,",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "fischer products are available in countries without a direct subsidiary through a network of importers.",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "and a range of associated products such as SaMontec, solar-fix and screws.",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "fischer products have been found in various large construction projects globally including the",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "fischer supports a number of projects aimed at education including the Wissenfabrik organisation which fischer helped create in 2005. This project aims to educate schoolchildren from kindergarten onwards in entrepreneurship and business.",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "An event known as \"fischer-forum\" is regularly held in the Waldachtal headquarters interviewing notable figures such as (then)",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": ". April 3, 2012",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "Schlanke Logistik und Produktionsmethoden",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": ", a non-profit organization.",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "Redesign of the existing CAD product catalog | 4PACE",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "PRODUCT CONFIGURATION",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "REDESIGN OF THE EXISTING CAD PRODUCT CATALOG",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Redesign of the CAD product catalog",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Redesign of the existing Fischerwerke CADClick® CAD product catalog within one month",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Focus on optimizing the user guidance of the digital product catalog",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of joint meetings with our customer, the project steps were defined and initially implemented in a clickable wireframe and prototype. This provided the customer with a realistic visualization quickly, which they could use to gather feedback from stakeholders.",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "During the design update process, the customer’s new CI (corporate identity) was adopted so that the CAD product catalog consistently corresponds to the familiar fischerwerke look.",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "The entire project was completed within one month—from the first meeting to the release.",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Direct 3D preview of the model",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "\"View product on homepage\"",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Additional functionalities in 1st level product navigation",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "fischer automotive systems",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "Fixings, Automotive, Toys, Consulting",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "is a family-owned German multinational manufacturer, best known for its fastening products for the construction and",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "in the Automotive, Toy, and Consulting industries. Fischer is considered to be a typical example of a large-sized",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "The company manufactures mostly in Germany (multiple locations), but it also operates manufacturing plants in Brazil, Argentina, China, Italy, America, Czechia and Serbia.",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "In 1980 Klaus Fischer took over management of the company from his father and expanded the company seven-fold with moves such as the 1981 launch of the CBOX in-car cassette holder (later becoming the separate division fischer automotive), and the 1993 acquisition of",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "The second largest by turnover, this division manufactures interior automotive fittings, such as cupholders, dashboard compartments, air vents etc. for a large range of",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "fischer automotive,",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "fischer automotive website",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies established in 1948",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "Manufacturing companies of Germany",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "The internationally active group with 5,900 employees worldwide is active in various sectors, including fastening technology, automotive interiors, construction toys, management consulting and the manufacture of electronic components.t",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "The company holds 2,043 patents and registered 13.83 patent applications per 1,000 employees in 2010 (national average: 0.55) which is amongst the highest in Germany.",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "In 1980 Klaus Fischer took over management of the company from his father and expanded the company seven-fold with moves such as the 1981 launch of the CBOX in-car cassette holder (later becoming the separate division fischer automotive), and the 1993 acquisition of",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "The internationally active group with 5,900 employees worldwide is active in various sectors, including fastening technology, automotive interiors, construction toys, management consulting and the manufacture of electronic components.t",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "As part of joint meetings with our customer, the project steps were defined and initially implemented in a clickable wireframe and prototype. This provided the customer with a realistic visualization quickly, which they could use to gather feedback from stakeholders.",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   },
+   {
+    "quote": "Additionally, as part of the update, our team took care of creating new 3D geometry data using our in-house software technology CADClick",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "info@4pace.com",
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Fischerwerke - Wikipedia — Fischerwerke GmbH & Co. KG is a family-owned German multinational manufacturer, best known for its fastening products for the construction and DIY industry. The company also has divisions in the Automotive, Toy, and Consulting industries.",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "Fischerwerke - Wikipedia — The company was founded in 1948 by Artur Fischer and enjoyed early success due to high demand for the original S-Plug, which is still in production today. Ownership now belongs to his son, Klaus Fischer (article in German).",
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "pass": 3
+   },
+   {
+    "quote": "fischer group - Crunchbase Company Profile & Fundingfischerwerke GmbH & Co. KG Information - RocketReachfischerwerke Information - RocketReachFacts and figures - fischer group of companiesFacts & Figures - fischer.groupFischerwerke GmbH & Co. KG (Waldachtal) im Ranking der ... — Fischerwerke is a family-owned German multinational company known for its construction and DIY fastening solutions. fisc",
+    "url": "https://www.crunchbase.com/organization/fischer-group-0452",
+    "pass": 3
+   },
+   {
+    "quote": "fischerwerke GmbH & Co. KG Information - RocketReachfischerwerke Information - RocketReachFacts and figures - fischer group of companiesFacts & Figures - fischer.groupFischerwerke GmbH & Co. KG (Waldachtal) im Ranking der ... — fischerwerke GmbH & Co. KG is a Machinery Manufacturing, Automotive Service & Collision Repair, and Consumer Services company located in Denzlingen, Baden-Wuerttemberg with",
+    "url": "https://rocketreach.co/fischerwerke-gmbh-co-kg-profile_b4448527fa89ca1f",
+    "pass": 3
+   },
+   {
+    "quote": "fischerwerke Information - RocketReach — fischerwerke.de is a company that operates in the Cosmetics industry. It employs 11-20 people and has $1M-$5M of revenue.",
+    "url": "https://rocketreach.co/fischerwerke-profile_b41b10d3ff49cac5",
+    "pass": 3
+   },
+   {
+    "quote": "Fischerwerke GmbH & Co. KG (Waldachtal) im Ranking der ... — Apr 30, 2026 · Fischerwerke GmbH & Co. KG, Waldachtal: Umsatz, Mitarbeiter, Kennzahlen und Rang in der Firmendatenbank von DDW.",
+    "url": "https://die-deutsche-wirtschaft.de/unternehmen/fischerwerke-gmbh-co-kg-waldachtal/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "fischerwerke GmbH & Co. KG - LinkedIn fischerwerke GmbH & Co. KG Machinery Manufacturing About us Website http://fischer.de External link for fischerwerke GmbH & Co. KG",
+    "url": "https://www.linkedin.com/company/fischerwerke-gmbh-&-co.-kg",
+    "pass": 3
+   },
+   {
+    "quote": "Maximilian Bronner – fischerwerke GmbH & Co. KG | LinkedInJens Grewe – fischerwerke GmbH & Co. KG | LinkedInDr. Ronald Mihala – Feldkirch, Vorarlberg, Österreich ...Fischer - LinkedInfischer România - LinkedIn Berufserfahrung: fischerwerke GmbH & Co. KG · Ort: Waldachtal · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Maximilian Bronner Maximilian Bronner auf LinkedIn, einer... Berufse",
+    "url": "https://de.linkedin.com/in/maximilian-bronner-9b463a171",
+    "pass": 3
+   },
+   {
+    "quote": "Jens Grewe – fischerwerke GmbH & Co. KG | LinkedInDr. Ronald Mihala – Feldkirch, Vorarlberg, Österreich ...Fischer - LinkedInfischer România - LinkedIn Berufserfahrung: fischerwerke GmbH & Co. KG · Ausbildung: Offenburg University of Applied Sciences · Ort: Sulz am Neckar · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Jens Grewe... Ort: Feldkirch · 500+ Kontakte auf LinkedIn. Sehen Si",
+    "url": "https://de.linkedin.com/in/jens-grewe-a59480151",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "fischerwerke GmbH & Co. KG - Facebook Mar 15, 2021 · Facebook is showing information to help you better understand the purpose of a Page. See actions taken by the people who manage and post content.",
+    "url": "https://www.facebook.com/fischerwerke-GmbH-Co-KG-103894598452026/",
+    "pass": 3
+   },
+   {
+    "quote": "Fischer PH - Facebook Mar 5, 2025 · Fischer PH. 25 likes. fischer Philippines is a subsidiary of fischerwerke GmbH & Co. KG of Germany. It supplies innovative fixing and fastening products...",
+    "url": "https://www.facebook.com/profile.php/?id=61560575902538",
+    "pass": 3
+   },
+   {
+    "quote": "fischerwerke Tumlingen - Facebook fischerwerke Tumlingen",
+    "url": "https://www.facebook.com/fischerwerke-Tumlingen-208756942473926/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "【公式】フィッシャージャパン㈱ フィッシャん on X: \"【個人】 リレ... 【個人】 リレハンメル大会で見事優勝したノルウェー人の選手🇳🇴fischerスキーで素敵なジャンプを見せてくれました🏆 （左）Anna Odine Strøm選手 （右）Kristoffer Eriksen Sundal選手 おめでとうございます！ 📷©fischerwerke 23 Nov 2026 23:51:13",
+    "url": "https://x.com/fischer_japan/status/2125014335202492489",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.fischer.de/de-de",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fischer.de/de-de/rechtliches/datenschutz-geschaeftspartner",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://media.fischer.group/v7/_media-prod_/national/samples/logos/svg-version/fischer-logo.svg?func=bound&w=200&h=30",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://media.fischer.group/v7/_media-prod_/national/samples/logos/svg-version/fischer-logo-negativ.svg?func=bound&w=200&h=30",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://media.fischer.group/v7/_media-prod_/fixing-systems/rebrush/fide/service/customersurvey/umfrage2026-960x630.jpg?iar=0&&w=395",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fischer-international.com/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fischerjapan.co.jp/ja-jp/products",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.helmut-fischer.com/why-fischer/fischer-worldwide/fischer-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.helmut-fischer.com/de/warum-fischer/fischer-weltweit/fischer-in-japan",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fischerjapan.co.jp/ja-jp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.fischerjapan.co.jp/ja-jp/%E4%BC%9A%E7%A4%BE%E6%A6%82%E8%A6%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.consilio-consulting.com/us/customer-stories/fischer-group-s4hana-transformation-greenfield",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://upcloud.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Fischerwerke",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.crunchbase.com/organization/fischer-group-0452",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/fischerwerke-gmbh-co-kg-profile_b4448527fa89ca1f",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://rocketreach.co/fischerwerke-profile_b41b10d3ff49cac5",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/fischerwerke-gmbh-&-co.-kg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/maximilian-bronner-9b463a171",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/jens-grewe-a59480151",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fischerwerke-GmbH-Co-KG-103894598452026/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/profile.php/?id=61560575902538",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/fischerwerke-Tumlingen-208756942473926/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fischer_japan/status/2125014335202492489",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Fischerwerke 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Fischerwerke 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.fischer-international.com/en",
+    "https://www.fischerjapan.co.jp/ja-jp/products",
+    "https://www.fischer.group/en",
+    "https://www.fischer-group.com/en/",
+    "https://biz.toyokeizai.net/data/service/detail/id=418"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fischerwerke Japan",
+   "results": [
+    "https://www.helmut-fischer.com/why-fischer/fischer-worldwide/fischer-in-japan",
+    "https://www.helmut-fischer.com/de/warum-fischer/fischer-weltweit/fischer-in-japan",
+    "https://www.fischerjapan.co.jp/ja-jp",
+    "https://www.fischerjapan.co.jp/ja-jp/会社概要",
+    "https://www.helmut-fischer.com/jp/フィッシャーを選ぶメリット/世界中のfischer/日本のfischer",
+    "https://fischerconnectors.com/en/jp/",
+    "https://www.helmut-fischer.com/jp/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fischerwerke manufacturing customer case study",
+   "results": [
+    "https://en.wikipedia.org/wiki/Fischerwerke",
+    "https://digitaldefynd.com/IQ/manufacturing-case-studies/",
+    "https://4pace.com/en/project-stories/fischerwerke-redesign-of-the-cad-product-catalog/",
+    "https://www.consilio-consulting.com/us/customer-stories/fischer-group-s4hana-transformation-greenfield",
+    "https://www.fischer-international.com/en",
+    "https://www.fischer.group/en/ueber-fischer/inno-campus",
+    "https://www.fischer.group/en/sustainability/meilensteine"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fischerwerke white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://upcloud.com/partner-program/",
+    "https://www.t-mobile.com/business/partner-recruitment",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.facebook.com/business/marketing-partners/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fischerwerke founded funding employees revenue",
+   "results": [
+    "https://en.wikipedia.org/wiki/Fischerwerke",
+    "https://www.crunchbase.com/organization/fischer-group-0452",
+    "https://rocketreach.co/fischerwerke-gmbh-co-kg-profile_b4448527fa89ca1f",
+    "https://rocketreach.co/fischerwerke-profile_b41b10d3ff49cac5",
+    "https://die-deutsche-wirtschaft.de/unternehmen/fischerwerke-gmbh-co-kg-waldachtal/",
+    "https://www.fischer.group/en/ueber-fischer/zahlen-daten-fakten",
+    "https://www.fischer.group/-/media/corporate/international/presse/fischer-newsroom/dokumente-englisch/fischer_group_facts_figures_by_2022.ashx"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Fischerwerke",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/seigo77",
+    "https://note.com/dashboard",
+    "https://note.com/topic/language_learning",
+    "https://note.com/motoo_smabro/n/n066f88d621e1",
+    "https://note.com/para7mii/n/n036af9e505b2",
+    "https://note.com/mul73/n/n161a9eb31c37"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Fischerwerke",
+   "results": [
+    "https://blog.x.com/en/product/introducing-a-new-twitter-dot-com",
+    "https://about.x.com/en",
+    "https://help.x.com/en",
+    "https://help.x.com/en/using-x",
+    "https://x.com/Horizon3ai",
+    "https://x.com/FischerKing64/status/2113308312053895510",
+    "https://x.com/canapensante/status/2127687540433985658"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Fischerwerke",
+   "results": [
+    "https://www.linkedin.com/company/fischerwerke-gmbh-&-co.-kg",
+    "https://www.linkedin.com/company/fischer-gmbh-&-co-kg",
+    "https://de.linkedin.com/in/maximilian-bronner-9b463a171",
+    "https://de.linkedin.com/in/jens-grewe-a59480151",
+    "https://at.linkedin.com/in/dr-ronald-mihala-8a65b52a6",
+    "https://www.linkedin.com/company/fischer",
+    "https://www.linkedin.com/company/fischer-romania"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Fischerwerke",
+   "results": [
+    "https://www.facebook.com/fischerwerke-GmbH-Co-KG-103894598452026/",
+    "https://www.facebook.com/profile.php/?id=61560575902538",
+    "https://lite.facebook.com/",
+    "https://www.facebook.com/fischerwerke-Tumlingen-208756942473926/",
+    "https://www.facebook.com/www.fischerfinland.fi/",
+    "https://www.facebook.com/fischerslovensko/",
+    "https://www.facebook.com/fischer.ae/videos/we-are-pleased-to-share-that-our-first-fischer-experience-center-in-saudi-arabia/301991022187054/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fischerwerke note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://business.nikkei.com/atcl/gen/19/00298/063000015/",
+    "https://note.com/sadaaki",
+    "https://diamond.jp/articles/-/388572"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Fischerwerke X 投稿",
+   "results": [
+    "https://x.com/fischer_japan/status/2125014335202492489",
+    "https://x.com/fischer_japan/status/2127545714842701963",
+    "https://x.com/MASAI_Fischers/status/2122974441902838257",
+    "https://x.com/RytoSle2/status/2072324357569781962",
+    "https://x.com/pien_aka45/status/2123262185753510331",
+    "https://x.com/FordFischer/status/2128145332546539664",
+    "https://x.com/grok/status/2128563882947948618"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "株主": "記載なし（3回確認済み：公式2頁／PDF・画像3件／外部27頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式2頁／PDF・画像3件／外部27頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式2頁／PDF・画像3件／外部27頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式2頁／PDF・画像3件／外部27頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式2頁／PDF・画像3件／外部27頁・検索12回）"
+ }
+}

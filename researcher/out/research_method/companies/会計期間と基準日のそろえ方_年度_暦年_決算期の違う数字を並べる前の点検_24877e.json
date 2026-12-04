@@ -8,9 +8,45 @@
  ],
  "context": "失敗",
  "kind": "market",
- "researched_at": "2026-12-02T09:47:58.482207+00:00",
+ "researched_at": "2026-12-04T13:35:33.399094+00:00",
  "evidence": {
   "実例": [
+   {
+    "quote": "結果だけが予想と一致していても、そこに至る仕組みが違えば、翌年の見方を修正する必要があります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "この時点では2026年の暦年は終了しておらず、通年の結果は確定していません",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "例えば、日本取引所グループが公表するTOPIXの見直しでは、2027年10月に移行措置銘柄を再評価し、継続基準を満たす銘柄について段階的なウエイト低減を停止する予定が示されています",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "結果に合わせて当初の説明を書き換えるのではなく、どの前提が変わったのかを残すことが大切です",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "例えば、架空のサービス企業が、既存店舗では安定して利益を生み、新規出店によって将来の成長を目指しているとします",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "これらを一つの資料だけで把握しようとすると、重要な注記を読み落としたり、会社の目標をすでに実現した結果のように受け取ったりするおそれがあります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "会計方針の変更の注記の記載例｜5つの場面と上場会社の開示事例",
     "url": "https://ipo-method.com/accounting/11383/",
@@ -246,57 +282,39 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "突き合わせ・推定": [
+  "失敗・落とし穴": [
    {
-    "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
+    "quote": "減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "連結グループでは子会社の取込期間に注意する",
     "url": "https://ipo-method.com/accounting/11383/",
     "pass": 3,
     "first_seen": "2026-12-02"
    },
    {
-    "quote": "残高確認書の差異を毎期の調査で終わらせない、発送範囲の決め方と差異の原因を月次の照合に戻す手順",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "quote": "会計上の償却とは別に、税務上も変則事業年度の月数で償却限度額を計算する点に注意します",
+    "url": "https://ipo-method.com/accounting/11383/",
     "pass": 3,
-    "first_seen": "2026-11-11"
+    "first_seen": "2026-12-02"
    },
    {
-    "quote": "実務では、親子間の債権債務の残高照合表を作るところから始めます",
+    "quote": "連結グループでは子会社の取込期間の重複・欠落にも注意してください",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "連結決算日のレートを機械的に当てはめると誤りになります",
     "url": "https://ipo-method.com/accounting/3393/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "決算日を揃えるかどうかの判断、子会社の決算を使う場合の整理の手順づくり、親子間の残高照合表の様式、在外子会社の換算レートの整理まで通してお受けします",
-    "url": "https://ipo-method.com/accounting/3393/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "毎期、差異期間の親子間取引の一覧と残高照合表を作り、金額の大きいものから調整の要否を判断してください",
-    "url": "https://ipo-method.com/accounting/3393/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "If holiday sales represented 40% of annual EBITDA and came in 8% below expectations, Company A's reported results reflect this weakness while Company B's forward estimates may not yet be adjusted. An analyst using unadjusted forward multiples could undervalue Company A by 15-20% relative to Company B, despite identical underlying business performance.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "For companies without quarterly reporting or in situations where you need forward-looking metrics, the weighted average approach estimates results for partial periods by prorating annual figures.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "7 months actual + 5 months estimated",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "FY2025 is 11 months actual + 1 month estimated (ends June 2025)",
+    "quote": "Technical Considerations and Common Pitfalls",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -308,91 +326,43 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Obtaining consensus analyst estimates (from Bloomberg, FactSet, or S&P Capital IQ)",
+    "quote": "To address this bias, sophisticated practitioners use Next Twelve Months (NTM) multiples, which represent the twelve-month period immediately following the valuation date, regardless of fiscal year boundaries. For a May 15, 2025 valuation date, NTM covers May 15, 2025 through May 14, 2026 for all companies.",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Weighting fiscal year estimates accordingly",
+    "quote": "This eliminates fiscal year bias and provides consistent forward-looking comparability",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "This approach ensures that all forward multiples reflect the same time horizon and similar levels of estimate uncertainty, creating true comparability.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Consensus estimates for forward periods",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Validate that forward estimates align with consensus ranges",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "強気論と弱気論を区別し、2026年10月19日までの企業発表・公的資料・調査会社推計・報道と、筆者独自の将来シナリオを混同しない",
+    "quote": "供給不足で高値が付く時期ほど、その後の投資判断を誤りやすい",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "第30章 予測リストの検証――何がすでに起き、何が極端か",
+    "quote": "第19章 「年換算売上」の落とし穴――OpenAIの200億ドル問題",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "現時点の最重要仮説は、需要不足か供給不足かの二者択一ではない",
+    "quote": "第31章 供給計画の二重計上と設備稼働率の落とし穴",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "Goldman SachsはCoWoSの生産能力が2026年の約128万枚から2027年に約273万枚へ倍増すると推計している",
+    "quote": "確定した受注ではなく、顧客の関心の表明である点には注意したい",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "これらは証券会社の推計であり、会社の計画値ではない",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アナリストはメモリ事業だけで約110兆ウォンを稼いだと推計し、NVIDIAのVera Rubin向けHBM4の出荷も寄与したとされる",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "生産能力は月30万枚前後とされ、SemiAnalysisは2026年末に月35万枚に達し、Micron（月38.5万枚）に迫ると推計している",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "Bloombergは2026年4月、米国で2026年に稼働予定だったデータセンター容量（12〜16GWと推計）のうち、実際に建設中なのは約5GWにとどまり、3〜5割が遅延か中止になる可能性があると報じた",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "3分の1という比率はFT自身の推計か解説側の要約か、原文で確認できていないため、目安として扱いたい",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "IEAの「Energy and AI」（2025年4月）は、世界のデータセンター電力消費を2024年約415TWh、2030年の基本ケース約945TWhと推計した",
+    "quote": "上限は州知事らの要求で設けられたもので、価格が「本来の需給で決まった水準」より低く抑えられている可能性にも注意したい",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -404,73 +374,861 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "OSSの「禁止」も対象となる法規制や行為が特定されなければ、検証できる命題ではない",
+    "quote": "実務では確認、再試行、分岐、失敗からの復旧で品質を改善できる",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "年換算売上は直近の一時点の売上を12倍した推計値で、総額計上か純額計上か、一時的な大口契約を含むかで大きく変わる",
+    "quote": "それでも長期処理では失敗管理が重要になることを示す例だ",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "従来の人間との一問一答と、自律的に計画・検索・処理・検証を繰り返すエージェントは、計算需要が異なる",
+    "quote": "セキュリティと権限逸脱：業務操作に失敗すると損害が拡大",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "幻覚、不適切なツール操作、曖昧な指示への誤対応、長時間タスクの中断、例外処理の弱さが残れば、人間による監督と事後検証の費用が増える",
+    "quote": "一方、OpenAI・Anthropicが法的にOSSを禁止しようとして失敗するという表現は対象法案や具体的な行為を示さない限り検証不能である",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ただ、その制度を株主の側から眺めるとどう見えるのかを、数字で検証した記事はほとんど見当たりません",
+    "quote": "①OpenAI・Anthropicによる米国でのOSS「禁止」失敗――前提となる制度・法案の特定が必要",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "設計段階でのチェックが極めて重要になるのは、この落とし穴があるからです",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "教科書に書いてある結論と、数字が示す結論はきれいに食い違いました",
+    "quote": "データを扱ううえで、3つの罠がありました",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ここからは、通説の検証に入ります",
+    "quote": "下落局面で希薄化が加速する構図には注意が必要だと思います",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "売上の概念が当てはまりにくい金融・REITは、この検証から除きました",
+    "quote": "自社株買いの発表額だけを見て還元が手厚いと判断すると、その半分以上が埋め戻しに消えている会社を見誤ります",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "同じ検証を株式報酬÷営業キャッシュフローでもやりました",
+    "quote": "ここで判断を誤りやすいのが、仮決算のコストの見積りである",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "その会社は大型案件を獲得し、受注残が前年より増えています",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算後に明らかになった事実を使って、決算前の判断を簡単だったように説明してしまうと、調査手順の改善にはつながりません",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "公表済みの予定についても、直前の公式情報で変更の有無を確認することを、調査手順に含めます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "製品を販売する会社、長期契約で工事を進める会社、継続的な利用料金を受け取る会社では、同じ売上成長率でも、収益の持続性を確かめる方法が異なります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第１０章では、この記録を調査票や決算前後の更新手順へまとめ、翌年にも引き継げる形を考えます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "売上の伸びを確認した後に、セグメント情報や会計方針へ戻ると、連結範囲の変更や数字の集計方法が比較に影響していないかを調べられます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "計算方法、除外した費用、集計する事業の範囲を確認します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1本で、業界の儲け方・強いプレイヤーの条件・株価が反応しやすいニュースの型・決算で見る数字3つが分…",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "どの方法を選ぶか、どう判断するか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "は、子会社の決算日そのものを連結決算日に変える方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "どの方法を選んだかは、外部からも見える情報です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期の統一は、ずれの問題を根本からなくす方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "つまり、変則期間は「12か月より短くする」方法と「12か月より長くする（最長18か月）」方法の両方がとれます",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "延長型（15か月）にしたときの会社法と税法の期間",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "短縮型（12か月未満）の特徴",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "3月決算から12月決算への変更で4〜12月の9か月とするのが典型です",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "延長型（12か月超）の特徴",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "3月決算から6月決算への変更で、4月から翌年6月までの15か月とする方法です",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "短縮型（例：4〜12月の9か月）",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "延長型（例：4月〜翌6月の15か月）",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "図4 短縮型は移行が早く終わり、延長型は比較の年度が12か月を下回らない",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "また、固定資産の減損の兆候のうち「営業活動から生ずる損益が継続してマイナス」の判定は、変則期間の損益をどう位置づけるか（年換算するか、直近12か月で見るか）を決めて、毎期一貫した方法で判定します",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "年換算か直近12か月か、方法の一貫性",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "短縮型の場合、会社法上の事業年度と税務上の事業年度は一致するため、変則期間の所得で法人税等を計算します",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "延長型の場合は、会計上の15か月の中に税務上の事業年度末が1回あるため、12か月目に税務申告を行い、変則期末には残り3か月分の税金を計上します",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "一見わかりやすい方法ですが、A社のように季節性がある会社では実態を歪めます",
+    "url": "https://ipo-method.com/accounting/11383/",
+    "pass": 3,
+    "first_seen": "2026-12-02"
+   },
+   {
+    "quote": "残高確認書の差異を毎期の調査で終わらせない、発送範囲の決め方と差異の原因を月次の照合に戻す手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-11"
+   },
+   {
+    "quote": "図2 子会社の決算を使う場合の手順",
+    "url": "https://ipo-method.com/accounting/3393/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "決算日を揃えるかどうかの判断、子会社の決算を使う場合の整理の手順づくり、親子間の残高照合表の様式、在外子会社の換算レートの整理まで通してお受けします",
+    "url": "https://ipo-method.com/accounting/3393/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "上場準備では、申請期までにどちらの方法にするかを決め、毎期同じ方法で連結します",
+    "url": "https://ipo-method.com/accounting/3393/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "どの方法でも、差の期間の損益をどう取り込むかと、注記の書き方を先に決めておきます",
+    "url": "https://ipo-method.com/accounting/3393/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "連結財務諸表の用語、様式及び作成方法に関する規則（e-Gov法令検索）",
+    "url": "https://ipo-method.com/accounting/3393/",
+    "pass": 3,
+    "first_seen": "2026-11-08"
+   },
+   {
+    "quote": "The Calendarization Framework",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Core Calendarization Methodologies",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "2. Weighted Average Stub Period Methodology",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "This methodology is particularly valuable when building forward multiples for private company valuations where quarterly data isn't available. The key limitation is that it assumes linear progression throughout the year, which may not hold for highly seasonal businesses.",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "3. Quarterly Reconstruction Method",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "The most precise but labor-intensive approach involves reconstructing quarterly results for each comparable company and then aggregating quarters to match your desired calendar period. This method is standard practice in bulge bracket investment banking and private equity deal teams.",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Inventory valuation methods (FIFO vs. LIFO) can create artificial timing differences during inflationary periods",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Assumptions and methodology notes",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Present methodology and results to senior team members before using in client deliverables",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "For valuations that will be included in fairness opinions, solvency opinions, or SEC filings, calendarization methodology must be clearly disclosed. The SEC has increased scrutiny of valuation methodologies in proxy statements, particularly for going-private transactions and related-party deals.",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "In 2024-2025, several fairness opinions have been challenged in Delaware Chancery Court proceedings, with plaintiffs' experts criticizing inadequate calendarization as evidence of flawed methodology. While these challenges have generally not succeeded on their own, they underscore the importance of rigorous, defensible technique.",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "While manual calendarization in Excel remains the standard for complex situations, technology platforms are increasingly automating routine aspects of the process. Professional-grade tools like S&P Capital IQ, FactSet, and Bloomberg offer calendarized multiples as standard outputs, though users should understand the underlying methodology.",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Template-based adjustment frameworks for common one-time items",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Audit logs tracking all data sources and calculation steps",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "are incorporating sophisticated calendarization capabilities that allow users to quickly generate properly adjusted comparable company analyses, reducing the manual calculation burden while maintaining full transparency into methodology.",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "そのためには、事業会社の決算月を統一するのが、最もわかりやすい方法です",
+    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "もうひとつの方法は、事業会社の決算月を意図的に分散させることです",
+    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "あるいは、8月、11月、2月、5月と、3か月間隔で4つの企業群に分ける方法もあります",
+    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "ただし、この方法にも問題があります",
+    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "それぞれの問題に、それぞれの解決方法を用意すればよいのです",
+    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "モデルが求める精度、ソフトウェア基盤、データ型、通信方式、コンパイラ、運用体制により総所有コストが変わる",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "世代交代が速い場合、旧型機の性能当たり電力費、保守費、ラック密度が不利になる",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "最高経営責任者は、現時点で計画している2027年と2028年の供給能力では顧客の需要を満たしきれない見込みだとし、2028年の能力を従来示していた30％増からさらに上積みする方法を検討していると述べた",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "FTはSynMaxの分析として、2026年稼働予定の米データセンターの約4割が遅延に直面し、Microsoft、OpenAIなどの大型案件は3か月以上遅れる見込みだと伝えた",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "IEAは同時に、ガスタービン、変圧器、先端チップの供給不足や系統接続の遅れ、複雑な許認可がデータセンター開発を遅らせていると指摘し、データセンター事業者と結ばれた小型モジュール炉（SMR）の計画が2024年末の25GWから45GWに増えたことも紹介している",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "これがAI産業におけるジェボンズ型の反作用である",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "OpenAIとの大型契約への依存と、マイナスの自由キャッシュフローが懸念の中心だ",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "それでも、数千億ドル規模の計算資源契約を裏付ける売上の見え方が、計上方法ひとつで200億ドル動くことを市場は思い知らされた",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "プロンプトの最適化、キャッシュ、小型モデルへの振り分けが進めば、利用件数が増えても計算資源需要の伸びは鈍る",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "AIビジネスモデルは「計算資源の時間貸し」「APIトークン課金」「月額SaaS」「AI社員型」「処理件数課金」「成果報酬」「導入・保守・監査サービス」に分けられる",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "成果報酬型は魅力的だが、営業成果がAIに起因したか、顧客側の業務変更や外部要因の影響をどう除くかという問題があるため、固定料金と変動料金の併用が現実的だ",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "第19章で見たとおり、年換算売上は計上方法で大きく変わる",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "半導体製造工場、変電所、送電線、大型発電設備は時間がかかる",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "供給側の強みと弱点を一言でまとめると、NVIDIAは需要の厚さが強みで、利益率の緩やかな低下と顧客の内製化が弱点、TSMCは価格決定力が強みで、2027年以降の大型投資の回収が論点になる",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "このうちOracleは、OpenAIとの大型契約への依存、マイナスの自由キャッシュフロー、格付けの低下が重なり、ハイパースケーラーの中でも信用面の弱さが際立つ",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "👇以下の記事ではテンバガーを発掘する方法を、詳細に記載しています",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ヘルスケアや小売、エネルギーといった業種は、今回の検証でも株式報酬が最も軽いグループ（Q5）の常連でした",
+    "quote": "権利をもらってから現金になるまでの3ステップ",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "連結消去仕訳が止まる原因は照合の段取り、内部取引と未実現利益の実務",
+    "quote": "信託型ストックオプションと2023年の給与課税",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "信託型ストックオプションは、2010年代後半から2020年代前半にかけて急速に広がった仕組みです",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "この一件以降、信託型の新規採用は急減しています",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "企業価値評価のプルータス・コンサルティングの調査によると、2025年に新規上場した企業のうち信託型ストックオプションを使っていたのは8%にとどまりました",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "米国の大型上場企業153社（時価総額上位を業種横断で選定）",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アップルは-35%、オラクル-32%、クアルコム-33%と、大型テックにも大きく減らした会社があります",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "RTXはレイセオンとの統合、AMDはザイリンクスの買収、TモバイルはスプリントとのM&Aで、いずれも株式を対価とする大型再編を経ています",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "今回の153社は2026年時点で上場を続けている大型株なので、この期間に消えた高株式報酬の会社は最初から入っていません",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "一方で同じ処理をしても、メタは18%、アルファベット15%、マイクロソフト7%、エヌビディア6%、ビザ4%と、大型の勝ち組はほとんど揺らぎません",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "従来型のウイルス対策ソフトを置き換える形で顧客を積み上げ、直近1年で83.32%という力強い上昇を見せています",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "調整後の指標では利益率が十分に高く見える会社ですが、正式な会計基準で見ると利益はごく薄いという典型例になっています",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "M&Aで買収した企業の人材を引き留めるために大型の株式報酬を出す方針を続けてきたことが背景にあります",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "増加分にはスラックやタブローなど大型買収に伴う株式発行が含まれますが、それを差し引いても株主の持ち分が薄まり続けた11年だったことは変わりません",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "期ズレを解消する方法は、大きく二つある",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "差異期間の損益を連結損益計算書に含めて処理する方法と、連結損益計算書を通さずに利益剰余金で直接調整する方法",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "買収した子会社の経理統合は、人の入れ替えより締めの型を先に移す",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "変更の期の差異期間の損益は、監査法人と協議のうえ利益剰余金で直接調整する方法を選び、注記した",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "2社とも、切り替えた期には差異期間の損益を米欧の2社と同じ方法で処理して注記している",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "持分法適用会社の取り込み、数字が届かない関連会社を決算に載せる方法",
     "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
     "pass": 3,
     "first_seen": "2026-11-06"
    }
   ],
   "一次情報の探し方": [
+   {
+    "quote": "決算発表を読み、ニュースを確認し、株価の動きを追っていても、その会社の利益を本当に左右するものが何なのか、次に何を確認すればよいのかが、はっきりしない",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "同じ「好決算」という言葉の中にも、確かめるべき論点はいくつもあります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "また、暦年の2026年、2026年度、各社の決算期間を混同せず、何月から何月までの数字を比較しているのかをそろえます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算後に明らかになった事実を使って、決算前の判断を簡単だったように説明してしまうと、調査手順の改善にはつながりません",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算発表の前に何を整理し、発表後に何を照合するのか",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その影響を確認できるのは、制度の発表時点なのか、実施後の決算なのか",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "結論に至った道筋があれば、次の決算で何を見直すべきかが分かります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第１０章では、この記録を調査票や決算前後の更新手順へまとめ、翌年にも引き継げる形を考えます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その積み重ねを、次の決算へ、次の調査へ、そして翌年の判断へとつないでいきましょう",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算、業績予想の修正、配当、買収、資金調達など、調査対象の会社に何が起きたかを時系列で追うために使います",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "金融庁のEDINETは、有価証券報告書、有価証券届出書、大量保有報告書などの法定開示書類を閲覧するためのシステムです",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "有価証券報告書を開いたら、事業の内容、経営成績の説明、事業等のリスク、財務諸表と注記を行き来します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "企業のIRサイトでは、決算説明資料、説明会の質疑応答、中期経営計画などを探します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "同じ決算に関する資料でも、公表時点が違えば、含まれる情報の範囲が異なります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "会社の説明を読むだけでなく、可能な範囲で顧客や取引先の開示、業界統計と照合すると、需要の変化を別の立場から確認できます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期の統一か仮決算か｜子会社の決算日のずれへの対応と選び方",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が親会社と違うと、連結決算のたびに「子会社の決算をそのまま使ってよいのか」「連結決算日に仮決算を組ませるのか」「いっそ子会社の決算期をそろえるのか」という選択に迫られます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算日の違う会社を買収したとき、海外に子会社を設立したとき、上場準備で連結の体制を整えるときに、一度は検討することになる論点です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "結論からいえば、連結上の重要性が高く、決算日を変えられる子会社は決算期を統一するのが基本です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "現地法などで決算日を変えられない子会社は仮決算とし、差異が3か月以内で親子間取引も少ない小規模な子会社は、ずれを容認して重要な取引だけを調整する、という振り分けが実務的です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算日が異なる子会社の連結｜3か月を超えると仮決算、判定表と調整仕訳",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期を統一すると決めたら、何をどの順で進めるか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算日が異なる子会社の扱いを決めるチェックリスト",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "連結財務諸表は、親会社の事業年度の末日（連結決算日）を基準に作ります（連結財務諸表規則第3条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日がこれと違う場合、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行うのが原則です（企業会計基準第22号「連結財務諸表に関する会計基準」第16項、連結財務諸表規則第12条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ただし、決算日の差異が3か月を超えない場合は、子会社の正規の決算を基礎として連結することができます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その場合は、決算日の違いから生じる連結会社間の取引に係る会計記録の重要な不一致を調整します（同基準注4、同規則第12条第1項ただし書・第2項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が異なるときの3つの選択肢",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "毎期、決算に相当する作業が2回",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
    {
     "quote": "自社が決算期を変更したときの会計と開示｜変則期間の財務諸表と比較情報",
     "url": "https://ipo-method.com/accounting/11383/",
@@ -1018,93 +1776,81 @@
     "first_seen": "2026-11-06"
    }
   ],
-  "手順・やり方": [
+  "突き合わせ・推定": [
    {
-    "quote": "つまり、変則期間は「12か月より短くする」方法と「12か月より長くする（最長18か月）」方法の両方がとれます",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "本書でいうデューデリジェンスは、企業についての仮説を、根拠となる資料と照らし合わせて検証する作業です",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "それぞれを行き来することで、過去の検証を次の確認作業へつなげられる構成にしています",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "延長型（15か月）にしたときの会社法と税法の期間",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "こうした問いを残すために、過去を検証します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "短縮型（12か月未満）の特徴",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "決算発表の前に何を整理し、発表後に何を照合するのか",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "3月決算から12月決算への変更で4〜12月の9か月とするのが典型です",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "現在の仮説、その根拠となる資料、まだ確認できていない点、次に見直す時期を書きます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "延長型（12か月超）の特徴",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "一つの企業を丁寧に理解し、一つの仮説を根拠に照らして見直す",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "3月決算から6月決算への変更で、4月から翌年6月までの15か月とする方法です",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "これらを一続きの確実な情報として扱わず、資料と仮定をそれぞれ示すことで、後から説明を検証できます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "短縮型（例：4〜12月の9か月）",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "仮説を作る段階では、それを修正する条件も用意します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "延長型（例：4月〜翌6月の15か月）",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "単月の悪化で仮説を捨てるのか、複数期間の傾向を見るのかも、事業の特性に合わせて考えておきます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "図4 短縮型は移行が早く終わり、延長型は比較の年度が12か月を下回らない",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "会社の説明を読むだけでなく、可能な範囲で顧客や取引先の開示、業界統計と照合すると、需要の変化を別の立場から確認できます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "また、固定資産の減損の兆候のうち「営業活動から生ずる損益が継続してマイナス」の判定は、変則期間の損益をどう位置づけるか（年換算するか、直近12か月で見るか）を決めて、毎期一貫した方法で判定します",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
+    "url": "https://ipo-method.com/accounting/11430/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "年換算か直近12か月か、方法の一貫性",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "短縮型の場合、会社法上の事業年度と税務上の事業年度は一致するため、変則期間の所得で法人税等を計算します",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "延長型の場合は、会計上の15か月の中に税務上の事業年度末が1回あるため、12か月目に税務申告を行い、変則期末には残り3か月分の税金を計上します",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "一見わかりやすい方法ですが、A社のように季節性がある会社では実態を歪めます",
+    "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
     "url": "https://ipo-method.com/accounting/11383/",
     "pass": 3,
     "first_seen": "2026-12-02"
@@ -1116,7 +1862,7 @@
     "first_seen": "2026-11-11"
    },
    {
-    "quote": "図2 子会社の決算を使う場合の手順",
+    "quote": "実務では、親子間の債権債務の残高照合表を作るところから始めます",
     "url": "https://ipo-method.com/accounting/3393/",
     "pass": 3,
     "first_seen": "2026-11-08"
@@ -1128,393 +1874,31 @@
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "上場準備では、申請期までにどちらの方法にするかを決め、毎期同じ方法で連結します",
+    "quote": "毎期、差異期間の親子間取引の一覧と残高照合表を作り、金額の大きいものから調整の要否を判断してください",
     "url": "https://ipo-method.com/accounting/3393/",
     "pass": 3,
     "first_seen": "2026-11-08"
    },
    {
-    "quote": "どの方法でも、差の期間の損益をどう取り込むかと、注記の書き方を先に決めておきます",
-    "url": "https://ipo-method.com/accounting/3393/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "連結財務諸表の用語、様式及び作成方法に関する規則（e-Gov法令検索）",
-    "url": "https://ipo-method.com/accounting/3393/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "The Calendarization Framework",
+    "quote": "If holiday sales represented 40% of annual EBITDA and came in 8% below expectations, Company A's reported results reflect this weakness while Company B's forward estimates may not yet be adjusted. An analyst using unadjusted forward multiples could undervalue Company A by 15-20% relative to Company B, despite identical underlying business performance.",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "Core Calendarization Methodologies",
+    "quote": "For companies without quarterly reporting or in situations where you need forward-looking metrics, the weighted average approach estimates results for partial periods by prorating annual figures.",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "2. Weighted Average Stub Period Methodology",
+    "quote": "7 months actual + 5 months estimated",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "This methodology is particularly valuable when building forward multiples for private company valuations where quarterly data isn't available. The key limitation is that it assumes linear progression throughout the year, which may not hold for highly seasonal businesses.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "3. Quarterly Reconstruction Method",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "The most precise but labor-intensive approach involves reconstructing quarterly results for each comparable company and then aggregating quarters to match your desired calendar period. This method is standard practice in bulge bracket investment banking and private equity deal teams.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Inventory valuation methods (FIFO vs. LIFO) can create artificial timing differences during inflationary periods",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Assumptions and methodology notes",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Present methodology and results to senior team members before using in client deliverables",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "For valuations that will be included in fairness opinions, solvency opinions, or SEC filings, calendarization methodology must be clearly disclosed. The SEC has increased scrutiny of valuation methodologies in proxy statements, particularly for going-private transactions and related-party deals.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "In 2024-2025, several fairness opinions have been challenged in Delaware Chancery Court proceedings, with plaintiffs' experts criticizing inadequate calendarization as evidence of flawed methodology. While these challenges have generally not succeeded on their own, they underscore the importance of rigorous, defensible technique.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "While manual calendarization in Excel remains the standard for complex situations, technology platforms are increasingly automating routine aspects of the process. Professional-grade tools like S&P Capital IQ, FactSet, and Bloomberg offer calendarized multiples as standard outputs, though users should understand the underlying methodology.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Template-based adjustment frameworks for common one-time items",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "Audit logs tracking all data sources and calculation steps",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "are incorporating sophisticated calendarization capabilities that allow users to quickly generate properly adjusted comparable company analyses, reducing the manual calculation burden while maintaining full transparency into methodology.",
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "そのためには、事業会社の決算月を統一するのが、最もわかりやすい方法です",
-    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "もうひとつの方法は、事業会社の決算月を意図的に分散させることです",
-    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "あるいは、8月、11月、2月、5月と、3か月間隔で4つの企業群に分ける方法もあります",
-    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "ただし、この方法にも問題があります",
-    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "それぞれの問題に、それぞれの解決方法を用意すればよいのです",
-    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
-    "pass": 3,
-    "first_seen": "2026-11-07"
-   },
-   {
-    "quote": "モデルが求める精度、ソフトウェア基盤、データ型、通信方式、コンパイラ、運用体制により総所有コストが変わる",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "世代交代が速い場合、旧型機の性能当たり電力費、保守費、ラック密度が不利になる",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "最高経営責任者は、現時点で計画している2027年と2028年の供給能力では顧客の需要を満たしきれない見込みだとし、2028年の能力を従来示していた30％増からさらに上積みする方法を検討していると述べた",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "FTはSynMaxの分析として、2026年稼働予定の米データセンターの約4割が遅延に直面し、Microsoft、OpenAIなどの大型案件は3か月以上遅れる見込みだと伝えた",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "IEAは同時に、ガスタービン、変圧器、先端チップの供給不足や系統接続の遅れ、複雑な許認可がデータセンター開発を遅らせていると指摘し、データセンター事業者と結ばれた小型モジュール炉（SMR）の計画が2024年末の25GWから45GWに増えたことも紹介している",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "これがAI産業におけるジェボンズ型の反作用である",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "OpenAIとの大型契約への依存と、マイナスの自由キャッシュフローが懸念の中心だ",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "それでも、数千億ドル規模の計算資源契約を裏付ける売上の見え方が、計上方法ひとつで200億ドル動くことを市場は思い知らされた",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "プロンプトの最適化、キャッシュ、小型モデルへの振り分けが進めば、利用件数が増えても計算資源需要の伸びは鈍る",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "AIビジネスモデルは「計算資源の時間貸し」「APIトークン課金」「月額SaaS」「AI社員型」「処理件数課金」「成果報酬」「導入・保守・監査サービス」に分けられる",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "成果報酬型は魅力的だが、営業成果がAIに起因したか、顧客側の業務変更や外部要因の影響をどう除くかという問題があるため、固定料金と変動料金の併用が現実的だ",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "第19章で見たとおり、年換算売上は計上方法で大きく変わる",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "半導体製造工場、変電所、送電線、大型発電設備は時間がかかる",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "供給側の強みと弱点を一言でまとめると、NVIDIAは需要の厚さが強みで、利益率の緩やかな低下と顧客の内製化が弱点、TSMCは価格決定力が強みで、2027年以降の大型投資の回収が論点になる",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "このうちOracleは、OpenAIとの大型契約への依存、マイナスの自由キャッシュフロー、格付けの低下が重なり、ハイパースケーラーの中でも信用面の弱さが際立つ",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "👇以下の記事ではテンバガーを発掘する方法を、詳細に記載しています",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "権利をもらってから現金になるまでの3ステップ",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "信託型ストックオプションと2023年の給与課税",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "信託型ストックオプションは、2010年代後半から2020年代前半にかけて急速に広がった仕組みです",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "この一件以降、信託型の新規採用は急減しています",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "企業価値評価のプルータス・コンサルティングの調査によると、2025年に新規上場した企業のうち信託型ストックオプションを使っていたのは8%にとどまりました",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "米国の大型上場企業153社（時価総額上位を業種横断で選定）",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "アップルは-35%、オラクル-32%、クアルコム-33%と、大型テックにも大きく減らした会社があります",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "RTXはレイセオンとの統合、AMDはザイリンクスの買収、TモバイルはスプリントとのM&Aで、いずれも株式を対価とする大型再編を経ています",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "今回の153社は2026年時点で上場を続けている大型株なので、この期間に消えた高株式報酬の会社は最初から入っていません",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "一方で同じ処理をしても、メタは18%、アルファベット15%、マイクロソフト7%、エヌビディア6%、ビザ4%と、大型の勝ち組はほとんど揺らぎません",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "従来型のウイルス対策ソフトを置き換える形で顧客を積み上げ、直近1年で83.32%という力強い上昇を見せています",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "調整後の指標では利益率が十分に高く見える会社ですが、正式な会計基準で見ると利益はごく薄いという典型例になっています",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "M&Aで買収した企業の人材を引き留めるために大型の株式報酬を出す方針を続けてきたことが背景にあります",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "増加分にはスラックやタブローなど大型買収に伴う株式発行が含まれますが、それを差し引いても株主の持ち分が薄まり続けた11年だったことは変わりません",
-    "url": "https://note.com/umaki11/n/ned3be3c1c101",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "子会社の決算日から連結決算日までの三か月の間に、大口の取引先が倒産した、工場で事故が起きた、大型の契約が解約された",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "期ズレを解消する方法は、大きく二つある",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "差異期間の損益を連結損益計算書に含めて処理する方法と、連結損益計算書を通さずに利益剰余金で直接調整する方法",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "買収した子会社の経理統合は、人の入れ替えより締めの型を先に移す",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "変更の期の差異期間の損益は、監査法人と協議のうえ利益剰余金で直接調整する方法を選び、注記した",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "2社とも、切り替えた期には差異期間の損益を米欧の2社と同じ方法で処理して注記している",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "持分法適用会社の取り込み、数字が届かない関連会社を決算に載せる方法",
-    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   }
-  ],
-  "失敗・落とし穴": [
-   {
-    "quote": "連結グループでは子会社の取込期間に注意する",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "会計上の償却とは別に、税務上も変則事業年度の月数で償却限度額を計算する点に注意します",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "連結グループでは子会社の取込期間の重複・欠落にも注意してください",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "連結決算日のレートを機械的に当てはめると誤りになります",
-    "url": "https://ipo-method.com/accounting/3393/",
-    "pass": 3,
-    "first_seen": "2026-11-08"
-   },
-   {
-    "quote": "Technical Considerations and Common Pitfalls",
+    "quote": "FY2025 is 11 months actual + 1 month estimated (ends June 2025)",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
@@ -1526,43 +1910,91 @@
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "To address this bias, sophisticated practitioners use Next Twelve Months (NTM) multiples, which represent the twelve-month period immediately following the valuation date, regardless of fiscal year boundaries. For a May 15, 2025 valuation date, NTM covers May 15, 2025 through May 14, 2026 for all companies.",
+    "quote": "Obtaining consensus analyst estimates (from Bloomberg, FactSet, or S&P Capital IQ)",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "This eliminates fiscal year bias and provides consistent forward-looking comparability",
+    "quote": "Weighting fiscal year estimates accordingly",
     "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
     "pass": 3,
     "first_seen": "2026-11-07"
    },
    {
-    "quote": "供給不足で高値が付く時期ほど、その後の投資判断を誤りやすい",
+    "quote": "This approach ensures that all forward multiples reflect the same time horizon and similar levels of estimate uncertainty, creating true comparability.",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Consensus estimates for forward periods",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "Validate that forward estimates align with consensus ranges",
+    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "pass": 3,
+    "first_seen": "2026-11-07"
+   },
+   {
+    "quote": "強気論と弱気論を区別し、2026年10月19日までの企業発表・公的資料・調査会社推計・報道と、筆者独自の将来シナリオを混同しない",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "第19章 「年換算売上」の落とし穴――OpenAIの200億ドル問題",
+    "quote": "第30章 予測リストの検証――何がすでに起き、何が極端か",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "第31章 供給計画の二重計上と設備稼働率の落とし穴",
+    "quote": "現時点の最重要仮説は、需要不足か供給不足かの二者択一ではない",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "確定した受注ではなく、顧客の関心の表明である点には注意したい",
+    "quote": "Goldman SachsはCoWoSの生産能力が2026年の約128万枚から2027年に約273万枚へ倍増すると推計している",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "上限は州知事らの要求で設けられたもので、価格が「本来の需給で決まった水準」より低く抑えられている可能性にも注意したい",
+    "quote": "これらは証券会社の推計であり、会社の計画値ではない",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "アナリストはメモリ事業だけで約110兆ウォンを稼いだと推計し、NVIDIAのVera Rubin向けHBM4の出荷も寄与したとされる",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "生産能力は月30万枚前後とされ、SemiAnalysisは2026年末に月35万枚に達し、Micron（月38.5万枚）に迫ると推計している",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "Bloombergは2026年4月、米国で2026年に稼働予定だったデータセンター容量（12〜16GWと推計）のうち、実際に建設中なのは約5GWにとどまり、3〜5割が遅延か中止になる可能性があると報じた",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "3分の1という比率はFT自身の推計か解説側の要約か、原文で確認できていないため、目安として扱いたい",
+    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "IEAの「Energy and AI」（2025年4月）は、世界のデータセンター電力消費を2024年約415TWh、2030年の基本ケース約945TWhと推計した",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -1574,61 +2006,67 @@
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "実務では確認、再試行、分岐、失敗からの復旧で品質を改善できる",
+    "quote": "OSSの「禁止」も対象となる法規制や行為が特定されなければ、検証できる命題ではない",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "それでも長期処理では失敗管理が重要になることを示す例だ",
+    "quote": "年換算売上は直近の一時点の売上を12倍した推計値で、総額計上か純額計上か、一時的な大口契約を含むかで大きく変わる",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "セキュリティと権限逸脱：業務操作に失敗すると損害が拡大",
+    "quote": "従来の人間との一問一答と、自律的に計画・検索・処理・検証を繰り返すエージェントは、計算需要が異なる",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "一方、OpenAI・Anthropicが法的にOSSを禁止しようとして失敗するという表現は対象法案や具体的な行為を示さない限り検証不能である",
+    "quote": "幻覚、不適切なツール操作、曖昧な指示への誤対応、長時間タスクの中断、例外処理の弱さが残れば、人間による監督と事後検証の費用が増える",
     "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "①OpenAI・Anthropicによる米国でのOSS「禁止」失敗――前提となる制度・法案の特定が必要",
-    "url": "https://note.com/kagawatomo/n/nfc3ca8f1e6ba",
-    "pass": 3,
-    "first_seen": "2026-11-06"
-   },
-   {
-    "quote": "設計段階でのチェックが極めて重要になるのは、この落とし穴があるからです",
+    "quote": "ただ、その制度を株主の側から眺めるとどう見えるのかを、数字で検証した記事はほとんど見当たりません",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "データを扱ううえで、3つの罠がありました",
+    "quote": "教科書に書いてある結論と、数字が示す結論はきれいに食い違いました",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "下落局面で希薄化が加速する構図には注意が必要だと思います",
+    "quote": "ここからは、通説の検証に入ります",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "自社株買いの発表額だけを見て還元が手厚いと判断すると、その半分以上が埋め戻しに消えている会社を見誤ります",
+    "quote": "売上の概念が当てはまりにくい金融・REITは、この検証から除きました",
     "url": "https://note.com/umaki11/n/ned3be3c1c101",
     "pass": 3,
     "first_seen": "2026-11-06"
    },
    {
-    "quote": "ここで判断を誤りやすいのが、仮決算のコストの見積りである",
+    "quote": "同じ検証を株式報酬÷営業キャッシュフローでもやりました",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "ヘルスケアや小売、エネルギーといった業種は、今回の検証でも株式報酬が最も軽いグループ（Q5）の常連でした",
+    "url": "https://note.com/umaki11/n/ned3be3c1c101",
+    "pass": 3,
+    "first_seen": "2026-11-06"
+   },
+   {
+    "quote": "連結消去仕訳が止まる原因は照合の段取り、内部取引と未実現利益の実務",
     "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
     "pass": 3,
     "first_seen": "2026-11-06"
@@ -1639,42 +2077,37 @@
  "checked": {
   "pass3": [
    {
+    "url": "https://note.com/calm_yak830/n/n8b6bf8f9d35f",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/fayanasan/n/nf322d29105cb",
+    "status": "ok",
+    "method": "http"
+   },
+   {
     "url": "https://note.com/shingeki_saisei/n/nbef848b1dac8",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/kdtakagi/n/nbb0a7417baad",
+    "url": "https://note.com/layersconsulting/n/n1cda91389b0c",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/astrolabinc/n/nefb2fe66277a",
+    "url": "https://note.com/great_stoat7760/n/n68977f8f0ec7",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/tender_clam9623/n/nce5e2f7af76a",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://note.com/straying550/n/ne682a98c935e",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://note.com/tetsuya_hori/n/naae5355eaf3f",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://shirugear.com/articles/fiscal-year-guide",
+    "url": "https://note.com/calm_yak830/n/n80d92967a8c8",
     "status": "ok",
     "method": "http"
    },
@@ -1684,8 +2117,68 @@
     "method": "http"
    },
    {
+    "url": "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ishiomaru.com/differences/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/calm_yak830/n/n346fbf9eb440",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/finance_clinic/n/n1b223f531d59",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ipo-method.com/accounting/11430/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://biz.moneyforward.com/accounting/basic/68465/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
     "url": "https://business.ntt-east.co.jp/column/service/ohs/account-year.html",
     "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://jicpa.or.jp/specialized_field/publication/files/2-11-0-2a-20120516.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   },
+   {
+    "url": "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://renketsu.icas.imprex.co.jp/knowledge/consolidation-fiscal-year-end-differences/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E8%A8%88%E5%B9%B4%E5%BA%A6",
+    "status": "http_429",
     "method": "http"
    },
    {
@@ -1694,48 +2187,38 @@
     "method": "http"
    },
    {
-    "url": "https://corporate.ai-con.lawyer/articles/basic-knowledge/85",
-    "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://otemachiprep.com/glossary/calendarization/",
-    "status": "ok",
-    "method": "http"
-   },
-   {
     "url": "https://www.freee.co.jp/kb/kb-launch/business-year-setting/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://ipo-method.com/accounting/11383/",
+    "url": "https://www.yayoi-kk.co.jp/kigyo/oyakudachi/jigyonendo/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://corporatefinanceinstitute.com/resources/accounting/calendarization/",
+    "url": "https://www.reddit.com/r/analytics/comments/1c5tar1/comparing_year_over_year_data/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://gocardless.com/en-us/guides/posts/the-difference-between-a-fiscal-year-and-a-calendar-year",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.wallstreetprep.com/knowledge/calendarization/",
+    "url": "https://mondialsoftware.com/reporting-challenges-companies-on-different-calendars/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
+    "url": "https://www.hblcpa.com/fiscal-year-vs-calendar-year/",
     "status": "ok",
     "method": "http"
    },
    {
-    "url": "https://www.ivaluate.eu/blog/calendarization-in-comp-analysis-mastering-fiscal-year-adjustments-2026-07-03",
+    "url": "https://usafacts.org/articles/fiscal-year-definition/",
     "status": "ok",
-    "method": "http"
-   },
-   {
-    "url": "https://fastercapital.com/content/Financial-Benchmarks--Setting-Financial-Benchmarks--Fiscal-Year-vs-Calendar-Year-Comparisons.html",
-    "status": "http_403",
     "method": "http"
    },
    {
@@ -1749,118 +2232,154 @@
   {
    "query": "会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検） site:note.com",
    "results": [
+    "https://note.com/calm_yak830/n/n8b6bf8f9d35f",
+    "https://note.com/fayanasan/n/nf322d29105cb",
     "https://note.com/shingeki_saisei/n/nbef848b1dac8",
-    "https://note.com/kdtakagi/n/nbb0a7417baad",
-    "https://note.com/astrolabinc/n/nefb2fe66277a",
-    "https://note.com/tender_clam9623/n/nce5e2f7af76a",
-    "https://note.com/straying550/n/ne682a98c935e",
-    "https://note.com/tetsuya_hori/n/naae5355eaf3f",
-    "https://note.com/lively_swan2582/n/n5b123e30d7ed"
+    "https://note.com/layersconsulting/n/n1cda91389b0c",
+    "https://note.com/great_stoat7760/n/n68977f8f0ec7",
+    "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "https://note.com/calm_yak830/n/naf142ff5be7e",
+    "https://note.com/clean_serval757/n/nf30a0b1ddcbb",
+    "https://note.com/junshi_networth/n/n93828713eace",
+    "https://note.com/kdtakagi/n/nbb0a7417baad"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検） note",
-   "results": [],
-   "engines": [],
-   "n_hits": 0
+   "results": [
+    "https://note.com/calm_yak830/n/n8b6bf8f9d35f",
+    "https://note.com/calm_yak830/n/n80d92967a8c8",
+    "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/kaikeikikan/",
+    "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "https://note.com/fayanasan/n/nf322d29105cb",
+    "https://ishiomaru.com/differences/",
+    "https://note.com/calm_yak830/n/n346fbf9eb440",
+    "https://note.com/finance_clinic/n/n1b223f531d59",
+    "https://note.com/astrolabinc/n/nefb2fe66277a",
+    "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
   },
   {
    "query": "会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検） やり方",
    "results": [
-    "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/",
-    "https://shirugear.com/articles/fiscal-year-guide",
-    "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/kaikeikikan/",
+    "https://ipo-method.com/accounting/11430/",
+    "https://biz.moneyforward.com/accounting/basic/68465/",
     "https://business.ntt-east.co.jp/column/service/ohs/account-year.html",
-    "https://biz.moneyforward.com/accounting/basic/75536/",
-    "https://corporate.ai-con.lawyer/articles/basic-knowledge/85",
-    "https://www.yayoi-kk.co.jp/kigyo/oyakudachi/jigyonendo/"
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
+    "https://jicpa.or.jp/specialized_field/publication/files/2-11-0-2a-20120516.pdf",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://www.issoh.co.jp/column/details/17980/",
+    "https://jobcan-ac.zendesk.com/hc/ja/articles/13207842470937-%E4%BC%9A%E8%A8%88%E6%9C%9F%E9%96%93%E3%82%92%E7%9F%AD%E7%B8%AE%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88-%E6%B1%BA%E7%AE%97%E6%97%A5%E3%81%AF%E3%81%A9%E3%81%86%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8C%E3%81%B0%E3%81%84%E3%81%84%E3%81%A7%E3%81%99%E3%81%8B",
+    "https://shirugear.com/articles/fiscal-year-guide",
+    "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 14
   },
   {
    "query": "会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検） 事例",
    "results": [
-    "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/",
+    "https://ipo-method.com/accounting/11430/",
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/commentary/consolidated/commentary-consolidated-2013-12-13",
+    "https://biz.moneyforward.com/accounting/basic/68465/",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "https://renketsu.icas.imprex.co.jp/knowledge/consolidation-fiscal-year-end-differences/",
+    "https://jicpa.or.jp/specialized_field/publication/files/2-11-0-2a-20120516.pdf",
     "https://business.ntt-east.co.jp/column/service/ohs/account-year.html",
-    "https://otemachiprep.com/glossary/calendarization/",
-    "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/kaikeikikan/",
-    "https://biz.moneyforward.com/accounting/basic/75536/",
-    "https://www.freee.co.jp/kb/kb-launch/business-year-setting/",
-    "https://ipo-method.com/accounting/11383/"
+    "https://ja.wikipedia.org/wiki/会計年度",
+    "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/kaikeikikan/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 13
   },
   {
    "query": "fiscal year calendar year alignment comparing statistics company data",
    "results": [
-    "https://corporatefinanceinstitute.com/resources/accounting/calendarization/",
-    "https://www.wallstreetprep.com/knowledge/calendarization/",
-    "https://www.ivaluate.eu/blog/calendarization-in-comps-mastering-fiscal-year-timing-adjustments-2026-04-29",
-    "https://www.ivaluate.eu/blog/calendarization-in-comp-analysis-mastering-fiscal-year-adjustments-2026-07-03",
-    "https://fastercapital.com/content/Financial-Benchmarks--Setting-Financial-Benchmarks--Fiscal-Year-vs-Calendar-Year-Comparisons.html",
+    "https://www.reddit.com/r/analytics/comments/1c5tar1/comparing_year_over_year_data/",
+    "https://gocardless.com/en-us/guides/posts/the-difference-between-a-fiscal-year-and-a-calendar-year",
+    "https://mondialsoftware.com/reporting-challenges-companies-on-different-calendars/",
+    "https://www.hblcpa.com/fiscal-year-vs-calendar-year/",
+    "https://usafacts.org/articles/fiscal-year-definition/",
     "https://finance-able.com/blog/calendarization/",
-    "https://cointab.net/resources/Fiscal-Year-vs-Calendar-Year-in-Financial-Reporting"
+    "https://quizlet.com/study-guides/understanding-fiscal-year-vs-calendar-year-81d11c46-d254-467c-a827-2de342c90455",
+    "https://help.liveplan.com/understanding-the-numbers/forecasting-setup-and-management/should-i-use-a-calendar-year-or-a-fiscal-year-in-my-forecast",
+    "https://www.indeed.com/career-advice/career-development/fiscal-year",
+    "https://corporatefinanceinstitute.com/resources/accounting/calendarization/"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:bing",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "site:note.com 会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検）",
    "results": [
+    "https://note.com/calm_yak830/n/n8b6bf8f9d35f",
+    "https://note.com/fayanasan/n/nf322d29105cb",
+    "https://note.com/layersconsulting/n/n1cda91389b0c",
     "https://note.com/shingeki_saisei/n/nbef848b1dac8",
-    "https://note.com/kdtakagi/n/nbb0a7417baad",
-    "https://note.com/astrolabinc/n/nefb2fe66277a",
-    "https://note.com/tender_clam9623/n/nce5e2f7af76a",
-    "https://note.com/koueki_kaikei/n/n9fdfddab1ea5",
-    "https://note.com/tetsuya_hori/n/naae5355eaf3f",
-    "https://note.com/lively_swan2582/n/n5b123e30d7ed"
+    "https://note.com/great_stoat7760/n/n68977f8f0ec7",
+    "https://note.com/calm_yak830/n/naf142ff5be7e",
+    "https://note.com/clean_serval757/n/nf30a0b1ddcbb",
+    "https://note.com/junshi_networth/n/n93828713eace",
+    "https://note.com/lofty_yak3612/n/n46556c1b0232",
+    "https://note.com/kdtakagi/n/nbb0a7417baad"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:yahoo",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "site:x.com 会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検）",
    "results": [
-    "https://jf.x.com/images/media-preview/2099280165670887756",
-    "https://jf.x.com/images/media-preview/2094945677143073109",
+    "https://x.com/KagawaTomo/status/2125350351595524227",
+    "https://jf.x.com/images/media-preview/2125913956812468307",
+    "https://jf.x.com/images/media-preview/2097782855141335144",
     "https://x.com/oyasenmon/status/2080225066285940966",
-    "https://x.com/shiotax8/status/2112788362440396886",
+    "https://x.com/kita_yysskk/status/2058076916234830252",
     "https://x.com/nagi_cpa_tax/status/2106149257397096580",
     "https://x.com/otemachiprep/status/2110273155977613589",
-    "https://x.com/kita_yysskk/status/2058076916234830252"
+    "https://x.com/shiotax8/status/2112788362440396886"
    ],
    "engines": [
-    "ddgs:bing"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 8
   },
   {
    "query": "site:linkedin.com 会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検）",
    "results": [
     "https://www.linkedin.com/pulse/会計年度バリアントの登録20230515-sap-red-dragon-liux",
     "https://www.linkedin.com/pulse/16-会計期間バリアントの登録20230421-sap-red-dragon-liux",
+    "https://jp.linkedin.com/learning/learning-microsoft-project/698243",
     "https://jp.linkedin.com/pulse/difference-between-dateadd-datesinperiod-dax-arjun-juneboyina-plsjc?tl=ja",
     "https://www.linkedin.com/pulse/会計期間の設定20230418-sap-red-dragon-liux",
-    "https://jp.linkedin.com/learning/learning-microsoft-project/698241",
     "https://www.linkedin.com/pulse/会計期間バリアントを会社コードに割当する20230420-sap-red-dragon-liux",
-    "https://jp.linkedin.com/learning/learning-microsoft-project/698243"
+    "https://jp.linkedin.com/learning/microsoft-project-2021-and-project-online-desktop-client-essential-training/3204217"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google"
    ],
    "n_hits": 7
   },
@@ -1868,290 +2387,530 @@
    "query": "site:facebook.com 会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検）",
    "results": [
     "https://www.facebook.com/EYJapanOfficial/posts/動画公開2025年3月期の決算上の留意事項-会計編-2025年3月期の-決算-に当たっての主な留意点の解説動画を公開中です改正法人税等会計基準グローバルミニマム/1165816928889626/",
-    "https://www.facebook.com/kaisei.tax/photos/今日から4月4月は入学就職のシーズンです暦における一年の始まりは1月ですがこれとは別に官公庁では4月から始まって翌年の3月まで続く会計年度があります会計年度とは/538082736333526/",
     "https://www.facebook.com/EYJapanOfficial/posts/2026年3月期決算に向けた会計の留意事項解説記事を公開-今年の決算では2026年3月期から適用される新会計基準金利為替変動物価上昇が会計処理へ与える影響退職給/1473884844749498/",
+    "https://www.facebook.com/kaisei.tax/photos/今日から4月4月は入学就職のシーズンです暦における一年の始まりは1月ですがこれとは別に官公庁では4月から始まって翌年の3月まで続く会計年度があります会計年度とは/538082736333526/",
     "https://www.facebook.com/KPMG.JP/posts/2025年3月期決算の留意事項会計-2025年3月期決算で原則適用される改正企業会計基準第27号法人税住民税及び事業税等に関する会計基準などについてあずさ監査法/1051857626961434/",
     "https://www.facebook.com/baudit.japan/posts/令和8年次の検査検査実施期間-7年10月から8年9月までに当たって社会経済の動向等を踏まえつつ会計検査をより効率的かつ効果的に行い会計検査院に課された使命を的確/1094175946231559/",
     "https://www.facebook.com/bugyo.obc/videos/定型業務9割削減40時間短縮の会計aiとは/1533532424798483/",
-    "https://www.facebook.com/bugyo.obc/videos/定型業務9割削減40時間短縮の会計aiとは/1722527105594617/"
+    "https://www.facebook.com/komoro.lib/photos/今日は何の日年度初日会計決算学年などの1年間の年度の初日です明治19年1886に暦年とは別に財政法で予算年度が4月から翌年の3月までと決定したことが始まりです今/1132428125579765/"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:bing"
    ],
    "n_hits": 7
   },
   {
    "query": "会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検） note 社長",
    "results": [
-    "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/kaikeikikan/",
-    "https://business.ntt-east.co.jp/column/service/ohs/account-year.html",
-    "https://biz.moneyforward.com/accounting/basic/75536/",
-    "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/",
-    "https://note.com/koueki_kaikei/n/n9fdfddab1ea5",
-    "https://otemachiprep.com/glossary/calendarization/",
-    "https://www.yayoi-kk.co.jp/kigyo/oyakudachi/jigyonendo/"
+    "https://note.com/calm_yak830/n/n8b6bf8f9d35f",
+    "https://note.com/calm_yak830/n/n80d92967a8c8",
+    "https://note.com/fayanasan/n/nf322d29105cb",
+    "https://note.com/gentle_whale205/n/nacbbb94f6294",
+    "https://www.ey.com/ja_jp/technical/corporate-accounting/qa/consolidated/qa-consolidated-oyagaisya-kogaisya-kessanbi-3kagetu",
+    "https://qa.sorimachi.co.jp/hc/ja/articles/220998867-%EF%BC%B1-%E4%BC%9A%E8%A8%88%E6%9C%9F%E9%96%93%E3%81%AE%E6%9C%9F%E6%9C%AB%E6%97%A5%E3%81%AE%E3%81%BF%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%AE%E4%BF%AE%E6%AD%A3%E6%96%B9%E6%B3%95",
+    "https://note.com/calm_yak830/n/n346fbf9eb440",
+    "https://ishiomaru.com/differences/",
+    "https://www.manegy.com/news/detail/157/",
+    "https://note.com/astrolabinc/n/nefb2fe66277a"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   },
   {
    "query": "会計期間と基準日のそろえ方（年度・暦年・決算期の違う数字を並べる前の点検） X 投稿",
    "results": [
-    "https://otemachiprep.com/glossary/fiscal-year-calendar-conversion/",
-    "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/kaikeikikan/",
+    "https://ipo-method.com/accounting/11430/",
+    "https://biz.moneyforward.com/accounting/basic/68465/",
+    "https://prime-partners.co.jp/consolidation-subsidiary-different-fiscal-year-end/",
+    "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/ja-jp/technical/corporate-accounting/commentary/consolidated/pdf/ey-japan-corporate-accounting-commentary-consolidated-2013-12-13.pdf",
+    "https://renketsu.icas.imprex.co.jp/knowledge/consolidation-fiscal-year-end-differences/",
+    "https://www.obc.co.jp/360/list/post433",
     "https://business.ntt-east.co.jp/column/service/ohs/account-year.html",
-    "https://biz.moneyforward.com/accounting/basic/75536/",
-    "https://otemachiprep.com/glossary/calendarization/",
-    "https://www.freee.co.jp/kb/kb-launch/business-year-setting/",
-    "https://www.yayoi-kk.co.jp/kigyo/oyakudachi/jigyonendo/"
+    "https://jicpa.or.jp/specialized_field/publication/files/2-11-0-2a-20120516.pdf",
+    "https://www.yayoi-kk.co.jp/kaikei/oyakudachi/kaikeikikan/"
    ],
    "engines": [
-    "ddgs:google"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 15
   },
   {
    "query": "fiscal year calendar year alignment comparing statistics company data site:linkedin.com",
    "results": [
-    "https://www.linkedin.com/posts/couturiercamille_the-business-calendar-decoded-comparing-activity-7413875933771689984-Vha0",
+    "https://www.linkedin.com/posts/andrewmarshallpeterson_change-your-fiscal-calendar-to-be-offset-activity-7274911658077048834-S9NZ",
+    "https://www.linkedin.com/pulse/what-fiscal-year-how-does-work-get-ahead-by-linkedin-news",
+    "https://www.linkedin.com/posts/ahmed-mostafa-086b1915b_why-some-companies-use-a-shifted-fiscal-year-activity-7397883016653721600-f7O-",
     "https://www.linkedin.com/pulse/timing-key-why-financial-year-alignment-vf68f",
-    "https://pe.linkedin.com/pulse/understanding-fiscal-year-end-why-matters-your-wzuje",
-    "https://lk.linkedin.com/posts/rickmaurinus_powerquery-activity-7024646190738604032-ufZw",
-    "https://pe.linkedin.com/posts/jerameewaldum_whats-the-hardest-part-of-fiscal-year-planning-activity-7114979923848560641-nJ33",
-    "https://www.linkedin.com/posts/janet-komaiya-b4533a120_understanding-fiscal-year-vs-calendar-year-activity-7321611611356426242-1qIU",
-    "https://www.linkedin.com/posts/rishika-gautam-r840_day13-100daysofdataanalytics-100daysofanalytics-activity-7226999730868830208-xtaB"
+    "https://www.linkedin.com/posts/zachrusk_a-calendar-year-is-the-standard-12-month-activity-7383551473248493568-9c5T",
+    "https://www.linkedin.com/pulse/year-end-checklist-how-close-fiscal-year-faster-zoneandco-g05sc",
+    "https://www.linkedin.com/pulse/compared-last-year-time-intelligence-model-pattern-query-rangarajan-yf2oe",
+    "https://www.linkedin.com/learning/how-to-use-data-visualization-to-make-better-decisions-faster/how-do-you-compare-this-year-with-last-year-and-maybe-a-few-more-years",
+    "https://www.linkedin.com/pulse/calendar-time-money-mariusz-g%C4%85sior-xrjvf",
+    "https://www.linkedin.com/posts/sallyhogge_new-feature-unlocked-side-by-side-pace-comparison-activity-7495184826145366016-kd7c"
    ],
    "engines": [
-    "ddgs:yahoo"
+    "ddgs:google",
+    "yahoo_jp"
    ],
-   "n_hits": 7
+   "n_hits": 16
   }
  ],
  "missing": {},
  "new_this_run": {
   "実例": [
    {
-    "quote": "会計方針の変更の注記の記載例｜5つの場面と上場会社の開示事例",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "結果だけが予想と一致していても、そこに至る仕組みが違えば、翌年の見方を修正する必要があります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "突き合わせ・推定": [
-   {
-    "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "一次情報の探し方": [
-   {
-    "quote": "自社が決算期を変更したときの会計と開示｜変則期間の財務諸表と比較情報",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "グループの決算日をそろえたい、繁忙期と決算作業が重なるのを避けたい、親会社や海外の取引先の会計年度に合わせたい――こうした理由で決算期を変更すると、変更後の最初の事業年度は12か月ではない「変則期間」になります",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "この時点では2026年の暦年は終了しておらず、通年の結果は確定していません",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "結論からいえば、決算期変更は会計方針の変更ではなく、同じ会計方針を短い（または長い）期間に当てはめる作業です",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "例えば、日本取引所グループが公表するTOPIXの見直しでは、2027年10月に移行措置銘柄を再評価し、継続基準を満たす銘柄について段階的なウエイト低減を停止する予定が示されています",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "本記事では、自社が決算期を変更したときの変則期間の財務諸表の作り方、期間按分が必要な項目、比較情報の扱いと補足の仕方を、3月決算から12月決算へ変える架空のA社の数値例で解説します",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "結果に合わせて当初の説明を書き換えるのではなく、どの前提が変わったのかを残すことが大切です",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "決算期を変えると財務諸表の何が変わるのか？",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "例えば、架空のサービス企業が、既存店舗では安定して利益を生み、新規出店によって将来の成長を目指しているとします",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "決算期（事業年度の末日）は、通常は定款で定めています",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "これらを一つの資料だけで把握しようとすると、重要な注記を読み落としたり、会社の目標をすでに実現した結果のように受け取ったりするおそれがあります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "そのため決算期を変えるには、株主総会の特別決議による定款変更が必要です（会社法第466条・第309条第2項第11号）",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "決算期を変えると、変更後の最初の事業年度は、前の事業年度の末日の翌日から新しい決算日までの期間になります",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3月決算の会社が12月決算に変えるなら、4月1日から12月31日までの9か月がひとつの事業年度です",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "決算期変更が影響する3つの領域",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3月決算から12月決算へ変えたときの期間",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "決算期の変更は、会計処理の原則や手続を変えるものではありません",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「決算期をそろえるついでに親会社の方針に合わせる」という場面では、どこまでが決算期変更で、どこからが会計方針の変更かを分けて整理することが大切です",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "「○年4月1日以後開始する事業年度の期首から適用」のように開始日や終了日で適用時期が決まる基準は、変則期間をはさむことで、決算期を変えなかった場合や、はじめから新しい決算日だった場合と比べて、適用する年度が前後することがあります",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   }
-  ],
-  "手順・やり方": [
-   {
-    "quote": "つまり、変則期間は「12か月より短くする」方法と「12か月より長くする（最長18か月）」方法の両方がとれます",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "ただし、決算期変更と同時に、たとえば減価償却方法や収益の認識時点を見直すなら、それは別個の会計方針の変更として扱い、注記が必要になります",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "延長型（15か月）にしたときの会社法と税法の期間",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "短縮型（12か月未満）の特徴",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3月決算から12月決算への変更で4〜12月の9か月とするのが典型です",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "延長型（12か月超）の特徴",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "3月決算から6月決算への変更で、4月から翌年6月までの15か月とする方法です",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "短縮型（例：4〜12月の9か月）",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "延長型（例：4月〜翌6月の15か月）",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "図4 短縮型は移行が早く終わり、延長型は比較の年度が12か月を下回らない",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "また、固定資産の減損の兆候のうち「営業活動から生ずる損益が継続してマイナス」の判定は、変則期間の損益をどう位置づけるか（年換算するか、直近12か月で見るか）を決めて、毎期一貫した方法で判定します",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "年換算か直近12か月か、方法の一貫性",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "短縮型の場合、会社法上の事業年度と税務上の事業年度は一致するため、変則期間の所得で法人税等を計算します",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "延長型の場合は、会計上の15か月の中に税務上の事業年度末が1回あるため、12か月目に税務申告を行い、変則期末には残り3か月分の税金を計上します",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
-   },
-   {
-    "quote": "一見わかりやすい方法ですが、A社のように季節性がある会社では実態を歪めます",
-    "url": "https://ipo-method.com/accounting/11383/",
-    "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    }
   ],
   "失敗・落とし穴": [
    {
-    "quote": "連結グループでは子会社の取込期間に注意する",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "減価償却費や交際費等の損金算入限度額など、月数で按分する計算にも注意が必要です",
+    "url": "https://ipo-method.com/accounting/11430/",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "手順・やり方": [
+   {
+    "quote": "その会社は大型案件を獲得し、受注残が前年より増えています",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "会計上の償却とは別に、税務上も変則事業年度の月数で償却限度額を計算する点に注意します",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "決算後に明らかになった事実を使って、決算前の判断を簡単だったように説明してしまうと、調査手順の改善にはつながりません",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
    },
    {
-    "quote": "連結グループでは子会社の取込期間の重複・欠落にも注意してください",
-    "url": "https://ipo-method.com/accounting/11383/",
+    "quote": "公表済みの予定についても、直前の公式情報で変更の有無を確認することを、調査手順に含めます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
     "pass": 3,
-    "first_seen": "2026-12-02"
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "製品を販売する会社、長期契約で工事を進める会社、継続的な利用料金を受け取る会社では、同じ売上成長率でも、収益の持続性を確かめる方法が異なります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第１０章では、この記録を調査票や決算前後の更新手順へまとめ、翌年にも引き継げる形を考えます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "売上の伸びを確認した後に、セグメント情報や会計方針へ戻ると、連結範囲の変更や数字の集計方法が比較に影響していないかを調べられます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "計算方法、除外した費用、集計する事業の範囲を確認します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "1本で、業界の儲け方・強いプレイヤーの条件・株価が反応しやすいニュースの型・決算で見る数字3つが分…",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "本記事では、3つの方法のメリット・デメリットと、どれを選ぶかの判断の手順を、架空のA社グループの例で解説します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "3か月以内のずれをそのまま使う方法が向くのはどんな子会社か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "どの方法を選ぶか、どう判断するか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "は、子会社の決算日そのものを連結決算日に変える方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "は、子会社が自国の決算日で正規の決算をしたうえで、連結決算日にもう一度、決算に準じた手続で数字を締める方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "は、差異が3か月以内の場合にだけ使える方法で、子会社の決算をそのまま使い、差異期間の重要な取引を調整します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "どの方法を選んだかは、外部からも見える情報です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期の統一・仮決算・3か月以内のずれの利用それぞれの長所と短所を、子会社ごとの事情に当てはめて比べ、統一する場合の進め方まで整理します",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期の統一は、ずれの問題を根本からなくす方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "定款変更は特別決議です（同法第309条第2項第11号）が、完全子会社であれば、株主全員の書面による同意で決議を省略する方法も使えます（同法第319条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "仮決算は、子会社の決算日を変えずに、連結決算日の数字を作る方法です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "3つ目の方法は、決算日の差異が3か月以内の子会社について、子会社の正規の決算をそのまま使うものです",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "会計基準は「できる」と定めており、3か月以内なら必ずこの方法による、という意味ではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "この方法でも、差異期間（親が3月決算・子が12月決算なら1〜3月）に起きたことを放置してよいわけではありません",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "一次情報の探し方": [
+   {
+    "quote": "決算発表を読み、ニュースを確認し、株価の動きを追っていても、その会社の利益を本当に左右するものが何なのか、次に何を確認すればよいのかが、はっきりしない",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "同じ「好決算」という言葉の中にも、確かめるべき論点はいくつもあります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "また、暦年の2026年、2026年度、各社の決算期間を混同せず、何月から何月までの数字を比較しているのかをそろえます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算後に明らかになった事実を使って、決算前の判断を簡単だったように説明してしまうと、調査手順の改善にはつながりません",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算発表の前に何を整理し、発表後に何を照合するのか",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その影響を確認できるのは、制度の発表時点なのか、実施後の決算なのか",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "結論に至った道筋があれば、次の決算で何を見直すべきかが分かります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "第１０章では、この記録を調査票や決算前後の更新手順へまとめ、翌年にも引き継げる形を考えます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その積み重ねを、次の決算へ、次の調査へ、そして翌年の判断へとつないでいきましょう",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算、業績予想の修正、配当、買収、資金調達など、調査対象の会社に何が起きたかを時系列で追うために使います",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "金融庁のEDINETは、有価証券報告書、有価証券届出書、大量保有報告書などの法定開示書類を閲覧するためのシステムです",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "有価証券報告書を開いたら、事業の内容、経営成績の説明、事業等のリスク、財務諸表と注記を行き来します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "企業のIRサイトでは、決算説明資料、説明会の質疑応答、中期経営計画などを探します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "同じ決算に関する資料でも、公表時点が違えば、含まれる情報の範囲が異なります",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "会社の説明を読むだけでなく、可能な範囲で顧客や取引先の開示、業界統計と照合すると、需要の変化を別の立場から確認できます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期の統一か仮決算か｜子会社の決算日のずれへの対応と選び方",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が親会社と違うと、連結決算のたびに「子会社の決算をそのまま使ってよいのか」「連結決算日に仮決算を組ませるのか」「いっそ子会社の決算期をそろえるのか」という選択に迫られます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算日の違う会社を買収したとき、海外に子会社を設立したとき、上場準備で連結の体制を整えるときに、一度は検討することになる論点です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "結論からいえば、連結上の重要性が高く、決算日を変えられる子会社は決算期を統一するのが基本です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "現地法などで決算日を変えられない子会社は仮決算とし、差異が3か月以内で親子間取引も少ない小規模な子会社は、ずれを容認して重要な取引だけを調整する、という振り分けが実務的です",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算日が異なる子会社の連結｜3か月を超えると仮決算、判定表と調整仕訳",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が違うとき、選べる方法は何か？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算期を統一すると決めたら、何をどの順で進めるか？",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算日が異なる子会社の扱いを決めるチェックリスト",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "連結財務諸表は、親会社の事業年度の末日（連結決算日）を基準に作ります（連結財務諸表規則第3条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日がこれと違う場合、子会社は連結決算日に正規の決算に準ずる合理的な手続により決算を行うのが原則です（企業会計基準第22号「連結財務諸表に関する会計基準」第16項、連結財務諸表規則第12条第1項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ただし、決算日の差異が3か月を超えない場合は、子会社の正規の決算を基礎として連結することができます",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "その場合は、決算日の違いから生じる連結会社間の取引に係る会計記録の重要な不一致を調整します（同基準注4、同規則第12条第1項ただし書・第2項）",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "子会社の決算日が異なるときの3つの選択肢",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "毎期、決算に相当する作業が2回",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   }
+  ],
+  "突き合わせ・推定": [
+   {
+    "quote": "本書でいうデューデリジェンスは、企業についての仮説を、根拠となる資料と照らし合わせて検証する作業です",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "それぞれを行き来することで、過去の検証を次の確認作業へつなげられる構成にしています",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "こうした問いを残すために、過去を検証します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "決算発表の前に何を整理し、発表後に何を照合するのか",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "現在の仮説、その根拠となる資料、まだ確認できていない点、次に見直す時期を書きます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "一つの企業を丁寧に理解し、一つの仮説を根拠に照らして見直す",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "これらを一続きの確実な情報として扱わず、資料と仮定をそれぞれ示すことで、後から説明を検証できます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "仮説を作る段階では、それを修正する条件も用意します",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "単月の悪化で仮説を捨てるのか、複数期間の傾向を見るのかも、事業の特性に合わせて考えておきます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "会社の説明を読むだけでなく、可能な範囲で顧客や取引先の開示、業界統計と照合すると、需要の変化を別の立場から確認できます",
+    "url": "https://note.com/tatsuya_sabato/n/n7d52068093b9",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "定時株主総会の日程表｜決算日から3か月をどう逆算するか",
+    "url": "https://ipo-method.com/accounting/11430/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
+   },
+   {
+    "quote": "ソフトウェアの除却は利用を終えた事実で決まる、廃止計画と固定資産台帳の照合手順",
+    "url": "https://cfozine.jp/posts/subsidiary-fiscal-year-alignment/",
+    "pass": 3,
+    "first_seen": "2026-12-04"
    }
   ]
  },
- "runs": 14,
+ "runs": 15,
  "first_researched_at": "2026-11-06T15:02:12.184889+00:00"
 }

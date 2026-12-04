@@ -1,0 +1,958 @@
+{
+ "name": "Flexim",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T14:47:18.669303+00:00",
+ "official_url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "250-V Executive Drive, Edgewood, NY, 11717, US",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Process Refractometers",
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "pass": 1
+   },
+   {
+    "quote": "Process Analytics Chemist",
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "pass": 1
+   },
+   {
+    "quote": "We now have 20 FLEXIM PIOX ultrasound meters performing well and sending data back in real time. They have improved safety, accuracy and production. I’m pleased at how non-intrusive metering makes my job easier and the plant more efficient by reducing downtime. Before, we couldn’t repair acid leaks on the run because we couldn’t operate without a concentration meter.",
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "pass": 1
+   },
+   {
+    "quote": "As the building efficiencies continue we also utilize FLEXIM energy meters to upgrade old or non-existent submetering throughout the building. These meters have proven reliable and are perfect for retrofit installations because they are nonintrusive and eliminate the need to cut into piping for installation.",
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "pass": 1
+   },
+   {
+    "quote": "出力 電流 （Ex iaはオ プシ ョ ン） 、 バイ ナリ 、 周波数、 HART （Ex iaはオ プシ ョ ン） 、 Foundation Fieldbus （Ex iaはオ プシ ョ ン） 、 Profibus PA （Ex iaはオ プシ ョ ン） 、 Modbus RTU、 BACnet MSTP",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出力 電流、 バイ ナリ 、 パルス、 周波数、 HART、 M-Bus、 BACnet MSTP/IP、 Modbus RTU/TCP、 Profibus PA、 Foundation Fieldbus",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "TCP、 Profibus PA、 Foundation Fieldbus",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "M-Bus、 Profibus PA、 Foundation Fieldbus",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Foundation Fieldbus （Ex iaはオ プシ ョ ン） 、 Profibus PA （Ex iaはオ プシ ョ ン） 、",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "出力 電流、 バイ ナリ 、 パルス、 周波数、 HART、 M-Bus、 BACnet MS/TP、 Modbus RTU、 Profibus PA、 Foundation Fieldbus",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "企業のPRにも、気軽な応援にも",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Company Registry : Registration number, adress, legal representatives and executives, filings ans records, proceedings and suits,...",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Whether it is liquids or gases, extreme temperatures, high pressures and highly variable flow rates in thick walled pipes, our range of FLUXUS permanent and portable flowmeters are the measurement system of choice.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "With more than 30 years of engineering experience, Flexim also offers you solutions for a real time concentration analysis with laboratory accuracy. Depending on the individual application, PIOX analyses the process by ultrasound or optically by measuring the refractive index.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Every generation of Flexim flow meters and process analysers is directly driven by customer and industry needs and our focus and dedication is directed towards providing the highest quality equipment with the best support and service possible.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Team Price Real Estate",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Emerson | Flexim Americas has approximately",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "We now have 20 FLEXIM PIOX ultrasound meters performing well and sending data back in real time. They have improved safety, accuracy and production. I’m pleased at how non-intrusive metering makes my job easier and the plant more efficient by reducing downtime. Before, we couldn’t repair acid leaks on the run because we couldn’t operate without a concentration meter.",
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "pass": 1
+   },
+   {
+    "quote": "Automation Machinery Manufacturing",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "It soon became apparent that clamp-on ultrasonic metering was the way to go. I researched all of the meters available and narrowed it down to FLEXIM. We had a few meters in for demonstrations and it won out because it had the features we needed, including a 16-hour battery. It was also the most intuitive and fast to install.",
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "pass": 1
+   },
+   {
+    "quote": "Emerson | Flexim Americas Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Emerson | Flexim Americas Revenue",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Emerson | Flexim Americas",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim Americas is now part of Emerson. As a leader in the field of clamp-on ultrasonic flow measurement, Flexim offers the ideal flow meter solutions - even for the most demanding challenges.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Emerson | Flexim Americas?",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Emerson | Flexim Americas generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Emerson | Flexim Americas have?",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "FLEXIMクランプオン超音波流量計／プロダクト | トキコシステムソリューションズ株式会社",
+    "url": "https://www.tokicosys.com/products/flexim/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内防爆ゾーン1対応の現場設置型",
+    "url": "https://www.tokicosys.com/products/flexim/",
+    "pass": 3
+   },
+   {
+    "quote": "『Flexim』配管工事・メンテ不要！クランプオン式超音波流量計 | 日本エマソン - Powered by イプロスものづくり",
+    "url": "https://pr.mono.ipros.com/emerson-japan/product/detail/2001489341/",
+    "pass": 3
+   },
+   {
+    "quote": "日本国内防爆Zone 1に対応の現場設置型の超音波流量計！フレキシブルで堅牢なクランプマウントは多様な配管に取り付けが可能",
+    "url": "https://pr.mono.ipros.com/emerson-japan/product/detail/2001489341/",
+    "pass": 3
+   },
+   {
+    "quote": "日本エマソン株式会社 Emersonグループ",
+    "url": "https://pr.mono.ipros.com/emerson-japan/product/detail/2001489341/",
+    "pass": 3
+   },
+   {
+    "quote": "本イプロスサイトでは、日本で事業展開している3法人が、それぞれの製品やサービスをご紹介しています",
+    "url": "https://pr.mono.ipros.com/emerson-japan/product/detail/2001489341/",
+    "pass": 3
+   },
+   {
+    "quote": "防爆 / 認証 アルミ ニウム製筐体ATEX/IECEx ゾー ン 1、 FM ク ラ ス I デ ィ ビジ ョ ン 1, CML日本国内防爆 ゾー ン1 ステ ン レ ス鋼製筐体ATEX/IECEx ゾー ン 1, , CML日本国内防爆 ゾー ン1",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "防爆 / 認証 アルミ ニウム製筐体ATEX/IECEx ゾー ン 1、 FM ク ラ ス I デ ィ ビジ ョ ン 1, CML日本国内防爆 ゾー ン1 ステ ン レ ス鋼製筐体ATEX/IECEx ゾー ン 1, CML日本国内防爆 ゾー ン1",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "防爆 / 認証 アルミ ニウム製筐体ATEX/IECEx ゾー ン 1、 FM ク ラ ス I デ ィ ビジ ョ ン 1, CML日本国内防爆 ゾー ン1ステ ン レ ス鋼製筐体ATEX/IECEx ゾー ン 1, CML日本国内防爆 ゾー ン1",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Ｆｌｅｘｉｍ Ｊａｐａｎ株式会社の会社概要とプレスリリース",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｆｌｅｘｉｍ Ｊａｐａｎ株式会社（フレキシムジャパン）は、2021年設立の東京都港区芝浦１丁目２番１号シーバンスＮ館１７Ｆに所在する法人です（法人番号: 2040001117622）",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区芝浦１丁目２番１号シーバンスＮ館１７Ｆ",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｆｌｅｘｉｍ Ｊａｐａｎ株式会社の法人登記簿（全部事項）を請求（仮登録企業）",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｆｌｅｘｉｍ Ｊａｐａｎ株式会社が設立登記され、法人番号が指定されました",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "法人番号: 2040001117622 ／ Ｆｌｅｘｉｍ Ｊａｐａｎ株式会社 の登記変更履歴・公式情報",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "ＳＫＹＫ ｅｓｔａｔｅ ｈｏｌｄｉｎｇｓ株式会社",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "港区の法人統計からみるＦｌｅｘｉｍ Ｊａｐａｎ株式会社",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｆｌｅｘｉｍ Ｊａｐａｎ株式会社(法人番号: 2040001117622)は、株式会社として 東京都港区 に登記されている法人です",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都港区 には現在 140,575 社の法人が当データベースに登録されています(閉鎖法人を除く)",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "このうち株式会社は 90,670 社で、全体の 64.5% を占めています",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "Ｆｌｅｘｉｍ Ｊａｐａｎ株式会社 が所在する 芝浦1丁目 エリアには 722 社の法人が登記されています",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "東京都 全体の登録法人数は 1,190,618 社です",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM JAPAN K.K. Japan, CHIBA | Info-clipper.com",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM JAPAN K.K. in CHIBA",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Check FLEXIM JAPAN K.K.",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM JAPAN K.K. is a company registered in Japan. Info-clipper.com brings you a complete range of reports and documents featuring legal and financial data, facts, analysis and official information from Japanese Registry.",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Reports on FLEXIM JAPAN K.K. include information such as :",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM JAPAN K.K. is headquartered in CHIBA : The Business report also list branches and affiliates in Japan.",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Japan Company Registry : Registration number, adress, legal representatives and executives, filings ans records, proceedings and suits,...",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Scores and ratings : Assess the financial performance of FLEXIM JAPAN K.K. : We help you assess credit-worthiness and failure risk.",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "How fast does FLEXIM JAPAN K.K. pay its invoices ?",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Corporate Structure : Is FLEXIM JAPAN K.K. a parent company ? Are there subsidiaries, sister companies, in Japan or in other countries ?",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Flexim - Emerson — エマソンの Flexim 非侵入型クランプオン超音波流量測定技術と屈折計技術は事実上、液体から気体まで、あらゆるものの流量を測定します。 革新的な技術と精度により、当社は流量測定ソリューションの業界をリードしています。",
+    "url": "https://www.emerson.co.jp/ja/measurement-instrumentation/flexim",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIMクランプオン超音波流量計／プロダクト | トキコシステムソリュ... — クランプオンの常識を超えるFlexim エマソンのFleximクランプオン超音波流量計は、 液体・気体・蒸気の流量計測用として、 半導体製造プロセスや水素を含む各種産業ガス分野での幅広い用途に適しています。 特長",
+    "url": "https://www.tokicosys.com/products/flexim/",
+    "pass": 3
+   },
+   {
+    "quote": "『Flexim』配管工事・メンテ不要！クランプオン式超音波流量計 | 日本... — 日本国内防爆Zone 1に対応の現場設置型の超音波流量計！ フレキシブルで堅牢なクランプマウントは多様な配管に取り付けが可能 『Flexim』は、液体・気体流量計測に対応し、 様々な産業で幅広いアプリケーションに適応する優れた超音波流量計です。",
+    "url": "https://pr.mono.ipros.com/emerson-japan/product/detail/2001489341/",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM製品概要 - emerson.co.jp — 特別に開発されたセンサー設計は、製薬業界一の衛生用途であっても、化学業界の厳しい条件下であっても、各測定業務へ最適に適応します。 Fleximの音響技術と光学プロセス分析技術を組み合わせれば、多成分混合物も正確かつ確実に分析できます。",
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim | 日本 - yusaki.jp — 日本 で Flexim の製品を購入するにはどうすればよいですか？ Flexim の製品は ユサキ・オートメーション合同会社 で購入できます。 幅広い種類のオリジナル Flexim 製品を取り揃え、お客様の産業ニーズにお応えします。",
+    "url": "https://www.yusaki.jp/Flexim-製品販売_日本-2793",
+    "pass": 3
+   },
+   {
+    "quote": "Login — Configure and customize FLEXIM products with the CPQ tool for an optimized solution tailored to your needs.",
+    "url": "https://cpq.flexim.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim - Emerson — 液体・ガス用の非侵入型クランプオン超音波流量測定をリードする Flexim についてご紹介します。",
+    "url": "https://www.emerson.co.jp/ja/measurement-instrumentation/flexim",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim - Emerson — Discover Flexim, the leader in non-intrusive clamp-on ultrasonic flow measurement for liquids and gases.",
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim Japan株式会社の会社概要とプレスリリース — Flexim Japan株式会社が設立登記され、法人番号が指定されました。 Flexim Japan株式会社 (法人番号: 2040001117622)は、株式会社として 東京都港区 に登記されている法人です。 法人番号の指定日は 2021年3月24日 で、指定から約5年が経過しています。 なお、本法人については登記記録の閉鎖等の情報が公示されています。 東京都港区 には現在 139,579 社の法人が当データベースに登録されています (閉鎖法人を除く)。 このうち株式会社は 90,072 社で、全体の 64.5% を占めています。 Flexim Japan株式会社 が所在する 芝浦1丁目 エリアには 716 社の法人が登記されています。",
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM JAPAN K.K. Japan, CHIBA | Info-clipper.com — Obtain information about FLEXIM JAPAN K.K. : Get Japanese Registry information, check legal status, identify shareholders and directors, assess financial performance. Start here KYC, compliance and Due Diligence processes.",
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim Japan株式会社（東京都港区） 概要 - 企業情報 — Flexim Japan was a joint-stock company (kabushiki gaisha) with its head office in Minato-Ku, Tokyo, Japan. The Invoice Registration Number (インボイス登録番号) can be verified on the Qualified Invoice Issuer Public Database (www.invoice-kohyo.nta.go.jp).",
+    "url": "https://data-link-plus.com/jp/corporation/2040001117622",
+    "pass": 3
+   },
+   {
+    "quote": "Case Studies – InterMariumCase Study: Underground submersible installation of Flexim ...(PDF) Optimizing production layout and capacity via FlexSim ...Presenting the Upstream Lunch & Learn PresentationHealthcare Case Studies - FlexSim — We give you some selected stories of projects that we had the opportunity to pursue. We believe that this will be the best inspiration to start your own adventure ",
+    "url": "https://en.flexsim.pl/about-us/case-studies/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: Underground submersible installation of Flexim ... — Case Study: Underground submersible installation of Flexim gas meter for City Utilities of Springfield Missouri. Customer and Case Application Description FLEXIM Solution",
+    "url": "https://quotation.flexim.com/sales-docs/Application-Case-Studies/Gas/(0053)+City+Utilities-Natural+Gas-Submersible+G704.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM AMERICAS: Revenue, Worth, Valuation & Competitors 2024 — FLEXIM AMERICAS is an Industrial related company founded in 1990 and based in United States with an estimated revenue of $13.3M, and 47 employees. It has 10 competitors including Prince Metal Stamping Usa, SandH Systems and Clear Automation.",
+    "url": "https://compworth.com/company/flexim-americas",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim Group – Company Insights & Financial Strength – 2026 — Revenue, valuation, and funding figures for Flexim Group are estimates based on publicly available information, industry analysis, regulatory filings, company-provided profile updates, and proprietary data aggregation methods.",
+    "url": "https://compworth.com/company/flexim-group",
+    "pass": 3
+   },
+   {
+    "quote": "Emerson | Flexim Americas Revenue, Funding & ValuationFLEXIM 2026 Company Profile: Valuation, Investors ... - PitchBookFLEXIM AMERICAS: Revenue, Competitors, Alternatives - GrowjoAnnual Revenue, Growth & Competitor Analysis Report for ...Flexim — Company Profile | The Company Check — Flexim Americas is now part of Emerson. As a leader in the field of clamp-on ultrasonic flow measurement, Flexim of",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM 2026 Company Profile: Valuation, Investors ... - PitchBookFLEXIM AMERICAS: Revenue, Competitors, Alternatives - GrowjoAnnual Revenue, Growth & Competitor Analysis Report for ...Flexim — Company Profile | The Company Check — Information on acquisition, funding, investors, and executives for FLEXIM. Use the PitchBook Platform to explore the full profile. FLEXIM AMERICAS top competitors are we",
+    "url": "https://pitchbook.com/profiles/company/129687-85",
+    "pass": 3
+   },
+   {
+    "quote": "FLEXIM AMERICAS: Revenue, Competitors, Alternatives - Growjo — FLEXIM AMERICAS top competitors are wecotek, Sarcos Robotics and Xigent Automation Systems and they have annual revenue of $13.8M and 49 employees.",
+    "url": "https://growjo.com/company/FLEXIM_AMERICAS",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "FLEXIM AMERICAS Corporation (@Flexim_Americas) / X FLEXIM has built a global business to better serve the Oil & Gas industry with accurate, reliable, & cost-effective clamp-on flow meters designed to handle the conditions of oil & Gas.",
+    "url": "https://x.com/Flexim_Americas",
+    "pass": 3
+   },
+   {
+    "quote": "flx (@flexim) / Posts / X flx (@flexim) - Posts - IT | X (formerly Twitter) 🔴 Brilliant Move by Trump: Maximum Pressure Without Firing a Shot! Instead of an expensive war or a quick weak deal, President Trump is executing a smart strategy: “No war. No deal. No oil.” He is letting the Iranian economy collapse under the weight of crushing sanctions by driving Iran’s oil exports close to zero — depri",
+    "url": "https://x.com/flexim",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim Netherlands (@FleximNL) / X Bij Flexim Group hebben we slechts één enkel doel: het leveren van het allerbeste Facility Management. Daarom zetten wij door, waar anderen stoppen.",
+    "url": "https://x.com/fleximnl",
+    "pass": 3
+   },
+   {
+    "quote": "Sirius Michael on X: \"en büyük flexim metallicanın sayfasında ... en büyük flexim metallicanın sayfasında olmak 03 Dec 2026 08:46:19",
+    "url": "https://x.com/mikeyrudipark/status/2128410490808213860",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim (@Fleximzses) / X Jul 14 Lowkey wanna fuck a fat chick 120 Flexim @Fleximzses Jul 3 Just made waffles and they didnt come out shit, guess we live to see another day 117 Flexim @Fleximzses Jul 3 00:00 118 Flexim @Fleximzses Jul 3 Life 00:00 104 Flexim @Fleximzses Jul 2 Big things coming 75 Flexim @Fleximzses Jul 2 duality of man 74 Flexim @Fleximzses Jul 2 I ...",
+    "url": "https://x.com/Fleximzses",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Emerson | Flexim - LinkedIn Flexim is now part of Emerson. As a leader in the field of clamp-on ultrasonic flow measurement, Flexim offers the ideal flow meter solutions - even for the most demanding challenges.",
+    "url": "https://www.linkedin.com/company/flexim-gmbh/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim - LinkedIn Flexim is a headless CMS with built‑in SEO strategy and AI integration, created for SaaS, dev tools, and tech products that want predictable organic traffic instead of random content experiments.",
+    "url": "https://www.linkedin.com/company/fleximio",
+    "pass": 3
+   },
+   {
+    "quote": "Emerson | Flexim - LinkedIn Flexim is now part of Emerson. As a leader in the field of clamp-on ultrasonic flow measurement, Flexim offers the ideal flow meter solutions - even for the most demanding challenges.",
+    "url": "https://sg.linkedin.com/company/flexim-gmbh",
+    "pass": 3
+   },
+   {
+    "quote": "Emerson | Flexim | LinkedIn Flexim is now part of Emerson. As a leader in the field of clamp-on ultrasonic flow measurement, Flexim offers the ideal flow meter solutions - even for the most demanding challenges.",
+    "url": "https://de.linkedin.com/company/flexim-gmbh",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "FLEXIM | Berlin - FacebookFlexim Plus Pain and Muscle Rub... - Indies Pharma Jamaica ...Flexim Flexim - FacebookFlexim德國弗萊克森超音波流量計 - FacebookFlexim Taiwan - FacebookACECO, LLC - Flexim Americas clamp-on ultrasonic... | FacebookFlexim Plus Pain and Muscle Rub relieves pain, sensitivity ... Feb 2, 2026 · To understand water usage in every part of a building, it’s important to see how water is distri",
+    "url": "https://www.facebook.com/flexim.fluxus/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim Plus Pain and Muscle Rub... - Indies Pharma Jamaica ... Jun 10, 2021 · Flexim Plus Pain and Muscle Rub relieves pain, sensitivity, inflammation, and muscle stiffness. Keep active! Keep going with Flexim Plus. Available in...",
+    "url": "https://www.facebook.com/indiespharmaja/posts/flexim-plus-pain-and-muscle-rub-relieves-pain-sensitivity-inflammation-and-muscl/273537044557621/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim Flexim - Facebook Flexim Flexim is on Facebook. Join Facebook to connect with Flexim Flexim and others you may know. Facebook gives people the power to share and makes the...",
+    "url": "https://www.facebook.com/flexim.flexim/",
+    "pass": 3
+   },
+   {
+    "quote": "Flexim德國弗萊克森超音波流量計 - FacebookFlexim Taiwan - FacebookACECO, LLC - Flexim Americas clamp-on ultrasonic... | FacebookFlexim Plus Pain and Muscle Rub relieves pain, sensitivity ... Transform your building into a model of sustainability and efficiency with Flexim's advanced energy meters! 🌇 Just as the iconic Empire State Building soared to LEED Gold certification, your infrastructure could be the nex",
+    "url": "https://www.facebook.com/FleximTaiwan/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.emerson.co.jp/ja/measurement-instrumentation/flexim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tokicosys.com/products/flexim/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pr.mono.ipros.com/emerson-japan/product/detail/2001489341/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://b-seeds.com/column/sole-agency-agreement",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://cpq.flexim.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.emerson.co.jp/ja/measurement-instrumentation/flexim",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies?products=product--flexsim",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://en.flexsim.pl/about-us/case-studies/",
+    "status": "network_error:SSLError",
+    "method": "http"
+   },
+   {
+    "url": "https://quotation.flexim.com/sales-docs/Application-Case-Studies/Gas/(0053)+City+Utilities-Natural+Gas-Submersible+G704.pdf",
+    "status": "http_404",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.autodesk.com/customer-stories/case-studies?products=product--flexsim",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://compworth.com/company/flexim-americas",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/flexim-group",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://pitchbook.com/profiles/company/129687-85",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/Flexim_Americas",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/flexim",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/fleximnl",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/mikeyrudipark/status/2128410490808213860",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/flexim-gmbh/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/fleximio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://sg.linkedin.com/company/flexim-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/company/flexim-gmbh",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/flexim.fluxus/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/indiespharmaja/posts/flexim-plus-pain-and-muscle-rub-relieves-pain-sensitivity-inflammation-and-muscl/273537044557621/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/flexim.flexim/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/FleximTaiwan/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Fleximzses",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/flexim",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Flexim 日本 導入",
+   "results": [
+    "https://www.emerson.co.jp/ja/measurement-instrumentation/flexim",
+    "https://www.tokicosys.com/products/flexim/",
+    "https://pr.mono.ipros.com/emerson-japan/product/detail/2001489341/",
+    "https://www.emerson.co.jp/is/content/emerson/ja/measurement-instrumentation/marketing/products/flow-non-intrusive-ultrasonic/documents/dl-flexim-bupovv1-2ja.pdf",
+    "https://www.yusaki.jp/Flexim-製品販売_日本-2793",
+    "https://www.tokicosys.com/topics/solution/000484/",
+    "https://prtimes.jp/main/html/rd/p/000000001.000176266.html"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flexim 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://b-seeds.com/column/sole-agency-agreement",
+    "https://cpq.flexim.com/",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://flex.com/products",
+    "https://www.capgemini.com/jp-jp/about-us/overview-and-access/",
+    "https://www.smith-nephew.com/contact-us/companyinfo"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flexim Japan",
+   "results": [
+    "https://www.emerson.co.jp/ja/measurement-instrumentation/flexim",
+    "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "https://companydata.tsujigawa.com/company2/2040001117622/",
+    "https://www.info-clipper.com/en/company/japan/flexim-japan-kk.jpdb8x67b.html",
+    "https://data-link-plus.com/jp/corporation/2040001117622",
+    "https://www.emerson.co.jp/ja/measurement-instrumentation/flexim/flexim-contact-us",
+    "https://mono.ipros.com/en/company/detail/2072244/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flexim manufacturing customer case study",
+   "results": [
+    "https://www.flexsim.com/case-studies/",
+    "https://en.flexsim.pl/about-us/case-studies/",
+    "https://quotation.flexim.com/sales-docs/Application-Case-Studies/Gas/(0053)+City+Utilities-Natural+Gas-Submersible+G704.pdf",
+    "https://www.flexsim.com/healthcare/case-studies/",
+    "https://www.autodesk.com/customer-stories/timken-flexsim-story",
+    "https://www.researchgate.net/publication/341712162_Optimizing_production_layout_and_capacity_via_FlexSim-_A_case_study_of_Y_factory",
+    "https://quotation.flexim.com/sales-docs/Application-Case-Studies/HPI/Major+Pipeline-Leak+Detection-HPI.pdf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flexim white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://partner.vw.com/partner",
+    "https://upcloud.com/partner-program/",
+    "https://www.servicenow.com/partners.html",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flexim founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/flexim-americas",
+    "https://compworth.com/company/flexim-group",
+    "https://prospeo.io/c/emerson-flexim-americas-revenue",
+    "https://pitchbook.com/profiles/company/129687-85",
+    "https://growjo.com/company/FLEXIM_AMERICAS",
+    "https://incfact.com/company/fleximamericas-edgewood-ny/",
+    "https://www.thecompanycheck.com/company/b/flexim/fus91kb6xya1svk1w"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Flexim",
+   "results": [
+    "https://note.com/seigo77",
+    "https://note.com/hirokimiyano",
+    "https://note.com/dashboard",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Flexim",
+   "results": [
+    "https://x.com/Flexim_Americas",
+    "https://x.com/flexim",
+    "https://x.com/fleximnl",
+    "https://x.com/mikeyrudipark/status/2128410490808213860",
+    "https://help.x.com/en",
+    "https://x.com/Didiss_15/status/2105919191639380435",
+    "https://help.x.com/zh-cn/using-x"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Flexim",
+   "results": [
+    "https://www.linkedin.com/company/flexim-gmbh/",
+    "https://www.linkedin.com/company/fleximio",
+    "https://sg.linkedin.com/company/flexim-gmbh",
+    "https://de.linkedin.com/company/flexim-gmbh",
+    "https://uk.linkedin.com/company/flexim-uk",
+    "https://fr.linkedin.com/company/flexim-gmbh",
+    "https://cn.linkedin.com/company/flexim-gmbh"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Flexim",
+   "results": [
+    "https://www.facebook.com/flexim.fluxus/",
+    "https://www.facebook.com/indiespharmaja/posts/flexim-plus-pain-and-muscle-rub-relieves-pain-sensitivity-inflammation-and-muscl/273537044557621/",
+    "https://www.facebook.com/flexim.flexim/",
+    "https://www.facebook.com/FleximTaiwan/",
+    "https://www.facebook.com/taiwan.flexim/",
+    "https://www.facebook.com/acecosales/posts/flexim-americas-clamp-on-ultrasonic-waveinjector-system-for-all-extreme-temp-flo/697783100619118/",
+    "https://www.facebook.com/indiespharmaja/videos/flexim-plus-pain-and-muscle-rub-relieves-pain-sensitivity-inflammation-and-muscl/199553452025373/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flexim note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://shachojp.com/p/note/",
+    "https://the-shashi.com/tse/5243/executives/ceo/kato-sadaaki/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/sadaaki",
+    "https://x.com/sadaaki"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Flexim X 投稿",
+   "results": [
+    "https://x.com/Fleximzses",
+    "https://x.com/flexim",
+    "https://www.emerson.com/en/measurement-instrumentation/flexim",
+    "https://flexim.io/docs/user-guide",
+    "https://flexim.io/docs/user-guide/dashboard",
+    "https://www.flexsim.com/",
+    "https://forums.autodesk.com/t5/flexsim-forums/ct-p/flexsim-en",
+    "https://www.flexsim.com/flexsim/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo"
+   ],
+   "n_hits": 8
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部37頁・検索12回）"
+ }
+}

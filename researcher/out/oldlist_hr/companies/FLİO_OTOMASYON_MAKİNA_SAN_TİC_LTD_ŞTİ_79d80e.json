@@ -1,0 +1,371 @@
+{
+ "name": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ.",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜未接触",
+ "researched_at": "2026-12-04T14:02:54.012213+00:00",
+ "official_url": "https://www.flio.com.tr/tr/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.flio.com.tr/tr/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/flio-otomasyon-makina-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.hcltech.com/ja-jp/white-papers/pragmatic-reimagination-commercial-underwriting",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fairino-japan.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.famictech.com/ja/%E4%BC%9A%E7%A4%BE/%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%BE%E3%81%9F%E3%81%AF%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.f-com.co.jp/index.php",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.taiseikogyo.co.jp/overseas/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://smt.fuji.co.jp/office/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/tryflio",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.tryflio.ai/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.fliogroup.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.flexwareinnovation.com/case-studies/",
+    "status": "network_error:ConnectionError",
+    "method": "http"
+   },
+   {
+    "url": "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shopfloorautomations.com/about-us/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.maktekfuari.com/product-detail/brand/flio-otomasyon-makina-santicltdsti",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.limio.com/partner-portal",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.tryflio.ai/investor-qa",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://madencilikturkiye.com/wp-content/uploads/2018/09/MT_Firma_Rehberi_2017_LQ.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.ticmet.org/uploads/files2/t23_proceeding_v1.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://elevatorworld.com/wp-content/uploads/2026/01/Elevator-World-Source-Directory-2026.pdf",
+    "status": "http_403",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. 日本 導入",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/flio-otomasyon-makina-santicltdsti",
+    "https://www.flio.com.tr/en/contact",
+    "https://www.hcltech.com/ja-jp/node/808641",
+    "https://fairino-japan.com/",
+    "https://global.fujitsu/ja-JP/subsidiaries/fjj",
+    "https://www.youtube.com/watch?v=v3k1yqRhpR0",
+    "https://www.festo.com/jp/ja/ap/overview",
+    "https://www.f-com.co.jp/index.php",
+    "https://www.flio.com.tr/tr"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.famictech.com/ja/%E4%BC%9A%E7%A4%BE/%E4%BB%A3%E7%90%86%E5%BA%97%E3%81%BE%E3%81%9F%E3%81%AF%E5%86%8D%E8%B2%A9%E6%A5%AD%E8%80%85",
+    "https://www.f-com.co.jp/index.php",
+    "https://www.taiseikogyo.co.jp/overseas/",
+    "https://smt.fuji.co.jp/office/",
+    "http://www.ftech.co.jp/wp-admin/*",
+    "https://ftsafe.co.jp/contactpartners/",
+    "https://www.manageengine.jp/pace/",
+    "https://www.physiomckina.co.jp/company/business/",
+    "https://yashimatrading.com/products/products_category/fa/"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. Japan",
+   "results": [
+    "https://www.flio.com.tr/en",
+    "https://www.linkedin.com/company/tryflio",
+    "https://www.tryflio.ai/",
+    "https://www.fliogroup.com/",
+    "https://www.fanuc.com/",
+    "https://www.fujielectric.com/index.html",
+    "https://www.flio.com.tr/en/contact",
+    "https://bluerobotics.com/distributors/findi-co-ltd/",
+    "https://www.fusokoki.co.jp/en/",
+    "https://www.flio.com.tr/tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. manufacturing customer case study",
+   "results": [
+    "https://www.flexwareinnovation.com/case-studies/",
+    "https://us.mitsubishielectric.com/fa/en/resources/case-studies/",
+    "https://appliedmfg.com/case-studies/",
+    "https://www.shopfloorautomations.com/about-us/case-studies/",
+    "https://www.makino.com/resources/content-library/case-study/archive/prince-industries-uses-flexible-manufacturing-system-to-quickly-bring-products-to-market-/624",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.simio.com/case-studies",
+    "https://manufacturo.com/resources/case-studies/",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://www.flio.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. white label OR reseller OR partner program",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/flio-otomasyon-makina-santicltdsti",
+    "https://www.sensflo.ai/partnerships/partner-programs/reseller",
+    "https://www.flio.com.tr/en/contact",
+    "https://www.limio.com/partner-portal",
+    "https://www.globalitvision.com/partner-program/",
+    "https://florecruit.com/v2/app/forward/firms/wsgr/base",
+    "https://saleslink.fglife.com/NewBusiness/NewBusinessSearch",
+    "https://vivatech.com/partners/bfm-business",
+    "https://www.trade.gov/sites/default/files/2023-12/Foreign%20Delegate%20List%20at%20CES%202024.pdf",
+    "https://www.instagram.com/justcellitza/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. founded funding employees revenue",
+   "results": [
+    "https://www.tryflio.ai/investor-qa",
+    "https://madencilikturkiye.com/wp-content/uploads/2018/09/MT_Firma_Rehberi_2017_LQ.pdf",
+    "https://www.ticmet.org/uploads/files2/t23_proceeding_v1.pdf",
+    "https://elevatorworld.com/wp-content/uploads/2026/01/Elevator-World-Source-Directory-2026.pdf",
+    "https://www.sosyoekonomijournal.org/Sosyoekonomi22(22).pdf",
+    "https://www.researchgate.net/profile/Eris-Nepravishta-2/publication/381402193_3_INTERNATIONAL_PARIS_CONGRESS_ON_APPLIED_SCIENCES_PROCEEDINGS_BOOK/links/666b5d8c85a4ee7261c0ddee/3-INTERNATIONAL-PARIS-CONGRESS-ON-APPLIED-SCIENCES-PROCEEDINGS-BOOK.pdf",
+    "https://yased-api.yased.org.tr/Uploads/Reports/YASED-Annual-Report-2024.pdf",
+    "https://www.scribd.com/document/466070432/Elevator-world-europe-pdf",
+    "https://market.meettaiwan.com/taitraesource/upload/library_library/Saudi%20PPPP%20Show%20Catalogue%202018.pdf",
+    "https://www.flio.com.tr/tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "site:note.com FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/tag/MAGI-2",
+    "https://note.com/flat9_yuki",
+    "https://note.com/ncoo",
+    "https://note.com/racing_book/n/n24d2e9b5d0b8",
+    "https://note.com/dear_zinnia9073/n/n0e3057695149",
+    "https://note.com/kirik/n/n2943e44b03ef",
+    "https://note.com/rakutentravelexp/n/n607a857bfc5d"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://note.com/tag/MAGI-2",
+    "https://note.com/racing_book/n/n24d2e9b5d0b8",
+    "https://note.com/flat9_yuki",
+    "https://note.com/dear_zinnia9073/n/n0e3057695149",
+    "https://note.com/kirik/n/n2943e44b03ef",
+    "https://note.com/ncoo",
+    "https://note.com/rakutentravelexp/n/n607a857bfc5d"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://tr.linkedin.com/in/flio-otomasyon-a0235831b",
+    "https://www.linkedin.com/company/flio/",
+    "https://fr.linkedin.com/in/salih-uysal-fliofrance",
+    "https://tr.linkedin.com/company/flio-air-liquid-expert",
+    "https://tr.linkedin.com/company/fima-makina",
+    "https://tr.linkedin.com/directory/companies/f",
+    "https://tr.linkedin.com/company/flokontrol",
+    "https://tr.linkedin.com/company/kameshwelding",
+    "https://tr.linkedin.com/company/fi-end%C3%BCstriyel-otomasyon-sistemleri-geri-d%C3%B6n%C3%BC%C5%9F%C3%BCm-teknolojileri",
+    "https://note.com/tag/MAGI-2"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:facebook.com FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ.",
+   "results": [
+    "https://www.facebook.com/fimakine/?locale=tr_TR",
+    "https://www.facebook.com/fimamakinaa/",
+    "https://www.facebook.com/p/Filo-Metal-Makina-100063589989901/",
+    "https://www.facebook.com/FiloMak?locale=uk_UA",
+    "https://www.facebook.com/filfilter.com.tr/videos/",
+    "https://www.facebook.com/filojet.online/",
+    "https://www.facebook.com/100005641335435/?locale=zh_CN",
+    "https://www.facebook.com/AYDINMAKSANtr/videos/sadece-sat%C4%B1%C5%9Fta-de%C4%9Fil-sahada-da-daima-yan%C4%B1n%C4%B1zday%C4%B1z-ayd%C4%B1nmaksan-olarak-en-b%C3%BCy%C3%BCk-%C3%B6n/4517412711845749/",
+    "https://www.facebook.com/filfilter.com.tr/videos/fil-filter-filtration-animation/2565242563525670/",
+    "https://www.facebook.com/FilmediaGroup/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 17
+  },
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. note 社長",
+   "results": [
+    "https://note.com/folio_sec",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://www.youtube.com/watch?v=lZZmsijY6Bc",
+    "https://note.com/facilo/all",
+    "https://www.kidou.systems/jp/team",
+    "https://note.aktio.co.jp/",
+    "https://note.com/flitto",
+    "https://www.fiio.com/video_help",
+    "https://www.youtube.com/shorts/KLy9f-TGcmI",
+    "https://www.flio.com.tr/tr/"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 19
+  },
+  {
+   "query": "FLİO OTOMASYON MAKİNA SAN.TİC.LTD.ŞTİ. X 投稿",
+   "results": [
+    "https://www.maktekfuari.com/product-detail/brand/flio-otomasyon-makina-santicltdsti",
+    "https://x.com/FIIO_official",
+    "https://www.flio.com.tr/en/contact",
+    "https://www.youtube.com/shorts/mc18Yg5r0NY",
+    "https://www.youtube.com/watch?v=xArTpeGCb5g",
+    "https://www.fiio.com/video",
+    "https://www.fihmobile.com/en/solutions/%7Bpath%7D/43-jichiren-kongjhih-yu-ai-fu",
+    "https://www.youtube.com/watch?v=-W2wUgQzWBc",
+    "https://www.flio.com.tr/tr/",
+    "https://www.flio.com.tr/en"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "連絡先": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "製造業の実績": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）",
+  "規模・親会社": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部21頁・検索12回）"
+ }
+}

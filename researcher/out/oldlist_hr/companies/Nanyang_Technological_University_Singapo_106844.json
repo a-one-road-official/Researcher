@@ -1,0 +1,985 @@
+{
+ "name": "Nanyang Technological University, Singapore Centre for 3D Printing",
+ "aliases": [],
+ "context": "旧営業リスト｜分類なし｜AI送信済み",
+ "researched_at": "2026-12-04T14:29:53.594582+00:00",
+ "official_url": "https://www.ntu.edu.sg/sc3dp",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "The Singapore Centre for 3D Printing (SC3DP) drives research development and industry adoption of additive manufacturing technology through collaborative projects with leading industry partners, and with schools and research centres within and beyond Nanyang Technological University, Singapore (NTU, Singapore).",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Ten years ago, in December 2014, the Singapore Centre for 3D Printing (SC3DP) was established, sowing the seeds of innovation. Funded by the National Research Foundation (NRF) and supported by the Economic Development Board (EDB), Nanyang Technological University, Singapore (NTU, Singapore), and prestigious industry partners, SC3DP set out to reshape the landscape of additive manufacturing.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "SC3DP is a platform that connects students from various Schools and Institutions within the field of Additive Manufacturing. Through SC3DP, students can learn about the latest technologies and applications of 3D printing, and develop their skills and creativity for the future workforce.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "In-Process Filament Repair in 3D Concrete Printing with Instance Segmentation",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "3D Concrete Printing (3DCP) stands as an automated method using robotics to construct concrete structures layer by layer......",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "3D Printing of Salmon Sashimi Analogues using Fish-Derived Food Inks",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Dual Crosslinkable Bioink for Direct and Embedded 3D Bioprinting at Physiological Temperature",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "SC3DP has more than 1700 square metres and equipped with a range of printing technologies",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "We actively host and participate in outreach events as part of our initiatives to increase awareness of additive manufacturing, and to promote the adoption of this innovative technology by our industry partners and collaborators.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "SC3DP Newsletter Jan - Apr 2025",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "SC3DP Newsletter Jan - Apr 2026",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "SC3DP Newsletter Apr - Jun 2026",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Building Future Partnerships: Obayashi Singapore | Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/news-events/news/detail/building-future-partnerships--obayashi-singapore",
+    "pass": 1
+   },
+   {
+    "quote": "Singapore Centre for 3D Printing (SC3DP)",
+    "url": "https://www.ntu.edu.sg/sc3dp/news-events/news/detail/building-future-partnerships--obayashi-singapore",
+    "pass": 1
+   },
+   {
+    "quote": "President Tharman Shanmugaratnam",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Prof Yaacob bin Ibrahim",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Provost Office's Appointment Holders",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Undergraduate Programmes",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Postgraduate Programmes",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Research Programmes Admission Guide",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Coursework Programmes Admission Guide",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Graduate Programmes (Coursework)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Joint-Graduate Programmes",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Continuing Education & Training",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Deeper Experiential Engagement Project (DEEP)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Development Programmes & Pathways",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "NEA Overview & Nomination Process",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Hire NTU Students as Interns",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Short-Term Programmes",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "GEM Discoverer (Short-Term Programmes)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "GEM Trailblazer Summer (Short-term Programme)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "GEM Discoverer ASEAN Summer (Short-term Programme)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Talent Outreach (Pre-Uni)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Nanyang Research Programme (NRP)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Nanyang Research Programme Junior Researcher (NRPjr)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Student Talent Development Programme (STDP)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Programmes and Services",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "NTU Safety and Health Training Framework",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Prohibition of Smoking, Specified Tobacco Products and Vaporisers Policy",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "About Us | Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The Singapore Centre for 3D Printing (SC3DP) commenced in December 2014. The Centre is funded by National Research Foundation (NRF), and supported by Nanyang Technological University, Singapore (NTU, Singapore), Economic Development Board (EDB) and external",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "SC3DP aims to become a world leader in 3D Printing and a wellspring of knowledge by attracting leading researchers to the Centre and nurturing a skilled talent pool, establishing strong linkages with and delivering state of the art and innovative solutions",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "The Singapore Centre for 3D Printing (SC3DP) spearheads the advancement of Industry 4.0 in Singapore through research development and enabling industry adoption of additive manufacturing (AM) technologies.",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Supply chain resilience and flexibility has become a global concern. As more companies tap into AM technologies’ high customisation and on-demand production capabilities to reinforce their manufacturing processes, AM is set to move beyond the prototyping",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "for training the next generation of future-ready researchers and engineers. Going forward, SC3DP will look further into interdisciplinary collaborations and developing translational capabilities.",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Professor Paulo Bartolo",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Our People | Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us/our-people",
+    "pass": 1
+   },
+   {
+    "quote": "Singapore Centre for 3D Printing (SC3DP)",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us/our-people",
+    "pass": 1
+   },
+   {
+    "quote": "Biomanufacturing in SC3DP | Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/biomanufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "| Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/future-of-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Singapore Centre for 3D Printing (SC3DP)",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/future-of-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Design for Additive Manufacturing | Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/design-for-additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Singapore Centre for 3D Printing (SC3DP)",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/design-for-additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "President Tharman Shanmugaratnam",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "Prof Yaacob bin Ibrahim",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "Provost Office's Appointment Holders",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "Undergraduate Programmes",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "Postgraduate Programmes",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "Research Programmes Admission Guide",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "The Singapore Centre for 3D Printing (SC3DP) drives research development and industry adoption of additive manufacturing technology through collaborative projects with leading industry partners, and with schools and research centres within and beyond Nanyang Technological University, Singapore (NTU, Singapore).",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Ten years ago, in December 2014, the Singapore Centre for 3D Printing (SC3DP) was established, sowing the seeds of innovation. Funded by the National Research Foundation (NRF) and supported by the Economic Development Board (EDB), Nanyang Technological University, Singapore (NTU, Singapore), and prestigious industry partners, SC3DP set out to reshape the landscape of additive manufacturing.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Future of Manufacturing",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Design for Additive Manufacturing",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "With the aim of increasing new technology adoption into industry, we work closely with local and global industrial leaders on new market opportunities and business partnerships in the rapidly advancing and transformative field of Additive Manufacturing.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "SC3DP is a platform that connects students from various Schools and Institutions within the field of Additive Manufacturing. Through SC3DP, students can learn about the latest technologies and applications of 3D printing, and develop their skills and creativity for the future workforce.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Additive manufacturing offers geometric freedom, yet the lack of scalable surface engineering strategies continues to limit interfacial performance in corrosive, humid, and freezing environments.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "We are a central hub for additive manufacturing research and development. Together with a team of dedicated researchers and state-of-the-art facilities, SC3DP drives academic and industrial development of additive manufacturing in a range of scientific fields.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "We actively host and participate in outreach events as part of our initiatives to increase awareness of additive manufacturing, and to promote the adoption of this innovative technology by our industry partners and collaborators.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "The Singapore Centre for 3D Printing (SC3DP) spearheads the advancement of Industry 4.0 in Singapore through research development and enabling industry adoption of additive manufacturing (AM) technologies.",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Supply chain resilience and flexibility has become a global concern. As more companies tap into AM technologies’ high customisation and on-demand production capabilities to reinforce their manufacturing processes, AM is set to move beyond the prototyping",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "and capabilities in advanced manufacturing.",
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Biomanufacturing in SC3DP | Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/biomanufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Future of Manufacturing",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/future-of-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Design for Additive Manufacturing | Singapore Centre for 3D Printing (SC3DP) | NTU Singapore",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/design-for-additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "Design for Additive Manufacturing",
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/design-for-additive-manufacturing",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/visiting-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/global/global-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/bot/oliver-tonby",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/lam-chung-nian",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/liew-nam-soon",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/david-su-tuong-sing",
+    "pass": 1
+   },
+   {
+    "quote": "Focusing on research that will help humanity better navigate the Fourth Industrial Revolution and mitigate global issues including energy and water, geohazards and artificial intelligence, disease control and digital learning, NTU seeks collaboration with international partners with global impact in education, research and innovation.",
+    "url": "https://www.ntu.edu.sg/about-us/global",
+    "pass": 1
+   },
+   {
+    "quote": "School of Mechanical and Aerospace Engineering (MAE)",
+    "url": "https://www.ntu.edu.sg/news/detail/france-and-singapore-forge-strategic-partnership-to-accelerate-energy-transition",
+    "pass": 1
+   },
+   {
+    "quote": "The MoU sets the foundation for an ambitious Franco-Singaporean industrial-academic framework to foster joint research, innovation, and knowledge exchange in the fields of:",
+    "url": "https://www.ntu.edu.sg/news/detail/france-and-singapore-forge-strategic-partnership-to-accelerate-energy-transition",
+    "pass": 1
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "While sashimi is a globally popular delicacy, raw fish consumption carries risks of parasites and foodborne illnesses...",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "We actively host and participate in outreach events as part of our initiatives to increase awareness of additive manufacturing, and to promote the adoption of this innovative technology by our industry partners and collaborators.",
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Be part of an institution with the ambition to address humanity's grand challenges",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "We are a global, interdisciplinary, and research-intensive university founded on excellence in science and technology. Our employees support the creation of knowledge to meet the global challenges of the 21st century, and the process of nurturing innovative and socially responsible leaders to shape the future of Singapore, Asia, and the world.",
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/visiting-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/visiting-ntu",
+    "pass": 1
+   },
+   {
+    "quote": "NTU has a diverse community of students, employees and alumni with multiple backgrounds and expertise.",
+    "url": "https://www.ntu.edu.sg/about-us",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/global/global-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/global/global-partnerships",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/bot/oliver-tonby",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/bot/oliver-tonby",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/lam-chung-nian",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/lam-chung-nian",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/liew-nam-soon",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/liew-nam-soon",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/david-su-tuong-sing",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/david-su-tuong-sing",
+    "pass": 1
+   },
+   {
+    "quote": "David has been investing in China over the past two decades and some of his early-stage investments include XPeng (NYSE: XPEV/HK: 9868), Didi Chuxing (NYSE: DIDI), Ele. me (acquired by Alibaba in 2018), Bona Film (NASDAQ: BONA), Baidu (NSDQ: BIDU), Kingfriend Biochemical (CH: 603707), China Youzan (HK: 8083), AAC Technologies (HK: 2018).",
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/david-su-tuong-sing",
+    "pass": 1
+   },
+   {
+    "quote": "Research Grants / Revenue",
+    "url": "https://www.ntu.edu.sg/news/detail/france-and-singapore-forge-strategic-partnership-to-accelerate-energy-transition",
+    "pass": 1
+   },
+   {
+    "quote": "Barrier-Free Smart Car Park System",
+    "url": "https://www.ntu.edu.sg/news/detail/france-and-singapore-forge-strategic-partnership-to-accelerate-energy-transition",
+    "pass": 1
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "If you wish to learn more about collaborating with NTU, please contact us at",
+    "url": "https://www.ntu.edu.sg/about-us/global",
+    "pass": 1
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Chee Wai Shum - Nanyang Technological University, Singapore ...Paulo Bartolo - Nanyang Technological University | LinkedInNTU Singapore scientists 3D-print a concrete bench from ...I am pleased to share an exciting initiative organised by the ...Today we visited the Singapore Centre of 3D Printing at ...NTU Singapore scientists 3D-print a concrete bench from ...Greetings Everyone! Today marks a fu",
+    "url": "https://sg.linkedin.com/in/chee-wai-shum-68539660",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Nanyang Technological University, Singapore - FacebookPhD, Research Assistant, & Research Fellow Opportunities in ...Singapore Centre For 3D Printing (sc3dp) At Nanyang ...NAMIC - The Singapore Centre for 3D Printing (SC3DP ...NTU - Singapore Center for 3D Printing (SC3DP) in NTU is ...NAMIC - The #Singapore Centre for 3D Printing (SC3DP) at ...️ Bridging... - Nanyang Technological University, Sin",
+    "url": "https://www.facebook.com/NTUsg/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.ntu.edu.sg/sc3dp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/sc3dp/news-events/news/detail/building-future-partnerships--obayashi-singapore",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/build-a-career-at-ntu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/sc3dp/about-us/our-people",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/biomanufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/future-of-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/sc3dp/research-focus/design-for-additive-manufacturing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/visiting-ntu",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/global/global-partnerships",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/research/research-careers",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/bot/oliver-tonby",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/lam-chung-nian",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/liew-nam-soon",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/board-of-trustees/david-su-tuong-sing",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/about-us/global",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/industry",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/news/detail/france-and-singapore-forge-strategic-partnership-to-accelerate-energy-transition",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [
+   {
+    "url": "https://www.ntu.edu.sg/media/images/librariesprovider125/research-highlights/biomanufacturing.png?sfvrsn=9f40aa29_0",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/media/images/librariesprovider125/research-highlights/fom.png?sfvrsn=e2784f77_0",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/media/images/librariesprovider125/research-highlights/dfam.png?sfvrsn=f4b22e6d_0",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.ntu.edu.sg/ResourcePackages/NTU/assets/images/white-dot.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass3": [
+   {
+    "url": "https://spap.jst.go.jp/asean/experience/2024/pdf/topic_ea_32_en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://3dprint.com/311614/obayashi-establishes-singapore-base-for-construction-3d-printing-rd/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namic.sg/namic_hubs/nanyang-technological-university/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.biospectrumasia.com/news/26/28754/singapore-develops-non-toxic-light-activated-compound-for-safer-3d-printing-and-advanced-biomaterials.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://namic.sg/namic_hubs/nanyang-technological-university/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.medica-tradefair.com/en/media-news/spheres-of-medica-magazine/medtech-devices/singapore-advancing-3d-printing-healthcare-joint-rd-lab",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.facebook.com/groups/resellernetwork/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://spap.jst.go.jp/asean/experience/2024/pdf/topic_ea_32_en.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.asiaresearchnews.com/html/article.php/aid/8846/cid/2/research/science/nanyang_technological_university/3d_printing_in_singapore:_the_future_of_manufacturing.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://sg.linkedin.com/in/chee-wai-shum-68539660",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/NTUsg/",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing 日本 導入",
+   "results": [
+    "https://www.ntu.edu.sg/sc3dp",
+    "https://spap.jst.go.jp/asean/experience/2024/pdf/topic_ea_32_en.pdf",
+    "https://www.ntu.edu.sg/sc3dp/about-us",
+    "https://3dprint.com/311614/obayashi-establishes-singapore-base-for-construction-3d-printing-rd/",
+    "https://namic.sg/namic_hubs/nanyang-technological-university/",
+    "https://wcms-uat-admin.ntu.edu.sg/innovates/tech-portal/additive-manufacturing",
+    "https://spap.jst.go.jp/asean/experience/2024/topic_ea_32.html"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing 代理店 OR 総代理店 OR 日本法人",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing Japan",
+   "results": [
+    "https://www.ntu.edu.sg/sc3dp",
+    "https://www.ntu.edu.sg/sc3dp/about-us",
+    "https://namic.sg/namic_hubs/nanyang-technological-university/",
+    "https://www.biospectrumasia.com/news/26/28754/singapore-develops-non-toxic-light-activated-compound-for-safer-3d-printing-and-advanced-biomaterials.html",
+    "https://wcms-prod-admin.ntu.edu.sg/sc3dp/about-us/our-people/faculty-directory",
+    "https://dr.ntu.edu.sg/handle/10356/79029?location=10356/79029&objectpeople_page=0",
+    "https://formnext.mesago.com/frankfurt/en/exhibitor-search.detail.html/nanyang-technological-university-singapore-centre-for-3d-printing.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing manufacturing customer case study",
+   "results": [
+    "https://www.ntu.edu.sg/sc3dp",
+    "https://namic.sg/namic_hubs/nanyang-technological-university/",
+    "https://www.medica-tradefair.com/en/media-news/spheres-of-medica-magazine/medtech-devices/singapore-advancing-3d-printing-healthcare-joint-rd-lab",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/research-projects",
+    "https://www.news-medical.net/news/20231204/SGH-and-NTU-Singapore-to-develop-customized-medical-devices-and-implants-using-3D-printing.aspx",
+    "https://www3.ntu.edu.sg/CorpComms2/documents/2023/12_dec/cnaonline_231216_sc3dp.pdf",
+    "https://www.channelnewsasia.com/singapore/ntu-sgh-3d-printing-healthcare-joint-research-and-development-lab-innovations-bioprinting-living-tissues-medical-devices-implants-3991721"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://en.wikipedia.org/wiki/Value-added_reseller",
+    "https://support.spotify.com/us/creators/article/spotify-partner-program/",
+    "https://www.facebook.com/groups/resellernetwork/",
+    "https://developers.google.com/workspace/admin/reseller/v1/how-tos/concepts",
+    "https://sketchup.trimble.com/en/resellers",
+    "https://learn.microsoft.com/en-us/partner-center/enroll/indirect-reseller-eligibility-requirements"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing founded funding employees revenue",
+   "results": [
+    "https://www.ntu.edu.sg/sc3dp",
+    "https://www.ntu.edu.sg/sc3dp/about-us",
+    "https://spap.jst.go.jp/asean/experience/2024/pdf/topic_ea_32_en.pdf",
+    "https://www.asiaresearchnews.com/html/article.php/aid/8846/cid/2/research/science/nanyang_technological_university/3d_printing_in_singapore:_the_future_of_manufacturing.html",
+    "https://www.straitstimes.com/singapore/education/new-3d-printing-centre-at-ntu-for-precision-engineering-and-manufacturing",
+    "https://www.laserfocusworld.com/industrial-laser-solutions/article/14217342/ntu-singapore-launches-3d-printing-research-center",
+    "https://www.globalbrandsmagazine.com/​ntu-launches-3d-printing-centre/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Nanyang Technological University, Singapore Centre for 3D Printing",
+   "results": [
+    "https://note.com/ample_walrus9927/n/ned799242e111?hl=en",
+    "https://note.com/cozyiwasaki/n/nb8936921beda?hl=en",
+    "https://note.com/yucky_39/n/n93507c1e3026",
+    "https://note.com/easy_acacia4139/n/n7394dae55af3",
+    "https://note.com/humble_bobcat51/n/na7c155031924",
+    "https://note.com/mar810/n/nb6c3f1d5ccd8",
+    "https://note.com/tokyomakers/n/n839ce29f4955"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Nanyang Technological University, Singapore Centre for 3D Printing",
+   "results": [
+    "https://x.com/ficci_india/status/2090340880171626556",
+    "https://x.com/NTUsg",
+    "https://jf.x.com/images/media-preview/2100336052992966907",
+    "https://jf.x.com/images/media-preview/2096040695056523380",
+    "https://x.com/ntusg/status/1868642525038481853",
+    "https://x.com/NTUsg/status/2106003220736958830",
+    "https://x.com/ntu_cctf"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com Nanyang Technological University, Singapore Centre for 3D Printing",
+   "results": [
+    "https://sg.linkedin.com/in/chee-wai-shum-68539660",
+    "https://sg.linkedin.com/in/paulo-bartolo-70a383a0",
+    "https://www.linkedin.com/posts/ntusg_ntu-singapore-scientists-3d-print-a-concrete-activity-6924632516180000768-kLR8",
+    "https://uk.linkedin.com/posts/jose-videira_sc3dp-ntu-additivemanufacturing-activity-7039509774350082050-uSrx",
+    "https://id.linkedin.com/posts/maximmng_ntu-singapore-scientists-3d-print-a-concrete-activity-6924639137350238208-zHkD",
+    "https://www.linkedin.com/posts/paulo-bartolo-70a383a0_i-am-pleased-to-share-an-exciting-initiative-activity-7373633771968880640-qk2b",
+    "https://pe.linkedin.com/posts/ayush-verma-186941201_greetings-everyone-today-marks-a-fulfilling-activity-7093134177918713856-CPD3"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Nanyang Technological University, Singapore Centre for 3D Printing",
+   "results": [
+    "https://www.facebook.com/NTUsg/",
+    "https://www.facebook.com/public/Singapore-Centre-For-3D-Printing-(sc3dp)-At-Nanyang-Technological-University/",
+    "https://www.facebook.com/namicsg/posts/the-singapore-centre-for-3d-printing-sc3dp-nanyang-technological-university-ntu-/1626423585246234/",
+    "https://www.facebook.com/ntumae/photos/singapore-center-for-3d-printing-sc3dp-in-ntu-is-ranked-no-7-in-the-top-10-unive/2082008461981655/",
+    "https://www.facebook.com/namicsg/posts/the-singapore-centre-for-3d-printing-sc3dp-at-nanyang-technological-university-s/1121029769118954/",
+    "https://www.facebook.com/NTUsg/posts/️bridging-research-and-real-world-urbaninnovation-singapores-first-3dprinted-ped/1376693474498345/",
+    "https://www.facebook.com/reel/768200995556302/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing note 社長",
+   "results": [
+    "https://www.ntu.edu.sg/sc3dp/about-us/our-people/faculty-directory",
+    "https://wcms-prod-admin.ntu.edu.sg/sc3dp/about-us/our-people/faculty-directory",
+    "https://sg.linkedin.com/in/paulo-bartolo-70a383a0",
+    "https://wcms-prod-admin.ntu.edu.sg/sc3dp/about-us/our-people/directorate-office",
+    "https://www.ntu.edu.sg/sc3dp/about-us/our-people",
+    "https://dr.ntu.edu.sg/entities/person/Paulo-Jorge-Da-Silva-Bartolo",
+    "https://2025.iccesconf.org/recipient-paulo-jorge-da-silva-bartolo/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Nanyang Technological University, Singapore Centre for 3D Printing X 投稿",
+   "results": [
+    "https://www.ntu.edu.sg/sc3dp",
+    "https://wcms-prod-admin.ntu.edu.sg/sc3dp/research-collaboration",
+    "https://namic.sg/namic_hubs/nanyang-technological-university/",
+    "https://wcms-uat-admin.ntu.edu.sg/innovates/tech-portal/additive-manufacturing",
+    "https://wcms-prod-admin.ntu.edu.sg/sc3dp/research-focus",
+    "https://www.ntu.edu.sg/sc3dp/research-capabilities/publications/journals",
+    "https://dr.ntu.edu.sg/communities/8210b070-1e24-41b6-952a-26e63c4f04f9"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式20頁／PDF・画像4件／外部14頁・検索12回）"
+ }
+}

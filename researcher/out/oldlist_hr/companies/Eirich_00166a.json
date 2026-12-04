@@ -1,0 +1,1245 @@
+{
+ "name": "Eirich",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T14:32:01.987075+00:00",
+ "official_url": "https://www.eirich.de/de/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$70,000",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Wallduerner Straße 50, Hardheim, Baden-Württemberg 74736, DE",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1863",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Wichtige Meilensteine in der Entwicklung unterschiedlichster Branchen und Anwendungen sind fest mit der Eirich-Mischtechnik verbunden. Das Angebot reicht je nach Branche von der Einzelmaschine mit Prozessperipherie bis hin zu schlüsselfertigen Aufbereitungsanlagen.",
+    "url": "https://www.eirich.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit der CleanLine Serie verbindet Eirich mehrere Verfahrensschritte in einem Prozessraum – für reproduzierbare Qualität, effizientere Abläufe und neue Möglichkeiten in der Produktentwicklung.",
+    "url": "https://www.eirich.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "LIVE DEMOS mit Kostproben am Stand!",
+    "url": "https://www.eirich.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Weltneuheit: Eirich stellt hygienischen Multiprozessor CleanLine C150 vor",
+    "url": "https://www.eirich.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "Mit dem neuen CleanLine C150 erweitert Eirich seine Produktserie hygienisch ausgeführter One-Pot-Multiprozessoren um eine leistungsfähige Produktionsgröße. Die Weltpremiere findet vom 29. September bis 1. Oktober 2026 auf der Powtech in Nürnberg statt.",
+    "url": "https://www.eirich.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "die qualitätsbestimmende Stufe der Produktion. Eirich bietet viermal im Jahr am Stammsitz in Hardheim",
+    "url": "https://www.eirich.de/de/",
+    "pass": 1
+   },
+   {
+    "quote": "engineering manufacturer in materials processing technology｜Nippon Eirich | industrial material preparation technology, Nippon Eirich",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "As a leading global technology supplier of solutions for demanding processing applications, Nippon Eirich continuously offers a comprehensive range of machines, plants, and services related to the following processes:",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "Key milestones in the development of a wide variety of industries and applications are firmly linked to Eirich mixing technology. Depending on the particular field, the current range includes everything from individual machines with process peripherals to turnkey processing plants.",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "Raw Material Processing Examples",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "We proposes more ideal material processing by combining the know-how accumulated by Eirich Group around the world with our own technological development efforts.",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "To Material Processing Technology",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "5L機（EL5 Profi Plus）はチラーとジャケットを備え、温度制御下での安定した試験を実現",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich offers a comprehensive range of machines, plants and services.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Key milestones in the development of a wide variety of industries and applications are firmly linked to Eirich mixing technology. Depending on the particular field, the current range includes everything from individual machines with process peripherals to turnkey processing plants.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "With the Cleanline series, Eirich combines multiple process steps in a single process chamber—for reproducible quality, more efficient operations, and new possibilities in product development.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "World Premiere: EIRICH Unveils the CleanLine C150 Hygienic Multiprocessor",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "With the new CleanLine C150, EIRICH is expanding its product line of hygienically designed one-pot multiprocessors to include a high-performance production model. The world premiere will take place from September 29 until October 1, 2026, at Powtech in Nuremberg.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Mixing & Blending Equipment | Material Processing | EIRICH | American Process Systems",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich's Unique Mixing Principle",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Try your product in our equipment, in person or via livestream video. Extensive lab report and samples included.",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "All our APS blenders are manufactured in our production facility in Gurnee, IL, by valued employees who have decades of experience.",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Lean more about our in-house production",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines, part of global Eirich Group, is an international manufacturer and supplier of machinery, systems, and services for material processing, With our two product lines",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "American Process Systems®",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "We are a dedicated team consisting of Sales, Test Lab, Engineering, Project Management, Production, and Customer Support - All in one place to help you solve material processing challenges and optimize your product!",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "For decades we have been delivering advanced technology solutions for industrial process engineering. Key milestones in the development of a wide variety of industries and applications are inextricably linked to",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "EIRICH and American Process Systems® technology.",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "With our comprehensive line of material processing equipment and technology, we serve companies in many different industries. The applications range from soil improvers, precast concrete, and castings, to trail mix, protein drink mix, and frozen fruit and veggies.",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Process engineering expert EIRICH",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "improves the performance of end-user",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "products or batteries and fertilizers. Maschinenfabrik Gustav Eirich GmbH & Co KG,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "EIRICH Group - a valued expert in process engineering worldwide. EIRICH draws on its",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "traditional company even has its own pilot plant, where prospective customers can",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "test the machines with their raw materials and try out mixing and processing processes",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "the company relies on Nexthink’s IT operations analytics solution, that provides the IT",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "The IT core processes in Hardheim are those that affect the company network",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "z Improve end-user experience",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "z Need for more proactive support",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "as well as the functionality of all components. The network professionals under",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "One thing, however, has always plagued the IT professionals over the past",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "was not really busy, processors apparently were in normal operation - and still",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "nothing progresses? We were hardly able to get to the root cause of the error",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“If it is possible to proactively",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "tackle problems and avoid",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "client, then the whole enterprise",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "- so that important reports had not been processed in a timely manner,” said IT",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "expert Stäudinger. “It was also often problematic to start programs: because the",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "If there were any IT problems, EIRICH mainly examined the networks, inspected",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "A decisive step in problem analysis: the consistent view of the endpoint",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "In the spring of 2016, Stäudinger had had enough. “If you have many years of",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "professional experience in IT and the helpdesk, you know very well that when it",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "comes to problem messages, it is often only the tip of the iceberg. If one adds to",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "given - then the need for action is simply there.” So he convinced the enterprise",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Dispersing, Mixing, Service, Grinding, Coating, Drying, Pelletizing, Plant Design, Universal Processors, Test Center, Granulating, Kneading, Automa, Automation & Digitization, Center For Process Technology, Eirichmixer, Processing Technology, World-Class, Laboratory Mixers, Preparation Of Raw Materials And Bodies, Single-Pot Process, Hygienic Applications",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Portable Offices (Hire) Limited",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Official has approximately",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "粉粒体機器メーカー｜日本アイリッヒ（Nippon Eirich） | 混合機､混練機､造粒機､摩砕機､微粉砕機､微分散機､中子造型機の日本アイリッヒ",
+    "url": "https://www.nippon-eirich.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "グローバルな技術提案型企業として、 日本アイリッヒは原料処理に関連する製品とサービスを継続的に提供します",
+    "url": "https://www.nippon-eirich.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本, 東京",
+    "url": "https://www.nippon-eirich.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "日本アイリッヒが独自に取り組んできた技術開発の成果を融合させることでより理想的な原料処理プロセスをご提案します",
+    "url": "https://www.nippon-eirich.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich at The 67th Battery Symposium in Japan",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "Tokyo, Japan",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "【新研究開発拠点】粉体処理技術で未来を拓く日本アイリッヒ、新拠点名称が『アイリッヒ イノベーションセンター ジャパン』に決定 | 日本アイリッヒ株式会社のプレスリリース",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "pass": 3
+   },
+   {
+    "quote": "【新研究開発拠点】粉体処理技術で未来を拓く日本アイリッヒ、新拠点名称が『��アイリッヒ イノベーションセンター ジャパン』に決定",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "pass": 3
+   },
+   {
+    "quote": "粉体処理技術の総合エンジニアリングメーカーである日本アイリッヒ株式会社（本社：名古屋市西区、代表取締役：内藤雅元 以下、当社）は、名古屋市瑞穂区において2026年7月の開所に向けて準備を進めてきた新研究開発拠点の正式名称を「アイリッヒ イノベーションセンター ジャパン（Eirich Innovation Center Japan 以下、EICJ）」 に決定しました",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "pass": 3
+   },
+   {
+    "quote": "これまで仮称として使用していた「EGIC（Eirich Global Innovation Center）」に代わり、日本発のイノベーション拠点としての役割と位置づけを明確にする名称です",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "pass": 3
+   },
+   {
+    "quote": "当社は、ドイツの老舗産業用ミキサー・粉砕機メーカー「マシーネンファブリーク・グスタフ・アイリッヒ」の日本法人として1974年に設立",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "pass": 3
+   },
+   {
+    "quote": "株式会社ライト 導入事例 日本アイリッヒ株式会社殿",
+    "url": "https://fa-right.co.jp/case/case1.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本アイリッヒ株式会社殿は主に産業用各種原料処理ミキサーを製造販売されています",
+    "url": "https://fa-right.co.jp/case/case1.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本アイリッヒ殿にもお力添えを頂き、メーカ殿へ粘り強く交渉を繰り返した事が功を奏し、最終的にはフレーム木枠を新規開発して頂き、要求仕様を満たしたモータを提供することが出来るようになりました",
+    "url": "https://fa-right.co.jp/case/case1.html",
+    "pass": 3
+   },
+   {
+    "quote": "また、近年は三相モータの高効率規制が各国で厳しさを増しており、日本においても2015年4月よりIE3の規制が始まると聞いております",
+    "url": "https://fa-right.co.jp/case/case1.html",
+    "pass": 3
+   },
+   {
+    "quote": "日本アイリッヒ株式会社は、産業用ミキサーの先駆者として1863年創業のドイツ Maschinefabrik Gustav Eirich GmbH & Co KG の日本法人として1974年に設立された紛体処理技術の総合エンジニアリングメーカーです",
+    "url": "https://fa-right.co.jp/case/case1.html",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "engineering manufacturer in materials processing technology｜Nippon Eirich | industrial material preparation technology, Nippon Eirich",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "As a leading global technology supplier of solutions for demanding processing applications, Nippon Eirich continuously offers a comprehensive range of machines, plants, and services related to the following processes:",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "Key milestones in the development of a wide variety of industries and applications are firmly linked to Eirich mixing technology. Depending on the particular field, the current range includes everything from individual machines with process peripherals to turnkey processing plants.",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "for Industrial Applications",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich offers a comprehensive range of machines, plants and services.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Key milestones in the development of a wide variety of industries and applications are firmly linked to Eirich mixing technology. Depending on the particular field, the current range includes everything from individual machines with process peripherals to turnkey processing plants.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines, part of global Eirich Group, is an international manufacturer and supplier of machinery, systems, and services for material processing, With our two product lines",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "For decades we have been delivering advanced technology solutions for industrial process engineering. Key milestones in the development of a wide variety of industries and applications are inextricably linked to",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "The Gustav Eirich GmbH & Co KG machine factory in Hardheim is what is called a",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "traditional company even has its own pilot plant, where prospective customers can",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "are linked to Maschinenfabrik Gustav Eirich, the Hardheim machinery factory, as",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Machine and plant engineering /",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Dispersing, Mixing, Service, Grinding, Coating, Drying, Pelletizing, Plant Design, Universal Processors, Test Center, Granulating, Kneading, Automa, Automation & Digitization, Center For Process Technology, Eirichmixer, Processing Technology, World-Class, Laboratory Mixers, Preparation Of Raw Materials And Bodies, Single-Pot Process, Hygienic Applications",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "333517 Machine Tool Manufacturing",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "333 Machinery Manufacturing",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines is classified as operating in the Machine Tool Manufacturing industry, NAICS Code 333517.",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Liftable industrial batch mixer for foods",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "P & L DEVELOPMENT & MANUFACTURING",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Eirich Machines and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "粉粒体機器メーカー｜日本アイリッヒ（Nippon Eirich） | 混合機､混... — 原料処理事例 世界中のアイリッヒグループで蓄積されたノウハウに、 日本アイリッヒが独自に取り組んできた技術開発の成果を融合させることでより理想的な原料処理プロセスをご提案します。 原料処理事例のご紹介はこちら",
+    "url": "https://www.nippon-eirich.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "engineering manufacturer in materials processing technology ... — Key milestones in the development of a wide variety of industries and applications are firmly linked to Eirich mixing technology. Depending on the particular field, the current range includes everything from individual machines with process peripherals to turnkey processing plants.",
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "pass": 3
+   },
+   {
+    "quote": "【新研究開発拠点】粉体処理技術で未来を拓く日本アイリッヒ、新拠点... — Dec 25, 2025 · これまで仮称として使用していた「EGIC（Eirich Global Innovation Center）」に代わり、日本発のイノベーション拠点としての役割と位置づけを明確に ...",
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "pass": 3
+   },
+   {
+    "quote": "Home [www.eirich.com] — Industrial Material Preparation Technology Eirich offers a comprehensive range of machines, plants and services.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Home [www.eirich.com] — Key milestones in the development of a wide variety of industries and applications are firmly linked to Eirich mixing technology. Depending on the particular field, the current range includes everything from individual machines with process peripherals to turnkey processing plants.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Nippon Eirich Japan — +49 6283 510 eirich@eirich.de © 2026 by Maschinenfabrik Gustav Eirich GmbH & Co KG",
+    "url": "https://extranet.eirich.de/en/nippon-eirich-japan",
+    "pass": 3
+   },
+   {
+    "quote": "Mixing & Blending Equipment | Material Processing | EIRICH ... — Eirich Machines designs and manufactures a wide range of material processing equipment, including intensive mixers, sanitary blenders, and dryers/reactors. We have over 160 years of experience with mixing and material preparation technology, let's discuss solutions.",
+    "url": "https://www.eirichusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "粉粒体機器メーカー｜日本アイリッヒ（Nippon Eirich） | 混合機､混... — 日本アイリッヒは、粉粒体機器の総合エンジニアリングメーカーとして、高品質な製品とサービスをお客様にご提供いたします。 長年培ってきたグローバルな技術力とノウハウを活かし、粉粒体機器を通して原料処理プロセス全体の最適化をサポートいたします。 粉体の混合から造粒さらに混練、スラリー化まで目的の異なる複数のプロセスをひとつの装置で処理することができる革新的な技術をご提案します。",
+    "url": "http://www.nippon-eirich.co.jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: EIRICH improves end-user endpoint performance ... — Open case study document... EIRICH (Machinery Manufacturing) partnered with Nexthink (Software Development) to solve key challenges. \"Process engineering expert EIRICH improves the performance of end-user endpoints with Nexthink\" is their real-world success story.",
+    "url": "https://www.casestudies.com/company/nexthink/case-study/process-engineering-expert-eirich-improves-the-performance-of-end-user-endpoints-with-nexthink",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Case Studies: How EIRICH Uses Software & Services — Explore case studies featuring EIRICH as the customer — learn how vendors and partners helped EIRICH solve real business challenges.",
+    "url": "https://www.casestudies.com/customer/eirich",
+    "pass": 3
+   },
+   {
+    "quote": "Process engineering expert EIRICH improves the performance of ... — To enable potential customers to achieve the best results with EIRICH technology, the traditional company even has its own pilot plant, where prospective customers can test the machines with their raw materials and try out mixing and processing processes live.",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Mixing & Blending Equipment | Material Processing | EIRICH ... — Key milestones in the development of a wide variety of industries and applications are inextricably linked to EIRICH and American Process Systems® technology. We have over 160 years of experience and we will gladly share our knowledge with you.",
+    "url": "https://www.eirichusa.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Home [www.eirich.com] — With the Cleanline series, Eirich combines multiple process steps in a single process chamber—for reproducible quality, more efficient operations, and new possibilities in product development.",
+    "url": "https://www.eirich.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Official Revenue, Funding & Valuation - prospeo.io — As a worldwide leader in machine manufacturing specializing in resource processing, Eirich has designed, conceptualized, and produced advanced manufacturing technologies for mixing, granulating, dispersing, kneading, reacting, tempering, and milling since 1863.",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "EIRICH Machines – Valuation, Revenue & Market Scope – 2026 — Discover EIRICH Machines's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/eirich-machines",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich - Overview, News & Similar companies | ZoomInfo.com — Gather financial insights about Eirich, including details on funding rounds, investors, total funding, and acquisitions, to gain a comprehensive understanding of their financial strategy.",
+    "url": "https://www.zoominfo.com/c/maschinenfabrik-gustav-eirich-gmbh--co-kg/64571676",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...Eirich Machines - Overview, News & Similar companies ...EIRICH Machines: Revenue, Competitors, AlternativesMaschinenfabrik Gustav Eirich GmbH & Co KG Information — Nov 16, 2026 · A competitive analysis shows these companies are in the same general field as Eirich Machines, even though they may not compete head-to-head. These are the larges",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines - Overview, News & Similar companies ... — Eirich Machines Inc. is an international manufacturer and supplier of industrial machinery, systems, and services for material processing. The company specializes in technologies for mixing, blending, granulating, pelletizing, drying, reacting, and fine grinding across a wide range of industries.",
+    "url": "https://www.zoominfo.com/c/eirich-machines-inc/5000689967",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "All our APS blenders are manufactured in our production facility in Gurnee, IL, by valued employees who have decades of experience.",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines, part of global Eirich Group, is an international manufacturer and supplier of machinery, systems, and services for material processing, With our two product lines",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Some of the industries are listed to the left, you can find",
+    "url": "https://www.eirichusa.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "EIRICH machines are not striking. To ensure that all employees are concerned with IT,",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "haystack in the absence of a suitable tool. But also for employees in specialist",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a concrete evaluation had never taken place. This was now carried out and the",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "before the end-user sees any adverse effects, the employees in the specialist",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "of EIRICH employees, who suffered from the debilitating IT, simply lost precious",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "When Markus Stäudiger recalls the process of acquisition, he thinks primarily of",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "If our employees are able to finish their work at the end of the day and work",
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Official Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Official Revenue",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At Eirich Official",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of Eirich Official?",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Official generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does Eirich Official have?",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for Eirich Machines - IncFact",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines Revenue, Growth & Competitor Profile",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "See Exact Annual Revenue",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Revenues for privately held companies are statistical evaluations.",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "What is the company's size? (Annual sales and employees)",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines's annual revenues are $10 - $100 million",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "(see exact revenue data)",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines Annual Revenue and Growth Rate",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "Note: Eirich Machines's revenues are gauged from an analysis of company filings.",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "COMPUTER DATA PROCESSING HARDWARE AND DATA PROCESSING SOFTWARE ON DATA CARRIER MEANS SUCH AS HARD AND FLOPPY DISCS, OPTICAL DISCS (CD's) AND MAGNETIC TAPES AND OTHER MEMORIES FOR OPERATING EDGEMILLS, CONVEYORS, AND MACHINES AND THE FIELD OF CHEMICAL AND CERAMIC INDUSTRY",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "These are the largest companies by revenue. However, they may not have the largest market share in this industry if they have diversified into other business lines.",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "While some companies compete with neighboring businesses for customers, other companies may compete to attract skilled employees.",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   },
+   {
+    "quote": "These companies are in the same general field as Eirich Machines and are rapidly expanding. Companies may grow organically or through acquisition. In some cases apparently high growth rates may be caused by data that weren't available in previous years.",
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（note・検索結果の抜粋）": [
+   {
+    "quote": "⚜️ 毎週ショートショートnote 東京ドーム百個分のピアノ／エイリチャ... Nov 22, 2026 · とあるレズビアンである事を公表した 女性作曲家 EIRIch∀n が提唱した、全世界同時演奏イベントである。 ネットを通じ今や圧倒的カリスマとなった作曲家の提供した自身の失恋を基に作られた楽譜は、 涙が止まらない。 あの時を思い出す。 皆知るべきだ。",
+    "url": "https://note.com/ishikororobo/n/n4b6633edbc74",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Eirich Official - LinkedIn As a worldwide leader in machine manufacturing specializing in resource processing, Eirich has designed, conceptualized, and produced advanced manufacturing technologies for mixing, granulating...",
+    "url": "https://www.linkedin.com/company/eirich-official",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Machines, Inc. - LinkedIn Eirich Machines Inc., part of worldwide EIRICH Group, is as leading manufacturer of high-quality mixers, blenders, dryers, reactors, grinders, and ancillary equipment.",
+    "url": "https://www.linkedin.com/company/eirich-machines-inc-",
+    "pass": 3
+   },
+   {
+    "quote": "Stephan Eirich – Maschinenfabrik Gustav Eirich GmbH & Co KG ...日本アイリッヒ株式会社 | LinkedInRob Eirich, MBA, ISP, CAC, CITT - Co-Chair of the Alberta ...Eirich India | LinkedInEIRICH BRASIL | LinkedIn · Berufserfahrung: Maschinenfabrik Gustav Eirich GmbH & Co KG · Ausbildung: Prydniprovska State Academy of Civil Engineering and Architecture · Ort: Hardheim · 500+ Kontakte auf LinkedIn. ウェブサイト http://www.",
+    "url": "https://de.linkedin.com/in/stephan-eirich-99663716",
+    "pass": 3
+   },
+   {
+    "quote": "日本アイリッヒ株式会社 | LinkedIn ウェブサイト http://www.nippon-eirich.co.jp 業種 機械製造業 会社規模 社員 51 - 200名 本社 Nagoya, Mizuho-ku,、Aichi",
+    "url": "https://jp.linkedin.com/company/nippon-eirich",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Eirich Electric - FacebookMaschinenfabrik Gustav Eirich | Hardheim - FacebookEirich Property Services | Marysville OH - FacebookEirich - FacebookVitalis Eirich - FacebookEirich Industrial Ltda. | Jandira SP - FacebookTrenton Eirich (@trenton.eirich) • Facebook, Connect with friends Jul 2, 2026 · Eirich Electric understands that electrical projects aren’t always about wiring. They’re about improvin",
+    "url": "https://www.facebook.com/Eirichelectric/",
+    "pass": 3
+   },
+   {
+    "quote": "Maschinenfabrik Gustav Eirich | Hardheim - FacebookEirich Property Services | Marysville OH - FacebookEirich - FacebookVitalis Eirich - FacebookEirich Industrial Ltda. | Jandira SP - FacebookTrenton Eirich (@trenton.eirich) • Facebook, Connect with friends Maschinenfabrik Gustav Eirich is in Hardheim, Germany. Heute hatten wir Besuch vom katholischen Kindergarten Hardheim 🤩 Die Kinder konnten bere",
+    "url": "https://www.facebook.com/eirich.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich Property Services | Marysville OH - Facebook Mar 24, 2026 · Eirich Property Services, Marysville. 485 likes · 50 talking about this. Providing Central Ohio with various property services! Lawn, Landscape, Plowing...",
+    "url": "https://www.facebook.com/p/Eirich-Property-Services-100065689651458/",
+    "pass": 3
+   },
+   {
+    "quote": "Eirich - Facebook Feb 3, 2024 · Eirich. 3 likes. Eirich manufacturers sans Mixer and sand plant equipment.",
+    "url": "https://www.facebook.com/Eirichindia/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "#Eirich - Search / X See posts about #Eirich on X. See what people are saying and join the conversation.",
+    "url": "https://x.com/hashtag/Eirich",
+    "pass": 3
+   },
+   {
+    "quote": "#Eirich - Search / X Him/He/His.Humanist-Nihilist. Writer, gamer, board/card game hobbyist, and living with anxiety/depression. Fallen, but never hit the ground - Personal mantra. Peter Eirich @zabac57 Pro-America, Pro-Trump, Pro 2nd Amendment, Pro-Death Penalty Johannes Eirich @EirichMedia_PD",
+    "url": "https://x.com/hashtag/Eirich?f=user",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.eirich.de/de/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.nippon-eirich.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippon-eirich.co.jp/en",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://fa-right.co.jp/case/case1.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eirich.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://kathalo.com/kathalog/import-business/1027/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://eoric.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eirich.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://extranet.eirich.de/en/nippon-eirich-japan",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.eirichusa.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nippon-eirich.co.jp/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/nexthink/case-study/process-engineering-expert-eirich-improves-the-performance-of-end-user-endpoints-with-nexthink",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.casestudies.com/customer/eirich",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.eirichusa.com/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.everpuredata.com/partners.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.vizrt.com/partner-program/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/eirich-official-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/eirich-machines",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/maschinenfabrik-gustav-eirich-gmbh--co-kg/64571676",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://note.com/ishikororobo/n/n4b6633edbc74",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/eirich-official",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/eirich-machines-inc-",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/stephan-eirich-99663716",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://jp.linkedin.com/company/nippon-eirich",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Eirichelectric/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/eirich.de/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/p/Eirich-Property-Services-100065689651458/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/Eirichindia/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Eirich",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/hashtag/Eirich?f=user",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Eirich 日本 導入",
+   "results": [
+    "https://www.nippon-eirich.co.jp/",
+    "https://www.nippon-eirich.co.jp/en",
+    "https://prtimes.jp/main/html/rd/p/000000004.000163536.html",
+    "https://fa-right.co.jp/case/case1.html",
+    "https://www.zoho.com/jp/desk/customers/nippon-eirich.html",
+    "https://prtimes.jp/main/html/rd/p/000000007.000163536.html",
+    "https://monoist.itmedia.co.jp/mn/articles/2601/06/news014.html"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eirich 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.eirich.com/en/",
+    "https://kathalo.com/kathalog/import-business/1027/",
+    "https://eoric.jp/",
+    "https://www.erex.co.jp/en/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.se.com/jp/ja/about-us/local/our-office/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eirich Japan",
+   "results": [
+    "https://www.eirich.com/en/",
+    "https://extranet.eirich.de/en/nippon-eirich-japan",
+    "https://www.eirichusa.com/",
+    "http://www.nippon-eirich.co.jp/",
+    "https://www.nippon-eirich.co.jp/en",
+    "https://www.eirich.com/en/company/",
+    "https://jp.linkedin.com/company/nippon-eirich"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eirich manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/nexthink/case-study/process-engineering-expert-eirich-improves-the-performance-of-end-user-endpoints-with-nexthink",
+    "https://www.casestudies.com/customer/eirich",
+    "https://cdn.featuredcustomers.com/CustomerCaseStudy.document/nexthink_eirich_None.pdf",
+    "https://www.eirichusa.com/",
+    "https://www.eirich.com/en/",
+    "https://www.eirichusa.com/fileadmin/user_upload/Eirich_Machines/Brochures/EIRICH/Products/Control_technology_from_Eirich.pdf",
+    "https://www.demagcranes.com/sea/company/case-studies/maschinenfabrik-eirich"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eirich white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://www.everpuredata.com/partners.html",
+    "https://partner.vw.com/",
+    "https://www.vizrt.com/partner-program/",
+    "https://www.logitech.com/en-us/resellers/find-a-reseller.html",
+    "https://www.facebook.com/groups/796523762150777/",
+    "https://www.facebook.com/groups/2356868454775088/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eirich founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/eirich-official-revenue",
+    "https://compworth.com/company/eirich-machines",
+    "https://www.zoominfo.com/c/maschinenfabrik-gustav-eirich-gmbh--co-kg/64571676",
+    "https://incfact.com/company/eirichmachines-gurnee-il/",
+    "https://www.zoominfo.com/c/eirich-machines-inc/5000689967",
+    "https://growjo.com/company/EIRICH_Machines",
+    "https://rocketreach.co/maschinenfabrik-gustav-eirich-gmbh-co-kg-profile_b5fcaf37f6821ab4"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Eirich",
+   "results": [
+    "https://note.com/ishikororobo/n/n4b6633edbc74",
+    "https://note.com/dashboard",
+    "https://note.com/brave_raven4464",
+    "https://note.com/hirokimiyano",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Eirich",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Eirich",
+   "results": [
+    "https://www.linkedin.com/company/eirich-official",
+    "https://www.linkedin.com/company/eirich-machines-inc-",
+    "https://de.linkedin.com/in/stephan-eirich-99663716",
+    "https://jp.linkedin.com/company/nippon-eirich",
+    "https://ca.linkedin.com/in/rob-eirich-mba-isp-cac-citt-ab107317",
+    "https://in.linkedin.com/company/eirich-india",
+    "https://in.linkedin.com/company/eirich-industrial-ltda"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Eirich",
+   "results": [
+    "https://www.facebook.com/Eirichelectric/",
+    "https://www.facebook.com/eirich.de/",
+    "https://www.facebook.com/p/Eirich-Property-Services-100065689651458/",
+    "https://www.facebook.com/Eirichindia/",
+    "https://www.facebook.com/Eirich.Vitalis/",
+    "https://www.facebook.com/eirich.brasil/",
+    "https://www.facebook.com/trenton.eirich/"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eirich note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://ja.wikipedia.org/wiki/藤原岳史",
+    "https://note.jp/n/neb4da3c9a8b5",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.com/tichifuji",
+    "https://note.com/adi_hirokikimoto"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Eirich X 投稿",
+   "results": [
+    "https://x.com/hashtag/Eirich",
+    "https://x.com/hashtag/Eirich?f=user",
+    "https://www.eirich.com/en/",
+    "https://www.eirich.com/en/processes/drying-technology/",
+    "https://x.com/eri_shio00/status/2128723722702119318",
+    "https://x.com/twitcasting_jp/status/2100831269575868441",
+    "https://x.com/inaba_shin_/article/2071883073160147029"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部35頁・検索12回）"
+ }
+}

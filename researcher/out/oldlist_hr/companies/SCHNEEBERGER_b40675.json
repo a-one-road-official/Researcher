@@ -1,0 +1,1207 @@
+{
+ "name": "SCHNEEBERGER",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜未接触",
+ "researched_at": "2026-12-04T14:13:50.831503+00:00",
+ "official_url": "http://www.schneeberger.com",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$90,000",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "St. Urbanstrasse 12, Roggwil, 4914, CH",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Headquarters",
+    "value": "Sankt Urbanstrasse 12, Roggwil, Berne 4914, CH",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1923",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "label": "Founded",
+    "value": "Founded：1923",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "What If Your Machine Base Could Improve Performance",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Discover how mineral cast machine bases can improve precision, reduce vibration, and boost performance.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Humanoid robotics: Why precision makes the difference",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision technology for smarter, more natural humanoid motion",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Customized and high-precision",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Versatile use in various fields of application: Highly precise and reliable",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Magnetoresistive or optical sensors for accurate positioning and precise displacement measurement",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Vibration-free precision with economic and ecological advantages",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision positioning systems - motion systems",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Highest precision and reliability with an extreme degree of purity",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Do you have a question about our products or would you like to place an order? Please use our contact form",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Calculation of fatigue life for profile guideways according to DIN 281 and DIN ISO 14728.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Find the right profile guideways for your project",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "On the parts server we give you can download a large number of CAD independent 2D/3D geometry data of SCHNEEBERGER products",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision solutions for humanoid robotics",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Humanoid robots place the highest demands on motion accuracy, dynamics and installation space. SCHNEEBERGER offers innovative solutions for precise…",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Your design is ready. Now get the guideways you need to keep your project moving.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing with needle cage typ N/O Frictionless guideways with needle bearing made for high loads. The N/O linear guideway with needle bearing exhibits the highest rigidity",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing with needle cage typ M/V Frictionless linear guideways with needle cages feature small displacement resistance values and extreme rigidity at high loads",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing roller MONORAIL 4-row The precise MONORAIL profiled guideways are used in machine tool applications. It meets requirements from small manipulators up to heavy chipping processes.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear bearing miniature MINIRAIL 2-row with and without integrated cage assist MINIRAIL by SCHNEEBERGER represent the latest generation of miniature guideways.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "They are extremely robust, smooth running, precise and reliable.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Linear ball bearing MONORAIL 4-row Linear ball guides by SCHNEEBERGER are very precise an are perfect for many machine tool applications",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "MONORAIL BZ with integrated rack and pinion drive SCHNEEBERGER offers linear guideway systems - profiled linear guideways with integrated rack and pinion drive",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Recirculating unit type SR Type SR recirculating unit has rollers that are arranged crosswise and is suitable for medium to high loads",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Schneeberger. “They have provided",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "approach. We couldn’t ask for more",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Payway has provided outstanding",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "a high-ticket transaction to process,",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "it through the processor. The",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "added Daniel Nadeau, Principal and",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "manufactures linear bearings and profiled linear",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "processing provider that was reliable and would",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "that would provide them with exceptional",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "in April 2018 for its payment gateway and",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "able to also provide Schneeberger with key",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "through a lower pricing model, as well as Level",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "III processing, which enabled Schneeberger to",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Level III Processing",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "• Lower pricing model",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“Payway’s consultative approach made me feel",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "other companies are just providers, meaning they",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "medical devices sectors, and beyond. The product",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and manufacturing program includes linear",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "bearings and profiled linear guideways as well as",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "“ They have provided us with cost savings,",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "approach. We couldn’t ask for more in a partner. ”",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Payway is an integrated payment processing",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "our decades of practice in managing recurring",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "times. Payway provides Schneeberger significant",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Medizintechnik, Lineartechnik, Halbleiterindustrie, Elektroindustrie, Kugelgewindetriebe, Werkzeugmaschinen, Mineralguss, Präzision, Solarindustrie, Test- Und Messsystem Industrie",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment manufacturers in a variety of industries.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "We are a full-line component supplier when it comes to linear bearings, profiled linear guideways, measuring systems, gear racks, slides, positioning systems, and mineral casting. Our products have earned a global reputation for reliability, with applications ranging from machine tools to medical equipment, semiconductors, automation, and more.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "As a global linear motion solutions provider, our goal is to always remain close to our valued customers and partners!",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "BBB National Programs",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Veteran Hiring Solutions",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group has approximately",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Cross roller guideway type RNG - optional type with integrated cage control Cross roller guideway RNG, sizes 4–12, rails 50–1500 mm, optional cage control, KC cage: up to +25% load. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Standard Gear Racks Straight-toothed system Straight-toothed gear racks are available in standard industrial sizes from module 2 to module 12",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Frictionless table with roller cage type NKL Type NKL frictionless tables with aluminium body, 4 sizes, 25-410 mm length, 280 mm stroke. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Slides with roller cage type NE Enclosed slide table type NE with roller cage: narrow gap against dirt, aluminium body, stainless Type R guides. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Semiconductor Positioning systems for die bonding, advanced packaging and wafer inspection: cleanroom- and vacuum-compatible. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Machine Elements - Production Parts Machine elements for global plant engineering. Swiss engineering combined with European manufacturing at A.MANNESMANN. Get expert advice worldwide.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "serves renowned original equipment manufacturers (OEMs) in various industries, ranging from",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "and more. The product and manufacturing range includes linear guideways and profile guideways as well as",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "an established Original Equipment Manufacturer",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "(OEM) supplier in a variety of industrial sectors —",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "and manufacturing program includes linear",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment manufacturers in a variety of industries.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   }
+  ],
+  "再販・ホワイトラベル": [
+   {
+    "quote": "serves renowned original equipment manufacturers (OEMs) in various industries, ranging from",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "(OEM) supplier in a variety of industrial sectors —",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "established OEM supplier in a wide variety of",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "LUBE-S (LS) Long-term Lubrication MINIRAIL with LUBE-S - Maintenace free guideways - lubricant reservoir directly integrated into MINIRAIL carriages.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Recirculating unit type SR Type SR recirculating unit has rollers that are arranged crosswise and is suitable for medium to high loads",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Integrated AMSABS 3L absolute distance measuring system for long axes The measuring carriage AMSABS 3L with absolute measuring reading head runs over",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "Slides with roller cage type NE Enclosed slide table type NE with roller cage: narrow gap against dirt, aluminium body, stainless Type R guides. Swiss engineering, European manufacturing.",
+    "url": "https://www.schneeberger.com/en/us/",
+    "pass": 1
+   },
+   {
+    "quote": "payment — or revenue — opportunity. To learn how",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group Revenue",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SCHNEEBERGER Group",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SCHNEEBERGER Group?",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SCHNEEBERGER Group have?",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Switzerland Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Switzerland Revenue",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At SCHNEEBERGER Switzerland",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of SCHNEEBERGER Switzerland?",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Switzerland generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does SCHNEEBERGER Switzerland have?",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Schneeberger: Revenue, Competitors, Alternatives",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "Revenue and Competitors",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "Estimated Revenue & Valuation",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated annual revenue is currently",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "'s estimated revenue per employee is $",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "J.SCHNEEBERGER Maschinen AG | 株式会社シーケービー",
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "© 2026 株式会社シーケービー.",
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "シュネーベルガー | 取扱企業 | ピーアンドシー株式会社",
+    "url": "https://www.p-andc.com/shag",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "SCHNEEBERGER Linear technology | Japan — ヒューマノイドロボットには、動作精度、ダイナミクス、省スペース性に対して極めて高い要求があります。 SCHNEEBERGERは、精密位置決め、コンパクトな駆動システム、統合型計測技術の革新的なソリューションにより、インテリジェントな動作を実現します。",
+    "url": "https://www.schneeberger.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Linear technology | Japan — Exhibitions Worldwide, SCHNEEBERGER ® serves renowned original equipment manufacturers (OEMs) in various industries, ranging from machine tools to the solar, semiconductor, and electronics industry, medical technology and more.",
+    "url": "https://www.schneeberger.com/en/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "J.SCHNEEBERGER Maschinen AG | 株式会社シーケービー — J. SCHNEEBERGER Maschinen AGは1923年の設立以来、精密研削盤を製造し、複雑形状工具やプロファイルツールおよび様々な研削工程に対応しています。 切削工具の製造および再研削、さまざまな精密部品の製造のための最新のCNC研削盤を開発および製造しています。",
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "pass": 3
+   },
+   {
+    "quote": "シュネーベルガー | 取扱企業 | ピーアンドシー株式会社 — SCHNEEBERGER AG (SUI) 1923年に設立され、世界で初めて転がりによるリニアガイドを考案、製造しています。 シュネーベルガー社のリニアガイドを中心に幅広い商品群を展開しており、長年にわたり、精度、信頼性、経済性の3点で高い実績を上げています。",
+    "url": "https://www.p-andc.com/shag",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Linear technology | Japan — SCHNEEBERGER Japan is a leading manufacturer for linear technology and linear motion systems technology",
+    "url": "https://www.schneeberger.com/en/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Linear technology | Japan — SCHNEEBERGERは、精密位置決め、コンパクトな駆動システム、統合型計測技術の革新的なソリューションにより、インテリジェントな動作を実現します。 設計は完了しているのに、ガイドウェイがまだ届いていませんか？ その問題を解決します。",
+    "url": "https://www.schneeberger.com/ja/jp/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan | SCHNEEBERGERJapan - SCHNEEBERGERJapan | SCHNEEBERGERAbout us - SCHNEEBERGERSchlumberger Japan | Schlumberger Japan — SCHNEEBERGER ® serves original equipment manufacturers operating (OEM) in various industries worldwide - from machine tool, solar technology and semiconductor technology to electrical engineering and medical engineering and others. SCHNEEBERGER Japan is a leading manufacture",
+    "url": "https://www.schneeberger.com/en/company/locations/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan - SCHNEEBERGERJapan | SCHNEEBERGERAbout us - SCHNEEBERGERSchlumberger Japan | Schlumberger Japan — SCHNEEBERGER Japan is a leading manufacturer for linear technology and linear motion systems technology Nippon SCHNEEBERGER KK in Tokyo, Japan, ist eine Tochtergesellschaft der SCHNEEBERGER AG SCHNEEBERGER Japan is a leading manufacturer for linear technology and linear motion systems technolog",
+    "url": "https://www.schneeberger.com/en/jp/about-us/schneeberger-companies/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Japan | SCHNEEBERGER — Nippon SCHNEEBERGER KK in Tokyo, Japan, ist eine Tochtergesellschaft der SCHNEEBERGER AG",
+    "url": "https://www.schneeberger.com/de/unternehmen/standorte/japan/",
+    "pass": 3
+   },
+   {
+    "quote": "Case Study: SCHNEEBERGER digitizes B2B sales with OroCommerce — SCHNEEBERGER, a manufacturer of high-quality linear motion solutions, was challenged with creating a digital commerce strategy for its diverse B2B customer base across industries like semiconductor and medical engineering.",
+    "url": "https://www.casestudies.com/company/orocommerce/case-study/schneeberger-manufacturer-of-high-quality-linear-motion-solutions-digitizes-sales-with-orocommerce",
+    "pass": 3
+   },
+   {
+    "quote": "Industries - SCHNEEBERGER — These complete systems are produced according to customers' specifications, on the basis of our proven engineering expertise. Our semiconductor industry case study illustrates how we have developed a single application to meet many different customer requirements. read more",
+    "url": "https://www.schneeberger.com/en/us/industries/",
+    "pass": 3
+   },
+   {
+    "quote": "BUILDING ON SUCCESS: SCHNEEBERGER SELECTS PAYWAY FOR ITS ... — THE SOLUTION ed to Payway for support in April 2018 for its payment gateway and merchant services. As a result, Payway was able to also provide Schneeberger with key business benefits such as substantial savings through a lower pricing model, as well as Level III processing, which enabled Schnee",
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Mineral Cast Machine Bases – High Damping | SCHNEEBERGER — Discover how mineral casting technology drastically reduced maintenance, minimized machine downtime, and boosted production efficiency by integrating multiple processes into a single machine in optical lens manufacturing.",
+    "url": "https://www.schneeberger.com/en/products/mineral-casting/machine-bases/",
+    "pass": 3
+   },
+   {
+    "quote": "Service - SCHNEEBERGER (en) — Reliable partner for the whole life of the machine. We place a high value on after-sales service. Not just for the occasional repair, but as the basis for a long-term relationship with our customers. Furthermore, we can offer global support for procedural questions on current and future products.",
+    "url": "https://www.schneeberger.swiss/en/service",
+    "pass": 3
+   },
+   {
+    "quote": "Schneeberger – Strategic Position & Company Metrics – 2026 — Discover Schneeberger's estimated revenue, valuation, funding history, employee data, and top competitors.",
+    "url": "https://compworth.com/company/schneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group Revenue, Funding & ValuationSCHNEEBERGER Switzerland Revenue, Funding & ValuationSchneeberger: Revenue, Competitors, Alternatives - GrowjoAnnual Revenue, Growth & Competitor Analysis Report for ...SCHNEEBERGER - Overview, News & Similar companies | ZoomInfo.comSCHNEEBERGER Switzerland – Industry Ranking & Company Valuatio… — Founded in 1923, SCHNEEBERGER has been always at the f",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Switzerland Revenue, Funding & ValuationSchneeberger: Revenue, Competitors, Alternatives - GrowjoAnnual Revenue, Growth & Competitor Analysis Report for ...SCHNEEBERGER - Overview, News & Similar companies | ZoomInfo.comSCHNEEBERGER Switzerland – Industry Ranking & Company Valuatio… — SCHNEEBERGER Switzerland was founded in 1923, making it 103 years old. The company has established it",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Schneeberger: Revenue, Competitors, Alternatives - Growjo — Schneeberger top competitors are MicroSense, Boston Semi Equipment and Memsic and they have annual revenue of $134.4M and 391 employees.",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "Annual Revenue, Growth & Competitor Analysis Report for ...SCHNEEBERGER - Overview, News & Similar companies | ZoomInfo.comSCHNEEBERGER Switzerland – Industry Ranking & Company Valuatio… — Nov 23, 2026 · A competitive analysis shows these companies are in the same general field as Schneeberger, even though they may not compete head-to-head. These are the largest companies by revenue. SCHNEEBERGER'",
+    "url": "https://incfact.com/company/schneeberger-woburn-ma/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "B2B email lists",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "B2B Email Finder",
+    "url": "https://growjo.com/company/Schneeberger",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "The Schneeberger Group - Keller Williams Realty The Schneeberger Group - Keller Williams Realty (@SSchneeberger) - Posts - 📍#1 Richfield home seller 8 years running 🏠We help people achieve their... | X (formerly Twitter)",
+    "url": "https://x.com/SSchneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "Favio Schneeberger (@FavioSchneeberg) / X El oro continúa desarrollando 𝗢𝗻𝗱𝗮 𝟰, y tenemos dos grandes rangos que considero determinantes para su resolución: 🔹 𝗥𝗮𝗻𝗴𝗼 𝗜: 𝗨𝗦𝗗 𝟰.𝟭𝟮𝟬 – 𝟯.𝟰𝟵𝟬 🔹 𝗥𝗮𝗻𝗴𝗼 𝗜𝗜: Show more COMEX:GC1! Chart Image by schneeberger",
+    "url": "https://x.com/FavioSchneeberg",
+    "pass": 3
+   },
+   {
+    "quote": "Gary Schneeberger (@gschneeberger) / Posts / X Gary Schneeberger (@gschneeberger) - Posts - An imperfect man who follows a perfect God -- however imperfectly | X (formerly Twitter)",
+    "url": "https://x.com/gschneeberger",
+    "pass": 3
+   },
+   {
+    "quote": "Coach Schneeberger (@CoachSchnee) / Posts / X Coach Schneeberger (@CoachSchnee) - Posts - Human being. English instructor, head boys/girls cross country coach, & head boys track at Clinton H... | X (formerly Twitter)",
+    "url": "https://x.com/CoachSchnee",
+    "pass": 3
+   },
+   {
+    "quote": "Danny Schneeberger (@Schneeberger1) / X 196 followers · 323 following. Edinburgh, Scotland. Joined Aug 2010. See the latest conversations with @Schneeberger1",
+    "url": "https://x.com/Schneeberger1",
+    "pass": 3
+   },
+   {
+    "quote": "Jan Schneeberger (@schnebka) / Posts / X Jun 21, 2011 · Jan Schneeberger (@schnebka) - Posts - Racing Fan. Mé tweety mohou obsahovat sarkasmus | X (formerly Twitter)",
+    "url": "https://x.com/schnebka",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "SCHNEEBERGER Group - LinkedIn Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment...",
+    "url": "https://www.linkedin.com/company/schneeberger-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group - LinkedIn Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment...",
+    "url": "https://vc.linkedin.com/company/schneeberger-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "SCHNEEBERGER Group | LinkedIn Founded in 1923, SCHNEEBERGER has been always at the forefront of linear technology, providing groundbreaking innovations, outstanding quality, and superior customer support to original equipment...",
+    "url": "https://in.linkedin.com/company/schneeberger-inc.",
+    "pass": 3
+   },
+   {
+    "quote": "Derek Schneeberger - EY-Parthenon | LinkedInSCHNEEBERGER Group | LinkedInSCHNEEBERGER Schweiz | LinkedInSCHNEEBERGER Group | 领英 - 领英 (中国) View Derek Schneeberger’s profile on LinkedIn, a professional community of 1 billion members. シュネーベルガー リニアテクノロジー、リニアガイド、ミネラルキャスト (人工グラナイト) | シュネーベルガー（SCHNEEBERGER®）は、太陽電池や半導体ならびにエレクトロニクス、医療など様々な分野で世界的に活躍するお客様の技術革新を支えています。 Seit der Gründung im Jahr 1923 steht SCH",
+    "url": "https://www.linkedin.com/in/derekschneeberger",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "J. Schneeberger Maschinen AG | Roggwil - FacebookSchneeberger-Oser Funeral Home | Canton OH - FacebookThe Schneeberger Group - Keller Williams Integrity RealtySchneeberger Collective | Harwich MA - FacebookLeia Schneeberger - FacebookSébastien Schneeberger | Drummondville QC - FacebookSchneeberger Lineartechnik | Roggwil - Facebook Oct 21, 2026 · From corrugated knives to carbide inserts – SCHNEEB",
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "pass": 3
+   },
+   {
+    "quote": "Schneeberger-Oser Funeral Home | Canton OH - FacebookThe Schneeberger Group - Keller Williams Integrity RealtySchneeberger Collective | Harwich MA - FacebookLeia Schneeberger - FacebookSébastien Schneeberger | Drummondville QC - FacebookSchneeberger Lineartechnik | Roggwil - Facebook Nov 13, 2026 · At Schneeberger-Oser, we’re huge proponents of preplanning. We see firsthand how much easier it can ",
+    "url": "https://www.facebook.com/schneebergerfuneral/",
+    "pass": 3
+   },
+   {
+    "quote": "The Schneeberger Group - Keller Williams Integrity RealtySchneeberger Collective | Harwich MA - FacebookLeia Schneeberger - FacebookSébastien Schneeberger | Drummondville QC - FacebookSchneeberger Lineartechnik | Roggwil - Facebook Nov 9, 2026 · The Schneeberger Group - Keller Williams Integrity Realty. 437 followers · 5 talking about this · 24 were here. Twin Cities Real Estate Experts! Oct 20, 2",
+    "url": "https://www.facebook.com/SchneebergerGroup/",
+    "pass": 3
+   },
+   {
+    "quote": "Schneeberger Collective | Harwich MA - Facebook Oct 20, 2026 · In this edition of Meet the Team, he shares what he finds most rewarding about architecture, the experiences at Schneeberger Collective that have shaped his growth as a designer, and the memorable travels that continue to inspire his work.",
+    "url": "https://www.facebook.com/SchneebergerCollective/",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.schneeberger.com/en/us/",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.p-andc.com/shag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.smith-nephew.com/en-us/contact-us/companyinfo",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.casestudies.com/company/orocommerce/case-study/schneeberger-manufacturer-of-high-quality-linear-motion-solutions-digitizes-sales-with-orocommerce",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://compworth.com/company/schneeberger",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/schneeberger-group-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://growjo.com/company/Schneeberger",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://x.com/SSchneeberger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/FavioSchneeberg",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/gschneeberger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/CoachSchnee",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/schneeberger-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://vc.linkedin.com/company/schneeberger-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://in.linkedin.com/company/schneeberger-inc.",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/in/derekschneeberger",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerMachine/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/schneebergerfuneral/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerGroup/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/SchneebergerCollective/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/Schneeberger1",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/schnebka",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "SCHNEEBERGER 日本 導入",
+   "results": [
+    "https://www.schneeberger.com/ja/jp/",
+    "https://www.schneeberger.com/en/jp/",
+    "https://www.ckb.co.jp/manufacturer/schneeberger-maschinen-ag/",
+    "https://www.p-andc.com/shag",
+    "https://jp.slb.com/",
+    "https://www.asahi-kohsan.com/products/manufacturers/schneeberger/",
+    "https://www.se.com/jp/ja/work/campaign/customer-stories/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHNEEBERGER 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.se.com/jp/ja/about-us/local/our-office/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.nsk.com/engineering/distributor-search/",
+    "https://www.aon.com/japan/company-overview",
+    "https://www.schneeberger.com/en/",
+    "https://www.syensqo.com/ja/japan/syensqo-japan-ltd",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google"
+   ],
+   "n_hits": 10
+  },
+  {
+   "query": "SCHNEEBERGER Japan",
+   "results": [
+    "https://www.schneeberger.com/en/jp/",
+    "https://www.schneeberger.com/ja/jp/",
+    "https://www.schneeberger.com/en/company/locations/japan/",
+    "https://www.schneeberger.com/en/jp/about-us/schneeberger-companies/japan/",
+    "https://www.schneeberger.com/de/unternehmen/standorte/japan/",
+    "https://www.schneeberger.com/en/jp/company/about-us/",
+    "https://jp.slb.com/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHNEEBERGER manufacturing customer case study",
+   "results": [
+    "https://www.casestudies.com/company/orocommerce/case-study/schneeberger-manufacturer-of-high-quality-linear-motion-solutions-digitizes-sales-with-orocommerce",
+    "https://www.schneeberger.com/en/us/industries/",
+    "https://www.payway.com/wp-content/uploads/Payway_CaseStudy_SCHNEEBERGER.pdf",
+    "https://www.schneeberger.com/en/products/mineral-casting/machine-bases/",
+    "https://www.schneeberger.swiss/en/service",
+    "https://blog.se.com/customer-success-stories/",
+    "https://www.youtube.com/watch?v=VcM9ATkb6gw"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHNEEBERGER white label OR reseller OR partner program",
+   "results": [
+    "https://www.databricks.com/partners/partner-program",
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.se.com/ww/en/partners/alliance-partner-program/",
+    "https://partners.spectrum.com/",
+    "https://www.servicenow.com/partners.html",
+    "https://www.vizrt.com/partner-program/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHNEEBERGER founded funding employees revenue",
+   "results": [
+    "https://compworth.com/company/schneeberger",
+    "https://prospeo.io/c/schneeberger-group-revenue",
+    "https://prospeo.io/c/schneeberger-switzerland-revenue",
+    "https://growjo.com/company/Schneeberger",
+    "https://incfact.com/company/schneeberger-woburn-ma/",
+    "https://www.zoominfo.com/c/schneeberger-holding-ag/34062616",
+    "https://compworth.com/company/schneeberger-switzerland"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com SCHNEEBERGER",
+   "results": [
+    "https://note.com/",
+    "https://note.com/seigo77",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/motoo_smabro/n/n96c06f8de44f",
+    "https://note.com/oboyu/n/n544826c60a0e",
+    "https://note.com/merumeru99/n/n6f453c31615b",
+    "https://note.com/hayakawagomi/n/n682bacc31330"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com SCHNEEBERGER",
+   "results": [
+    "https://x.com/SSchneeberger",
+    "https://x.com/FavioSchneeberg",
+    "https://x.com/gschneeberger",
+    "https://x.com/CoachSchnee",
+    "https://x.com/FavioSchneeberg/status/2127495673067307481",
+    "https://x.com/FavioSchneeberg/status/2128486462957965421",
+    "https://x.com/LabSchneeberger/status/2104551634143449499"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:linkedin.com SCHNEEBERGER",
+   "results": [
+    "https://www.linkedin.com/company/schneeberger-inc.",
+    "https://vc.linkedin.com/company/schneeberger-inc.",
+    "https://in.linkedin.com/company/schneeberger-inc.",
+    "https://www.linkedin.com/in/derekschneeberger",
+    "https://jp.linkedin.com/company/schneeberger-inc.",
+    "https://ch.linkedin.com/company/schneeberger-switzerland",
+    "https://cn.linkedin.com/company/schneeberger-inc."
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com SCHNEEBERGER",
+   "results": [
+    "https://www.facebook.com/SchneebergerMachine/",
+    "https://www.facebook.com/schneebergerfuneral/",
+    "https://www.facebook.com/SchneebergerGroup/",
+    "https://www.facebook.com/SchneebergerCollective/",
+    "https://www.facebook.com/leia.schneeberger/",
+    "https://www.facebook.com/Schneeberger.coalition/",
+    "https://www.facebook.com/SchneebergerLinearTechnology/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHNEEBERGER note 社長",
+   "results": [
+    "https://ja.wikipedia.org/wiki/加藤貞顕",
+    "https://www.schneeberger.com/en/company/management/",
+    "https://www.schneeberger.com/en/jp/company/management/",
+    "https://www.cbinsights.com/company/schneeberger-group/people",
+    "https://the-shashi.com/tse/5243/executives/",
+    "https://the-shashi.com/tse/5243/ceo/",
+    "https://note.jp/n/neb4da3c9a8b5"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "SCHNEEBERGER X 投稿",
+   "results": [
+    "https://x.com/Schneeberger1",
+    "https://www.instagram.com/xschneeberger/",
+    "https://x.com/schnebka",
+    "https://www.schneeberger.com/en/",
+    "https://www.schneeberger.swiss/",
+    "https://belongg.net/speakers/x-christoph-schneeberger/",
+    "https://www.schneeberger.com/ja/"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式1頁／PDF・画像0件／外部30頁・検索12回）"
+ }
+}

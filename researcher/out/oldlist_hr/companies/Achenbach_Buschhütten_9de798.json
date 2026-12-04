@@ -1,0 +1,736 @@
+{
+ "name": "Achenbach Buschhütten",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AI送信済み",
+ "researched_at": "2026-12-04T14:24:15.155748+00:00",
+ "official_url": "https://www.achenbach.de/en/",
+ "identified_by": "given",
+ "profile": {},
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "Achenbach is the specialist for rolling and foil slitting technology to produce aluminium flat rolled products at the highest quality level. With our knowledge, we help our customers to realize their future ideas, develop new products, and to be successful in their markets.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Our wide range of products comprises whole production plants, machinery lines, single machines, or selected technology components. Our strategic approach is to offer 'everything from a single source'. The combination of product and process know-how, the perfect interaction and optimum design of all components form the key to this extensive approach.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Long-term relationships are the basis for a trusting cooperation. Throughout the whole lifetime of each machine, we are a reliable partner assisting our customers in a continuous process and offering a wide range of services at any point of time.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Together we create resource-efficient and sustainable products",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "For products that serve a wider purpose and machines that can make this possible.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A SUCCESSFUL APPRENTICESHIP NIGHT!",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Many thanks to everyone who visited us and, of course, to those who represented Achenbach as an employer that evening.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "WHEN PRECISION MEETS INNOVATION – AND A VILLAIN MAKES AN APPEARANCE IN THE PHOTO",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Precision gearboxes, innovation – and a touch of 007. 😄",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "Welcome to the world of networked production.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "Process Manufacturing",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "A leading global quick-service restaurant chain relies on SOTEC's Webcockpit Live Reporting. The cross-platform dashboard provides operational metrics such as service times, guest volumes, and revenue in real time.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "As one of the first Google Cloud Partners, we offer comprehensive expertise in the areas of Application Development and IoT, and since 2025, as a Premier Partner, we also provide certified expertise in delivering Artificial Intelligence and Data Analytics Services.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "In order to ensure customer satisfaction even after a machine has been delivered, Achenbach needs to improve the insight into the operation of their products.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTEC helped Achenbach set up OPTILINK – a cloud platform that continuously collects live data from the production line. It delivers insights into process efficiency and detects potential interruptions.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "OPTILINK now allows Achenbach to remotely monitor and maintain their delivered machines – eventually providing their customers with a knowledge base for process optimization and helping them to reach their product goals.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "“With the technology behind the SOTEC platform, we can connect not only our own machines but the entire supply chain — a game-changing opportunity for us as a machinery manufacturer, and for our customers and their customers: efficient and sustainable production, reduced waste, and real-time feedback for better end products.”",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "Find us on Social Media:",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "Skip to primary navigation",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Product portfolio management",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Modular product architecture",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Product Configuration",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Modularization has an impact that extends far beyond the product structure itself. The example of Achenbach Buschhütten illustrates how a modular product structure gives rise to a modular system that transforms design, procurement, and manufacturing. Today, more than 90% of filter systems are built using the modular system—with significantly less design effort and shorter procurement times.",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Faster design, faster procurement, lower production costs—the impact of Achenbach’s modular system",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "featured impressive figures and genuine insights into the transformation of processes for highly customized products. Here, Ralf Neuser not only explains how Achenbach made the leap to a modular system a few years ago with the support of",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": ", but also how the transformation from ETO to CTO has progressed since then. “We were able to see the first results just a few months after the project began,” he reports.",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "The improvements are quite impressive:",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "⏱️ This reduces design hours per project by 60%",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "💸 Order-neutral manufacturing and batch-size procurement are now possible, resulting in significant savings in material and manufacturing costs",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "📅 Procurement lead times are up to 12 weeks shorter",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "We process your information to handle your enquiry. Further information can be found in our",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "EPPENDORF: Develop Products Faster",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "DEUTZ: Developing a Product Portfolio for a New Engine Line Based on Data",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "We support industrial companies in covering a market-driven product range with an efficient modular system—confidently and predictably thanks to data-driven methods and powerful software.",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Vernetzung industrieller Prozesse konsequent voran.",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Konzentration. Hier können vertrauliche Gespräche",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Besprechungsräume konzipiert. Diese bieten",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Besonders vielseitig präsentieren sich diese neuen",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Plattformen für diverse Besprechungsszenarien.",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "bestehend aus optisch ansprechenden Pflanzen die",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "lag auf der akustischen Optimierung: Preform-",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Praktische Details wie Tray-Schubladen und",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "zusätzlich. In den Besprechungsräumen sorgt",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Einzelarbeit über flexible Projektarbeit bis hin",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "flexiblen, kreativen Besprechungsräumen. Besonders",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "Our wide range of products comprises whole production plants, machinery lines, single machines, or selected technology components. Our strategic approach is to offer 'everything from a single source'. The combination of product and process know-how, the perfect interaction and optimum design of all components form the key to this extensive approach.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "産業用AI Weidmüller Industrial AI",
+    "url": "https://www.weidmuller.co.jp/ja/company/markets_industries/consumer_goods_and_packaging/wafer_thin_foils___aschenbach_buschhuetten_germany.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Discrete Manufacturing",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "Process Manufacturing",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "SOTEC helped Achenbach set up OPTILINK – a cloud platform that continuously collects live data from the production line. It delivers insights into process efficiency and detects potential interruptions.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "“With the technology behind the SOTEC platform, we can connect not only our own machines but the entire supply chain — a game-changing opportunity for us as a machinery manufacturer, and for our customers and their customers: efficient and sustainable production, reduced waste, and real-time feedback for better end products.”",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "Modularization in Mechanical Engineering: Achenbach Case Study",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Modularization has an impact that extends far beyond the product structure itself. The example of Achenbach Buschhütten illustrates how a modular product structure gives rise to a modular system that transforms design, procurement, and manufacturing. Today, more than 90% of filter systems are built using the modular system—with significantly less design effort and shorter procurement times.",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "💸 Order-neutral manufacturing and batch-size procurement are now possible, resulting in significant savings in material and manufacturing costs",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "We support industrial companies in covering a market-driven product range with an efficient modular system—confidently and predictably thanks to data-driven methods and powerful software.",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "Für spontane und geplante Team-Meetings",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": "We are delighted to announce the expansion of our successful partnership with SRF Altech Ltd., Jetapur, India, a wholly owned subsidiary of @SRF Limited.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   },
+   {
+    "quote": "A leading global quick-service restaurant chain relies on SOTEC's Webcockpit Live Reporting. The cross-platform dashboard provides operational metrics such as service times, guest volumes, and revenue in real time.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Contact us directly. Our team is available for you.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 1
+   }
+  ],
+  "日本の担い手": [
+   {
+    "quote": "東京都品川区東品川2-2-8",
+    "url": "https://www.weidmuller.co.jp/ja/company/markets_industries/consumer_goods_and_packaging/wafer_thin_foils___aschenbach_buschhuetten_germany.jsp",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Achenbach Buschhütten GmbH & Co. KG – ACHENBACH — Achenbach is the specialist for rolling and foil slitting technology to produce aluminium flat rolled products at the highest quality level. With our knowledge, we help our customers to realize their future ideas, develop new products, and to be successful in their markets.",
+    "url": "https://www.achenbach.de/en/",
+    "pass": 3
+   },
+   {
+    "quote": "ウエハ薄片 – ドイツ –Achenbach Buschhütten社 — 6 mmシリーズの端末形式で、TERMOPTOソリッドステートリレーは、世界市場をリードするAchenbach Buschhütten社のホイル圧延工程の技術的制御の精密な調整をサポートしています。",
+    "url": "https://www.weidmuller.co.jp/ja/company/markets_industries/consumer_goods_and_packaging/wafer_thin_foils___aschenbach_buschhuetten_germany.jsp",
+    "pass": 3
+   },
+   {
+    "quote": "Achenbach Buschhütten GmbH & Co. KG – Home — Achenbach ist der Spezialist für Walz- und Folienschneidtechnik zur Herstellung von Aluminium-Flachwalzprodukten auf höchstem Qualitätsniveau. Mit unserem Wissen ermöglichen wir unseren Kunden, ihre Zukunftsideen zu verwirklichen, neue Produkte zu entwickeln und in ihren Märkten erfolgreich zu sein.",
+    "url": "https://www.achenbach.de/de/",
+    "pass": 3
+   },
+   {
+    "quote": "Achenbach Buschhütten GmbH & Co. KG - LinkedIn 日本 — Today, Achenbach is a global provider of non-ferrous metal rolling mills with rolling oil and automation systems as well as foil sliltting machines for winding, separating and slitting thinnest...",
+    "url": "https://jp.linkedin.com/company/achenbach-buschhuetten",
+    "pass": 3
+   },
+   {
+    "quote": "Achenbach Buschhütten – Wikipedia — Seit der Gründung des Unternehmens 1452 durch die Gebrüder Busch und dem danach benannten Namen des umgebenden Dorfes Buschhütten liegt der Hauptfirmensitz in Buschhütten. Neben diesem Standort wird Achenbach mit über 14 Vertretern weltweit vertreten. Bis heute erfolgt die Hauptfertigung der Anlagen im Hauptfirmensitz. Tochtergesellschaften",
+    "url": "https://de.wikipedia.org/wiki/Achenbach_Buschhütten",
+    "pass": 3
+   },
+   {
+    "quote": "About Us – Achenbach Buschhütten GmbH & Co. KG — Today, Achenbach is a global provider of non-ferrous metal rolling mills with rolling oil and automation systems as well as foil slitting machines for winding, separating, and slitting thinnest metal foils and converting material.",
+    "url": "https://www.achenbach.de/en/company/about-us/",
+    "pass": 3
+   },
+   {
+    "quote": "ACHENBACH ROLLING TECHNOLOGY — As the wholly owned US subsidiary of Achenbach Buschhütten GmbH, we combine more than 130 years of mechanical engineering experience with local expertise, responsive service and a strong commitment to our customers’ success.",
+    "url": "https://www.achenbach-america.com/en/",
+    "pass": 3
+   },
+   {
+    "quote": "Achenbach – Digital Aluminium Milling - SOTEC — Achenbach Buschhütten, a leading manufacturer of aluminium rolling mill technology, set out to deliver more value beyond machine delivery.",
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "pass": 3
+   },
+   {
+    "quote": "Modularization in Mechanical Engineering: Achenbach Case Study — Mar 5, 2026 · The example of Achenbach Buschhütten illustrates how a modular product structure gives rise to a modular system that transforms design, procurement, and manufacturing.",
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "pass": 3
+   },
+   {
+    "quote": "ACHENBACH BUSCHHÜTTEN — Mit der umfangreichen Neugestaltung der Arbeitsbereiche hat Achenbach eine einheitliche, zukunftsfähige Arbeitswelt geschaffen. Unterschiedlichste Szenarien, von ruhiger Einzelarbeit über flexible Projektarbeit bis hin zu kreativen Team-Meetings, sind jetzt nahtlos abgebildet.",
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "pass": 3
+   },
+   {
+    "quote": "Smart Plants – Achenbach Buschhütten GmbH & Co. KG — Achenbach's unique integrative technology approach to engineering and manufacturing allows us to design a production process that is perfectly tailored to your needs, from rolling to slitting to further processing, ensuring maximum customer satisfaction.",
+    "url": "https://www.achenbach.de/en/future-concepts/smart-plans/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Achenbach Buschhütten GmbH & Co. KG | Kreuztal - FacebookAchenbach... - Achenbach Buschhütten GmbH & Co. KG - FacebookAchenbach... - Achenbach Buschhütten GmbH & Co. KG - FacebookAchenbach... - Achenbach Buschhütten GmbH & Co. KG - FacebookAchenbach... - Achenbach Buschhütten GmbH & Co. KG - FacebookEIN FUNDAMENT, DAS... - Achenbach Buschhütten GmbH & Co. KG ...Achenbach Buschhütten GmbH & Co. KG ",
+    "url": "https://www.facebook.com/achenbach.de/",
+    "pass": 3
+   },
+   {
+    "quote": "Achenbach... - Achenbach Buschhütten GmbH & Co. KG - Facebook Jun 6, 2025 · Achenbach gestartet – wir freuen uns riesig, Euch im Team begrüßen zu dürfen! 🙌🎉 Der heutige Tag war gefüllt mit vielen neuen Eindrücken, einem gemeinsamen Mittagessen und einer herzlichen Begrüßung durch die Geschäftsführung – inklusive Vorstellungsrunde 😊. Wir wünschen Euch einen erfolgreichen Start ins",
+    "url": "https://www.facebook.com/100057055886795/photos/1217258376852680/",
+    "pass": 3
+   },
+   {
+    "quote": "Achenbach... - Achenbach Buschhütten GmbH & Co. KG - Facebook Jun 30, 2025 · Achenbach Buschhütten GmbH & Co. KG Aug 14 💡 HIGHTECH MIT GESCHICHTE – UND ZUKUNFT Kürzlich waren wir zu Besuch bei Martinrea Honsel in Meschede: Dort steht das älteste noch laufende Walzwerk aus dem Hause Achenbach: Baujahr 1919! 💪 Gleich drei Achenbach-Maschinen sind dort im Einsatz: ein Blechwalzwerk aus dem Jahr 1919 ",
+    "url": "https://www.facebook.com/100057055886795/photos/1235536058358245/",
+    "pass": 3
+   },
+   {
+    "quote": "Achenbach... - Achenbach Buschhütten GmbH & Co. KG - Facebook Dec 19, 2025 · Recent Posts Achenbach Buschhütten GmbH & Co. KG Feb 18, 2026 · Du fragst Dich, was man in der Ausbildung zum Zerspanungsmechaniker macht? 🤔 Unser Azubi Lukas nimmt Dich mit in die Lehrwerkstatt und zeigt Dir, wie echte Präzisionsarbeit mit Metall aussieht! 🔩⚙️ Neugierig geworden? Alle Infos zu Ausbildung und",
+    "url": "https://www.facebook.com/photo/?fbid=1373976717847511",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "Mario Penzkofer – Personalleiter bei Achenbach Buschhütten ...Mitarbeitende von Achenbach Buschhütten GmbH & Co. KG | XINGAchenbach Buschhütten – WikipediaAchenbach Buschhütten GmbH & Co. KG | LinkedInMichael V. – Achenbach Buschhütten GmbH & Co. KG | LinkedIn Personalleiter bei Achenbach Buschhütten GmbH & Co. KG · Berufserfahrung: Achenbach Buschhütten GmbH & Co. KG · Ausbildung: Universität Sie",
+    "url": "https://de.linkedin.com/in/mario-penzkofer-718b28204",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://www.achenbach.de/en/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.achenbach.de/fileadmin/_processed_/7/1/csm_Future_Concepts_3606797011.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.achenbach.de/fileadmin/_processed_/9/1/csm_Alufoil_fadf87c2f0.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.achenbach.de/fileadmin/_processed_/5/a/csm_Nespresso_Capseln_f5fe222cdd.jpg",
+    "status": "ok",
+    "method": "ocr"
+   },
+   {
+    "url": "https://www.achenbach.de/fileadmin/_processed_/0/a/csm_Alufolie_Sandwich_a850a226af.jpg",
+    "status": "ok",
+    "method": "ocr"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.weidmuller.co.jp/ja/company/markets_industries/consumer_goods_and_packaging/wafer_thin_foils___aschenbach_buschhuetten_germany.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.machinetools.com/ja/brands/achenbach",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E7%A7%A6%E8%8B%B1%E4%B9%8B",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.dell.com/ja-jp/blog/837894/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://de.wikipedia.org/wiki/Achenbach_Buschh%C3%BCtten",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.weidmuller.co.jp/ja/company/markets_industries/consumer_goods_and_packaging/wafer_thin_foils___aschenbach_buschhuetten_germany.jsp",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Reseller",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partners.adobe.com/s/directory/channel?lang=en",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.facebook.com/achenbach.de/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100057055886795/photos/1217258376852680/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100057055886795/photos/1235536058358245/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/photo/?fbid=1373976717847511",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://de.linkedin.com/in/mario-penzkofer-718b28204",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Achenbach Buschhütten 日本 導入",
+   "results": [
+    "https://www.achenbach.de/en/",
+    "https://www.weidmuller.co.jp/ja/company/markets_industries/consumer_goods_and_packaging/wafer_thin_foils___aschenbach_buschhuetten_germany.jsp",
+    "https://www.achenbach.de/de/",
+    "https://www.machinetools.com/ja/brands/achenbach",
+    "https://jp.linkedin.com/company/achenbach-buschhuetten",
+    "https://www.campus-buschhuetten.de/",
+    "https://www.achenbach-america.com/en/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Achenbach Buschhütten 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/秦英之",
+    "https://www.redhat.com/ja/explore/information/corporate-profile",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://www.shinetsu.co.jp/jp/company/network/worldwide/",
+    "https://www.guchen.com/",
+    "https://www.smith-nephew.com/contact-us/companyinfo",
+    "https://www.bucherindustries.com/en"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Achenbach Buschhütten Japan",
+   "results": [
+    "https://de.wikipedia.org/wiki/Achenbach_Buschhütten",
+    "https://www.achenbach.de/en/",
+    "https://www.achenbach.de/en/company/about-us/",
+    "https://www.weidmuller.co.jp/ja/company/markets_industries/consumer_goods_and_packaging/wafer_thin_foils___aschenbach_buschhuetten_germany.jsp",
+    "https://www.achenbach-america.com/en/",
+    "https://www.achenbach.cn/en/company/",
+    "https://wikitia.com/wiki/Achenbach_Buschhütten"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Achenbach Buschhütten manufacturing customer case study",
+   "results": [
+    "https://www.sotec.eu/en/case-study/achenbach-digital-aluminium-milling/",
+    "https://odego.de/en/achenbach-from-eto-to-a-modular-system/",
+    "https://www.achenbach.de/en/",
+    "https://hees.de/fileadmin/img/referenzen-17/Sport_Auto_Plus/Case_Study_Achenbach_Buschuetten.pdf",
+    "https://www.achenbach.de/en/future-concepts/smart-plans/",
+    "https://www.ams-erp.com/en/portfolio/achenbach-buschhuetten-gmbh-co-kg-2/",
+    "https://www.researchgate.net/publication/303316787_The_Virtual_Rolling_Mill_-_Enhancing_Product_Development_and_Commissioning"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Achenbach Buschhütten white label OR reseller OR partner program",
+   "results": [
+    "https://en.wikipedia.org/wiki/Reseller",
+    "https://partner.vw.com/",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://partner.vw.com/partner",
+    "https://www.samsung.com/us/business/partners/",
+    "https://www.reseller.co.nz/",
+    "https://www.channelnewsasia.com/singapore/pokemon-card-reseller-cheat-450000-6601396"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Achenbach Buschhütten founded funding employees revenue",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:note.com Achenbach Buschhütten",
+   "results": [
+    "https://note.com/fab_kanano",
+    "https://note.com/minam_oto/n/n8876bd50f256",
+    "https://note.com/netaros3/n/n3e34820f01d6",
+    "https://note.com/ikedanob",
+    "https://note.com/nanaond/n/n4d347a8e7a86",
+    "https://note.com/beatangel/n/nbb5d33bc4341",
+    "https://note.com/suzukan01/n/n03dd42e7794c"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Achenbach Buschhütten",
+   "results": [
+    "https://x.com/AchenbachAlex11",
+    "https://x.com/erinaachenbach",
+    "https://x.com/Steph_Achenbach",
+    "https://x.com/",
+    "https://x.com/hashtag/shraddha",
+    "https://x.com/Bqjonny/status/2119455084526596270"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 6
+  },
+  {
+   "query": "site:linkedin.com Achenbach Buschhütten",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:facebook.com Achenbach Buschhütten",
+   "results": [
+    "https://www.facebook.com/achenbach.de/",
+    "https://www.facebook.com/100057055886795/photos/1217258376852680/",
+    "https://www.facebook.com/100057055886795/photos/1235536058358245/",
+    "https://www.facebook.com/photo/?fbid=1373976717847511",
+    "https://www.facebook.com/photo/?fbid=1373976674514182",
+    "https://www.facebook.com/achenbach.de/posts/ein-fundament-das-achenbach-trägt25-40-oder-sogar-50-jahre-betriebszugehörigkeit/1605980037980510/",
+    "https://www.facebook.com/achenbach.de/posts/willkommen-im-achenbach-team-in-diesem-jahr-dürfen-wir-acht-neue-nachwuchskräfte/1586961876548993/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Achenbach Buschhütten note 社長",
+   "results": [
+    "https://de.wikipedia.org/wiki/Achenbach_Buschhütten",
+    "https://www.achenbach.de/en/",
+    "https://www.achenbach.de/de/",
+    "https://de.linkedin.com/in/mario-penzkofer-718b28204",
+    "https://www.xing.com/pages/achenbachbuschhuttengmbh-co-kg/employees",
+    "https://www.linkedin.com/company/achenbach-buschhuetten",
+    "https://de.linkedin.com/in/michael-v-751261263"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Achenbach Buschhütten X 投稿",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "株主": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "従業員数": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "売上高": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "所在地": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式5頁／PDF・画像0件／外部20頁・検索12回）"
+ }
+}

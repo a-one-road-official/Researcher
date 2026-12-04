@@ -1,0 +1,737 @@
+{
+ "name": "Tschudin AG",
+ "aliases": [],
+ "context": "旧営業リスト｜Machine Tools / Production Equipment｜AI送信済み",
+ "researched_at": "2026-12-04T14:43:41.440701+00:00",
+ "official_url": "https://tschudin.com/",
+ "identified_by": "given",
+ "profile": {
+  "売上高": [
+   {
+    "label": "Revenue per employee",
+    "value": "$86,000",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ],
+  "株主": [
+   {
+    "label": "Total funding",
+    "value": "No funding",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ],
+  "所在地": [
+   {
+    "label": "Headquarters",
+    "value": "Neckarsulmstrasse, 41, Grenchen, Solothurn 2540, CH",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ],
+  "創業年度": [
+   {
+    "label": "Founded",
+    "value": "Founded：1947",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ]
+ },
+ "evidence": {
+  "採用・広告の製品": [
+   {
+    "quote": "/home/clients/37a48954ad070290833a9d178c16f5a3/sites/tschudin.com/wp-content/plugins/qt-places/inc/frontend/_shortcodes.php",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": ": Attempt to read property \"ID\" on null in",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "AV. CARLOS SALINAS DE GORTÁRI, PRIVADA ARTEMIO ELIZONDO, BODEGA NO. 1020-B, COL. BOSQUES DE AGUA APODACA, N.L. CP 66603 (Mexico)",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "Je veux vous informer d'un problème technique.",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "Tschudin Ag Company Profile — SWOT, Financials & Market Coverage | Market Research Intellect",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin Ag is profiled as a key player in 2+ market research reports spanning Construction and Manufacturing. Explore the reports below to see how Tschudin Ag is positioned against competitors.",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehensive Intelligence on Tschudin Ag",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "The Tschudin Ag Company Profile serves as a valuable resource for business development professionals, competitive intelligence analysts, and strategic decision-makers seeking deep, data-backed insights.",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "The Tschudin Ag Company Profile is designed for professionals across multiple disciplines.",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Comprehend Tschudin Ag's strategic endeavors and pinpoint expansion avenues",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Request Company Profile for Tschudin Ag",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "* You agree that your data will be used for processing your request. Further information and revocation instructions can be found in our privacy policy.",
+    "url": "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Change privacy settings",
+    "url": "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Privacy settings history",
+    "url": "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "pass": 3
+   },
+   {
+    "quote": "View contact profiles from",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Programming languages",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Tasti Products Limited",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "TSCHUDIN has approximately",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Get Targeted Leads for free",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ],
+  "製造業の実績": [
+   {
+    "quote": "ETA 404-A, COL. INDUSTRIAL DELTA LEON, GUANAJUATO, C.P. 37545 (Mexico)",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "Unit 80, Hotchkiss Way<br>Binley Industrial Estate<br>Coventry, CV3 2RL<br> (Great Britain)",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "Ma'ale Hamigdal 16 St.<br>Or-Yehuda<br>Industrial Zone<br> (Israel)",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "Tschudin Ag is profiled as a key player in 2+ market research reports spanning Construction and Manufacturing. Explore the reports below to see how Tschudin Ag is positioned against competitors.",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Construction and Manufacturing · Updated Oct 2026",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Construction and Manufacturing · Updated Sep 2026",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin AG – ERP Case Study | ams.erp",
+    "url": "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Machinery Manufacturing",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Automotive, Grinding, Tooling, Aerospace, Hydraulics, Bearing, Centerless Grinding Machines, Fuel Injection, Medtech, Drivetrain, Schleifen, Through Feed Grinding, Plunge Grinding, Spitzenlose Rundschleifmaschinen, Aussenrund-Schleifmachinen",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ],
+  "規模・親会社": [
+   {
+    "quote": ": Undefined array key 1 in",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": ": Undefined array key 0 in",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": ": Trying to access array offset on false in",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "AV. 5 DE FEBRERO 1325 BODEGA 3-H QUERETARO PARK IV COL. CARRILLO QUERETARO, QUERETARO C.P. 76138 (Mexico)",
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "pass": 1
+   },
+   {
+    "quote": "ビジネスモデル、歴史、使命、製品とサービス、所在地、子会社、市場での位置付け",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "TSCHUDIN Revenue, Funding & Valuation",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "View Financials And Employees At TSCHUDIN",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "industry and current estimated revenues",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Management Level",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "Employees by Department",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "What are the revenues of TSCHUDIN?",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "TSCHUDIN generates an estimated annual revenue of",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This revenue figure reflects the company's market position and business performance in its industry.",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": ". This valuation is calculated based on industry-standard revenue multiples and reflects the company's growth potential and market positioning.",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "How many employees does TSCHUDIN have?",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   },
+   {
+    "quote": "employees. The company continues to grow its workforce to support its business operations and expansion.",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ],
+  "検索結果の抜粋": [
+   {
+    "quote": "Home - TSCHUDIN AG — TSCHUDIN AUTOMATION delivers your turnkey solution — intelligent, scalable automation that is reliable, easy-to-operate and flexible, tailored specifically to grinding processes. Automation designed, built, and fully integrated by TSCHUDIN ensures streamlined material flow, enhanced safety, and maximum productivity, whether for small-batch or high-volume production, all while ",
+    "url": "https://tschudin.com/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "JAPAN - TSCHUDIN AG — © 2026, TSCHUDIN AG. Made with passion by e-novision. All rights reserved.",
+    "url": "https://tschudin.com/place/japan/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "Home - TSCHUDIN AG — Automation designed, built, and fully integrated by TSCHUDIN ensures streamlined material flow, enhanced safety, and maximum productivity, whether for small-batch or high-volume production, all while maintaining a compact footprint.",
+    "url": "https://tschudin.com/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin Ag Company Profile — SWOT, Financials & Market ... — Tschudin Ag company profile: SWOT analysis, financial performance, competitive benchmarking, key executives, and coverage in 2 market research reports across Construction and Manufacturing. Updated October 2026.",
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "pass": 3
+   },
+   {
+    "quote": "TSCHUDIN AG | LinkedIn — TSCHUDIN AG | LinkedInのフォロワー数1,624人。We are a Swiss high-tech company, specialised in designing and manufacturing of CNC centerless grinding machines. | Wir sind ein internationaler Hersteller von Hightech-Hochleistungsmaschinen in Grenchen, Schweiz, und ein Spezialist und Hersteller von CNC gesteuerten Spitzenschleifmaschinen. Firma Tschudin ist in der Maschinenindustrie s",
+    "url": "https://jp.linkedin.com/company/tschudin-ag-swiss",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin AG – ERP Case Study | ams.erp — See how Tschudin AG, a mechanical engineering company, optimized its order management with ams.erp. Read the full ERP case study now.",
+    "url": "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Home - TSCHUDIN AG — Tschudin has been specializing in centerless grinding for more than 70 years with the development and manufacturing of centerless grinding machines for the production of high-precision mechanical components.",
+    "url": "https://tschudin.com/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "Home - TSCHUDIN AG — Automation designed, built, and fully integrated by TSCHUDIN ensures streamlined material flow, enhanced safety, and maximum productivity, whether for small-batch or high-volume production, all while maintaining a compact footprint.",
+    "url": "https://tschudin.com/",
+    "pass": 3
+   },
+   {
+    "quote": "Willkommen | Schreinerei Basel | Tschudin AG — Tschudin AG ist ihre Möbel- und Bauschreinerei in Basel. Holz ist unsere Leidenschaft. Für Sie schaffen wir individuelle, hochwertige Lösungen aus Holz.",
+    "url": "https://tschudinag.ch/",
+    "pass": 3
+   },
+   {
+    "quote": "About us - TSCHUDIN AG — TSCHUDIN AG Two years before the company was founded, in 1945, Hans Rudolf Tschudin worked for the company Schäublin SA in Bévilard (Switzerland) as a technical draughtsman in the Design Department.",
+    "url": "https://tschudin.com/unternehmen/uber-uns/?lang=en",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin - Crunchbase Company Profile & FundingTschudin AG: Contact Details and Business Profile - RocketReachHome - TSCHUDIN AG — Tschudin is a manufacturer and developer of grinding machines for the industrial sector. Tschudin AG is an Industrial Machinery & Equipment, and Manufacturing company located in Hinterbrühl, Lower Austria with $966000 in revenue and 5 employees. Find top employees, con",
+    "url": "https://www.crunchbase.com/organization/tschudin",
+    "pass": 3
+   }
+  ],
+  "連絡先": [
+   {
+    "quote": "Please select the email recipient*",
+    "url": "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "pass": 3
+   },
+   {
+    "quote": "Build leads list with verified emails & mobiles",
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "pass": 3
+   }
+  ],
+  "SNS・note（LinkedIn・検索結果の抜粋）": [
+   {
+    "quote": "TSCHUDIN AG - LinkedIn TSCHUDIN AG is an international hightech grinding machine manufacturer based in Grenchen, Switzerland, and a specialist designer and manufacturer of CNC centerless grinding machines for various ...",
+    "url": "https://www.linkedin.com/company/tschudin-ag-swiss",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin AG - LinkedIn Tschudin AG | 550 followers on LinkedIn. Design und Funktion. Für Mensch und Raum. | Die Entwicklung unserer Firma hat mit dem Werkstoff Holz gemein: Wir sind langsam und stetig gewachsen. Und ...",
+    "url": "https://www.linkedin.com/company/tschudin-schreinerei",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin AG – Think Tschudin, Think Centerless | LinkedIn Think Tschudin, Think Centerless · Tschudin AG is an international hightech grinding machine manufacturer based in Grenchen, Switzerland, and a specialist designer and manufacturer of CNC centerless grinding machines. Tschudin has been a well-recognized Swiss brand name in the industry for more than 65 years. In a challenging environment, T",
+    "url": "https://ch.linkedin.com/in/tschudin-ag-64316714b",
+    "pass": 3
+   },
+   {
+    "quote": "Marc Tschudin – CEO at TSCHUDIN AG | LinkedInCENTERLESS GRINDING USA Tschudin AG is successfully ...Joachim Manz – Internationaler Vertriebsleiter bei Tschudin ...Tschudin + Heid AG - LinkedIn CEO at TSCHUDIN AG · Berufserfahrung: TSCHUDIN AG · Ausbildung: CEMS - The Global Alliance in Management Education · Standort: Grenchen · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Marc Tschud",
+    "url": "https://ch.linkedin.com/in/marc-tschudin-0782bb85",
+    "pass": 3
+   },
+   {
+    "quote": "Marc Tschudin – CEO at TSCHUDIN AG | LinkedInÜber uns | Schreinerei Basel | Tschudin AGMarco Tschudin – CEO / Mitglied Geschäftsleitung bei Tschudin ...Team - Peter Tschudin AG CEO at TSCHUDIN AG · Berufserfahrung: TSCHUDIN AG · Ausbildung: CEMS - The Global Alliance in Management Education · Standort: Grenchen · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Marc Tschudin auf LinkedIn,",
+    "url": "https://ch.linkedin.com/in/marc-tschudin-0782bb85",
+    "pass": 3
+   }
+  ],
+  "SNS・note（Facebook・検索結果の抜粋）": [
+   {
+    "quote": "Tschudin AG - Facebook Apr 3, 2024 · Tschudin AG. 137 likes. For more than 75 years expert with the development and manufacturing of centerless grinding machines for the production of high-precision mechanical components.",
+    "url": "https://www.facebook.com/TschudinCenterless/",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin AG | Münchenstein - FacebookTschudin AG Waldenburg - FacebookTschudin + Heid AG | Waldenburg - FacebookTSCHUDIN AG - FacebookPeter Tschudin Metallbau AG | Sissach - FacebookTschudin Haustechnik AG | Zürich - Facebook Oct 21, 2026 · Tschudin AG, Münchenstein. 658 followers · 2 talking about this · 64 were here. Führende Schreinerei in der Nordwestschweiz für Möbel, Innenausbau und Laborein",
+    "url": "https://www.facebook.com/tschudinag/",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin AG Waldenburg - FacebookTschudin + Heid AG | Waldenburg - FacebookTSCHUDIN AG - FacebookPeter Tschudin Metallbau AG | Sissach - FacebookTschudin Haustechnik AG | Zürich - Facebook Jun 5, 2026 · Tschudin AG Waldenburg is feeling excited. Elias Buchschacher und Matthias Spriessler haben heute und morgen die Möglichkeit, sich an den Schweizermeisterschaften der Gebäudetechnik in Schaffhausen",
+    "url": "https://www.facebook.com/tschudinagwaldenburg/",
+    "pass": 3
+   },
+   {
+    "quote": "Tschudin + Heid AG | Waldenburg - Facebook Oct 21, 2024 · Tschudin + Heid AG, Waldenburg. 34 likes · 6 were here. Montage und Fertigung von Präzisionsmechanischen Bauteilen. Herstellung von Längsführungen und Luftbläser.",
+    "url": "https://www.facebook.com/100068396734531/",
+    "pass": 3
+   }
+  ],
+  "SNS・note（X・検索結果の抜粋）": [
+   {
+    "quote": "Tschudin AG (@TschudinAG) / X TSCHUDIN AG is an international high-tech company based in Switzerland, and is a specialist designer and manufacturer of CNC centerless grinding machines.",
+    "url": "https://x.com/tschudinag",
+    "pass": 3
+   },
+   {
+    "quote": "Replies by Tschudin AG (@TschudinAG) / X TSCHUDIN AG is an international high-tech company based in Switzerland, and is a specialist designer and manufacturer of CNC centerless grinding machines.",
+    "url": "https://x.com/TschudinAG/with_replies",
+    "pass": 3
+   }
+  ]
+ },
+ "checked": {
+  "pass1": [
+   {
+    "url": "https://tschudin.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tschudin.com/kontakt/?lang=fr",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tschudin.com/place/japan/?lang=fr",
+    "status": "ok",
+    "method": "http"
+   }
+  ],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E3%82%B5%E3%83%A0%E3%82%B9%E3%83%B3",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A7%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A3%E3%83%BC_(%E4%BC%81%E6%A5%AD)",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.indexpro.co.jp/distributor/search-distributor",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.yusaki-japan.com/tschudinheid",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.northlandtool.com/case-studies/tschudin-htg-400-spindle-repair/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://partner.vw.com/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://partner.vw.com/partner",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.arista.com/en/partner/partner-program",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.databricks.com/partners/partner-program",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tschudin-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://prospeo.io/c/tsch-agency-revenue",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.zoominfo.com/c/tschudin-ag/426239029",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.linkedin.com/company/tschudin-ag-swiss",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.linkedin.com/company/tschudin-schreinerei",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/tschudin-ag-64316714b",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/marc-tschudin-0782bb85",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/TschudinCenterless/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tschudinag/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/tschudinagwaldenburg/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://www.facebook.com/100068396734531/",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://ch.linkedin.com/in/marc-tschudin-0782bb85",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/tschudinag",
+    "status": "robots_disallowed",
+    "method": ""
+   },
+   {
+    "url": "https://x.com/TschudinAG/with_replies",
+    "status": "robots_disallowed",
+    "method": ""
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "Tschudin AG 日本 導入",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "Tschudin AG 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://ja.wikipedia.org/wiki/日本サムスン",
+    "https://ja.wikipedia.org/wiki/ジョージフィッシャー_(企業)",
+    "https://tschudin.com/?lang=en",
+    "https://www.indexpro.co.jp/distributor/search-distributor",
+    "https://www.dell.com/ja-jp/blog/837894/",
+    "https://news.microsoft.com/ja-jp/leadership/",
+    "https://www.3ds.com/ja/about/company/office-locations/japan/tokyo-osaki"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tschudin AG Japan",
+   "results": [
+    "https://tschudin.com/place/japan/?lang=en",
+    "https://tschudin.com/?lang=en",
+    "https://www.marketresearchintellect.com/ja/companies/tschudin-ag",
+    "https://www.yusaki-japan.com/tschudinheid",
+    "https://jp.linkedin.com/company/tschudin-ag-swiss",
+    "https://www.tschudinheid.ch/",
+    "https://tschudinag.ch/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tschudin AG manufacturing customer case study",
+   "results": [
+    "https://www.ams-erp.com/en/portfolio/tschudin-ag-2/",
+    "https://tschudin.com/?lang=en",
+    "https://tschudin.com/",
+    "https://www.northlandtool.com/case-studies/tschudin-htg-400-spindle-repair/",
+    "https://tschudinag.ch/",
+    "https://kellenberger.com/brands/tschudin/",
+    "https://kellenberger.com/wp-content/uploads/2024/06/1415_TschudinT35_A4_EN.pdf"
+   ],
+   "engines": [
+    "ddgs:yahoo"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tschudin AG white label OR reseller OR partner program",
+   "results": [
+    "https://partner.vw.com/",
+    "https://partner.vw.com/partner",
+    "https://www.arista.com/en/partner/partner-program",
+    "https://www.databricks.com/partners/partner-program",
+    "https://partners.adobe.com/s/directory/channel?lang=en",
+    "https://www.servicenow.com/partners.html",
+    "https://nebius.com/nebius-partner-program"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tschudin AG founded funding employees revenue",
+   "results": [
+    "https://prospeo.io/c/tschudin-revenue",
+    "https://prospeo.io/c/tsch-agency-revenue",
+    "https://tschudin.com/unternehmen/uber-uns/?lang=en",
+    "https://www.zoominfo.com/c/tschudin-ag/426239029",
+    "https://www.crunchbase.com/organization/tschudin",
+    "https://rocketreach.co/tschudin-ag-profile_b4574db2fca6ea3c",
+    "https://tschudin.com/?lang=en"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:note.com Tschudin AG",
+   "results": [
+    "https://note.com/syunki0910",
+    "https://note.com/seigo77",
+    "https://note.com/diparururun",
+    "https://note.com/madayumiko_0516",
+    "https://note.com/sac_ring/n/n527c7b532574",
+    "https://note.com/unmetempathy0111/n/nc00e8abad42a",
+    "https://note.com/para7mii/n/n036af9e505b2"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:x.com Tschudin AG",
+   "results": [],
+   "engines": [],
+   "n_hits": 0
+  },
+  {
+   "query": "site:linkedin.com Tschudin AG",
+   "results": [
+    "https://www.linkedin.com/company/tschudin-ag-swiss",
+    "https://www.linkedin.com/company/tschudin-schreinerei",
+    "https://ch.linkedin.com/in/tschudin-ag-64316714b",
+    "https://ch.linkedin.com/in/marc-tschudin-0782bb85",
+    "https://pe.linkedin.com/posts/dirk-friedrich-dr-ing-mba-80582023a_centerless-grinding-usa-tschudin-ag-is-activity-7340291156037038081-njK4",
+    "https://de.linkedin.com/in/joachim-manz-104514156",
+    "https://www.linkedin.com/company/tschudin-heid-ag"
+   ],
+   "engines": [
+    "ddgs:bing"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "site:facebook.com Tschudin AG",
+   "results": [
+    "https://www.facebook.com/TschudinCenterless/",
+    "https://www.facebook.com/tschudinag/",
+    "https://www.facebook.com/tschudinagwaldenburg/",
+    "https://www.facebook.com/100068396734531/",
+    "https://www.facebook.com/TSCHUDIN-AG-331068660246449/",
+    "https://www.facebook.com/peter-tschudin-metallbau-ag-230992913969589/",
+    "https://www.facebook.com/people/Tschudin-Haustechnik-AG/100077008421073/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tschudin AG note 社長",
+   "results": [
+    "https://tschudin.com/?lang=en",
+    "https://tschudin.com/unternehmen/?lang=en",
+    "https://tschudinag.ch/",
+    "https://ch.linkedin.com/in/marc-tschudin-0782bb85",
+    "https://tschudinag.ch/ueber-uns/",
+    "https://ch.linkedin.com/in/marco-tschudin",
+    "https://www.tschudin-metallbau.ch/team/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  },
+  {
+   "query": "Tschudin AG X 投稿",
+   "results": [
+    "https://x.com/tschudinag",
+    "https://x.com/TschudinAG/with_replies",
+    "https://tschudin.com/?lang=en",
+    "https://tschudinag.ch/",
+    "https://www.tschudin.cn/",
+    "https://www.instagram.com/tschudinag/",
+    "https://www.tschudin-metallbau.ch/"
+   ],
+   "engines": [
+    "ddgs:google"
+   ],
+   "n_hits": 7
+  }
+ ],
+ "missing": {
+  "従業員数": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "料金": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）",
+  "日本の担い手": "記載なし（3回確認済み：公式3頁／PDF・画像0件／外部25頁・検索12回）"
+ }
+}

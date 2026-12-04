@@ -1,0 +1,453 @@
+{
+ "name": "旭洋造船協力会",
+ "aliases": [],
+ "context": "旧営業リスト｜Advanced Manufacturing / Industrial Technology｜AUMS不適合",
+ "researched_at": "2026-12-04T14:04:29.552756+00:00",
+ "official_url": "",
+ "identified_by": "not_found",
+ "profile": {},
+ "evidence": {},
+ "checked": {
+  "pass1": [],
+  "pass2": [],
+  "pass3": [
+   {
+    "url": "https://www.kyokuyoshipyard.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/maritime/content/001996506.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.jmd.co.jp/article.php?no=292679",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.nikkei.com/article/DGXZQOCC065LW0W6A101C2000000/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokuyoshipyard.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://tenshoku.mynavi.jp/company/399695/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.r-agent.com/company/a4034/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://funecone.com/sponsors/business-introduction/43478/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokuyoshipyard.com/ja/news/?tag=%E5%AE%98%E5%85%AC%E5%BA%81",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://zh.wikipedia.org/zh-cn/%E6%97%AD%E6%B4%8B%E9%80%A0%E8%88%B9",
+    "status": "http_429",
+    "method": "http"
+   },
+   {
+    "url": "https://www.youtube.com/playlist?list=PLWC863pk48HKYkFoTzSui2HQAreKrt4nP",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kyokuyoshipyard.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E963uVWUOX93mYJYZ_LESgZWc-UQPrDaFp-pd36dn0JiPRxc2GYUM",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.eos.info/ja/industries/customer-success-stories",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.factory-twin.com/casestudies",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://appliedmfg.com/case-studies/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokuyoshipyard.com/ja/news/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://wayfront.com/blog/white-label-reseller-programs",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://job.mynavi.jp/28/pc/search/corp201798/outline.html",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.mlit.go.jp/maritime/content/001996506.pdf",
+    "status": "ok",
+    "method": "pdf"
+   },
+   {
+    "url": "https://www.owler.com/company/yayoi-kk",
+    "status": "http_403",
+    "method": "http"
+   },
+   {
+    "url": "https://www.kyokuyoshipyard.com/",
+    "status": "ok",
+    "method": "http"
+   },
+   {
+    "url": "https://www.orbis.com/commentaries/quarterly/2020/q3/jp-global/",
+    "status": "ok",
+    "method": "browser"
+   },
+   {
+    "url": "https://www.kanematsu.co.jp/en/integrated_report/IR2023_3",
+    "status": "ok",
+    "method": "pdf"
+   }
+  ]
+ },
+ "search_log": [
+  {
+   "query": "旭洋造船協力会",
+   "results": [
+    "https://www.kyokuyoshipyard.com/ja/news/",
+    "https://www.kyokuyoshipyard.com/",
+    "https://www.youtube.com/playlist?list=PLWC863pk48HKYkFoTzSui2HQAreKrt4nP",
+    "https://job.mynavi.jp/27/pc/search/corp201798/outline.html",
+    "https://www.instagram.com/kyokuyoshipyard_official/",
+    "https://shinronavi.com/corp/index/47209",
+    "https://jsite.mhlw.go.jp/yamaguchi-roudoukyoku/content/contents/001403288.pdf",
+    "https://funecone.com/sponsors/business-introduction/43478/",
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧",
+    "https://zh.wikipedia.org/zh-hans/旭洋造船"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "株式会社旭洋造船協力会",
+   "results": [
+    "https://www.kyokuyoshipyard.com/ja/company/",
+    "https://www.kyokuyoshipyard.com/",
+    "https://job.mynavi.jp/27/pc/search/corp201798/outline.html",
+    "https://www.instagram.com/kyokuyoshipyard_official/",
+    "https://zh.wikipedia.org/zh-cn/%E6%97%AD%E6%B4%8B%E9%80%A0%E8%88%B9",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000pmbM6",
+    "https://shinronavi.com/corp/index/47209",
+    "https://www.kyokuyoshipyard.com/ja/news/",
+    "https://jsite.mhlw.go.jp/yamaguchi-roudoukyoku/content/contents/001403288.pdf",
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 13
+  },
+  {
+   "query": "旭洋造船協力会 株式会社",
+   "results": [
+    "https://www.kyokuyoshipyard.com/ja/company/",
+    "https://www.kyokuyoshipyard.com/",
+    "https://www.instagram.com/kyokuyoshipyard_official/",
+    "https://job.mynavi.jp/27/pc/search/corp201798/outline.html",
+    "https://www.kyokuyoshipyard.com/ja/news/",
+    "https://zh.wikipedia.org/zh-cn/%E6%97%AD%E6%B4%8B%E9%80%A0%E8%88%B9",
+    "https://www.openwork.jp/company.php?m_id=a0C1000000pmbM6",
+    "https://shinronavi.com/corp/index/47209",
+    "https://funecone.com/sponsors/business-introduction/43478/",
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "旭洋造船協力会 日本 導入",
+   "results": [
+    "https://www.kyokuyoshipyard.com/",
+    "https://www.mlit.go.jp/maritime/content/001996506.pdf",
+    "https://www.jmd.co.jp/article.php?no=292679",
+    "https://www.nikkei.com/article/DGXZQOCC065LW0W6A101C2000000/",
+    "https://www.youtube.com/playlist?list=PLWC863pk48HKYkFoTzSui2HQAreKrt4nP",
+    "https://www.pref.yamaguchi.lg.jp/press/368533.html",
+    "https://www.kaijipress.com/news/shipbuilding/2024/01/180969/",
+    "https://www.kyokuyoshipyard.com/ja/news/",
+    "https://www.nikkan.co.jp/articles/view/170885"
+   ],
+   "engines": [
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "旭洋造船協力会 代理店 OR 総代理店 OR 日本法人",
+   "results": [
+    "https://www.kyokuyoshipyard.com/",
+    "https://tenshoku.mynavi.jp/company/399695/",
+    "https://www.r-agent.com/company/a4034/",
+    "https://funecone.com/sponsors/business-introduction/43478/",
+    "https://www.mlit.go.jp/maritime/content/001996506.pdf",
+    "https://www.instagram.com/kyokuyoshipyard_official/",
+    "https://nippon.zaidan.info/nf_lib/nf_libPtnServlet/nf_lib1040?np=19&dantai_id=0629379&ss=0",
+    "https://www.kyokuyoshipyard.com/ja/company/",
+    "https://www.nikkei.com/article/DGXZQOCC065LW0W6A101C2000000/",
+    "https://ja.wikipedia.org/wiki/秦英之"
+   ],
+   "engines": [
+    "ddgs:google",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 18
+  },
+  {
+   "query": "旭洋造船協力会 Japan",
+   "results": [
+    "https://www.kyokuyoshipyard.com/ja/news/?tag=%E5%AE%98%E5%85%AC%E5%BA%81",
+    "https://zh.wikipedia.org/zh-cn/%E6%97%AD%E6%B4%8B%E9%80%A0%E8%88%B9",
+    "https://www.youtube.com/playlist?list=PLWC863pk48HKYkFoTzSui2HQAreKrt4nP",
+    "https://www.kyokuyoshipyard.com/",
+    "https://job.mynavi.jp/27/pc/search/corp201798/outline.html",
+    "https://shinronavi.com/corp/index/47209",
+    "https://www.youtube.com/watch?v=85lltdtBMmw",
+    "https://www.nikkei.com/article/DGXZQOCC065LW0W6A101C2000000/",
+    "https://nippon.zaidan.info/nf_lib/nf_libPtnServlet/nf_lib1040?np=19&dantai_id=0629379&ss=0",
+    "https://ja.wikipedia.org/wiki/日本の造船会社と造船所の一覧"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "旭洋造船協力会 manufacturing customer case study",
+   "results": [
+    "https://www.renishaw.com/en/additive-manufacturing-case-studies--44452?srsltid=AY6E963uVWUOX93mYJYZ_LESgZWc-UQPrDaFp-pd36dn0JiPRxc2GYUM",
+    "https://www.eos.info/industries/customer-success-stories",
+    "https://www.factory-twin.com/casestudies",
+    "https://appliedmfg.com/case-studies/",
+    "https://thed2mco.com/case-study",
+    "https://industrialrobotics.com/case-studies/",
+    "https://www.atlascopco.com/en-us/itba/expert-hub/case-studies",
+    "https://www.fanuc.eu/eu-en/case-studies",
+    "https://changrobotics.ai/resources/case-studies",
+    "https://www.nisso.co.jp/en/service/case/?service=contract"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "旭洋造船協力会 white label OR reseller OR partner program",
+   "results": [
+    "https://www.kyokuyoshipyard.com/ja/news/",
+    "https://wayfront.com/blog/white-label-reseller-programs",
+    "https://job.mynavi.jp/28/pc/search/corp201798/outline.html",
+    "https://www.mlit.go.jp/maritime/content/001996506.pdf",
+    "https://sawamotor.com/partners/white-label",
+    "https://jsite.mhlw.go.jp/yamaguchi-roudoukyoku/content/contents/001403288.pdf",
+    "https://osome.com/sg/blog/osome-partnership-programs/",
+    "https://easychinawarehouse.com/resellers/",
+    "https://www.kaijipress.com/news/information/2025/04/191758/bit.ly/4jLtyxx",
+    "https://en.wikipedia.org/wiki/Reseller"
+   ],
+   "engines": [
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "旭洋造船協力会 founded funding employees revenue",
+   "results": [
+    "https://www.owler.com/company/yayoi-kk",
+    "https://www.kyokuyoshipyard.com/",
+    "https://www.orbis.com/commentaries/quarterly/2020/q3/jp-global/",
+    "https://www.kanematsu.co.jp/en/integrated_report/IR2023_3",
+    "https://dealroom.co/news/155911-japan-s-aiona-raises-880-000-seed-for-ai-driven-manufacturing-design/",
+    "https://www.aiddata.org/blog/how-china-is-financing-its-domestic-shipbuilding-and-vessel-acquisition-industry",
+    "https://www.ft.com/content/63021c76-5f67-4f58-aec0-3032718886f9?syn-25a6b1a6=1",
+    "https://job.mynavi.jp/28/pc/search/corp201798/outline.html",
+    "https://insights.visiblealpha.com/company/8113_JP",
+    "https://compworth.com/company/austalusacom"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "site:note.com 旭洋造船協力会",
+   "results": [
+    "https://note.com/cajs_official/n/na0b8e100e702",
+    "https://note.com/cajs_official/n/n90481b3833b4",
+    "https://note.com/gifted_guppy8950/n/ne059fd625a98",
+    "https://note.com/cajs_official/m/ma789c97c22ae",
+    "https://note.com/cajs_official/n/nf02ce571ec15",
+    "https://note.com/cajs_official/n/n0282fd034425",
+    "https://note.com/yo4shi80/n/nb46902a131bb",
+    "https://note.com/cajs_official/n/na320cf6991f1",
+    "https://note.com/theruleofoceans/n/n91c53819b0eb"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 9
+  },
+  {
+   "query": "site:x.com 旭洋造船協力会",
+   "results": [
+    "https://x.com/cajs_official",
+    "https://x.com/Kaiji_Press/status/2120280449755017520",
+    "https://x.com/Kaiji_Press/status/1311975848690421760",
+    "https://x.com/NamsKyudai",
+    "https://x.com/nb_shinbun",
+    "https://x.com/kyokuyo_PR",
+    "https://x.com/CMinema",
+    "https://x.com/Kaiji_Press/status/2115573590506754426",
+    "https://x.com/Pw5wQrblVFhPC2j/status/2079510274768609708",
+    "https://x.com/Kaiji_Press/status/1773561909528395818"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:linkedin.com 旭洋造船協力会",
+   "results": [
+    "https://www.linkedin.com/company/61886/",
+    "https://jp.linkedin.com/company/%E6%97%AD%E3%82%BF%E3%83%B3%E3%82%AB%E3%83%BC%EF%BC%88%E6%A0%AA%EF%BC%89",
+    "https://jp.linkedin.com/in/akihide-ito-8b73751a5",
+    "https://sg.linkedin.com/in/sandeep-chawla-836a0814",
+    "https://sg.linkedin.com/in/sameer-mayank-gandhi-b949921a",
+    "https://jp.linkedin.com/in/%E7%A5%A5%E6%98%8C-%E9%95%B7%E7%94%B0-830418192",
+    "https://ph.linkedin.com/in/charlemagne-sawad-a72769371",
+    "https://jp.linkedin.com/in/koichi-terasaki-5b5987103",
+    "https://jp.linkedin.com/in/城下-龍太-09254a25b",
+    "https://sg.linkedin.com/in/hsiao-piau-ng-739aba430"
+   ],
+   "engines": [
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 14
+  },
+  {
+   "query": "site:facebook.com 旭洋造船協力会",
+   "results": [
+    "https://www.facebook.com/kaijipress/videos/%E6%97%A5%E6%9C%AC%E9%83%B5%E8%88%B9%E5%B7%9D%E5%B4%8E%E6%B1%BD%E8%88%B9%E4%BB%8A%E6%B2%BB%E9%80%A0%E8%88%B9%E6%96%B0%E6%9D%A5%E5%B3%B6%E3%81%A9%E3%81%A3%E3%81%8F%E6%97%A5%E6%9C%AC%E3%82%B7%E3%83%83%E3%83%97%E3%83%A4%E3%83%BC%E3%83%89%E6%97%AD%E6%B4%8B%E9%80%A0%E8%88%B9jera%E3%81%AE7%E7%A4%BE%E3%81%8C%E8%88%B9%E8%88%B6%E7%94%A8%E3%82%A2%E3%83%B3%E3%83%A2%E3%83%8B%E3%82%A2%E7%87%83%E6%96%99%E3%81%AE%E4%BE%9B%E7%B5%A6%E7%B6%B2%E6%A7%8B%E7%AF%89%E3%81%A8%E3%82%A2%E3%83%B3%E3%83%A2%E3%83%8B%E3%82%A2%E7%87%83%E6%96%99%E8%87%AA%E5%8B%95%E8%BB%8A%E8%88%B94%E9%9A%BB%E3%81%AE%E5%BB%BA%E9%80%A0%E9%81%8B%E8%88%AA%E3%81%AB%E5%85%B1%E5%90%8C%E3%81%A7%E5%8F%96%E3%82%8A%E7%B5%84/1095742739757541/",
+    "https://www.facebook.com/kinkikaiji/posts/%E6%97%A5%E6%9C%AC%E6%B5%B7%E4%BA%8B%E6%96%B0%E8%81%9E-%E9%9B%BB%E5%AD%90%E7%89%88-2026%E5%B9%B410%E6%9C%8806%E6%97%A5-%E3%83%87%E3%82%A4%E3%83%AA%E3%83%BC%E7%89%886%E9%9D%A2-%E9%80%A0%E8%88%B9%E8%88%B6%E7%94%A8-%E3%82%88%E3%82%8A%E4%B8%8B%E9%96%A2%E6%B5%B7%E4%BA%8B%E4%BA%8B%E5%8B%99%E6%89%80%E6%96%BD%E8%A8%AD%E8%A6%8B%E5%AD%A6%E4%BC%9A%E6%B5%B7%E4%BA%8B%E4%BA%BA%E6%9D%90%E9%87%91%E3%81%AE%E5%8D%B5%E4%B8%AD%E5%AD%A6%E7%94%9F%E3%81%8C%E7%8F%BE%E5%A0%B4%E8%A8%AA%E5%95%8F6000%E9%A6%AC%E5%8A%9B%E3%81%AE%E4%B8%BB%E6%A9%9F%E9%96%A22%E5%9F%BA-%E9%A6%AC1/1543257841172767/",
+    "https://www.facebook.com/kaijipress/?locale=ja_JP",
+    "https://www.facebook.com/120841508062075",
+    "https://www.facebook.com/photo.php?fbid=1567735262019439&set=a.224367979689514&type=3",
+    "https://www.facebook.com/kaijipress/posts/%E5%85%88%E3%81%BB%E3%81%A9%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%A6%E3%83%8A%E3%82%A4%E3%83%86%E3%83%83%E3%83%89jmu%E3%81%AE%E9%B6%B4%E8%A6%8B%E5%B7%A5%E5%A0%B4%E3%81%A7%E9%98%B2%E8%A1%9B%E7%9C%81%E5%90%91%E3%81%91%E8%BC%B8%E9%80%81%E8%89%87msv1%E7%95%AA%E8%89%87%E3%81%82%E3%81%8B%E3%81%AD%E3%81%AE%E5%91%BD%E5%90%8D%E9%80%B2%E6%B0%B4%E5%BC%8F%E3%81%8C%E8%A1%8C%E3%82%8F%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F%E4%BB%8A%E5%9B%9E%E3%81%AE%E9%80%B2%E6%B0%B4%E3%81%AF%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%81%A7%E8%88%B9%E4%BD%93%E3%82%92%E5%90%8A%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%A6%E6%B5%B7%E3%81%AB%E9%99%8D%E3%82%8D%E3%81%99%E5%90%8A/1707631008029863/",
+    "https://www.facebook.com/JapanMaritimeDaily/posts/-%E6%97%A5%E6%9C%AC%E6%B5%B7%E4%BA%8B%E6%96%B0%E8%81%9E-%E9%9B%BB%E5%AD%90%E7%89%88-2020_05_12-12%E6%97%A5%E4%BB%98%E5%88%A5%E5%88%B78%E9%A0%81%E3%81%AB%E3%81%A6%E6%B5%B7%E4%B8%8A%E4%BF%9D%E5%AE%89%E5%BA%81%E7%89%B9%E9%9B%862020%E5%B9%B45%E6%9C%8812%E6%97%A5%E4%BB%98%E3%81%AE%E3%83%98%E3%83%83%E3%83%89%E3%83%A9%E3%82%A4%E3%83%B31%E9%9D%A2%E4%B8%89%E8%8F%B1%E9%87%8D%E5%B7%A5%E9%95%B7%E5%B4%8E%E9%A6%99%E7%84%BC%E5%B7%A5%E5%A0%B4%E5%A4%A7%E5%B3%B6%E3%81%B8%E3%81%AE%E5%A3%B2%E5%8D%B4%E6%A4%9C%E8%A8%8E%E8%87%AA%E4%BD%93/2941876835888361/",
+    "https://www.facebook.com/photo.php?fbid=1268033791989589&set=a.224367983022847&type=3",
+    "https://www.facebook.com/kaijipress/posts/%E6%98%A8%E6%97%A5%E4%BB%8A%E6%B2%BB%E9%80%A0%E8%88%B9%E5%BA%83%E5%B3%B6%E5%B7%A5%E5%A0%B4%E3%81%A7%E3%82%AA%E3%83%BC%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AC%E3%82%B9one%E3%81%AE1%E4%B8%873900teu%E5%9E%8B%E6%96%B0%E9%80%A0%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E8%88%B9%E3%81%AE%E5%91%BD%E5%90%8D%E5%BC%8F%E3%81%8C%E9%96%8B%E5%82%AC%E3%81%95%E3%82%8C%E3%81%BE%E3%81%97%E3%81%9F-%E3%82%B7%E3%83%B3%E3%82%AC%E3%83%9D%E3%83%BC%E3%83%AB%E6%B5%B7%E4%BA%8B%E8%B2%A1%E5%9B%A3%E3%81%AE%E3%83%99%E3%83%B3%E3%83%86%E3%82%A3%E3%83%BC%E3%82%BF%E3%83%B3/1290122106447424/",
+    "https://secure.facebook.com/login/"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "yahoo_jp"
+   ],
+   "n_hits": 16
+  },
+  {
+   "query": "旭洋造船協力会 note 社長",
+   "results": [
+    "https://note.com/cajs_official/n/na0b8e100e702",
+    "https://note.com/cajs_official/n/na320cf6991f1",
+    "https://note.com/cajs_official/n/nf02ce571ec15",
+    "https://www.kyokuyoshipyard.com/ja/news/?tag=%E9%85%8D%E5%B1%9E",
+    "https://note.com/cajs_official/m/m9764f698ea56",
+    "https://job.mynavi.jp/28/pc/search/corp201798/outline.html",
+    "https://note.com/cajs_official/m/ma789c97c22ae",
+    "https://www.kyokuyoshipyard.com/ja/news/?post=349",
+    "https://www.kaijipress.com/person/logbook/2026/09/204504/",
+    "https://www.kyokuyoshipyard.com/ja/news/?tag=役員"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:yahoo",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  },
+  {
+   "query": "旭洋造船協力会 X 投稿",
+   "results": [
+    "https://x.com/cajs_official",
+    "https://www.kyokuyoshipyard.com/",
+    "https://www.youtube.com/playlist?list=PLWC863pk48HKYkFoTzSui2HQAreKrt4nP",
+    "https://www.cajs.or.jp/topics/852",
+    "https://www.instagram.com/kyokuyoshipyard_official/",
+    "https://www.youtube.com/watch?v=DKXYqawcLxg",
+    "https://www.instagram.com/reel/DTbi_B3D5lA/",
+    "https://www.nikkei.com/article/DGXZQOCC065LW0W6A101C2000000/",
+    "https://x.com/setoyuki_7/status/2114987799959228598",
+    "https://x.com/funanyang/status/2123417645106245866"
+   ],
+   "engines": [
+    "ddgs:bing",
+    "ddgs:google",
+    "yahoo_jp"
+   ],
+   "n_hits": 15
+  }
+ ],
+ "missing": {
+  "創業年度": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "株主": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "従業員数": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "売上高": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "所在地": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "料金": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "連絡先": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "採用・広告の製品": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "製造業の実績": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "再販・ホワイトラベル": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "日本の担い手": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）",
+  "規模・親会社": "記載なし（3回確認済み：公式0頁／PDF・画像0件／外部24頁・検索15回）"
+ }
+}
